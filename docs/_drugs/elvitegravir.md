@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **infección por virus de 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (combinación que contiene Elvitegravir) (traducción no oficial): «STRIBILD es una combinación de dosis fija de los fármacos antirretrovirales elvitegravir (potenciado por el inhibidor de CYP3A cobicistat), emtricitabina y TDF.» Texto original en inglés: "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF." ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee), versión del 2025-02-04; consultado el 2026-11-19). Según la información conocida, elvitegravir es un inhibidor de la transferencia de cadena de la integrasa del VIH-1. Esta enzima es esencial para integrar el ADN viral en el genoma de la célula huésped.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Elvitegravir es (traducción no oficial): «Inhibidor de la integrasa del virus de la inmunodeficiencia humana de tipo 1». Texto original en inglés: "Human immunodeficiency virus type 1 integrase inhibitor" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, elvitegravir es un inhibidor de la transferencia de cadena de la integrasa del VIH-1. Esta enzima es esencial para integrar el ADN viral en el genoma de la célula huésped.
 
 La integrasa del virus de la inmunodeficiencia simia (SIV) está estructuralmente emparentada con la del VIH-1. Estudios in vitro muestran que el SIVmac239 y los virus VIH/SIV recombinantes son sensibles a esta clase de fármacos, y que las mutaciones de resistencia siguen patrones similares en ambos virus.
 
@@ -121,11 +121,11 @@ La evidencia sobre esta indicación es solo preclínica (modelos en primates, ra
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->

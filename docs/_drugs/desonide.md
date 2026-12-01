@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **Pólipo de cuerda vocal 
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Desonide (traducción no oficial): «Se desconoce el mecanismo de acción de la desonida.» Texto original en inglés: "The mechanism of action of desonide is unknown." ([DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96), versión del 2020-07-31; consultado el 2026-11-19). Por su clase, es un glucocorticoide tópico de baja potencia con efecto antiinflamatorio.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Desonide es (traducción no oficial): «Agonista del receptor de glucocorticoides». Texto original en inglés: "Glucocorticoid receptor agonist" ([ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109), CC BY-SA 3.0; consultado el 2026-12-01). Por su clase, es un glucocorticoide tópico de baja potencia con efecto antiinflamatorio.
 
 Los corticosteroides sistémicos o inyectados se emplean a veces en lesiones inflamatorias de las cuerdas vocales, lo que ofrece una plausibilidad teórica a nivel de clase. Sin embargo, una formulación tópica dermatológica de desonida no es adecuada para la laringe, y no existen datos de administración ni de seguridad en ese sitio.
 
@@ -117,11 +117,11 @@ La predicción no cuenta con ensayos clínicos ni literatura, el mecanismo de ac
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: desonide prescribing information, Cintex Services, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6192416-09b4-47fa-e053-2a95a90add96) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1201109 (desonide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201109) |
 | 2026-11-24 | Eliminado: "Registros sanitarios principales (la lista puede ser parcial):" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->

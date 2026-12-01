@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser útil para **enfermedad de la cavidad na
 
 ## Por qué es Razonable esta Predicción
 
-Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg (combinación que contiene Doxylamine) (traducción no oficial): «Se desconoce el mecanismo de acción del succinato de doxilamina y el clorhidrato de piridoxina.» Texto original en inglés: "The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown." ([DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b), versión del 2026-08-24; consultado el 2026-11-19). Según la información conocida, la doxilamina bloquea los receptores de histamina H1 y tiene efectos anticolinérgicos que reducen las secreciones.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Doxylamine es (traducción no oficial): «Antagonista del receptor H1 de histamina». Texto original en inglés: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la doxilamina bloquea los receptores de histamina H1 y tiene efectos anticolinérgicos que reducen las secreciones.
 
 Mecanísticamente, el bloqueo H1 y el efecto secante anticolinérgico podrían disminuir la rinorrea y la congestión nasal en cuadros de rinitis mediados por histamina. Sin embargo, "enfermedad de la cavidad nasal" es una categoría amplia e inespecífica, por lo que el vínculo mecanístico no puede asociarse a una patología definida. La compatibilidad de vía de administración y la similitud con la indicación original aún no han sido evaluadas.
 
@@ -114,11 +114,11 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5), sin ensayos ni
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
