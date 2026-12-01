@@ -218,3 +218,10 @@ dbXXXXX 轉址頁原本指到被轉址頁的（db00448、db01060、db01076、db0
 - `scripts/sync_search_index_originals.py`：值＝頁面快速總覽「原適應症」列（列名照母目錄 drug_meta_description.py 的 ORIG_LABEL；原文照抄，只拿掉只有連結的「…PDF」與 markdown）；沒有這列用 front matter description 的「<原適應症標籤>：…」；都沒有＝空字串（SMART 顯示「—」）。截 50 字。母目錄 rebuild_search_index.py 會沿用既有 original，同步後重產不會被改回。
 - `scripts/apply_drug_reviews.py`（非 --check）結尾每次跑；`scripts/check_seo_docs.py` 擋索引跟頁面不一致。
 - 2026-12-01 套用：622 個藥中 422 個改變（頁面寫「本地資料未記載」的照抄那句；空字串 16 個）。頁面沒有改。
+
+## 待查清單原適應症交叉驗證 5 項收尾（2026-12-01）
+
+用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目，逐項對 INVIMA 同成分全部品項（data/raw/co_fda_drugs.json）的 descripcionatc 查證：
+- 正確、不改：aspartic_acid、glutamic_acid「Aminoácidos」（胺基酸輸液的 ATC）、secnidazole「SECNIDAZOL; COMBINACIONES DE IMIDAZOL DERIVADOS」（單方與 fluconazol 複方的 ATC）。
+- 錯、更正：clotrimazole 格內 MOMETASONE、COMBINACIONES、MUPIROCINA 是單一複方 DERMA Q 的 ATC（`co-lic-20261201x-clotrimazole-1`）；glycine「Emulsiones lipidas」只是部分營養輸液的 ATC，含甘胺酸品項主要是胺基酸／營養輸液與沖洗液，格、description、正文前提、標題以 `co-lic-20261201x-glycine-1`～`-4` 更正。
+- `scripts/apply_drug_reviews.py` 加 correct＋`field: "description"`（比照 CH／Hk／Jp：只改 front matter description 那一行，不插框，只列在查核紀錄表）。

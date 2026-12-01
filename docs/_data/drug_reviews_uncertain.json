@@ -5,57 +5,75 @@
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "aspartic_acid",
    "file": "aspartic_acid.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Aminoácidos",
    "foreign_phrases": [
     "aminoácidos"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：「Aminoácidos」是含天門冬胺酸的胺基酸輸液在 INVIMA 的 ATC 說明（descripcionatc）；本站原適應症格照 ATC 原文，不改"
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "clotrimazole",
    "file": "clotrimazole.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "CLOTRIMAZOL; MOMETASONE; COMBINACIONES; MUPIROCINA",
    "foreign_phrases": [
     "mometasone",
     "mupirocina"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "錯：MOMETASONE、COMBINACIONES、MUPIROCINA 是單一複方 DERMA Q 的 ATC，已更正",
+   "record_ids": [
+    "co-lic-20261201x-clotrimazole-1"
+   ]
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "glutamic_acid",
    "file": "glutamic_acid.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Aminoácidos",
    "foreign_phrases": [
     "aminoácidos"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：「Aminoácidos」是含麩胺酸的胺基酸輸液在 INVIMA 的 ATC 說明；本站原適應症格照 ATC 原文，不改"
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "glycine",
    "file": "glycine.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Emulsiones lipidas",
    "foreign_phrases": [
     "emulsiones lipidas"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "錯：「Emulsiones lipidas」只是部分營養輸液的 ATC，含甘胺酸品項主要是胺基酸／營養輸液與沖洗液，格、description、正文前提已更正",
+   "record_ids": [
+    "co-lic-20261201x-glycine-1",
+    "co-lic-20261201x-glycine-2",
+    "co-lic-20261201x-glycine-3"
+   ]
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "secnidazole",
    "file": "secnidazole.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "SECNIDAZOL; COMBINACIONES DE IMIDAZOL DERIVADOS",
    "foreign_phrases": [
     "combinaciones de imidazol derivados"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的 FDA 許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：INVIMA 含 secnidazol 品項的 ATC 說明是「SECNIDAZOL」（單方）與「COMBINACIONES DE IMIDAZOL DERIVADOS」（與 fluconazol 的複方），格內兩者都是本藥品項的原文；本站照 ATC 原文，不改"
   },
   {
    "file": "aceclofenaco.md",

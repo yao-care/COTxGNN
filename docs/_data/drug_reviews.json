@@ -58594,6 +58594,107 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201x-clotrimazole-1",
+   "drug": "clotrimazole",
+   "file": "clotrimazole.md",
+   "action": "correct",
+   "claim": "| Indicación Original | CLOTRIMAZOL; MOMETASONE; COMBINACIONES; MUPIROCINA |",
+   "replacement": "| Indicación Original | CLOTRIMAZOL (descripción ATC del INVIMA; también figura en combinaciones de derivados imidazólicos y en asociaciones con clindamicina o con corticoides) |",
+   "summary": "Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado",
+   "note": "«MOMETASONE», «COMBINACIONES» y «MUPIROCINA» son las descripciones ATC de un solo producto combinado (DERMA Q crema tópica) y no indicaciones del clotrimazol. En los datos del INVIMA, la mayoría de los registros con clotrimazol tienen la descripción ATC «CLOTRIMAZOL»; los demás figuran como combinaciones de derivados imidazólicos o asociaciones con clindamicina, betametasona o dexametasona.",
+   "finding": "la celda mezclaba la descripción ATC de un producto combinado con la del clotrimazol",
+   "sources": [
+    {
+     "title": "INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc",
+     "url": "https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：本站「Indicación Original」格照 INVIMA 品項的 descripcionatc（ATC 說明）原文；對同成分全部品項（data/raw/co_fda_drugs.json）的 ATC 分布查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "co-lic-20261201x-glycine-1",
+   "drug": "glycine",
+   "file": "glycine.md",
+   "action": "correct",
+   "claim": "| Indicacion Original | Emulsiones lipidas |",
+   "replacement": "| Indicacion Original | Aminoácidos (nutrición parenteral); glicina en solución estéril para irrigación (descripción ATC del INVIMA) |",
+   "summary": "Indicación Original: «Emulsiones lipidas» → aminoácidos (nutrición parenteral) y glicina para irrigación",
+   "note": "en los datos del INVIMA, los productos con glicina figuran sobre todo como combinaciones de nutrición parenteral y soluciones de aminoácidos; la glicina sola figura como solución estéril para irrigación. «Emulsiones lipidas» es la descripción ATC de una parte de los productos de nutrición parenteral, no la de la glicina.",
+   "finding": "la celda tomaba la descripción ATC de una parte minoritaria de los productos",
+   "sources": [
+    {
+     "title": "INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc",
+     "url": "https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：本站「Indicación Original」格照 INVIMA 品項的 descripcionatc（ATC 說明）原文；對同成分全部品項（data/raw/co_fda_drugs.json）的 ATC 分布查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "co-lic-20261201x-glycine-2",
+   "drug": "glycine",
+   "file": "glycine.md",
+   "action": "correct",
+   "field": "description",
+   "claim": "Indicación original: Emulsiones lipidas",
+   "replacement": "Indicación original: Aminoácidos (nutrición parenteral); glicina para irrigación",
+   "summary": "description: indicación original «Emulsiones lipidas» → aminoácidos; irrigación",
+   "note": "Se corrigió la descripción de la página (description) igual que el Resumen rápido (co-lic-20261201x-glycine-1).",
+   "finding": "la description repetía la misma indicación original",
+   "sources": [
+    {
+     "title": "INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc",
+     "url": "https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：本站「Indicación Original」格照 INVIMA 品項的 descripcionatc（ATC 說明）原文；對同成分全部品項（data/raw/co_fda_drugs.json）的 ATC 分布查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "co-lic-20261201x-glycine-3",
+   "drug": "glycine",
+   "file": "glycine.md",
+   "action": "correct",
+   "claim": "entre la indicacion original (nutricion parenteral con emulsiones lipidas) y",
+   "replacement": "entre la indicacion original (nutricion parenteral y soluciones para irrigacion) y",
+   "summary": "indicación original en el razonamiento: no solo emulsiones lipídicas",
+   "note": "Se corrigió la premisa (revisión 2026-12-01): la glicina figura en soluciones de aminoácidos y combinaciones de nutrición parenteral y como solución para irrigación, no solo en emulsiones lipídicas. El resto del razonamiento no cambia.",
+   "finding": "premisa basada en la indicación original errónea",
+   "sources": [
+    {
+     "title": "INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc",
+     "url": "https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證（用戶 2026-12-01 指示收掉待查清單非作用機轉的 open 項目）：本站「Indicación Original」格照 INVIMA 品項的 descripcionatc（ATC 說明）原文；對同成分全部品項（data/raw/co_fda_drugs.json）的 ATC 分布查證",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "co-lic-20261201x-glycine-4",
+   "drug": "glycine",
+   "file": "glycine.md",
+   "action": "correct",
+   "claim": "## Glicina: De Emulsiones Lipidas a Enfermedad de la Cavidad Nasal",
+   "replacement": "## Glicina: De la Nutrición Parenteral a Enfermedad de la Cavidad Nasal",
+   "summary": "título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral»",
+   "note": "Se corrigió el título igual que la indicación original del Resumen rápido (co-lic-20261201x-glycine-1).",
+   "finding": "el título repetía la indicación original errónea",
+   "sources": [
+    {
+     "title": "INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc",
+     "url": "https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": "2026-12-01 原適應症交叉驗證待查項目逐頁查證：標題跟著原適應症更正",
+   "checked": "2026-12-01"
   }
  ]
 }

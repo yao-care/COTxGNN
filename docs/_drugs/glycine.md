@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 319
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
-description: "Glycine: nueva indicación predicha, Enfermedad de la cavidad nasal (nivel de evidencia L5). Indicación original: Emulsiones lipidas"
+last_modified_at: 2026-12-01
+description: "Glycine: nueva indicación predicha, Enfermedad de la cavidad nasal (nivel de evidencia L5). Indicación original: Aminoácidos (nutrición parenteral); glicina para irrigación"
 monitor_inn: "Glycine"
 predicted_indications: ["nasal cavity disease"]
 ---
@@ -33,8 +33,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 </div>
 
-## Glicina: De Emulsiones Lipidas a Enfermedad de la Cavidad Nasal
+## Glicina: De la Nutrición Parenteral a Enfermedad de la Cavidad Nasal
 {: .text-alpha }
+
+<!-- review:begin co-lic-20261201x-glycine-4 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "## Glicina: De Emulsiones Lipidas a Enfermedad de la Cavidad Nasal" Se corrigió el título igual que la indicación original del Resumen rápido (co-lic-20261201x-glycine-1). Fuente: [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc).
+
+<!-- review:end co-lic-20261201x-glycine-4 -->
 
 ## Resumen en Una Frase
 
@@ -52,13 +58,19 @@ pero solo hay **1 ensayo clinico** (indirecto, sin relacion con la glicina como 
 
 | Item | Contenido |
 |------|------|
-| Indicacion Original | Emulsiones lipidas |
+| Indicacion Original | Aminoácidos (nutrición parenteral); glicina en solución estéril para irrigación (descripción ATC del INVIMA) |
 | Nueva Indicacion Predicha | Enfermedad de la cavidad nasal |
 | Puntaje de Prediccion TxGNN | 0.9985 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decision Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201x-glycine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicacion Original / Emulsiones lipidas" en los datos del INVIMA, los productos con glicina figuran sobre todo como combinaciones de nutrición parenteral y soluciones de aminoácidos; la glicina sola figura como solución estéril para irrigación. «Emulsiones lipidas» es la descripción ATC de una parte de los productos de nutrición parenteral, no la de la glicina. Fuente: [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc).
+
+<!-- review:end co-lic-20261201x-glycine-1 -->
 
 ## Por que es Razonable esta Prediccion?
 
@@ -70,7 +82,13 @@ Actualmente no se dispone de datos detallados sobre el mecanismo de accion. Segu
 
 <!-- review:end co-lic-20261201f-glycine-1 -->
 
-No se documenta un vinculo plausible entre la indicacion original (nutricion parenteral con emulsiones lipidas) y la enfermedad de la cavidad nasal. El puntaje de TxGNN es muy alto (0.9985), pero corresponde unicamente a una prediccion computacional, sin respaldo clinico ni mecanistico.
+No se documenta un vinculo plausible entre la indicacion original (nutricion parenteral y soluciones para irrigacion) y la enfermedad de la cavidad nasal. El puntaje de TxGNN es muy alto (0.9985), pero corresponde unicamente a una prediccion computacional, sin respaldo clinico ni mecanistico.
+
+<!-- review:begin co-lic-20261201x-glycine-3 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "entre la indicacion original (nutricion parenteral con emulsiones lipidas) y" Se corrigió la premisa (revisión 2026-12-01): la glicina figura en soluciones de aminoácidos y combinaciones de nutrición parenteral y como solución para irrigación, no solo en emulsiones lipídicas. El resto del razonamiento no cambia. Fuente: [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc).
+
+<!-- review:end co-lic-20261201x-glycine-3 -->
 
 El unico ensayo asociado es un estudio de imagen diagnostica con un radiotrazador y las dos publicaciones tratan de histoquimica de mucosa nasal bovina y de adyuvantes mucosos para vacunas. Ninguno evalua la glicina como terapia nasal. Una hipotesis posible (por ejemplo, su papel como neurotransmisor inhibidor o agente citoprotector en la via aerea superior) tendria que formularse y probarse desde cero.
 
@@ -155,6 +173,10 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que el unico registro esta cancelado" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «(la unica forma registrada es una emulsion inyectable, no apt» → «(las formas registradas son inyectables o soluciones para irrigación, …» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | uso «limitado a nutrición parenteral» → también solución para irrigación | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Emulsiones lipidas» → aminoácidos (nutrición parenteral) y glicina para irrigación | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
+| 2026-12-01 | description: indicación original «Emulsiones lipidas» → aminoácidos; irrigación | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
+| 2026-12-01 | indicación original en el razonamiento: no solo emulsiones lipídicas | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
+| 2026-12-01 | título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral» | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
 
 <!-- review:end log -->
 

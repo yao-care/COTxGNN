@@ -21,11 +21,11 @@
   "items_current": 2276
  },
  "reviews": {
-  "records": 1668,
+  "records": 1673,
   "pages": 595,
   "public_pages_with_records": 586,
   "by_action": {
-   "correct": 1224,
+   "correct": 1229,
    "mechanism": 444
   }
  },
@@ -202,6 +202,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 19,
+   "r": 9,
+   "i": "nasal cavity disease"
+  },
+  {
    "t": "Octreotide",
    "u": "/drugs/octreotide/",
    "l": "L5",
@@ -245,15 +254,6 @@
    "lv": 20,
    "r": 5,
    "i": "atopic eczema"
-  },
-  {
-   "t": "Cyclosporine",
-   "u": "/drugs/cyclosporine/",
-   "l": "L4",
-   "lt": 8,
-   "lv": 8,
-   "r": 5,
-   "i": "granulomatous disease, chronic, autosomal recessive"
   }
  ],
  "example": {
@@ -266,6 +266,18 @@
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Clotrimazole",
+   "u": "/drugs/clotrimazole/",
+   "s": "Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado",
+   "d": "2026-12-01"
+  },
   {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
@@ -397,21 +409,21 @@
    "u": "/drugs/mepolizumab/",
    "s": "„comercializado como Nucala®“ → figura en los datos del INVIMA como Nucala®",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Mefenamic Acid",
-   "u": "/drugs/mefenamic-acid/",
-   "s": "„se comercializa en tabletas de 500 mg“ → figura en los datos del INVIMA en tabletas de 500 mg",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Laronidase",
-   "u": "/drugs/laronidase/",
-   "s": "„comercializada actualmente en Colombia“ → figura en los datos del INVIMA (ALDURAZYME®)",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Clotrimazole",
+   "u": "/drugs/clotrimazole/",
+   "s": "Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado",
+   "d": "2026-12-01"
+  },
   {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
@@ -446,18 +458,6 @@
    "t": "Tafenoquine",
    "u": "/drugs/tafenoquine/",
    "s": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sulfacetamide",
-   "u": "/drugs/sulfacetamide/",
-   "s": "„comercializada como solución oftálmica al 10%“ → figura en los datos del INVIMA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Rutin",
-   "u": "/drugs/rutin/",
-   "s": "„dado que no hay registros vigentes“ → eliminado del pendiente",
    "d": "2026-12-01"
   }
  ],

@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 175
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "Clotrimazole"
 predicted_indications: ["acne (disease)", "postmenopausal atrophic vaginitis"]
 description: "Clotrimazole: nueva indicación predicha, Acné (acne (disease)) (nivel de evidencia L5). Indicación original: CLOTRIMAZOL"
@@ -47,13 +47,19 @@ El modelo TxGNN predice que podría ser efectivo para **acné**, pero hoy esta d
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | CLOTRIMAZOL; MOMETASONE; COMBINACIONES; MUPIROCINA |
+| Indicación Original | CLOTRIMAZOL (descripción ATC del INVIMA; también figura en combinaciones de derivados imidazólicos y en asociaciones con clindamicina o con corticoides) |
 | Nueva Indicación Predicha | Acné (acne (disease)) |
 | Puntaje de Predicción TxGNN | 0.9986 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 20) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201x-clotrimazole-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / CLOTRIMAZOL; MOMETASONE; COMBINACIONES; MUPIROCINA" «MOMETASONE», «COMBINACIONES» y «MUPIROCINA» son las descripciones ATC de un solo producto combinado (DERMA Q crema tópica) y no indicaciones del clotrimazol. En los datos del INVIMA, la mayoría de los registros con clotrimazol tienen la descripción ATC «CLOTRIMAZOL»; los demás figuran como combinaciones de derivados imidazólicos o asociaciones con clindamicina, betametasona o dexametasona. Fuente: [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc).
+
+<!-- review:end co-lic-20261201x-clotrimazole-1 -->
 
 ---
 
@@ -153,6 +159,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, no hay registros vigentes en Colombia" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que los registros están cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
+| 2026-12-01 | Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
 
 <!-- review:end log -->
 
