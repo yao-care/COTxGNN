@@ -187,3 +187,12 @@ dbXXXXX 轉址頁原本指到被轉址頁的（db00448、db01060、db01076、db0
 - 不成立 6 句、4 頁，寫 6 筆 `co-lic-20261125c-*`：amlodipine（單方 22、複方 70，組合不只 valsartán）、ritonavir 2 句（另有單方與 lopinavir＋ritonavir）、lactic_acid 2 句（「唯一登記是 acetaminofén＋naproxeno 軟膠囊」，另有 COLLOPLUS、KINOR NF 乳酸＋水楊酸外用液）、secnidazole（複方是 fluconazol／itraconazol，三唑類不是咪唑衍生物；「combinaciones de imidazol derivados」是 ATC 類別名）。
 - 判定成立、不改：emtricitabine、clenbuterol、cilastatin、avibactam、resorcinol、artemether（全為複方）、lisinopril、midodrine、miltefosine、pitavastatin、cabergoline、carvedilol（全為單方）等。只列舉部分組合、沒有全稱字樣的句子（lamivudine、tenofovir_disoproxil、losartan、tobramycin「solo o en combinación con …」）照留；快速總覽「Indicación Original」格與 description 的 ATC 原文（amlodipine「Valsartán y amlodipino」、ritonavir、lactic_acid「Paracetamol, combinaciones…」）是單一登記的適應症欄原文，不改。
 - 驗證：apply --check 0、rewrite_license_counts --check 0；gate exit 0；checker（本機還原 bundles＋raw）前後逐檔相同（M1 384、M3 2、M4 210、P1 220、P3 92、P7 218，跟這次無關）、--row-status 0；兩支偵測複查，更正過的句子只剩改後成立的寫法。正文有變的 4 頁 last_modified_at 改 2026-11-25。
+
+## 正文寫死的許可證狀態改成不寫死（2026-12-01）
+
+用戶 2026-12-01 決定（DE、ES 試點後，其餘站照同做法分批做）：每週主管機關資料一改某張許可的狀態，正文寫死狀態或張數的句子（「全部有效」「唯一一張已註銷」「N 張中 N 張有效」「沒有註銷」等）就跟新事實矛盾，checker 擋頁、排程失敗；程式張數改寫（count_prose）管不到這類全稱／唯一／在市說法。
+- 找法：母目錄 `.claude/status_claim_sim.py <站> <輸出.json>` 模擬「每頁許可證狀態變一張（一張失效，或多一張新許可）」，先套 count_prose、再跑 checker M3，留下會被擋的句子（程式區塊不算）；另寫獨立寬掃（全稱／唯一＋許可＋狀態字樣）逐句讀過。
+- 2026-12-01 處理：新紀錄 `co-lic-20261201s-*` 55 筆、既有紀錄同 id 重發約 16 筆（前版存 history）。只拿掉寫死的狀態與張數，其他事實保留，改成指向概覽表與程式許可證表；待辦與決策理由只拿掉前提，模型預測、證據等級、決策不動。
+- 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `co-lic-20261201p-*` 6 筆；「至少 N」這類保留句不動。
+- 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
+- 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
