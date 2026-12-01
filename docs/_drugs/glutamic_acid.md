@@ -5,8 +5,8 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 317
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-25
-description: "Glutamic Acid: nueva indicación predicha, Osteoporosis posmenopáusica (nivel de evidencia L4). Indicación original: Aminoácidos"
+last_modified_at: 2026-12-01
+description: "Glutamic Acid: nueva indicación predicha, Osteoporosis posmenopáusica (nivel de evidencia L4). En Colombia, registros sanitarios del INVIMA: 15 (vigentes: 12; además, temporalmente no comercializados: 2)"
 monitor_inn: "glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
 ---
@@ -41,19 +41,31 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **4**
 El ácido glutámico es un aminoácido que se utilizaba como componente de soluciones inyectables de aminoácidos (AMINOPLASMAL® 10% E) para nutrición parenteral.
 El modelo TxGNN predice que podría ser efectivo para **osteoporosis posmenopáusica**, pero actualmente hay **0 ensayos clínicos** y solo **10 publicaciones** de relevancia indirecta, ninguna de las cuales demuestra eficacia del ácido glutámico en esta enfermedad.
 
+<!-- review:begin co-lic-20261201y-glutamic_acid-3 -->
+
+> **Nota de revisión (2026-12-01)**: La indicación original citada aquí corresponde a un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Glutamic Acid es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido). Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-glutamic_acid-3 -->
+
 ---
 
 ## Resumen Rápido
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Aminoácidos |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Osteoporosis posmenopáusica |
 | Puntaje de Predicción TxGNN | 0.9934 |
 | Nivel de Evidencia | L4 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 15) |
 | Número de Registros Sanitarios | 15 (vigentes: 12) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-glutamic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Aminoácidos" El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Glutamic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-glutamic_acid-1 -->
 
 ---
 
@@ -155,6 +167,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado, y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Aminoácidos» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Aminoácidos» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | note: El ácido glutámico es un aminoácido que | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

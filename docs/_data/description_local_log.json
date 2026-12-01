@@ -1,10 +1,70 @@
 {
   "_note": "藥物頁 front matter description 句尾「原適應症：本地資料未記載」換成本站許可證快照事實層品項數的紀錄（母目錄 .claude/drug_meta_description.py --apply，2026-11-19 起）。pages＝目前產生的句尾（tail）與被換掉的原字樣（original）；entries＝每次改動的前後整行（from／to，可還原：把第一筆的 from 寫回該頁 description）。",
   "pages": {
+    "arginina": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: al menos 20",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "aspartic_acid": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 15 (vigentes: 12; además, temporalmente no comercializados: 2)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "biotin": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 3; además, temporalmente no comercializados: 1)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "chlorpheniramine": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: al menos 20",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "cholecalciferol": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: al menos 20",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "citric_acid": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 5 (vigentes: 5)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "cysteine": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "dexpanthenol": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
     "dronabinol": {
       "tail": "En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 0; además, temporalmente no comercializados: 4)",
       "original": "Indicación original: No consta en los datos locales",
       "date": "2026-11-19"
+    },
+    "glutamic_acid": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 15 (vigentes: 12; además, temporalmente no comercializados: 2)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "lactic_acid": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "rutin": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
+    },
+    "talc": {
+      "tail": "En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)",
+      "original": "Indicación original: No consta en los datos locales",
+      "date": "2026-12-01"
     },
     "ziprasidone": {
       "tail": "En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 0; además, temporalmente no comercializados: 1)",
@@ -25,6 +85,90 @@
       "date": "2026-11-19",
       "from": "\"Ziprasidone: nueva indicación predicha, Tricotilomanía (trichotillomania) (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
       "to": "\"Ziprasidone: nueva indicación predicha, Tricotilomanía (trichotillomania) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 0; además, temporalmente no comercializados: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/arginina.md",
+      "date": "2026-12-01",
+      "from": "\"Arginina: nueva indicación predicha, Gastroparesis (disease) (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Arginina: nueva indicación predicha, Gastroparesis (disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/aspartic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Aspartic Acid: nueva indicación predicha, Acidosis tubular renal (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Aspartic Acid: nueva indicación predicha, Acidosis tubular renal (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 15 (vigentes: 12; además, temporalmente no comercializados: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/biotin.md",
+      "date": "2026-12-01",
+      "from": "\"Biotin: nueva indicación predicha, Dispepsia (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Biotin: nueva indicación predicha, Dispepsia (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 3; además, temporalmente no comercializados: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/chlorpheniramine.md",
+      "date": "2026-12-01",
+      "from": "\"Chlorpheniramine: nueva indicación predicha, enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Chlorpheniramine: nueva indicación predicha, enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cholecalciferol.md",
+      "date": "2026-12-01",
+      "from": "\"Cholecalciferol: nueva indicación predicha, Displasia acromesomélica, tipo Campailla-Martinelli (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Cholecalciferol: nueva indicación predicha, Displasia acromesomélica, tipo Campailla-Martinelli (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/citric_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Citric Acid: nueva indicación predicha, Enfermedad del estómago (stomach disease) (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Citric Acid: nueva indicación predicha, Enfermedad del estómago (stomach disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 5 (vigentes: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cysteine.md",
+      "date": "2026-12-01",
+      "from": "\"Cysteine: nueva indicación predicha, Síndrome de ojo seco (nivel de evidencia L4). Indicación original: No consta en los datos locales\"",
+      "to": "\"Cysteine: nueva indicación predicha, Síndrome de ojo seco (nivel de evidencia L4). En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dexpanthenol.md",
+      "date": "2026-12-01",
+      "from": "\"Dexpanthenol: nueva indicación predicha, Estenosis anorrectal (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Dexpanthenol: nueva indicación predicha, Estenosis anorrectal (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glutamic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Glutamic Acid: nueva indicación predicha, Osteoporosis posmenopáusica (nivel de evidencia L4). Indicación original: No consta en los datos locales\"",
+      "to": "\"Glutamic Acid: nueva indicación predicha, Osteoporosis posmenopáusica (nivel de evidencia L4). En Colombia, registros sanitarios del INVIMA: 15 (vigentes: 12; además, temporalmente no comercializados: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lactic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Lactic Acid: nueva indicación predicha, Coartacion atipica de la aorta (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Lactic Acid: nueva indicación predicha, Coartacion atipica de la aorta (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rutin.md",
+      "date": "2026-12-01",
+      "from": "\"Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/talc.md",
+      "date": "2026-12-01",
+      "from": "\"Talc: nueva indicación predicha, Enfermedad trombótica (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
+      "to": "\"Talc: nueva indicación predicha, Enfermedad trombótica (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 107
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
-description: "Biotin: nueva indicación predicha, Dispepsia (nivel de evidencia L5). Indicación original: Multivitaminas y elementos traza"
+last_modified_at: 2026-12-01
+description: "Biotin: nueva indicación predicha, Dispepsia (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 3; además, temporalmente no comercializados: 1)"
 monitor_inn: "Biotin"
 predicted_indications: ["dyspepsia", "gastroparesis (disease)"]
 ---
@@ -41,17 +41,29 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **2**
 La biotina (vitamina B7) se registró en Colombia como parte de una preparación multivitamínica inyectable (CERNEVIT®), con indicación de "multivitaminas y elementos traza".
 El modelo TxGNN predice que podría ser efectiva para **dispepsia**, pero hasta ahora **no hay ensayos clínicos** y solo **6 publicaciones**, todas de relevancia indirecta o baja, que respaldan esta dirección.
 
+<!-- review:begin co-lic-20261201y-biotin-3 -->
+
+> **Nota de revisión (2026-12-01)**: La indicación original citada aquí corresponde a un producto de varios componentes (CERNEVIT®), en el que Biotin es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido). Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-biotin-3 -->
+
 ## Resumen Rápido
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Multivitaminas y elementos traza |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Dispepsia |
 | Puntaje de Predicción TxGNN | 0.9943 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 4) |
 | Número de Registros Sanitarios | 4 (vigentes: 3) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-biotin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Multivitaminas y elementos traza" El texto anterior era la indicación o el ATC de un producto de varios componentes (CERNEVIT®), en el que Biotin es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-biotin-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -137,6 +149,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el único registro está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Multivitaminas y elementos traza» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Multivitaminas y elementos traza» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | note: La biotina (vitamina B7) se registró en | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

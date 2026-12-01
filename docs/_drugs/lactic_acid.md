@@ -5,10 +5,10 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 371
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 monitor_inn: "lactic acid"
 predicted_indications: ["atypical coarctation of aorta", "aortic malformation", "non-syndromic esophageal malformation", "amenorrhea (disease)", "dry eye syndrome"]
-description: "Lactic Acid: nueva indicación predicha, Coartacion atipica de la aorta (nivel de evidencia L5). Indicación original: Paracetamol, combinaciones excluyendo sicolepticos"
+description: "Lactic Acid: nueva indicación predicha, Coartacion atipica de la aorta (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)"
 ---
 
 # Lactic Acid
@@ -54,13 +54,19 @@ Se trata de una prediccion puramente computacional (nivel de evidencia L5).
 
 | Item | Contenido |
 |------|------|
-| Indicacion Original | Paracetamol, combinaciones excluyendo sicolepticos |
+| Indicacion Original | No consta en los datos locales |
 | Nueva Indicacion Predicha | Coartacion atipica de la aorta |
 | Puntaje de Prediccion TxGNN | 0.9959 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 3) |
 | Número de Registros Sanitarios | 3 (vigentes: 2) |
 | Decision Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-lactic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicacion Original / Paracetamol, combinaciones excluyendo sicolepticos" El texto anterior era la indicación o el ATC de un producto de varios componentes (ACETAMINOFEN 325 MG + NAPROXENO 220MG), en el que Lactic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-lactic_acid-1 -->
 
 ---
 
@@ -170,6 +176,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-20 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559) |
 | 2026-11-25 | Registros asociados corregidos: además de la cápsula de acetaminofén + naproxeno, soluciones tópicas de ácido láctico con ácido salicílico | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | Registros asociados corregidos: además de la cápsula de acetaminofén + naproxeno, soluciones tópicas de ácido láctico con ácido salicílico | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicacion Original: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 603
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
-description: "Talc: nueva indicación predicha, Enfermedad trombótica (nivel de evidencia L5). Indicación original: CLINDAMICINA"
+last_modified_at: 2026-12-01
+description: "Talc: nueva indicación predicha, Enfermedad trombótica (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)"
 monitor_inn: "talc"
 drugbank_id: DB09511
 predicted_indications: ["thrombotic disease", "exostosis", "rheumatoid arthritis", "bronchitis", "heparin cofactor 2 deficiency", "factor 5 excess with spontaneous thrombosis", "antithrombin deficiency type 2", "vein disease", "fibromyalgia", "myositis fibrosa"]
@@ -47,17 +47,29 @@ El registro sanitario colombiano asociado a este candidato corresponde a un prod
 
 <!-- review:end co-lic-20261105-talc-1 -->
 
+<!-- review:begin co-lic-20261201y-talc-3 -->
+
+> **Nota de revisión (2026-12-01)**: La indicación original citada aquí corresponde a un producto de varios componentes (CLINDAMICINA 300 MG CÁPSULA), en el que Talc es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido). Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-talc-3 -->
+
 ## Resumen Rápido
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | CLINDAMICINA (texto del registro; no describe una indicación clínica específica) |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Enfermedad trombótica |
 | Puntaje de Predicción TxGNN | 0.9985 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 1) |
 | Número de Registros Sanitarios | 1 (vigentes: 1) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-talc-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / CLINDAMICINA (texto del registro; no describe una indicación clínica específica)" El texto anterior era la indicación o el ATC de un producto de varios componentes (CLINDAMICINA 300 MG CÁPSULA), en el que Talc es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-talc-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -127,6 +139,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "(cuyo registro está cancelado)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Steritalc 2G (talc) prescribing information, Novatech SA](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c94e51d9-beef-4b06-e053-2a95a90a754a) |
+| 2026-12-01 | Indicación Original: «CLINDAMICINA (texto del registro; no des» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «CLINDAMICINA» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | note: El registro sanitario colombiano asociad | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

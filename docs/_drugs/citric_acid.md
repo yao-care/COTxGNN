@@ -5,10 +5,10 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 160
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "citric acid"
 predicted_indications: ["stomach disease", "pharyngitis", "acute laryngopharyngitis", "postgastrectomy syndrome", "nasal cavity disease", "papillary conjunctivitis", "blepharoconjunctivitis", "rhinitis"]
-description: "Citric Acid: nueva indicación predicha, Enfermedad del estómago (stomach disease) (nivel de evidencia L5). Indicación original: ELECTROLITOS COMBINACIONES"
+description: "Citric Acid: nueva indicación predicha, Enfermedad del estómago (stomach disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 5 (vigentes: 5)"
 ---
 
 # Citric Acid
@@ -45,13 +45,19 @@ El modelo TxGNN predice que podría ser efectivo para **enfermedad del estómago
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | ELECTROLITOS COMBINACIONES |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Enfermedad del estómago (stomach disease) |
 | Puntaje de Predicción TxGNN | 0.9974 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 5) |
 | Número de Registros Sanitarios | 5 (vigentes: 5) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-citric_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / ELECTROLITOS COMBINACIONES" El texto anterior era la indicación o el ATC de un producto de varios componentes (HIDRALITOS), en el que Citric Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-citric_acid-1 -->
 
 ## ¿Por qué es razonable esta predicción?
 
@@ -131,6 +137,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Clenpiq (sodium picosulfate, magnesium oxide, and anhydrous citric acid) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e95fff66-4ec0-4001-a727-33e66a5ec7d5) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «ELECTROLITOS COMBINACIONES» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «ELECTROLITOS COMBINACIONES» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

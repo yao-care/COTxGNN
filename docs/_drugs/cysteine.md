@@ -5,8 +5,8 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 187
 evidence_level: L4
 indication_count: 7
-last_modified_at: 2026-11-25
-description: "Cysteine: nueva indicación predicha, Síndrome de ojo seco (nivel de evidencia L4). Indicación original: Combinaciones"
+last_modified_at: 2026-12-01
+description: "Cysteine: nueva indicación predicha, Síndrome de ojo seco (nivel de evidencia L4). En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)"
 monitor_inn: "Cysteine"
 predicted_indications: ["dry eye syndrome", "closed-angle glaucoma", "nasal cavity disease", "acute laryngopharyngitis", "pharyngitis", "exercise-induced malignant hyperthermia", "angle-closure glaucoma"]
 ---
@@ -48,19 +48,31 @@ La evidencia es débil y se considera una pregunta de investigación.
 
 <!-- review:end co-lic-20261105-cysteine-2 -->
 
+<!-- review:begin co-lic-20261201y-cysteine-3 -->
+
+> **Nota de revisión (2026-12-01)**: La indicación original citada aquí corresponde a un producto de varios componentes (NUMETA® G 16 % E), en el que Cysteine es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido). Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-cysteine-3 -->
+
 ---
 
 ## Resumen Rápido
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Combinaciones (texto del registro INVIMA) |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Síndrome de ojo seco |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L4 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 3) |
 | Número de Registros Sanitarios | 3 (vigentes: 2) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-cysteine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Combinaciones (texto del registro INVIMA)" El texto anterior era la indicación o el ATC de un producto de varios componentes (NUMETA® G 16 % E), en el que Cysteine es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-cysteine-1 -->
 
 ---
 
@@ -153,6 +165,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "que en Colombia estuvo registrado como componente de una emulsión inyectable de nutrición (NUMETA® G 19% E)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Elcys (cysteine hydrochloride) prescribing information, Exela Pharma Sciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52317b38-b2e6-4a1c-b5b0-43cada0d205e) |
+| 2026-12-01 | Indicación Original: «Combinaciones (texto del registro INVIMA» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Combinaciones» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | note: La cisteína es un aminoácido, cuya indic | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

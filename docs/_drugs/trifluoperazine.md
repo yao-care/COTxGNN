@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 645
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Trifluoperazine: nueva indicación predicha, Trastorno bipolar afectivo maníaco (nivel de evidencia L5). Indicación original: AMITRIPTILINA Y SICOLEPTICOS"
+last_modified_at: 2026-12-01
+description: "Trifluoperazine: nueva indicación predicha, Trastorno bipolar afectivo maníaco (nivel de evidencia L5). Indicación original: TRIFLUOPERAZINA"
 monitor_inn: "trifluoperazine"
 predicted_indications: ["manic bipolar affective disorder"]
 ---
@@ -48,13 +48,19 @@ pero **no hay ensayos clínicos registrados** y las **20 publicaciones** hallada
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | AMITRIPTILINA Y SICOLEPTICOS |
+| Indicación Original | TRIFLUOPERAZINA |
 | Nueva Indicación Predicha | Trastorno bipolar afectivo maníaco |
 | Puntaje de Predicción TxGNN | 0.9951 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
 | Número de Registros Sanitarios | 2 (vigentes: 2) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-trifluoperazine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / AMITRIPTILINA Y SICOLEPTICOS" El texto anterior era la indicación o el ATC de un producto de varios componentes (CUAIT - D COMPRIMIDOS.), en el que Trifluoperazine es solo uno de los componentes; se reemplazó por el texto del registro del producto propio de este fármaco. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-trifluoperazine-1 -->
 
 ---
 
@@ -169,6 +175,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "y están cancelados; no hay registros vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

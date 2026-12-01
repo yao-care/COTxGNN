@@ -58830,6 +58830,694 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 NUMETA® G 16 % E（本藥只是成分之一）",
+   "id": "co-lic-20261201y-cysteine-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Combinaciones (texto del registro INVIMA) |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Combinaciones (texto del registro INVIMA» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (NUMETA® G 16 % E), en el que Cysteine es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 NUMETA® G 16 % E（本藥只是成分之一）",
+   "id": "co-lic-20261201y-cysteine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Combinaciones",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Combinaciones» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (NUMETA® G 16 % E), en el que Cysteine es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "cysteine",
+   "file": "cysteine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "co-lic-20261201y-cysteine-3",
+   "action": "annotate",
+   "claim": "La cisteína es un aminoácido, cuya indicación aprobada figura solo como \"combinaciones\".",
+   "summary": "note: La cisteína es un aminoácido, cuya indic",
+   "note": "La indicación original citada aquí corresponde a un producto de varios componentes (NUMETA® G 16 % E), en el que Cysteine es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido)."
+  },
+  {
+   "drug": "trifluoperazine",
+   "file": "trifluoperazine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CUAIT - D COMPRIMIDOS.（本藥只是成分之一）",
+   "id": "co-lic-20261201y-trifluoperazine-1",
+   "action": "correct",
+   "claim": "| Indicación Original | AMITRIPTILINA Y SICOLEPTICOS |",
+   "replacement": "| Indicación Original | TRIFLUOPERAZINA |",
+   "summary": "Indicación Original: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CUAIT - D COMPRIMIDOS.), en el que Trifluoperazine es solo uno de los componentes; se reemplazó por el texto del registro del producto propio de este fármaco."
+  },
+  {
+   "drug": "trifluoperazine",
+   "file": "trifluoperazine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CUAIT - D COMPRIMIDOS.（本藥只是成分之一）",
+   "id": "co-lic-20261201y-trifluoperazine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "AMITRIPTILINA Y SICOLEPTICOS",
+   "replacement": "TRIFLUOPERAZINA",
+   "summary": "description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CUAIT - D COMPRIMIDOS.), en el que Trifluoperazine es solo uno de los componentes; se reemplazó por el texto del registro del producto propio de este fármaco."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TRAVASOL PLUS 15% LIBRE DE BISULFITO（本藥只是成分之一）",
+   "id": "co-lic-20261201y-glutamic_acid-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Aminoácidos |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Aminoácidos» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Glutamic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TRAVASOL PLUS 15% LIBRE DE BISULFITO（本藥只是成分之一）",
+   "id": "co-lic-20261201y-glutamic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Aminoácidos",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Aminoácidos» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Glutamic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "co-lic-20261201y-glutamic_acid-3",
+   "action": "annotate",
+   "claim": "El ácido glutámico es un aminoácido que se utilizaba como componente de soluciones inyectables de aminoácidos (AMINOPLASMAL® 10% E) para nutrición parenteral.",
+   "summary": "note: El ácido glutámico es un aminoácido que ",
+   "note": "La indicación original citada aquí corresponde a un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Glutamic Acid es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido)."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TRAVASOL PLUS 15% LIBRE DE BISULFITO（本藥只是成分之一）",
+   "id": "co-lic-20261201y-aspartic_acid-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Aminoácidos |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Aminoácidos» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Aspartic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TRAVASOL PLUS 15% LIBRE DE BISULFITO（本藥只是成分之一）",
+   "id": "co-lic-20261201y-aspartic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Aminoácidos",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Aminoácidos» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Aspartic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "co-lic-20261201y-aspartic_acid-3",
+   "action": "annotate",
+   "claim": "El ácido aspártico se comercializó en Colombia como componente de una solución inyectable de aminoácidos (AMINOPLASMAL® 10% E), utilizada como aporte nutricional parenteral.",
+   "summary": "note: El ácido aspártico se comercializó en Co",
+   "note": "La indicación original citada aquí corresponde a un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Aspartic Acid es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido)."
+  },
+  {
+   "drug": "arginina",
+   "file": "arginina.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TRAVASOL PLUS 15% LIBRE DE BISULFITO（本藥只是成分之一）",
+   "id": "co-lic-20261201y-arginina-1",
+   "action": "correct",
+   "claim": "| Indicación Original | AMINOACIDOS; COMBINACIONES; ACETILCISTEINA; EMULSIONES LIPIDAS |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «AMINOACIDOS; COMBINACIONES; ACETILCISTEI» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Arginina es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "arginina",
+   "file": "arginina.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TRAVASOL PLUS 15% LIBRE DE BISULFITO（本藥只是成分之一）",
+   "id": "co-lic-20261201y-arginina-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "AMINOACIDOS",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «AMINOACIDOS» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Arginina es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "talc",
+   "file": "talc.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CLINDAMICINA 300 MG CÁPSULA（本藥只是成分之一）",
+   "id": "co-lic-20261201y-talc-1",
+   "action": "correct",
+   "claim": "| Indicación Original | CLINDAMICINA (texto del registro; no describe una indicación clínica específica) |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «CLINDAMICINA (texto del registro; no des» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CLINDAMICINA 300 MG CÁPSULA), en el que Talc es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "talc",
+   "file": "talc.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CLINDAMICINA 300 MG CÁPSULA（本藥只是成分之一）",
+   "id": "co-lic-20261201y-talc-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "CLINDAMICINA",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «CLINDAMICINA» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CLINDAMICINA 300 MG CÁPSULA), en el que Talc es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "talc",
+   "file": "talc.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "co-lic-20261201y-talc-3",
+   "action": "annotate",
+   "claim": "El registro sanitario colombiano asociado a este candidato corresponde a un producto de clindamicina en cápsulas, aunque el principio activo identificado en los datos es el talco.",
+   "summary": "note: El registro sanitario colombiano asociad",
+   "note": "La indicación original citada aquí corresponde a un producto de varios componentes (CLINDAMICINA 300 MG CÁPSULA), en el que Talc es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido)."
+  },
+  {
+   "drug": "lactic_acid",
+   "file": "lactic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ACETAMINOFEN 325 MG + NAPROXENO 220MG（本藥只是成分之一）",
+   "id": "co-lic-20261201y-lactic_acid-1",
+   "action": "correct",
+   "claim": "| Indicacion Original | Paracetamol, combinaciones excluyendo sicolepticos |",
+   "replacement": "| Indicacion Original | No consta en los datos locales |",
+   "summary": "Indicacion Original: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (ACETAMINOFEN 325 MG + NAPROXENO 220MG), en el que Lactic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "lactic_acid",
+   "file": "lactic_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 ACETAMINOFEN 325 MG + NAPROXENO 220MG（本藥只是成分之一）",
+   "id": "co-lic-20261201y-lactic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Paracetamol, combinaciones excluyendo sicolepticos",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (ACETAMINOFEN 325 MG + NAPROXENO 220MG), en el que Lactic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "dexibuprofen",
+   "file": "dexibuprofen.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TAFLAX® FEM TABLETAS RECUBIERTAS（本藥只是成分之一）",
+   "id": "co-lic-20261201y-dexibuprofen-1",
+   "action": "correct",
+   "claim": "| Indicación Original | IBUPROFEN COMBINACIONES |",
+   "replacement": "| Indicación Original | DEXIBUPROFENO |",
+   "summary": "Indicación Original: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TAFLAX® FEM TABLETAS RECUBIERTAS), en el que Dexibuprofen es solo uno de los componentes; se reemplazó por el texto del registro del producto propio de este fármaco."
+  },
+  {
+   "drug": "dexibuprofen",
+   "file": "dexibuprofen.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 TAFLAX® FEM TABLETAS RECUBIERTAS（本藥只是成分之一）",
+   "id": "co-lic-20261201y-dexibuprofen-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "IBUPROFEN COMBINACIONES",
+   "replacement": "DEXIBUPROFENO",
+   "summary": "description: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (TAFLAX® FEM TABLETAS RECUBIERTAS), en el que Dexibuprofen es solo uno de los componentes; se reemplazó por el texto del registro del producto propio de este fármaco."
+  },
+  {
+   "drug": "chlorpheniramine",
+   "file": "chlorpheniramine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PAX® CALIENTE NOCHE GRANULADO SABORA PANELA LIMÓN Y SABOR A （本藥只是成分之一）",
+   "id": "co-lic-20261201y-chlorpheniramine-1",
+   "action": "correct",
+   "claim": "| Indicación Original | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS; PREPARACIONES DE OTRAS COMBINACIONES PARA EL RESFRIADO COMÚN; IBUPROFENO. DEXTROMETORFANO BROMHIDRATO. FENILEFRINA CLORHIDRATO. CLORFENIRAMINA MALEATO |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (PAX® CALIENTE NOCHE GRANULADO SABORA PANELA LIMÓN Y SABOR A ), en el que Chlorpheniramine es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "chlorpheniramine",
+   "file": "chlorpheniramine.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 PAX® CALIENTE NOCHE GRANULADO SABORA PANELA LIMÓN Y SABOR A （本藥只是成分之一）",
+   "id": "co-lic-20261201y-chlorpheniramine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (PAX® CALIENTE NOCHE GRANULADO SABORA PANELA LIMÓN Y SABOR A ), en el que Chlorpheniramine es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "cholecalciferol",
+   "file": "cholecalciferol.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SUPRAVITAL（本藥只是成分之一）",
+   "id": "co-lic-20261201y-cholecalciferol-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Multivitaminas y otros minerales, incluidas combinaciones |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (SUPRAVITAL), en el que Cholecalciferol es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "cholecalciferol",
+   "file": "cholecalciferol.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SUPRAVITAL（本藥只是成分之一）",
+   "id": "co-lic-20261201y-cholecalciferol-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Multivitaminas y otros minerales, incluidas combinaciones",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (SUPRAVITAL), en el que Cholecalciferol es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "rutin",
+   "file": "rutin.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SUPRAVITAL（本藥只是成分之一）",
+   "id": "co-lic-20261201y-rutin-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Multivitaminas y otros minerales, incluidas combinaciones |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (SUPRAVITAL), en el que Rutin es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "rutin",
+   "file": "rutin.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 SUPRAVITAL（本藥只是成分之一）",
+   "id": "co-lic-20261201y-rutin-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Multivitaminas y otros minerales, incluidas combinaciones",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (SUPRAVITAL), en el que Rutin es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "biotin",
+   "file": "biotin.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CERNEVIT®（本藥只是成分之一）",
+   "id": "co-lic-20261201y-biotin-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Multivitaminas y elementos traza |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Multivitaminas y elementos traza» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CERNEVIT®), en el que Biotin es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "biotin",
+   "file": "biotin.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CERNEVIT®（本藥只是成分之一）",
+   "id": "co-lic-20261201y-biotin-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Multivitaminas y elementos traza",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Multivitaminas y elementos traza» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CERNEVIT®), en el que Biotin es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "biotin",
+   "file": "biotin.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "co-lic-20261201y-biotin-3",
+   "action": "annotate",
+   "claim": "La biotina (vitamina B7) se registró en Colombia como parte de una preparación multivitamínica inyectable (CERNEVIT®), con indicación de \"multivitaminas y elementos traza\".",
+   "summary": "note: La biotina (vitamina B7) se registró en ",
+   "note": "La indicación original citada aquí corresponde a un producto de varios componentes (CERNEVIT®), en el que Biotin es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido)."
+  },
+  {
+   "drug": "dexpanthenol",
+   "file": "dexpanthenol.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CERNEVIT®（本藥只是成分之一）",
+   "id": "co-lic-20261201y-dexpanthenol-1",
+   "action": "correct",
+   "claim": "| Indicación Original | Multivitaminas y elementos traza |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «Multivitaminas y elementos traza» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CERNEVIT®), en el que Dexpanthenol es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "dexpanthenol",
+   "file": "dexpanthenol.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 CERNEVIT®（本藥只是成分之一）",
+   "id": "co-lic-20261201y-dexpanthenol-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Multivitaminas y elementos traza",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «Multivitaminas y elementos traza» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (CERNEVIT®), en el que Dexpanthenol es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "dexpanthenol",
+   "file": "dexpanthenol.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "co-lic-20261201y-dexpanthenol-3",
+   "action": "annotate",
+   "claim": "Dexpanthenol es un provitamina del ácido pantoténico (vitamina B5), registrado en Colombia como parte del producto CERNEVIT® para multivitaminas y elementos traza.",
+   "summary": "note: Dexpanthenol es un provitamina del ácido",
+   "note": "La indicación original citada aquí corresponde a un producto de varios componentes (CERNEVIT®), en el que Dexpanthenol es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido)."
+  },
+  {
+   "drug": "citric_acid",
+   "file": "citric_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 HIDRALITOS（本藥只是成分之一）",
+   "id": "co-lic-20261201y-citric_acid-1",
+   "action": "correct",
+   "claim": "| Indicación Original | ELECTROLITOS COMBINACIONES |",
+   "replacement": "| Indicación Original | No consta en los datos locales |",
+   "summary": "Indicación Original: «ELECTROLITOS COMBINACIONES» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (HIDRALITOS), en el que Citric Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
+  },
+  {
+   "drug": "citric_acid",
+   "file": "citric_acid.md",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 HIDRALITOS（本藥只是成分之一）",
+   "id": "co-lic-20261201y-citric_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "ELECTROLITOS COMBINACIONES",
+   "replacement": "No consta en los datos locales",
+   "summary": "description: «ELECTROLITOS COMBINACIONES» → «No consta en los datos locales»",
+   "note": "El texto anterior era la indicación o el ATC de un producto de varios componentes (HIDRALITOS), en el que Citric Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación."
   }
  ]
 }

@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-11-24
-description: "Cholecalciferol: nueva indicación predicha, Displasia acromesomélica, tipo Campailla-Martinelli (nivel de evidencia L5). Indicación original: Multivitaminas y otros minerales, incluidas combinaciones"
+last_modified_at: 2026-12-01
+description: "Cholecalciferol: nueva indicación predicha, Displasia acromesomélica, tipo Campailla-Martinelli (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20"
 ---
 
 # Cholecalciferol
@@ -46,13 +46,19 @@ Actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Multivitaminas y otros minerales, incluidas combinaciones |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Displasia acromesomélica, tipo Campailla-Martinelli |
 | Puntaje de Predicción TxGNN | 0.9978 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 13) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-cholecalciferol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Multivitaminas y otros minerales, incluidas combinaciones" El texto anterior era la indicación o el ATC de un producto de varios componentes (SUPRAVITAL), en el que Cholecalciferol es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-cholecalciferol-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -125,6 +131,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-11-24 | Eliminado: "La lista puede ser parcial: se muestran los registros incluidos en los datos compilados." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

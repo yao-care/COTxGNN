@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 214
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
-description: "Dexpanthenol: nueva indicación predicha, Estenosis anorrectal (nivel de evidencia L5). Indicación original: Multivitaminas y elementos traza"
+last_modified_at: 2026-12-01
+description: "Dexpanthenol: nueva indicación predicha, Estenosis anorrectal (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)"
 monitor_inn: "dexpanthenol"
 predicted_indications: ["anorectal stricture", "imperforate anus", "anal polyp", "vulvar inverted follicular keratosis", "proctitis", "exanthem (disease)", "punctate epithelial keratoconjunctivitis"]
 ---
@@ -41,19 +41,31 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **7**
 Dexpanthenol es un provitamina del ácido pantoténico (vitamina B5), registrado en Colombia como parte del producto CERNEVIT® para multivitaminas y elementos traza.
 El modelo TxGNN predice que podría ser efectivo para **estenosis anorrectal**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección específica.
 
+<!-- review:begin co-lic-20261201y-dexpanthenol-3 -->
+
+> **Nota de revisión (2026-12-01)**: La indicación original citada aquí corresponde a un producto de varios componentes (CERNEVIT®), en el que Dexpanthenol es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido). Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-dexpanthenol-3 -->
+
 ---
 
 ## Resumen Rápido
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Multivitaminas y elementos traza |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Estenosis anorrectal |
 | Puntaje de Predicción TxGNN | 0.9972 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 1) |
 | Número de Registros Sanitarios | 1 (vigentes: 1) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-dexpanthenol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Multivitaminas y elementos traza" El texto anterior era la indicación o el ATC de un producto de varios componentes (CERNEVIT®), en el que Dexpanthenol es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-dexpanthenol-1 -->
 
 ---
 
@@ -138,6 +150,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "y el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Multivitaminas y elementos traza» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Multivitaminas y elementos traza» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | note: Dexpanthenol es un provitamina del ácido | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

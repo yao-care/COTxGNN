@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 574
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). Indicación original: Multivitaminas y otros minerales, incluidas combinaciones"
+last_modified_at: 2026-12-01
+description: "Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)"
 monitor_inn: "rutin"
 predicted_indications: ["breast fibrocystic disease", "apocrine adenosis of breast", "blunt duct adenosis of breast", "benign mammary dysplasia", "vulvovaginal candidiasis", "breast abscess", "fat necrosis of breast", "vaginitis (disease)"]
 ---
@@ -46,13 +46,19 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Multivitaminas y otros minerales, incluidas combinaciones |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Enfermedad fibroquística de la mama |
 | Puntaje de Predicción TxGNN | 0.9974 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Autorizado pero no comercializado (registros: 2) |
 | Número de Registros Sanitarios | 2 (vigentes: 0) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-rutin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Multivitaminas y otros minerales, incluidas combinaciones" El texto anterior era la indicación o el ATC de un producto de varios componentes (SUPRAVITAL), en el que Rutin es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-rutin-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -127,6 +133,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-12-01 | „no tiene registros vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „dado que no hay registros vigentes“ → eliminado del pendiente | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

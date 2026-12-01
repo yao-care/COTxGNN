@@ -21,11 +21,12 @@
   "items_current": 2276
  },
  "reviews": {
-  "records": 1678,
+  "records": 1712,
   "pages": 595,
   "public_pages_with_records": 586,
   "by_action": {
-   "correct": 1229,
+   "annotate": 6,
+   "correct": 1257,
    "mechanism": 449
   }
  },
@@ -177,7 +178,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 2,
+   "r": 4,
    "i": "breast fibrocystic disease"
   },
   {
@@ -211,6 +212,24 @@
    "i": "nasal cavity disease"
   },
   {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "l": "L4",
+   "lt": 3,
+   "lv": 2,
+   "r": 6,
+   "i": "dry eye syndrome"
+  },
+  {
+   "t": "Lactic Acid",
+   "u": "/drugs/lactic-acid/",
+   "l": "L5",
+   "lt": 3,
+   "lv": 2,
+   "r": 6,
+   "i": "atypical coarctation of aorta"
+  },
+  {
    "t": "Octreotide",
    "u": "/drugs/octreotide/",
    "l": "L5",
@@ -236,24 +255,6 @@
    "lv": 15,
    "r": 6,
    "i": "simian immunodeficiency virus infection"
-  },
-  {
-   "t": "Bendamustine",
-   "u": "/drugs/bendamustine/",
-   "l": "L1",
-   "lt": 18,
-   "lv": 12,
-   "r": 5,
-   "i": "mantle cell lymphoma"
-  },
-  {
-   "t": "Budesonide",
-   "u": "/drugs/budesonide/",
-   "l": "L5",
-   "lt": 0,
-   "lv": 20,
-   "r": 5,
-   "i": "atopic eczema"
   }
  ],
  "example": {
@@ -266,6 +267,90 @@
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
+  {
+   "t": "Trifluoperazine",
+   "u": "/drugs/trifluoperazine/",
+   "s": "description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Talc",
+   "u": "/drugs/talc/",
+   "s": "note: El registro sanitario colombiano asociad",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Rutin",
+   "u": "/drugs/rutin/",
+   "s": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Lactic Acid",
+   "u": "/drugs/lactic-acid/",
+   "s": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "note: El ácido glutámico es un aminoácido que",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Dexpanthenol",
+   "u": "/drugs/dexpanthenol/",
+   "s": "note: Dexpanthenol es un provitamina del ácido",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Dexibuprofen",
+   "u": "/drugs/dexibuprofen/",
+   "s": "description: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "s": "note: La cisteína es un aminoácido, cuya indic",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Citric Acid",
+   "u": "/drugs/citric-acid/",
+   "s": "description: «ELECTROLITOS COMBINACIONES» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Cholecalciferol",
+   "u": "/drugs/cholecalciferol/",
+   "s": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Chlorpheniramine",
+   "u": "/drugs/chlorpheniramine/",
+   "s": "description: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Biotin",
+   "u": "/drugs/biotin/",
+   "s": "note: La biotina (vitamina B7) se registró en",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "note: El ácido aspártico se comercializó en Co",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Arginina",
+   "u": "/drugs/arginina/",
+   "s": "description: «AMINOACIDOS» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
   {
    "t": "Glycine",
    "u": "/drugs/glycine/",
@@ -300,12 +385,6 @@
    "t": "Tropicamide",
    "u": "/drugs/tropicamide/",
    "s": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Trifluoperazine",
-   "u": "/drugs/trifluoperazine/",
-   "s": "„2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
    "d": "2026-12-01"
   },
   {
@@ -321,12 +400,6 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Rutin",
-   "u": "/drugs/rutin/",
-   "s": "„dado que no hay registros vigentes“ → eliminado del pendiente",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Rufinamide",
    "u": "/drugs/rufinamide/",
    "s": "„1 registro vigente de 1 … comercializado“ → eliminado",
@@ -337,127 +410,55 @@
    "u": "/drugs/ravulizumab/",
    "s": "„comercializado como Ultomiris®“ → figura en los datos del INVIMA como Ultomiris®",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Ramucirumab",
-   "u": "/drugs/ramucirumab/",
-   "s": "„comercializado como CYRAMZA®“ → figura en los datos del INVIMA como CYRAMZA®",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Propylthiouracil",
-   "u": "/drugs/propylthiouracil/",
-   "s": "„Ambos productos … los 2 registros están vigentes“ → eliminado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Primaquine",
-   "u": "/drugs/primaquine/",
-   "s": "„comercializado como tabletas de 15 mg“ → figura en los datos del INVIMA como tabletas de 15 mg",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Prednisolone",
-   "u": "/drugs/prednisolone/",
-   "s": "„no existen registros vigentes“ → eliminado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Prasugrel",
-   "u": "/drugs/prasugrel/",
-   "s": "„comercializado como EFFIENT® 10 MG“ → figura en los datos del INVIMA como EFFIENT® 10 MG",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Pembrolizumab",
-   "u": "/drugs/pembrolizumab/",
-   "s": "„comercializado como KEYTRUDA®“ → KEYTRUDA® en los datos del INVIMA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Palivizumab",
-   "u": "/drugs/palivizumab/",
-   "s": "„comercializado con 2 vigentes de 2“ → viabilidad en este país (ver Resumen rápido y tabla)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ofatumumab",
-   "u": "/drugs/ofatumumab/",
-   "s": "„comercializado como KESIMPTA“ → figura en los datos del INVIMA como KESIMPTA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Norepinephrine",
-   "u": "/drugs/norepinephrine/",
-   "s": "„3 registros (3 de 3) vigentes“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Nitisinone",
-   "u": "/drugs/nitisinone/",
-   "s": "„comercializado y los 6 registros de 6 vigentes“ → confirmar situación (ver Resumen rápido y tabla)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Miconazole",
-   "u": "/drugs/miconazole/",
-   "s": "„registro sanitario vigente“ → figura en los datos del INVIMA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Mepolizumab",
-   "u": "/drugs/mepolizumab/",
-   "s": "„comercializado como Nucala®“ → figura en los datos del INVIMA como Nucala®",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Clotrimazole",
-   "u": "/drugs/clotrimazole/",
-   "s": "Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Ziprasidone",
-   "u": "/drugs/ziprasidone/",
-   "s": "„no hay registros vigentes“ → eliminado",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Warfarin",
-   "u": "/drugs/warfarin/",
-   "s": "„comercializada, 1 registro vigente de 1“ → figura en los datos del INVIMA",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Venetoclax",
-   "u": "/drugs/venetoclax/",
-   "s": "„comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tropicamide",
-   "u": "/drugs/tropicamide/",
-   "s": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Trifluoperazine",
    "u": "/drugs/trifluoperazine/",
-   "s": "„2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "s": "description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
    "d": "2026-12-01"
   },
   {
-   "t": "Tafenoquine",
-   "u": "/drugs/tafenoquine/",
-   "s": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
+   "t": "Talc",
+   "u": "/drugs/talc/",
+   "s": "note: El registro sanitario colombiano asociad",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Rutin",
+   "u": "/drugs/rutin/",
+   "s": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Lactic Acid",
+   "u": "/drugs/lactic-acid/",
+   "s": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "note: El ácido glutámico es un aminoácido que",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Dexpanthenol",
+   "u": "/drugs/dexpanthenol/",
+   "s": "note: Dexpanthenol es un provitamina del ácido",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Dexibuprofen",
+   "u": "/drugs/dexibuprofen/",
+   "s": "description: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO»",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Cysteine",
+   "u": "/drugs/cysteine/",
+   "s": "note: La cisteína es un aminoácido, cuya indic",
    "d": "2026-12-01"
   }
  ],

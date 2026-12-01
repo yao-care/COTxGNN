@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "dexibuprofen"
 predicted_indications: ["brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "pseudoachondroplasia", "WHIM syndrome"]
-last_modified_at: 2026-11-25
-description: "Dexibuprofen: nueva indicación predicha, síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). Indicación original: IBUPROFEN COMBINACIONES"
+last_modified_at: 2026-12-01
+description: "Dexibuprofen: nueva indicación predicha, síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) (nivel de evidencia L5). Indicación original: DEXIBUPROFENO"
 ---
 
 # Dexibuprofen
@@ -46,13 +46,19 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | IBUPROFEN COMBINACIONES |
+| Indicación Original | DEXIBUPROFENO |
 | Nueva Indicación Predicha | síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome) |
 | Puntaje de Predicción TxGNN | 0,9987 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 10) |
 | Número de Registros Sanitarios | 10 (vigentes: 9) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-dexibuprofen-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / IBUPROFEN COMBINACIONES" El texto anterior era la indicación o el ATC de un producto de varios componentes (TAFLAX® FEM TABLETAS RECUBIERTAS), en el que Dexibuprofen es solo uno de los componentes; se reemplazó por el texto del registro del producto propio de este fármaco. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-dexibuprofen-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -118,6 +124,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL175 (dexibuprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL175) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

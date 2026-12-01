@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Chlorpheniramine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-11-24
-description: "Chlorpheniramine: nueva indicación predicha, enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). Indicación original: PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS"
+last_modified_at: 2026-12-01
+description: "Chlorpheniramine: nueva indicación predicha, enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20"
 ---
 
 # Chlorpheniramine
@@ -46,13 +46,19 @@ pero hasta ahora no hay ensayos clínicos registrados y solo **8 publicaciones**
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS; PREPARACIONES DE OTRAS COMBINACIONES PARA EL RESFRIADO COMÚN; IBUPROFENO. DEXTROMETORFANO BROMHIDRATO. FENILEFRINA CLORHIDRATO. CLORFENIRAMINA MALEATO |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | enfermedad de la cavidad nasal (nasal cavity disease) |
 | Puntaje de Predicción TxGNN | 0,9953 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 17) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-chlorpheniramine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS; PREPARACIONES DE OTRAS COMBINACIONES PARA EL RESFRIADO COMÚN; IBUPROFENO. DEXTROMETORFANO BROMHIDRATO. FENILEFRINA CLORHIDRATO. CLORFENIRAMINA MALEATO" El texto anterior era la indicación o el ATC de un producto de varios componentes (PAX® CALIENTE NOCHE GRANULADO SABORA PANELA LIMÓN Y SABOR A ), en el que Chlorpheniramine es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-chlorpheniramine-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -129,6 +135,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tuxarin (codeine phosphate and chlorpheniramine maleate) prescribing information, Mainpointe Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7cfab67-6087-4ab4-b7cd-4f9295413180) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

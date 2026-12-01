@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 69
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
-description: "Aspartic Acid: nueva indicación predicha, Acidosis tubular renal (nivel de evidencia L5). Indicación original: Aminoácidos"
+last_modified_at: 2026-12-01
+description: "Aspartic Acid: nueva indicación predicha, Acidosis tubular renal (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 15 (vigentes: 12; además, temporalmente no comercializados: 2)"
 monitor_inn: "aspartic acid"
 predicted_indications: ["renal tubular acidosis"]
 ---
@@ -41,19 +41,31 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 El ácido aspártico se comercializó en Colombia como componente de una solución inyectable de aminoácidos (AMINOPLASMAL® 10% E), utilizada como aporte nutricional parenteral.
 El modelo TxGNN predice que podría ser efectivo para **Acidosis Tubular Renal**, pero **no hay ensayos clínicos** y solo **4 publicaciones** de relevancia limitada (genética, fisiología básica y un reporte de caso) que se relacionan con esta dirección, sin respaldo mecanístico creíble.
 
+<!-- review:begin co-lic-20261201y-aspartic_acid-3 -->
+
+> **Nota de revisión (2026-12-01)**: La indicación original citada aquí corresponde a un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Aspartic Acid es solo un componente; no es una indicación aprobada del propio fármaco (véase el Resumen rápido). Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-aspartic_acid-3 -->
+
 ---
 
 ## Resumen Rápido
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | Aminoácidos |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Acidosis tubular renal |
 | Puntaje de Predicción TxGNN | 0.9947 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 15) |
 | Número de Registros Sanitarios | 15 (vigentes: 12) |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-aspartic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / Aminoácidos" El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Aspartic Acid es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-aspartic_acid-1 -->
 
 ---
 
@@ -144,6 +156,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Indicación Original: «Aminoácidos» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «Aminoácidos» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | note: El ácido aspártico se comercializó en Co | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

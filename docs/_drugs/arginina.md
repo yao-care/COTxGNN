@@ -9,7 +9,7 @@ drugbank_id: DB00125
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
 last_modified_at: 2026-12-01
-description: "Arginina: nueva indicación predicha, Gastroparesis (disease) (nivel de evidencia L5). Indicación original: AMINOACIDOS"
+description: "Arginina: nueva indicación predicha, Gastroparesis (disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20"
 ---
 
 # Arginina
@@ -46,13 +46,19 @@ El modelo TxGNN predice que podría ser efectivo para **gastroparesia (gastropar
 
 | Item | Contenido |
 |------|------|
-| Indicación Original | AMINOACIDOS; COMBINACIONES; ACETILCISTEINA; EMULSIONES LIPIDAS |
+| Indicación Original | No consta en los datos locales |
 | Nueva Indicación Predicha | Gastroparesis (disease) |
 | Puntaje de Predicción TxGNN | 0.9942 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
+
+<!-- review:begin co-lic-20261201y-arginina-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Indicación Original / AMINOACIDOS; COMBINACIONES; ACETILCISTEINA; EMULSIONES LIPIDAS" El texto anterior era la indicación o el ATC de un producto de varios componentes (TRAVASOL PLUS 15% LIBRE DE BISULFITO), en el que Arginina es solo uno de los componentes; los datos locales no tienen un producto propio de este fármaco con indicación. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201y-arginina-1 -->
 
 ## ¿Por qué es Razonable esta Predicción?
 
@@ -131,6 +137,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "La lista es parcial: hay al menos 20 registros sanitarios." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
+| 2026-12-01 | Indicación Original: «AMINOACIDOS; COMBINACIONES; ACETILCISTEI» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | description: «AMINOACIDOS» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 
