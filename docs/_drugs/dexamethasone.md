@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Dexametasona es un corticosteroide sintético que actúa sobre el receptor de glucocorticoides y se comercializa en Colombia en productos oftálmicos y óticos combinados con antiinfecciosos.
+Dexametasona es un corticosteroide sintético que actúa sobre el receptor de glucocorticoides y en los datos del INVIMA figura en varias formas, entre ellas productos oftálmicos y óticos (muchos combinados con antiinfecciosos), soluciones y suspensiones inyectables, tabletas, solución oral y cremas tópicas combinadas.
 El modelo TxGNN predice que podría ser efectivo para **alopecia mucinosa (alopecia mucinosa)**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección, por lo que se trata solo de una predicción computacional.
+
+<!-- review:begin co-lic-20261201f-dexamethasone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "y se comercializa en Colombia en productos oftálmicos y óticos combinados con antiinfecciosos." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-dexamethasone-1 -->
 
 ## Resumen Rápido
 
@@ -59,7 +65,13 @@ Según la sección «Mechanism of Action» de la información de prescripción a
 
 La mucinosis folicular (alopecia mucinosa) cursa con infiltrados inflamatorios alrededor de los folículos pilosos, por lo que un efecto antiinflamatorio corticoide es plausible. Sin embargo, esta relación es solo una hipótesis: no hay ensayos ni literatura en los datos compilados, y el puntaje alto del modelo es únicamente una predicción computacional.
 
-Además, la ruta de administración requerida para esta indicación aún no está evaluada frente a las formas farmacéuticas disponibles en Colombia (oftálmicas y óticas), por lo que la compatibilidad de vía queda pendiente.
+Además, la ruta de administración requerida para esta indicación aún no está evaluada frente a las formas farmacéuticas disponibles en Colombia (entre ellas oftálmicas, óticas, inyectables, orales y tópicas), por lo que la compatibilidad de vía queda pendiente.
+
+<!-- review:begin co-lic-20261201f-dexamethasone-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "frente a las formas farmacéuticas disponibles en Colombia (oftálmicas y óticas)" Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-dexamethasone-2 -->
 
 ## Evidencia de Ensayos Clínicos
 
@@ -129,6 +141,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Hemady (dexamethasone) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129) |
 | 2026-11-24 | Eliminado: "(la lista puede ser parcial)." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas de dexametasona: no solo oftálmicas y óticas | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas disponibles: también inyectables, orales y tópicas | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

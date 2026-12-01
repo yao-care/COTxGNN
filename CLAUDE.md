@@ -196,3 +196,11 @@ dbXXXXX 轉址頁原本指到被轉址頁的（db00448、db01060、db01076、db0
 - 部分收錄頁（證據包只存部分許可證、checker 不檢查的頁）：沒有保留語的全稱或寫死張數的狀態句一律改寫（用戶 2026-12-01 決定），新紀錄 `co-lic-20261201p-*` 6 筆；「至少 N」這類保留句不動。
 - 驗證：同一支模擬重掃 0 句；checker 全量 0、row-status 0；gate 通過；本機排程 exit 0（另註明者除外）；full_check.sh 通過。
 - 之後新寫或重產的報告若又出現這類句子，重跑模擬即可找出。
+
+## 部分收錄頁的劑型全稱說法對全量查證（2026-12-01）
+
+用戶 2026-12-01 決定（「有全量資料的站對全量查證後更正」）：部分收錄頁（快照事實層 partial）上講劑型的全稱或只列部分劑型的描述句（「registrado como solución inyectable」「las formas registradas son jarabe y solución oral」「se registró en un producto (ALGIMIDE)」等），證據包只存 20 筆、無法用已收紀錄證明對錯，改對同成分全部品目查證：證據包 records＋records_not_stored（原收集器同一規則算進總數的號碼），劑型取 co_fda_drugs.json（2026-03）與 invima_cum_estado.json（現行，含 formafarmaceutica）。
+- 兩支偵測全量掃 96 頁部分收錄頁：全稱字樣＋劑型 40 句、獨立寬掃（註冊語境＋劑型）42 句，逐句對照全部品目劑型。
+- 不成立 15 句以 14 筆 `co-lic-20261201f-*` 與 1 筆同 id 重發（`co-lic-20261105-ketoconazole-1`，前版存 history）更正，更正文字不寫張數：ambroxol（另有吸入液）、budesonide、dexamethasone×2、hydrocortisone、ketoconazole、mometasone、vitamin_a（劑型不只所列）、codeine、ethinylestradiol（不只一個產品）、fluconazole（另有注射液）、glycine（另有灌洗液）、paclitaxel、prednisolone、trimethoprim。
+- 查證成立、照留：naphazoline（全為眼用）、lidocaine（沒有眼用）、glycine 待辦（沒有鼻用）、atorvastatina、bisoprolol、hydrocodone、minoxidil、salmeterol（全為與 fluticasona 的吸入複方）、desonide（乳膏、乳液、外用 emulsión）；midazolam「no se dispone de una forma oral aprobada」（只有 OROXELAM 口頰溶液，不是吞服劑型）照留。
+- 驗證：apply --check 0；status_claim_sim 0 句；checker、row-status 0；gate exit 0；full_check.sh 通過。

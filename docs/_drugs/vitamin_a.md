@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-La vitamina A (retinol) está registrada en Colombia como suplemento en cápsulas de retinol (vitamina A).
+La vitamina A (retinol) figura en los datos del INVIMA en varias formas, sobre todo cápsulas de retinol, y también soluciones orales, formas inyectables y una pomada.
 El modelo TxGNN predice que podría ser efectivo para **enfermedad congénita por deficiencia de protrombina** (primera posición del ranking), pero sin ningún ensayo clínico ni publicación que lo respalde; la indicación con mayor soporte entre las candidatas es **enfermedad perinatal**, con **1 ensayo clínico** y **múltiples revisiones sistemáticas Cochrane** centradas en bebés prematuros de muy bajo peso.
+
+<!-- review:begin co-lic-20261201f-vitamin_a-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La vitamina A (retinol) está registrada en Colombia como suplemento en cápsulas de retinol (vitamina A)." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-vitamin_a-1 -->
 
 ## Resumen Rápido
 
@@ -147,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-25 | «La candidata con más respaldo (enfermedad perinatal, en la p…» → «La candidata con más respaldo (enfermedad perinatal, en la p…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «Evaluar la situación regulatoria, dado que no hay registros …» → «Evaluar la situación regulatoria y el perfil de seguridad en…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas de vitamina A: no solo cápsulas | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

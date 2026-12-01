@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Etinilestradiol es un estrógeno sintético que en Colombia se registró en combinación con dienogest (producto DIENILLE®, comprimido recubierto).
+Etinilestradiol es un estrógeno sintético que en Colombia figura en numerosos anticonceptivos combinados con progestágenos como dienogest (por ejemplo DIENILLE®, comprimido recubierto), levonorgestrel, drospirenona o ciproterona, sobre todo en tabletas y también en anillos vaginales.
 El modelo TxGNN predice que podría ser efectivo para **zinc plasmático elevado**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección; la predicción se basa únicamente en el modelo.
+
+<!-- review:begin co-lic-20261201f-ethinylestradiol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Etinilestradiol es un estrógeno sintético que en Colombia se registró en combinación con dienogest (producto DIENILLE®, comprimido recubierto)." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-ethinylestradiol-1 -->
 
 ---
 
@@ -142,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Considerar la situación regulatoria (registro cancelado) antes de cualquier desarrollo local" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «solo con dienogest (DIENILLE)» → numerosos anticonceptivos combinados | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

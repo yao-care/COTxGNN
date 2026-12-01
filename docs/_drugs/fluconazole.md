@@ -113,7 +113,7 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos clínicos ni li
 - Datos del mecanismo de acción (MOA) desde DrugBank para analizar el vínculo mecanístico.
 - Advertencias y contraindicaciones del prospecto de INVIMA, necesarias para el tamizaje de seguridad.
 - Evidencia real (estudios preclínicos, series de casos o ensayos), por ejemplo en queratitis o queratoconjuntivitis de origen fúngico confirmado.
-- Evaluación de la compatibilidad de la vía de administración (la forma registrada es oral; una indicación ocular requeriría valorar formulaciones oftálmicas).
+- Evaluación de la compatibilidad de la vía de administración (las formas registradas son orales e inyectables; una indicación ocular requeriría valorar formulaciones oftálmicas).
 - Evaluación del riesgo de prolongación del QT y de las interacciones farmacológicas antes de cualquier uso en esta indicación.
 - Aclarar la situación regulatoria.
 
@@ -122,6 +122,12 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos clínicos ni li
 > **Corrección de revisión (2026-11-05)**: Texto original: "Aclarar la situación regulatoria, dado que no hay registros vigentes." Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261105-fluconazole-2 -->
+
+<!-- review:begin co-lic-20261201f-fluconazole-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "(la forma registrada es oral; una indicación ocular" Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-fluconazole-1 -->
 
 <!-- review:begin log -->
 
@@ -134,6 +140,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, los dos registros sanitarios en Colombia están cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Registro 20053245: estado vigente → vencido | Reemplazado por la tabla de registros generada por programa (antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | forma registrada: también inyectable | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

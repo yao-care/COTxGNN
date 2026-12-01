@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **3**
 
 ## Resumen en Una Frase
 
-La codeína se registró en Colombia dentro de un producto clasificado como "combinaciones de paracetamol excluyendo psicolépticos" (ALGIMIDE TABLETAS), y es un opioide usado para el dolor, la tos y la diarrea.
+La codeína figura en los datos del INVIMA en varios productos, en su mayoría combinaciones con paracetamol en tabletas o cápsulas (por ejemplo ALGIMIDE TABLETAS), y es un opioide usado para el dolor, la tos y la diarrea.
 El modelo TxGNN predice que podría ser efectiva para **enfermedad de la cavidad nasal**, pero no hay ensayos clínicos y solo existe **1 publicación** (un reporte de caso que describe un efecto adverso, no un beneficio terapéutico).
+
+<!-- review:begin co-lic-20261201f-codeine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La codeína se registró en Colombia dentro de un producto clasificado como "combinaciones de paracetamol excluyendo psicolépticos" (ALGIMIDE TABLETAS), y es un opioide usado para el dolor, la tos y la diarrea." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-codeine-1 -->
 
 ---
 
@@ -152,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "El único producto registrado en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
+| 2026-12-01 | «un producto (ALGIMIDE)» → varios productos, en su mayoría con paracetamol | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

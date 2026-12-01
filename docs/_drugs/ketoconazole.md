@@ -38,12 +38,12 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú.
+Ketoconazol es un antifúngico azólico autorizado en Colombia en varias formas, entre ellas tabletas orales, champú, crema tópica y óvulos.
 El modelo TxGNN predice que podría ser efectivo para **acné**, pero la evidencia es limitada: **1 ensayo clínico** (formulación tópica, sin resultados) y **publicaciones mayormente indirectas**, sin estudios clínicos sólidos que respalden esta dirección.
 
 <!-- review:begin co-lic-20261105-ketoconazole-1 -->
 
-> **Corrección de revisión (2026-11-05)**: Texto original: "Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú, cuyos tres registros sanitarios están hoy cancelados." Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú, cuyos tres registros sanitarios están hoy cancelados." Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Actualizado el 2026-12-01: se corrigió la descripción de las formas farmacéuticas, contrastada con todos los registros de este principio activo en los datos del INVIMA. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261105-ketoconazole-1 -->
 
@@ -163,7 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-05 | Eliminado: "cuyos tres registros sanitarios están hoy cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Eliminado: "cuyos tres registros sanitarios están hoy cancelados" | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "los tres registros colombianos están cancelados y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |

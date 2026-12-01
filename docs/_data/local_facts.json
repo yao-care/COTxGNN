@@ -21,11 +21,11 @@
   "items_current": 2276
  },
  "reviews": {
-  "records": 1654,
+  "records": 1668,
   "pages": 595,
   "public_pages_with_records": 586,
   "by_action": {
-   "correct": 1210,
+   "correct": 1224,
    "mechanism": 444
   }
  },
@@ -211,6 +211,15 @@
    "i": "vulvar inverted follicular keratosis"
   },
   {
+   "t": "Paclitaxel",
+   "u": "/drugs/paclitaxel/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 16,
+   "r": 6,
+   "i": "parameningeal embryonal rhabdomyosarcoma"
+  },
+  {
    "t": "Ritonavir",
    "u": "/drugs/ritonavir/",
    "l": "L4",
@@ -229,6 +238,15 @@
    "i": "mantle cell lymphoma"
   },
   {
+   "t": "Budesonide",
+   "u": "/drugs/budesonide/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 20,
+   "r": 5,
+   "i": "atopic eczema"
+  },
+  {
    "t": "Cyclosporine",
    "u": "/drugs/cyclosporine/",
    "l": "L4",
@@ -236,24 +254,6 @@
    "lv": 8,
    "r": 5,
    "i": "granulomatous disease, chronic, autosomal recessive"
-  },
-  {
-   "t": "Evogliptin",
-   "u": "/drugs/evogliptin/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "opsismodysplasia"
-  },
-  {
-   "t": "Flucytosine",
-   "u": "/drugs/flucytosine/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 2,
-   "r": 5,
-   "i": "bone Paget disease"
   }
  ],
  "example": {

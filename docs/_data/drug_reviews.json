@@ -15702,9 +15702,9 @@
    "file": "ketoconazole.md",
    "action": "correct",
    "claim": "Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú, cuyos tres registros sanitarios están hoy cancelados.",
-   "replacement": "Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú.",
-   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+   "replacement": "Ketoconazol es un antifúngico azólico autorizado en Colombia en varias formas, entre ellas tabletas orales, champú, crema tópica y óvulos.",
+   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Actualizado el 2026-12-01: se corrigió la descripción de las formas farmacéuticas, contrastada con todos los registros de este principio activo en los datos del INVIMA.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-01 寫死狀態句改寫：los registros de ketoconazol incluyen además cremas tópicas y óvulos",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -15712,9 +15712,33 @@
      "accessed": "2026-11-05"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-01",
    "summary": "Eliminado: \"cuyos tres registros sanitarios están hoy cancelados\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）"
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數",
+   "history": [
+    {
+     "id": "co-lic-20261105-ketoconazole-1",
+     "drug": "ketoconazole",
+     "file": "ketoconazole.md",
+     "action": "correct",
+     "claim": "Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú, cuyos tres registros sanitarios están hoy cancelados.",
+     "replacement": "Ketoconazol es un antifúngico azólico autorizado en Colombia en tabletas orales y en champú.",
+     "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-05",
+     "summary": "Eliminado: \"cuyos tres registros sanitarios están hoy cancelados\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
+     "retired": "2026-12-01",
+     "reason": "劑型說法依同成分品目全量查證更正（2026-12-01 用戶決定）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261105-ketoconazole-2",
@@ -58290,6 +58314,286 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201f-ambroxol-1",
+   "drug": "ambroxol",
+   "file": "ambroxol.md",
+   "action": "correct",
+   "claim": "(las formas registradas son jarabe y solución oral)",
+   "replacement": "(las formas registradas incluyen jarabe, solución oral y una solución para inhalación)",
+   "summary": "formas registradas: también solución para inhalación",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "además de jarabe y solución oral hay una solución para inhalación en los registros de ambroxol",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-budesonide-1",
+   "drug": "budesonide",
+   "file": "budesonide.md",
+   "action": "correct",
+   "claim": "La budesonida es un corticosteroide sintético que en Colombia se registró en productos inhalatorios (combinada con formoterol) y en espuma rectal.",
+   "replacement": "La budesonida es un corticosteroide sintético que en los datos del INVIMA figura en varias formas, entre ellas productos inhalatorios (solos o combinados con formoterol), espuma rectal, suspensión nasal, cápsulas, tabletas de liberación prolongada y una crema tópica combinada.",
+   "summary": "formas de budesonida: no solo inhalatorios y espuma rectal",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros de budesonida incluyen además suspensión nasal, cápsulas duras (BUDENOFALK), tabletas de liberación prolongada (CORTIMENT) y una crema combinada (TREX)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-codeine-1",
+   "drug": "codeine",
+   "file": "codeine.md",
+   "action": "correct",
+   "claim": "La codeína se registró en Colombia dentro de un producto clasificado como \"combinaciones de paracetamol excluyendo psicolépticos\" (ALGIMIDE TABLETAS), y es un opioide usado para el dolor, la tos y la diarrea.",
+   "replacement": "La codeína figura en los datos del INVIMA en varios productos, en su mayoría combinaciones con paracetamol en tabletas o cápsulas (por ejemplo ALGIMIDE TABLETAS), y es un opioide usado para el dolor, la tos y la diarrea.",
+   "summary": "«un producto (ALGIMIDE)» → varios productos, en su mayoría con paracetamol",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "la codeína figura en muchos registros (tabletas, cápsulas blandas, una suspensión oral), no en un solo producto",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-dexamethasone-1",
+   "drug": "dexamethasone",
+   "file": "dexamethasone.md",
+   "action": "correct",
+   "claim": "y se comercializa en Colombia en productos oftálmicos y óticos combinados con antiinfecciosos.",
+   "replacement": "y en los datos del INVIMA figura en varias formas, entre ellas productos oftálmicos y óticos (muchos combinados con antiinfecciosos), soluciones y suspensiones inyectables, tabletas, solución oral y cremas tópicas combinadas.",
+   "summary": "formas de dexametasona: no solo oftálmicas y óticas",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros de dexametasona incluyen inyectables, tabletas, solución oral y cremas, además de productos oftálmicos y óticos",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-dexamethasone-2",
+   "drug": "dexamethasone",
+   "file": "dexamethasone.md",
+   "action": "correct",
+   "claim": "frente a las formas farmacéuticas disponibles en Colombia (oftálmicas y óticas)",
+   "replacement": "frente a las formas farmacéuticas disponibles en Colombia (entre ellas oftálmicas, óticas, inyectables, orales y tópicas)",
+   "summary": "formas disponibles: también inyectables, orales y tópicas",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "mismo motivo: hay también formas inyectables, orales y tópicas",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-ethinylestradiol-1",
+   "drug": "ethinylestradiol",
+   "file": "ethinylestradiol.md",
+   "action": "correct",
+   "claim": "Etinilestradiol es un estrógeno sintético que en Colombia se registró en combinación con dienogest (producto DIENILLE®, comprimido recubierto).",
+   "replacement": "Etinilestradiol es un estrógeno sintético que en Colombia figura en numerosos anticonceptivos combinados con progestágenos como dienogest (por ejemplo DIENILLE®, comprimido recubierto), levonorgestrel, drospirenona o ciproterona, sobre todo en tabletas y también en anillos vaginales.",
+   "summary": "«solo con dienogest (DIENILLE)» → numerosos anticonceptivos combinados",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "el etinilestradiol figura en muchos registros (con levonorgestrel, drospirenona, ciproterona, clormadinona, gestodeno, etonogestrel…), en tabletas y anillos vaginales, no solo DIENILLE",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-fluconazole-1",
+   "drug": "fluconazole",
+   "file": "fluconazole.md",
+   "action": "correct",
+   "claim": "(la forma registrada es oral; una indicación ocular",
+   "replacement": "(las formas registradas son orales e inyectables; una indicación ocular",
+   "summary": "forma registrada: también inyectable",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "hay registros de fluconazol en solución inyectable además de las formas orales",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-glycine-1",
+   "drug": "glycine",
+   "file": "glycine.md",
+   "action": "correct",
+   "claim": "la glicina es un aminoacido incluido en una formulacion de nutricion parenteral (emulsion lipidica), y su uso aprobado en Colombia se limitaba a ese contexto nutricional.",
+   "replacement": "la glicina es un aminoacido incluido en formulaciones de nutricion parenteral (soluciones y emulsiones); en los datos del INVIMA tambien figura como solucion esteril para irrigacion.",
+   "summary": "uso «limitado a nutrición parenteral» → también solución para irrigación",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros de glicina incluyen soluciones de irrigación (GLICINA 1.5% IRRIGACION), no solo nutrición parenteral",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-hydrocortisone-1",
+   "drug": "hydrocortisone",
+   "file": "hydrocortisone.md",
+   "action": "correct",
+   "claim": "con registros sanitarios en Colombia en forma de cremas y lociones tópicas,",
+   "replacement": "con registros sanitarios en Colombia en varias formas, entre ellas cremas, lociones y ungüentos tópicos, tabletas, polvo para solución inyectable, gotas óticas y supositorios,",
+   "summary": "formas de hidrocortisona: no solo cremas y lociones",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros de hidrocortisona incluyen tabletas, polvo inyectable, soluciones óticas y supositorios además de cremas y lociones",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-mometasone-1",
+   "drug": "mometasone",
+   "file": "mometasone.md",
+   "action": "correct",
+   "claim": "comercializado en Colombia en cremas tópicas y suspensiones nasales,",
+   "replacement": "comercializado en Colombia en varias formas, entre ellas cremas y lociones tópicas, suspensiones nasales y productos para inhalación,",
+   "summary": "formas de mometasona: también lociones e inhalación",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros de mometasona incluyen lociones y productos para inhalación además de cremas y suspensiones nasales",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-paclitaxel-1",
+   "drug": "paclitaxel",
+   "file": "paclitaxel.md",
+   "action": "correct",
+   "claim": "registrado en Colombia como solución inyectable.",
+   "replacement": "registrado en Colombia en formas inyectables (solución y polvo para reconstituir).",
+   "summary": "forma: también polvo para reconstituir",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "hay registros de paclitaxel en polvo liofilizado para reconstituir además de la solución inyectable",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-prednisolone-1",
+   "drug": "prednisolone",
+   "file": "prednisolone.md",
+   "action": "correct",
+   "claim": "y en tabletas orales.",
+   "replacement": "y en formas orales (tabletas, jarabe y solución oral).",
+   "summary": "formas orales: también jarabe y solución oral",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros orales de prednisolona incluyen jarabe y solución oral además de tabletas",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-trimethoprim-1",
+   "drug": "trimethoprim",
+   "file": "trimethoprim.md",
+   "action": "correct",
+   "claim": "Trimetoprima es un antibacteriano que en Colombia se registró como parte de la combinación sulfametoxazol y trimetoprim, en tabletas de uso oral.",
+   "replacement": "Trimetoprima es un antibacteriano que en Colombia figura sobre todo en la combinación sulfametoxazol y trimetoprim, en tabletas, suspensión oral y solución inyectable; también hay un ungüento oftálmico.",
+   "summary": "formas: no solo tabletas orales",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros incluyen suspensiones orales, soluciones inyectables y un ungüento oftálmico (OQ-PLUS), no solo tabletas",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
+  },
+  {
+   "id": "co-lic-20261201f-vitamin_a-1",
+   "drug": "vitamin_a",
+   "file": "vitamin_a.md",
+   "action": "correct",
+   "claim": "La vitamina A (retinol) está registrada en Colombia como suplemento en cápsulas de retinol (vitamina A).",
+   "replacement": "La vitamina A (retinol) figura en los datos del INVIMA en varias formas, sobre todo cápsulas de retinol, y también soluciones orales, formas inyectables y una pomada.",
+   "summary": "formas de vitamina A: no solo cápsulas",
+   "note": "Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "los registros de vitamina A incluyen soluciones orales, emulsiones/soluciones inyectables y una pomada, además de cápsulas",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 部分收錄頁劑型全稱說法查證（用戶 2026-12-01 決定「有全量資料的站對全量查證後更正」）：部分收錄頁上「全部／只有／唯一＋劑型」與只列部分劑型的描述，對同成分品目全部（證據包 records＋records_not_stored，各站原收集規則）的劑型查證，不成立的改寫；更正文字不寫張數"
   }
  ]
 }

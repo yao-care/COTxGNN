@@ -38,8 +38,14 @@ Nivel de evidencia: **L2** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Prednisolona es un glucocorticoide sintético con acción antiinflamatoria e inmunosupresora, registrado en Colombia en presentaciones oftálmicas (incluida una combinación con fenilefrina) y en tabletas orales.
+Prednisolona es un glucocorticoide sintético con acción antiinflamatoria e inmunosupresora, registrado en Colombia en presentaciones oftálmicas (incluida una combinación con fenilefrina) y en formas orales (tabletas, jarabe y solución oral).
 El modelo TxGNN predice que podría ser efectivo para **alopecia areata**, con **0 ensayos clínicos registrados** y **20 publicaciones** que actualmente respaldan esta dirección, entre ellas un ensayo aleatorizado controlado con placebo y varias revisiones sistemáticas.
+
+<!-- review:begin co-lic-20261201f-prednisolone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "y en tabletas orales." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-prednisolone-1 -->
 
 ---
 
@@ -159,6 +165,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-01 | „no existen registros vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas orales: también jarabe y solución oral | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -38,8 +38,14 @@ Nivel de evidencia: **L2** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-La hidrocortisona es un glucocorticoide con registros sanitarios en Colombia en forma de cremas y lociones tópicas, aunque el texto de indicación del registro solo indica el nombre del principio activo.
+La hidrocortisona es un glucocorticoide con registros sanitarios en Colombia en varias formas, entre ellas cremas, lociones y ungüentos tópicos, tabletas, polvo para solución inyectable, gotas óticas y supositorios, aunque el texto de indicación del registro solo indica el nombre del principio activo.
 El modelo TxGNN predice que podría ser efectivo para **alopecia areata**, con **1 ensayo clínico** (Fase 3, en el que la hidrocortisona fue el comparador) y **20 publicaciones** recuperadas, de las cuales solo una es un ensayo aleatorizado y gran parte son series de casos antiguas.
+
+<!-- review:begin co-lic-20261201f-hydrocortisone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "con registros sanitarios en Colombia en forma de cremas y lociones tópicas," Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-hydrocortisone-1 -->
 
 ---
 
@@ -162,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "no hay registros vigentes en Colombia y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "ya que los cinco registros están cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Alkindi Sprinkle (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26c13a5f-7119-4c6a-bf10-fda4e07d7682) |
+| 2026-12-01 | formas de hidrocortisona: no solo cremas y lociones | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

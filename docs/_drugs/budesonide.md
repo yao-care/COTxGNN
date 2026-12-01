@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-La budesonida es un corticosteroide sintético que en Colombia se registró en productos inhalatorios (combinada con formoterol) y en espuma rectal.
+La budesonida es un corticosteroide sintético que en los datos del INVIMA figura en varias formas, entre ellas productos inhalatorios (solos o combinados con formoterol), espuma rectal, suspensión nasal, cápsulas, tabletas de liberación prolongada y una crema tópica combinada.
 El modelo TxGNN predice que podría ser efectiva para **eccema atópico**, pero hasta ahora hay **0 ensayos clínicos** y **20 publicaciones**, casi todas indirectas (alergia de contacto a corticosteroides, revisiones generales y un estudio preclínico de formulación), por lo que la señal sigue siendo básicamente una predicción.
+
+<!-- review:begin co-lic-20261201f-budesonide-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La budesonida es un corticosteroide sintético que en Colombia se registró en productos inhalatorios (combinada con formoterol) y en espuma rectal." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-budesonide-1 -->
 
 ---
 
@@ -166,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "no hay registros vigentes de budesonida en Colombia y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Análisis regulatorio: en Colombia no hay registros vigentes ni una formulación dérmica aprobada, por lo que se requeriría un nuevo registro " | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
+| 2026-12-01 | formas de budesonida: no solo inhalatorios y espuma rectal | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

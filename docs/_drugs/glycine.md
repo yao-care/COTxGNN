@@ -62,7 +62,13 @@ pero solo hay **1 ensayo clinico** (indirecto, sin relacion con la glicina como 
 
 ## Por que es Razonable esta Prediccion?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de accion. Segun la informacion conocida, la glicina es un aminoacido incluido en una formulacion de nutricion parenteral (emulsion lipidica), y su uso aprobado en Colombia se limitaba a ese contexto nutricional.
+Actualmente no se dispone de datos detallados sobre el mecanismo de accion. Segun la informacion conocida, la glicina es un aminoacido incluido en formulaciones de nutricion parenteral (soluciones y emulsiones); en los datos del INVIMA tambien figura como solucion esteril para irrigacion.
+
+<!-- review:begin co-lic-20261201f-glycine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "la glicina es un aminoacido incluido en una formulacion de nutricion parenteral (emulsion lipidica), y su uso aprobado en Colombia se limitaba a ese contexto nutricional." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-glycine-1 -->
 
 No se documenta un vinculo plausible entre la indicacion original (nutricion parenteral con emulsiones lipidas) y la enfermedad de la cavidad nasal. El puntaje de TxGNN es muy alto (0.9985), pero corresponde unicamente a una prediccion computacional, sin respaldo clinico ni mecanistico.
 
@@ -148,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «La prediccion se basa solo en el modelo computacional (L5): …» → «La prediccion se basa solo en el modelo computacional (L5): …» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el unico registro esta cancelado" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «(la unica forma registrada es una emulsion inyectable, no apt» → «(las formas registradas son inyectables o soluciones para irrigación, …» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | uso «limitado a nutrición parenteral» → también solución para irrigación | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

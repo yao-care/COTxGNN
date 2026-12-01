@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Mometasona es un corticosteroide sintético, comercializado en Colombia en cremas tópicas y suspensiones nasales, cuyo registro sanitario figura como "mometasona".
+Mometasona es un corticosteroide sintético, comercializado en Colombia en varias formas, entre ellas cremas y lociones tópicas, suspensiones nasales y productos para inhalación, cuyo registro sanitario figura como "mometasona".
 El modelo TxGNN predice que podría ser efectivo para el **linfoma cutáneo primario de células T**,
 pero actualmente solo existen **0 ensayos clínicos** y **2 publicaciones** (ambos reportes de caso, sin evidencia específica de mometasona) que respaldan esta dirección.
+
+<!-- review:begin co-lic-20261201f-mometasone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "comercializado en Colombia en cremas tópicas y suspensiones nasales," Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-mometasone-1 -->
 
 ## Resumen Rápido
 
@@ -138,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Asmanex Hfa (mometasone furoate) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c6d63da-41bc-4894-bead-198e66c848ac) |
 | 2026-11-25 | «y de la viabilidad de un nuevo registro sanitario vigente en Colombia» → «y de la situación regulatoria en Colombia» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas de mometasona: también lociones e inhalación | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

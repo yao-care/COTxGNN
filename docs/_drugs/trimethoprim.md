@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Trimetoprima es un antibacteriano que en Colombia se registró como parte de la combinación sulfametoxazol y trimetoprim, en tabletas de uso oral.
+Trimetoprima es un antibacteriano que en Colombia figura sobre todo en la combinación sulfametoxazol y trimetoprim, en tabletas, suspensión oral y solución inyectable; también hay un ungüento oftálmico.
 El modelo TxGNN predice que podría ser efectivo para **queratoconjuntivitis epitelial punteada**,
 pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta indicación específica. Es una predicción puramente computacional.
+
+<!-- review:begin co-lic-20261201f-trimethoprim-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Trimetoprima es un antibacteriano que en Colombia se registró como parte de la combinación sulfametoxazol y trimetoprim, en tabletas de uso oral." Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-trimethoprim-1 -->
 
 ---
 
@@ -160,6 +166,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
 | 2026-11-25 | «administración, ya que en Colombia solo se registró la forma oral» → «administración» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas: no solo tabletas orales | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -129,13 +129,19 @@ La predicción se apoya únicamente en el modelo TxGNN y en una revisión indire
 - Información de seguridad del prospecto (advertencias y contraindicaciones), actualmente no disponible
 - Literatura y ensayos clínicos específicos sobre ambroxol en enfermedades de la cavidad nasal
 - Aclarar la situación regulatoria en Colombia (motivo de las cancelaciones)
-- Evaluar la compatibilidad de vías de administración (las formas registradas son jarabe y solución oral)
+- Evaluar la compatibilidad de vías de administración (las formas registradas incluyen jarabe, solución oral y una solución para inhalación)
 
 <!-- review:begin co-lic-20261125b-ambroxol-1 -->
 
 > **Corrección de revisión (2026-11-25)**: Texto original: "(motivo de las cancelaciones y viabilidad de un nuevo registro)" Corregido según los datos del INVIMA: el medicamento cuenta con registros sanitarios vigentes; se quitó la premisa de que no hay registros vigentes o de que habría que reactivar o volver a solicitar el registro. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-ambroxol-1 -->
+
+<!-- review:begin co-lic-20261201f-ambroxol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "(las formas registradas son jarabe y solución oral)" Se corrigió la descripción de las formas farmacéuticas (revisión 2026-12-01): la frase se basaba solo en parte de los registros; se contrastó con todos los registros sanitarios de este principio activo en los datos del INVIMA (Código Único de Medicamentos, datos de 2026-03 y estado vigente). Las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201f-ambroxol-1 -->
 
 <!-- review:begin log -->
 
@@ -148,6 +154,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Los 5 registros sanitarios están cancelados; actualmente no hay registros vigentes" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «(motivo de las cancelaciones y viabilidad de un nuevo registro)» → «(motivo de las cancelaciones)» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | formas registradas: también solución para inhalación | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 
