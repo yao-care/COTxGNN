@@ -122,7 +122,13 @@ Se muestran los 4 registros sanitarios de este principio activo en los datos del
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se basa solo en el modelo (nivel L5), sin ensayos ni literatura, y no existen productos vigentes en Colombia. Además, el perfil de riesgo de un opioide (dependencia, interacciones mayores, múltiples contraindicaciones) exige una justificación clínica sólida que hoy no existe.
+La predicción se basa solo en el modelo (nivel L5), sin ensayos ni literatura. Además, el perfil de riesgo de un opioide (dependencia, interacciones mayores, múltiples contraindicaciones) exige una justificación clínica sólida que hoy no existe.
+
+<!-- review:begin co-lic-20261201s-dihydrocodeine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La predicción se basa solo en el modelo (nivel L5), sin ensayos ni literatura, y no existen productos vigentes en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-dihydrocodeine-1 -->
 
 **Para avanzar se necesita:**
 - Obtener el prospecto de INVIMA con advertencias y contraindicaciones.
@@ -147,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Aclarar la indicación original real de los registros cancelados y el motivo de su cancelación" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "en Colombia contaba con registros sanitarios cuyo texto de indicación solo dice "DIHIDROCODEINA", sin detallar el uso aprobado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „no existen productos vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

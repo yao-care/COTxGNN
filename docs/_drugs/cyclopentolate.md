@@ -97,7 +97,13 @@ Para las advertencias, contraindicaciones oficiales e interacciones farmacológi
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se basa únicamente en el modelo TxGNN (nivel L5), sin ensayos ni literatura. Además, el producto es de uso oftálmico, con exposición sistémica mínima, y está comercializado en Colombia, con 2 registros sanitarios vigentes de 2.
+La predicción se basa únicamente en el modelo TxGNN (nivel L5), sin ensayos ni literatura. Además, el producto es de uso oftálmico, con exposición sistémica mínima, y figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
+
+<!-- review:begin co-lic-20261201s-cyclopentolate-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, el producto es de uso oftálmico, con exposición sistémica mínima, y está comercializado en Colombia, con 2 registros sanitarios vigentes de 2." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-cyclopentolate-1 -->
 
 **Para avanzar se necesita:**
 - Datos del mecanismo de acción (consulta a DrugBank)
@@ -111,11 +117,12 @@ La predicción se basa únicamente en el modelo TxGNN (nivel L5), sin ensayos ni
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cyclogyl (cyclopentolate hydrochloride) prescribing information, Alcon Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e) |
+| 2026-12-01 | „comercializado, 2 vigentes de 2“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

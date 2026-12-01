@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Dronabinol (delta-9-tetrahidrocannabinol) es un agonista de los receptores cannabinoides, con registros sanitarios en Colombia que actualmente no se comercializan.
+Dronabinol (delta-9-tetrahidrocannabinol) es un agonista de los receptores cannabinoides que figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 El modelo TxGNN predice que podría ser efectivo para **trastorno de migraña (migraine disorder)**, pero la evidencia es limitada: un único ensayo clínico de Fase 2 completado sin resultados disponibles y una publicación general sobre uso médico del cannabis, por lo que el nivel de evidencia es **L5**.
+
+<!-- review:begin co-lic-20261201s-dronabinol-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Dronabinol (delta-9-tetrahidrocannabinol) es un agonista de los receptores cannabinoides, con registros sanitarios en Colombia que actualmente no se comercializan." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-dronabinol-1 -->
 
 ## Resumen Rápido
 
@@ -109,6 +115,18 @@ La predicción tiene un puntaje alto y plausibilidad biológica, pero el único 
 - Datos detallados del mecanismo de acción.
 - Revisión del prospecto aprobado por INVIMA (advertencias y contraindicaciones).
 - Evaluación del perfil de seguridad cardiovascular y neuropsiquiátrico en pacientes con migraña.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | „registros que actualmente no se comercializan“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

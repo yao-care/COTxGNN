@@ -127,7 +127,13 @@ La predicción es solo computacional (nivel L5): no hay ensayos clínicos ni lit
 - Documentar el mecanismo de acción del fármaco (por ejemplo, consultando DrugBank) y analizar si existe algún vínculo biológico con la nueva indicación.
 - Obtener el prospecto aprobado por INVIMA con advertencias y contraindicaciones para completar la evaluación de seguridad.
 - Realizar una revisión de literatura y estudios preclínicos que justifiquen la hipótesis antes de considerar cualquier ensayo clínico.
-- Evaluar la viabilidad regulatoria y comercial, dado que el medicamento está comercializado en este país con 2 registros sanitarios vigentes de 2.
+- Evaluar la viabilidad regulatoria y comercial en este país (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
+
+<!-- review:begin co-lic-20261201s-palivizumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la viabilidad regulatoria y comercial, dado que el medicamento está comercializado en este país con 2 registros sanitarios vigentes de 2." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-palivizumab-1 -->
 
 <!-- review:begin log -->
 
@@ -140,6 +146,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "y están cancelados, por lo que actualmente no hay productos vigentes con este principio activo" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, el fármaco no tiene registros vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586) |
+| 2026-12-01 | „comercializado con 2 vigentes de 2“ → viabilidad en este país (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

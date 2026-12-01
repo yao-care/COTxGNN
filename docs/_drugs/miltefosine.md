@@ -83,11 +83,11 @@ Se muestran los 3 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
-Todos los registros son de producto de un solo principio activo y están vigentes; entre los titulares figuran GENYX S.A.S. y MACLEODS PHARMACEUTICALS LIMITED.
+Los registros de la tabla son de producto de un solo principio activo; entre los titulares figuran GENYX S.A.S. y MACLEODS PHARMACEUTICALS LIMITED.
 
 <!-- review:begin co-lic-20261125-miltefosine-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Ambos registros son de producto de un solo principio activo, están vigentes y pertenecen a GENYX S.A.S." Corregido según los datos del INVIMA: hay un registro adicional vigente de otro titular (MILTEFOSINA 50 MG CÁPSULA DURA, MACLEODS PHARMACEUTICALS LIMITED); se eliminó la cifra fija («Ambos»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ambos registros son de producto de un solo principio activo, están vigentes y pertenecen a GENYX S.A.S." Corregido según los datos del INVIMA: hay un registro adicional vigente de otro titular (MILTEFOSINA 50 MG CÁPSULA DURA, MACLEODS PHARMACEUTICALS LIMITED); se eliminó la cifra fija («Ambos»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-miltefosine-1 -->
 
@@ -133,7 +133,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Impavido (miltefosine) prescribing information, Profounda, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcb387ac-2e90-4f5e-94b2-d3635190678e) |
-| 2026-11-25 | «Ambos registros son de producto de un solo principio activo, están vig…» → «Todos los registros son de producto de un solo principio activo y está…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «Ambos registros son de producto de un solo principio activo, están vig…» → «Todos los registros son de producto de un solo principio activo y está…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

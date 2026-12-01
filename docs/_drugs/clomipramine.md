@@ -38,13 +38,13 @@ Nivel de evidencia: **L1** | Indicaciones predichas: **8**
 
 ## Resumen en Una Frase
 
-Clomipramina es un antidepresivo tricíclico con registros sanitarios en Colombia (temporalmente no comercializados), cuyo texto de indicación aprobada solo menciona el nombre del principio activo.
+Clomipramina es un antidepresivo tricíclico que figura en los datos del INVIMA en Colombia, cuyo texto de indicación aprobada solo menciona el nombre del principio activo.
 El modelo TxGNN predice que podría ser efectivo para **trastorno de ansiedad**,
 con **8 ensayos clínicos** (la mayoría en trastorno obsesivo-compulsivo) y **20 publicaciones** que respaldan esta dirección.
 
 <!-- review:begin co-lic-20261125-clomipramine-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "con registro sanitario en Colombia (actualmente cancelado), cuyo" Corregido según los datos del INVIMA: los registros sanitarios de clomipramina figuran como «Temp. no comerc - Vigente», no cancelados. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "con registro sanitario en Colombia (actualmente cancelado), cuyo" Corregido según los datos del INVIMA: los registros sanitarios de clomipramina figuran como «Temp. no comerc - Vigente», no cancelados. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-clomipramine-1 -->
 
@@ -122,11 +122,11 @@ Se muestran los 2 registros sanitarios de este principio activo en los datos del
 **Decisión: Proceed with Guardrails**
 
 **Justificación:**
-La evidencia es sólida en TOC y trastorno de pánico (metaanálisis en red, guías y ensayos), lo que respalda la predicción para trastornos de ansiedad en sentido amplio. Sin embargo, sus registros sanitarios en Colombia figuran como temporalmente no comercializados y el perfil de seguridad exige precauciones.
+La evidencia es sólida en TOC y trastorno de pánico (metaanálisis en red, guías y ensayos), lo que respalda la predicción para trastornos de ansiedad en sentido amplio. Sin embargo, el perfil de seguridad exige precauciones.
 
 <!-- review:begin co-lic-20261125-clomipramine-2 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Sin embargo, el único registro sanitario colombiano está cancelado y el perfil de seguridad exige precauciones." Corregido según los datos del INVIMA: hay más de un registro sanitario y ninguno está cancelado (figuran como «Temp. no comerc - Vigente»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Sin embargo, el único registro sanitario colombiano está cancelado y el perfil de seguridad exige precauciones." Corregido según los datos del INVIMA: hay más de un registro sanitario y ninguno está cancelado (figuran como «Temp. no comerc - Vigente»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-clomipramine-2 -->
 
@@ -134,8 +134,14 @@ La evidencia es sólida en TOC y trastorno de pánico (metaanálisis en red, gu�
 - Obtener y revisar el prospecto de INVIMA (advertencias y contraindicaciones), ya que hoy no hay datos de etiqueta.
 - Confirmar el mecanismo de acción en DrugBank.
 - Definir la subindicación de ansiedad objetivo (TOC, pánico, agorafobia) y comparar con los ISRS, mejor tolerados.
-- Evaluar la vía regulatoria, dado que no hay registro vigente en Colombia.
+- Evaluar la vía regulatoria en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 - Establecer un plan de monitoreo de seguridad (ECG, riesgo convulsivo, interacciones, farmacogenética de CYP2D6) y restricciones en adultos mayores y niños.
+
+<!-- review:begin co-lic-20261201s-clomipramine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la vía regulatoria, dado que no hay registro vigente en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-clomipramine-1 -->
 
 <!-- review:begin log -->
 
@@ -146,8 +152,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Anafranil (clomipramine hydrochloride) prescribing information, SpecGx LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4074b555-7635-41a9-809d-fae3b3610059) |
-| 2026-11-25 | «registro sanitario en Colombia (actualmente cancelado» → «registros sanitarios en Colombia (temporalmente no comercializados» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «el único registro sanitario colombiano está cancelado» → «sus registros sanitarios en Colombia figuran como temporalmente no com…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «registro sanitario en Colombia (actualmente cancelado» → «registros sanitarios en Colombia (temporalmente no comercializados» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «el único registro sanitario colombiano está cancelado» → «sus registros sanitarios en Colombia figuran como temporalmente no com…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „dado que no hay registro vigente“ → vía regulatoria en Colombia (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

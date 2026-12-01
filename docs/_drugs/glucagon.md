@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Glucagón es una hormona peptídica que cuenta con registro sanitario vigente en Colombia.
+Glucagón es una hormona peptídica que figura en los datos del INVIMA en Colombia (GLUCAGEN INYECTABLE).
 El modelo TxGNN predice que podría ser útil para el **síndrome del intestino irritable (irritable bowel syndrome)**, pero ningún estudio evalúa el glucagón en esta enfermedad: la evidencia disponible se refiere al péptido similar al glucagón tipo 1 (GLP-1) y a sus análogos, que son fármacos distintos. El nivel de evidencia es **L5**.
+
+<!-- review:begin co-lic-20261201s-glucagon-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Glucagón es una hormona peptídica que cuenta con registro sanitario vigente en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-glucagon-1 -->
 
 ## Resumen Rápido
 
@@ -118,11 +124,12 @@ Ningún estudio evalúa el glucagón en el síndrome del intestino irritable; la
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
+| 2026-12-01 | „registro sanitario vigente“ → figura en los datos del INVIMA (GLUCAGEN INYECTABLE) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

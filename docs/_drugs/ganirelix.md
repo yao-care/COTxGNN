@@ -106,11 +106,11 @@ No se dispone de datos de advertencias ni contraindicaciones del prospecto; cons
 **Decisión: Hold**
 
 **Justificación:**
-La predicción para hipertricosis es solo del modelo (L5), sin ensayos ni literatura, y carece de un vínculo mecanístico plausible. Además, su único registro sanitario en Colombia figura como temporalmente no comercializado.
+La predicción para hipertricosis es solo del modelo (L5), sin ensayos ni literatura, y carece de un vínculo mecanístico plausible. Además, el estado actual de su registro sanitario en Colombia figura en el Resumen rápido y en la tabla de Información de Mercado en Colombia.
 
 <!-- review:begin co-lic-20261125b-ganirelix-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Además, el único registro sanitario en Colombia está cancelado." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, el único registro sanitario en Colombia está cancelado." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-ganirelix-1 -->
 
@@ -135,7 +135,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria (registro cancelado) y la compatibilidad de vías de administración" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

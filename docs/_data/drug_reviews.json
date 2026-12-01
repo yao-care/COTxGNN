@@ -534,9 +534,9 @@
    "file": "alcaftadina.md",
    "action": "correct",
    "claim": "ALCAFTADINA no cuenta con registros sanitarios activos en Colombia. La consulta a la base de datos regulatoria no arrojó licencias vigentes para este principio activo.",
-   "replacement": "La consulta a la base de datos regulatoria no arrojó licencias vigentes para este principio activo.",
-   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Las cifras actuales de registros sanitarios están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+   "replacement": "",
+   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Las cifras actuales de registros sanitarios están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-01 寫死狀態句改寫：ya es falso (la tabla tiene un registro Vigente); replacement de co-lic-20261105-alcaftadina-1",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -544,9 +544,9 @@
      "accessed": "2026-11-05"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-01",
    "summary": "Eliminado: \"ALCAFTADINA no cuenta con registros sanitarios activos en Colombia\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "co-lic-20261105-alcaftadina-1",
@@ -569,8 +569,31 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
      "retired": "2026-11-24",
      "reason": "程式許可證表／正文張數改由程式維護，2026-11-24 用戶決定：更正文字與說明不再寫死張數，指向概覽表與程式表"
+    },
+    {
+     "id": "co-lic-20261105-alcaftadina-1",
+     "drug": "alcaftadina",
+     "file": "alcaftadina.md",
+     "action": "correct",
+     "claim": "ALCAFTADINA no cuenta con registros sanitarios activos en Colombia. La consulta a la base de datos regulatoria no arrojó licencias vigentes para este principio activo.",
+     "replacement": "La consulta a la base de datos regulatoria no arrojó licencias vigentes para este principio activo.",
+     "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Las cifras actuales de registros sanitarios están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-05",
+     "summary": "Eliminado: \"ALCAFTADINA no cuenta con registros sanitarios activos en Colombia\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
-   ]
+   ],
+   "anchor": "<!-- licenses:end -->"
   },
   {
    "id": "co-lic-20261105-alectinib-1",
@@ -4149,9 +4172,9 @@
    "file": "cabozantinib.md",
    "action": "correct",
    "claim": "Cabozantinib es un inhibidor oral de múltiples cinasas que se comercializó en Colombia como CABOMETYX 40 mg, aunque su único registro sanitario está cancelado y no incluye un texto de indicación descriptivo.",
-   "replacement": "Cabozantinib es un inhibidor oral de múltiples cinasas que se comercializa en Colombia como CABOMETYX 40 mg, cuyo registro sanitario no incluye un texto de indicación descriptivo.",
-   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Las cifras actuales de registros sanitarios están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-11-25: se reformuló el texto que quedó tras la eliminación para que la frase se lea completa.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-11-25：11-05 刪句留下的半句讀不通，同 id 重發，只留讀得通的部分",
+   "replacement": "Cabozantinib es un inhibidor oral de múltiples cinasas que figura en los datos del INVIMA como CABOMETYX 40 mg, cuyo registro sanitario no incluye un texto de indicación descriptivo.",
+   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Las cifras actuales de registros sanitarios están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-11-25: se reformuló el texto que quedó tras la eliminación para que la frase se lea completa. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-11-25：11-05 刪句留下的半句讀不通，同 id 重發，只留讀得通的部分；2026-12-01 寫死狀態句改寫：comercialización actual (1 registro), dentro de la corrección co-lic-20261105-cabozantinib-2",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -4159,9 +4182,9 @@
      "accessed": "2026-11-05"
     }
    ],
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "summary": "«Cabozantinib es un inhibidor oral de múltiples cinasas que s…» → «Cabozantinib es un inhibidor oral de múltiples cinasas que s…»",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
    "history": [
     {
      "id": "co-lic-20261105-cabozantinib-2",
@@ -4206,6 +4229,28 @@
      "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
      "retired": "2026-11-25",
      "reason": "11-05 刪句後留下的半句讀不通（刪到句中、主詞或謂語被一起刪掉），2026-11-25 用戶決定同 id 重發，只留讀得通的部分（更正文字不寫張數，模型預測文字不動）"
+    },
+    {
+     "id": "co-lic-20261105-cabozantinib-2",
+     "drug": "cabozantinib",
+     "file": "cabozantinib.md",
+     "action": "correct",
+     "claim": "Cabozantinib es un inhibidor oral de múltiples cinasas que se comercializó en Colombia como CABOMETYX 40 mg, aunque su único registro sanitario está cancelado y no incluye un texto de indicación descriptivo.",
+     "replacement": "Cabozantinib es un inhibidor oral de múltiples cinasas que se comercializa en Colombia como CABOMETYX 40 mg, cuyo registro sanitario no incluye un texto de indicación descriptivo.",
+     "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Las cifras actuales de registros sanitarios están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-11-25: se reformuló el texto que quedó tras la eliminación para que la frase se lea completa.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-11-25：11-05 刪句留下的半句讀不通，同 id 重發，只留讀得通的部分",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-25",
+     "summary": "«Cabozantinib es un inhibidor oral de múltiples cinasas que s…» → «Cabozantinib es un inhibidor oral de múltiples cinasas que s…»",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
     }
    ]
   },
@@ -55408,10 +55453,10 @@
    "file": "clomipramine.md",
    "action": "correct",
    "claim": "con registro sanitario en Colombia (actualmente cancelado), cuyo",
-   "replacement": "con registros sanitarios en Colombia (temporalmente no comercializados), cuyo",
+   "replacement": "que figura en los datos del INVIMA en Colombia, cuyo",
    "summary": "«registro sanitario en Colombia (actualmente cancelado» → «registros sanitarios en Colombia (temporalmente no comercializados»",
-   "note": "Corregido según los datos del INVIMA: los registros sanitarios de clomipramina figuran como «Temp. no comerc - Vigente», no cancelados. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "事實層 2 張（227031 ANAFRANIL RETARD、新補收 227030 ANAFRANIL 25 mg），都是 Temp. no comerc - Vigente；原句「actualmente cancelado」不成立",
+   "note": "Corregido según los datos del INVIMA: los registros sanitarios de clomipramina figuran como «Temp. no comerc - Vigente», no cancelados. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "事實層 2 張（227031 ANAFRANIL RETARD、新補收 227030 ANAFRANIL 25 mg），都是 Temp. no comerc - Vigente；原句「actualmente cancelado」不成立；2026-12-01 寫死狀態句改寫：estado fijo dentro de co-lic-20261125-clomipramine-1 (los registros pueden cambiar de estado)",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55419,8 +55464,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-clomipramine-1",
+     "drug": "clomipramine",
+     "file": "clomipramine.md",
+     "action": "correct",
+     "claim": "con registro sanitario en Colombia (actualmente cancelado), cuyo",
+     "replacement": "con registros sanitarios en Colombia (temporalmente no comercializados), cuyo",
+     "summary": "«registro sanitario en Colombia (actualmente cancelado» → «registros sanitarios en Colombia (temporalmente no comercializados»",
+     "note": "Corregido según los datos del INVIMA: los registros sanitarios de clomipramina figuran como «Temp. no comerc - Vigente», no cancelados. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "事實層 2 張（227031 ANAFRANIL RETARD、新補收 227030 ANAFRANIL 25 mg），都是 Temp. no comerc - Vigente；原句「actualmente cancelado」不成立",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-clomipramine-2",
@@ -55428,10 +55497,10 @@
    "file": "clomipramine.md",
    "action": "correct",
    "claim": "Sin embargo, el único registro sanitario colombiano está cancelado y el perfil de seguridad exige precauciones.",
-   "replacement": "Sin embargo, sus registros sanitarios en Colombia figuran como temporalmente no comercializados y el perfil de seguridad exige precauciones.",
+   "replacement": "Sin embargo, el perfil de seguridad exige precauciones.",
    "summary": "«el único registro sanitario colombiano está cancelado» → «sus registros sanitarios en Colombia figuran como temporalmente no com…»",
-   "note": "Corregido según los datos del INVIMA: hay más de un registro sanitario y ninguno está cancelado (figuran como «Temp. no comerc - Vigente»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "同上；「único」「cancelado」都不成立，決策理由只改前提",
+   "note": "Corregido según los datos del INVIMA: hay más de un registro sanitario y ninguno está cancelado (figuran como «Temp. no comerc - Vigente»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "同上；「único」「cancelado」都不成立，決策理由只改前提；2026-12-01 寫死狀態句改寫：justificación: estado fijo dentro de co-lic-20261125-clomipramine-2; queda „Sin embargo, el perfil de seguridad exige precauciones.“",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55439,8 +55508,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-clomipramine-2",
+     "drug": "clomipramine",
+     "file": "clomipramine.md",
+     "action": "correct",
+     "claim": "Sin embargo, el único registro sanitario colombiano está cancelado y el perfil de seguridad exige precauciones.",
+     "replacement": "Sin embargo, sus registros sanitarios en Colombia figuran como temporalmente no comercializados y el perfil de seguridad exige precauciones.",
+     "summary": "«el único registro sanitario colombiano está cancelado» → «sus registros sanitarios en Colombia figuran como temporalmente no com…»",
+     "note": "Corregido según los datos del INVIMA: hay más de un registro sanitario y ninguno está cancelado (figuran como «Temp. no comerc - Vigente»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "同上；「único」「cancelado」都不成立，決策理由只改前提",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-ethambutol-1",
@@ -55448,10 +55541,10 @@
    "file": "ethambutol.md",
    "action": "correct",
    "claim": "y el producto local tiene su único registro cancelado.",
-   "replacement": "y sus registros sanitarios locales figuran como temporalmente no comercializados.",
+   "replacement": "y el estado actual de sus registros sanitarios locales figura en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
    "summary": "«el producto local tiene su único registro cancelado» → «sus registros sanitarios locales figuran como temporalmente no comerci…»",
-   "note": "Corregido según los datos del INVIMA: los registros sanitarios con etambutol figuran como «Temp. no comerc - Vigente» y no hay uno solo (incluye la combinación FORECOX-TRAC). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "事實層 2 張（20272629 ECOX、新補收 20003165 FORECOX-TRAC 四合一），都是 Temp. no comerc - Vigente",
+   "note": "Corregido según los datos del INVIMA: los registros sanitarios con etambutol figuran como «Temp. no comerc - Vigente» y no hay uno solo (incluye la combinación FORECOX-TRAC). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "事實層 2 張（20272629 ECOX、新補收 20003165 FORECOX-TRAC 四合一），都是 Temp. no comerc - Vigente；2026-12-01 寫死狀態句改寫：justificación: estado fijo dentro de co-lic-20261125-ethambutol-1",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55459,8 +55552,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-ethambutol-1",
+     "drug": "ethambutol",
+     "file": "ethambutol.md",
+     "action": "correct",
+     "claim": "y el producto local tiene su único registro cancelado.",
+     "replacement": "y sus registros sanitarios locales figuran como temporalmente no comercializados.",
+     "summary": "«el producto local tiene su único registro cancelado» → «sus registros sanitarios locales figuran como temporalmente no comerci…»",
+     "note": "Corregido según los datos del INVIMA: los registros sanitarios con etambutol figuran como «Temp. no comerc - Vigente» y no hay uno solo (incluye la combinación FORECOX-TRAC). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "事實層 2 張（20272629 ECOX、新補收 20003165 FORECOX-TRAC 四合一），都是 Temp. no comerc - Vigente",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-iohexol-1",
@@ -55488,10 +55605,10 @@
    "file": "miltefosine.md",
    "action": "correct",
    "claim": "Ambos registros son de producto de un solo principio activo, están vigentes y pertenecen a GENYX S.A.S.",
-   "replacement": "Todos los registros son de producto de un solo principio activo y están vigentes; entre los titulares figuran GENYX S.A.S. y MACLEODS PHARMACEUTICALS LIMITED.",
+   "replacement": "Los registros de la tabla son de producto de un solo principio activo; entre los titulares figuran GENYX S.A.S. y MACLEODS PHARMACEUTICALS LIMITED.",
    "summary": "«Ambos registros son de producto de un solo principio activo, están vig…» → «Todos los registros son de producto de un solo principio activo y está…»",
-   "note": "Corregido según los datos del INVIMA: hay un registro adicional vigente de otro titular (MILTEFOSINA 50 MG CÁPSULA DURA, MACLEODS PHARMACEUTICALS LIMITED); se eliminó la cifra fija («Ambos»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "新補收 20299349（MACLEODS，Vigente）；3 張皆單方、Vigente",
+   "note": "Corregido según los datos del INVIMA: hay un registro adicional vigente de otro titular (MILTEFOSINA 50 MG CÁPSULA DURA, MACLEODS PHARMACEUTICALS LIMITED); se eliminó la cifra fija («Ambos»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "新補收 20299349（MACLEODS，Vigente）；3 張皆單方、Vigente；2026-12-01 寫死狀態句改寫：estado fijo dentro de co-lic-20261125-miltefosine-1",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55499,8 +55616,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-miltefosine-1",
+     "drug": "miltefosine",
+     "file": "miltefosine.md",
+     "action": "correct",
+     "claim": "Ambos registros son de producto de un solo principio activo, están vigentes y pertenecen a GENYX S.A.S.",
+     "replacement": "Todos los registros son de producto de un solo principio activo y están vigentes; entre los titulares figuran GENYX S.A.S. y MACLEODS PHARMACEUTICALS LIMITED.",
+     "summary": "«Ambos registros son de producto de un solo principio activo, están vig…» → «Todos los registros son de producto de un solo principio activo y está…»",
+     "note": "Corregido según los datos del INVIMA: hay un registro adicional vigente de otro titular (MILTEFOSINA 50 MG CÁPSULA DURA, MACLEODS PHARMACEUTICALS LIMITED); se eliminó la cifra fija («Ambos»). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "新補收 20299349（MACLEODS，Vigente）；3 張皆單方、Vigente",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-lomitapide-1",
@@ -55508,10 +55649,10 @@
    "file": "lomitapide.md",
    "action": "correct",
    "claim": "comercializado en Colombia (8 de 8 registros vigentes)",
-   "replacement": "comercializado en Colombia (todos sus registros sanitarios están vigentes)",
+   "replacement": "incluido en los datos del INVIMA de Colombia (el estado actual de sus registros sanitarios está en el Resumen rápido y en la tabla de Información de Mercado en Colombia)",
    "summary": "«(8 de 8 registros» → «(todos sus registros sanitarios están»",
-   "note": "Corregido según los datos del INVIMA: se agregó un registro (JUXTAPID 10 mg, en trámite de renovación) y todos están vigentes; se eliminaron las cifras fijas. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "新補收 20097732 JUXTAPID 10 mg（En tramite renov＝有效）；9 張全部有效。程式改寫把它改成「8 de 9」會讀成 8 張有效，改由紀錄不寫數字",
+   "note": "Corregido según los datos del INVIMA: se agregó un registro (JUXTAPID 10 mg, en trámite de renovación) y todos están vigentes; se eliminaron las cifras fijas. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "新補收 20097732 JUXTAPID 10 mg（En tramite renov＝有效）；9 張全部有效。程式改寫把它改成「8 de 9」會讀成 8 張有效，改由紀錄不寫數字；2026-12-01 寫死狀態句改寫：justificación: estado fijo dentro de la corrección co-lic-20261125-lomitapide-1; la frase queda „el medicamento está incluido en los datos del INVIMA …“",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55519,8 +55660,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-lomitapide-1",
+     "drug": "lomitapide",
+     "file": "lomitapide.md",
+     "action": "correct",
+     "claim": "comercializado en Colombia (8 de 8 registros vigentes)",
+     "replacement": "comercializado en Colombia (todos sus registros sanitarios están vigentes)",
+     "summary": "«(8 de 8 registros» → «(todos sus registros sanitarios están»",
+     "note": "Corregido según los datos del INVIMA: se agregó un registro (JUXTAPID 10 mg, en trámite de renovación) y todos están vigentes; se eliminaron las cifras fijas. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "新補收 20097732 JUXTAPID 10 mg（En tramite renov＝有效）；9 張全部有效。程式改寫把它改成「8 de 9」會讀成 8 張有效，改由紀錄不寫數字",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-lomitapide-2",
@@ -55528,10 +55693,10 @@
    "file": "lomitapide.md",
    "action": "correct",
    "claim": "donde los 9 registros están vigentes (8 de 8).",
-   "replacement": "donde todos los registros sanitarios están vigentes.",
+   "replacement": "consultando el Resumen rápido y la tabla de Información de Mercado en Colombia.",
    "summary": "«los 9 registros están vigentes (8 de 8)» → «todos los registros sanitarios están vigentes»",
-   "note": "Corregido según los datos del INVIMA: todos los registros sanitarios de lomitapida están vigentes; se eliminaron las cifras fijas, que no concordaban entre sí. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "「los 9 … (8 de 8)」前後數字不一致；9 張全部有效，待辦只改前提",
+   "note": "Corregido según los datos del INVIMA: todos los registros sanitarios de lomitapida están vigentes; se eliminaron las cifras fijas, que no concordaban entre sí. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "「los 9 … (8 de 8)」前後數字不一致；9 張全部有效，待辦只改前提；2026-12-01 寫死狀態句改寫：pendiente: se quita la premisa de estado (dentro de co-lic-20261125-lomitapide-2)",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55539,8 +55704,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-lomitapide-2",
+     "drug": "lomitapide",
+     "file": "lomitapide.md",
+     "action": "correct",
+     "claim": "donde los 9 registros están vigentes (8 de 8).",
+     "replacement": "donde todos los registros sanitarios están vigentes.",
+     "summary": "«los 9 registros están vigentes (8 de 8)» → «todos los registros sanitarios están vigentes»",
+     "note": "Corregido según los datos del INVIMA: todos los registros sanitarios de lomitapida están vigentes; se eliminaron las cifras fijas, que no concordaban entre sí. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "「los 9 … (8 de 8)」前後數字不一致；9 張全部有效，待辦只改前提",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-pirfenidone-1",
@@ -55628,10 +55817,10 @@
    "file": "etofenamate.md",
    "action": "correct",
    "claim": "comercializado en Colombia como solución inyectable;",
-   "replacement": "comercializado en Colombia como solución inyectable y gel tópico;",
+   "replacement": "que figura en los datos del INVIMA como solución inyectable y gel tópico;",
    "summary": "«inyectable» → «inyectable y gel tópico»",
-   "note": "Corregido según los datos del INVIMA: además de la solución inyectable hay registros de gel tópico (RHEUMON® GEL, RHEUMON® FORTE GEL). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "新補收 35987 RHEUMON GEL、19923329 RHEUMON FORTE GEL（GEL TOPICO，Temp. no comerc - Vigente）",
+   "note": "Corregido según los datos del INVIMA: además de la solución inyectable hay registros de gel tópico (RHEUMON® GEL, RHEUMON® FORTE GEL). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "新補收 35987 RHEUMON GEL、19923329 RHEUMON FORTE GEL（GEL TOPICO，Temp. no comerc - Vigente）；2026-12-01 寫死狀態句改寫：los geles figuran como Temp. no comerc; estado fijo dentro de co-lic-20261125-etofenamate-1",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -55639,8 +55828,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125-etofenamate-1",
+     "drug": "etofenamate",
+     "file": "etofenamate.md",
+     "action": "correct",
+     "claim": "comercializado en Colombia como solución inyectable;",
+     "replacement": "comercializado en Colombia como solución inyectable y gel tópico;",
+     "summary": "«inyectable» → «inyectable y gel tópico»",
+     "note": "Corregido según los datos del INVIMA: además de la solución inyectable hay registros de gel tópico (RHEUMON® GEL, RHEUMON® FORTE GEL). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "新補收 35987 RHEUMON GEL、19923329 RHEUMON FORTE GEL（GEL TOPICO，Temp. no comerc - Vigente）",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第六輪人工查核（用戶決定：依原收集規則補收 INVIMA CUM 現行清單的新 expediente（vigentes／temporalmente no comercializados）後，正文跟新事實矛盾的句子逐句對照證據包更正）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125-etofenamate-2",
@@ -56405,10 +56618,10 @@
    "file": "ganirelix.md",
    "action": "correct",
    "claim": "Además, el único registro sanitario en Colombia está cancelado.",
-   "replacement": "Además, su único registro sanitario en Colombia figura como temporalmente no comercializado.",
+   "replacement": "Además, el estado actual de su registro sanitario en Colombia figura en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
    "summary": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…»",
-   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "事實層 1 張，Temp. no comerc - Vigente（不是註銷）；決策理由只改前提",
+   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "事實層 1 張，Temp. no comerc - Vigente（不是註銷）；決策理由只改前提；2026-12-01 寫死狀態句改寫：justificación: estado fijo dentro de co-lic-20261125b-ganirelix-1",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -56416,8 +56629,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125b-ganirelix-1",
+     "drug": "ganirelix",
+     "file": "ganirelix.md",
+     "action": "correct",
+     "claim": "Además, el único registro sanitario en Colombia está cancelado.",
+     "replacement": "Además, su único registro sanitario en Colombia figura como temporalmente no comercializado.",
+     "summary": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…»",
+     "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "事實層 1 張，Temp. no comerc - Vigente（不是註銷）；決策理由只改前提",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125b-tafenoquine-1",
@@ -56425,10 +56662,10 @@
    "file": "tafenoquine.md",
    "action": "correct",
    "claim": "El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por lo que actualmente no hay producto vigente en el mercado colombiano.",
-   "replacement": "El único registro (GlaxoSmithKline Colombia S.A.) figura como temporalmente no comercializado, por lo que actualmente no hay producto comercializado en Colombia.",
+   "replacement": "El estado actual del registro sanitario de tafenoquina (KOZENIS 50 MG) figura en la tabla anterior y en el Resumen rápido.",
    "summary": "«El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por…» → «El único registro (GlaxoSmithKline Colombia S.A.) figura como…»",
-   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "20239141 KOZENIS 50 MG，Temp. no comerc - Vigente",
+   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "20239141 KOZENIS 50 MG，Temp. no comerc - Vigente；2026-12-01 寫死狀態句改寫：estado fijo dentro de la corrección co-lic-20261125b-tafenoquine-1; el titular no está en la tabla del programa",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -56436,8 +56673,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125b-tafenoquine-1",
+     "drug": "tafenoquine",
+     "file": "tafenoquine.md",
+     "action": "correct",
+     "claim": "El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por lo que actualmente no hay producto vigente en el mercado colombiano.",
+     "replacement": "El único registro (GlaxoSmithKline Colombia S.A.) figura como temporalmente no comercializado, por lo que actualmente no hay producto comercializado en Colombia.",
+     "summary": "«El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por…» → «El único registro (GlaxoSmithKline Colombia S.A.) figura como…»",
+     "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "20239141 KOZENIS 50 MG，Temp. no comerc - Vigente",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125b-tafenoquine-2",
@@ -56445,10 +56706,10 @@
    "file": "tafenoquine.md",
    "action": "correct",
    "claim": "Además, el único registro sanitario en Colombia está cancelado.",
-   "replacement": "Además, su único registro sanitario en Colombia figura como temporalmente no comercializado.",
+   "replacement": "Además, el estado actual de su registro sanitario en Colombia figura en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
    "summary": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…»",
-   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "同上；決策理由只改前提",
+   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "同上；決策理由只改前提；2026-12-01 寫死狀態句改寫：justificación: estado fijo dentro de co-lic-20261125b-tafenoquine-2",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -56456,8 +56717,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125b-tafenoquine-2",
+     "drug": "tafenoquine",
+     "file": "tafenoquine.md",
+     "action": "correct",
+     "claim": "Además, el único registro sanitario en Colombia está cancelado.",
+     "replacement": "Además, su único registro sanitario en Colombia figura como temporalmente no comercializado.",
+     "summary": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…»",
+     "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "同上；決策理由只改前提",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125b-ziprasidone-1",
@@ -56465,10 +56750,10 @@
    "file": "ziprasidone.md",
    "action": "correct",
    "claim": "Este registro tiene estado **cancelado**.",
-   "replacement": "Este registro figura como **temporalmente no comercializado**.",
+   "replacement": "El estado actual de este registro figura en la tabla anterior y en el Resumen rápido.",
    "summary": "«Este registro tiene estado **cancelado**.» → «Este registro figura como **temporalmente no comercializado**.»",
-   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "19922147 GEODON 80 MG，Temp. no comerc - Vigente；程式表狀態欄同",
+   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "19922147 GEODON 80 MG，Temp. no comerc - Vigente；程式表狀態欄同；2026-12-01 寫死狀態句改寫：estado fijo dentro de co-lic-20261125b-ziprasidone-1",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -56476,8 +56761,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125b-ziprasidone-1",
+     "drug": "ziprasidone",
+     "file": "ziprasidone.md",
+     "action": "correct",
+     "claim": "Este registro tiene estado **cancelado**.",
+     "replacement": "Este registro figura como **temporalmente no comercializado**.",
+     "summary": "«Este registro tiene estado **cancelado**.» → «Este registro figura como **temporalmente no comercializado**.»",
+     "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "19922147 GEODON 80 MG，Temp. no comerc - Vigente；程式表狀態欄同",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125b-ziprasidone-2",
@@ -56485,10 +56794,10 @@
    "file": "ziprasidone.md",
    "action": "correct",
    "claim": "el único registro sanitario en Colombia está cancelado y",
-   "replacement": "su único registro sanitario en Colombia figura como temporalmente no comercializado y",
+   "replacement": "el estado de su registro sanitario en Colombia puede consultarse en el Resumen rápido, y",
    "summary": "«el único registro sanitario en Colombia está cancelado y» → «su único registro sanitario en Colombia figura como temporalmente no…»",
-   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "同上；決策理由只改前提",
+   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "同上；決策理由只改前提；2026-12-01 寫死狀態句改寫：justificación: estado fijo dentro de co-lic-20261125b-ziprasidone-2",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -56496,8 +56805,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125b-ziprasidone-2",
+     "drug": "ziprasidone",
+     "file": "ziprasidone.md",
+     "action": "correct",
+     "claim": "el único registro sanitario en Colombia está cancelado y",
+     "replacement": "su único registro sanitario en Colombia figura como temporalmente no comercializado y",
+     "summary": "«el único registro sanitario en Colombia está cancelado y» → «su único registro sanitario en Colombia figura como temporalmente no…»",
+     "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "同上；決策理由只改前提",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125b-ziprasidone-3",
@@ -56505,10 +56838,10 @@
    "file": "ziprasidone.md",
    "action": "correct",
    "claim": ", ya que el único registro está cancelado",
-   "replacement": ", ya que su único registro figura como temporalmente no comercializado",
+   "replacement": "(estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia)",
    "summary": "«ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no comercializado»",
-   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
-   "finding": "同上；待辦只改前提",
+   "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "同上；待辦只改前提；2026-12-01 寫死狀態句改寫：pendiente: premisa de estado dentro de co-lic-20261125b-ziprasidone-3",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -56516,8 +56849,32 @@
      "accessed": "2026-11-25"
     }
    ],
-   "checked": "2026-11-25",
-   "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）"
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261125b-ziprasidone-3",
+     "drug": "ziprasidone",
+     "file": "ziprasidone.md",
+     "action": "correct",
+     "claim": ", ya que el único registro está cancelado",
+     "replacement": ", ya que su único registro figura como temporalmente no comercializado",
+     "summary": "«ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no comercializado»",
+     "note": "Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+     "finding": "同上；待辦只改前提",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-25"
+      }
+     ],
+     "checked": "2026-11-25",
+     "method": "2026-11-25 第七輪人工查核（用戶決定：待辦與決策理由以「沒有有效登記／登記已註銷、要重新啟用或重新申請」為前提、而本藥其實有有效或暫時未上市的登記的句子，全量掃同類，只拿掉錯的前提，建議內容不動，更正文字不寫張數）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261125b-topiramate-1",
@@ -56678,6 +57035,1117 @@
    ],
    "checked": "2026-11-25",
    "method": "2026-11-25 第九輪人工查核（用戶決定：正文說「全部是複方／全部是單方／只有某種組合」的全稱說法，逐句對照證據包 tfda.records 全部品項（含 records_not_stored）的 principioactivo，不成立的改成跟證據包一致的寫法，更正文字不寫張數，模型預測文字不動）"
+  },
+  {
+   "id": "co-lic-20261201s-aceclofenaco-1",
+   "drug": "aceclofenaco",
+   "file": "aceclofenaco.md",
+   "action": "correct",
+   "claim": "Los 4 registros sanitarios incluidos en los datos están vigentes.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Los 4 registros … están vigentes“ → eliminado (la tabla muestra el estado)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra y estado fijos sobre la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-articaina-1",
+   "drug": "articaina",
+   "file": "articaina.md",
+   "action": "correct",
+   "claim": "Los tres registros sanitarios están vigentes.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Los tres registros … están vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra y estado fijos bajo la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-avelumab-1",
+   "drug": "avelumab",
+   "file": "avelumab.md",
+   "action": "correct",
+   "claim": "Avelumab es un anticuerpo monoclonal dirigido contra PD-L1 que se comercializa en Colombia con el nombre BAVENCIO®.",
+   "replacement": "Avelumab es un anticuerpo monoclonal dirigido contra PD-L1 que figura en los datos del INVIMA con el nombre BAVENCIO®.",
+   "summary": "„se comercializa en Colombia como BAVENCIO®“ → figura en los datos del INVIMA como BAVENCIO®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-azathioprine-1",
+   "drug": "azathioprine",
+   "file": "azathioprine.md",
+   "action": "correct",
+   "claim": "Sin embargo, es un uso ya consolidado más que un reposicionamiento nuevo, varios ensayos de Fase 3 fueron terminados prematuramente y el medicamento está comercializado en Colombia, con 4 registros sanitarios vigentes de 4.",
+   "replacement": "Sin embargo, es un uso ya consolidado más que un reposicionamiento nuevo, varios ensayos de Fase 3 fueron terminados prematuramente y el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado, 4 registros vigentes de 4“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación de decisión: se quita solo la cifra/estado fijo",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-basiliximab-1",
+   "drug": "basiliximab",
+   "file": "basiliximab.md",
+   "action": "correct",
+   "claim": "Adicionalmente, BASILIXIMAB no figura en el registro de productos comercializados en Colombia, lo que implica que cualquier proyecto de reposicionamiento deberá contemplar el proceso regulatorio de registro ante INVIMA desde cero.",
+   "replacement": "Adicionalmente, cualquier proyecto de reposicionamiento deberá contemplar el proceso regulatorio ante el INVIMA para la nueva indicación.",
+   "summary": "„no figura en el registro … desde cero“ → proceso regulatorio ante el INVIMA para la nueva indicación",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "premisa falsa: los datos del INVIMA tienen 1 registro vigente (página noindex sin tabla); se quita la premisa y se mantiene la recomendación",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-benralizumab-1",
+   "drug": "benralizumab",
+   "file": "benralizumab.md",
+   "action": "correct",
+   "claim": "Benralizumab es un anticuerpo monoclonal dirigido contra el receptor alfa de la interleucina 5 (IL-5Rα), comercializado en Colombia como FASENRA®.",
+   "replacement": "Benralizumab es un anticuerpo monoclonal dirigido contra el receptor alfa de la interleucina 5 (IL-5Rα) que figura en los datos del INVIMA como FASENRA®.",
+   "summary": "„comercializado en Colombia como FASENRA®“ → figura en los datos del INVIMA como FASENRA®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-benzydamine-1",
+   "drug": "benzydamine",
+   "file": "benzydamine.md",
+   "action": "correct",
+   "claim": "Benzidamina es un agente de acción local con propiedades antiinflamatorias, analgésicas y anestésicas locales, comercializado en Colombia como solución bucal.",
+   "replacement": "Benzidamina es un agente de acción local con propiedades antiinflamatorias, analgésicas y anestésicas locales; en los datos del INVIMA figura como solución bucal.",
+   "summary": "„comercializado como solución bucal“ → figura en los datos del INVIMA como solución bucal",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro); forma farmacéutica de la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-chloramphenicol-1",
+   "drug": "chloramphenicol",
+   "file": "chloramphenicol.md",
+   "action": "correct",
+   "claim": "Cloranfenicol es un antibiótico de uso sistémico que actúa contra bacterias, con registro sanitario vigente en Colombia.",
+   "replacement": "Cloranfenicol es un antibiótico de uso sistémico que actúa contra bacterias; figura en los datos del INVIMA en Colombia.",
+   "summary": "„con registro sanitario vigente“ → figura en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-clomipramine-1",
+   "drug": "clomipramine",
+   "file": "clomipramine.md",
+   "action": "correct",
+   "claim": "- Evaluar la vía regulatoria, dado que no hay registro vigente en Colombia.",
+   "replacement": "- Evaluar la vía regulatoria en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„dado que no hay registro vigente“ → vía regulatoria en Colombia (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita solo la premisa de estado (registros temporalmente no comercializados pueden cambiar)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-cyclopentolate-1",
+   "drug": "cyclopentolate",
+   "file": "cyclopentolate.md",
+   "action": "correct",
+   "claim": "Además, el producto es de uso oftálmico, con exposición sistémica mínima, y está comercializado en Colombia, con 2 registros sanitarios vigentes de 2.",
+   "replacement": "Además, el producto es de uso oftálmico, con exposición sistémica mínima, y figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado, 2 vigentes de 2“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: cifra/estado fijos; uso oftálmico coincide con la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-danazol-1",
+   "drug": "danazol",
+   "file": "danazol.md",
+   "action": "correct",
+   "claim": "Danazol es un esteroide sintético con actividad androgénica y antigonadotrópica, comercializado en Colombia en cápsulas de 200 mg.",
+   "replacement": "Danazol es un esteroide sintético con actividad androgénica y antigonadotrópica; en los datos del INVIMA figura en cápsulas de 200 mg.",
+   "summary": "„comercializado en cápsulas de 200 mg“ → figura en los datos del INVIMA en cápsulas de 200 mg",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-dronabinol-1",
+   "drug": "dronabinol",
+   "file": "dronabinol.md",
+   "action": "correct",
+   "claim": "Dronabinol (delta-9-tetrahidrocannabinol) es un agonista de los receptores cannabinoides, con registros sanitarios en Colombia que actualmente no se comercializan.",
+   "replacement": "Dronabinol (delta-9-tetrahidrocannabinol) es un agonista de los receptores cannabinoides que figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„registros que actualmente no se comercializan“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo (registros temporalmente no comercializados)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-durvalumab-1",
+   "drug": "durvalumab",
+   "file": "durvalumab.md",
+   "action": "correct",
+   "claim": "Durvalumab es un anticuerpo monoclonal comercializado en Colombia como Imfinzi®; en la licencia local solo figura el nombre del principio activo como texto de indicación, por lo que no se dispone de una indicación aprobada detallada.",
+   "replacement": "Durvalumab es un anticuerpo monoclonal que aparece en los datos del INVIMA como Imfinzi®; en la licencia local solo figura el nombre del principio activo como texto de indicación, por lo que no se dispone de una indicación aprobada detallada.",
+   "summary": "„comercializado en Colombia como Imfinzi®“ → aparece en los datos del INVIMA como Imfinzi®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-ergocalciferol-1",
+   "drug": "ergocalciferol",
+   "file": "ergocalciferol.md",
+   "action": "correct",
+   "claim": "Según los datos compilados, el estado del producto en Colombia es comercializado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„el estado … es comercializado“ → eliminado (la tabla muestra el estado)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo encima de la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-evogliptin-1",
+   "drug": "evogliptin",
+   "file": "evogliptin.md",
+   "action": "correct",
+   "claim": "Evogliptina es un inhibidor de la DPP-4 comercializado en Colombia con el nombre SUGANON®.",
+   "replacement": "Evogliptina es un inhibidor de la DPP-4 que figura en los datos del INVIMA con el nombre SUGANON®.",
+   "summary": "„comercializado como SUGANON®“ → figura en los datos del INVIMA como SUGANON®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-glucagon-1",
+   "drug": "glucagon",
+   "file": "glucagon.md",
+   "action": "correct",
+   "claim": "Glucagón es una hormona peptídica que cuenta con registro sanitario vigente en Colombia.",
+   "replacement": "Glucagón es una hormona peptídica que figura en los datos del INVIMA en Colombia (GLUCAGEN INYECTABLE).",
+   "summary": "„registro sanitario vigente“ → figura en los datos del INVIMA (GLUCAGEN INYECTABLE)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-icatibant-1",
+   "drug": "icatibant",
+   "file": "icatibant.md",
+   "action": "correct",
+   "claim": "Todos los registros listados están vigentes.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Todos los registros listados están vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "ya es falso (ICABAN® figura como Temp. no comerc - Vigente) y es estado fijo",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-insulin_degludec-1",
+   "drug": "insulin_degludec",
+   "file": "insulin_degludec.md",
+   "action": "correct",
+   "claim": "Es importante tener en cuenta que el producto está comercializado en Colombia, con 1 licencia válida de 1, de modo que esta evaluación se limita a la evidencia y no aborda la disponibilidad del producto.",
+   "replacement": "Es importante tener en cuenta que el producto figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia), de modo que esta evaluación se limita a la evidencia y no aborda la disponibilidad del producto.",
+   "summary": "„comercializado, 1 licencia válida de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra/estado fijos (1 de 1)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-lanadelumab-1",
+   "drug": "lanadelumab",
+   "file": "lanadelumab.md",
+   "action": "correct",
+   "claim": "Lanadelumab es un anticuerpo monoclonal que inhibe la calicreína plasmática (KLKB1) y se comercializa en Colombia como TAKHZYRO®.",
+   "replacement": "Lanadelumab es un anticuerpo monoclonal que inhibe la calicreína plasmática (KLKB1) y figura en los datos del INVIMA como TAKHZYRO®.",
+   "summary": "„se comercializa como TAKHZYRO®“ → figura en los datos del INVIMA como TAKHZYRO®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-lanadelumab-2",
+   "drug": "lanadelumab",
+   "file": "lanadelumab.md",
+   "action": "correct",
+   "claim": "El producto tiene un registro sanitario vigente en Colombia.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„un registro sanitario vigente“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo encima de la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-laronidase-1",
+   "drug": "laronidase",
+   "file": "laronidase.md",
+   "action": "correct",
+   "claim": "Laronidasa es una terapia de reemplazo enzimático basada en alfa-L-iduronidasa recombinante, comercializada actualmente en Colombia.",
+   "replacement": "Laronidasa es una terapia de reemplazo enzimático basada en alfa-L-iduronidasa recombinante que figura en los datos del INVIMA en Colombia (ALDURAZYME®).",
+   "summary": "„comercializada actualmente en Colombia“ → figura en los datos del INVIMA (ALDURAZYME®)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-mefenamic_acid-1",
+   "drug": "mefenamic_acid",
+   "file": "mefenamic_acid.md",
+   "action": "correct",
+   "claim": "El ácido mefenámico es un antiinflamatorio no esteroideo (AINE) que inhibe la síntesis de prostaglandinas y se comercializa en Colombia en tabletas de 500 mg.",
+   "replacement": "El ácido mefenámico es un antiinflamatorio no esteroideo (AINE) que inhibe la síntesis de prostaglandinas; en los datos del INVIMA figura en tabletas de 500 mg.",
+   "summary": "„se comercializa en tabletas de 500 mg“ → figura en los datos del INVIMA en tabletas de 500 mg",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-mepolizumab-1",
+   "drug": "mepolizumab",
+   "file": "mepolizumab.md",
+   "action": "correct",
+   "claim": "Mepolizumab es un anticuerpo monoclonal anti-IL-5 comercializado en Colombia como Nucala®; el registro sanitario disponible no detalla la indicación aprobada (solo repite el nombre del principio activo).",
+   "replacement": "Mepolizumab es un anticuerpo monoclonal anti-IL-5 que figura en los datos del INVIMA como Nucala®; el registro sanitario disponible no detalla la indicación aprobada (solo repite el nombre del principio activo).",
+   "summary": "„comercializado como Nucala®“ → figura en los datos del INVIMA como Nucala®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-nitisinone-1",
+   "drug": "nitisinone",
+   "file": "nitisinone.md",
+   "action": "correct",
+   "claim": "- Confirmar la situación regulatoria: el medicamento está comercializado y los 6 registros de 6 están vigentes.",
+   "replacement": "- Confirmar la situación regulatoria (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado y los 6 registros de 6 vigentes“ → confirmar situación (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita la premisa de cifra/estado",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-norepinephrine-1",
+   "drug": "norepinephrine",
+   "file": "norepinephrine.md",
+   "action": "correct",
+   "claim": "No hay ensayos que evalúen norepinefrina en enfermedad pulmonar obstructiva, no existe papel terapéutico establecido como broncodilatador, y los 3 registros sanitarios en Colombia (3 de 3) están vigentes.",
+   "replacement": "No hay ensayos que evalúen norepinefrina en enfermedad pulmonar obstructiva, no existe papel terapéutico establecido como broncodilatador, y el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„3 registros (3 de 3) vigentes“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: cifra/estado fijos",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-ofatumumab-1",
+   "drug": "ofatumumab",
+   "file": "ofatumumab.md",
+   "action": "correct",
+   "claim": "Ofatumumab es un anticuerpo monoclonal anti-CD20 totalmente humano, comercializado en Colombia como KESIMPTA (solución inyectable).",
+   "replacement": "Ofatumumab es un anticuerpo monoclonal anti-CD20 totalmente humano que figura en los datos del INVIMA como KESIMPTA (solución inyectable).",
+   "summary": "„comercializado como KESIMPTA“ → figura en los datos del INVIMA como KESIMPTA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-palivizumab-1",
+   "drug": "palivizumab",
+   "file": "palivizumab.md",
+   "action": "correct",
+   "claim": "- Evaluar la viabilidad regulatoria y comercial, dado que el medicamento está comercializado en este país con 2 registros sanitarios vigentes de 2.",
+   "replacement": "- Evaluar la viabilidad regulatoria y comercial en este país (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado con 2 vigentes de 2“ → viabilidad en este país (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita la premisa de cifra/estado",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-pembrolizumab-1",
+   "drug": "pembrolizumab",
+   "file": "pembrolizumab.md",
+   "action": "correct",
+   "claim": "Pembrolizumab (comercializado como KEYTRUDA®) es un anticuerpo monoclonal que bloquea el receptor PD-1.",
+   "replacement": "Pembrolizumab (KEYTRUDA® en los datos del INVIMA) es un anticuerpo monoclonal que bloquea el receptor PD-1.",
+   "summary": "„comercializado como KEYTRUDA®“ → KEYTRUDA® en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-prasugrel-1",
+   "drug": "prasugrel",
+   "file": "prasugrel.md",
+   "action": "correct",
+   "claim": "Prasugrel es un antiagregante plaquetario de la clase de las tienopiridinas (antagonista del receptor P2Y12), comercializado en Colombia como EFFIENT® 10 MG; el texto de indicación del registro sanitario solo dice \"PRASUGREL\", sin detallar la enfermedad.",
+   "replacement": "Prasugrel es un antiagregante plaquetario de la clase de las tienopiridinas (antagonista del receptor P2Y12) que figura en los datos del INVIMA como EFFIENT® 10 MG; el texto de indicación del registro sanitario solo dice \"PRASUGREL\", sin detallar la enfermedad.",
+   "summary": "„comercializado como EFFIENT® 10 MG“ → figura en los datos del INVIMA como EFFIENT® 10 MG",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-primaquine-1",
+   "drug": "primaquine",
+   "file": "primaquine.md",
+   "action": "correct",
+   "claim": "La primaquina es un antimalárico del grupo de las 8-aminoquinolinas, comercializado en Colombia como tabletas de 15 mg.",
+   "replacement": "La primaquina es un antimalárico del grupo de las 8-aminoquinolinas; en los datos del INVIMA figura como tabletas de 15 mg.",
+   "summary": "„comercializado como tabletas de 15 mg“ → figura en los datos del INVIMA como tabletas de 15 mg",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-propylthiouracil-1",
+   "drug": "propylthiouracil",
+   "file": "propylthiouracil.md",
+   "action": "correct",
+   "claim": "Ambos productos son de Laboratorios Siegfried S.A.S. y los 2 registros están vigentes actualmente.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„Ambos productos … los 2 registros están vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra/estado fijos; el titular no está en la tabla del programa, así que la línea entera se elimina",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-ramucirumab-1",
+   "drug": "ramucirumab",
+   "file": "ramucirumab.md",
+   "action": "correct",
+   "claim": "Ramucirumab es un anticuerpo monoclonal comercializado como CYRAMZA®, cuyo registro sanitario en Colombia no detalla la indicación original (solo repite el nombre del principio activo).",
+   "replacement": "Ramucirumab es un anticuerpo monoclonal que figura en los datos del INVIMA como CYRAMZA®, cuyo registro sanitario en Colombia no detalla la indicación original (solo repite el nombre del principio activo).",
+   "summary": "„comercializado como CYRAMZA®“ → figura en los datos del INVIMA como CYRAMZA®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-ravulizumab-1",
+   "drug": "ravulizumab",
+   "file": "ravulizumab.md",
+   "action": "correct",
+   "claim": "Ravulizumab es un inhibidor del complemento C5 comercializado en Colombia como Ultomiris®.",
+   "replacement": "Ravulizumab es un inhibidor del complemento C5 que figura en los datos del INVIMA como Ultomiris®.",
+   "summary": "„comercializado como Ultomiris®“ → figura en los datos del INVIMA como Ultomiris®",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-rufinamide-1",
+   "drug": "rufinamide",
+   "file": "rufinamide.md",
+   "action": "correct",
+   "claim": " Actualmente existe 1 registro vigente de 1 en Colombia y el medicamento está comercializado.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„1 registro vigente de 1 … comercializado“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra/estado fijos bajo la tabla; la frase del fabricante queda igual",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-rutin-1",
+   "drug": "rutin",
+   "file": "rutin.md",
+   "action": "correct",
+   "claim": " Además, el producto no tiene registros vigentes en Colombia.",
+   "replacement": "",
+   "anchor": "Todas las indicaciones predichas están en nivel L5: son solo predicciones del modelo, sin ensayos clínicos ni literatura que las respalden.",
+   "summary": "„no tiene registros vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: premisa de estado (registros temporalmente no comercializados); la decisión no cambia",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-rutin-2",
+   "drug": "rutin",
+   "file": "rutin.md",
+   "action": "correct",
+   "claim": "- Evaluar la compatibilidad de vía de administración y formulación, dado que no hay registros vigentes",
+   "replacement": "- Evaluar la compatibilidad de vía de administración y formulación",
+   "summary": "„dado que no hay registros vigentes“ → eliminado del pendiente",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita la premisa de estado",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-sulfacetamide-1",
+   "drug": "sulfacetamide",
+   "file": "sulfacetamide.md",
+   "action": "correct",
+   "claim": "Sulfacetamida es una sulfonamida antibacteriana de uso tópico, comercializada en Colombia como solución oftálmica al 10% (SULFAOFTAL®).",
+   "replacement": "Sulfacetamida es una sulfonamida antibacteriana de uso tópico; en los datos del INVIMA figura como solución oftálmica al 10% (SULFAOFTAL®).",
+   "summary": "„comercializada como solución oftálmica al 10%“ → figura en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "comercialización actual (1 registro)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-tafenoquine-1",
+   "drug": "tafenoquine",
+   "file": "tafenoquine.md",
+   "action": "correct",
+   "claim": "- Evaluar la viabilidad regulatoria, dado que no hay registro vigente en Colombia",
+   "replacement": "- Evaluar la viabilidad regulatoria en Colombia",
+   "summary": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita la premisa de estado",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-trifluoperazine-1",
+   "drug": "trifluoperazine",
+   "file": "trifluoperazine.md",
+   "action": "correct",
+   "claim": "Además, no es un reposicionamiento genuino, y los 2 registros colombianos están vigentes (2 de 2 licencias válidas), por lo que el medicamento está comercializado.",
+   "replacement": "Además, no es un reposicionamiento genuino, y el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: cifra/estado fijos",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-venetoclax-1",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "action": "correct",
+   "claim": "Venetoclax está comercializado en Colombia y tiene 1 registro vigente de 1 en total.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„comercializado, 1 registro vigente de 1“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra/estado fijos bajo la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-venetoclax-2",
+   "drug": "venetoclax",
+   "file": "venetoclax.md",
+   "action": "correct",
+   "claim": "En Colombia, venetoclax está comercializado y tiene 1 registro vigente de 1 en total.",
+   "replacement": "En Colombia, venetoclax figura en los datos del INVIMA (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: cifra/estado fijos",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-warfarin-1",
+   "drug": "warfarin",
+   "file": "warfarin.md",
+   "action": "correct",
+   "claim": "- Aclarar la situación regulatoria: la warfarina está comercializada, con 1 registro vigente de 1 en los datos revisados, y la indicación registrada no es específica.",
+   "replacement": "- Aclarar la situación regulatoria: la warfarina figura en los datos revisados del INVIMA y la indicación registrada no es específica.",
+   "summary": "„comercializada, 1 registro vigente de 1“ → figura en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita la cifra/estado",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-ziprasidone-1",
+   "drug": "ziprasidone",
+   "file": "ziprasidone.md",
+   "action": "correct",
+   "claim": " Actualmente no hay registros vigentes de ziprasidona en los datos consultados.",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„no hay registros vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo bajo la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-aminofilina-1",
+   "drug": "aminofilina",
+   "file": "aminofilina.md",
+   "action": "correct",
+   "claim": "Aminofilina es una metilxantina (antagonista de los receptores de adenosina e inhibidor de la fosfodiesterasa) con registro sanitario vigente en Colombia en forma de solución inyectable.",
+   "replacement": "Aminofilina es una metilxantina (antagonista de los receptores de adenosina e inhibidor de la fosfodiesterasa) que figura en los datos del INVIMA en forma de solución inyectable.",
+   "summary": "„registro sanitario vigente … solución inyectable“ → figura en los datos del INVIMA en solución inyectable",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo; 1 registro Vigente y 1 Temp. no comerc",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-atezolizumab-1",
+   "drug": "atezolizumab",
+   "file": "atezolizumab.md",
+   "action": "correct",
+   "claim": "Estado: vigente, producto de un solo principio activo.",
+   "replacement": "Producto de un solo principio activo; el estado actual de cada registro figura en la tabla anterior.",
+   "summary": "„Estado: vigente“ → estado en la tabla anterior",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo bajo la tabla (2 registros TECENTRIQ®)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-bepotastine-1",
+   "drug": "bepotastine",
+   "file": "bepotastine.md",
+   "action": "correct",
+   "claim": "En Colombia el medicamento figura como comercializado.",
+   "replacement": "El estado de sus registros sanitarios en Colombia figura en la tabla de Información de Mercado en Colombia.",
+   "summary": "„figura como comercializado“ → estado en la tabla de mercado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo; solo 1 de 4 registros está Vigente",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-dihydrocodeine-1",
+   "drug": "dihydrocodeine",
+   "file": "dihydrocodeine.md",
+   "action": "correct",
+   "claim": "La predicción se basa solo en el modelo (nivel L5), sin ensayos ni literatura, y no existen productos vigentes en Colombia.",
+   "replacement": "La predicción se basa solo en el modelo (nivel L5), sin ensayos ni literatura.",
+   "summary": "„no existen productos vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "ya es falso (4 registros vigentes); justificación: se quita solo la premisa",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-eculizumab-1",
+   "drug": "eculizumab",
+   "file": "eculizumab.md",
+   "action": "correct",
+   "claim": "- Aclarar la situación regulatoria en Colombia (3 de 3 registros vigentes)",
+   "replacement": "- Aclarar la situación regulatoria en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia)",
+   "summary": "„(3 de 3 registros vigentes)“ → ver Resumen rápido y tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: cifra/estado fijos",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-fluorescein-1",
+   "drug": "fluorescein",
+   "file": "fluorescein.md",
+   "action": "correct",
+   "claim": ", dado que el medicamento está comercializado en este país con 2 licencias válidas de 2",
+   "replacement": "",
+   "anchor": "<!-- licenses:end -->",
+   "summary": "„comercializado con 2 licencias válidas de 2“ → eliminado del pendiente",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "pendiente: se quita la premisa de cifra/estado; queda „… y la situación regulatoria“",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-imiglucerase-1",
+   "drug": "imiglucerase",
+   "file": "imiglucerase.md",
+   "action": "correct",
+   "claim": "Además, en Colombia el medicamento está comercializado y los 3 registros sanitarios están vigentes (3 de 3).",
+   "replacement": "Además, el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado, 3 de 3 vigentes“ → figura en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: cifra/estado fijos",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-isosorbide_dinitrate-1",
+   "drug": "isosorbide_dinitrate",
+   "file": "isosorbide_dinitrate.md",
+   "action": "correct",
+   "claim": "El dinitrato de isosorbida es un nitrato vasodilatador que cuenta con un registro sanitario vigente en Colombia (INVIMA), cuyo texto solo menciona el nombre del principio activo y no detalla la indicación.",
+   "replacement": "El dinitrato de isosorbida es un nitrato vasodilatador que figura en los datos del INVIMA en Colombia, cuyo registro solo menciona el nombre del principio activo y no detalla la indicación.",
+   "summary": "„un registro sanitario vigente“ → figura en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo; 1 Vigente y 1 Temp. no comerc",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-itopride-1",
+   "drug": "itopride",
+   "file": "itopride.md",
+   "action": "correct",
+   "claim": "- Evaluar la viabilidad regulatoria, dado que no existe un producto vigente en el mercado colombiano",
+   "replacement": "- Evaluar la viabilidad regulatoria en Colombia",
+   "summary": "„no existe un producto vigente“ → viabilidad regulatoria en Colombia",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "ya es falso (1 registro Vigente); pendiente: se quita la premisa",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-miconazole-1",
+   "drug": "miconazole",
+   "file": "miconazole.md",
+   "action": "correct",
+   "claim": "Miconazol es un antifúngico de la clase de los imidazoles, con registro sanitario vigente en Colombia.",
+   "replacement": "Miconazol es un antifúngico de la clase de los imidazoles que figura en los datos del INVIMA en Colombia.",
+   "summary": "„registro sanitario vigente“ → figura en los datos del INVIMA",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "estado fijo (1 registro Vigente)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-prednisolone-1",
+   "drug": "prednisolone",
+   "file": "prednisolone.md",
+   "action": "correct",
+   "claim": "Sin embargo, no hay ensayos clínicos registrados, la evidencia no ha sido verificada con textos completos y no existen registros sanitarios vigentes en Colombia.",
+   "replacement": "Sin embargo, no hay ensayos clínicos registrados y la evidencia no ha sido verificada con textos completos.",
+   "summary": "„no existen registros vigentes“ → eliminado",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "ya es falso (17 registros vigentes); justificación: se quita solo la premisa",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201s-tropicamide-1",
+   "drug": "tropicamide",
+   "file": "tropicamide.md",
+   "action": "correct",
+   "claim": "está comercializado en Colombia con 4 registros vigentes, pero solo existe en forma oftálmica",
+   "replacement": "figura en los datos del INVIMA en Colombia solo en forma oftálmica",
+   "summary": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "justificación: cifra/estado fijos; forma oftálmica coincide con la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }

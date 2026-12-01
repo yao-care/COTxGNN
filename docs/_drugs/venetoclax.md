@@ -92,7 +92,11 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 
 <!-- licenses:end -->
 
-Venetoclax está comercializado en Colombia y tiene 1 registro vigente de 1 en total.
+<!-- review:begin co-lic-20261201s-venetoclax-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Venetoclax está comercializado en Colombia y tiene 1 registro vigente de 1 en total." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-venetoclax-1 -->
 
 ---
 
@@ -144,7 +148,13 @@ Venetoclax está comercializado en Colombia y tiene 1 registro vigente de 1 en t
 **Decisión: Hold**
 
 **Justificación:**
-En Colombia, venetoclax está comercializado y tiene 1 registro vigente de 1 en total.
+En Colombia, venetoclax figura en los datos del INVIMA (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
+
+<!-- review:begin co-lic-20261201s-venetoclax-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "En Colombia, venetoclax está comercializado y tiene 1 registro vigente de 1 en total." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-venetoclax-2 -->
 
 **Para avanzar se necesita:**
 - Obtener y analizar el prospecto del INVIMA (advertencias, contraindicaciones e indicaciones aprobadas) para completar la evaluación de seguridad.
@@ -169,6 +179,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "el registro está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-01 | „comercializado, 1 registro vigente de 1“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

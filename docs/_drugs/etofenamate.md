@@ -38,12 +38,12 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Etofenamato es un antiinflamatorio no esteroideo (AINE) del grupo de los fenamatos, comercializado en Colombia como solución inyectable y gel tópico; el texto de su registro sanitario solo indica el nombre del principio activo, sin detallar una indicación clínica.
+Etofenamato es un antiinflamatorio no esteroideo (AINE) del grupo de los fenamatos, que figura en los datos del INVIMA como solución inyectable y gel tópico; el texto de su registro sanitario solo indica el nombre del principio activo, sin detallar una indicación clínica.
 El modelo TxGNN predice que podría ser efectivo para **espondilitis anquilosante**, pero no hay **ningún ensayo clínico** y solo **1 publicación** (un estudio farmacocinético) que no evalúa directamente esta enfermedad.
 
 <!-- review:begin co-lic-20261125-etofenamate-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "comercializado en Colombia como solución inyectable;" Corregido según los datos del INVIMA: además de la solución inyectable hay registros de gel tópico (RHEUMON® GEL, RHEUMON® FORTE GEL). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "comercializado en Colombia como solución inyectable;" Corregido según los datos del INVIMA: además de la solución inyectable hay registros de gel tópico (RHEUMON® GEL, RHEUMON® FORTE GEL). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-etofenamate-1 -->
 
@@ -143,7 +143,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "La lista puede ser parcial: se registra al menos 1 registro sanitario." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «inyectable» → «inyectable y gel tópico» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «inyectable» → «inyectable y gel tópico» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «(la presentación registrada es inyectable, mientras que» → «(las presentaciones registradas son solución inyectable y gel tópico;» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->

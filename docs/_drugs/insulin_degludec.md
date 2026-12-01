@@ -64,7 +64,13 @@ Según la sección «Mechanism of Action» de la información de prescripción a
 
 En la diabetes tipo 1 existe una deficiencia absoluta de insulina, por lo que el reemplazo con insulina basal es la base del tratamiento. El mecanismo es el mismo que el de su uso aprobado (control glucémico en diabetes), por lo que la predicción del modelo es coherente y no constituye un reposicionamiento propiamente dicho.
 
-Esto concuerda con el alto puntaje de TxGNN (0.9923) y con la abundante evidencia clínica disponible. Es importante tener en cuenta que el producto está comercializado en Colombia, con 1 licencia válida de 1, de modo que esta evaluación se limita a la evidencia y no aborda la disponibilidad del producto.
+Esto concuerda con el alto puntaje de TxGNN (0.9923) y con la abundante evidencia clínica disponible. Es importante tener en cuenta que el producto figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia), de modo que esta evaluación se limita a la evidencia y no aborda la disponibilidad del producto.
+
+<!-- review:begin co-lic-20261201s-insulin_degludec-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Es importante tener en cuenta que el producto está comercializado en Colombia, con 1 licencia válida de 1, de modo que esta evaluación se limita a la evidencia y no aborda la disponibilidad del producto." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-insulin_degludec-1 -->
 
 ---
 
@@ -173,6 +179,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tresiba (insulin degludec) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e8ccd2f4-6ba9-4839-87f8-4742dc9b1c17) |
 | 2026-11-25 | Eliminado: «confirmar si existe o se puede solicitar un registro sanitario…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado, 1 licencia válida de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

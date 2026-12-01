@@ -94,6 +94,12 @@ Se muestran los 2 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lic-20261201s-fluorescein-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: ", dado que el medicamento está comercializado en este país con 2 licencias válidas de 2" Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-fluorescein-1 -->
+
 ---
 
 ## Consideraciones de Seguridad
@@ -119,7 +125,7 @@ La predicción para Angina de Prinzmetal se basa solo en el modelo (L5), sin ens
 - Datos del mecanismo de acción (consulta a DrugBank)
 - Advertencias y contraindicaciones del prospecto de INVIMA, necesarias para cualquier evaluación de seguridad
 - Un fundamento farmacológico o preclínico que justifique un uso terapéutico de la fluoresceína, hoy inexistente
-- Evaluar la compatibilidad de vía de administración (actualmente solo existe solución inyectable) y la situación regulatoria, dado que el medicamento está comercializado en este país con 2 licencias válidas de 2
+- Evaluar la compatibilidad de vía de administración (actualmente solo existe solución inyectable) y la situación regulatoria
 
 <!-- review:begin log -->
 
@@ -131,6 +137,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Además, el producto no tiene registros sanitarios vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ak-Fluor (fluorescein) prescribing information, Long Grove Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=73511e79-c050-4dc0-aa2f-a79ed320b5b0) |
+| 2026-12-01 | „comercializado con 2 licencias válidas de 2“ → eliminado del pendiente | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

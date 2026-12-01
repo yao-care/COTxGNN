@@ -92,11 +92,11 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 
 <!-- licenses:end -->
 
-El único registro (GlaxoSmithKline Colombia S.A.) figura como temporalmente no comercializado, por lo que actualmente no hay producto comercializado en Colombia.
+El estado actual del registro sanitario de tafenoquina (KOZENIS 50 MG) figura en la tabla anterior y en el Resumen rápido.
 
 <!-- review:begin co-lic-20261125b-tafenoquine-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por lo que actualmente no hay producto vigente en el mercado colombiano." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por lo que actualmente no hay producto vigente en el mercado colombiano." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-tafenoquine-1 -->
 
@@ -121,11 +121,11 @@ Para advertencias y contraindicaciones, consultar el prospecto.
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se basa solo en el puntaje del modelo (nivel L5), sin ensayos, literatura ni mecanismo plausible documentado. Además, su único registro sanitario en Colombia figura como temporalmente no comercializado.
+La predicción se basa solo en el puntaje del modelo (nivel L5), sin ensayos, literatura ni mecanismo plausible documentado. Además, el estado actual de su registro sanitario en Colombia figura en el Resumen rápido y en la tabla de Información de Mercado en Colombia.
 
 <!-- review:begin co-lic-20261125b-tafenoquine-2 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Además, el único registro sanitario en Colombia está cancelado." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, el único registro sanitario en Colombia está cancelado." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-tafenoquine-2 -->
 
@@ -133,8 +133,14 @@ La predicción se basa solo en el puntaje del modelo (nivel L5), sin ensayos, li
 - Obtener datos del mecanismo de acción (consulta a DrugBank) y analizar su vínculo con la biología de KIT/mastocitos
 - Realizar una revisión de literatura preclínica sobre tafenoquina u 8-aminoquinolinas en mastocitosis
 - Obtener y revisar el prospecto (advertencias y contraindicaciones) para el cribado de seguridad
-- Evaluar la viabilidad regulatoria, dado que no hay registro vigente en Colombia
+- Evaluar la viabilidad regulatoria en Colombia
 - Revisar el significado de la advertencia de interacciones mayores antes de cualquier consideración clínica
+
+<!-- review:begin co-lic-20261201s-tafenoquine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la viabilidad regulatoria, dado que no hay registro vigente en Colombia" Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-tafenoquine-1 -->
 
 <!-- review:begin log -->
 
@@ -145,8 +151,9 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Arakoda (tafenoquine) prescribing information, 60 Degrees Pharmaceuticals, INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=299e49d8-470f-4779-a010-4a1ee0e0c6cd) |
-| 2026-11-25 | «El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por…» → «El único registro (GlaxoSmithKline Colombia S.A.) figura como…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «El único registro (GlaxoSmithKline Colombia S.A.) está cancelado, por…» → «El único registro (GlaxoSmithKline Colombia S.A.) figura como…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en Colombia figura como…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „dado que no hay registro vigente“ → viabilidad regulatoria en Colombia | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

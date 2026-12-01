@@ -39,8 +39,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Aminofilina es una metilxantina (antagonista de los receptores de adenosina e inhibidor de la fosfodiesterasa) con registro sanitario vigente en Colombia en forma de solución inyectable.
+Aminofilina es una metilxantina (antagonista de los receptores de adenosina e inhibidor de la fosfodiesterasa) que figura en los datos del INVIMA en forma de solución inyectable.
 El modelo TxGNN predice que podría ser útil para el **trastorno de migraña (migraine disorder)**, pero actualmente no hay ensayos clínicos registrados y solo se dispone de **4 publicaciones** (una revisión narrativa de 2023, dos reportes de caso y una revisión antigua de 1964).
+
+<!-- review:begin co-lic-20261201s-aminofilina-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Aminofilina es una metilxantina (antagonista de los receptores de adenosina e inhibidor de la fosfodiesterasa) con registro sanitario vigente en Colombia en forma de solución inyectable." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-aminofilina-1 -->
 
 ## Resumen Rápido
 
@@ -110,11 +116,12 @@ Ningún estudio citado evalúa directamente la aminofilina como tratamiento de l
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: aminophylline prescribing information, Medical Purchasing Solutions, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=52bbc6cd-4baf-7859-e063-6394a90ac87d) |
+| 2026-12-01 | „registro sanitario vigente … solución inyectable“ → figura en los datos del INVIMA en solución inyectable | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

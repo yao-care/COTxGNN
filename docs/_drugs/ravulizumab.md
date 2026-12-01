@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Ravulizumab es un inhibidor del complemento C5 comercializado en Colombia como Ultomiris®. En el registro sanitario disponible no consta un texto de indicación aprobada, solo el nombre del principio activo.
+Ravulizumab es un inhibidor del complemento C5 que figura en los datos del INVIMA como Ultomiris®. En el registro sanitario disponible no consta un texto de indicación aprobada, solo el nombre del principio activo.
 El modelo TxGNN predice que podría ser efectivo para **neutropenia congénita grave autosómica recesiva por deficiencia de G6PC3**, pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: se trata solo de una predicción computacional.
+
+<!-- review:begin co-lic-20261201s-ravulizumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ravulizumab es un inhibidor del complemento C5 comercializado en Colombia como Ultomiris®." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-ravulizumab-1 -->
 
 ---
 
@@ -126,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Aclarar la indicación aprobada original y la situación regulatoria del registro cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
+| 2026-12-01 | „comercializado como Ultomiris®“ → figura en los datos del INVIMA como Ultomiris® | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

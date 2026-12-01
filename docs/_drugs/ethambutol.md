@@ -110,11 +110,11 @@ Para advertencias y contraindicaciones oficiales, consultar el prospecto.
 **Decisión: Hold**
 
 **Justificación:**
-No existen ensayos clínicos y la única publicación es una serie de casos de tuberculosis laríngea en la que el etambutol formaba parte de un esquema combinado. No hay base mecanística para tratar la epiglotitis bacteriana habitual, y sus registros sanitarios locales figuran como temporalmente no comercializados.
+No existen ensayos clínicos y la única publicación es una serie de casos de tuberculosis laríngea en la que el etambutol formaba parte de un esquema combinado. No hay base mecanística para tratar la epiglotitis bacteriana habitual, y el estado actual de sus registros sanitarios locales figura en el Resumen rápido y en la tabla de Información de Mercado en Colombia.
 
 <!-- review:begin co-lic-20261125-ethambutol-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "y el producto local tiene su único registro cancelado." Corregido según los datos del INVIMA: los registros sanitarios con etambutol figuran como «Temp. no comerc - Vigente» y no hay uno solo (incluye la combinación FORECOX-TRAC). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "y el producto local tiene su único registro cancelado." Corregido según los datos del INVIMA: los registros sanitarios con etambutol figuran como «Temp. no comerc - Vigente» y no hay uno solo (incluye la combinación FORECOX-TRAC). Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-ethambutol-1 -->
 
@@ -132,7 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-25 | «el producto local tiene su único registro cancelado» → «sus registros sanitarios locales figuran como temporalmente no comerci…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «el producto local tiene su único registro cancelado» → «sus registros sanitarios locales figuran como temporalmente no comerci…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

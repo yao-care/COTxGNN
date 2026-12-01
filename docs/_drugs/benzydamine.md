@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Benzidamina es un agente de acción local con propiedades antiinflamatorias, analgésicas y anestésicas locales, comercializado en Colombia como solución bucal.
+Benzidamina es un agente de acción local con propiedades antiinflamatorias, analgésicas y anestésicas locales; en los datos del INVIMA figura como solución bucal.
 El modelo TxGNN predice que podría ser efectivo para **hiperplasia prostática benigna (HPB)**,
 pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dirección; se trata únicamente de una predicción computacional.
+
+<!-- review:begin co-lic-20261201s-benzydamine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Benzidamina es un agente de acción local con propiedades antiinflamatorias, analgésicas y anestésicas locales, comercializado en Colombia como solución bucal." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-benzydamine-1 -->
 
 ---
 
@@ -125,6 +131,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "El único registro existente, fabricado por Laboratorios Remo S.A.S., está cancelado; no hay productos vigentes en el mercado colombiano" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "y su único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL12610 (benzydamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL12610) |
+| 2026-12-01 | „comercializado como solución bucal“ → figura en los datos del INVIMA como solución bucal | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

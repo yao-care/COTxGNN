@@ -73,8 +73,8 @@
     "i": "anxiety disorder",
     "lt": 2,
     "lv": 0,
-    "r": 3,
-    "rs": "«el único registro sanitario colombiano está cancelado» → «sus registros sanitarios en Colombia figuran como…",
+    "r": 4,
+    "rs": "„dado que no hay registro vigente“ → vía regulatoria en Colombia (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -139,8 +139,8 @@
     "i": "follicular lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„comercializado como KESIMPTA“ → figura en los datos del INVIMA como KESIMPTA",
     "x": 0
    },
    {
@@ -315,8 +315,8 @@
     "i": "Trastorno de cefalea",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„se comercializa en tabletas de 500 mg“ → figura en los datos del INVIMA en tabletas de 500 mg",
     "x": 0
    },
    {
@@ -348,8 +348,8 @@
     "i": "alopecia areata",
     "lt": 0,
     "lv": 17,
-    "r": 3,
-    "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
+    "r": 4,
+    "rs": "„no existen registros vigentes“ → eliminado",
     "x": 0
    },
    {
@@ -1013,8 +1013,8 @@
     "i": "acné",
     "lt": 3,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
+    "r": 4,
+    "rs": "„registro sanitario vigente“ → figura en los datos del INVIMA",
     "x": 0
    },
    {
@@ -1035,8 +1035,8 @@
     "i": "obstructive lung disease",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Eliminado: \"dado que no hay registros vigentes en Colombia\"",
+    "r": 3,
+    "rs": "„3 registros (3 de 3) vigentes“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -1101,8 +1101,8 @@
     "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Eliminado: «El fármaco tampoco tiene registro vigente en Colombia.»",
+    "r": 4,
+    "rs": "„Ambos productos … los 2 registros están vigentes“ → eliminado",
     "x": 0
    },
    {
@@ -1223,7 +1223,7 @@
   "with_current": 490,
   "none_current": 9,
   "without_data": 73,
-  "with_reviews": 476,
+  "with_reviews": 480,
   "rows": [
    {
     "t": "Acyclovir",
@@ -3135,8 +3135,8 @@
     "i": "renal tubular acidosis",
     "lt": 6,
     "lv": 6,
-    "r": 3,
-    "rs": "Eliminado: \"no hay registros vigentes en Colombia y\"",
+    "r": 4,
+    "rs": "„comercializado y los 6 registros de 6 vigentes“ → confirmar situación (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -3575,8 +3575,8 @@
     "i": "Síndrome de braquiolmia-amelogénesis imperfecta",
     "lt": 4,
     "lv": 4,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Los 4 registros … están vigentes“ → eliminado (la tabla muestra el estado)",
     "x": 0
    },
    {
@@ -3630,8 +3630,8 @@
     "i": "colobomatous microphthalmia-rhizomelic dysplasia syndrome",
     "lt": 4,
     "lv": 4,
-    "r": 3,
-    "rs": "Eliminado: \"dado que no hay registros vigentes (renovar o tramitar un nuevo registro)\"",
+    "r": 4,
+    "rs": "„comercializado, 4 registros vigentes de 4“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -3696,8 +3696,8 @@
     "i": "nasal cavity disease",
     "lt": 4,
     "lv": 4,
-    "r": 2,
-    "rs": "Eliminado: \"en Colombia contaba con registros sanitarios cuyo texto de indicación solo dice \"DIHIDROCODEINA\"…",
+    "r": 3,
+    "rs": "„no existen productos vigentes“ → eliminado",
     "x": 0
    },
    {
@@ -3784,8 +3784,8 @@
     "i": "Serpinopatía con polimerización tóxica de serpinas",
     "lt": 5,
     "lv": 4,
-    "r": 1,
-    "rs": "Eliminado: \"Los datos de registros pueden ser parciales.\"",
+    "r": 2,
+    "rs": "„Todos los registros listados están vigentes“ → eliminado",
     "x": 0
    },
    {
@@ -3894,8 +3894,8 @@
     "i": "cauda equina syndrome",
     "lt": 5,
     "lv": 4,
-    "r": 3,
-    "rs": "Número de registros vigentes: 3 → 4",
+    "r": 4,
+    "rs": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
     "x": 0
    },
    {
@@ -3927,8 +3927,8 @@
     "i": "Gota",
     "lt": 3,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„Los tres registros … están vigentes“ → eliminado",
     "x": 0
    },
    {
@@ -4015,8 +4015,8 @@
     "i": "cyclic hematopoiesis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
-    "rs": "Eliminado: \"Además, los tres registros sanitarios en Colombia están cancelados\"",
+    "r": 3,
+    "rs": "„(3 de 3 registros vigentes)“ → ver Resumen rápido y tabla",
     "x": 0
    },
    {
@@ -4092,8 +4092,8 @@
     "i": "Hurler syndrome",
     "lt": 3,
     "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„comercializado, 3 de 3 vigentes“ → figura en los datos del INVIMA",
     "x": 0
    },
    {
@@ -4378,8 +4378,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„Estado: vigente“ → estado en la tabla anterior",
     "x": 0
    },
    {
@@ -4510,8 +4510,8 @@
     "i": "cauda equina syndrome",
     "lt": 2,
     "lv": 2,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„comercializado, 2 vigentes de 2“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -4686,8 +4686,8 @@
     "i": "Prinzmetal angina",
     "lt": 2,
     "lv": 2,
-    "r": 2,
-    "rs": "Eliminado: \"Además, el producto no tiene registros sanitarios vigentes en Colombia\"",
+    "r": 3,
+    "rs": "„comercializado con 2 licencias válidas de 2“ → eliminado del pendiente",
     "x": 0
    },
    {
@@ -5005,8 +5005,8 @@
     "i": "benign neoplasm of tongue",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Eliminado: \"y están cancelados, por lo que actualmente no hay productos vigentes con este principio activo\"",
+    "r": 4,
+    "rs": "„comercializado con 2 vigentes de 2“ → viabilidad en este país (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -5203,8 +5203,8 @@
     "i": "manic bipolar affective disorder",
     "lt": 2,
     "lv": 2,
-    "r": 3,
-    "rs": "Eliminado: \"y están cancelados; no hay registros vigentes\"",
+    "r": 4,
+    "rs": "„2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -5302,8 +5302,8 @@
     "i": "Trastorno de migraña",
     "lt": 2,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„registro sanitario vigente … solución inyectable“ → figura en los datos del INVIMA en solución inyectable",
     "x": 0
    },
    {
@@ -5346,8 +5346,8 @@
     "i": "Tumor relacionado con el herpesvirus humano 8",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„se comercializa en Colombia como BAVENCIO®“ → figura en los datos del INVIMA como BAVENCIO®",
     "x": 0
    },
    {
@@ -5379,8 +5379,8 @@
     "i": "thrombocytopenia due to immune destruction",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"Además, el único registro sanitario en Colombia está cancelado\"",
+    "r": 4,
+    "rs": "„comercializado en Colombia como FASENRA®“ → figura en los datos del INVIMA como FASENRA®",
     "x": 0
    },
    {
@@ -5390,8 +5390,8 @@
     "i": "benign prostatic hyperplasia (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"y su único registro sanitario en Colombia está cancelado\"",
+    "r": 4,
+    "rs": "„comercializado como solución bucal“ → figura en los datos del INVIMA como solución bucal",
     "x": 0
    },
    {
@@ -5500,8 +5500,8 @@
     "i": "Esclerodermia difusa",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„con registro sanitario vigente“ → figura en los datos del INVIMA",
     "x": 0
    },
    {
@@ -5566,8 +5566,8 @@
     "i": "amenorrea",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„comercializado en cápsulas de 200 mg“ → figura en los datos del INVIMA en cápsulas de 200 mg",
     "x": 0
    },
    {
@@ -5621,8 +5621,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„comercializado en Colombia como Imfinzi®“ → aparece en los datos del INVIMA como Imfinzi®",
     "x": 0
    },
    {
@@ -5643,8 +5643,8 @@
     "i": "Displasia acromesomélica tipo Campailla-Martinelli",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"Se registró al menos 1 registro sanitario vigente; la lista puede ser parcial.\"",
+    "r": 3,
+    "rs": "„el estado … es comercializado“ → eliminado (la tabla muestra el estado)",
     "x": 0
    },
    {
@@ -5666,7 +5666,7 @@
     "lt": 3,
     "lv": 1,
     "r": 3,
-    "rs": "«(la presentación registrada es inyectable, mientras que» → «(las presentaciones registradas son solución…",
+    "rs": "«inyectable» → «inyectable y gel tópico»",
     "x": 0
    },
    {
@@ -5676,8 +5676,8 @@
     "i": "opsismodysplasia",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Eliminado: «(cancelación del registro)»",
+    "r": 5,
+    "rs": "„comercializado como SUGANON®“ → figura en los datos del INVIMA como SUGANON®",
     "x": 0
    },
    {
@@ -5775,8 +5775,8 @@
     "i": "Síndrome del intestino irritable",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 2,
+    "rs": "„registro sanitario vigente“ → figura en los datos del INVIMA (GLUCAGEN INYECTABLE)",
     "x": 0
    },
    {
@@ -5874,8 +5874,8 @@
     "i": "autoimmune oophoritis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: «confirmar si existe o se puede solicitar un registro sanitario…»",
+    "r": 4,
+    "rs": "„comercializado, 1 licencia válida de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -5940,8 +5940,8 @@
     "i": "alopecia",
     "lt": 2,
     "lv": 1,
-    "r": 4,
-    "rs": "«adecuada, ya que la única forma registrada es sublingual» → «adecuada»",
+    "r": 5,
+    "rs": "„un registro sanitario vigente“ → figura en los datos del INVIMA",
     "x": 0
    },
    {
@@ -5951,8 +5951,8 @@
     "i": "small bowel Crohn disease",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"el único registro sanitario en Colombia está cancelado, y\"",
+    "r": 3,
+    "rs": "„no existe un producto vigente“ → viabilidad regulatoria en Colombia",
     "x": 0
    },
    {
@@ -5962,8 +5962,8 @@
     "i": "Serpinopatía con polimerización tóxica de serpinas",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Eliminado: \"La lista puede ser parcial.\"",
+    "r": 3,
+    "rs": "„un registro sanitario vigente“ → eliminado",
     "x": 0
    },
    {
@@ -5973,8 +5973,8 @@
     "i": "Síndrome de Sanfilippo",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"Situación regulatoria vigente en Colombia (registro cancelado)\"",
+    "r": 3,
+    "rs": "„comercializada actualmente en Colombia“ → figura en los datos del INVIMA (ALDURAZYME®)",
     "x": 0
    },
    {
@@ -6050,8 +6050,8 @@
     "i": "thrombocytopenia due to immune destruction",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"dado que el registro está cancelado\"",
+    "r": 3,
+    "rs": "„comercializado como Nucala®“ → figura en los datos del INVIMA como Nucala®",
     "x": 0
    },
    {
@@ -6149,8 +6149,8 @@
     "i": "fibromatosis, gingival",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Eliminado: \"Además, el único registro sanitario en Colombia está cancelado\"",
+    "r": 2,
+    "rs": "„comercializado como KEYTRUDA®“ → KEYTRUDA® en los datos del INVIMA",
     "x": 0
    },
    {
@@ -6226,8 +6226,8 @@
     "i": "pulmonary hypertension",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"Aclarar la situación del registro cancelado (EFFIENT® 10 MG) y la disponibilidad real del fármaco…",
+    "r": 4,
+    "rs": "„comercializado como EFFIENT® 10 MG“ → figura en los datos del INVIMA como EFFIENT® 10 MG",
     "x": 0
    },
    {
@@ -6237,8 +6237,8 @@
     "i": "Miasis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"dado que el único registro está cancelado\"",
+    "r": 4,
+    "rs": "„comercializado como tabletas de 15 mg“ → figura en los datos del INVIMA como tabletas de 15 mg",
     "x": 0
    },
    {
@@ -6292,8 +6292,8 @@
     "i": "uterine ligament adenocarcinoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Eliminado: \"el único registro sanitario en Colombia está cancelado y\"",
+    "r": 2,
+    "rs": "„comercializado como CYRAMZA®“ → figura en los datos del INVIMA como CYRAMZA®",
     "x": 0
    },
    {
@@ -6325,8 +6325,8 @@
     "i": "autosomal recessive severe congenital neutropenia due to G6PC3 deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"Aclarar la indicación aprobada original y la situación regulatoria del registro cancelado\"",
+    "r": 4,
+    "rs": "„comercializado como Ultomiris®“ → figura en los datos del INVIMA como Ultomiris®",
     "x": 0
    },
    {
@@ -6391,8 +6391,8 @@
     "i": "perioral myoclonia with absences",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "«Evaluar la viabilidad de reactivar o tramitar un nuevo registro…» → «Evaluar la compatibilidad»",
+    "r": 4,
+    "rs": "„1 registro vigente de 1 … comercializado“ → eliminado",
     "x": 0
    },
    {
@@ -6413,8 +6413,8 @@
     "i": "postinfectious vasculitis",
     "lt": 1,
     "lv": 1,
-    "r": 4,
-    "rs": "Eliminado: \"dado que no existe registro vigente\"",
+    "r": 5,
+    "rs": "„comercializada como solución oftálmica al 10%“ → figura en los datos del INVIMA",
     "x": 0
    },
    {
@@ -6567,8 +6567,8 @@
     "i": "Hodgkins lymphoma",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"el registro está cancelado y\"",
+    "r": 4,
+    "rs": "„comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -6600,8 +6600,8 @@
     "i": "heparin cofactor 2 deficiency",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "Eliminado: \"el único registro sanitario en Colombia está cancelado y\"",
+    "r": 4,
+    "rs": "„comercializada, 1 registro vigente de 1“ → figura en los datos del INVIMA",
     "x": 0
    },
    {
@@ -6633,8 +6633,8 @@
     "i": "Trastorno de migraña",
     "lt": 4,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "„registros que actualmente no se comercializan“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -6688,8 +6688,8 @@
     "i": "breast fibrocystic disease",
     "lt": 2,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "„dado que no hay registros vigentes“ → eliminado del pendiente",
     "x": 0
    },
    {
@@ -6699,8 +6699,8 @@
     "i": "Mastocitosis sistémica indolente",
     "lt": 1,
     "lv": 0,
-    "r": 3,
-    "rs": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en…",
+    "r": 4,
+    "rs": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
     "x": 0
    },
    {
@@ -6710,8 +6710,8 @@
     "i": "Tricotilomanía",
     "lt": 1,
     "lv": 0,
-    "r": 3,
-    "rs": "«ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no…",
+    "r": 4,
+    "rs": "„no hay registros vigentes“ → eliminado",
     "x": 0
    }
   ],

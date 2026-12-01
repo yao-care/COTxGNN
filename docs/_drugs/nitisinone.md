@@ -135,8 +135,14 @@ La predicción se basa únicamente en el modelo (nivel L5), sin ensayos ni publi
 - Obtener y revisar el prospecto de INVIMA (advertencias y contraindicaciones), un vacío de información que bloquea la evaluación de seguridad.
 - Confirmar el mecanismo de acción con fuentes como DrugBank.
 - Revisar la literatura sobre tubulopatía en tirosinemia tipo 1 tratada con nitisinona, para evaluar el efecto indirecto.
-- Confirmar la situación regulatoria: el medicamento está comercializado y los 6 registros de 6 están vigentes.
+- Confirmar la situación regulatoria (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 - Si se continúa, plantear estudios preclínicos o de mecanismo antes de cualquier ensayo clínico.
+
+<!-- review:begin co-lic-20261201s-nitisinone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Confirmar la situación regulatoria: el medicamento está comercializado y los 6 registros de 6 están vigentes." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-nitisinone-1 -->
 
 <!-- review:begin log -->
 
@@ -149,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y están **cancelados**; no hay productos vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "(Se muestran 5 de los 6 registros; el sexto, 20110232, NITISOR® 5 MG cápsulas, también está cancelado.)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "no hay registros vigentes en Colombia y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado y los 6 registros de 6 vigentes“ → confirmar situación (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

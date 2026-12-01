@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-Ramucirumab es un anticuerpo monoclonal comercializado como CYRAMZA®, cuyo registro sanitario en Colombia no detalla la indicación original (solo repite el nombre del principio activo).
+Ramucirumab es un anticuerpo monoclonal que figura en los datos del INVIMA como CYRAMZA®, cuyo registro sanitario en Colombia no detalla la indicación original (solo repite el nombre del principio activo).
 El modelo TxGNN predice que podría ser efectivo para **adenocarcinoma del ligamento uterino**, con un puntaje muy alto.
 Actualmente **no hay ensayos clínicos ni publicaciones** en los datos compilados que respalden esta dirección, por lo que la evidencia se limita a la predicción del modelo.
+
+<!-- review:begin co-lic-20261201s-ramucirumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ramucirumab es un anticuerpo monoclonal comercializado como CYRAMZA®, cuyo registro sanitario en Colombia no detalla la indicación original (solo repite el nombre del principio activo)." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-ramucirumab-1 -->
 
 ---
 
@@ -165,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado como CYRAMZA®“ → figura en los datos del INVIMA como CYRAMZA® | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

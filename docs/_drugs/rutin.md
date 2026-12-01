@@ -96,14 +96,40 @@ No se encontraron interacciones farmacológicas registradas en los datos compila
 **Decisión: Hold**
 
 **Justificación:**
-Todas las indicaciones predichas están en nivel L5: son solo predicciones del modelo, sin ensayos clínicos ni literatura que las respalden. Además, el producto no tiene registros vigentes en Colombia.
+Todas las indicaciones predichas están en nivel L5: son solo predicciones del modelo, sin ensayos clínicos ni literatura que las respalden.
+
+<!-- review:begin co-lic-20261201s-rutin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, el producto no tiene registros vigentes en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-rutin-1 -->
 
 **Para avanzar se necesita:**
 - Obtener el prospecto de INVIMA para completar el análisis de advertencias y contraindicaciones (brecha bloqueante para el tamizaje de seguridad)
 - Consultar el mecanismo de acción en DrugBank
 - Realizar una búsqueda dirigida de literatura sobre rutina y enfermedad fibroquística de la mama (estudios preclínicos y clínicos)
-- Evaluar la compatibilidad de vía de administración y formulación, dado que no hay registros vigentes
+- Evaluar la compatibilidad de vía de administración y formulación
 - Decidir si se justifica un estudio preclínico o un piloto antes de reconsiderar la decisión
+
+<!-- review:begin co-lic-20261201s-rutin-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la compatibilidad de vía de administración y formulación, dado que no hay registros vigentes" Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-rutin-2 -->
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | „no tiene registros vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „dado que no hay registros vigentes“ → eliminado del pendiente | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

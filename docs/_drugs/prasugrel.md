@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Prasugrel es un antiagregante plaquetario de la clase de las tienopiridinas (antagonista del receptor P2Y12), comercializado en Colombia como EFFIENT® 10 MG; el texto de indicación del registro sanitario solo dice "PRASUGREL", sin detallar la enfermedad.
+Prasugrel es un antiagregante plaquetario de la clase de las tienopiridinas (antagonista del receptor P2Y12) que figura en los datos del INVIMA como EFFIENT® 10 MG; el texto de indicación del registro sanitario solo dice "PRASUGREL", sin detallar la enfermedad.
 El modelo TxGNN predice que podría ser efectivo para **hipertensión pulmonar**, pero **no hay ensayos clínicos** y solo **2 publicaciones** poco relacionadas, por lo que la evidencia es únicamente computacional.
 La predicción con mayor respaldo indirecto entre las 10 candidatas es **migraña** (2 ensayos clínicos de contexto y 2 estudios en tienopiridinas), que se comenta en la conclusión.
+
+<!-- review:begin co-lic-20261201s-prasugrel-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Prasugrel es un antiagregante plaquetario de la clase de las tienopiridinas (antagonista del receptor P2Y12), comercializado en Colombia como EFFIENT® 10 MG; el texto de indicación del registro sanitario solo dice "PRASUGREL", sin detallar la enfermedad." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-prasugrel-1 -->
 
 ---
 
@@ -143,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "no hay registro sanitario vigente en Colombia y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Aclarar la situación del registro cancelado (EFFIENT® 10 MG) y la disponibilidad real del fármaco en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
+| 2026-12-01 | „comercializado como EFFIENT® 10 MG“ → figura en los datos del INVIMA como EFFIENT® 10 MG | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

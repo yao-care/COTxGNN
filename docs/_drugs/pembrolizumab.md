@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Pembrolizumab (comercializado como KEYTRUDA®) es un anticuerpo monoclonal que bloquea el receptor PD-1. En el registro sanitario colombiano la indicación aparece solo como el nombre del propio fármaco, sin detalle. En el ámbito internacional se usa en cáncer, como melanoma, cáncer de pulmón y otros tumores sólidos.
+Pembrolizumab (KEYTRUDA® en los datos del INVIMA) es un anticuerpo monoclonal que bloquea el receptor PD-1. En el registro sanitario colombiano la indicación aparece solo como el nombre del propio fármaco, sin detalle. En el ámbito internacional se usa en cáncer, como melanoma, cáncer de pulmón y otros tumores sólidos.
 El modelo TxGNN predice que podría ser efectivo para **fibromatosis gingival**, pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta predicción: se trata de una predicción puramente computacional.
+
+<!-- review:begin co-lic-20261201s-pembrolizumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Pembrolizumab (comercializado como KEYTRUDA®) es un anticuerpo monoclonal que bloquea el receptor PD-1." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-pembrolizumab-1 -->
 
 ---
 
@@ -147,6 +153,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado como KEYTRUDA®“ → KEYTRUDA® en los datos del INVIMA | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

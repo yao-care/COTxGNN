@@ -121,7 +121,13 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 **Decisión: Proceed with Guardrails**
 
 **Justificación:**
-Existe un ECA controlado con placebo, varias revisiones sistemáticas y revisiones sobre pulsos de corticosteroides en alopecia areata, con una justificación mecanística sólida. Sin embargo, no hay ensayos clínicos registrados, la evidencia no ha sido verificada con textos completos y no existen registros sanitarios vigentes en Colombia.
+Existe un ECA controlado con placebo, varias revisiones sistemáticas y revisiones sobre pulsos de corticosteroides en alopecia areata, con una justificación mecanística sólida. Sin embargo, no hay ensayos clínicos registrados y la evidencia no ha sido verificada con textos completos.
+
+<!-- review:begin co-lic-20261201s-prednisolone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Sin embargo, no hay ensayos clínicos registrados, la evidencia no ha sido verificada con textos completos y no existen registros sanitarios vigentes en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-prednisolone-1 -->
 
 **Para avanzar se necesita:**
 - Verificar con los textos completos la calidad y los resultados del ECA y de las revisiones.
@@ -152,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Los cuatro registros figuran como cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-01 | „no existen registros vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -136,7 +136,13 @@ Para advertencias y contraindicaciones oficiales, consultar el prospecto.
 **Decisión: Hold**
 
 **Justificación:**
-La predicción es plausible por el mecanismo de clase (antagonismo D2), pero no hay ensayos clínicos ni evidencia específica de trifluoperazina en manía bipolar (nivel L4). Además, no es un reposicionamiento genuino, y los 2 registros colombianos están vigentes (2 de 2 licencias válidas), por lo que el medicamento está comercializado.
+La predicción es plausible por el mecanismo de clase (antagonismo D2), pero no hay ensayos clínicos ni evidencia específica de trifluoperazina en manía bipolar (nivel L4). Además, no es un reposicionamiento genuino, y el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
+
+<!-- review:begin co-lic-20261201s-trifluoperazine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, no es un reposicionamiento genuino, y los 2 registros colombianos están vigentes (2 de 2 licencias válidas), por lo que el medicamento está comercializado." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-trifluoperazine-1 -->
 
 **Para avanzar se necesita:**
 - Datos del mecanismo de acción de trifluoperazina (por ejemplo, desde DrugBank)
@@ -162,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-10-31 | Eliminado: "No hay evidencia específica del fármaco a nivel de ensayos, y el estado de mercado (solo registros cancelados) limita el valor práctico del " | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Eliminado: "y están cancelados; no hay registros vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

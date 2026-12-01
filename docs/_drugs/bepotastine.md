@@ -38,7 +38,13 @@ Nivel de evidencia: **N/A** | Indicaciones predichas: **0**
 {: .text-alpha }
 
 ## Resumen
-Los candidatos que el modelo TxGNN (puntuación ≥ 0.99) generó para Bepotastine son todos usos ya conocidos, por lo que actualmente no hay ninguna nueva indicación predicha. El único uso conocido identificado es la urticaria alérgica (allergic urticaria), respaldada por la etiqueta oficial. En Colombia el medicamento figura como comercializado.
+Los candidatos que el modelo TxGNN (puntuación ≥ 0.99) generó para Bepotastine son todos usos ya conocidos, por lo que actualmente no hay ninguna nueva indicación predicha. El único uso conocido identificado es la urticaria alérgica (allergic urticaria), respaldada por la etiqueta oficial. El estado de sus registros sanitarios en Colombia figura en la tabla de Información de Mercado en Colombia.
+
+<!-- review:begin co-lic-20261201s-bepotastine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "En Colombia el medicamento figura como comercializado." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-bepotastine-1 -->
 
 ## Vista rápida
 
@@ -104,6 +110,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Registro 20067043: estado vigente → vencido | Reemplazado por la tabla de registros generada por programa (antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „figura como comercializado“ → estado en la tabla de mercado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

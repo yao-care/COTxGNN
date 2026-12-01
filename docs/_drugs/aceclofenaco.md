@@ -73,8 +73,6 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en Colombia
 
-Los 4 registros sanitarios incluidos en los datos están vigentes.
-
 <!-- licenses:begin -->
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
@@ -87,6 +85,12 @@ Los 4 registros sanitarios incluidos en los datos están vigentes.
 Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lic-20261201s-aceclofenaco-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Los 4 registros sanitarios incluidos en los datos están vigentes." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-aceclofenaco-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -104,6 +108,19 @@ La predicción se basa solo en el modelo, sin ensayos clínicos ni literatura, y
 - Datos del mecanismo de acción del fármaco y análisis de su relación con la vía biológica de la enfermedad
 - Información de seguridad completa del prospecto (advertencias y contraindicaciones) para la revisión de seguridad
 - Evaluación de compatibilidad de vía de administración y de la población objetivo
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | „Los 4 registros … están vigentes“ → eliminado (la tabla muestra el estado) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

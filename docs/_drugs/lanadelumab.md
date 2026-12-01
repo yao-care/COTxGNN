@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Lanadelumab es un anticuerpo monoclonal que inhibe la calicreína plasmática (KLKB1) y se comercializa en Colombia como TAKHZYRO®.
+Lanadelumab es un anticuerpo monoclonal que inhibe la calicreína plasmática (KLKB1) y figura en los datos del INVIMA como TAKHZYRO®.
 El modelo TxGNN predice que podría ser útil para **serpinopatía con polimerización tóxica de serpinas (serpinopathy with toxic serpin polymerization)**.
 Hasta ahora **no hay ensayos clínicos ni publicaciones** que respalden esta dirección, por lo que es una hipótesis basada solo en el modelo.
+
+<!-- review:begin co-lic-20261201s-lanadelumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Lanadelumab es un anticuerpo monoclonal que inhibe la calicreína plasmática (KLKB1) y se comercializa en Colombia como TAKHZYRO®." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-lanadelumab-1 -->
 
 ## Resumen Rápido
 
@@ -70,8 +76,6 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en Colombia
 
-El producto tiene un registro sanitario vigente en Colombia.
-
 <!-- licenses:begin -->
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
@@ -87,6 +91,12 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra del total. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-lanadelumab-1 -->
+
+<!-- review:begin co-lic-20261201s-lanadelumab-2 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El producto tiene un registro sanitario vigente en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-lanadelumab-2 -->
 
 ## Consideraciones de Seguridad
 
@@ -118,6 +128,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "La lista puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „se comercializa como TAKHZYRO®“ → figura en los datos del INVIMA como TAKHZYRO® | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „un registro sanitario vigente“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

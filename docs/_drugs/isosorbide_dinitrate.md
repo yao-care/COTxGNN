@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **10**
 
 ## Resumen en Una Frase
 
-El dinitrato de isosorbida es un nitrato vasodilatador que cuenta con un registro sanitario vigente en Colombia (INVIMA), cuyo texto solo menciona el nombre del principio activo y no detalla la indicación.
+El dinitrato de isosorbida es un nitrato vasodilatador que figura en los datos del INVIMA en Colombia, cuyo registro solo menciona el nombre del principio activo y no detalla la indicación.
 El modelo TxGNN predice que podría ser efectivo para **alopecia**, pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección: es solo una predicción del modelo.
+
+<!-- review:begin co-lic-20261201s-isosorbide_dinitrate-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El dinitrato de isosorbida es un nitrato vasodilatador que cuenta con un registro sanitario vigente en Colombia (INVIMA), cuyo texto solo menciona el nombre del principio activo y no detalla la indicación." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-isosorbide_dinitrate-1 -->
 
 ## Resumen Rápido
 
@@ -132,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "La lista puede ser parcial: los datos reportan al menos un registro." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «Su registro en Colombia corresponde a una tableta sublingual» → «Sus registros en Colombia corresponden a tabletas (sublingual y oral)» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «adecuada, ya que la única forma registrada es sublingual» → «adecuada» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „un registro sanitario vigente“ → figura en los datos del INVIMA | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -38,9 +38,15 @@ Nivel de evidencia: **L2** | Indicaciones predichas: **6**
 
 ## Resumen en Una Frase
 
-El ácido mefenámico es un antiinflamatorio no esteroideo (AINE) que inhibe la síntesis de prostaglandinas y se comercializa en Colombia en tabletas de 500 mg.
+El ácido mefenámico es un antiinflamatorio no esteroideo (AINE) que inhibe la síntesis de prostaglandinas; en los datos del INVIMA figura en tabletas de 500 mg.
 El modelo TxGNN predice que podría ser efectivo para **Trastorno de cefalea (headache disorder)**,
 con **0 ensayos clínicos registrados** y **20 publicaciones** que actualmente respaldan esta dirección, incluidos varios ensayos controlados en migraña.
+
+<!-- review:begin co-lic-20261201s-mefenamic_acid-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "El ácido mefenámico es un antiinflamatorio no esteroideo (AINE) que inhibe la síntesis de prostaglandinas y se comercializa en Colombia en tabletas de 500 mg." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-mefenamic_acid-1 -->
 
 ## Resumen Rápido
 
@@ -118,11 +124,12 @@ Existen varios ensayos doble ciego pequeños y antiguos en migraña que respalda
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: mefenamic acid prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d15733a9-d5fd-4d5f-86ce-e7ed8c706c7f) |
+| 2026-12-01 | „se comercializa en tabletas de 500 mg“ → figura en los datos del INVIMA en tabletas de 500 mg | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

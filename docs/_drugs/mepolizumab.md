@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **5**
 
 ## Resumen en Una Frase
 
-Mepolizumab es un anticuerpo monoclonal anti-IL-5 comercializado en Colombia como Nucala®; el registro sanitario disponible no detalla la indicación aprobada (solo repite el nombre del principio activo).
+Mepolizumab es un anticuerpo monoclonal anti-IL-5 que figura en los datos del INVIMA como Nucala®; el registro sanitario disponible no detalla la indicación aprobada (solo repite el nombre del principio activo).
 El modelo TxGNN predice que podría ser efectivo para **trombocitopenia por destrucción inmune**, pero no hay ensayos clínicos registrados y solo existe **1 publicación** (un reporte de caso) con relación indirecta.
 La predicción es, por ahora, una señal computacional con evidencia muy limitada.
+
+<!-- review:begin co-lic-20261201s-mepolizumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Mepolizumab es un anticuerpo monoclonal anti-IL-5 comercializado en Colombia como Nucala®; el registro sanitario disponible no detalla la indicación aprobada (solo repite el nombre del principio activo)." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-mepolizumab-1 -->
 
 ---
 
@@ -138,6 +144,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el registro está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado como Nucala®“ → figura en los datos del INVIMA como Nucala® | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

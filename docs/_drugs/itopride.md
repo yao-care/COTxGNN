@@ -120,7 +120,13 @@ La predicción no cuenta con ensayos clínicos ni literatura (nivel L5) y carece
 - Complementar los datos del mecanismo de acción desde DrugBank
 - Realizar una revisión sistemática de la literatura y de registros de ensayos para cada indicación predicha
 - Priorizar, si se continúa el análisis, la hernia de hiato como indicación biológicamente más plausible
-- Evaluar la viabilidad regulatoria, dado que no existe un producto vigente en el mercado colombiano
+- Evaluar la viabilidad regulatoria en Colombia
+
+<!-- review:begin co-lic-20261201s-itopride-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evaluar la viabilidad regulatoria, dado que no existe un producto vigente en el mercado colombiano" Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-itopride-1 -->
 
 <!-- review:begin log -->
 
@@ -132,6 +138,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "cuyo registro sanitario figura únicamente como cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado, y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „no existe un producto vigente“ → viabilidad regulatoria en Colombia | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

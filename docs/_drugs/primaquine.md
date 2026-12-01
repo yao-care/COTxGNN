@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **7**
 
 ## Resumen en Una Frase
 
-La primaquina es un antimalárico del grupo de las 8-aminoquinolinas, comercializado en Colombia como tabletas de 15 mg. El texto de su registro sanitario solo indica el nombre del producto, sin detallar la indicación.
+La primaquina es un antimalárico del grupo de las 8-aminoquinolinas; en los datos del INVIMA figura como tabletas de 15 mg. El texto de su registro sanitario solo indica el nombre del producto, sin detallar la indicación.
 El modelo TxGNN predice que podría ser efectiva para **miasis**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección, por lo que se trata de una predicción puramente computacional.
+
+<!-- review:begin co-lic-20261201s-primaquine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La primaquina es un antimalárico del grupo de las 8-aminoquinolinas, comercializado en Colombia como tabletas de 15 mg." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-primaquine-1 -->
 
 ---
 
@@ -144,6 +150,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y la primaquina no tiene registro sanitario vigente en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el único registro está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: primaquine phosphate prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1bfbf4ae-81b8-4160-a00d-6322aadd4b59) |
+| 2026-12-01 | „comercializado como tabletas de 15 mg“ → figura en los datos del INVIMA como tabletas de 15 mg | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -21,11 +21,11 @@
   "items_current": 2276
  },
  "reviews": {
-  "records": 1593,
-  "pages": 590,
-  "public_pages_with_records": 582,
+  "records": 1648,
+  "pages": 595,
+  "public_pages_with_records": 586,
   "by_action": {
-   "correct": 1149,
+   "correct": 1204,
    "mechanism": 444
   }
  },
@@ -123,7 +123,7 @@
    "l": "L1",
    "lt": 2,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "anxiety disorder"
   },
   {
@@ -132,7 +132,7 @@
    "l": "L5",
    "lt": 4,
    "lv": 0,
-   "r": 0,
+   "r": 1,
    "i": "Trastorno de migraña"
   },
   {
@@ -177,7 +177,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 0,
-   "r": 0,
+   "r": 2,
    "i": "breast fibrocystic disease"
   },
   {
@@ -186,7 +186,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "Mastocitosis sistémica indolente"
   },
   {
@@ -195,7 +195,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 3,
+   "r": 4,
    "i": "Tricotilomanía"
   }
  ],
@@ -229,6 +229,15 @@
    "i": "granulomatous disease, chronic, autosomal recessive"
   },
   {
+   "t": "Evogliptin",
+   "u": "/drugs/evogliptin/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "opsismodysplasia"
+  },
+  {
    "t": "Flucytosine",
    "u": "/drugs/flucytosine/",
    "l": "L5",
@@ -245,15 +254,6 @@
    "lv": 13,
    "r": 5,
    "i": "exposure keratitis"
-  },
-  {
-   "t": "Guaifenesin",
-   "u": "/drugs/guaifenesin/",
-   "l": "L5",
-   "lt": 6,
-   "lv": 5,
-   "r": 5,
-   "i": "nasal cavity disease"
   }
  ],
  "example": {
@@ -267,198 +267,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Secnidazole",
-   "u": "/drugs/secnidazole/",
-   "s": "Combinaciones registradas corregidas: con fluconazol o itraconazol (no derivados imidazólicos)",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ritonavir",
-   "u": "/drugs/ritonavir/",
-   "s": "Composición de los registros sanitarios corregida: ritonavir solo y en combinación con lopinavir, atazanavir…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Lactic Acid",
-   "u": "/drugs/lactic-acid/",
-   "s": "Registros asociados corregidos: además de la cápsula de acetaminofén + naproxeno, soluciones tópicas de ácido…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Amlodipine",
-   "u": "/drugs/amlodipine/",
-   "s": "Composición de los registros sanitarios corregida: amlodipino solo y en combinación (no solo con valsartán)",
-   "d": "2026-11-25"
-  },
-  {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
-   "s": "«ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no…",
-   "d": "2026-11-25"
+   "s": "„no hay registros vigentes“ → eliminado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vilanterol",
-   "u": "/drugs/vilanterol/",
-   "s": "Eliminado: «motivo de la cancelación del registro y vías para una nueva solicitud…»",
-   "d": "2026-11-25"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "„comercializada, 1 registro vigente de 1“ → figura en los datos del INVIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Turoctocog Alfa Pegol",
-   "u": "/drugs/turoctocog-alfa-pegol/",
-   "s": "Eliminado: «(motivo de las cancelaciones)»",
-   "d": "2026-11-25"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "„comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Topotecan",
-   "u": "/drugs/topotecan/",
-   "s": "Eliminado: «reactivación del registro o nuevo registro sanitario para uso en…»",
-   "d": "2026-11-25"
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
+   "d": "2026-12-01"
   },
   {
-   "t": "Topiramate",
-   "u": "/drugs/topiramate/",
-   "s": "«su único registro sanitario en Colombia (TOPAMAC® 100 mg tabletas)…» → «el registro sanitario de TOPAMAC®…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Tinidazole",
-   "u": "/drugs/tinidazole/",
-   "s": "Eliminado: «Además, no existen registros sanitarios vigentes en Colombia.»",
-   "d": "2026-11-25"
+   "t": "Trifluoperazine",
+   "u": "/drugs/trifluoperazine/",
+   "s": "„2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
   },
   {
    "t": "Tafenoquine",
    "u": "/drugs/tafenoquine/",
-   "s": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en…",
-   "d": "2026-11-25"
+   "s": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
+   "d": "2026-12-01"
   },
   {
-   "t": "Salbutamol",
-   "u": "/drugs/salbutamol/",
-   "s": "Eliminado: «dado que no existen registros vigentes en Colombia»",
-   "d": "2026-11-25"
+   "t": "Sulfacetamide",
+   "u": "/drugs/sulfacetamide/",
+   "s": "„comercializada como solución oftálmica al 10%“ → figura en los datos del INVIMA",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Rutin",
+   "u": "/drugs/rutin/",
+   "s": "„dado que no hay registros vigentes“ → eliminado del pendiente",
+   "d": "2026-12-01"
   },
   {
    "t": "Rufinamide",
    "u": "/drugs/rufinamide/",
-   "s": "«Evaluar la viabilidad de reactivar o tramitar un nuevo registro…» → «Evaluar la compatibilidad»",
-   "d": "2026-11-25"
+   "s": "„1 registro vigente de 1 … comercializado“ → eliminado",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ravulizumab",
+   "u": "/drugs/ravulizumab/",
+   "s": "„comercializado como Ultomiris®“ → figura en los datos del INVIMA como Ultomiris®",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Ramucirumab",
+   "u": "/drugs/ramucirumab/",
+   "s": "„comercializado como CYRAMZA®“ → figura en los datos del INVIMA como CYRAMZA®",
+   "d": "2026-12-01"
   },
   {
    "t": "Propylthiouracil",
    "u": "/drugs/propylthiouracil/",
-   "s": "Eliminado: «El fármaco tampoco tiene registro vigente en Colombia.»",
-   "d": "2026-11-25"
+   "s": "„Ambos productos … los 2 registros están vigentes“ → eliminado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Propofol",
-   "u": "/drugs/propofol/",
-   "s": "«Evaluar la disponibilidad de un producto con registro vigente en…» → «Evaluar la disponibilidad del producto…",
-   "d": "2026-11-25"
+   "t": "Primaquine",
+   "u": "/drugs/primaquine/",
+   "s": "„comercializado como tabletas de 15 mg“ → figura en los datos del INVIMA como tabletas de 15 mg",
+   "d": "2026-12-01"
   },
   {
-   "t": "Pirfenidone",
-   "u": "/drugs/pirfenidone/",
-   "s": "Eliminado: «(motivo de la cancelación y posibilidad de nuevo registro)»",
-   "d": "2026-11-25"
+   "t": "Prednisolone",
+   "u": "/drugs/prednisolone/",
+   "s": "„no existen registros vigentes“ → eliminado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Paclitaxel",
-   "u": "/drugs/paclitaxel/",
-   "s": "«Verificar si existen registros vigentes o reactivar/renovar un…» → «Verificar la situación de los registros…",
-   "d": "2026-11-25"
+   "t": "Prasugrel",
+   "u": "/drugs/prasugrel/",
+   "s": "„comercializado como EFFIENT® 10 MG“ → figura en los datos del INVIMA como EFFIENT® 10 MG",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxymetazoline",
-   "u": "/drugs/oxymetazoline/",
-   "s": "Eliminado: «motivo de la cancelación de los registros y si existe algún producto…»",
-   "d": "2026-11-25"
+   "t": "Pembrolizumab",
+   "u": "/drugs/pembrolizumab/",
+   "s": "„comercializado como KEYTRUDA®“ → KEYTRUDA® en los datos del INVIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Oxcarbazepine",
-   "u": "/drugs/oxcarbazepine/",
-   "s": "Eliminado: «ver si existe un producto vigente o si se requiere un nuevo registro»",
-   "d": "2026-11-25"
+   "t": "Palivizumab",
+   "u": "/drugs/palivizumab/",
+   "s": "„comercializado con 2 vigentes de 2“ → viabilidad en este país (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Olopatadine",
-   "u": "/drugs/olopatadine/",
-   "s": "Eliminado: «o la necesidad de un nuevo registro»",
-   "d": "2026-11-25"
+   "t": "Ofatumumab",
+   "u": "/drugs/ofatumumab/",
+   "s": "„comercializado como KESIMPTA“ → figura en los datos del INVIMA como KESIMPTA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Moxifloxacin",
-   "u": "/drugs/moxifloxacin/",
-   "s": "Eliminado: «Además, no existen registros sanitarios vigentes en Colombia y el…»",
-   "d": "2026-11-25"
+   "t": "Norepinephrine",
+   "u": "/drugs/norepinephrine/",
+   "s": "„3 registros (3 de 3) vigentes“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Mometasone",
-   "u": "/drugs/mometasone/",
-   "s": "«y de la viabilidad de un nuevo registro sanitario vigente en Colombia» → «y de la situación regulatoria en…",
-   "d": "2026-11-25"
+   "t": "Nitisinone",
+   "u": "/drugs/nitisinone/",
+   "s": "„comercializado y los 6 registros de 6 vigentes“ → confirmar situación (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Metoclopramide",
-   "u": "/drugs/metoclopramide/",
-   "s": "Eliminado: «A esto se suman la ausencia de registros vigentes en Colombia y una…»",
-   "d": "2026-11-25"
+   "t": "Miconazole",
+   "u": "/drugs/miconazole/",
+   "s": "„registro sanitario vigente“ → figura en los datos del INVIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Insulin Degludec",
-   "u": "/drugs/insulin-degludec/",
-   "s": "Eliminado: «confirmar si existe o se puede solicitar un registro sanitario…»",
-   "d": "2026-11-25"
+   "t": "Mepolizumab",
+   "u": "/drugs/mepolizumab/",
+   "s": "„comercializado como Nucala®“ → figura en los datos del INVIMA como Nucala®",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Mefenamic Acid",
+   "u": "/drugs/mefenamic-acid/",
+   "s": "„se comercializa en tabletas de 500 mg“ → figura en los datos del INVIMA en tabletas de 500 mg",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Laronidase",
+   "u": "/drugs/laronidase/",
+   "s": "„comercializada actualmente en Colombia“ → figura en los datos del INVIMA (ALDURAZYME®)",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Secnidazole",
-   "u": "/drugs/secnidazole/",
-   "s": "Combinaciones registradas corregidas: con fluconazol o itraconazol (no derivados imidazólicos)",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ritonavir",
-   "u": "/drugs/ritonavir/",
-   "s": "Composición de los registros sanitarios corregida: ritonavir solo y en combinación con lopinavir, atazanavir…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Lactic Acid",
-   "u": "/drugs/lactic-acid/",
-   "s": "Registros asociados corregidos: además de la cápsula de acetaminofén + naproxeno, soluciones tópicas de ácido…",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Amlodipine",
-   "u": "/drugs/amlodipine/",
-   "s": "Composición de los registros sanitarios corregida: amlodipino solo y en combinación (no solo con valsartán)",
-   "d": "2026-11-25"
-  },
-  {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
-   "s": "«ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no…",
-   "d": "2026-11-25"
+   "s": "„no hay registros vigentes“ → eliminado",
+   "d": "2026-12-01"
   },
   {
-   "t": "Vilanterol",
-   "u": "/drugs/vilanterol/",
-   "s": "Eliminado: «motivo de la cancelación del registro y vías para una nueva solicitud…»",
-   "d": "2026-11-25"
+   "t": "Warfarin",
+   "u": "/drugs/warfarin/",
+   "s": "„comercializada, 1 registro vigente de 1“ → figura en los datos del INVIMA",
+   "d": "2026-12-01"
   },
   {
-   "t": "Turoctocog Alfa Pegol",
-   "u": "/drugs/turoctocog-alfa-pegol/",
-   "s": "Eliminado: «(motivo de las cancelaciones)»",
-   "d": "2026-11-25"
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "„comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Topotecan",
-   "u": "/drugs/topotecan/",
-   "s": "Eliminado: «reactivación del registro o nuevo registro sanitario para uso en…»",
-   "d": "2026-11-25"
+   "t": "Tropicamide",
+   "u": "/drugs/tropicamide/",
+   "s": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Trifluoperazine",
+   "u": "/drugs/trifluoperazine/",
+   "s": "„2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tafenoquine",
+   "u": "/drugs/tafenoquine/",
+   "s": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Sulfacetamide",
+   "u": "/drugs/sulfacetamide/",
+   "s": "„comercializada como solución oftálmica al 10%“ → figura en los datos del INVIMA",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Rutin",
+   "u": "/drugs/rutin/",
+   "s": "„dado que no hay registros vigentes“ → eliminado del pendiente",
+   "d": "2026-12-01"
   }
  ],
  "files": {

@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Avelumab es un anticuerpo monoclonal dirigido contra PD-L1 que se comercializa en Colombia con el nombre BAVENCIO®.
+Avelumab es un anticuerpo monoclonal dirigido contra PD-L1 que figura en los datos del INVIMA con el nombre BAVENCIO®.
 El modelo TxGNN predice que podría ser útil para **tumor relacionado con el herpesvirus humano 8 (human herpesvirus 8-related tumor)**,
 pero en los datos compilados para este informe **no hay ensayos clínicos ni publicaciones** que respalden esta dirección; se trata solo de una predicción del modelo.
+
+<!-- review:begin co-lic-20261201s-avelumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Avelumab es un anticuerpo monoclonal dirigido contra PD-L1 que se comercializa en Colombia con el nombre BAVENCIO®." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-avelumab-1 -->
 
 ## Resumen Rápido
 
@@ -108,11 +114,12 @@ La predicción no cuenta con ensayos clínicos ni publicaciones en los datos com
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Bavencio (avelumab) prescribing information, EMD Serono, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5cd725a1-2fa4-408a-a651-57a7b84b2118) |
+| 2026-12-01 | „se comercializa en Colombia como BAVENCIO®“ → figura en los datos del INVIMA como BAVENCIO® | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

@@ -124,7 +124,13 @@ La predicción se basa solo en el modelo TxGNN (aprendizaje profundo) (L5), sin 
 - Revisión del prospecto de INVIMA para completar advertencias y contraindicaciones
 - Confirmación del mecanismo de acción desde fuentes como DrugBank
 - Estudios preclínicos que respalden la plausibilidad biológica antes de considerar ensayos clínicos
-- Aclarar la situación regulatoria en Colombia (3 de 3 registros vigentes)
+- Aclarar la situación regulatoria en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia)
+
+<!-- review:begin co-lic-20261201s-eculizumab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Aclarar la situación regulatoria en Colombia (3 de 3 registros vigentes)" Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-eculizumab-1 -->
 
 <!-- review:begin log -->
 
@@ -136,6 +142,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Además, los tres registros sanitarios en Colombia están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Soliris (eculizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ebcd67fa-b4d1-4a22-b33d-ee8bf6b9c722) |
+| 2026-12-01 | „(3 de 3 registros vigentes)“ → ver Resumen rápido y tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

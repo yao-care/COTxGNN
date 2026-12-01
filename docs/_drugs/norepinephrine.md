@@ -127,7 +127,13 @@ Para advertencias y contraindicaciones del prospecto, consultar el prospecto del
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se apoya solo en el puntaje del modelo y en literatura mecanística indirecta (nivel L4). No hay ensayos que evalúen norepinefrina en enfermedad pulmonar obstructiva, no existe papel terapéutico establecido como broncodilatador, y los 3 registros sanitarios en Colombia (3 de 3) están vigentes.
+La predicción se apoya solo en el puntaje del modelo y en literatura mecanística indirecta (nivel L4). No hay ensayos que evalúen norepinefrina en enfermedad pulmonar obstructiva, no existe papel terapéutico establecido como broncodilatador, y el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
+
+<!-- review:begin co-lic-20261201s-norepinephrine-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "No hay ensayos que evalúen norepinefrina en enfermedad pulmonar obstructiva, no existe papel terapéutico establecido como broncodilatador, y los 3 registros sanitarios en Colombia (3 de 3) están vigentes." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-norepinephrine-1 -->
 
 **Para avanzar se necesita:**
 - Obtener y analizar el prospecto de INVIMA (advertencias y contraindicaciones), ya que actualmente impide el tamizaje de seguridad.
@@ -152,6 +158,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Norepinephrine Bitartrate In Dextrose (norepinephrine bitartrate) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be3c6f4f-54fc-4cb3-a299-8a022515d396) |
+| 2026-12-01 | „3 registros (3 de 3) vigentes“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

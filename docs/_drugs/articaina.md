@@ -83,7 +83,11 @@ Se muestran los 3 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
-Los tres registros sanitarios están vigentes.
+<!-- review:begin co-lic-20261201s-articaina-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Los tres registros sanitarios están vigentes." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-articaina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -101,6 +105,19 @@ La predicción se basa únicamente en el modelo computacional, sin ensayos clín
 - Estudios preclínicos que respalden la hipótesis
 - Información de seguridad del prospecto (advertencias y contraindicaciones) de los registros sanitarios de INVIMA
 - Evaluación de la compatibilidad de la vía de administración, ya que los productos disponibles son soluciones inyectables de uso odontológico
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | „Los tres registros … están vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

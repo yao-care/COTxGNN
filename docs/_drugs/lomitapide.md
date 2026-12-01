@@ -137,11 +137,11 @@ Consultar el prospecto para las advertencias y contraindicaciones oficiales, que
 **Decisión: Hold**
 
 **Justificación:**
-La predicción para macrotrombocitopenia con insuficiencia mitral es solo del modelo (L5), sin ensayos ni literatura y sin mecanismo plausible. Además, el medicamento está comercializado en Colombia (todos sus registros sanitarios están vigentes) y el perfil de seguridad es exigente.
+La predicción para macrotrombocitopenia con insuficiencia mitral es solo del modelo (L5), sin ensayos ni literatura y sin mecanismo plausible. Además, el medicamento está incluido en los datos del INVIMA de Colombia (el estado actual de sus registros sanitarios está en el Resumen rápido y en la tabla de Información de Mercado en Colombia) y el perfil de seguridad es exigente.
 
 <!-- review:begin co-lic-20261125-lomitapide-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "comercializado en Colombia (8 de 8 registros vigentes)" Corregido según los datos del INVIMA: se agregó un registro (JUXTAPID 10 mg, en trámite de renovación) y todos están vigentes; se eliminaron las cifras fijas. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "comercializado en Colombia (8 de 8 registros vigentes)" Corregido según los datos del INVIMA: se agregó un registro (JUXTAPID 10 mg, en trámite de renovación) y todos están vigentes; se eliminaron las cifras fijas. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-lomitapide-1 -->
 
@@ -152,12 +152,12 @@ Las indicaciones predichas son trastornos plaquetarios (trombocitopenia, enferme
 - Un fundamento biológico que vincule la inhibición de la MTP con la producción o función plaquetaria, o con la patología valvular mitral.
 - Estudios preclínicos o series de casos que sustenten la hipótesis.
 - Las advertencias y contraindicaciones del prospecto del INVIMA.
-- Verificar el estado regulatorio actual en Colombia, donde todos los registros sanitarios están vigentes.
+- Verificar el estado regulatorio actual en Colombia, consultando el Resumen rápido y la tabla de Información de Mercado en Colombia.
 - Si el interés real es la hiperlipoproteinemia, evaluarla como indicación separada, con medidas de control (monitoreo hepático, dieta baja en grasa, precauciones de teratogenicidad y manejo de interacciones con inhibidores de CYP3A4).
 
 <!-- review:begin co-lic-20261125-lomitapide-2 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "donde los 9 registros están vigentes (8 de 8)." Corregido según los datos del INVIMA: todos los registros sanitarios de lomitapida están vigentes; se eliminaron las cifras fijas, que no concordaban entre sí. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "donde los 9 registros están vigentes (8 de 8)." Corregido según los datos del INVIMA: todos los registros sanitarios de lomitapida están vigentes; se eliminaron las cifras fijas, que no concordaban entre sí. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125-lomitapide-2 -->
 
@@ -171,8 +171,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Los 8 registros sanitarios de lomitapida en Colombia están **cancelados**" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Los otros tres registros, también cancelados, corresponden a OLESTAPIDE® de Laboratorios Elmor (5, 10 y 20 mg)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «(8 de 8 registros» → «(todos sus registros sanitarios están» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «los 9 registros están vigentes (8 de 8)» → «todos los registros sanitarios están vigentes» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «(8 de 8 registros» → «(todos sus registros sanitarios están» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «los 9 registros están vigentes (8 de 8)» → «todos los registros sanitarios están vigentes» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

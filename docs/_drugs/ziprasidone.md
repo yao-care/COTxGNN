@@ -91,11 +91,17 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 
 <!-- licenses:end -->
 
-Este registro figura como **temporalmente no comercializado**. Actualmente no hay registros vigentes de ziprasidona en los datos consultados.
+<!-- review:begin co-lic-20261201s-ziprasidone-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Actualmente no hay registros vigentes de ziprasidona en los datos consultados." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-ziprasidone-1 -->
+
+El estado actual de este registro figura en la tabla anterior y en el Resumen rápido.
 
 <!-- review:begin co-lic-20261125b-ziprasidone-1 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "Este registro tiene estado **cancelado**." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "Este registro tiene estado **cancelado**." Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-ziprasidone-1 -->
 
@@ -121,11 +127,11 @@ Consultar el prospecto para la información de seguridad detallada.
 **Decisión: Hold**
 
 **Justificación:**
-La predicción tiene un puntaje alto (0.9983), pero no hay ensayos clínicos ni literatura que la respalden (nivel L5). Además, su único registro sanitario en Colombia figura como temporalmente no comercializado y existen alertas de seguridad cardiometabólica relevantes.
+La predicción tiene un puntaje alto (0.9983), pero no hay ensayos clínicos ni literatura que la respalden (nivel L5). Además, el estado de su registro sanitario en Colombia puede consultarse en el Resumen rápido, y existen alertas de seguridad cardiometabólica relevantes.
 
 <!-- review:begin co-lic-20261125b-ziprasidone-2 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: "el único registro sanitario en Colombia está cancelado y" Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: "el único registro sanitario en Colombia está cancelado y" Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-ziprasidone-2 -->
 
@@ -133,11 +139,11 @@ La predicción tiene un puntaje alto (0.9983), pero no hay ensayos clínicos ni 
 - Revisión sistemática de la literatura sobre antipsicóticos atípicos en tricotilomanía y trastornos de conductas repetitivas, y su comparación con las opciones terapéuticas establecidas.
 - Datos detallados del mecanismo de acción y del prospecto (advertencias y contraindicaciones oficiales).
 - Evaluación del riesgo cardíaco (QT) y metabólico para la población objetivo, que incluye niños y adolescentes.
-- Aclarar la situación regulatoria en Colombia, ya que su único registro figura como temporalmente no comercializado.
+- Aclarar la situación regulatoria en Colombia(estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 
 <!-- review:begin co-lic-20261125b-ziprasidone-3 -->
 
-> **Corrección de revisión (2026-11-25)**: Texto original: ", ya que el único registro está cancelado" Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+> **Corrección de revisión (2026-12-01)**: Texto original: ", ya que el único registro está cancelado" Corregido según los datos del INVIMA: el registro figura como «Temp. no comerc - Vigente» (temporalmente no comercializado), no como cancelado. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261125b-ziprasidone-3 -->
 
@@ -151,9 +157,10 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
-| 2026-11-25 | «Este registro tiene estado **cancelado**.» → «Este registro figura como **temporalmente no comercializado**.» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «el único registro sanitario en Colombia está cancelado y» → «su único registro sanitario en Colombia figura como temporalmente no…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-11-25 | «ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no comercializado» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «Este registro tiene estado **cancelado**.» → «Este registro figura como **temporalmente no comercializado**.» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «el único registro sanitario en Colombia está cancelado y» → «su único registro sanitario en Colombia figura como temporalmente no…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | «ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no comercializado» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „no hay registros vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

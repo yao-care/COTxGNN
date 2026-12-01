@@ -38,9 +38,15 @@ Nivel de evidencia: **L4** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-Miconazol es un antifúngico de la clase de los imidazoles, con registro sanitario vigente en Colombia.
+Miconazol es un antifúngico de la clase de los imidazoles que figura en los datos del INVIMA en Colombia.
 El modelo TxGNN predice que podría ser útil para **acné (acne (disease))**,
 pero la evidencia es limitada: **0 ensayos clínicos** y **4 publicaciones** (una revisión, un estudio clínico pequeño, un estudio in vitro y un estudio sobre una afección que imita el acné), sin un estudio clínico directo en acné. Nivel de evidencia: **L4**.
+
+<!-- review:begin co-lic-20261201s-miconazole-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Miconazol es un antifúngico de la clase de los imidazoles, con registro sanitario vigente en Colombia." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-miconazole-1 -->
 
 ## Resumen Rápido
 
@@ -126,6 +132,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria actual (registro cancelado) y la disponibilidad de formulaciones tópicas" | Ya no aparece tras regenerar el informe (2026-11-12: el informe se regeneró en noviembre de 2026 y ya no contiene esta afirmación; antes: Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro)) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Oravig (miconazole) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc2427ff-e566-4b48-b289-9e51c011250a) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „registro sanitario vigente“ → figura en los datos del INVIMA | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

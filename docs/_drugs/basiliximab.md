@@ -66,7 +66,13 @@ El campo `predicted_indications` está vacío en esta versión del paquete. Sin 
 **2. Mecanismo de acción no disponible**
 El campo `original_moa` no contiene datos en este paquete. El mecanismo de acción es esencial para justificar la conexión biológica entre la indicación original y cualquier indicación nueva candidata. Sin este dato, incluso si existieran predicciones, el análisis de plausibilidad quedaría incompleto.
 
-Adicionalmente, BASILIXIMAB no figura en el registro de productos comercializados en Colombia, lo que implica que cualquier proyecto de reposicionamiento deberá contemplar el proceso regulatorio de registro ante INVIMA desde cero.
+Adicionalmente, cualquier proyecto de reposicionamiento deberá contemplar el proceso regulatorio ante el INVIMA para la nueva indicación.
+
+<!-- review:begin co-lic-20261201s-basiliximab-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Adicionalmente, BASILIXIMAB no figura en el registro de productos comercializados en Colombia, lo que implica que cualquier proyecto de reposicionamiento deberá contemplar el proceso regulatorio de registro ante INVIMA desde cero." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-basiliximab-1 -->
 
 ---
 
@@ -82,6 +88,19 @@ El paquete de evidencia actual no contiene predicciones de reposicionamiento ni 
 - Obtener el mecanismo de acción (MOA) desde la API de DrugBank *(Data Gap DG002 — severidad: Alta)*
 - Descargar y analizar el prospecto oficial para extraer advertencias clave y contraindicaciones *(Data Gap DG001 — severidad: Bloqueante)*
 - Verificar el estado de registro en INVIMA Colombia para confirmar si existe algún producto aprobado localmente
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | „no figura en el registro … desde cero“ → proceso regulatorio ante el INVIMA para la nueva indicación | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

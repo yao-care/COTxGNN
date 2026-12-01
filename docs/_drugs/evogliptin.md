@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **5**
 
 ## Resumen en Una Frase
 
-Evogliptina es un inhibidor de la DPP-4 comercializado en Colombia con el nombre SUGANON®. El registro sanitario indica únicamente "evogliptina tartrato" como indicación; por su clase farmacológica se asocia al tratamiento de la diabetes tipo 2.
+Evogliptina es un inhibidor de la DPP-4 que figura en los datos del INVIMA con el nombre SUGANON®. El registro sanitario indica únicamente "evogliptina tartrato" como indicación; por su clase farmacológica se asocia al tratamiento de la diabetes tipo 2.
 El modelo TxGNN predice que podría ser efectivo para **opsismodisplasia**, pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden esta dirección. Se trata solo de una predicción computacional.
+
+<!-- review:begin co-lic-20261201s-evogliptin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Evogliptina es un inhibidor de la DPP-4 comercializado en Colombia con el nombre SUGANON®." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201s-evogliptin-1 -->
 
 ---
 
@@ -142,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1779710 (evogliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1779710) |
 | 2026-11-25 | Eliminado: «(cancelación del registro)» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado como SUGANON®“ → figura en los datos del INVIMA como SUGANON® | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 
