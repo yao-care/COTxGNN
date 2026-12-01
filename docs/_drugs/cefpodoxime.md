@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "cefpodoxime"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cefpodoxime: nueva indicación predicha, Osteoartritis (osteoarthritis) (nivel de evidencia L5). Indicación original: CEFPODOXIMA"
 ---
 
@@ -51,7 +51,7 @@ El modelo TxGNN predice que podría ser efectivo para **osteoartritis**, pero ac
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 4) |
 | Número de Registros Sanitarios | 4 (vigentes: 2) |
-| Número de Aprobaciones | Al menos 2 registros sanitarios (la lista puede ser parcial) |
+| Número de Aprobaciones | 4 (vigentes: 2) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?

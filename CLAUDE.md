@@ -204,3 +204,10 @@ dbXXXXX 轉址頁原本指到被轉址頁的（db00448、db01060、db01076、db0
 - 不成立 15 句以 14 筆 `co-lic-20261201f-*` 與 1 筆同 id 重發（`co-lic-20261105-ketoconazole-1`，前版存 history）更正，更正文字不寫張數：ambroxol（另有吸入液）、budesonide、dexamethasone×2、hydrocortisone、ketoconazole、mometasone、vitamin_a（劑型不只所列）、codeine、ethinylestradiol（不只一個產品）、fluconazole（另有注射液）、glycine（另有灌洗液）、paclitaxel、prednisolone、trimethoprim。
 - 查證成立、照留：naphazoline（全為眼用）、lidocaine（沒有眼用）、glycine 待辦（沒有鼻用）、atorvastatina、bisoprolol、hydrocodone、minoxidil、salmeterol（全為與 fluticasona 的吸入複方）、desonide（乳膏、乳液、外用 emulsión）；midazolam「no se dispone de una forma oral aprobada」（只有 OROXELAM 口頰溶液，不是吞服劑型）照留。
 - 驗證：apply --check 0；status_claim_sim 0 句；checker、row-status 0；gate exit 0；full_check.sh 通過。
+
+## 概覽表同義列由程式同步（2026-12-01）
+
+用戶 2026-12-01 決定（30 站量測，有不一致的照 FRTxGNN／ThTxGNN 做法改程式同步）：報告（AI）在概覽表另寫了跟程式狀態列「Estado de Mercado en Colombia」、張數列「Número de Registros Sanitarios」同義的列，每週排程的 sync_market_rows 不認，一直停在舊值。
+- `scripts/sync_known_rows.py`：「Número de Aprobaciones」（張數），照同頁程式列的值同步（狀態類照狀態列、張數類照張數列）；寫「見上列」的指向寫法、頁上沒有程式列的頁、轉址頁、查核紀錄 claim／replacement／anchor 用到的列不動。`apply_drug_reviews.py`（非 --check）結尾每次跑（sync_notes_to_docs.py、每週排程 4b 都經過）；`check_seo_docs.py` 第 23 項擋兩列不一致。
+- 2026-12-01 套用：1 頁（noindex 0 頁）同步，last_modified_at 改 2026-12-01；受查核紀錄保護而沒同步的 0 列；正文沒有因此矛盾的句子，沒有新查核紀錄。
+- 驗證：apply --check 0、gate exit 0、full_check.sh 通過。
