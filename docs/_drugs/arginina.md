@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00125
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Arginina: nueva indicación predicha, Gastroparesis (disease) (nivel de evidencia L5). Indicación original: AMINOACIDOS"
 ---
 
@@ -56,7 +56,7 @@ El modelo TxGNN predice que podría ser efectivo para **gastroparesia (gastropar
 
 ## ¿Por qué es Razonable esta Predicción?
 
-No se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Aun así, la L-arginina es el sustrato de la óxido nítrico sintasa (NOS), que produce óxido nítrico (NO), el principal neurotransmisor inhibidor que media la relajación nitrérgica del músculo liso gástrico, del esfínter pilórico y de la acomodación gástrica.
+Según la sección «Clinical Pharmacology» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Arginina (traducción no oficial): «La infusión intravenosa de R-Gene ® 10 suele inducir un aumento pronunciado de la concentración plasmática de la hormona de crecimiento humana (HGH) en sujetos con función hipofisaria intacta. Este aumento suele estar disminuido o ausente en pacientes con alteración de esta función.» Texto original en inglés: "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function." ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12), versión del 2024-04-02; consultado el 2026-12-01). Aun así, la L-arginina es el sustrato de la óxido nítrico sintasa (NOS), que produce óxido nítrico (NO), el principal neurotransmisor inhibidor que media la relajación nitrérgica del músculo liso gástrico, del esfínter pilórico y de la acomodación gástrica.
 
 En modelos de gastroparesia diabética se observa pérdida de neuronas mientéricas que expresan nNOS y alteración de la señalización nitrérgica (PMID 18312542, 35380456). Además, un estudio en ratones vinculó la gastroparesia inducida por glucocorticoides con la depleción de L-arginina (PMID 25057793), lo que sugiere que reponerla podría restablecer la producción de NO.
 
@@ -125,11 +125,12 @@ La predicción se apoya solo en estudios preclínicos e indirectos, sin ensayos 
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "La lista es parcial: hay al menos 20 registros sanitarios." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12) |
 
 <!-- review:end log -->
 

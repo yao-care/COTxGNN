@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 509
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Perindopril: nueva indicación predicha, enfermedad renal hipertensiva maligna (nivel de evidencia L5). Indicación original: Perindopril y amlodipino"
 monitor_inn: "PERINDOPRIL"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **enfermedad renal hiperte
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, perindopril pertenece a la clase de los IECA, que reducen la presión arterial y la presión intraglomerular mediante el bloqueo del sistema renina-angiotensina-aldosterona (SRAA). Su eficacia en hipertensión está establecida, y mecanísticamente podría ser aplicable a la lesión renal de origen hipertensivo.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para Perindopril (traducción no oficial): «El perindopril erbumina es un profármaco del perindoprilat, que inhibe la ECA en seres humanos y en animales. Se cree que el mecanismo por el cual el perindoprilat reduce la presión arterial es principalmente la inhibición de la actividad de la ECA.» Texto original en inglés: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef), versión del 2024-03-13; consultado el 2026-12-01). Según la información conocida, perindopril pertenece a la clase de los IECA, que reducen la presión arterial y la presión intraglomerular mediante el bloqueo del sistema renina-angiotensina-aldosterona (SRAA). Su eficacia en hipertensión está establecida, y mecanísticamente podría ser aplicable a la lesión renal de origen hipertensivo.
 
 La relación entre la indicación original (hipertensión, en combinación con amlodipino) y la nueva indicación (daño renal por hipertensión maligna) es biológicamente plausible: ambas comparten la sobreactivación del SRAA y el daño vascular renal por presión elevada.
 
@@ -124,12 +124,13 @@ El puntaje de TxGNN es muy alto (0.9977), pero no existen ensayos clínicos y la
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "y no hay registros sanitarios vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el único registro está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 

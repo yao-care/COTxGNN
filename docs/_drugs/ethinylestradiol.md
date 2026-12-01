@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 267
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ethinylestradiol: nueva indicación predicha, Zinc plasmático elevado (nivel de evidencia L5). Indicación original: Dienogest y etinilestradiol"
 monitor_inn: "Ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
@@ -65,7 +65,7 @@ El modelo TxGNN predice que podría ser efectivo para **zinc plasmático elevado
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, el etinilestradiol es un estrógeno sintético que actúa sobre los receptores de estrógeno alfa (ESR1) y beta (ESR2), y su eficacia como componente de anticonceptivos orales combinados con dienogest está establecida. Mecanísticamente, podría relacionarse con el zinc plasmático, aunque esta vía no está verificada.
+Según la sección «Mechanism of Action» de la información de prescripción aprobada por la FDA de EE. UU. (Prescribing Information) para norgestimate and ethinyl estradiol (combinación que contiene Ethinylestradiol) (traducción no oficial): «Si bien la combinación de etinilestradiol y norgestimato aumenta la globulina fijadora de hormonas sexuales (SHBG) y disminuye la testosterona libre, no se ha establecido la relación entre estos cambios y una disminución de la gravedad del acné facial en mujeres por lo demás sanas que presentan esta afección cutánea.» Texto original en inglés: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), versión del 2026-10-12; consultado el 2026-12-01). Según la información conocida, el etinilestradiol es un estrógeno sintético que actúa sobre los receptores de estrógeno alfa (ESR1) y beta (ESR2), y su eficacia como componente de anticonceptivos orales combinados con dienogest está establecida. Mecanísticamente, podría relacionarse con el zinc plasmático, aunque esta vía no está verificada.
 
 Los estrógenos, incluido el etinilestradiol, influyen en los metales traza circulantes: elevan la ceruloplasmina y el cobre, y pueden alterar la unión del zinc a la albúmina y otras proteínas. Esto sería una ruta plausible hacia cambios en el zinc plasmático, pero corresponde a un efecto sobre un biomarcador y no a un efecto terapéutico.
 
@@ -142,13 +142,14 @@ La predicción se apoya solo en un puntaje alto del modelo (nivel L5), sin ensay
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Considerar la situación regulatoria (registro cancelado) antes de cualquier desarrollo local" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | «solo con dienogest (DIENILLE)» → numerosos anticonceptivos combinados | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
 
 <!-- review:end log -->
 
