@@ -38,9 +38,15 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 ## Resumen en Una Frase
 
-La cianocobalamina (vitamina B12) se comercializó en Colombia dentro de productos multivitamínicos y de complejo B.
+La cianocobalamina (vitamina B12) figura en los datos del INVIMA en Colombia dentro de productos multivitamínicos y de complejo B (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 El modelo TxGNN predice que podría ser efectiva para la **enfermedad metabólica de la biotina**,
 pero actualmente no hay ensayos clínicos registrados y solo hay **1 publicación** de carácter general (una revisión sobre producción biotecnológica de vitaminas), por lo que la evidencia es únicamente computacional.
+
+<!-- review:begin co-lic-20261201p-cyanocobalamin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La cianocobalamina (vitamina B12) se comercializó en Colombia dentro de productos multivitamínicos y de complejo B." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201p-cyanocobalamin-1 -->
 
 ## Resumen Rápido
 
@@ -131,6 +137,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y no hay registros sanitarios vigentes en Colombia" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que ambos registros están cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: cyanocobalamin prescribing information, SOLA Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e559c6c8-2973-77fb-e053-2995a90af43d) |
+| 2026-12-01 | „se comercializó“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

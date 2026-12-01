@@ -141,7 +141,13 @@ Consultar el prospecto para advertencias y contraindicaciones oficiales, ya que 
 **Decisión: Hold**
 
 **Justificación:**
-La predicción se apoya únicamente en estudios preclínicos y in vitro en modelos animales, sin ensayos clínicos, y el SIV no es una indicación terapéutica en humanos. Además, el medicamento está comercializado en Colombia con 14 registros sanitarios vigentes y el perfil de interacciones y contraindicaciones es amplio.
+La predicción se apoya únicamente en estudios preclínicos y in vitro en modelos animales, sin ensayos clínicos, y el SIV no es una indicación terapéutica en humanos. Además, el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia) y el perfil de interacciones y contraindicaciones es amplio.
+
+<!-- review:begin co-lic-20261201p-ritonavir-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Además, el medicamento está comercializado en Colombia con 14 registros sanitarios vigentes y el perfil de interacciones y contraindicaciones es amplio." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201p-ritonavir-1 -->
 
 **Para avanzar se necesita:**
 - Definir si existe un uso relevante (por ejemplo, investigación en modelos animales de VIH) o si la predicción debe descartarse como indicación humana.
@@ -169,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-12 | Número de registros vigentes: 5 → 14 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | Composición de los registros sanitarios corregida: ritonavir solo y en combinación con lopinavir, atazanavir o darunavir | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | Composición de los registros sanitarios corregida: ritonavir solo y en combinación con lopinavir, atazanavir o darunavir | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado con 14 registros vigentes“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

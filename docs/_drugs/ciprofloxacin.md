@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Ciprofloxacino es un antibiótico de la clase de las fluoroquinolonas, con registros sanitarios vigentes en Colombia en forma de solución inyectable.
+Ciprofloxacino es un antibiótico de la clase de las fluoroquinolonas; en los datos del INVIMA figura en varias formas farmacéuticas, por ejemplo solución inyectable, tabletas y soluciones óticas y oftálmicas (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 El modelo TxGNN predice que podría ser efectivo para **esclerodermia difusa (diffuse scleroderma)**, pero actualmente solo hay **2 publicaciones** relacionadas y **ningún ensayo clínico** registrado que respalde esta dirección.
+
+<!-- review:begin co-lic-20261201p-ciprofloxacin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Ciprofloxacino es un antibiótico de la clase de las fluoroquinolonas, con registros sanitarios vigentes en Colombia en forma de solución inyectable." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201p-ciprofloxacin-1 -->
 
 ## Resumen Rápido
 
@@ -123,6 +129,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ciprofloxacin In Dextrose (ciprofloxacin) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbbbf939-3219-4515-a48e-ca264daa4d07) |
 | 2026-11-24 | Eliminado: "La lista puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „registros vigentes en forma de solución inyectable“ → varias formas en los datos del INVIMA; estado en el Resumen rápido y la tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

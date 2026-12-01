@@ -38,8 +38,14 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-La nistatina es un antifúngico poliénico de uso tópico y local, comercializado en Colombia en un producto en forma de óvulo.
+La nistatina es un antifúngico poliénico de uso tópico y local; en los datos del INVIMA figura en varias formas farmacéuticas, por ejemplo crema tópica, suspensión oral y óvulo (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 El modelo TxGNN predice que podría ser efectiva para **enfermedad de la región orbitaria (disease of orbital region)**, pero esta predicción se apoya únicamente en el modelo computacional: **no hay ensayos clínicos ni publicaciones** que estudien directamente esta enfermedad.
+
+<!-- review:begin co-lic-20261201p-nystatin-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "La nistatina es un antifúngico poliénico de uso tópico y local, comercializado en Colombia en un producto en forma de óvulo." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201p-nystatin-1 -->
 
 ## Resumen Rápido
 
@@ -120,6 +126,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Nystatin Oral Suspension (nystatin) prescribing information, Xttrium Laboratories, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4a670371-d373-1ba6-e063-6394a90a13b6) |
 | 2026-11-24 | Eliminado: "Los registros disponibles pueden ser parciales." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | „comercializado en un producto en forma de óvulo“ → varias formas en los datos del INVIMA; estado en el Resumen rápido y la tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

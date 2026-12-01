@@ -110,8 +110,14 @@ La predicción tiene un puntaje alto del modelo, pero carece de ensayos clínico
 - Datos del mecanismo de acción específicos de valsartán.
 - Obtener y revisar el prospecto de INVIMA (advertencias y contraindicaciones).
 - Estudios clínicos o preclínicos que evalúen directamente valsartán en enfermedad renal hipertensiva maligna.
-- Confirmar si existe algún producto con valsartán vigente en el mercado colombiano.
+- Confirmar el estado actual de los productos con valsartán en el mercado colombiano (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).
 - Revisión de seguridad renal (estenosis de arteria renal, hiperpotasemia) antes de cualquier avance.
+
+<!-- review:begin co-lic-20261201p-valsartan-1 -->
+
+> **Corrección de revisión (2026-12-01)**: Texto original: "Confirmar si existe algún producto con valsartán vigente en el mercado colombiano." Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
+
+<!-- review:end co-lic-20261201p-valsartan-1 -->
 
 <!-- review:begin log -->
 
@@ -123,6 +129,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
+| 2026-12-01 | „confirmar si existe algún producto vigente“ → confirmar el estado actual; Resumen rápido y tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 
 <!-- review:end log -->
 

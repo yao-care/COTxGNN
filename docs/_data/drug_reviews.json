@@ -26505,9 +26505,9 @@
    "file": "phenylephrine.md",
    "action": "correct",
    "claim": "La fenilefrina se comercializó en Colombia como componente de combinaciones para síntomas de resfriado (paracetamol y fenilefrina), con registros hoy cancelados.",
-   "replacement": "La fenilefrina se comercializó en Colombia como componente de combinaciones para síntomas de resfriado (paracetamol y fenilefrina).",
-   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05.",
-   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+   "replacement": "La fenilefrina figura en los datos del INVIMA en Colombia como componente de combinaciones para síntomas de resfriado (por ejemplo, paracetamol y fenilefrina) (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05. Actualizado el 2026-12-01: se eliminaron cifras o estados fijos de los registros sanitarios; el estado actual está en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）；2026-12-01 寫死狀態句改寫：el pretérito «se comercializó» (resto del recorte de 11-05) da a entender que ya no hay registros; la tabla muestra registros vigentes",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
@@ -26515,9 +26515,33 @@
      "accessed": "2026-11-05"
     }
    ],
-   "checked": "2026-11-05",
+   "checked": "2026-12-01",
    "summary": "Eliminado: \"con registros hoy cancelados\"",
-   "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）"
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表",
+   "history": [
+    {
+     "id": "co-lic-20261105-phenylephrine-1",
+     "drug": "phenylephrine",
+     "file": "phenylephrine.md",
+     "action": "correct",
+     "claim": "La fenilefrina se comercializó en Colombia como componente de combinaciones para síntomas de resfriado (paracetamol y fenilefrina), con registros hoy cancelados.",
+     "replacement": "La fenilefrina se comercializó en Colombia como componente de combinaciones para síntomas de resfriado (paracetamol y fenilefrina).",
+     "note": "Eliminado: afirmaba que el medicamento no tiene registro sanitario o que sus registros están cancelados o vencidos, lo que no coincide con los datos del INVIMA (Código Único de Medicamentos) reconstruidos por principio activo el 2026-11-05.",
+     "finding": "依成分重建許可證後，正文跟新事實矛盾的子句由刪句工具刪除（分類：cancel）",
+     "sources": [
+      {
+       "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+       "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+       "accessed": "2026-11-05"
+      }
+     ],
+     "checked": "2026-11-05",
+     "summary": "Eliminado: \"con registros hoy cancelados\"",
+     "method": "2026-11-12 由 git 提交前後的頁面轉入查核紀錄（scripts/reviews_from_edits.py）；原本的刪改：d355c924（2026-11-05）",
+     "retired": "2026-12-01",
+     "reason": "寫死許可證狀態／張數的說法改成不寫死（2026-12-01 用戶決定，照 DE、ES 試點做法）"
+    }
+   ]
   },
   {
    "id": "co-lic-20261105-phenylephrine-2",
@@ -58137,6 +58161,126 @@
    "summary": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
    "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
    "finding": "justificación: cifra/estado fijos; forma oftálmica coincide con la tabla",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201p-ritonavir-1",
+   "drug": "ritonavir",
+   "file": "ritonavir.md",
+   "action": "correct",
+   "claim": "Además, el medicamento está comercializado en Colombia con 14 registros sanitarios vigentes y el perfil de interacciones y contraindicaciones es amplio.",
+   "replacement": "Además, el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia) y el perfil de interacciones y contraindicaciones es amplio.",
+   "summary": "„comercializado con 14 registros vigentes“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra fija en la justificación de la decisión; ya no coincide (los 20 registros recopilados incluyen 15 vigentes y 4 temporalmente no comercializados; hay al menos 25)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201p-tenofovir_disoproxil-1",
+   "drug": "tenofovir_disoproxil",
+   "file": "tenofovir_disoproxil.md",
+   "action": "correct",
+   "claim": "Además, el medicamento está comercializado en Colombia con 15 registros sanitarios vigentes, y faltan los datos de seguridad del prospecto, lo que bloquea un tamizaje de seguridad.",
+   "replacement": "Además, el medicamento figura en los datos del INVIMA en Colombia (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia), y faltan los datos de seguridad del prospecto, lo que bloquea un tamizaje de seguridad.",
+   "summary": "„comercializado con 15 registros vigentes“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "cifra fija sin reserva en una página de recopilación parcial (al menos 26 registros; solo 20 recopilados)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201p-nystatin-1",
+   "drug": "nystatin",
+   "file": "nystatin.md",
+   "action": "correct",
+   "claim": "La nistatina es un antifúngico poliénico de uso tópico y local, comercializado en Colombia en un producto en forma de óvulo.",
+   "replacement": "La nistatina es un antifúngico poliénico de uso tópico y local; en los datos del INVIMA figura en varias formas farmacéuticas, por ejemplo crema tópica, suspensión oral y óvulo (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„comercializado en un producto en forma de óvulo“ → varias formas en los datos del INVIMA; estado en el Resumen rápido y la tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "«un producto en forma de óvulo»: cifra y forma fijas, falsas hoy (los registros recopilados incluyen cremas, ungüentos, tabletas, suspensión oral, óvulos)",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201p-ciprofloxacin-1",
+   "drug": "ciprofloxacin",
+   "file": "ciprofloxacin.md",
+   "action": "correct",
+   "claim": "Ciprofloxacino es un antibiótico de la clase de las fluoroquinolonas, con registros sanitarios vigentes en Colombia en forma de solución inyectable.",
+   "replacement": "Ciprofloxacino es un antibiótico de la clase de las fluoroquinolonas; en los datos del INVIMA figura en varias formas farmacéuticas, por ejemplo solución inyectable, tabletas y soluciones óticas y oftálmicas (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„registros vigentes en forma de solución inyectable“ → varias formas en los datos del INVIMA; estado en el Resumen rápido y la tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "presenta los registros vigentes como solución inyectable; los recopilados incluyen tabletas y soluciones óticas/oftálmicas",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201p-cyanocobalamin-1",
+   "drug": "cyanocobalamin",
+   "file": "cyanocobalamin.md",
+   "action": "correct",
+   "claim": "La cianocobalamina (vitamina B12) se comercializó en Colombia dentro de productos multivitamínicos y de complejo B.",
+   "replacement": "La cianocobalamina (vitamina B12) figura en los datos del INVIMA en Colombia dentro de productos multivitamínicos y de complejo B (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„se comercializó“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "el pretérito «se comercializó» da a entender que ya no hay registros; los recopilados incluyen registros vigentes",
+   "sources": [
+    {
+     "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",
+     "url": "https://www.datos.gov.co/resource/i7cb-raxc.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "co-lic-20261201p-valsartan-1",
+   "drug": "valsartan",
+   "file": "valsartan.md",
+   "action": "correct",
+   "claim": "- Confirmar si existe algún producto con valsartán vigente en el mercado colombiano.",
+   "replacement": "- Confirmar el estado actual de los productos con valsartán en el mercado colombiano (estado actual en el Resumen rápido y en la tabla de Información de Mercado en Colombia).",
+   "summary": "„confirmar si existe algún producto vigente“ → confirmar el estado actual; Resumen rápido y tabla",
+   "note": "Se eliminaron cifras o estados fijos de los registros sanitarios (revisión 2026-12-01), porque cambian con los datos semanales del INVIMA; las cifras y el estado actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia.",
+   "finding": "tarea pendiente con premisa de que podría no haber productos vigentes; la tabla muestra registros vigentes con valsartán solo y combinado",
    "sources": [
     {
      "title": "INVIMA: Código Único de Medicamentos (datos.gov.co)",

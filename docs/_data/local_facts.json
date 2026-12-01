@@ -21,11 +21,11 @@
   "items_current": 2276
  },
  "reviews": {
-  "records": 1648,
+  "records": 1654,
   "pages": 595,
   "public_pages_with_records": 586,
   "by_action": {
-   "correct": 1204,
+   "correct": 1210,
    "mechanism": 444
   }
  },
@@ -211,6 +211,15 @@
    "i": "vulvar inverted follicular keratosis"
   },
   {
+   "t": "Ritonavir",
+   "u": "/drugs/ritonavir/",
+   "l": "L4",
+   "lt": 0,
+   "lv": 15,
+   "r": 6,
+   "i": "simian immunodeficiency virus infection"
+  },
+  {
    "t": "Bendamustine",
    "u": "/drugs/bendamustine/",
    "l": "L1",
@@ -245,15 +254,6 @@
    "lv": 2,
    "r": 5,
    "i": "bone Paget disease"
-  },
-  {
-   "t": "Fusidic Acid",
-   "u": "/drugs/fusidic-acid/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 13,
-   "r": 5,
-   "i": "exposure keratitis"
   }
  ],
  "example": {
