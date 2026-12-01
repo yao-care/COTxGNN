@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **tuberculosis del uréter
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, avibactam es un inhibidor de betalactamasas de la familia de los diazabiciclooctanos, que se usa solo junto con ceftazidima y no tiene actividad antibacteriana intrínseca relevante frente a la mayoría de los organismos.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Avibactam es (traducción no oficial): «Inhibidor de la betalactamasa TEM bacteriana». Texto original en inglés: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, avibactam es un inhibidor de betalactamasas de la familia de los diazabiciclooctanos, que se usa solo junto con ceftazidima y no tiene actividad antibacteriana intrínseca relevante frente a la mayoría de los organismos.
 
 El vínculo con la tuberculosis del uréter es débil y especulativo. Algunos trabajos de laboratorio (in vitro) sugieren que avibactam puede inhibir la betalactamasa BlaC de *Mycobacterium tuberculosis*, lo que en teoría podría restaurar la actividad de los betalactámicos. Sin embargo, es una observación de laboratorio, sin respaldo de datos clínicos en tuberculosis del tracto urinario.
 
@@ -103,6 +103,19 @@ No existe ningún ensayo clínico ni publicación que estudie esta enfermedad co
 - Prospecto de INVIMA con advertencias y contraindicaciones
 - Estudios preclínicos que confirmen la actividad frente a *M. tuberculosis* (inhibición de BlaC) en el contexto urinario
 - Evidencia clínica o ensayos en tuberculosis genitourinaria antes de considerar cualquier avance
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

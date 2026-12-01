@@ -60,7 +60,7 @@ El modelo TxGNN predice que podría ser efectivo para **trastorno hipotensivo**,
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la fuente de datos original. Según la información conocida, iobenguane (MIBG) es un análogo de la norepinefrina que el transportador de norepinefrina captura en neuronas simpáticas y células cromafines. Por ello se usa como trazador de la integridad simpática noradrenérgica, incluida la cardíaca.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Iobenguane es (traducción no oficial): «Sustrato del transportador de noradrenalina». Texto original en inglés: "Norepinephrine transporter substrate" ([ChEMBL CHEMBL1615779 (iobenguane i 131): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1615779), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, iobenguane (MIBG) es un análogo de la norepinefrina que el transportador de norepinefrina captura en neuronas simpáticas y células cromafines. Por ello se usa como trazador de la integridad simpática noradrenérgica, incluida la cardíaca.
 
 Esa característica explica la asociación con la hipotensión ortostática neurogénica: la gammagrafía con MIBG permite evaluar la inervación simpática. Sin embargo, se trata de un vínculo **diagnóstico o contextual**, no terapéutico. El iobenguane no es un agente presor.
 
@@ -141,12 +141,13 @@ No hay ensayos clínicos y la literatura disponible (dos revisiones) solo respal
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "y los registros en Colombia están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que los dos registros sanitarios están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1615779 (iobenguane i 131): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1615779) |
 
 <!-- review:end log -->
 

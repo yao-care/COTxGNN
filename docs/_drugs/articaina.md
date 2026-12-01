@@ -55,7 +55,7 @@ Articaína es un anestésico local de tipo amida que se usa en procedimientos od
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados para este informe. Por conocimiento general, la articaína es un anestésico local de tipo amida que bloquea los canales de sodio dependientes de voltaje y así interrumpe la conducción del impulso nervioso.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Articaina es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819), CC BY-SA 3.0; consultado el 2026-12-01). Por conocimiento general, la articaína es un anestésico local de tipo amida que bloquea los canales de sodio dependientes de voltaje y así interrumpe la conducción del impulso nervioso.
 
 La gota se debe al depósito de cristales de urato y a una inflamación mediada por el inflamasoma NLRP3. No se identifica un vínculo mecanístico que respalde el uso de la articaína en esta enfermedad. Cualquier justificación, por ejemplo un efecto antiinflamatorio local derivado del bloqueo de canales de sodio, sería especulativa.
 
@@ -110,11 +110,12 @@ La predicción se basa únicamente en el modelo computacional, sin ensayos clín
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-01 | „Los tres registros … están vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
 
 <!-- review:end log -->
 

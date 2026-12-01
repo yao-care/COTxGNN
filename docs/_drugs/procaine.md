@@ -59,7 +59,7 @@ El modelo TxGNN predice que podría ser efectiva para **metahemoglobinemia**, pe
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en la información compilada. Según el conocimiento general, la procaína es un anestésico local que bloquea canales de sodio y, por ello, interrumpe la conducción nerviosa. Los datos farmacológicos compilados la vinculan además con los receptores de rianodina RyR1 y RyR2, aunque sin datos de bioactividad que confirmen un blanco principal.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Procaine es (traducción no oficial): «Bloqueador de la subunidad alfa del canal de sodio». Texto original en inglés: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841), CC BY-SA 3.0; consultado el 2026-12-01). Según el conocimiento general, la procaína es un anestésico local que bloquea canales de sodio y, por ello, interrumpe la conducción nerviosa. Los datos farmacológicos compilados la vinculan además con los receptores de rianodina RyR1 y RyR2, aunque sin datos de bioactividad que confirmen un blanco principal.
 
 **La predicción no parece razonable desde el punto de vista terapéutico.** La literatura identificada (PMID 5529388 y 14246695) describe la metahemoglobinemia como un efecto adverso de la procaína y de otros anestésicos locales como la lignocaína. El puntaje alto proviene del modelo TxGNN (aprendizaje profundo) y puede reflejar similitudes que el modelo aprendió entre enfermedades relacionadas, no evidencia biológica, y no un beneficio terapéutico. Usar procaína en esta indicación podría empeorar los niveles de metahemoglobina.
 
@@ -145,12 +145,13 @@ La literatura sobre metahemoglobinemia indica que la procaína es una causa de l
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-25 | «Además, no existen ensayos clínicos, el único registro sanit…» → «Además, no existen ensayos clínicos y faltan datos de seguri…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Verificar la situación regulatoria: no hay registros vigentes en Colombia, por lo que cualquier uso requeriría un nuevo registro o una vía a" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
 
 <!-- review:end log -->
 

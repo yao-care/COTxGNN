@@ -1002,7 +1002,7 @@
     "i": "rheumatoid arthritis",
     "lt": 3,
     "lv": 3,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"dado que el registro está cancelado\"",
     "x": 0
    },
@@ -1079,7 +1079,7 @@
     "i": "methemoglobinemia",
     "lt": 7,
     "lv": 6,
-    "r": 2,
+    "r": 3,
     "rs": "«Además, no existen ensayos clínicos, el único registro sanit…» → «Además, no existen ensayos clínicos y…",
     "x": 0
    },
@@ -1223,7 +1223,7 @@
   "with_current": 490,
   "none_current": 9,
   "without_data": 73,
-  "with_reviews": 480,
+  "with_reviews": 481,
   "rows": [
    {
     "t": "Acyclovir",
@@ -1430,7 +1430,7 @@
     "i": "rosacea conjunctivitis",
     "lt": 0,
     "lv": 19,
-    "r": 3,
+    "r": 4,
     "rs": "Eliminado: \"(nuevo registro o reactivación), dado que los dos registros existentes están cancelados\"",
     "x": 0
    },
@@ -2431,7 +2431,7 @@
     "i": "Uretritis por Ureaplasma",
     "lt": 13,
     "lv": 11,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Los datos de registros son parciales, por lo que la lista puede estar incompleta.\"",
     "x": 0
    },
@@ -3674,7 +3674,7 @@
     "i": "vasculitis postinfecciosa",
     "lt": 5,
     "lv": 4,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Los registros sanitarios disponibles en los datos compilados (la lista puede ser parcial):\"",
     "x": 0
    },
@@ -3696,7 +3696,7 @@
     "i": "nasal cavity disease",
     "lt": 4,
     "lv": 4,
-    "r": 3,
+    "r": 4,
     "rs": "„no existen productos vigentes“ → eliminado",
     "x": 0
    },
@@ -3927,7 +3927,7 @@
     "i": "Gota",
     "lt": 3,
     "lv": 3,
-    "r": 1,
+    "r": 2,
     "rs": "„Los tres registros … están vigentes“ → eliminado",
     "x": 0
    },
@@ -4389,8 +4389,8 @@
     "i": "Tuberculosis del uréter",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": 0
    },
    {
@@ -4752,7 +4752,7 @@
     "i": "Trastorno hipotensivo",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"dado que los dos registros sanitarios están cancelados\"",
     "x": 0
    },
@@ -5203,7 +5203,7 @@
     "i": "manic bipolar affective disorder",
     "lt": 2,
     "lv": 2,
-    "r": 6,
+    "r": 7,
     "rs": "description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
     "x": 0
    },
@@ -5401,7 +5401,7 @@
     "i": "Rasmussen subacute encephalitis",
     "lt": 2,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"dado que ambos registros están cancelados\"",
     "x": 0
    },
@@ -5830,7 +5830,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 3,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "Eliminado: \"Además, no hay producto vigente en Colombia\"",
     "x": 0
    },
@@ -5852,7 +5852,7 @@
     "i": "acute intermittent porphyria",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"el único registro sanitario en Colombia está cancelado y\"",
     "x": 0
    },
@@ -5995,7 +5995,7 @@
     "i": "gastroduodenitis",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "Eliminado: \"Confirmar la situación regulatoria: el registro está cancelado, por lo que no hay producto…",
     "x": 0
    },
@@ -6182,7 +6182,7 @@
     "i": "rheumatoid arthritis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"dado que el único registro está cancelado\"",
     "x": 0
    },
@@ -6270,7 +6270,7 @@
     "i": "nasal cavity disease",
     "lt": 7,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"y ambos registros sanitarios colombianos están cancelados\"",
     "x": 0
    },
@@ -6501,7 +6501,7 @@
     "i": "trichotillomania",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 4,
     "rs": "Eliminado: \"el único registro sanitario en Colombia está cancelado y\"",
     "x": 0
    },
@@ -6655,7 +6655,7 @@
     "i": "epiglottitis",
     "lt": 2,
     "lv": 0,
-    "r": 1,
+    "r": 2,
     "rs": "«el producto local tiene su único registro cancelado» → «sus registros sanitarios locales figuran como…",
     "x": 0
    },

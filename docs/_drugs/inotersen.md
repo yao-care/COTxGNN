@@ -59,7 +59,7 @@ El modelo TxGNN predice que podría ser efectivo para **porfiria aguda intermite
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, inotersen es un oligonucleótido antisentido dirigido al ARNm de la transtiretina (TTR), y su uso establecido es en la neuropatía de la amiloidosis hereditaria por TTR. Esta descripción proviene del análisis de la prediccion y no de una ficha de mecanismo confirmada.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Inotersen es (traducción no oficial): «Inhibidor antisentido del ARNm de la transtiretina». Texto original en inglés: "Transthyretin mRNA antisense inhibitor" ([ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, inotersen es un oligonucleótido antisentido dirigido al ARNm de la transtiretina (TTR), y su uso establecido es en la neuropatía de la amiloidosis hereditaria por TTR. Esta descripción proviene del análisis de la prediccion y no de una ficha de mecanismo confirmada.
 
 La porfiria aguda intermitente es un trastorno hepático de la biosíntesis del hemo (deficiencia de HMBS) con manifestaciones neuropáticas. El único vínculo identificado es una revisión sobre trastornos neuromusculares genéticos que describe terapias con oligonucleótidos para neuropatías periféricas en general. No se ha establecido una conexión mecanística directa entre el silenciamiento de TTR y el metabolismo de las porfirinas.
 
@@ -132,12 +132,13 @@ La predicción se apoya solo en el modelo y en una revisión general sin relaci�
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Aclaración del estado regulatorio (registro cancelado) y de la viabilidad de acceso al producto en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
 
 <!-- review:end log -->
 

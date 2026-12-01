@@ -65,7 +65,7 @@ El modelo TxGNN predice que podría ser efectiva para **enfermedad de la cavidad
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción. Según la información conocida, la dihidrocodeína es un opioide con efectos antitusivos y analgésicos. Mecanísticamente, un vínculo con afecciones de las vías respiratorias superiores es concebible, pero solo como alivio sintomático.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Dihydrocodeine es (traducción no oficial): «Agonista del receptor opioide mu». Texto original en inglés: "Mu opioid receptor agonist" ([ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la dihidrocodeína es un opioide con efectos antitusivos y analgésicos. Mecanísticamente, un vínculo con afecciones de las vías respiratorias superiores es concebible, pero solo como alivio sintomático.
 
 El puntaje de TxGNN es muy alto (0.9999), pero es una predicción computacional. Los datos compilados para este informe no contienen ensayos ni literatura que sustenten una relación entre el fármaco y las enfermedades de la cavidad nasal. La similitud con la indicación original no ha sido evaluada.
 
@@ -147,13 +147,14 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos ni literatura. 
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Aclarar la indicación original real de los registros cancelados y el motivo de su cancelación" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "en Colombia contaba con registros sanitarios cuyo texto de indicación solo dice "DIHIDROCODEINA", sin detallar el uso aprobado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „no existen productos vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL2062266 (dihydrocodeine bitartrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2062266) |
 
 <!-- review:end log -->
 

@@ -59,7 +59,7 @@ El modelo TxGNN predice que podría ser efectivo para **artritis reumatoide**, p
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según la información conocida, piperacilina es una penicilina de espectro amplio (betalactámico) que inhibe la síntesis de la pared celular bacteriana. Su eficacia está establecida en infecciones bacterianas, no en enfermedades autoinmunes.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Piperacillin es (traducción no oficial): «Inhibidor de las proteínas bacterianas de unión a penicilina». Texto original en inglés: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, piperacilina es una penicilina de espectro amplio (betalactámico) que inhibe la síntesis de la pared celular bacteriana. Su eficacia está establecida en infecciones bacterianas, no en enfermedades autoinmunes.
 
 El análisis de la relación entre la indicación original y la nueva **no encuentra un vínculo mecanístico creíble**. Piperacilina no tiene actividad antiinflamatoria ni inmunomoduladora conocida relevante para la artritis reumatoide. El puntaje alto de TxGNN (0,9994) parece ser un artefacto del modelo TxGNN (aprendizaje profundo) y no una señal biológica.
 
@@ -148,12 +148,13 @@ La predicción es solo computacional (nivel L5): no hay ensayos clínicos ni est
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el único registro está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820) |
 
 <!-- review:end log -->
 

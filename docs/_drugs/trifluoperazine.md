@@ -66,7 +66,7 @@ pero **no hay ensayos clínicos registrados** y las **20 publicaciones** hallada
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción en los datos compilados para este informe. Según el conocimiento general de la clase, la trifluoperazina es una fenotiazina cuya actividad se atribuye principalmente al antagonismo de los receptores de dopamina D2. Esta descripción se basa en la farmacología general de la clase y no en datos específicos del fármaco.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Trifluoperazine es (traducción no oficial): «Antagonista del receptor de serotonina 2a (5-HT2a); antagonista del receptor de serotonina 2c (5-HT2c); antagonista de los receptores de dopamina de tipo D2». Texto original en inglés: "Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist" ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040), CC BY-SA 3.0; consultado el 2026-12-01). Según el conocimiento general de la clase, la trifluoperazina es una fenotiazina cuya actividad se atribuye principalmente al antagonismo de los receptores de dopamina D2. Esta descripción se basa en la farmacología general de la clase y no en datos específicos del fármaco.
 
 El bloqueo de D2 es el mecanismo compartido por los antipsicóticos que se usan en la manía aguda, lo que hace biológicamente plausible la predicción del modelo (puntaje 0,9951). Además, existen publicaciones antiguas sobre el uso de trifluoperazina en depresiones agitadas y psicosis, y revisiones sobre antipsicóticos en trastornos del estado de ánimo.
 
@@ -167,7 +167,7 @@ La predicción es plausible por el mecanismo de clase (antagonismo D2), pero no 
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
@@ -177,6 +177,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-01 | „2 registros vigentes (2 de 2) … comercializado“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | Indicación Original: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040) |
 
 <!-- review:end log -->
 

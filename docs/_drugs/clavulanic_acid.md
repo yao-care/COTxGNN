@@ -54,7 +54,7 @@ El ácido clavulánico es un inhibidor de betalactamasas que se utiliza junto co
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrados para este informe. Según la información conocida, el ácido clavulánico inhibe las betalactamasas bacterianas y restablece la actividad de la amoxicilina frente a bacterias productoras de estas enzimas.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Clavulanic Acid es (traducción no oficial): «Inhibidor de la betalactamasa TEM bacteriana». Texto original en inglés: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, el ácido clavulánico inhibe las betalactamasas bacterianas y restablece la actividad de la amoxicilina frente a bacterias productoras de estas enzimas.
 
 Sin embargo, el mecanismo no respalda bien esta predicción. *Ureaplasma* carece de pared celular, por lo que las combinaciones de betalactámico con inhibidor de betalactamasas no se esperan eficaces. El puntaje alto probablemente refleja asociaciones generales con uretritis e infecciones bacterianas genitourinarias, y no una actividad específica contra este microorganismo.
 
@@ -120,11 +120,12 @@ No hay ensayos clínicos ni estudios que evalúen directamente el ácido clavul�
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Los datos de registros son parciales, por lo que la lista puede estar incompleta." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003) |
 
 <!-- review:end log -->
 

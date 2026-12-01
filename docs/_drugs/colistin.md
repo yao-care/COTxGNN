@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **vasculitis postinfeccios
 
 ## ¿Por qué es Razonable esta Predicción?
 
-Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este informe. Según la información conocida, la colistina es una polimixina que se une a los lipopolisacáridos y desestabiliza la membrana externa de las bacterias Gram negativas.
+Según ChEMBL (EMBL-EBI), el mecanismo de acción registrado para Colistin es (traducción no oficial): «Inhibidor de la membrana externa celular». Texto original en inglés: "Cell outer membrane inhibitor" ([ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482), CC BY-SA 3.0; consultado el 2026-12-01). Según la información conocida, la colistina es una polimixina que se une a los lipopolisacáridos y desestabiliza la membrana externa de las bacterias Gram negativas.
 
 Ese mecanismo es antibacteriano. No existe un mecanismo establecido que lo vincule con una vasculitis de origen inmunomediado que aparece después de una infección. Por ello, el puntaje alto (0,9991) debe entenderse solo como una señal computacional, sin sustento biológico o clínico demostrado.
 
@@ -114,11 +114,12 @@ La predicción se basa solo en el modelo computacional, sin ensayos ni publicaci
 
 ## Registro de revisión
 
-A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Los registros sanitarios disponibles en los datos compilados (la lista puede ser parcial):" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482) |
 
 <!-- review:end log -->
 
