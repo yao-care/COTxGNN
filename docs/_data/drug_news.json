@@ -1,1 +1,747 @@
-{}
+{
+  "/drugs/amantadine/": [
+    {
+      "url": "/news/amantadine/",
+      "title": "Noticias sobre Amantadine",
+      "count": 3
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 3
+    }
+  ],
+  "/drugs/aminofilina/": [
+    {
+      "url": "/news/aminofilina/",
+      "title": "Noticias sobre Aminofilina",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/amlodipine/": [
+    {
+      "url": "/news/amlodipine/",
+      "title": "Noticias sobre Amlodipine",
+      "count": 7
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
+      "count": 7
+    }
+  ],
+  "/drugs/amoxicilina/": [
+    {
+      "url": "/news/amoxicilina/",
+      "title": "Noticias sobre Amoxicilina",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Noticias sobre Aprepitant",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/artemether/": [
+    {
+      "url": "/news/artemether/",
+      "title": "Noticias sobre Artemether",
+      "count": 1
+    },
+    {
+      "url": "/news/angioedema/",
+      "title": "Noticias sobre angioedema",
+      "count": 1
+    }
+  ],
+  "/drugs/axitinib/": [
+    {
+      "url": "/news/axitinib/",
+      "title": "Noticias sobre Axitinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/azithromycin/": [
+    {
+      "url": "/news/azithromycin/",
+      "title": "Noticias sobre Azithromycin",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/aztreonam/": [
+    {
+      "url": "/news/aztreonam/",
+      "title": "Noticias sobre Aztreonam",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/bendamustine/": [
+    {
+      "url": "/news/bendamustine/",
+      "title": "Noticias sobre Bendamustine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/biperiden/": [
+    {
+      "url": "/news/biperiden/",
+      "title": "Noticias sobre Biperiden",
+      "count": 3
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 3
+    }
+  ],
+  "/drugs/bromfenac/": [
+    {
+      "url": "/news/bromfenac/",
+      "title": "Noticias sobre Bromfenac",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/candesartan/": [
+    {
+      "url": "/news/candesartan/",
+      "title": "Noticias sobre Candesartan",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/caplacizumab/": [
+    {
+      "url": "/news/caplacizumab/",
+      "title": "Noticias sobre Caplacizumab",
+      "count": 6
+    },
+    {
+      "url": "/news/hemophilia/",
+      "title": "Noticias sobre hemofilia (hemophilia)",
+      "count": 6
+    }
+  ],
+  "/drugs/carbamazepine/": [
+    {
+      "url": "/news/carbamazepine/",
+      "title": "Noticias sobre Carbamazepine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/cefuroxime/": [
+    {
+      "url": "/news/cefuroxime/",
+      "title": "Noticias sobre Cefuroxime",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/ciprofloxacin/": [
+    {
+      "url": "/news/ciprofloxacin/",
+      "title": "Noticias sobre Ciprofloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/clofarabine/": [
+    {
+      "url": "/news/clofarabine/",
+      "title": "Noticias sobre Clofarabine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/clofazimine/": [
+    {
+      "url": "/news/clofazimine/",
+      "title": "Noticias sobre Clofazimine",
+      "count": 1
+    },
+    {
+      "url": "/news/malaria/",
+      "title": "Noticias sobre malaria",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Noticias sobre Cytarabine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Noticias sobre Dasatinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/daunorubicin/": [
+    {
+      "url": "/news/daunorubicin/",
+      "title": "Noticias sobre Daunorubicin",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Noticias sobre Docetaxel",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Noticias sobre Doxorubicin",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/dronabinol/": [
+    {
+      "url": "/news/dronabinol/",
+      "title": "Noticias sobre Dronabinol",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Noticias sobre Dronedarone",
+      "count": 7
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Noticias sobre ictus (stroke)",
+      "count": 7
+    }
+  ],
+  "/drugs/entacapone/": [
+    {
+      "url": "/news/entacapone/",
+      "title": "Noticias sobre Entacapone",
+      "count": 3
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 3
+    }
+  ],
+  "/drugs/entecavir/": [
+    {
+      "url": "/news/entecavir/",
+      "title": "Noticias sobre Entecavir",
+      "count": 7
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Noticias sobre hepatitis A (hepatitis a virus infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/etoricoxib/": [
+    {
+      "url": "/news/etoricoxib/",
+      "title": "Noticias sobre Etoricoxib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Noticias sobre Everolimus",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/fludarabine/": [
+    {
+      "url": "/news/fludarabine/",
+      "title": "Noticias sobre Fludarabine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/fludrocortisone/": [
+    {
+      "url": "/news/fludrocortisone/",
+      "title": "Noticias sobre Fludrocortisone",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/iohexol/": [
+    {
+      "url": "/news/iohexol/",
+      "title": "Noticias sobre Iohexol",
+      "count": 1
+    },
+    {
+      "url": "/news/anxiety/",
+      "title": "Noticias sobre ansiedad (anxiety)",
+      "count": 1
+    }
+  ],
+  "/drugs/lamotrigine/": [
+    {
+      "url": "/news/lamotrigine/",
+      "title": "Noticias sobre Lamotrigine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Noticias sobre Lenalidomide",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/lenvatinib/": [
+    {
+      "url": "/news/lenvatinib/",
+      "title": "Noticias sobre Lenvatinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/levofloxacin/": [
+    {
+      "url": "/news/levofloxacin/",
+      "title": "Noticias sobre Levofloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/lubiprostone/": [
+    {
+      "url": "/news/lubiprostone/",
+      "title": "Noticias sobre Lubiprostone",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Noticias sobre Mercaptopurine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/minoxidil/": [
+    {
+      "url": "/news/minoxidil/",
+      "title": "Noticias sobre Minoxidil",
+      "count": 4
+    },
+    {
+      "url": "/news/pulmonary-arterial-hypertension/",
+      "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
+      "count": 3
+    }
+  ],
+  "/drugs/moxifloxacin/": [
+    {
+      "url": "/news/moxifloxacin/",
+      "title": "Noticias sobre Moxifloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/nifurtimox/": [
+    {
+      "url": "/news/nifurtimox/",
+      "title": "Noticias sobre Nifurtimox",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/norfloxacin/": [
+    {
+      "url": "/news/norfloxacin/",
+      "title": "Noticias sobre Norfloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/monoclonal-gammopathy/",
+      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/ofatumumab/": [
+    {
+      "url": "/news/ofatumumab/",
+      "title": "Noticias sobre Ofatumumab",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/olmesartan/": [
+    {
+      "url": "/news/olmesartan/",
+      "title": "Noticias sobre Olmesartan",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxaliplatin/": [
+    {
+      "url": "/news/oxaliplatin/",
+      "title": "Noticias sobre Oxaliplatin",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/parecoxib/": [
+    {
+      "url": "/news/parecoxib/",
+      "title": "Noticias sobre Parecoxib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/prasugrel/": [
+    {
+      "url": "/news/prasugrel/",
+      "title": "Noticias sobre Prasugrel",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/ramipril/": [
+    {
+      "url": "/news/ramipril/",
+      "title": "Noticias sobre Ramipril",
+      "count": 7
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
+      "count": 7
+    }
+  ],
+  "/drugs/rasagiline/": [
+    {
+      "url": "/news/rasagiline/",
+      "title": "Noticias sobre Rasagiline",
+      "count": 3
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 3
+    }
+  ],
+  "/drugs/regorafenib/": [
+    {
+      "url": "/news/regorafenib/",
+      "title": "Noticias sobre Regorafenib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/ribociclib/": [
+    {
+      "url": "/news/ribociclib/",
+      "title": "Noticias sobre Ribociclib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/safinamide/": [
+    {
+      "url": "/news/safinamide/",
+      "title": "Noticias sobre Safinamide",
+      "count": 3
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "count": 3
+    }
+  ],
+  "/drugs/selpercatinib/": [
+    {
+      "url": "/news/selpercatinib/",
+      "title": "Noticias sobre Selpercatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/sofosbuvir/": [
+    {
+      "url": "/news/sofosbuvir/",
+      "title": "Noticias sobre Sofosbuvir",
+      "count": 10
+    },
+    {
+      "url": "/news/hepatitis-c-virus-infection/",
+      "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
+      "count": 6
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
+      "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Noticias sobre hepatitis A (hepatitis a virus infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Noticias sobre Sunitinib",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ],
+  "/drugs/telmisartan/": [
+    {
+      "url": "/news/telmisartan/",
+      "title": "Noticias sobre Telmisartan",
+      "count": 13
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
+      "count": 7
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 6
+    }
+  ],
+  "/drugs/tinidazole/": [
+    {
+      "url": "/news/tinidazole/",
+      "title": "Noticias sobre Tinidazole",
+      "count": 3
+    },
+    {
+      "url": "/news/aids/",
+      "title": "Noticias sobre sida (aids)",
+      "count": 3
+    }
+  ],
+  "/drugs/velpatasvir/": [
+    {
+      "url": "/news/velpatasvir/",
+      "title": "Noticias sobre Velpatasvir",
+      "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
+      "count": 3
+    },
+    {
+      "url": "/news/hepatitis-a-virus-infection/",
+      "title": "Noticias sobre hepatitis A (hepatitis a virus infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/vinblastine/": [
+    {
+      "url": "/news/vinblastine/",
+      "title": "Noticias sobre Vinblastine",
+      "count": 3
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Noticias sobre cáncer (cancer)",
+      "count": 3
+    }
+  ]
+}

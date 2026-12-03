@@ -1,0 +1,86 @@
+---
+layout: default
+title: "Noticias sobre hemofilia (hemophilia)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre hemofilia (hemophilia). 6 noticias, 1 medicamentos relacionados."
+permalink: /news/hemophilia/
+last_modified_at: 2026-12-03
+---
+
+# Noticias sobre hemofilia (hemophilia)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Caplacizumab</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (6)
+
+### [La Asociación Andaluza de Hemofilia (ASANHEMO) recibe el premio Hemofit de Sobi por su proyecto GOLF-IT!](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5)
+
+2026-12-02
+
+Fuente: [www.sobi.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5)
+
+---
+
+### [Luz verde para denecimig como nuevo tratamiento para la hemofilia A](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpmWmdpN0VLeHZxZWVlOGMwak1sSUNwUUNVTkxZdHFDelB4R001ZFNFcFFiSThQTDNfdVR6RDZMS1RsOGlCbFdPTUs5eGVKRW1EUGFPRlpqSEZQT09Na3FscDc3ZExHTm1kNEhzWUVWYXQzZzY5Ull4UFBfYnp6aEV5VXVhTDBVcVVvQkdScHlzSldoWkJiWg?oc=5)
+
+2026-12-01
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpmWmdpN0VLeHZxZWVlOGMwak1sSUNwUUNVTkxZdHFDelB4R001ZFNFcFFiSThQTDNfdVR6RDZMS1RsOGlCbFdPTUs5eGVKRW1EUGFPRlpqSEZQT09Na3FscDc3ZExHTm1kNEhzWUVWYXQzZzY5Ull4UFBfYnp6aEV5VXVhTDBVcVVvQkdScHlzSldoWkJiWg?oc=5)
+
+---
+
+### [Quince niños con hemofilia recibirán tratamiento preventivo en Santiago - Noticias SIN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOONIBywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOOA?oc=5)
+
+2026-11-30
+
+Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOONIBywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOOA?oc=5)
+
+---
+
+### ["Mami, no me deje morir": el desgarrador pedido de Kevin Acosta, niño que murío con hemofilia - Blu Radio](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhndFNRS0hoenJaZGFlWS1ocmlyVHJIUG1zMkFEeVgzMzVqZFk4RGNJZnVENjd0X3Nkd2kyb2haZDQ4ZVlkVUtDOVpReVZwM0hqdmIwLTVfSWRLNW1nTVNnRWdFZ3R5aTdTMzVYX2xpSUJmdHVWRzRjWHE0YUVtTUUzQUdpeTlaQkdVemlRaERzZHVjamZaM0g0aFJ3eDUxSWJfU3d1Z0tTZUwwTEt0UTAxLW53YmFTMkNpZWFNSDRjNTjSAdABQVVfeXFMTUNKLUNMRUdFU3BURENRRHFVcFV5VUh3ZDZZLWVwVlJhU0FENWpxTUVQSV9BLWNiQ0hYNTNxT1l0RDRXRHNHLXFnbU5hVmpVcEluRVIxUTExbldTMzNIYU8td1pGUTZlV0ZIT3l0VlRJVDllVGdlVWxGNzBUcnlic013NHBQSl9nZDlYVGZqeEROeDQzTXZSNmh1ZG41aGJxV2UzRDlheVJFZThSLWtXa3Nwdk1BRmxrREEyaGdwcFBFV1F3dlhtaVY4WnJDX3MyQw?oc=5)
+
+2026-11-30
+
+Fuente: [Blu Radio](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhndFNRS0hoenJaZGFlWS1ocmlyVHJIUG1zMkFEeVgzMzVqZFk4RGNJZnVENjd0X3Nkd2kyb2haZDQ4ZVlkVUtDOVpReVZwM0hqdmIwLTVfSWRLNW1nTVNnRWdFZ3R5aTdTMzVYX2xpSUJmdHVWRzRjWHE0YUVtTUUzQUdpeTlaQkdVemlRaERzZHVjamZaM0g0aFJ3eDUxSWJfU3d1Z0tTZUwwTEt0UTAxLW53YmFTMkNpZWFNSDRjNTjSAdABQVVfeXFMTUNKLUNMRUdFU3BURENRRHFVcFV5VUh3ZDZZLWVwVlJhU0FENWpxTUVQSV9BLWNiQ0hYNTNxT1l0RDRXRHNHLXFnbU5hVmpVcEluRVIxUTExbldTMzNIYU8td1pGUTZlV0ZIT3l0VlRJVDllVGdlVWxGNzBUcnlic013NHBQSl9nZDlYVGZqeEROeDQzTXZSNmh1ZG41aGJxV2UzRDlheVJFZThSLWtXa3Nwdk1BRmxrREEyaGdwcFBFV1F3dlhtaVY4WnJDX3MyQw?oc=5)
+
+---
+
+### [El doloroso relato de la mamá de Kevin Acosta, el niño que murió esperando un medicamento para la hemofilia: 'Sentí que todo mi mundo se derrumbaba' - El Tiempo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWUt4SWFaZDRVZjNIXzM4V2gyS1BkT3pDQU9NZmRlVGg5WWtYZ1dDVlJKcEpGVG1uUWVZcFFKY2hWV0VHWmFDLTBPYnpMUVhFZEtERlU0OXBCNVQ0eE90cGR3S3F4SUdHQUhqb3hzTnczREc4RldRU0JweklybnluYUZaQUw0TTJxamVPVWg2NGkzTlFKYkhOekxWOC1YeDN4SHJTNXdOWDEweFY2ZmNOMjJaaTN0VXdxYlNRWmhKWWRYQkRoekgxSWhKSE4wcVBDeWVXLVhnNTJXcUx2RHlIdXU0NXowMjN2cGpETjc5bzNKSHFKQ2J2Ql93SWdkQ0d6RDJ0bE1xYjBMYUXSAZACQVVfeXFMUHZNeHYxT0gzdFZzUE9mWVNrRV9tdTBETnhuZHMtdTJyRVhsS1VIcVJMeFZYTTV4NGpwZ2VvVkxPQ1RjVzE5SHIzWU5XQ2ZJYUV5cUFRRGZ4eU1ZdG1qcmVmb3N6UEFkOFAxbTViblBaTTZYdktKOEFJeGhGMEoxTmNLenUxTHM0ak1iUXBjNGFOdC1lTlB0MnQzclVJYi0wNzF6MkxyZmRSeGl2aHB3UDJNckNyNWhLM0JaY0E5ZDI4ejVERHp4NVBuNTUxRWJtOG5wNUNITHA0cmJPdjhEQVhOWFRuaGdQZ0I0dWpGTW14bXpleVhlTEVHaEZyUEt3dk91T2hEbVd1dkNHLWRRSDA?oc=5)
+
+2026-11-30
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWUt4SWFaZDRVZjNIXzM4V2gyS1BkT3pDQU9NZmRlVGg5WWtYZ1dDVlJKcEpGVG1uUWVZcFFKY2hWV0VHWmFDLTBPYnpMUVhFZEtERlU0OXBCNVQ0eE90cGR3S3F4SUdHQUhqb3hzTnczREc4RldRU0JweklybnluYUZaQUw0TTJxamVPVWg2NGkzTlFKYkhOekxWOC1YeDN4SHJTNXdOWDEweFY2ZmNOMjJaaTN0VXdxYlNRWmhKWWRYQkRoekgxSWhKSE4wcVBDeWVXLVhnNTJXcUx2RHlIdXU0NXowMjN2cGpETjc5bzNKSHFKQ2J2Ql93SWdkQ0d6RDJ0bE1xYjBMYUXSAZACQVVfeXFMUHZNeHYxT0gzdFZzUE9mWVNrRV9tdTBETnhuZHMtdTJyRVhsS1VIcVJMeFZYTTV4NGpwZ2VvVkxPQ1RjVzE5SHIzWU5XQ2ZJYUV5cUFRRGZ4eU1ZdG1qcmVmb3N6UEFkOFAxbTViblBaTTZYdktKOEFJeGhGMEoxTmNLenUxTHM0ak1iUXBjNGFOdC1lTlB0MnQzclVJYi0wNzF6MkxyZmRSeGl2aHB3UDJNckNyNWhLM0JaY0E5ZDI4ejVERHp4NVBuNTUxRWJtOG5wNUNITHA0cmJPdjhEQVhOWFRuaGdQZ0I0dWpGTW14bXpleVhlTEVHaEZyUEt3dk91T2hEbVd1dkNHLWRRSDA?oc=5)
+
+---
+
+### ["Mami, no me deje morir": el drama de Kevin Acosta, niño con hemofilia que murió tras una caída - Noticias Caracol](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTZvcEhaRlAwekhaX1dZX2V6Vmt6ZGxvTGZyTjJQMXA0S3E3czVLTFpZejZVZzV3UTFJeUlpS3pGaFB3WDM3M1NrNXI4ZzVRV2FMQnRHem0xbkFJSmdRelpJZjljZmxZano4VzQ2dXp0TmtjaTRDNHBnSXQ4VXpHVGhLNEtLZGVTVjBGOFItUE1rcGZHdElqWE9xMDJUcUlDVU1TRkFWTThqQUFXRDRvWXJySG1Oc25oeHlCbTI1ckdlemtBcWc?oc=5)
+
+2026-11-30
+
+Fuente: [Noticias Caracol](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTZvcEhaRlAwekhaX1dZX2V6Vmt6ZGxvTGZyTjJQMXA0S3E3czVLTFpZejZVZzV3UTFJeUlpS3pGaFB3WDM3M1NrNXI4ZzVRV2FMQnRHem0xbkFJSmdRelpJZjljZmxZano4VzQ2dXp0TmtjaTRDNHBnSXQ4VXpHVGhLNEtLZGVTVjBGOFItUE1rcGZHdElqWE9xMDJUcUlDVU1TRkFWTThqQUFXRDRvWXJySG1Oc25oeHlCbTI1ckdlemtBcWc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

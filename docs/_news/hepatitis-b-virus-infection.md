@@ -1,0 +1,63 @@
+---
+layout: default
+title: "Noticias sobre hepatitis B (hepatitis b virus infection)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 3 noticias, 2 medicamentos relacionados."
+permalink: /news/hepatitis-b-virus-infection/
+last_modified_at: 2026-12-03
+---
+
+# Noticias sobre hepatitis B (hepatitis b virus infection)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis B (hepatitis b virus infection)?">
+<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «hepatitis B» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
+<li><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Velpatasvir</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (3)
+
+### [Las tasas de vacunación de los recién nacidos contra la hepatitis B caen drásticamente - HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5)
+
+2026-12-01
+
+Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5) · [La Prensa de Minnesota](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJBZDdOQVd3NGhJR1hxbm05WUJ3Q3BCV0JmdW90ZTBQcmdpaV9QOFlOdFFjUWVCWF9XRUFNeFV6ZVljNXlLMWcydFBHbC1FUGd6UHZQSjVvZ2pibjJ4SGw4WTk3MVk5SWhpbTFhak9nRWFnZlVrREZJZldoX1psY29hR3pPcWpTX0xybFF4cGREazJkSXJqbFNCenZMVU42U29pRUd6YjdNRU1udGotS1JB?oc=5)
+
+---
+
+### [Bogotá aplicó cerca de 235.000 pruebas rápidas de VIH, sífilis y hepatitis B en 2026 y detectó 317 nuevos positivos para VIH - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
+
+2026-12-01
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
+
+---
+
+### [Luz verde a Hibsago (GSK) frente a la hepatitis B en China - MarketScreener España](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxVWGtpb3cwSjg0VTBlckZDUG9vZlVrSm5hNGNFV0l0bk5CbzdaNG1NWkxRT2dESHZoMzJQZkh3U1QyZk1EM0tlajJ1NGZqLXFfRktHWHBmZkZDZkhiNjJBRWljZnExdFJ6LTh1NGYwRXBVWUdLZDVpQVdsTm5PYmFaU2tSYjYxRnFDZzJpUkx3LUtHM0ZuSmRkdUNkUVFHd1ZGR2NUMXZFRGRiWnNoX2JB?oc=5)
+
+2026-11-26
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxVWGtpb3cwSjg0VTBlckZDUG9vZlVrSm5hNGNFV0l0bk5CbzdaNG1NWkxRT2dESHZoMzJQZkh3U1QyZk1EM0tlajJ1NGZqLXFfRktHWHBmZkZDZkhiNjJBRWljZnExdFJ6LTh1NGYwRXBVWUdLZDVpQVdsTm5PYmFaU2tSYjYxRnFDZzJpUkx3LUtHM0ZuSmRkdUNkUVFHd1ZGR2NUMXZFRGRiWnNoX2JB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

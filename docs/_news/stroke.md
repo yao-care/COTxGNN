@@ -1,0 +1,94 @@
+---
+layout: default
+title: "Noticias sobre ictus (stroke)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre ictus (stroke). 7 noticias, 1 medicamentos relacionados."
+permalink: /news/stroke/
+last_modified_at: 2026-12-03
+---
+
+# Noticias sobre ictus (stroke)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
+<strong>ictus (stroke)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/dronedarone/' | relative_url }}">Dronedarone</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (7)
+
+### [Puerto del Rosario apuesta por la prevención y la concienciación ciudadana frente al ictus - Radio Sintonía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHhUVmVQMlVpX0w2TEVKdzFYdzZHcWc2ZmNya1dwZ2ZBS2hjU21IUl9KMzBCS2ZkRmFQcEI1SFVfdkZEdVZsaVFXMmxZbS04dW1ZQTBJbXJ3V2JQT2wwSXAzRWNJY0hYVmRBd2pBTTZUcnJ3SEtPTl9zQnBHbVE2Q1JibU40RHUwUDZpX2pIRnRZWEpmOTIwUXhwZWxTVmU1X0hjSnFNTUxfMWkzSWZLVi1jd2I2MTJ6?oc=5)
+
+2026-12-02
+
+Fuente: [Radio Sintonía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHhUVmVQMlVpX0w2TEVKdzFYdzZHcWc2ZmNya1dwZ2ZBS2hjU21IUl9KMzBCS2ZkRmFQcEI1SFVfdkZEdVZsaVFXMmxZbS04dW1ZQTBJbXJ3V2JQT2wwSXAzRWNJY0hYVmRBd2pBTTZUcnJ3SEtPTl9zQnBHbVE2Q1JibU40RHUwUDZpX2pIRnRZWEpmOTIwUXhwZWxTVmU1X0hjSnFNTUxfMWkzSWZLVi1jd2I2MTJ6?oc=5)
+
+---
+
+### [Unidad de Ictus de Alcázar de San Juan logra el Oro de ESO Angels](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRXV3OTNGS3FKVkZuc202TkZXMXBWVDdmR183ZFEydVNHVzdpMnVuVHp2c3ZSZ3RhbEhXSW1WUE9jdkZWcVlRY25aYjVESV9kc3ZwLVRYWHd1cGJjY21rTEdIUmJnTHJ2Z0x4N3doNE5ENHBZcERRNWxjcTB3aUNjMGxBQ2pqWXYxNjFtRGRZS05PV0N4Ul9lNWh0QTF2YUNucXFoSFNVVjVabVBSbEMwTEQzSlRYTW_SAbwBQVVfeXFMUF9hOEw5dkZmWU1aYTZQZmZ0ZG1ReDE0a0UxaDlwVnBXeTE0YzRscDN6b3Y1cEwyYm85SDgwc004NzIwOER4S0RHSXdmcTFWWXhpS2VwdVgwZUxuN1FIQXNESFgtY1hlR3hCTFZWS25KSU1ORXk0T1FUOVUyWmtac3dEU05oZ0VQNVlCc3ZvQ3dQN3pVUWZnb0t6LTVBVDZIRXhia3pSVlBzNklMQXdhUWYtYTg2dmZCdFVrcXE?oc=5)
+
+2026-12-02
+
+Fuente: [CLM24](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRXV3OTNGS3FKVkZuc202TkZXMXBWVDdmR183ZFEydVNHVzdpMnVuVHp2c3ZSZ3RhbEhXSW1WUE9jdkZWcVlRY25aYjVESV9kc3ZwLVRYWHd1cGJjY21rTEdIUmJnTHJ2Z0x4N3doNE5ENHBZcERRNWxjcTB3aUNjMGxBQ2pqWXYxNjFtRGRZS05PV0N4Ul9lNWh0QTF2YUNucXFoSFNVVjVabVBSbEMwTEQzSlRYTW_SAbwBQVVfeXFMUF9hOEw5dkZmWU1aYTZQZmZ0ZG1ReDE0a0UxaDlwVnBXeTE0YzRscDN6b3Y1cEwyYm85SDgwc004NzIwOER4S0RHSXdmcTFWWXhpS2VwdVgwZUxuN1FIQXNESFgtY1hlR3hCTFZWS25KSU1ORXk0T1FUOVUyWmtac3dEU05oZ0VQNVlCc3ZvQ3dQN3pVUWZnb0t6LTVBVDZIRXhia3pSVlBzNklMQXdhUWYtYTg2dmZCdFVrcXE?oc=5)
+
+---
+
+### [Agnès Busquets: “En un año se me concentraron la pandemia, el ictus del padre, el divorcio y la muerte de la madre” - Diari ARA](https://news.google.com/rss/articles/CBMiowFBVV95cUxObGM3TUVITDhXN3dTNXB5MVVTVTFuc1hTSDVGZFpxYmZ2SGtHT2FZNzBfQ3pKRVRBYjZFdGlHb3lOU1ppZ3M2TGcxN1ZKbHg5d2ZrbG5CaGRicFlXZ2Z6TVVFVDNoWVZrOWJ0R2xOQkYtYkpwRTAyWGNCZ2lvZDVwWGdidFZYU0VkY3N3LVpydXJXRlVPcmtRaW8tQUFvVk1US05v?oc=5)
+
+2026-12-02
+
+Fuente: [Diari ARA](https://news.google.com/rss/articles/CBMiowFBVV95cUxObGM3TUVITDhXN3dTNXB5MVVTVTFuc1hTSDVGZFpxYmZ2SGtHT2FZNzBfQ3pKRVRBYjZFdGlHb3lOU1ppZ3M2TGcxN1ZKbHg5d2ZrbG5CaGRicFlXZ2Z6TVVFVDNoWVZrOWJ0R2xOQkYtYkpwRTAyWGNCZ2lvZDVwWGdidFZYU0VkY3N3LVpydXJXRlVPcmtRaW8tQUFvVk1US05v?oc=5)
+
+---
+
+### [Hipertensión en el embarazo duplica el riesgo futuro de infarto e ictus, revela estudio - Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
+
+2026-12-02
+
+Fuente: [Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
+
+---
+
+### [La leyenda de la UFC Mirko Cro Cop regresa a las MMA a los 52 años siete años después de sufrir un ictus](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG8zN3FRS1pOYmp2VGhOdlRIdFlPT1VsVC1aUDVfTGMxdUJUOGRmUDJSX1hlTGV2aDZUUW9UdEV3bEVPOGlWeFprWjFrYmJaWlkzaFlUOEt2OVpZU0F2QXliTnRHZVMxR0lZWFhUaUR6RGVVTlYxdElqYk9LdklLVnk1YloyRUVGS1FqZDB5Ym1heWUzWEZ6OFhEUjdvRDJhTGNOTWJ0ZTQtYXJXbXdFeTI2cTN6LUk0eG9NOQ?oc=5)
+
+2026-12-02
+
+Fuente: [DAZN](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG8zN3FRS1pOYmp2VGhOdlRIdFlPT1VsVC1aUDVfTGMxdUJUOGRmUDJSX1hlTGV2aDZUUW9UdEV3bEVPOGlWeFprWjFrYmJaWlkzaFlUOEt2OVpZU0F2QXliTnRHZVMxR0lZWFhUaUR6RGVVTlYxdElqYk9LdklLVnk1YloyRUVGS1FqZDB5Ym1heWUzWEZ6OFhEUjdvRDJhTGNOTWJ0ZTQtYXJXbXdFeTI2cTN6LUk0eG9NOQ?oc=5)
+
+---
+
+### [Después del ictus: el reto de evitar que vuelva a ocurrir · Las claves / Las voces - Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHNNTXlDY3dYdkw2QURvWTVJZk1QQnpKQ1R4Q3FoSkxjQk5OVkFfMHJIdk83YzBnQ3RscW1SUHFBdXlMbFlrVW9oMGxPbWo3WDVBRGVRUFE3ZjZDU204dkZkVzc2U0ZCLXVvVVJhajRXQmphaGN1SGR4eFB2bVVOd2JYZFZfbnJSdHlzb1RpTE9iNzZvYVJVNTE0eVVBUGs?oc=5)
+
+2026-12-02
+
+Fuente: [Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHNNTXlDY3dYdkw2QURvWTVJZk1QQnpKQ1R4Q3FoSkxjQk5OVkFfMHJIdk83YzBnQ3RscW1SUHFBdXlMbFlrVW9oMGxPbWo3WDVBRGVRUFE3ZjZDU204dkZkVzc2U0ZCLXVvVVJhajRXQmphaGN1SGR4eFB2bVVOd2JYZFZfbnJSdHlzb1RpTE9iNzZvYVJVNTE0eVVBUGs?oc=5)
+
+---
+
+### [Neuroprótesis sin batería permite a pacientes con ictus recuperar movilidad](https://news.google.com/rss/articles/CBMia0FVX3lxTFBoR0NpTDUxUTF3T0RfTDRDZWdfek5EeW9ELUFkV0NmTjR1ZlFCVWhSTTJRcTdxa0VfeC1FQU9IS1JKLTFOUUtHaWRBUV9xV0hUYnd1cU93VC1vVHMxTmRqRndVMTlmak1FVElv?oc=5)
+
+2026-12-02
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMia0FVX3lxTFBoR0NpTDUxUTF3T0RfTDRDZWdfek5EeW9ELUFkV0NmTjR1ZlFCVWhSTTJRcTdxa0VfeC1FQU9IS1JKLTFOUUtHaWRBUV9xV0hUYnd1cU93VC1vVHMxTmRqRndVMTlmak1FVElv?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

@@ -1,0 +1,131 @@
+---
+layout: default
+title: "Noticias sobre Minoxidil"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Minoxidil. 10 indicaciones predichas."
+permalink: /news/minoxidil/
+last_modified_at: 2026-12-03
+---
+
+# Noticias sobre Minoxidil
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Minoxidil?">
+<strong>Minoxidil</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Minoxidil con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L4</li>
+<li><strong>Indicaciones predichas (10)</strong>:<ul>
+<li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
+<li>congenital hypotrichosis milia</li>
+<li>diffuse alopecia areata</li>
+<li>pseudopelade of Brocq</li>
+<li class="indication-matched">pulmonary arterial hypertension<span class="indication-tag">📰 hipertensión arterial pulmonar</span></li>
+<li>Malformación arteriovenosa pulmonar (pulmonary arteriovenous malformation (disease))</li>
+<li>pulmonary arterial hypertension associated with congenital heart disease</li>
+<li>Glaucoma hereditario primario (primary hereditary glaucoma)</li>
+<li>pulmonary arterial hypertension associated with schistosomiasis</li>
+<li>pulmonary arterial hypertension associated with chronic hemolytic anemia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (4)
+
+### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+---
+
+### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+---
+
+### [Un estudio revela que el 15% de gatos en contacto con el minoxidil, medicamento para la caída del cabello, muere: “La menor exposición al fármaco puede generar problemas muy graves” - La Vanguardia](https://news.google.com/rss/articles/CBMimAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq0gGYAkFVX3lxTE96MnlPLXRSTmVyQTBQZTBtQUZCeHgxQl8wLVR4dHpROTRvRWJoUVZSRHU0XzFleUEwSTRGOHNFaVRUTW14NjNxS1Nna3phc3hUQW9aWnM4VGx2VWt6VlJYVlNDUFpqYTAyOGpzeEJnMUF1eTNUMlpKYV9laXcwNFBQUzFqYzc0RHhYSGFQYjhoLUVROF83Qm53aTNqQnNYcDhqTFdRa1VOcmsteXloNUlxcFBZU210MTk1cTcxdnpvakdpLW9JTHZpcnN5WXkyNmU0R1ExekxKOXJTOU9jdmJJVEd1VnJtS0xfamJHWHRsUEF1RVNVd3I3S2lmMHJpRmpBNlRWTXl3ZzhtZUZzbktGd3p0TWY1emo?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMimAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq0gGYAkFVX3lxTE96MnlPLXRSTmVyQTBQZTBtQUZCeHgxQl8wLVR4dHpROTRvRWJoUVZSRHU0XzFleUEwSTRGOHNFaVRUTW14NjNxS1Nna3phc3hUQW9aWnM4VGx2VWt6VlJYVlNDUFpqYTAyOGpzeEJnMUF1eTNUMlpKYV9laXcwNFBQUzFqYzc0RHhYSGFQYjhoLUVROF83Qm53aTNqQnNYcDhqTFdRa1VOcmsteXloNUlxcFBZU210MTk1cTcxdnpvakdpLW9JTHZpcnN5WXkyNmU0R1ExekxKOXJTOU9jdmJJVEd1VnJtS0xfamJHWHRsUEF1RVNVd3I3S2lmMHJpRmpBNlRWTXl3ZzhtZUZzbktGd3p0TWY1emo?oc=5)
+
+---
+
+### [MSD pone rostro a la hipertensión arterial pulmonar para visibilizar el día a día de los pacientes - Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
+
+2026-11-27 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,0 +1,86 @@
+---
+layout: default
+title: "Noticias sobre hipertensión (hypertension)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre hipertensión (hypertension). 6 noticias, 1 medicamentos relacionados."
+permalink: /news/hypertension/
+last_modified_at: 2026-12-03
+---
+
+# Noticias sobre hipertensión (hypertension)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «hipertensión» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos cuya indicación original menciona esta enfermedad</strong>
+<p>El texto de la indicación original de los siguientes medicamentos menciona esta enfermedad. Es un uso existente, no una predicción:</p>
+<ul>
+<li><a href="{{ '/drugs/telmisartan/' | relative_url }}">Telmisartan</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (6)
+
+### [Hipertensión en el embarazo duplica el riesgo futuro de infarto e ictus, revela estudio - Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
+
+2026-12-02
+
+Fuente: [Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
+
+---
+
+### [Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+2026-12-01
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5)
+
+---
+
+### [Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+2026-12-01
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+---
+
+### [Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
+
+2026-12-01
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5)
+
+---
+
+### [Un relato ilustrado acerca a la sociedad la realidad de la hipertensión pulmonar](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
+
+2026-11-30
+
+Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
+
+---
+
+### [MSD pone rostro a la hipertensión arterial pulmonar para visibilizar el día a día de los pacientes - Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
+
+2026-11-27
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
