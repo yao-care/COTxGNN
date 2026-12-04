@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Plerixafor?">
-<strong>Plerixafor</strong> tiene actualmente <strong>1 noticias</strong> y 6 indicaciones predichas.
+<strong>Plerixafor</strong> tiene actualmente <strong>3 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [Impulsar el tratamiento desde el inicio, desafío clave en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
+
+---
+
+### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVczVmUyVm90d0U5TlZGdUc0SEp6T3NRMFAxcjB4ckREaDNMbVpzRVlBLU5jMjRBT05BTk1maUN1X2ZFeGR1bU1fQ2gtWnlVX0pKdXZTSHVFWDQxVUhjN1FSQUk4OXBaZXY2WEh3RHI2dEdxZUJKdTMtWFBMOUEzek55SlE1YVVoV2t1dFkwSmFWNHBiMTdlOVZhRjJNOWRHTkg2Q2VieVNOUlRHTVNITHdtU093dDBwTHpyUGpETnFaOW9DVy0wTWdySFdRcDJ2M1Rz?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVczVmUyVm90d0U5TlZGdUc0SEp6T3NRMFAxcjB4ckREaDNMbVpzRVlBLU5jMjRBT05BTk1maUN1X2ZFeGR1bU1fQ2gtWnlVX0pKdXZTSHVFWDQxVUhjN1FSQUk4OXBaZXY2WEh3RHI2dEdxZUJKdTMtWFBMOUEzek55SlE1YVVoV2t1dFkwSmFWNHBiMTdlOVZhRjJNOWRHTkg2Q2VieVNOUlRHTVNITHdtU093dDBwTHpyUGpETnFaOW9DVy0wTWdySFdRcDJ2M1Rz?oc=5)
+
+---
 
 ### [Hábitos diarios para evitar resfriados, influenza y bronquitis durante el invierno - El Sol de la Laguna - El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
 

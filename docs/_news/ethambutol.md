@@ -1,16 +1,146 @@
 ---
-layout: id_redirect
-permalink: /news/ethambutol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Ethambutol"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
+permalink: /news/ethambutol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/ethambutol/">
-<meta http-equiv="refresh" content="0; url=/drugs/ethambutol/">
-<script>location="/drugs/ethambutol/"</script>
-<a href="/drugs/ethambutol/">/drugs/ethambutol/</a>
-</html>
+
+# Noticias sobre Ethambutol
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
+<strong>Ethambutol</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Ethambutol con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (5)</strong>:<ul>
+<li>Epiglotitis (epiglottitis)</li>
+<li>Laringitis (laryngitis)</li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococo</span></li>
+<li>peritonitis</li>
+<li>Otitis media infecciosa (infectious otitis media)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (6)
+
+### [Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
+
+---
+
+### [VACUNACIÓN CONTRA EL MENINGOCOCO LLEGÓ A FRANJA DE 16 A 18 AÑOS. - Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
+
+2026-12-02 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
+
+---
+
+### [Meningococo en Uruguay: cómo anotarse a vacuna gratis para jóvenes de 16 a 18 años - Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTBaT01mY0t0ckhjM3lyeUZBaDJudjJ4dV9ZdFo5a005UUxFRWstc1RCeXlOZlBHdVpDLVYwa185TUtfdHFVWUlLWjh4TmpwYklYYnkzRUVzWERSZl9yMkkyMWJfVS04eENoenhVbHZwZWczM3lRZEUxT0M4NU9BOE50ekxRX1I0VEJsSHJSRGU4SVQ1LTRyOW5QMThSQ0tGYTNVSFNaMFZMVS1vMDJsRGFaRG8teGxVTzA1UUFyU3MxVEhoc09LdXU0cnJmTjdh0gH0AUFVX3lxTE9fT2owM0ZGRDFzeUV5Z1hrTEJyXzdic2VKd0hlbnQ1UXpuZEUxNnRlN3BvaUhRSlNDSDZtenA3Nlp0SEU0ZWNzMVFJeXdsd0FZOHFaalE2MDZrMGJoSmpCelg2UDd6amNJbnRKU2pkbG9tY0NRbks3cFkwdVlnNENCWHlJZmt0cDFRUjhpbTBZVG51bkYxZTlFTDREazY1blBEbnFETUY0RWU3RGthaXFKNkdUak5LaVpNR3pjVEZ1LTd5UHhzT2lfdU5NT1BiVGZFTW1VVUlXam9JSkN6enV1cUc0R19PUDhGV3VEaE82XzZMdGE?oc=5)
+
+2026-12-01 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTBaT01mY0t0ckhjM3lyeUZBaDJudjJ4dV9ZdFo5a005UUxFRWstc1RCeXlOZlBHdVpDLVYwa185TUtfdHFVWUlLWjh4TmpwYklYYnkzRUVzWERSZl9yMkkyMWJfVS04eENoenhVbHZwZWczM3lRZEUxT0M4NU9BOE50ekxRX1I0VEJsSHJSRGU4SVQ1LTRyOW5QMThSQ0tGYTNVSFNaMFZMVS1vMDJsRGFaRG8teGxVTzA1UUFyU3MxVEhoc09LdXU0cnJmTjdh0gH0AUFVX3lxTE9fT2owM0ZGRDFzeUV5Z1hrTEJyXzdic2VKd0hlbnQ1UXpuZEUxNnRlN3BvaUhRSlNDSDZtenA3Nlp0SEU0ZWNzMVFJeXdsd0FZOHFaalE2MDZrMGJoSmpCelg2UDd6amNJbnRKU2pkbG9tY0NRbks3cFkwdVlnNENCWHlJZmt0cDFRUjhpbTBZVG51bkYxZTlFTDREazY1blBEbnFETUY0RWU3RGthaXFKNkdUak5LaVpNR3pjVEZ1LTd5UHhzT2lfdU5NT1BiVGZFTW1VVUlXam9JSkN6enV1cUc0R19PUDhGV3VEaE82XzZMdGE?oc=5)
+
+---
+
+### [Ante aumento de casos en Chile: CAVEI propone incorporar vacuna contra el meningococo a estudiantes de 8vo básico - ADN Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5)
+
+---
+
+### [Cavei recomienda incorporar vacuna contra el meningococo en estudiantes de 8° básico ante aumento de casos de la enfermedad - The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5)
+
+2026-11-30 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5)
+
+---
+
+### [Desde el 1.º de diciembre se vacunará contra el meningococo a adolescentes de 16 a 18 años - El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0E2MGJHd3pFZThyRWJPYjNBMmd0Q1huNVJUd0pWVnY4UkROb2RDS1hLV19hb0ozMHBnMlY0Y2xMVUpWbmxrdkJxSFYtMDRHNlBSYndCdmdhU0NLLXhqbUplMTdkWTZqQ251VU9jS0tTN084LTNSX3NsUllsRFZVVHA4ZU1UN09TNG40TDZtMzhBcVFyZWhFVXRTZllmSlk5N2REeEtfM3d2WGJrMmdMLTNEVnptSkZJQmlqTGpDR0ZjdVRtWDNEUXR3a01kMWxU?oc=5)
+
+2026-11-30 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [El Rionegrense](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV0E2MGJHd3pFZThyRWJPYjNBMmd0Q1huNVJUd0pWVnY4UkROb2RDS1hLV19hb0ozMHBnMlY0Y2xMVUpWbmxrdkJxSFYtMDRHNlBSYndCdmdhU0NLLXhqbUplMTdkWTZqQ251VU9jS0tTN084LTNSX3NsUllsRFZVVHA4ZU1UN09TNG40TDZtMzhBcVFyZWhFVXRTZllmSlk5N2REeEtfM3d2WGJrMmdMLTNEVnptSkZJQmlqTGpDR0ZjdVRtWDNEUXR3a01kMWxU?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

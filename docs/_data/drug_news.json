@@ -11,6 +11,18 @@
       "count": 2
     }
   ],
+  "/drugs/alverine/": [
+    {
+      "url": "/news/alverine/",
+      "title": "Noticias sobre Alverine",
+      "count": 4
+    },
+    {
+      "url": "/news/melancholia/",
+      "title": "Noticias sobre melancolía (melancholia)",
+      "count": 4
+    }
+  ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
@@ -99,12 +111,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Noticias sobre Axitinib",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/azithromycin/": [
@@ -135,12 +147,17 @@
     {
       "url": "/news/bendamustine/",
       "title": "Noticias sobre Bendamustine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 2
     }
   ],
   "/drugs/benralizumab/": [
@@ -231,12 +248,12 @@
     {
       "url": "/news/carbamazepine/",
       "title": "Noticias sobre Carbamazepine",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/cefalotin/": [
@@ -273,6 +290,18 @@
       "url": "/news/monoclonal-gammopathy/",
       "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
       "count": 1
+    }
+  ],
+  "/drugs/cetuximab/": [
+    {
+      "url": "/news/cetuximab/",
+      "title": "Noticias sobre Cetuximab",
+      "count": 2
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
+      "count": 2
     }
   ],
   "/drugs/ciclesonide/": [
@@ -320,12 +349,17 @@
     {
       "url": "/news/clofarabine/",
       "title": "Noticias sobre Clofarabine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
     }
   ],
   "/drugs/clofazimine/": [
@@ -356,36 +390,36 @@
     {
       "url": "/news/cytarabine/",
       "title": "Noticias sobre Cytarabine",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Noticias sobre Dasatinib",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Noticias sobre Daunorubicin",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/denosumab/": [
@@ -400,28 +434,52 @@
       "count": 1
     }
   ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "Noticias sobre Desogestrel",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
+      "count": 2
+    }
+  ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "Noticias sobre Dienogest",
+      "count": 2
+    },
+    {
+      "url": "/news/primary-ovarian-failure/",
+      "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
+      "count": 2
+    }
+  ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Noticias sobre Docetaxel",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Noticias sobre Doxorubicin",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/dronabinol/": [
@@ -489,6 +547,30 @@
       "count": 1
     }
   ],
+  "/drugs/epirubicin/": [
+    {
+      "url": "/news/epirubicin/",
+      "title": "Noticias sobre Epirubicin",
+      "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
+    }
+  ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "Noticias sobre Ethambutol",
+      "count": 6
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
+      "count": 6
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -505,24 +587,24 @@
     {
       "url": "/news/everolimus/",
       "title": "Noticias sobre Everolimus",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Noticias sobre Fludarabine",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -561,6 +643,18 @@
       "count": 11
     }
   ],
+  "/drugs/imiquimod/": [
+    {
+      "url": "/news/imiquimod/",
+      "title": "Noticias sobre Imiquimod",
+      "count": 2
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
+      "count": 2
+    }
+  ],
   "/drugs/indacaterol/": [
     {
       "url": "/news/indacaterol/",
@@ -589,36 +683,41 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Noticias sobre Lamotrigine",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Noticias sobre Lenalidomide",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Noticias sobre Lenvatinib",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/levofloxacin/": [
@@ -661,12 +760,17 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Noticias sobre Mercaptopurine",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
     }
   ],
   "/drugs/minoxidil/": [
@@ -729,6 +833,18 @@
       "count": 1
     }
   ],
+  "/drugs/niraparib/": [
+    {
+      "url": "/news/niraparib/",
+      "title": "Noticias sobre Niraparib",
+      "count": 2
+    },
+    {
+      "url": "/news/pre-malignant-neoplasm/",
+      "title": "Noticias sobre lesiones precancerosas (pre-malignant neoplasm)",
+      "count": 2
+    }
+  ],
   "/drugs/norfloxacin/": [
     {
       "url": "/news/norfloxacin/",
@@ -745,12 +861,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Noticias sobre Ofatumumab",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/olmesartan/": [
@@ -786,12 +902,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Noticias sobre Oxaliplatin",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/parecoxib/": [
@@ -834,7 +950,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
     },
     {
       "url": "/news/bronchitis/",
@@ -918,24 +1039,29 @@
     {
       "url": "/news/regorafenib/",
       "title": "Noticias sobre Regorafenib",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Noticias sobre Ribociclib",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
     }
   ],
   "/drugs/risankizumab/": [
@@ -1012,12 +1138,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Noticias sobre Sunitinib",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
     }
   ],
   "/drugs/talc/": [
@@ -1077,12 +1203,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/ustekinumab/": [
@@ -1114,16 +1240,40 @@
       "count": 1
     }
   ],
+  "/drugs/venetoclax/": [
+    {
+      "url": "/news/venetoclax/",
+      "title": "Noticias sobre Venetoclax",
+      "count": 2
+    },
+    {
+      "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
+      "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 2
+    }
+  ],
   "/drugs/vinblastine/": [
     {
       "url": "/news/vinblastine/",
       "title": "Noticias sobre Vinblastine",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 6
+      "count": 14
+    }
+  ],
+  "/drugs/zanubrutinib/": [
+    {
+      "url": "/news/zanubrutinib/",
+      "title": "Noticias sobre Zanubrutinib",
+      "count": 2
+    },
+    {
+      "url": "/news/myeloid-leukemia/",
+      "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
+      "count": 2
     }
   ]
 }

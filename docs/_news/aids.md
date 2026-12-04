@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 13 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 14 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>13 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
 
 ### [SIDA: de la muerte a la vida - El Obrero](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5)
 
@@ -117,6 +117,14 @@ Fuente: [ADN Paraguayo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWN
 2026-12-01
 
 Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjNmNUgtbzVYcWFhSUhxOHJ3ZVU2enN6UDQwWG1UWG1yWkwzVjhYb0dvMzhXVXhOTkNHNjA3dDFKejM1emZCbV9ZV2tPZGRiellub1hZcTgzYUg1ZTFObjNGdl9Fa1VVa04tVkV5dTF5Q0M2Yl93LTBldmhBVWJYdFNHcDZEbmczNFpsNWlfai16N09kMENXYmtNUVJ4Nm83ZXMwUzNRRjFPRW9LMXJpV2JrX1Fzdjd4NHN5a292TmY?oc=5)
+
+---
+
+### [Los primeros síntomas del VIH que pueden confundirse con una gripe: cómo se transmite y qué diferencias hay con el sida - El Correo de Andalucía](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmVxSEp0QjNadk5KTjU5bkM0all0dzZXamF3SWtlaERxT21Ic1JNUzlsakg1RXFrS01raXRXUmNTUzkySmhLeHhjR2VBd2pka01MYUYxNTJ4b25EQmdRRlRWR2JRQ1pGZzZ0VUhFcENrbkk0ZG15NF8tc0EtYm92YUdUWDFYZFR6cl9mX1ZhMFlld1lMMzY4RGVxMGVrWUxnQXByQlNzeEVjVXprdWNfZlc1ei1UMFNveEZV0gG7AUFVX3lxTE9OZXFISnRCM1p2TkpONTluQzRqWXR3NldqYXdJa2VoRHFPbUhzUk1TOWxqSDVFcWtLTWtpdFdSY1NTOTJKaEt4eGNHZUF3amRrTUxhRjE1MnhvbkRCZ1FGVFZHYlFDWkZnNnRVSEVwQ2tuSTRkbXk0Xy1zQS1ib3ZhR1RYMVhkVHpyX2ZfVmEwWWV3WUwzNjhEZXEwZWtZTGdBcHJCU3N4RWNVemt1Y19mVzV6LVQwU294RlU?oc=5)
+
+2026-12-01
+
+Fuente: [El Correo de Andalucía](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmVxSEp0QjNadk5KTjU5bkM0all0dzZXamF3SWtlaERxT21Ic1JNUzlsakg1RXFrS01raXRXUmNTUzkySmhLeHhjR2VBd2pka01MYUYxNTJ4b25EQmdRRlRWR2JRQ1pGZzZ0VUhFcENrbkk0ZG15NF8tc0EtYm92YUdUWDFYZFR6cl9mX1ZhMFlld1lMMzY4RGVxMGVrWUxnQXByQlNzeEVjVXprdWNfZlc1ei1UMFNveEZV0gG7AUFVX3lxTE9OZXFISnRCM1p2TkpONTluQzRqWXR3NldqYXdJa2VoRHFPbUhzUk1TOWxqSDVFcWtLTWtpdFdSY1NTOTJKaEt4eGNHZUF3amRrTUxhRjE1MnhvbkRCZ1FGVFZHYlFDWkZnNnRVSEVwQ2tuSTRkbXk0Xy1zQS1ib3ZhR1RYMVhkVHpyX2ZfVmEwWWV3WUwzNjhEZXEwZWtZTGdBcHJCU3N4RWNVemt1Y19mVzV6LVQwU294RlU?oc=5)
 
 ---
 
