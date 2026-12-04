@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludrocortisone. 8 indicaciones predichas."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Fludrocortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fludrocortisone?">
-<strong>Fludrocortisone</strong> tiene actualmente <strong>1 noticias</strong> y 8 indicaciones predichas.
+<strong>Fludrocortisone</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Fludrocortisone con 
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [¿Puedes perder la visión sin sentir dolor? Tres enfermedades oculares que pueden avanzar silenciosamente](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9ZNkFpNHhNay01NHpsVzZqTk01NmZzbElRN29IYWtMRVhpZnh0UVpoR1BiNFNLcVJEMDJxeUJQN25qM3pCbzlEUmg5WmR2b0tQRVVYYnV2bnYyamZidV9jZkZSXzdvYmdDNG04QU1kVUhYZXVWZjRqZnFrSTNOVF9QRkctaVhUSGJoU2lqS21odE5LS05kR2dnX05pWUNXdzZtdHdpVjJEc2lfYjM2ZVctMEM2UjVRTzQwemtTUENVeWhpUWdkeEZKbTBSN3E3NVE?oc=5)
+
+2026-11-28 <span class="news-indication-tag">enfermedades oculares</span>
+
+<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L5)</span>
+
+Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9ZNkFpNHhNay01NHpsVzZqTk01NmZzbElRN29IYWtMRVhpZnh0UVpoR1BiNFNLcVJEMDJxeUJQN25qM3pCbzlEUmg5WmR2b0tQRVVYYnV2bnYyamZidV9jZkZSXzdvYmdDNG04QU1kVUhYZXVWZjRqZnFrSTNOVF9QRkctaVhUSGJoU2lqS21odE5LS05kR2dnX05pWUNXdzZtdHdpVjJEc2lfYjM2ZVctMEM2UjVRTzQwemtTUENVeWhpUWdkeEZKbTBSN3E3NVE?oc=5)
+
+---
 
 ### [¿Puedes perder la visión sin sentir dolor? Tres enfermedades oculares que pueden avanzar silenciosamente - Portal Red Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHZrZXBkTk15SU1YZTVWRmp3Zl9GcTVPN3hOUDV3QXR0MWVDWE9GOXBZcnZMU0xIOVZObVNPX1FoRGdIOHVYMFpwY0ZhMHE0RjJnVHJMMllXR3VOVGJYV283RVV4MS1RaGgzVVhhczlqYWtoWUxMMVFDWU9RS0pieWl0MmdfTkFPV3loRVZaSjdYY3FnaEl5WGNCdmh2Qkg4eFc5bjhUVk5LWmtncV80bnhwRkVpLU4zWHRmOTdydnptOUVrb2Z1NmRmQUUtS2FzTkF4MTdkaw?oc=5)
 

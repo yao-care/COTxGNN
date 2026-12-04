@@ -1,16 +1,109 @@
 ---
-layout: id_redirect
-permalink: /news/phenol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Phenol"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Phenol. 8 indicaciones predichas."
+permalink: /news/phenol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/phenol/">
-<meta http-equiv="refresh" content="0; url=/drugs/phenol/">
-<script>location="/drugs/phenol/"</script>
-<a href="/drugs/phenol/">/drugs/phenol/</a>
-</html>
+
+# Noticias sobre Phenol
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Phenol?">
+<strong>Phenol</strong> tiene actualmente <strong>2 noticias</strong> y 8 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Phenol con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (8)</strong>:<ul>
+<li>Acrodermatitis crónica atrófica (acrodermatitis chronica atrophicans)</li>
+<li>secondary interstitial lung disease specific to childhood associated with a connective tissue disease</li>
+<li>neonatal dermatomyositis</li>
+<li>amyopathic dermatomyositis</li>
+<li>Acné queloide (acne keloid)</li>
+<li>hydroa vacciniforme, familial</li>
+<li>Retinopatía diabética no proliferativa grave (severe nonproliferative diabetic retinopathy)</li>
+<li>Síndrome de ojo seco (dry eye syndrome)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/phenol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (2)
+
+### [Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sequedad ocular</span>
+
+<span class="news-basis">Relación: “sequedad ocular” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
+
+---
+
+### [La pérdida brusca de peso puede derivar en sequedad ocular o cambios en la graduación - El Liberal](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGpFSTZuQktBOW9CS1VtMjBHc2VMTkhWWjhLeHR6bXo5V2MtNVMydV95Z2pDTzRneDFUWnlzMGRmd2w5eE96czdESG4zcFRQNk93dTgtR2tCSjlIT3FxMkROV0hsWTBabEMyUXdOUDUxbzJ1akJBUHVVOTV3N25RWU5BNlA5bXRjMWVsR0pEZmIwWnFlaVZpS2Zyb1hHVjlJZzFlSkUwczFUZG9IdkFTWXZzal9CM0E2OFQ2MkNHS0U3OTY0NkF1OGxNME95UdIB1wFBVV95cUxPOHdkV1IxbDhTeXNwbVpOV3Y3TWJVRU1JR0kzQlhaWEFKdTdTWnNHVkZPNmJWQkE1SUV1ZkJmeklEaDh5WG04VmRGbUF6bWxubWhIb2lVQXdjblVsQzBiQ0pSS0xuQnNPZkxsN29yaTBEcWRIZ2tuVXVBRHk4YTdEVlBMUUxtMHhISmlqOEhtVnBFNVhtNG5ER3VUOWVZVVZJVFZJZ0MxeXdkNjlydUFQMjNlZzFlemNvYktycmF2UXd6RUstTUhRX3cxeDRvY2ZBU3diSGVJUQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">sequedad ocular</span>
+
+<span class="news-basis">Relación: “sequedad ocular” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [El Liberal](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGpFSTZuQktBOW9CS1VtMjBHc2VMTkhWWjhLeHR6bXo5V2MtNVMydV95Z2pDTzRneDFUWnlzMGRmd2w5eE96czdESG4zcFRQNk93dTgtR2tCSjlIT3FxMkROV0hsWTBabEMyUXdOUDUxbzJ1akJBUHVVOTV3N25RWU5BNlA5bXRjMWVsR0pEZmIwWnFlaVZpS2Zyb1hHVjlJZzFlSkUwczFUZG9IdkFTWXZzal9CM0E2OFQ2MkNHS0U3OTY0NkF1OGxNME95UdIB1wFBVV95cUxPOHdkV1IxbDhTeXNwbVpOV3Y3TWJVRU1JR0kzQlhaWEFKdTdTWnNHVkZPNmJWQkE1SUV1ZkJmeklEaDh5WG04VmRGbUF6bWxubWhIb2lVQXdjblVsQzBiQ0pSS0xuQnNPZkxsN29yaTBEcWRIZ2tuVXVBRHk4YTdEVlBMUUxtMHhISmlqOEhtVnBFNVhtNG5ER3VUOWVZVVZJVFZJZ0MxeXdkNjlydUFQMjNlZzFlemNvYktycmF2UXd6RUstTUhRX3cxeDRvY2ZBU3diSGVJUQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

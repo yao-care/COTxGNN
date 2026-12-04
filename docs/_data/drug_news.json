@@ -1,14 +1,38 @@
 {
+  "/drugs/acetylcysteine/": [
+    {
+      "url": "/news/acetylcysteine/",
+      "title": "Noticias sobre Acetylcysteine",
+      "count": 2
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Noticias sobre sequedad ocular (dry eye syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/amantadine/": [
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 4
+    }
+  ],
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "Noticias sobre Amikacin",
+      "count": 11
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 11
     }
   ],
   "/drugs/aminofilina/": [
@@ -75,12 +99,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Noticias sobre Axitinib",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/azithromycin/": [
@@ -111,35 +135,71 @@
     {
       "url": "/news/bendamustine/",
       "title": "Noticias sobre Bendamustine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
+    }
+  ],
+  "/drugs/benralizumab/": [
+    {
+      "url": "/news/benralizumab/",
+      "title": "Noticias sobre Benralizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Noticias sobre dermatitis",
+      "count": 1
     }
   ],
   "/drugs/biperiden/": [
     {
       "url": "/news/biperiden/",
       "title": "Noticias sobre Biperiden",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/bromfenac/": [
     {
       "url": "/news/bromfenac/",
       "title": "Noticias sobre Bromfenac",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/eye-disease/",
       "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "Noticias sobre Budesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/canakinumab/": [
+    {
+      "url": "/news/canakinumab/",
+      "title": "Noticias sobre Canakinumab",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
       "count": 1
     }
   ],
@@ -171,12 +231,36 @@
     {
       "url": "/news/carbamazepine/",
       "title": "Noticias sobre Carbamazepine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
+    }
+  ],
+  "/drugs/cefalotin/": [
+    {
+      "url": "/news/cefalotin/",
+      "title": "Noticias sobre Cefalotin",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/cefazolin/": [
+    {
+      "url": "/news/cefazolin/",
+      "title": "Noticias sobre Cefazolin",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
     }
   ],
   "/drugs/cefuroxime/": [
@@ -188,6 +272,35 @@
     {
       "url": "/news/monoclonal-gammopathy/",
       "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/ciclesonide/": [
+    {
+      "url": "/news/ciclesonide/",
+      "title": "Noticias sobre Ciclesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/cilastatin/",
+      "title": "Noticias sobre Cilastatin",
+      "count": 12
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 11
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
       "count": 1
     }
   ],
@@ -207,12 +320,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Noticias sobre Clofarabine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/clofazimine/": [
@@ -227,64 +340,88 @@
       "count": 1
     }
   ],
+  "/drugs/cysteine/": [
+    {
+      "url": "/news/cysteine/",
+      "title": "Noticias sobre Cysteine",
+      "count": 2
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Noticias sobre sequedad ocular (dry eye syndrome)",
+      "count": 2
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Noticias sobre Cytarabine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Noticias sobre Dasatinib",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Noticias sobre Daunorubicin",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
+    }
+  ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Noticias sobre Denosumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Noticias sobre Docetaxel",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Noticias sobre Doxorubicin",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/dronabinol/": [
@@ -311,16 +448,28 @@
       "count": 7
     }
   ],
+  "/drugs/dupilumab/": [
+    {
+      "url": "/news/dupilumab/",
+      "title": "Noticias sobre Dupilumab",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/entecavir/": [
@@ -356,35 +505,71 @@
     {
       "url": "/news/everolimus/",
       "title": "Noticias sobre Everolimus",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Noticias sobre Fludarabine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/fludrocortisone/": [
     {
       "url": "/news/fludrocortisone/",
       "title": "Noticias sobre Fludrocortisone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/eye-disease/",
       "title": "Noticias sobre enfermedades oculares (eye disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/guselkumab/": [
+    {
+      "url": "/news/guselkumab/",
+      "title": "Noticias sobre Guselkumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Noticias sobre Imipenem",
+      "count": 11
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 11
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Noticias sobre Indacaterol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
       "count": 1
     }
   ],
@@ -404,36 +589,36 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Noticias sobre Lamotrigine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Noticias sobre Lenalidomide",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Noticias sobre Lenvatinib",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/levofloxacin/": [
@@ -460,16 +645,28 @@
       "count": 1
     }
   ],
+  "/drugs/mecasermin/": [
+    {
+      "url": "/news/mecasermin/",
+      "title": "Noticias sobre Mecasermin",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
+      "count": 1
+    }
+  ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
       "title": "Noticias sobre Mercaptopurine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/minoxidil/": [
@@ -484,6 +681,18 @@
       "count": 3
     }
   ],
+  "/drugs/montelukast/": [
+    {
+      "url": "/news/montelukast/",
+      "title": "Noticias sobre Montelukast",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
   "/drugs/moxifloxacin/": [
     {
       "url": "/news/moxifloxacin/",
@@ -493,6 +702,18 @@
     {
       "url": "/news/monoclonal-gammopathy/",
       "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/natalizumab/": [
+    {
+      "url": "/news/natalizumab/",
+      "title": "Noticias sobre Natalizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
       "count": 1
     }
   ],
@@ -524,12 +745,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Noticias sobre Ofatumumab",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/olmesartan/": [
@@ -544,16 +765,33 @@
       "count": 1
     }
   ],
+  "/drugs/omalizumab/": [
+    {
+      "url": "/news/omalizumab/",
+      "title": "Noticias sobre Omalizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Noticias sobre dermatitis",
+      "count": 1
+    }
+  ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "Noticias sobre Oxaliplatin",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/parecoxib/": [
@@ -568,6 +806,54 @@
       "count": 1
     }
   ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Noticias sobre Pegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/phenol/": [
+    {
+      "url": "/news/phenol/",
+      "title": "Noticias sobre Phenol",
+      "count": 2
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "Noticias sobre sequedad ocular (dry eye syndrome)",
+      "count": 2
+    }
+  ],
+  "/drugs/plerixafor/": [
+    {
+      "url": "/news/plerixafor/",
+      "title": "Noticias sobre Plerixafor",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/polidocanol/": [
+    {
+      "url": "/news/polidocanol/",
+      "title": "Noticias sobre Polidocanol",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
+      "count": 1
+    }
+  ],
   "/drugs/prasugrel/": [
     {
       "url": "/news/prasugrel/",
@@ -577,6 +863,30 @@
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "Noticias sobre Prilocaine",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/procaine/": [
+    {
+      "url": "/news/procaine/",
+      "title": "Noticias sobre Procaine",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
       "count": 1
     }
   ],
@@ -596,48 +906,72 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
       "title": "Noticias sobre Regorafenib",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Noticias sobre Ribociclib",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
+    }
+  ],
+  "/drugs/risankizumab/": [
+    {
+      "url": "/news/risankizumab/",
+      "title": "Noticias sobre Risankizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Noticias sobre dermatitis",
+      "count": 1
     }
   ],
   "/drugs/safinamide/": [
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 3
+      "count": 4
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "Noticias sobre Salbutamol",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/selpercatinib/": [
@@ -678,12 +1012,24 @@
     {
       "url": "/news/sunitinib/",
       "title": "Noticias sobre Sunitinib",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
+    }
+  ],
+  "/drugs/talc/": [
+    {
+      "url": "/news/talc/",
+      "title": "Noticias sobre Talc",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
     }
   ],
   "/drugs/telmisartan/": [
@@ -703,16 +1049,52 @@
       "count": 6
     }
   ],
+  "/drugs/teprotumumab/": [
+    {
+      "url": "/news/teprotumumab/",
+      "title": "Noticias sobre Teprotumumab",
+      "count": 1
+    },
+    {
+      "url": "/news/monosomy-x/",
+      "title": "Noticias sobre síndrome de Turner (monosomy x)",
+      "count": 1
+    }
+  ],
+  "/drugs/tetracaine/": [
+    {
+      "url": "/news/tetracaine/",
+      "title": "Noticias sobre Tetracaine",
+      "count": 1
+    },
+    {
+      "url": "/news/bronchitis/",
+      "title": "Noticias sobre Bronquitis (bronchitis)",
+      "count": 1
+    }
+  ],
   "/drugs/tinidazole/": [
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 3
+      "count": 13
+    }
+  ],
+  "/drugs/ustekinumab/": [
+    {
+      "url": "/news/ustekinumab/",
+      "title": "Noticias sobre Ustekinumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Noticias sobre dermatitis",
+      "count": 1
     }
   ],
   "/drugs/velpatasvir/": [
@@ -736,12 +1118,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Noticias sobre Vinblastine",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 3
+      "count": 6
     }
   ]
 }
