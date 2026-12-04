@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 4 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 6 noticias, 5 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
 last_modified_at: 2026-12-04
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>4 noticias</strong> y 5 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>6 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
 
 ### [BioSim se inspira en Reino Unido en su Plan Nacional de Biosimilares de 2027](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHphZmxJWnNRd3lJM21UelRfTVAzRTdtcVY0YXZEYmxyQ1NwdklYLWVnUjVHNXZJRXNFVWp2amNTcmRPWm45TXJqcXdITmhtUm0zYzFOckdyZkZBZjh1U1Q2NWFSekhDLWNMWXBHS0t1THRPV3VKSFdPY3JsZnhRblVmZ3FCbzBMNlFlck9vWnJjTm1tYmM4WW5IRTY2eXpmS0V4OFl1MTFHZzh4aHJ6Qg?oc=5)
 
@@ -65,6 +65,22 @@ Fuente: [La FM](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWG0yZ3lVREl
 2026-12-01
 
 Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi2AFBVV95cUxONkFPMDhpWmFXSE9HZ0JMd0JhaU4tbVp2M20wbDFEeURoNV8wS3FtZHZIeWtZZTdqTHFjNUZyR0pNczJKZXJzU1N4dTNaYjVxNjJSUFExOXBzUlJfcFlMZW44LXVkaHBwWkc4XzlfeVJJcVRZNVlnY1JyUkxqamh4WHR0M0V0R2xJUEdQVzhFZ0Fidk9DeEdpMncxa0Vhd1o5UkNmT3FvdFNhNGI3MHpFMl9KQ1p4bFR1RlRJMVV2MWpzZ3NtQjN3WjRhVk5xaUZ4YUl0enR0OV8?oc=5)
+
+---
+
+### [Celldex en Evercore ISI HealthCONx: el plan de lanzamiento de barzolvolimab toma forma - Investing.com España](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS1dqbE1qOGFwd0RVdTA4eGJnUUc2SXJROUtvQjRIMG5QdW5mWEFXOEwwbkZpTmI4MzE1ckVwX2JnYmRqTW9ib3NqOVlXbWdiT0JaanpPNEo5cFFiZWQwU044NFBaUjlDSW93ZlpFcWNrWnhLTVZJYmdaYkxjS0ZaRUppZ09kVElSM0REVE5obTlSYlIyVG9SZjYwaHpVVmJqaTc1QzZkUGdwYVZLbW5ZMC0tN25jb29hT1U4OTBMNElYS09FMEd1T2FHbm5weUxnX1dDbHJoQQ?oc=5)
+
+2026-12-01
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS1dqbE1qOGFwd0RVdTA4eGJnUUc2SXJROUtvQjRIMG5QdW5mWEFXOEwwbkZpTmI4MzE1ckVwX2JnYmRqTW9ib3NqOVlXbWdiT0JaanpPNEo5cFFiZWQwU044NFBaUjlDSW93ZlpFcWNrWnhLTVZJYmdaYkxjS0ZaRUppZ09kVElSM0REVE5obTlSYlIyVG9SZjYwaHpVVmJqaTc1QzZkUGdwYVZLbW5ZMC0tN25jb29hT1U4OTBMNElYS09FMEd1T2FHbm5weUxnX1dDbHJoQQ?oc=5)
+
+---
+
+### [Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5)
+
+2026-12-01
+
+Fuente: [MinSalud](https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5)
 
 ---
 

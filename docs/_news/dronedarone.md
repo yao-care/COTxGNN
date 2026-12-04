@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [La demencia tras un ictus cae un 21,5%, pero los supervivientes mantienen más del doble de riesgo](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ09PdWNJYnA0aHRUMnB0VkhvNkNSdTI3akNkbktQZmlnWUhoVGtDSk81MHpLX2ZXRXNhY1lwVmd5TjBlU1E5Ylpzckl4UmVTTzFwSDNTZ0hTWnRxS2V5blJDNzJqZVFkMENJN0V1MVlzUFRRSGFqa2FuT3U3OFV5d1VwLTRIdnFCMmliWkF1dU5tdUFsdDVLQ19naVFXbDMzRnJoQ1ZXUUJadU5NR2RfMDFFbVpIWTVodDVmaDUwQVdDd3gtUHMzTWRzbFl4Mk02QVhSag?oc=5)
+
+2026-12-03 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ09PdWNJYnA0aHRUMnB0VkhvNkNSdTI3akNkbktQZmlnWUhoVGtDSk81MHpLX2ZXRXNhY1lwVmd5TjBlU1E5Ylpzckl4UmVTTzFwSDNTZ0hTWnRxS2V5blJDNzJqZVFkMENJN0V1MVlzUFRRSGFqa2FuT3U3OFV5d1VwLTRIdnFCMmliWkF1dU5tdUFsdDVLQ19naVFXbDMzRnJoQ1ZXUUJadU5NR2RfMDFFbVpIWTVodDVmaDUwQVdDd3gtUHMzTWRzbFl4Mk02QVhSag?oc=5)
+
+---
 
 ### [Puerto del Rosario apuesta por la prevención y la concienciación ciudadana frente al ictus - Radio Sintonía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHhUVmVQMlVpX0w2TEVKdzFYdzZHcWc2ZmNya1dwZ2ZBS2hjU21IUl9KMzBCS2ZkRmFQcEI1SFVfdkZEdVZsaVFXMmxZbS04dW1ZQTBJbXJ3V2JQT2wwSXAzRWNJY0hYVmRBd2pBTTZUcnJ3SEtPTl9zQnBHbVE2Q1JibU40RHUwUDZpX2pIRnRZWEpmOTIwUXhwZWxTVmU1X0hjSnFNTUxfMWkzSWZLVi1jd2I2MTJ6?oc=5)
 
@@ -110,6 +120,16 @@ Fuente: [Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHNN
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMia0FVX3lxTFBoR0NpTDUxUTF3T0RfTDRDZWdfek5EeW9ELUFkV0NmTjR1ZlFCVWhSTTJRcTdxa0VfeC1FQU9IS1JKLTFOUUtHaWRBUV9xV0hUYnd1cU93VC1vVHMxTmRqRndVMTlmak1FVElv?oc=5)
+
+---
+
+### [La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">accidente cerebrovascular</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
 
 ---
 
