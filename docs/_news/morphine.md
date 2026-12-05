@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Morphine. 10 indicaciones predichas."
 permalink: /news/morphine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Morphine?">
-<strong>Morphine</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Morphine</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
 
 ### [Jornada de presentación del proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
 
 Fuente: [ibs.GRANADA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
+
+---
+
+### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
+
+2026-11-28 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

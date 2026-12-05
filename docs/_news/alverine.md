@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Alverine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Angellore con “Nocturnes”, construye una caja donde la música gótica se funde con la melancolía del doom y la musicalidad de una ópera.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmozRWl5SF9XNWVwTl91bl9TSFlxU0hYYXdDUFFFS2VZWVdQUWlOTHY1WFpRN1NDSWZ3TjAtMzFCVV9MYk5JOHI3NVRPb1dDbGxNbnh4bHZZWENHVlBKUUZWSFlpOHVURWxtdzdnYzNEN0tVMUtzQmhUYjI2T09sZklSYm1QRngyRXE5blpPanFCTEtZX3VTWHo2RWh5WUd6VFl1UFdwLWFxMzd3MHA4QlJRdUtjV1hBSUY5dzdXSXNDU1R4cnFEOVFnN1plN2s2NUY4dlpDMDZhLWFUVlgyN2QwUDhKckE?oc=5)
 
@@ -90,6 +90,16 @@ Fuente: [Diario Sabemos](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVE
 <span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
 
 Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
+
+---
+
+### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
+
+2026-11-28 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

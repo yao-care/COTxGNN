@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>9 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (9)
 
 ### [Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
 
@@ -46,6 +46,36 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
+
+---
+
+### [Un niño de 10 años ha contraído la enfermedad meningocócica y más de 300 personas han estado en contacto con él.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeno2NXRQS1I3VWFKWnZFc0lZeGFGb0pMUEVoYzZBMmRLdFNSRm1MQW9QckNUWGwxNkFIcjRFSENxYjRxN09mSlRJRWo5LU9IZnlySFZkS0ViQjJvNXNPc0FMbURVbzVaS21JYkZOQkhxa2ZlaVhnM0U1NV9vVTdLQWtnQkx1MXc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeno2NXRQS1I3VWFKWnZFc0lZeGFGb0pMUEVoYzZBMmRLdFNSRm1MQW9QckNUWGwxNkFIcjRFSENxYjRxN09mSlRJRWo5LU9IZnlySFZkS0ViQjJvNXNPc0FMbURVbzVaS21JYkZOQkhxa2ZlaVhnM0U1NV9vVTdLQWtnQkx1MXc?oc=5)
+
+---
+
+### [Prevenir la enfermedad meningocócica ayuda a los niños a perseguir con confianza aquello que les apasiona.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVHB2OXVGYVVWLUJ3RnJKOGtoYldEY2s0ZU5mV2ZpNmpEUHF0eF9LRFhkdXBOa1BJcnVfMUo1X3RrS3UzcWlhZEhvNXU4RGhmRjhBbHpjQkZNNHVSbGVTemFDbkdzMWFrVmhPMkhzWUtKaG5McklOS3NmOHVHbW0zSHJyanc2SFFSNXFxQ0daNzEzMS16Ry10UWE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVHB2OXVGYVVWLUJ3RnJKOGtoYldEY2s0ZU5mV2ZpNmpEUHF0eF9LRFhkdXBOa1BJcnVfMUo1X3RrS3UzcWlhZEhvNXU4RGhmRjhBbHpjQkZNNHVSbGVTemFDbkdzMWFrVmhPMkhzWUtKaG5McklOS3NmOHVHbW0zSHJyanc2SFFSNXFxQ0daNzEzMS16Ry10UWE?oc=5)
+
+---
+
+### [Se sospecha que un alumno de una escuela primaria en Ca Mau padece la enfermedad meningocócica.](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5)
 
 ---
 
