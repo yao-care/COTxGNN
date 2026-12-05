@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>9 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>10 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,24 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <li>Epiglotitis (epiglottitis)</li>
 <li>Laringitis (laryngitis)</li>
 <li class="indication-matched">meningococcal infection<span class="indication-tag">📰 meningococo</span></li>
-<li>peritonitis</li>
+<li class="indication-matched">peritonitis<span class="indication-tag">📰 peritonitis</span></li>
 <li>Otitis media infecciosa (infectious otitis media)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [El comunicado sobre Rodrigo Tapari tras ser internado por un cuadro de peritonitis: "Transmitimos tranquilidad...](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclJMLUtHS2RzMWMyQ3RjUUN6WC0yRTB6OUtjMzFEQ2VJR3ZZSUVTX2dzMzJHUlZmSEw2S3N4U21JTTdybVhfOWE5LXhzeTFUYklWamZWWGRYYnNpQzlQQ183WDI4VzBCSW5sYUpUZmdRMndUb01Mc21NU2hKSXZ4OFV5UnF5eEo4NENGMkIxbml5amxMRXMtcnRqenVuMU1icFloajg0dDN5Q2NvRHVKZ3JLLTZBbDNOeFNtZWRQcmNFYTlzOGNiQ2ZvTDgxbDNnVDdFa0pQUUo0ZnZIbFA3TnJR0gHnAUFVX3lxTE1ZLWEtLUVKbTlieWN3TGJqamxWZ01MNGlBUEd4RWM4NDBrcDVXUVR5b3VYeXJTWnhHbWdkSDRtUHUwT2pBakVuQm9xcWxMWU9FZEdWN05Sb0VRQlNyQ2wzZnVoQXJNUUZqWm9qMkQ2Z1NyLURaaDVzanR1MkREcXFFdlpwQ3FfcEVtMTFFSmRoWmI2STZVbFJnOERNak0tZjFwakE4YVBrelc5UkJ4XzgzTGJ6MzI1cldLc3kzWTBJM0FWX2NmeDhKNU1kdk9lMVAtWl9MbnhKUVBEUUVtb2NRb1dOVEFMbw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">peritonitis</span>
+
+<span class="news-basis">Relación: “peritonitis” → indicación predicha «peritonitis» (L5)</span>
+
+Fuente: [Exitoina](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclJMLUtHS2RzMWMyQ3RjUUN6WC0yRTB6OUtjMzFEQ2VJR3ZZSUVTX2dzMzJHUlZmSEw2S3N4U21JTTdybVhfOWE5LXhzeTFUYklWamZWWGRYYnNpQzlQQ183WDI4VzBCSW5sYUpUZmdRMndUb01Mc21NU2hKSXZ4OFV5UnF5eEo4NENGMkIxbml5amxMRXMtcnRqenVuMU1icFloajg0dDN5Q2NvRHVKZ3JLLTZBbDNOeFNtZWRQcmNFYTlzOGNiQ2ZvTDgxbDNnVDdFa0pQUUo0ZnZIbFA3TnJR0gHnAUFVX3lxTE1ZLWEtLUVKbTlieWN3TGJqamxWZ01MNGlBUEd4RWM4NDBrcDVXUVR5b3VYeXJTWnhHbWdkSDRtUHUwT2pBakVuQm9xcWxMWU9FZEdWN05Sb0VRQlNyQ2wzZnVoQXJNUUZqWm9qMkQ2Z1NyLURaaDVzanR1MkREcXFFdlpwQ3FfcEVtMTFFSmRoWmI2STZVbFJnOERNak0tZjFwakE4YVBrelc5UkJ4XzgzTGJ6MzI1cldLc3kzWTBJM0FWX2NmeDhKNU1kdk9lMVAtWl9MbnhKUVBEUUVtb2NRb1dOVEFMbw?oc=5)
+
+---
 
 ### [Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
 

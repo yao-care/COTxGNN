@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Minoxidil?">
-<strong>Minoxidil</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Minoxidil</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Minoxidil con las ú
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
 
@@ -71,6 +71,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2
 <span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5)
+
+---
+
+### [El minoxidil, medicamento para la caída del cabello, es altamente tóxico para los gatos (con un 15% de mortalidad, según un nuevo estudio) - La Vanguardia](https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5)
+
+2026-11-30 <span class="news-drug-tag">Minoxidil</span>
+
+<span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 9 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-05
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+2026-12-05
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
+
+---
 
 ### [Iecluz cumplió 31 años con ponencias científicas sobre hipertensión, hemodinamia y salud cardíaca - Noticia al Dia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRl9PWVFWbXR1WlNZSjhlRHVMbkY1anRHRW95Qmk2Smh3Zi1raXpmU1lTcHpqcGlpblU0VEFQTDBmSmc0Mk1LUWRPMjhWaUNXSGhMeDZHcDV5V3VyTnk5OVc5SXVsd3duN1hHUWEtbWVkYnJRR1FnRjhNYVNodWlxbWFLQVhQMGpwTVl2WkI1Ny03N3FhU0R5ekt6TlE3OUprZ0t6eW9VR1M4WWVKYzVNT2s2T3lDQWxQZFYwOE1KaW94OERjbUE?oc=5)
 

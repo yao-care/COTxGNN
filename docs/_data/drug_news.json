@@ -134,6 +134,18 @@
       "count": 1
     }
   ],
+  "/drugs/amylmetacresol/": [
+    {
+      "url": "/news/amylmetacresol/",
+      "title": "Noticias sobre Amylmetacresol",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/apixaban/": [
     {
       "url": "/news/apixaban/",
@@ -198,12 +210,12 @@
     {
       "url": "/news/axitinib/",
       "title": "Noticias sobre Axitinib",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/azithromycin/": [
@@ -246,12 +258,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "Noticias sobre Bendamustine",
-      "count": 24
+      "count": 26
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
@@ -393,12 +405,12 @@
     {
       "url": "/news/carbamazepine/",
       "title": "Noticias sobre Carbamazepine",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/cefalotin/": [
@@ -518,12 +530,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Noticias sobre Clofarabine",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -596,6 +608,18 @@
       "count": 1
     }
   ],
+  "/drugs/cyclopentolate/": [
+    {
+      "url": "/news/cyclopentolate/",
+      "title": "Noticias sobre Cyclopentolate",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/cysteine/": [
     {
       "url": "/news/cysteine/",
@@ -612,12 +636,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Noticias sobre Cytarabine",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/dapoxetine/": [
@@ -636,24 +660,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Noticias sobre Dasatinib",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Noticias sobre Daunorubicin",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/denosumab/": [
@@ -749,12 +773,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Noticias sobre Docetaxel",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
+    }
+  ],
+  "/drugs/dorzolamide/": [
+    {
+      "url": "/news/dorzolamide/",
+      "title": "Noticias sobre Dorzolamide",
+      "count": 1
+    },
+    {
+      "url": "/news/respiratory-failure/",
+      "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
+      "count": 1
     }
   ],
   "/drugs/doxazosin/": [
@@ -773,12 +809,12 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Noticias sobre Doxorubicin",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/dronabinol/": [
@@ -802,12 +838,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 9
+      "count": 18
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 9
+      "count": 18
     }
   ],
   "/drugs/dupilumab/": [
@@ -879,12 +915,17 @@
     {
       "url": "/news/ethambutol/",
       "title": "Noticias sobre Ethambutol",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
       "count": 9
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "Noticias sobre peritonitis",
+      "count": 1
     }
   ],
   "/drugs/etoricoxib/": [
@@ -908,36 +949,41 @@
     {
       "url": "/news/everolimus/",
       "title": "Noticias sobre Everolimus",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/flavoxate/": [
     {
       "url": "/news/flavoxate/",
       "title": "Noticias sobre Flavoxate",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 12
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
+      "count": 1
     }
   ],
   "/drugs/fludarabine/": [
     {
       "url": "/news/fludarabine/",
       "title": "Noticias sobre Fludarabine",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -964,10 +1010,27 @@
       "count": 1
     }
   ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Noticias sobre Glucagon",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
+      "count": 2
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
       "count": 1
     },
     {
@@ -1048,16 +1111,28 @@
       "count": 1
     }
   ],
+  "/drugs/inotersen/": [
+    {
+      "url": "/news/inotersen/",
+      "title": "Noticias sobre Inotersen",
+      "count": 1
+    },
+    {
+      "url": "/news/peritonitis/",
+      "title": "Noticias sobre peritonitis",
+      "count": 1
+    }
+  ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/lacosamide/": [
@@ -1076,24 +1151,24 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Noticias sobre Lamotrigine",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Noticias sobre Lenalidomide",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1105,12 +1180,12 @@
     {
       "url": "/news/lenvatinib/",
       "title": "Noticias sobre Lenvatinib",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/levofloxacin/": [
@@ -1153,12 +1228,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Noticias sobre Mercaptopurine",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1223,7 +1298,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -1336,12 +1411,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Noticias sobre Ofatumumab",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -1387,12 +1462,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Noticias sobre Oxaliplatin",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/oxcarbazepine/": [
@@ -1428,6 +1503,18 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/papaverine/": [
+    {
+      "url": "/news/papaverine/",
+      "title": "Noticias sobre Papaverine",
+      "count": 1
+    },
+    {
+      "url": "/news/ischemic-disease/",
+      "title": "Noticias sobre isquemia (ischemic disease)",
       "count": 1
     }
   ],
@@ -1633,24 +1720,24 @@
     {
       "url": "/news/regorafenib/",
       "title": "Noticias sobre Regorafenib",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Noticias sobre Ribociclib",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -1766,12 +1853,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Noticias sobre Sunitinib",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/talc/": [
@@ -1807,12 +1894,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -1848,6 +1935,11 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
+      "count": 2
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
       "count": 1
     },
     {
@@ -1865,6 +1957,18 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/ticagrelor/": [
+    {
+      "url": "/news/ticagrelor/",
+      "title": "Noticias sobre Ticagrelor",
+      "count": 1
+    },
+    {
+      "url": "/news/ischemic-disease/",
+      "title": "Noticias sobre isquemia (ischemic disease)",
       "count": 1
     }
   ],
@@ -1889,6 +1993,30 @@
     {
       "url": "/news/inflammatory-spondylopathy/",
       "title": "Noticias sobre espondiloartritis (inflammatory spondylopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/trandolapril/": [
+    {
+      "url": "/news/trandolapril/",
+      "title": "Noticias sobre Trandolapril",
+      "count": 2
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Noticias sobre insuficiencia cardíaca (heart disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/tropicamide/": [
+    {
+      "url": "/news/tropicamide/",
+      "title": "Noticias sobre Tropicamide",
+      "count": 1
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre intestino irritable (irritable bowel syndrome)",
       "count": 1
     }
   ],
@@ -1942,12 +2070,12 @@
     {
       "url": "/news/vinblastine/",
       "title": "Noticias sobre Vinblastine",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 21
+      "count": 23
     }
   ],
   "/drugs/zanubrutinib/": [
