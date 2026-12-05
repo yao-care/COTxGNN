@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazole. 10 indicaciones predichas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Publimetro](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
+
+---
 
 ### [SIDA: de la muerte a la vida - El Obrero](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5)
 

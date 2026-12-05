@@ -1,16 +1,108 @@
 ---
-layout: id_redirect
-permalink: /news/primaquine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Primaquine"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Primaquine. 7 indicaciones predichas."
+permalink: /news/primaquine/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/primaquine/">
-<meta http-equiv="refresh" content="0; url=/drugs/primaquine/">
-<script>location="/drugs/primaquine/"</script>
-<a href="/drugs/primaquine/">/drugs/primaquine/</a>
-</html>
+
+# Noticias sobre Primaquine
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Primaquine?">
+<strong>Primaquine</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Primaquine con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (7)</strong>:<ul>
+<li>Miasis (myiasis)</li>
+<li>furuncular myiasis</li>
+<li class="indication-matched">wound myiasis<span class="indication-tag">📰 miasis cutánea</span></li>
+<li>creeping myiasis</li>
+<li>toxoplasmosis</li>
+<li>nocardiosis</li>
+<li>Neumocistosis (pneumocystosis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/primaquine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (2)
+
+### [Miasis cutánea: causas, síntomas y claves para prevenirla - El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0ZtSXgxMFNpaWdVSFpGREl0WXFuZ1JYU0Rkcy1OWTJ3Q19yNFFTRlhlSGlhV0tRdFhWTWdyYkRDalpLTHF1RXZFMXNVc254cExCRWM4OXoxQjMwVnRqaDg2UlZvS01RaG92RWVsUC1idnBJRE9lcWhlbkcwUlFGalBjeFZhcm92cnFFV2RZMFnSAZMBQVVfeXFMUExZVmtGbUl4MTBTaWlnVUhaRkRJdFlxbmdSWFNEZHMtTlkyd0NfcjRRU0ZYZUhpYVdLUXRYVk1ncmJEQ2paS0xxdUV2RTFzVXNueHBMQkVjODl6MUIzMFZ0amg4NlJWb0tNUWhvdkVlbFAtYnZwSURPZXFoZW5HMFJRRmpQY3hWYXJvdnJxRVdkWTBZ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Miasis</span> <span class="news-indication-tag">miasis cutánea</span>
+
+<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5); “miasis cutánea” → indicación predicha «wound myiasis» (L5)</span>
+
+Fuente: [El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0ZtSXgxMFNpaWdVSFpGREl0WXFuZ1JYU0Rkcy1OWTJ3Q19yNFFTRlhlSGlhV0tRdFhWTWdyYkRDalpLTHF1RXZFMXNVc254cExCRWM4OXoxQjMwVnRqaDg2UlZvS01RaG92RWVsUC1idnBJRE9lcWhlbkcwUlFGalBjeFZhcm92cnFFV2RZMFnSAZMBQVVfeXFMUExZVmtGbUl4MTBTaWlnVUhaRkRJdFlxbmdSWFNEZHMtTlkyd0NfcjRRU0ZYZUhpYVdLUXRYVk1ncmJEQ2paS0xxdUV2RTFzVXNueHBMQkVjODl6MUIzMFZ0amg4NlJWb0tNUWhvdkVlbFAtYnZwSURPZXFoZW5HMFJRRmpQY3hWYXJvdnJxRVdkWTBZ?oc=5)
+
+---
+
+### [Suman 899 casos de miasis en humanos por gusano barrenador en México; dos estados, sin registros](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa29XSS1YYkhFeFlILThHaXZrXzVJWnVvdl85OVRDZFhQMW5NNkRnWEluSm5XTTUtTVgycy1YcC1FZVVXd0JEaFJBZXRnR0ZyckQzZndUbjQ1QWFPUkNnaDZfNUZMTThmaDVtelpKWTZCM1FNSlhlX1ZPRktTdHM5cDN2NVJEczN6Tk5nVTQ0Q2ZoQXdEckthcEFvUU9Ga0FFU182dWl1dE9qdE16T2xESkZtdXd6Q2RhM2lidnE1and3NlN0WlR4TFd3?oc=5)
+
+2026-12-03 <span class="news-indication-tag">Miasis</span>
+
+<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
+
+Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa29XSS1YYkhFeFlILThHaXZrXzVJWnVvdl85OVRDZFhQMW5NNkRnWEluSm5XTTUtTVgycy1YcC1FZVVXd0JEaFJBZXRnR0ZyckQzZndUbjQ1QWFPUkNnaDZfNUZMTThmaDVtelpKWTZCM1FNSlhlX1ZPRktTdHM5cDN2NVJEczN6Tk5nVTQ0Q2ZoQXdEckthcEFvUU9Ga0FFU182dWl1dE9qdE16T2xESkZtdXd6Q2RhM2lidnE1and3NlN0WlR4TFd3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

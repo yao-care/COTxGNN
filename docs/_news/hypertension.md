@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (9)
+
+### [Iecluz cumplió 31 años con ponencias científicas sobre hipertensión, hemodinamia y salud cardíaca - Noticia al Dia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRl9PWVFWbXR1WlNZSjhlRHVMbkY1anRHRW95Qmk2Smh3Zi1raXpmU1lTcHpqcGlpblU0VEFQTDBmSmc0Mk1LUWRPMjhWaUNXSGhMeDZHcDV5V3VyTnk5OVc5SXVsd3duN1hHUWEtbWVkYnJRR1FnRjhNYVNodWlxbWFLQVhQMGpwTVl2WkI1Ny03N3FhU0R5ekt6TlE3OUprZ0t6eW9VR1M4WWVKYzVNT2s2T3lDQWxQZFYwOE1KaW94OERjbUE?oc=5)
+
+2026-12-04
+
+Fuente: [Noticia al Dia](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRl9PWVFWbXR1WlNZSjhlRHVMbkY1anRHRW95Qmk2Smh3Zi1raXpmU1lTcHpqcGlpblU0VEFQTDBmSmc0Mk1LUWRPMjhWaUNXSGhMeDZHcDV5V3VyTnk5OVc5SXVsd3duN1hHUWEtbWVkYnJRR1FnRjhNYVNodWlxbWFLQVhQMGpwTVl2WkI1Ny03N3FhU0R5ekt6TlE3OUprZ0t6eW9VR1M4WWVKYzVNT2s2T3lDQWxQZFYwOE1KaW94OERjbUE?oc=5)
+
+---
+
+### [Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
+
+2026-12-03
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5)
+
+---
+
+### [Cereno Scientific obtiene luz verde en Argentina para su ensayo de fase 2b contra la hipertensión pulmonar - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
+
+2026-12-03
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
+
+---
 
 ### [Hipertensión en el embarazo duplica el riesgo futuro de infarto e ictus, revela estudio - Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
 

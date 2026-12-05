@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Noticias sobre miocardiopatía (cardiomyopathy)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 1 noticias, 1 medicamentos relacionados."
+permalink: /news/cardiomyopathy/
+last_modified_at: 2026-12-05
+---
+
+# Noticias sobre miocardiopatía (cardiomyopathy)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Acetazolamide</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (1)
+
+### [Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
+
+2026-11-30
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

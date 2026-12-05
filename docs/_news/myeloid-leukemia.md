@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Leucemia mieloide (myeloid leukemia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 2 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 6 noticias, 8 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Noticias sobre Leucemia mieloide (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Leucemia mieloide (myeloid leukemia)?">
-<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>2 noticias</strong> y 8 medicamentos relacionados.
+<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>6 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página reúne las últimas noticias de salud sobre «Leucemia mieloide» y
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (6)
 
 ### [Impulsar el tratamiento desde el inicio, desafío clave en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
 
@@ -51,6 +51,38 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2
 2026-12-04
 
 Fuente: [Notimérica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVczVmUyVm90d0U5TlZGdUc0SEp6T3NRMFAxcjB4ckREaDNMbVpzRVlBLU5jMjRBT05BTk1maUN1X2ZFeGR1bU1fQ2gtWnlVX0pKdXZTSHVFWDQxVUhjN1FSQUk4OXBaZXY2WEh3RHI2dEdxZUJKdTMtWFBMOUEzek55SlE1YVVoV2t1dFkwSmFWNHBiMTdlOVZhRjJNOWRHTkg2Q2VieVNOUlRHTVNITHdtU093dDBwTHpyUGpETnFaOW9DVy0wTWdySFdRcDJ2M1Rz?oc=5)
+
+---
+
+### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZSTENBR2lpYjVQaTZvM0VPaTF2emZieGhWU2VMbFZ1R1p1dVFnekpGcmlDVkNyeDBfbEpZelIxVmxYeTlTd1ZRWUdMQV9JWWg4QlVxdXdNOVc3TmQxVnJiSjYxdy0tV3ZsRl9ZRGUwNTFpMmtTM2VkT3JIZjFwZlhfeXR5dTl0STc5M2g2X2lIS2FUQUlYanAyVTlYeVlqenktd3ZZRms2TkVkR3Z3VVVxOW43YVh4bHZlcF9mallyOU1fN0M4S3JXZXQ?oc=5)
+
+2026-12-04
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZSTENBR2lpYjVQaTZvM0VPaTF2emZieGhWU2VMbFZ1R1p1dVFnekpGcmlDVkNyeDBfbEpZelIxVmxYeTlTd1ZRWUdMQV9JWWg4QlVxdXdNOVc3TmQxVnJiSjYxdy0tV3ZsRl9ZRGUwNTFpMmtTM2VkT3JIZjFwZlhfeXR5dTl0STc5M2g2X2lIS2FUQUlYanAyVTlYeVlqenktd3ZZRms2TkVkR3Z3VVVxOW43YVh4bHZlcF9mallyOU1fN0M4S3JXZXQ?oc=5)
+
+---
+
+### [El epigenoma revela nuevas claves para comprender y tratar la leucemia mieloide aguda](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXpseEU2UWtneG1mNDdLMGE4LTU0MHRIWm9lV1dNamJ1TEkzcnBPM3JsaDA3QjdEZFY5VkFybXRTLWtOcjM5RXN5RUQxUGNSY0VUYXhlMHA3VTczMkJzbkJrQkhQU2ZqQVhQRXFmUTZRS3hLN1o0VXNENlVjU24yd0NsaEtuQm40TnJJQVR5QjV4RHduZTQxaVpvR3hWN052eVV5aGZ5djFlcUdjMDNzQlhubXVDQzVLSE84MklmbVM3?oc=5)
+
+2026-12-02
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXpseEU2UWtneG1mNDdLMGE4LTU0MHRIWm9lV1dNamJ1TEkzcnBPM3JsaDA3QjdEZFY5VkFybXRTLWtOcjM5RXN5RUQxUGNSY0VUYXhlMHA3VTczMkJzbkJrQkhQU2ZqQVhQRXFmUTZRS3hLN1o0VXNENlVjU24yd0NsaEtuQm40TnJJQVR5QjV4RHduZTQxaVpvR3hWN052eVV5aGZ5djFlcUdjMDNzQlhubXVDQzVLSE84MklmbVM3?oc=5)
+
+---
+
+### [Una encuesta de Moleculin revela un amplio interés de los médicos por Annamycin para la leucemia mieloide aguda en recaída o refractaria](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydmZreHBxT1BtNzVOTjhsM3BQNFB2QnVaazZUZ1M0MEZzazF0UTZHUXFUcXZJNENfd0RUcjdydnlyT2lHcmhnSUpnampPOHZzME5GTC1RZjBPcUg5ZUdEUXV6SWEtRnR6dnM1R2Zn?oc=5)
+
+2026-12-01
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydmZreHBxT1BtNzVOTjhsM3BQNFB2QnVaazZUZ1M0MEZzazF0UTZHUXFUcXZJNENfd0RUcjdydnlyT2lHcmhnSUpnampPOHZzME5GTC1RZjBPcUg5ZUdEUXV6SWEtRnR6dnM1R2Zn?oc=5)
+
+---
+
+### [Moleculin Biotech celebrará una jornada para inversores sobre Annamycin y un ensayo sobre la leucemia mieloide aguda](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xc1hHN0FzNTQ3SHZyd0t4WEtnWWV5eTNuU3ptUWhrWWFHWnM0NEZhaFVLTVdieTZXTnZSUzVpLUh5WkJzeDFVN21UY3V2STRJbVBlaWY4bDQ1MjZRN0VkeVF1ZFcwQzJpVF9aRW9R?oc=5)
+
+2026-11-30
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xc1hHN0FzNTQ3SHZyd0t4WEtnWWV5eTNuU3ptUWhrWWFHWnM0NEZhaFVLTVdieTZXTnZSUzVpLUh5WkJzeDFVN21UY3V2STRJbVBlaWY4bDQ1MjZRN0VkeVF1ZFcwQzJpVF9aRW9R?oc=5)
 
 ---
 

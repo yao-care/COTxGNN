@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/acetazolamide/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Acetazolamide"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Acetazolamide. 10 indicaciones predichas."
+permalink: /news/acetazolamide/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/acetazolamide/">
-<meta http-equiv="refresh" content="0; url=/drugs/acetazolamide/">
-<script>location="/drugs/acetazolamide/"</script>
-<a href="/drugs/acetazolamide/">/drugs/acetazolamide/</a>
-</html>
+
+# Noticias sobre Acetazolamide
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamide?">
+<strong>Acetazolamide</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Acetazolamide con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (10)</strong>:<ul>
+<li>Hipertermia maligna inducida por ejercicio (exercise-induced malignant hyperthermia)</li>
+<li>hypertrophic cardiomyopathy</li>
+<li>congenital myopathy with excess of thin filaments</li>
+<li>hypertrophic cardiomyopathy due to intensive athletic training</li>
+<li>Miopatía distal, tipo Tateyama (distal myopathy, Tateyama type)</li>
+<li>cirrhotic cardiomyopathy</li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 miocardiopatía</span></li>
+<li>intestinal obstruction</li>
+<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li>myopathic intestinal pseudoobstruction</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (1)
+
+### [Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

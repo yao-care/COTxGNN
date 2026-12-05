@@ -11,6 +11,18 @@
       "count": 1
     }
   ],
+  "/drugs/acetazolamide/": [
+    {
+      "url": "/news/acetazolamide/",
+      "title": "Noticias sobre Acetazolamide",
+      "count": 1
+    },
+    {
+      "url": "/news/cardiomyopathy/",
+      "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/acetylcysteine/": [
     {
       "url": "/news/acetylcysteine/",
@@ -73,17 +85,29 @@
     {
       "url": "/news/aminofilina/",
       "title": "Noticias sobre Aminofilina",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/amiodarone/": [
+    {
+      "url": "/news/amiodarone/",
+      "title": "Noticias sobre Amiodarone",
+      "count": 10
     },
     {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
-      "count": 1
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 10
     }
   ],
   "/drugs/amlodipine/": [
@@ -138,12 +162,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/artemether/": [
@@ -158,16 +182,28 @@
       "count": 1
     }
   ],
+  "/drugs/articaina/": [
+    {
+      "url": "/news/articaina/",
+      "title": "Noticias sobre Articaina",
+      "count": 10
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 10
+    }
+  ],
   "/drugs/axitinib/": [
     {
       "url": "/news/axitinib/",
       "title": "Noticias sobre Axitinib",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/azithromycin/": [
@@ -210,17 +246,17 @@
     {
       "url": "/news/bendamustine/",
       "title": "Noticias sobre Bendamustine",
-      "count": 17
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/benralizumab/": [
@@ -250,6 +286,18 @@
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
       "count": 6
+    }
+  ],
+  "/drugs/bosentan/": [
+    {
+      "url": "/news/bosentan/",
+      "title": "Noticias sobre Bosentan",
+      "count": 10
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 10
     }
   ],
   "/drugs/bromazepam/": [
@@ -316,16 +364,16 @@
     {
       "url": "/news/candesartan/",
       "title": "Noticias sobre Candesartan",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -345,12 +393,12 @@
     {
       "url": "/news/carbamazepine/",
       "title": "Noticias sobre Carbamazepine",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/cefalotin/": [
@@ -470,17 +518,17 @@
     {
       "url": "/news/clofarabine/",
       "title": "Noticias sobre Clofarabine",
-      "count": 17
+      "count": 27
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/clofazimine/": [
@@ -564,12 +612,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Noticias sobre Cytarabine",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/dapoxetine/": [
@@ -588,24 +636,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Noticias sobre Dasatinib",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Noticias sobre Daunorubicin",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/denosumab/": [
@@ -701,12 +749,12 @@
     {
       "url": "/news/docetaxel/",
       "title": "Noticias sobre Docetaxel",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/doxazosin/": [
@@ -725,28 +773,28 @@
     {
       "url": "/news/doxorubicin/",
       "title": "Noticias sobre Doxorubicin",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/dronabinol/": [
     {
       "url": "/news/dronabinol/",
       "title": "Noticias sobre Dronabinol",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -819,12 +867,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/ethambutol/": [
@@ -843,16 +891,16 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Noticias sobre Etoricoxib",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -860,12 +908,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Noticias sobre Everolimus",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/flavoxate/": [
@@ -884,12 +932,12 @@
     {
       "url": "/news/fludarabine/",
       "title": "Noticias sobre Fludarabine",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1028,41 +1076,41 @@
     {
       "url": "/news/lamotrigine/",
       "title": "Noticias sobre Lamotrigine",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Noticias sobre Lenalidomide",
-      "count": 17
+      "count": 27
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Noticias sobre Lenvatinib",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/levofloxacin/": [
@@ -1081,12 +1129,12 @@
     {
       "url": "/news/lubiprostone/",
       "title": "Noticias sobre Lubiprostone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/mecasermin/": [
@@ -1105,29 +1153,46 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Noticias sobre Mercaptopurine",
-      "count": 17
+      "count": 27
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/metamizole/": [
     {
       "url": "/news/metamizole/",
       "title": "Noticias sobre Metamizole",
-      "count": 1
+      "count": 11
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 10
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/metronidazole/": [
+    {
+      "url": "/news/metronidazole/",
+      "title": "Noticias sobre Metronidazole",
+      "count": 2
+    },
+    {
+      "url": "/news/myiasis/",
+      "title": "Noticias sobre Miasis (myiasis)",
+      "count": 2
     }
   ],
   "/drugs/midodrine/": [
@@ -1158,12 +1223,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/montelukast/": [
@@ -1271,28 +1336,33 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Noticias sobre Ofatumumab",
-      "count": 15
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
+    },
+    {
+      "url": "/news/follicular-lymphoma/",
+      "title": "Noticias sobre Linfoma folicular (follicular lymphoma)",
+      "count": 2
     }
   ],
   "/drugs/olmesartan/": [
     {
       "url": "/news/olmesartan/",
       "title": "Noticias sobre Olmesartan",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -1317,12 +1387,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "Noticias sobre Oxaliplatin",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/oxcarbazepine/": [
@@ -1365,17 +1435,29 @@
     {
       "url": "/news/parecoxib/",
       "title": "Noticias sobre Parecoxib",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/pegaspargase/": [
+    {
+      "url": "/news/pegaspargase/",
+      "title": "Noticias sobre Pegaspargase",
+      "count": 2
     },
     {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
-      "count": 1
+      "url": "/news/follicular-lymphoma/",
+      "title": "Noticias sobre Linfoma folicular (follicular lymphoma)",
+      "count": 2
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -1406,12 +1488,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
@@ -1435,16 +1517,16 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -1474,6 +1556,23 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/primaquine/": [
+    {
+      "url": "/news/primaquine/",
+      "title": "Noticias sobre Primaquine",
+      "count": 2
+    },
+    {
+      "url": "/news/myiasis/",
+      "title": "Noticias sobre Miasis (myiasis)",
+      "count": 2
+    },
+    {
+      "url": "/news/wound-myiasis/",
+      "title": "Noticias sobre miasis cutánea (wound myiasis)",
       "count": 1
     }
   ],
@@ -1534,29 +1633,29 @@
     {
       "url": "/news/regorafenib/",
       "title": "Noticias sobre Regorafenib",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/ribociclib/": [
     {
       "url": "/news/ribociclib/",
       "title": "Noticias sobre Ribociclib",
-      "count": 17
+      "count": 27
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/risankizumab/": [
@@ -1569,6 +1668,18 @@
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
       "count": 1
+    }
+  ],
+  "/drugs/rivaroxaban/": [
+    {
+      "url": "/news/rivaroxaban/",
+      "title": "Noticias sobre Rivaroxaban",
+      "count": 10
+    },
+    {
+      "url": "/news/gout/",
+      "title": "Noticias sobre Gota (gout)",
+      "count": 10
     }
   ],
   "/drugs/rotigotine/": [
@@ -1616,16 +1727,16 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Noticias sobre Selpercatinib",
+      "count": 3
+    },
+    {
+      "url": "/news/pulmonary-hypertension/",
+      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 1
-    },
-    {
-      "url": "/news/pulmonary-hypertension/",
-      "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 1
     }
   ],
@@ -1655,12 +1766,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Noticias sobre Sunitinib",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/talc/": [
@@ -1696,17 +1807,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 13
+      "count": 16
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 9
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
       "count": 7
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 6
     }
   ],
   "/drugs/teprotumumab/": [
@@ -1761,12 +1872,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/tocilizumab/": [
@@ -1814,11 +1925,16 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
+      "count": 3
+    },
+    {
+      "url": "/news/follicular-lymphoma/",
+      "title": "Noticias sobre Linfoma folicular (follicular lymphoma)",
       "count": 2
     }
   ],
@@ -1826,24 +1942,24 @@
     {
       "url": "/news/vinblastine/",
       "title": "Noticias sobre Vinblastine",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/zanubrutinib/": [
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 2
+      "count": 6
     }
   ]
 }

@@ -1,16 +1,190 @@
 ---
-layout: id_redirect
-permalink: /news/amiodarone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Amiodarone"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Amiodarone. 9 indicaciones predichas."
+permalink: /news/amiodarone/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/amiodarone/">
-<meta http-equiv="refresh" content="0; url=/drugs/amiodarone/">
-<script>location="/drugs/amiodarone/"</script>
-<a href="/drugs/amiodarone/">/drugs/amiodarone/</a>
-</html>
+
+# Noticias sobre Amiodarone
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Amiodarone?">
+<strong>Amiodarone</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Amiodarone con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (9)</strong>:<ul>
+<li>taquicardia ventricular polimórfica catecolaminérgica (catecholaminergic polymorphic ventricular tachycardia)</li>
+<li>incessant infant ventricular tachycardia</li>
+<li>Bloqueo de rama (término obsoleto) (obsolete bundle branch block)</li>
+<li>Artritis reumatoide (rheumatoid arthritis)</li>
+<li>Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome)</li>
+<li>Deficiencia de cofactor 2 de la heparina (heparin cofactor 2 deficiency)</li>
+<li>Tricotilomanía (trichotillomania)</li>
+<li>Síndrome de microftalmía colobomatosa con displasia rizomélica (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+<li class="indication-matched">gout<span class="indication-tag">📰 Gota</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/amiodarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (10)
+
+### [Chimbote: dictan prisión preventiva contra colombiano vinculado a préstamos “gota a gota” - Radio RSD](https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0hwMkNqdURqZnpzZ3lVOFUxbVhqenMzT0NVTUdna0Q1eDE1Qk9uZGNOY01RN2ZwZWhkVnczS3VkRkVPUWJOTnpxUmprZ3g1QkNCS0t6aXJOOVRscmlJc2FvSFFRQ013d0FtTjNtRVY0a3RDT2Y5YUhXZGlBbndzUnJ4QmFWTXlpYWhhdVJDRTdhdVBCZU55cjNFRUNNN0dVZFF4R2pDd0pSZXhTdFNOMg?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Radio RSD](https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0hwMkNqdURqZnpzZ3lVOFUxbVhqenMzT0NVTUdna0Q1eDE1Qk9uZGNOY01RN2ZwZWhkVnczS3VkRkVPUWJOTnpxUmprZ3g1QkNCS0t6aXJOOVRscmlJc2FvSFFRQ013d0FtTjNtRVY0a3RDT2Y5YUhXZGlBbndzUnJ4QmFWTXlpYWhhdVJDRTdhdVBCZU55cjNFRUNNN0dVZFF4R2pDd0pSZXhTdFNOMg?oc=5)
+
+---
+
+### [‘Suma tu Gota’: así pueden los colombianos contribuir a la donación de cinco millones de litros de agua potable para damnificados - El País](https://news.google.com/rss/articles/CBMigAJBVV95cUxNWkRtSUh6OVFtWlJvbjViSm1tbzJwRzFPZDVLbEQ5bTZoSTdaeXJjNWlNaW9oSWNwMER2aGdUX0FId3hYemI5YmVjRmhRVklxLU10R2ZqWE5XTjFsRkdESzFMTTRmY0ZaNDV0OTFLQ010eWgyeXB4aDBVNEk5N1BKQzB3RU1uRi1haXMzM1RWYUpXbHVVUTBEYWUwT1NBWDN5ZEpaMzRzQV9HTUc1OFpmcU1GdTlpdC1tcUdxNXdDTjBjYUQxb1VOUTVOMWtPX2o4bFZGNDlxQndOTFZISEE4b0swN2RNUlI2bHJ1SXNDTFNaT3NUWUtnU2ZlQi03bk8z0gGGAkFVX3lxTFBZVWZGZmlkdTZtZHQ3b0s4MHpDRzN2RXpOVnRPVlF6SmZjbkdIMGIyWU84REVOeEU1ZkF1eHl4Mmp4d3BZcHJJVlhnNElQOURjdGFndnJub2s1WkhjRjM3R29qV3JNbi12MHB4d2NyM2lqZUdXU3hIYS1jQVFWNzBhTXBGSHNRQjFibWwxOEVpSjBlTXpzVGxZM2xNN1h2SlZMSjF4UHFqTE93ZmNVdGxiOTByU0ttRUhmMWtJU25QMWhJNkFZVGlxOXZubjhsbmEzSHowOGoxanRtdE53M1E5MVJtRTVnb2p3X01mQzVlaXhRNXk5eXFEcEwxYllJZjFmWDBzYnc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [El País](https://news.google.com/rss/articles/CBMigAJBVV95cUxNWkRtSUh6OVFtWlJvbjViSm1tbzJwRzFPZDVLbEQ5bTZoSTdaeXJjNWlNaW9oSWNwMER2aGdUX0FId3hYemI5YmVjRmhRVklxLU10R2ZqWE5XTjFsRkdESzFMTTRmY0ZaNDV0OTFLQ010eWgyeXB4aDBVNEk5N1BKQzB3RU1uRi1haXMzM1RWYUpXbHVVUTBEYWUwT1NBWDN5ZEpaMzRzQV9HTUc1OFpmcU1GdTlpdC1tcUdxNXdDTjBjYUQxb1VOUTVOMWtPX2o4bFZGNDlxQndOTFZISEE4b0swN2RNUlI2bHJ1SXNDTFNaT3NUWUtnU2ZlQi03bk8z0gGGAkFVX3lxTFBZVWZGZmlkdTZtZHQ3b0s4MHpDRzN2RXpOVnRPVlF6SmZjbkdIMGIyWU84REVOeEU1ZkF1eHl4Mmp4d3BZcHJJVlhnNElQOURjdGFndnJub2s1WkhjRjM3R29qV3JNbi12MHB4d2NyM2lqZUdXU3hIYS1jQVFWNzBhTXBGSHNRQjFibWwxOEVpSjBlTXpzVGxZM2xNN1h2SlZMSjF4UHFqTE93ZmNVdGxiOTByU0ttRUhmMWtJU25QMWhJNkFZVGlxOXZubjhsbmEzSHowOGoxanRtdE53M1E5MVJtRTVnb2p3X01mQzVlaXhRNXk5eXFEcEwxYllJZjFmWDBzYnc?oc=5)
+
+---
+
+### [Despliegan operativo contra extorsiones y préstamos gota a gota en la Huasteca potosina - Reporte Noreste](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzdKU1dVZmlDNTJpWVc2Y19HcUdCZjJNLUJWdllkVFJqb2xQTzBBN3ctU3J2LTBKcEEwT3F3cEFqaklFOHVMaFY3U2owZFlWSVBIY2RXZjVpdURycTQ5cGlmWGJTWC1oUkFOSDBPWG9pQWc5dUVsYmhrS2FHWVVoNDc2emkxVUF1cGd0S2tlUmtWLWNOWUVuVjBKUXo5R3EwakdURkhyRDFKNURrUHVKWk1WOGFjRERBZVIxaEc4RzRjbURu0gHEAUFVX3lxTE03N0pTV1VmaUM1MmlZVzZjX0dxR0JmMk0tQlZ2WWRUUmpvbFBPMEE3dy1TcnYtMEpwQTBPcXdwQWpqSUU4dUxoVjdTajBkWVZJUEhjZFdmNWl1RHJxNDlwaWZYYlNYLWhSQU5IME9Yb2lBZzl1RWxiaGtLYUdZVWg0NzZ6aTFVQXVwZ3RLa2VSa1YtY05ZRW5WMEpRejlHcTBqR1RGSHJEMUo1RGtQdUpaTVY4YWNEREFlUjFoRzhHNGNtRG4?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Reporte Noreste](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzdKU1dVZmlDNTJpWVc2Y19HcUdCZjJNLUJWdllkVFJqb2xQTzBBN3ctU3J2LTBKcEEwT3F3cEFqaklFOHVMaFY3U2owZFlWSVBIY2RXZjVpdURycTQ5cGlmWGJTWC1oUkFOSDBPWG9pQWc5dUVsYmhrS2FHWVVoNDc2emkxVUF1cGd0S2tlUmtWLWNOWUVuVjBKUXo5R3EwakdURkhyRDFKNURrUHVKWk1WOGFjRERBZVIxaEc4RzRjbURu0gHEAUFVX3lxTE03N0pTV1VmaUM1MmlZVzZjX0dxR0JmMk0tQlZ2WWRUUmpvbFBPMEE3dy1TcnYtMEpwQTBPcXdwQWpqSUU4dUxoVjdTajBkWVZJUEhjZFdmNWl1RHJxNDlwaWZYYlNYLWhSQU5IME9Yb2lBZzl1RWxiaGtLYUdZVWg0NzZ6aTFVQXVwZ3RLa2VSa1YtY05ZRW5WMEpRejlHcTBqR1RGSHJEMUo1RGtQdUpaTVY4YWNEREFlUjFoRzhHNGNtRG4?oc=5)
+
+---
+
+### [«Gota a gota» bajo la lupa en Juchitán: detienen a dos con registros de cobros - El Imparcial de Oaxaca](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzBJdUtlQ3ZvNDBoLURjWThTZDRPQWtkLXpYUVA2eW9VbWYxRURROVRWOTFzRUYweFVOa3JsaWhlcWFuSG8zQVFORU5HN2RkOG5Nak1xaTB2SUVYQ3o2bUp4dEdoWUFiYV9iYjBOT1ptMUNLcXJZZld2dFJIdzZoU1MxeEg0a0dBQjFpUTctOGU0b1ZMWDdVVGtsYXZjYThCampyU0VoaXhEWkpiMTJ1STNqRQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [El Imparcial de Oaxaca](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzBJdUtlQ3ZvNDBoLURjWThTZDRPQWtkLXpYUVA2eW9VbWYxRURROVRWOTFzRUYweFVOa3JsaWhlcWFuSG8zQVFORU5HN2RkOG5Nak1xaTB2SUVYQ3o2bUp4dEdoWUFiYV9iYjBOT1ptMUNLcXJZZld2dFJIdzZoU1MxeEg0a0dBQjFpUTctOGU0b1ZMWDdVVGtsYXZjYThCampyU0VoaXhEWkpiMTJ1STNqRQ?oc=5)
+
+---
+
+### [Video captó amenazas de extorsionista a un menor por deuda de gota a gota en Bogotá - Noticias RCN](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmRabFRYV2ViUEQweXlVV2NKdFZQX3dDczNSbzBXdURLUjQxd283YU9DeDVjZUFjaS1adEdScHJkaElyaE5aN0RGdGJza1N3bm9BRkpvN3BNVzNJOFNwcWpCd2pNUXZwMkhMUW5fNTZuUkpvNG9mNWJCcExWUFBBQU1vd2ZrNVRpZzF0eU9ZbkR1VzBYdGxhdjBqWS1GOTlDbFRYVWlkRmloV2Zod2NENWdocUZYdTgzVGZKbWdiS21xUFl0NXpF0gHHAUFVX3lxTFBiamtudi15cEZUYk5MSE1ueEtWU1B5ZTd1QnM3LXJzZUkxWV90UzZGczY3TkZCTUJqUUFVaXM2YW5kc1dvc01WR1B4N1Z4dEp1UlZKaTk3OExkMVd3X19Xd2szVThTSHp3cVo5RURPMW9ZZkhoajFBRzRZeWJFd2tfS0pMUGxrd09WOUk5bzVkMmkxRm5jd3diZjVmaWFPQzNrUjJ6UWZfeExIa0draGJvd01jUUFfanpBLWZIT1B6Vl9ES3FxaEU?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Noticias RCN](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmRabFRYV2ViUEQweXlVV2NKdFZQX3dDczNSbzBXdURLUjQxd283YU9DeDVjZUFjaS1adEdScHJkaElyaE5aN0RGdGJza1N3bm9BRkpvN3BNVzNJOFNwcWpCd2pNUXZwMkhMUW5fNTZuUkpvNG9mNWJCcExWUFBBQU1vd2ZrNVRpZzF0eU9ZbkR1VzBYdGxhdjBqWS1GOTlDbFRYVWlkRmloV2Zod2NENWdocUZYdTgzVGZKbWdiS21xUFl0NXpF0gHHAUFVX3lxTFBiamtudi15cEZUYk5MSE1ueEtWU1B5ZTd1QnM3LXJzZUkxWV90UzZGczY3TkZCTUJqUUFVaXM2YW5kc1dvc01WR1B4N1Z4dEp1UlZKaTk3OExkMVd3X19Xd2szVThTSHp3cVo5RURPMW9ZZkhoajFBRzRZeWJFd2tfS0pMUGxrd09WOUk5bzVkMmkxRm5jd3diZjVmaWFPQzNrUjJ6UWZfeExIa0draGJvd01jUUFfanpBLWZIT1B6Vl9ES3FxaEU?oc=5)
+
+---
+
+### [Guardó una gota de sangre como trofeo: cadena perpetua a estudiante que imitó a “Dexter” para matar a mujer - Primera Hora](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNFEyRDg3N09VTkxUZDZOOExoUlN6ZldGcU9uT0l1SURGelhjZmNxRmdZanpOa21nSWhtUkZjUUNHX2hnempJZ1h0ODV3UExNVEJseHlBTTFDTHlyS0w3NURzOF9jdi11NFQwVU1mVno2SXlGXzJjMnZSOV8xRlFjd3AzSlhNT3JSSEdjWFhOTjBWSHZPNTFGdGR3YzkzRW1mNXRJX2ROeElPb3VWUjVtZFdyRTR2ZDBEallNZTVQMW1wYWpfd0c0UkRRX3NNS3p1UmhNM2piVzZUdWtERk1oOC1veFNMMktHaUE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNFEyRDg3N09VTkxUZDZOOExoUlN6ZldGcU9uT0l1SURGelhjZmNxRmdZanpOa21nSWhtUkZjUUNHX2hnempJZ1h0ODV3UExNVEJseHlBTTFDTHlyS0w3NURzOF9jdi11NFQwVU1mVno2SXlGXzJjMnZSOV8xRlFjd3AzSlhNT3JSSEdjWFhOTjBWSHZPNTFGdGR3YzkzRW1mNXRJX2ROeElPb3VWUjVtZFdyRTR2ZDBEallNZTVQMW1wYWpfd0c0UkRRX3NNS3p1UmhNM2piVzZUdWtERk1oOC1veFNMMktHaUE?oc=5)
+
+---
+
+### [DESMANTELAN BANDA DE “PRESTAMISTAS GOTA A GOTA” EN TEQUISQUIAPAN - El Conspirador](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RNzdsc0h0VTR0Nk5kQXFIWDJlWWJJRzRDTzBlUm50cjV3NVZCRUdFVWpTZEtRS0hkdmQxX1B2bTVmbGVJQWZKY2pZYkwxZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [El Conspirador](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RNzdsc0h0VTR0Nk5kQXFIWDJlWWJJRzRDTzBlUm50cjV3NVZCRUdFVWpTZEtRS0hkdmQxX1B2bTVmbGVJQWZKY2pZYkwxZw?oc=5)
+
+---
+
+### [Detiene Semar a 2 por presunta cobranza gota a gota en Juchitán - Quadratin Oaxaca](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVNWdXI0NzZ2aXRPSGxUNEc4QTYtM09rWHVoYjc1VVh5RHpaMjNXUWFQS3VqekY5S2ZEa2p0TmVWX3ltTnMxNVdyWE1pX2Rtem9hVjFfd1dXTE9JZTVYcUp4NnBXSmg5dURBSTFEY2NCZkx6LVlFQk5HNFBzYmtWTDQ5dktERW5lbkNDcU0xQnVZUW12NTg2VkdBX3M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Quadratin Oaxaca](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVNWdXI0NzZ2aXRPSGxUNEc4QTYtM09rWHVoYjc1VVh5RHpaMjNXUWFQS3VqekY5S2ZEa2p0TmVWX3ltTnMxNVdyWE1pX2Rtem9hVjFfd1dXTE9JZTVYcUp4NnBXSmg5dURBSTFEY2NCZkx6LVlFQk5HNFBzYmtWTDQ5dktERW5lbkNDcU0xQnVZUW12NTg2VkdBX3M?oc=5)
+
+---
+
+### [Abrigo, nieblas y alguna gota: así se presenta el puente en La Rioja](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEZlc21LdjZWUnFzYV80Y0xXNXNhUVVMcEdfVGFnVE85dTVGbUFrcG0wNnNJVnAyV2hXbUx1QTYtUDVJRWZTUW5KaktkVk5XV3JWQll1NEduWFFuRDdLMTNBNnBka1ZhdXhJZmpUQlU4VDhHNmRyUFVQNGNiU3VQMmFKdlJEc0Y2XzlmZE1iMzUzZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [NueveCuatroUno](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEZlc21LdjZWUnFzYV80Y0xXNXNhUVVMcEdfVGFnVE85dTVGbUFrcG0wNnNJVnAyV2hXbUx1QTYtUDVJRWZTUW5KaktkVk5XV3JWQll1NEduWFFuRDdLMTNBNnBka1ZhdXhJZmpUQlU4VDhHNmRyUFVQNGNiU3VQMmFKdlJEc0Y2XzlmZE1iMzUzZw?oc=5)
+
+---
+
+### [Vacunar contra la brucelosis en Lavalle: una gota de agua en el medio del desierto - Periodico El Despertador](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNZbm84ZF9fRFBYS0l2TDUxbWFJSWM5aWxxbVpBdVp2UU56MDByTDB1YUtNQ3dnR2dXUVlnd281dlNFbngzdTRSSlBJZS1wWE5aYW43TTg1V3lDa2ZBU0FXTTZpel9DelRaQkI5Wms4NUUtS2xfeVJSQWVjcjNGZDlYbjJvbEFJaVBtcXlyZUZTX1hSWWtKdjVpM2JKbFJTMjBlbm85Sm1YdHh2WkRsZThuMlpLTzF3YmdRbnRyNHNRdw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Periodico El Despertador](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNZbm84ZF9fRFBYS0l2TDUxbWFJSWM5aWxxbVpBdVp2UU56MDByTDB1YUtNQ3dnR2dXUVlnd281dlNFbngzdTRSSlBJZS1wWE5aYW43TTg1V3lDa2ZBU0FXTTZpel9DelRaQkI5Wms4NUUtS2xfeVJSQWVjcjNGZDlYbjJvbEFJaVBtcXlyZUZTX1hSWWtKdjVpM2JKbFJTMjBlbm85Sm1YdHh2WkRsZThuMlpLTzF3YmdRbnRyNHNRdw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
