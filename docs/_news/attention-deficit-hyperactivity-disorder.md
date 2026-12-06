@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 12 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 13 noticias, 9 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>12 noticias</strong> y 9 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>13 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
 
 ### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 
@@ -125,6 +125,14 @@ Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ
 2026-12-02
 
 Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
+
+---
+
+### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
+
+2026-12-02
+
+Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
 
 ---
 

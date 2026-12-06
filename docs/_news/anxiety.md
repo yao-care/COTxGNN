@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
 
 ### [Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5)
 
@@ -48,11 +48,27 @@ Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMi6wFBVV95cUxO
 
 ---
 
+### [Antonio de Dios, psicólogo: “La ansiedad también tiene una parte física y puede aparecer junto con molestias digestivas como hinchazón o dolor de barriga”](https://news.google.com/rss/articles/CBMirAJBVV95cUxOTEJTOUFCbjVKNVBDZUtQSU82QVUzeU05b0trOVJ5a3JmZDRFclZWRTFpNHUzWld5RzJDZTUwczVVVFlfX2NUVkNmSjlRTnBjcW4wLW9hV2U4UVBtOWNCaGFRckxRT3ZZMlp3M1RoVTdvX1VJLU1lWmxxNzlSanVVdXAycmlrZE5Cbmo0ZmNBQnF0NEF6WEF3NXg4MDJjZTJDdkxQRkJEWlMyQXljeGFkQTdWUVV5cnRFR2VPTHpKQmlxa2lJcGRzcGtxVUNQaE0xb0NMaDRGRVF0ZTVidDN0S2pLbTYzSUFyNUo5b3BQSGVJVjhUZWg2ckszTEZTNzJ5QlNzVDBua0U3Zm1rMkI4NmJjcGktOVZyLXlCTWRxOVhzUFI2YkhxWXpBaDTSAbICQVVfeXFMTklEdkh4SlVKVUU2MkJzUjhKY2hFLXM3MUtrYlg0LWFUTHBwUC1NN01QekNkcUE0eWRGUFVkYzhlWkJoZUIzSGdxcm80WGVTcjBEQThFR1JYY19nMUQtZlRsR25ueEp6eF91VGppWmVNbGlhZ3hwcEdVZXVIWVNoVGhSbjdxVEMwd2Nxal9ZSHVoc3lyc2tqZGFRR2doSC1fU0tJNlNjWUtJZm5aUUROLWRJUGZyQWpNLWxNalVxV1ZPUjZQdjFPNEQyV0ZOSkhSM2JLSGw4bUtfdW9ScTY2QWt6MkJRTUJ0dkpJMXo5RXZHeGNIRnBveTV4X0d3UnZ6T204a0ZPUDN5dTA3c0xwWFVMWU5vY1NuNk1hTnVld2RiT3ZJTWRSaXdLV3pqQjFmakRR?oc=5)
+
+2026-12-02
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMirAJBVV95cUxOTEJTOUFCbjVKNVBDZUtQSU82QVUzeU05b0trOVJ5a3JmZDRFclZWRTFpNHUzWld5RzJDZTUwczVVVFlfX2NUVkNmSjlRTnBjcW4wLW9hV2U4UVBtOWNCaGFRckxRT3ZZMlp3M1RoVTdvX1VJLU1lWmxxNzlSanVVdXAycmlrZE5Cbmo0ZmNBQnF0NEF6WEF3NXg4MDJjZTJDdkxQRkJEWlMyQXljeGFkQTdWUVV5cnRFR2VPTHpKQmlxa2lJcGRzcGtxVUNQaE0xb0NMaDRGRVF0ZTVidDN0S2pLbTYzSUFyNUo5b3BQSGVJVjhUZWg2ckszTEZTNzJ5QlNzVDBua0U3Zm1rMkI4NmJjcGktOVZyLXlCTWRxOVhzUFI2YkhxWXpBaDTSAbICQVVfeXFMTklEdkh4SlVKVUU2MkJzUjhKY2hFLXM3MUtrYlg0LWFUTHBwUC1NN01QekNkcUE0eWRGUFVkYzhlWkJoZUIzSGdxcm80WGVTcjBEQThFR1JYY19nMUQtZlRsR25ueEp6eF91VGppWmVNbGlhZ3hwcEdVZXVIWVNoVGhSbjdxVEMwd2Nxal9ZSHVoc3lyc2tqZGFRR2doSC1fU0tJNlNjWUtJZm5aUUROLWRJUGZyQWpNLWxNalVxV1ZPUjZQdjFPNEQyV0ZOSkhSM2JLSGw4bUtfdW9ScTY2QWt6MkJRTUJ0dkpJMXo5RXZHeGNIRnBveTV4X0d3UnZ6T204a0ZPUDN5dTA3c0xwWFVMWU5vY1NuNk1hTnVld2RiT3ZJTWRSaXdLV3pqQjFmakRR?oc=5)
+
+---
+
 ### [La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
 
 2026-12-02
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
+
+---
+
+### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
+
+2026-12-02
+
+Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
 
 ---
 
@@ -85,6 +101,14 @@ Fuente: [Diario Tiempo21](https://news.google.com/rss/articles/CBMisgFBVV95cUxOW
 2026-12-01
 
 Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHJ5a1Fib3U1X3M3aTdUNjFUc3FUZ1NDazd5bkE2bk9GeW5KTEt6V2dESHNtSmNhR3BkN3F6NEJNeU52c3V5emhhQmRMM215MXI5WVV0aWJoV1hWLXhRdkxlb3hTd2FHcEk1U0QydFZMa29VU1ppcEJzZkRYOHp5RWdPdnpsbjJYcU85eFJlcUFhak40dGxFdFRjZUtmOEFuR0tDaUpvcnRSSlp3TEZTOHNrdFBlZXBMQ3FBYWFR?oc=5)
+
+---
+
+### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - NOSTÁLGICA cl](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSWltdDROMFJpOXlvcVlqY3NTWVREVXVmTmdneHdQSzdvaW1wMjhwSUctSC1pZ3NJT2tOaDNtNklWUzVLdUo2UXM1MDBjNnNRVkxMSDM3dFZVZ0VYc2xjZ1Q2UnlnM3RFSTVFYzNjMENiVUgyN1hrZlNyZnQ1N3BtRFVGOEJldzBQRjR5c1VBcEdoWk44bldZeUhhRkUwNXE1NWUxdlJQSzNQRWpHb0hvcnUtTkFmZndha3FNMnlGOUpFZTdfdnlLM3AwSzAyRGtEamJuTWxoYm01MnNFY2gtT29IM0V0UHBHS21JOXQ1ZFRSczJKVXZMZGhlZ0ZNaERDLWhtME15NE01UmhiRzJfa3d4S2daZkxlaWYtQXBRbkJEck9fM2VjT2FNWTRNTzVZQkYteENVZWpfU2VDVTZ3NnQ2T2FMR0FT?oc=5)
+
+2026-12-01
+
+Fuente: [NOSTÁLGICA cl](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSWltdDROMFJpOXlvcVlqY3NTWVREVXVmTmdneHdQSzdvaW1wMjhwSUctSC1pZ3NJT2tOaDNtNklWUzVLdUo2UXM1MDBjNnNRVkxMSDM3dFZVZ0VYc2xjZ1Q2UnlnM3RFSTVFYzNjMENiVUgyN1hrZlNyZnQ1N3BtRFVGOEJldzBQRjR5c1VBcEdoWk44bldZeUhhRkUwNXE1NWUxdlJQSzNQRWpHb0hvcnUtTkFmZndha3FNMnlGOUpFZTdfdnlLM3AwSzAyRGtEamJuTWxoYm01MnNFY2gtT29IM0V0UHBHS21JOXQ1ZFRSczJKVXZMZGhlZ0ZNaERDLWhtME15NE01UmhiRzJfa3d4S2daZkxlaWYtQXBRbkJEck9fM2VjT2FNWTRNTzVZQkYteENVZWpfU2VDVTZ3NnQ2T2FMR0FT?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Apomorphine. 10 indicaciones predichas."
 permalink: /news/apomorphine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Apomorphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Apomorphine?">
-<strong>Apomorphine</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Apomorphine</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Apomorphine con las 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Un estudio con escáneres cerebrales de 3.311 personas halla un patrón común en el TDAH, el autismo, el trastorno bipolar, la depresión mayor y la esquizofrenia - La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
 
@@ -81,6 +81,16 @@ Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV
 <span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
 
 Fuente: [Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
+
+---
+
+### ["Tengo esquizofrenia y sigo conduciendo". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
+
+2026-12-01 <span class="news-indication-tag">esquizofrenia</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Motorpasión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMEFyZDg4WkZCWlV2TjhtY21GTTExZy1LVzhSdnRpa1NOZ1ExMVdNZ0ZaZ1A0Y0s0VkZTMkU1dzBEQmVaSXBXd08yTk1XVTB2YXk5RU1Ram5VcUJDajZJaWZITVhEdEFvYmpEazBsVUJxVlBiQjgycjU2VWpnLU13SjRmbWl5d3FUWVlJVXAteDhMZkZWaXppc1R1TGU2TjFHOXRDSW1lcXplMmJGSXN1dmp2SURRaEtqLUpFVnB4WmNRQlFfN0JiMHJZWHBXOFFwRFhsQ1NVb9IB3AFBVV95cUxOVWJrckVsdW5uWklPeVpQakw4cEdkSzd2UWszbWpEZ3JUcnpkdVVWOUZ4TDVqSzh3TF9GUFB0ZWEyNm02ZEFVTGNQcFpwc1VNQzBWR0pEOXd6U2JnRmNsMnhyTHJNZXo5N0NuOG5HXy1TYmlyZVBLNHRUM05DRThfTzRSUy1jYjBpdnI2bGhfcXd1bE05WHo3dVpKWUF5dnlTOEVRRVpqNGV4UEV6VEE2WG9La1llcnBYWGZ0eW9SQkRTZGlwN0tvQmEybUtvYWxwdjJRMHVzV1M1RG9N?oc=5)
 
 ---
 

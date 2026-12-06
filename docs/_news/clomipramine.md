@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramine. 8 indicaciones predichas."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramine?">
-<strong>Clomipramine</strong> tiene actualmente <strong>13 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramine</strong> tiene actualmente <strong>15 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Clomipramine con las
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (15)
 
 ### [“No tiene nada que ver con la capacidad intelectual del niño”, explicó una especialista sobre el TDAH - El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
 
@@ -152,6 +152,16 @@ Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua
 
 ---
 
+### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
+
+---
+
 ### [Identifican 3 biotipos cerebrales detrás del TDAH y la ansiedad en niños - Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZmeEZhM3RqOWxPRmk3UVhIX0dmdmZybjMtLUlKV3Z1TzY2ZS0xTDN3VGZERVZ1Y3RYNjdrQnBvZllaZWpjTV9DcGtOUmI0b1REb1dtV21JbHh6d2haN3NvbGNKQzlZd1RQUTE5MFNDZ09sR05TVW96Ql9WLTUwalFnR3prRGFMLUhIS1FMb2V1VnF6ZDlwMWRoXy1rY2dCMEV5OWF1cXBEeGh3cm5NOHNpYmpZZ0ladk1NcTFtQQ?oc=5)
 
 2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
@@ -169,6 +179,16 @@ Fuente: [Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMiv
 <span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L1)</span>
 
 Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
+
+---
+
+### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - NOSTÁLGICA cl](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSWltdDROMFJpOXlvcVlqY3NTWVREVXVmTmdneHdQSzdvaW1wMjhwSUctSC1pZ3NJT2tOaDNtNklWUzVLdUo2UXM1MDBjNnNRVkxMSDM3dFZVZ0VYc2xjZ1Q2UnlnM3RFSTVFYzNjMENiVUgyN1hrZlNyZnQ1N3BtRFVGOEJldzBQRjR5c1VBcEdoWk44bldZeUhhRkUwNXE1NWUxdlJQSzNQRWpHb0hvcnUtTkFmZndha3FNMnlGOUpFZTdfdnlLM3AwSzAyRGtEamJuTWxoYm01MnNFY2gtT29IM0V0UHBHS21JOXQ1ZFRSczJKVXZMZGhlZ0ZNaERDLWhtME15NE01UmhiRzJfa3d4S2daZkxlaWYtQXBRbkJEck9fM2VjT2FNWTRNTzVZQkYteENVZWpfU2VDVTZ3NnQ2T2FMR0FT?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L1)</span>
+
+Fuente: [NOSTÁLGICA cl](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSWltdDROMFJpOXlvcVlqY3NTWVREVXVmTmdneHdQSzdvaW1wMjhwSUctSC1pZ3NJT2tOaDNtNklWUzVLdUo2UXM1MDBjNnNRVkxMSDM3dFZVZ0VYc2xjZ1Q2UnlnM3RFSTVFYzNjMENiVUgyN1hrZlNyZnQ1N3BtRFVGOEJldzBQRjR5c1VBcEdoWk44bldZeUhhRkUwNXE1NWUxdlJQSzNQRWpHb0hvcnUtTkFmZndha3FNMnlGOUpFZTdfdnlLM3AwSzAyRGtEamJuTWxoYm01MnNFY2gtT29IM0V0UHBHS21JOXQ1ZFRSczJKVXZMZGhlZ0ZNaERDLWhtME15NE01UmhiRzJfa3d4S2daZkxlaWYtQXBRbkJEck9fM2VjT2FNWTRNTzVZQkYteENVZWpfU2VDVTZ3NnQ2T2FMR0FT?oc=5)
 
 ---
 

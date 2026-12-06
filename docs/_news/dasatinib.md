@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dasatinib. 9 indicaciones predichas."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Dasatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dasatinib?">
-<strong>Dasatinib</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
+<strong>Dasatinib</strong> tiene actualmente <strong>35 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Esta página combina las indicaciones predichas por IA para Dasatinib con las ú
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (35)
+
+### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
+
+### [Vocalista de Grupo Río, Pocho Prieto, lucha contra un tumor y una lesión cerebral](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ01mTUFKNElRbmYxbXNWX3JaRWFQUG9JQmZPTVlST2RObURSY2RsX0xuQ25YX0J2VF9keXNnRDNjeE83ZFVVNmhVQzA1RDBfSFZyem5Kell4T1VsZ0pKdmpUTnFGSkNqdk5BbU40VEtnYlhNamRoTl9ULUh3Z2lEcUJKbnQxb0hBMERUZ3ViYkFDX285RVh6RTNMYjhjcW1NazF3TDVGdno3dEtWTDJvZUh3WHdxZFlRZmVwcmVrRW10Y01mRnZTNnBnLW0wU3kx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ01mTUFKNElRbmYxbXNWX3JaRWFQUG9JQmZPTVlST2RObURSY2RsX0xuQ25YX0J2VF9keXNnRDNjeE83ZFVVNmhVQzA1RDBfSFZyem5Kell4T1VsZ0pKdmpUTnFGSkNqdk5BbU40VEtnYlhNamRoTl9ULUh3Z2lEcUJKbnQxb0hBMERUZ3ViYkFDX285RVh6RTNMYjhjcW1NazF3TDVGdno3dEtWTDJvZUh3WHdxZFlRZmVwcmVrRW10Y01mRnZTNnBnLW0wU3kx?oc=5)
+
+---
+
+### [Grupo Río: Pocho Prieto salió bien de operación por tumor maligno - América TV](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHVrTEJVUGVLS0JKTTJOVHF3MW5vWmdZeGtYWDY5ZDVnOXpPd1g1TWhHcUFndTZ2TEREUHlyT2FNbjVVdVY0ZEhobHhNd0o4YWJNdWJhQ0dvVnA4QmliUU5taEh3S194UDZ5eUV0cUh2MHU2MFJUVzIzTlU4eE5KeURnQnFpZXA5RlZHVGhwVXBXdGd3NFktYURsMjB5Sm5aM3lfNHVmczBBQk05OUl1Qw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [América TV](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHVrTEJVUGVLS0JKTTJOVHF3MW5vWmdZeGtYWDY5ZDVnOXpPd1g1TWhHcUFndTZ2TEREUHlyT2FNbjVVdVY0ZEhobHhNd0o4YWJNdWJhQ0dvVnA4QmliUU5taEh3S194UDZ5eUV0cUh2MHU2MFJUVzIzTlU4eE5KeURnQnFpZXA5RlZHVGhwVXBXdGd3NFktYURsMjB5Sm5aM3lfNHVmczBBQk05OUl1Qw?oc=5)
+
+---
+
+### [Pocho Prieto, vocalista del Grupo Río, fue operado con éxito por un tumor renal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVhTjNlRno1dUJOS0ZaYTRRYjdDMGJQdEI3VnNwRkN1ck5Bb1UzbXN4WXZzd0c3M0I4LTlkSnRMcG45TjhoYm5OVVZRSzBhWjU0bTFnQng0VDVmdE5VdVdhYmRNWTNpOGhWMlZFemdNX3NFdTNRUDhuR0Y3ME5aRnJiY0s2WUpzcWdfVkZRelJjeldCak9reGpva1pZeGpFV0dySVkweGxzaExGNzlnTW5FWFk5Nk5KX3fSAdQBQVVfeXFMUEhKdElrcVBpNm9DdmlFdmtBYmFKLTNoQ2tGUDlVTlFDZ19ZQkExLVFyaTY4N3NfVzJaTk9mWGJkWFBFMnd3MTlXRDBHRlA2ZUdrR2RWSGJLNzVldm1LS3JQMTRmalk5Q05HWXpUX2pQTF9ibjRCNmJnYlRtT1I0RWRzczk2ZVNyYkg2ZGNkeDJ1OTVyV2FCenhvRDhuSjltbHFqckZCdlhZa2pUbk1kMEY1QkQydzRiaVNyZ2VqeG9YRnZCX2pqUURmTXJVRkRqOE04Nng?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVhTjNlRno1dUJOS0ZaYTRRYjdDMGJQdEI3VnNwRkN1ck5Bb1UzbXN4WXZzd0c3M0I4LTlkSnRMcG45TjhoYm5OVVZRSzBhWjU0bTFnQng0VDVmdE5VdVdhYmRNWTNpOGhWMlZFemdNX3NFdTNRUDhuR0Y3ME5aRnJiY0s2WUpzcWdfVkZRelJjeldCak9reGpva1pZeGpFV0dySVkweGxzaExGNzlnTW5FWFk5Nk5KX3fSAdQBQVVfeXFMUEhKdElrcVBpNm9DdmlFdmtBYmFKLTNoQ2tGUDlVTlFDZ19ZQkExLVFyaTY4N3NfVzJaTk9mWGJkWFBFMnd3MTlXRDBHRlA2ZUdrR2RWSGJLNzVldm1LS3JQMTRmalk5Q05HWXpUX2pQTF9ibjRCNmJnYlRtT1I0RWRzczk2ZVNyYkg2ZGNkeDJ1OTVyV2FCenhvRDhuSjltbHFqckZCdlhZa2pUbk1kMEY1QkQydzRiaVNyZ2VqeG9YRnZCX2pqUURmTXJVRkRqOE04Nng?oc=5) · [RPP Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVhHbnVRVXZTSF9TUU5IWV84Qk9KYTM2Z0Nod3dNdktPR0R4WXNEemZFTWU0UGlTSnNxbjJHSjd4bnRPNXlzcnRFZEVnOHk3ZE1Ndm5sRlB6SGczNkV4VG1rcWZkb1NoTDBzaHYtMzRhX0l5UkhYdlRNbWRhaVpWSEx4MzJVNVJmSHhCYkY5THBvcVk5NFotUTR2QldxZ3NKcWJtcVFPazQ1dDE5TXd0VEduTFNoZw?oc=5)
+
+---
+
+### [EsSalud extirpa complejo tumor nasal a joven de 21 años que sueña con ser piloto - Perú 21](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTTVfRFJJc1dtYkVRN0RtYmlTbWdIUnBLYjZiR2lLRWVRTTJyTWFPLU0xUkFVS1lPQ2I0THZLRUVSb2djaW5hbDZZMDFrM0k1WXQxTGloWWNyWktvVmJ6U0pBWkdpeWx2X0p6NnBoOGhLSDQ4aWRwdkc3ak83NzlmZkY5MA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Perú 21](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTTVfRFJJc1dtYkVRN0RtYmlTbWdIUnBLYjZiR2lLRWVRTTJyTWFPLU0xUkFVS1lPQ2I0THZLRUVSb2djaW5hbDZZMDFrM0k1WXQxTGloWWNyWktvVmJ6U0pBWkdpeWx2X0p6NnBoOGhLSDQ4aWRwdkc3ak83NzlmZkY5MA?oc=5)
+
+---
+
+### [Los pacientes con cáncer de pulmón reivindican una atención que vaya más allá del tratamiento del tumor - Somos Pacientes](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR1ozemZ1eHFRMm1NMkR6anF3bFdicHF6UFA0d0xWbUJrWHRDWWRlakNaR2ZQRHRfOTdRNWk5VlJEMWhsa3BkNU16a0lTWVJXMHdldDlkVDg2UC1feVNkZklXalJzTGl2NVE5ZU1kanl1cGRKMFhNUVBoMHZaMmdXd3JWRk5mQkxkQXNISjNGTlRuVVdadW9hVjY2RWVVdHRkTENmUXphbnFmQkIyUEI1M2xiM2JsSzB6cmk1bDF0a1I3YV90N04zRU5Uc0xSM19wb0MzbGpQV01jR2FaVFlqN2VsY3dBVC0tOTMzVWs4aHJ5ajB2OU5N?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR1ozemZ1eHFRMm1NMkR6anF3bFdicHF6UFA0d0xWbUJrWHRDWWRlakNaR2ZQRHRfOTdRNWk5VlJEMWhsa3BkNU16a0lTWVJXMHdldDlkVDg2UC1feVNkZklXalJzTGl2NVE5ZU1kanl1cGRKMFhNUVBoMHZaMmdXd3JWRk5mQkxkQXNISjNGTlRuVVdadW9hVjY2RWVVdHRkTENmUXphbnFmQkIyUEI1M2xiM2JsSzB6cmk1bDF0a1I3YV90N04zRU5Uc0xSM19wb0MzbGpQV01jR2FaVFlqN2VsY3dBVC0tOTMzVWs4aHJ5ajB2OU5N?oc=5)
+
+---
+
+### [Aplicación de alta tecnología en el diagnóstico y tratamiento del cáncer.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1I3RWlidkFScUlCZG9CdkZJMkNCcHRiUndWQ2lXYUZVQkFBY3RTMDFHR3phbkNlQ2VNdFNuc0kybnFWYWdpcHhzZDBPbVNDN2Z5NEhFenhOR3YtdXF6U0hFOW1VdUxpbWZIZU9CTWZZdXlEVUhqMmpGM2ZmUG8zMlZJZkZpQW5nU0I4Sw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1I3RWlidkFScUlCZG9CdkZJMkNCcHRiUndWQ2lXYUZVQkFBY3RTMDFHR3phbkNlQ2VNdFNuc0kybnFWYWdpcHhzZDBPbVNDN2Z5NEhFenhOR3YtdXF6U0hFOW1VdUxpbWZIZU9CTWZZdXlEVUhqMmpGM2ZmUG8zMlZJZkZpQW5nU0I4Sw?oc=5)
+
+---
+
+### [HLA 0201 y riesgo de cáncer de páncreas - Diario Occidente](https://news.google.com/rss/articles/CBMieEFVX3lxTE1FelREa3ZwSXY3bWNSYy1oT211WUhiQkRpdXlOaXdfMExRa2JWbEdtay1nX1E4MGtLRi13Q2NwRHlTM3k0U0wtUW9hSGdQMnNJNDMtckYtZGtMLVhfTHkteVFhNHlTRjNlR3pPa0ZZMXd2WHVtVWU1aNIBgwFBVV95cUxPSjBHMFNUZEFGbHppNTdvRF9qd2l5UzBxZDk3MDJBeDZPM2EtbzlHRWt5WXNVTEZWZ2hKcXNfaWFYTmE1WFd4alRtRElOaGl5blE1R29HUENHS3B1aWU2TGQ0dm94NnFNd1l1Q3RvVG5PXzBpQnlUQ3A3cjFTbGljenRXaw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Diario Occidente](https://news.google.com/rss/articles/CBMieEFVX3lxTE1FelREa3ZwSXY3bWNSYy1oT211WUhiQkRpdXlOaXdfMExRa2JWbEdtay1nX1E4MGtLRi13Q2NwRHlTM3k0U0wtUW9hSGdQMnNJNDMtckYtZGtMLVhfTHkteVFhNHlTRjNlR3pPa0ZZMXd2WHVtVWU1aNIBgwFBVV95cUxPSjBHMFNUZEFGbHppNTdvRF9qd2l5UzBxZDk3MDJBeDZPM2EtbzlHRWt5WXNVTEZWZ2hKcXNfaWFYTmE1WFd4alRtRElOaGl5blE1R29HUENHS3B1aWU2TGQ0dm94NnFNd1l1Q3RvVG5PXzBpQnlUQ3A3cjFTbGljenRXaw?oc=5)
+
+---
 
 ### [“Tener VPH no significa cáncer”: así funciona la prueba casera que busca llegar a Colombia - Revista Semana](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQTVQZkJWTDBaelhXbU9WRG9Oak44YkNRejUzNWVMRVVVb0htYlRNYlRyeHBQY1FqUDR6cEZuM1YwRk1aaWlCWjJJd1AtbTI4eG1ydWgwYXBoT3A1a1BvdFMybnQ3UThuUWlNdnN4cTRCMkVFX3hFUjNGeUNuRjcyZ01WdmtBZXZHeW5XOFNWSFN6N1VGZlByMExtTEtCNkpiSHlpcHlKaWVwTFQ1ZENOXzhYd3dCRzhObTdvaUJGN2V5Q2VCOUcxOTExYjRCODdlQ1Y0TjFrRGFCZ9IB3wFBVV95cUxPSjFhWFBBVWo4akFPeG1RWGQ4dFZNVkFpUVFhZnNJNUtGa1V3WVBrT2hMRnlLUHBTTm1wTXVJRzU3V3hTUTA3TW44b2loak9wcDJoRlJIS1I4WFhBaG9RazBLSjhPSjFyb0tJTm5SNmpkbGRyR2dmUGtNMjRpUE1tdFZVOHZRSkx1VkNyVXpDU3JpeEpnWkxtMnl6cVRTUmZrMUZxWlVXbjZ4MlFpdi1UVlhRblBRaENWcUlYVlJzS1BRVVZIM1VMY2RhR1piVF9vdVhzaTN3bkVQa1BRQmlr?oc=5)
 
@@ -50,6 +130,36 @@ Esta página combina las indicaciones predichas por IA para Dasatinib con las ú
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQTVQZkJWTDBaelhXbU9WRG9Oak44YkNRejUzNWVMRVVVb0htYlRNYlRyeHBQY1FqUDR6cEZuM1YwRk1aaWlCWjJJd1AtbTI4eG1ydWgwYXBoT3A1a1BvdFMybnQ3UThuUWlNdnN4cTRCMkVFX3hFUjNGeUNuRjcyZ01WdmtBZXZHeW5XOFNWSFN6N1VGZlByMExtTEtCNkpiSHlpcHlKaWVwTFQ1ZENOXzhYd3dCRzhObTdvaUJGN2V5Q2VCOUcxOTExYjRCODdlQ1Y0TjFrRGFCZ9IB3wFBVV95cUxPSjFhWFBBVWo4akFPeG1RWGQ4dFZNVkFpUVFhZnNJNUtGa1V3WVBrT2hMRnlLUHBTTm1wTXVJRzU3V3hTUTA3TW44b2loak9wcDJoRlJIS1I4WFhBaG9RazBLSjhPSjFyb0tJTm5SNmpkbGRyR2dmUGtNMjRpUE1tdFZVOHZRSkx1VkNyVXpDU3JpeEpnWkxtMnl6cVRTUmZrMUZxWlVXbjZ4MlFpdi1UVlhRblBRaENWcUlYVlJzS1BRVVZIM1VMY2RhR1piVF9vdVhzaTN3bkVQa1BRQmlr?oc=5)
+
+---
+
+### [La OMS clasificó el cannabis fumado como probablemente cancerígeno tras una nueva revisión científica - Diario Neuquino](https://news.google.com/rss/articles/CBMizAFBVV95cUxOR1JKQ2szOFZpZkQxYlNFcG0zZGNDRXcxeFFHTU5qS0o3OG1TWnZRUlZjN0syRFBNa2IxYTVfaGl2LVZqZHg1ZFVsVUpaNXVVVnhId0NGRTJaSVpmcFRSLU15ZndaZGtiZm16N3NNUXhHRzUxbktSelJ3clpvcmxyaWdXQTN2RnVqNEVTSkxWb2VWbTRsRzVrRDJDdEhyWW1COUU4SnpEUGV4R3hLSmhQUzd6ZnN2R1BPTDJNNkExQTBPX2h2WV9FWkJIVTI?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Relación: “cancer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Diario Neuquino](https://news.google.com/rss/articles/CBMizAFBVV95cUxOR1JKQ2szOFZpZkQxYlNFcG0zZGNDRXcxeFFHTU5qS0o3OG1TWnZRUlZjN0syRFBNa2IxYTVfaGl2LVZqZHg1ZFVsVUpaNXVVVnhId0NGRTJaSVpmcFRSLU15ZndaZGtiZm16N3NNUXhHRzUxbktSelJ3clpvcmxyaWdXQTN2RnVqNEVTSkxWb2VWbTRsRzVrRDJDdEhyWW1COUU4SnpEUGV4R3hLSmhQUzd6ZnN2R1BPTDJNNkExQTBPX2h2WV9FWkJIVTI?oc=5)
+
+---
+
+### [Comprender las opciones: cómo el diálogo entre el médico y el paciente puede mejorar la atención del cáncer de vejiga - El Nuevo Día](https://news.google.com/rss/articles/CBMikgJBVV95cUxONGs2QWpXVDdHRDdfRC1Db0R3U2ZIRzdTWTJGUmg5UVV4d3dMUkdtVHItaGJZWlFGOU5peUpudDV6TVUwS25NZlViY1RmRWRjMi1wN1JGUEhSNkpRZUNZT3F1MV9CbjJYT09kNjBZYXBXb0NaMlFMOXdKRnl0ZFhBZVRpLW1JTXZ3anpwQnlBOW9TRGYzUnZKbDdsME85UlA5LTJJQjhsYXo3NDZNcGpVaE04SUkxdVMtRDB6WU1fbVJWQk5GX3AxaExoWHdldDRzM2I2SzlOWmFqbEQtak13UU5hY2JTWlJhZk9ZeHRULWNNWmRsZmlNRkFXRWQ5cWJUUmJHMURxZFlPbE03YVBtRVBB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [El Nuevo Día](https://news.google.com/rss/articles/CBMikgJBVV95cUxONGs2QWpXVDdHRDdfRC1Db0R3U2ZIRzdTWTJGUmg5UVV4d3dMUkdtVHItaGJZWlFGOU5peUpudDV6TVUwS25NZlViY1RmRWRjMi1wN1JGUEhSNkpRZUNZT3F1MV9CbjJYT09kNjBZYXBXb0NaMlFMOXdKRnl0ZFhBZVRpLW1JTXZ3anpwQnlBOW9TRGYzUnZKbDdsME85UlA5LTJJQjhsYXo3NDZNcGpVaE04SUkxdVMtRDB6WU1fbVJWQk5GX3AxaExoWHdldDRzM2I2SzlOWmFqbEQtak13UU5hY2JTWlJhZk9ZeHRULWNNWmRsZmlNRkFXRWQ5cWJUUmJHMURxZFlPbE03YVBtRVBB?oc=5)
+
+---
+
+### [Una oncóloga explica por qué detectar a tiempo el cáncer de cabeza y cuello puede elevar hasta el 90% las posibilidades de curación - El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
 
 ---
 
@@ -70,6 +180,16 @@ Fuente: [El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWTY
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Demócrata](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUV2TWlLRjB1aDV2RHk3Y1EwbjdmRFFsLUdBdktOSVh5SGcwcXhiWHctbFRPUDNreHFvZUJBOVRsd0hFRTRMZER1cFFwRktLc2xtQnhkU2hWMHk0QWhUQ0x1U0dCMk5pc0R4am1RSmdtNFlla0NiNGhiWnVaTEpCMEY1Ylp5dHRDNzZLOGZRU2VjZ01zT08wU2g4cm3SAZwBQVVfeXFMUGlFdk1pS0YwdWg1dkR5N2NRMG43ZkRRbC1HQXZLTklYeUhnMHF4Ylh3LWxUT1Aza3hxb2VCQTlUbHdIRUU0TGREdXBRcEZLS3NsbUJ4ZFNoVjB5NEFoVENMdVNHQjJOaXNEeGptUUpnbTRZZWtDYjRoYlp1WkxKQjBGNWJaeXR0Qzc2SzhmUVNlY2dNc09PMFNoOHJt?oc=5)
+
+---
+
+### [Volver a hablar después de un cáncer de laringe - Diario de Sevilla](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUdIBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUdIBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
 
 ---
 
