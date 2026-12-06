@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Caplacizumab. 9 indicaciones predichas."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Caplacizumab</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Caplacizumab con las
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [RECONOCEN a la primera Clínica de Hemofilia de Chiapas - El Sol de Chiapas](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHIzTXdYb2F0b0hYTFoxX2s0T3pYUjVnci1ldi0xaWVMbXpvazhiNUZyNGJIVUN5bmNkdG82Tnc3NzB4VmhPZzJnUHdseEQ1SGhmTkU5T2U2cUhtVzRUUk1GaXlsWXRGem45Rm9hYXI2U3VpZEJiRTFTZWdRNklIYUsxazN5c3ZSMnc?oc=5)
+
+2026-12-04 <span class="news-indication-tag">hemofilia</span>
+
+<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
+
+Fuente: [El Sol de Chiapas](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHIzTXdYb2F0b0hYTFoxX2s0T3pYUjVnci1ldi0xaWVMbXpvazhiNUZyNGJIVUN5bmNkdG82Tnc3NzB4VmhPZzJnUHdseEQ1SGhmTkU5T2U2cUhtVzRUUk1GaXlsWXRGem45Rm9hYXI2U3VpZEJiRTFTZWdRNklIYUsxazN5c3ZSMnc?oc=5)
+
+---
 
 ### [La Asociación Andaluza de Hemofilia (ASANHEMO) recibe el premio Hemofit de Sobi por su proyecto GOLF-IT!](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5)
 
@@ -99,7 +109,7 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWUt4SWF
 
 <span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
 
-Fuente: [Noticias Caracol](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTZvcEhaRlAwekhaX1dZX2V6Vmt6ZGxvTGZyTjJQMXA0S3E3czVLTFpZejZVZzV3UTFJeUlpS3pGaFB3WDM3M1NrNXI4ZzVRV2FMQnRHem0xbkFJSmdRelpJZjljZmxZano4VzQ2dXp0TmtjaTRDNHBnSXQ4VXpHVGhLNEtLZGVTVjBGOFItUE1rcGZHdElqWE9xMDJUcUlDVU1TRkFWTThqQUFXRDRvWXJySG1Oc25oeHlCbTI1ckdlemtBcWc?oc=5)
+Fuente: [Noticias Caracol](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTZvcEhaRlAwekhaX1dZX2V6Vmt6ZGxvTGZyTjJQMXA0S3E3czVLTFpZejZVZzV3UTFJeUlpS3pGaFB3WDM3M1NrNXI4ZzVRV2FMQnRHem0xbkFJSmdRelpJZjljZmxZano4VzQ2dXp0TmtjaTRDNHBnSXQ4VXpHVGhLNEtLZGVTVjBGOFItUE1rcGZHdElqWE9xMDJUcUlDVU1TRkFWTThqQUFXRDRvWXJySG1Oc25oeHlCbTI1ckdlemtBcWc?oc=5) · [Noticias Caracol](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTWtBVHd1VW5SZjV6WnRkWHVYcHdhQXhESkc5ZElFclczMkdOUDJiT19ENEFxbFhJMEY0QXY5VFdNbHY2RW14alVIeXdxTS1ackVJVl9oM1NqSVhSZ1dOdHZRUEk2RTV6dzhfYzBTbGY4ZlBFWVlySEQxME5QWnFTc0p2Ull2UkkzaWJfTy1aV0FlanRLYy1UbEVDa1BfTER2UG50UDFSV2tBRHR4X2ZLaVVmV3FpU0Q3MHdWd0dBOXNDMHplXzNMckR4YUY1UFpkbkVGbENkTUoxQk5tcXNMRlNWRS0yaXBl0gH2AUFVX3lxTE1qR1g0eXo4dGlieGk4alk5S2VLUjN5WHQ2TWRzLUdXQnJWd0VLZEhRRENfQks0eFFvbU1NYjlnWjhhNXgzTWg0c2lTQTRGajRwY0pycG45ZUNEZFk1YXBxb2hKV2VfN3RpZ19uaWtXWWpHdU00Z2xVeW4zV3dwY1pWMm9CZ3BCSW9UODFLMGNRUWxJTjRkR1NPZnNVaXFXSlVGMEJHcFFMWXhXT0lEbk1sS1B0RjFZQzBPTk92aXFxOFctSE1waHdnOUlCcXk4aUphVDBIdERtbjVrZGRoVlNGRm82ZnNYcTZrWFNqRXZOaWhnWUZHdw?oc=5)
 
 ---
 

@@ -1,26 +1,72 @@
 {
-  "generated": "2026-12-06T03:17:24.178388+00:00",
-  "count": 219,
+  "generated": "2026-12-06T13:32:27.509166+00:00",
+  "count": 228,
   "news": [
     {
-      "id": "21b840ffe63d",
-      "title": "Pocho Prieto, vocalista del Grupo Río, fue operado con éxito por un tumor renal",
-      "published": "2026-12-05T19:59:44+00:00",
+      "id": "7cc55faab560",
+      "title": "Después de casi dos años de gestiones, un medicamento vital para las mujeres embarazadas llega a Rumanía / Aproximadamente 1,2 millones de comprimidos de Labetalol podrían importarse anualmente",
+      "published": "2026-12-06T10:07:48+00:00",
       "sources": [
         {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVhTjNlRno1dUJOS0ZaYTRRYjdDMGJQdEI3VnNwRkN1ck5Bb1UzbXN4WXZzd0c3M0I4LTlkSnRMcG45TjhoYm5OVVZRSzBhWjU0bTFnQng0VDVmdE5VdVdhYmRNWTNpOGhWMlZFemdNX3NFdTNRUDhuR0Y3ME5aRnJiY0s2WUpzcWdfVkZRelJjeldCak9reGpva1pZeGpFV0dySVkweGxzaExGNzlnTW5FWFk5Nk5KX3fSAdQBQVVfeXFMUEhKdElrcVBpNm9DdmlFdmtBYmFKLTNoQ2tGUDlVTlFDZ19ZQkExLVFyaTY4N3NfVzJaTk9mWGJkWFBFMnd3MTlXRDBHRlA2ZUdrR2RWSGJLNzVldm1LS3JQMTRmalk5Q05HWXpUX2pQTF9ibjRCNmJnYlRtT1I0RWRzczk2ZVNyYkg2ZGNkeDJ1OTVyV2FCenhvRDhuSjltbHFqckZCdlhZa2pUbk1kMEY1QkQydzRiaVNyZ2VqeG9YRnZCX2pqUURmTXJVRkRqOE04Nng?oc=5"
-        },
+          "name": "Informat.ro",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZE0zWWh0Ry10Z05CRzB4eVp4WmpXQmdHcUlpeU9nMFQyRXBHbVhub0R5akxuU1drYTNCV2ptRmNVdWhFTGtQTnZ1OEhYV3pINk5QLS1KMGhPSUhHbW54RmpSSUVtdmd4WlkxbldIRmZYT2xUU3lkZ0JlbnJWX2FiNzd0TjFCMzhiQW1CNFVkaW91c1B6ZHUyMmNhZkJIdHBLQmoySmhRUkV1NUxlWXFB?oc=5"
+        }
+      ],
+      "keywords": [
         {
-          "name": "RPP Noticias",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVhHbnVRVXZTSF9TUU5IWV84Qk9KYTM2Z0Nod3dNdktPR0R4WXNEemZFTWU0UGlTSnNxbjJHSjd4bnRPNXlzcnRFZEVnOHk3ZE1Ndm5sRlB6SGczNkV4VG1rcWZkb1NoTDBzaHYtMzRhX0l5UkhYdlRNbWRhaVpWSEx4MzJVNVJmSHhCYkY5THBvcVk5NFotUTR2QldxZ3NKcWJtcVFPazQ1dDE5TXd0VEduTFNoZw?oc=5"
+          "type": "drug",
+          "keyword": "labetalol",
+          "name": "Labetalol",
+          "slug": "labetalol",
+          "url": "/drugs/labetalol/"
+        }
+      ]
+    },
+    {
+      "id": "ec069399c7b0",
+      "title": "Hipotensión ortostática: por qué ocurren los mareos al levantarse - Dosya Haber",
+      "published": "2026-12-06T08:35:09+00:00",
+      "sources": [
+        {
+          "name": "Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWxyQjF4WGpkS3JOVElGTnVGWE1aZWxBTnJUY0RlVGg2TXdWQkJMS0o5QWdiUGdJS1Y5dDNJekZEZzZKeXY3R2t5RTdKT3NLUWNTaHVjV01hakc4OWdZdmxmaVdxNkZyZ0NuSEpDQmx2VlVId09MbTB1MlJQUnFlX2dKb21oSDlSQWZNc0tVS3BaSndLMndKVEYzeElsQXg3RUVSOWp1ZnhhR2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypotensive disorder",
+          "keyword": "hipotensión",
+          "related_drugs": [
+            {
+              "slug": "iobenguane",
+              "name": "Iobenguane",
+              "url": "/drugs/iobenguane/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40679ae2cee3",
+      "title": "Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento",
+      "published": "2026-12-06T00:00:57+00:00",
+      "sources": [
+        {
+          "name": "Farmacosalud",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
           "name": "cancer",
-          "keyword": "tumor",
+          "keyword": "cáncer",
           "related_drugs": [
             {
               "slug": "axitinib",
@@ -132,13 +178,497 @@
       ]
     },
     {
-      "id": "40679ae2cee3",
-      "title": "Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento",
-      "published": "2026-12-06T00:00:57+00:00",
+      "id": "c578f0d03a2a",
+      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
+      "published": "2026-12-05T21:39:00+00:00",
       "sources": [
         {
-          "name": "Farmacosalud",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5"
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "retinopatía diabética",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f8dccef0b42",
+      "title": "María tuvo un infarto silencioso y desarrolló insuficiencia cardíaca: «Era deportista y se me quedó la capacidad del corazón al 26 %» - La Voz de Galicia",
+      "published": "2026-12-05T13:13:45+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPN2FsRDdkaG5vM1V1bFVWbFFjTGZtdDhuaXQ2dUc0Q2VNQzdtdFhoazkwODdZZVpNbVd4Z1VsNlpzZUNuOFlIM3BvQVNMNWQtcGI0UmVKUU1xWEl4Z0FtTVBNalJlRVZ6d0RSNl96dnh2OU1TTUVNTTU3SENnMnluRTJpOGpyRTd6NDM4dDV2SmF0ZkE5YXVRejU0Q1h1djZVUTRzU0s5SDE4TkwwY2U4cVVQLUJscEZ5S053MmxpY0hNMDQtS2tOeURMSUU5WVNKWTEzelg2VVZmOHBHSjhBVU9xaTZJM2JPTjZ4TjI1N1dSOWRxaG1ac3Y0VGVGS3M2STlVdkxhM2VudHhJNzloMlBWZzI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "insuficiencia cardíaca",
+          "related_drugs": [
+            {
+              "slug": "trandolapril",
+              "name": "Trandolapril",
+              "url": "/drugs/trandolapril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "591ed5c4ba9b",
+      "title": "Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete",
+      "published": "2026-12-05T09:21:52+00:00",
+      "sources": [
+        {
+          "name": "El Digital de Albacete",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9c1ca7e55282",
+      "title": "Muere una palestina por hemorragia cerebral tras una incursión israelí en su casa al este de Salfit - وكالة سوا الإخبارية",
+      "published": "2026-12-05T07:10:43+00:00",
+      "sources": [
+        {
+          "name": "وكالة سوا الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJOb0VCWlhOU0VpSFhjZEZodU1OaHY0aHU2R2ZCbWM4dWpHZmh0Q0QyVE1sZkNta2xIbkIzRVktUnVMMVozUVY1MklVQWh2MFVDdm5BV01ZSy12TDBHRVBXbjV2blpBd2I4LVNlRmRfT3JxaUVuNWdsMi1CWlYzUTZnZ0hvTVlLVDdGZXdybFBOODBKWHdWYXdLbWpQSGFoVXo0SXZhSEZ1bjlRTzA1MUVvRjl2a1ZLZTNhZ0p5Xy1GdGpaNmZGZzBnY0p6X0VMa20zR0JoeEtteF9VX21vYTFHYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3cacffbae443",
+      "title": "L’ictus y el infarto no llegan de repente: un estudio con 9 millones de personas detecta cuatro factores de riesgo clave - El Món",
+      "published": "2026-12-04T18:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Món",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ3IxRDVzRWRZbzIwb0FCdmVMSTRyeG1PR19nRm5LVGVNSGo3U0VZNkFIZHRZZmIyVy1hWDg3TjBCWGtpbFd6d2c5dXJmaGZ5cHlScUxyYXRITjNZdXRwMWNxamdza3YyanF3S0dxUFI3LUZmN1pjR3hrWmRQeFh2VDlTN2ZhZ3FXZ0toeHAxYVJNVTJRcE9SVy1rZzR0aE9EMHBKakFMOVlETmEwN0RiMDM0VGUzVW9NNWpaSjFYTU5CRmxUdkRNZFM0ZDZWY3RCQ3hxNlpORzdQdURubjQtWFB3cHVxTUdGN2FRNnpoejhJTlZaSkhV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1c15c45a879",
+      "title": "El Senado aprobó la ley que garantiza la atención integral a pacientes con fibromialgia - Provincia Noticias",
+      "published": "2026-12-03T22:55:45+00:00",
+      "sources": [
+        {
+          "name": "Provincia Noticias",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkZ1bXlwdk53SlFHZGVwX3U5N3k5Q1FzUnVBZ1ZOajB4UFBhWU9ZMzJFdmVWNDZJUHZFZEN2c2dmdzU4VVl2YVd4NE9rRndKOTVvY3l0RmViN0VnVU5RMS1Gcm1vZU1FLUU1RWs2bUZOZXJfekVYc2g1Sm9TVXNGdUprMmozQVJUanc1c3NTdnE1eTV4M01Za1NieXc1LWNNTHlYUzBCR0hwQjZlWF9Va2NNSGNWZlV0VUh1c3BhX2pOb1ZFaEpsMTFqWnY?oc=5"
+        },
+        {
+          "name": "Senado BA",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWppQ1dyYzg0ZjBxRWhDc2ZLZWdJdkdRRE8xa2gwVV9UQjNzSXVVS0VrVHFXaUJKYmt5SUo5R2hZZlR6ZVFGVU00UUU3elUtcllDaWYtbzA1MndPY2d3N3dKZnotUUcwaXJBQWlIbG9UTjFpS09qMjRQSldHVUtBaA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b62b3b47eda2",
+      "title": "Insuficiencia cardíaca: los avances incluyen una detección más temprana y nuevas opciones de tratamiento, explica un experto de Mayo Clinic - Portal Red Salud",
+      "published": "2026-12-04T17:30:17+00:00",
+      "sources": [
+        {
+          "name": "Portal Red Salud",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc3RpcF85VTNUMlQ2aVB4R09HeUVyUzJWR2hqMURJWjM3M014WWF3Njkzc1RhU3ZnelZNZk5abVowWC03a2gtV18wM1FzV3U3UFgtRTd3V3RtNmRTQ1JxckprV3A4akFxYUNDRmFxdWl1cnBSYmYwYk5yRzBHWlNwUkg5QkNMcGUtTnIwdThGT0xLbFF2b1hkVmNVUHJoRjZ0THZFWm9CQTE1RnNhb0tFaklmaU1RWmI4OVhORC1WSklWZDBGSUYyR3FHOWRUQmFDZzFMcDI2bGRHZUhZaTdsSlRycUM4ZTUyM0Fxa0U5azF0UVNUZC1YY1BMTXdKNU5mWXdGSkV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "insuficiencia cardíaca",
+          "related_drugs": [
+            {
+              "slug": "trandolapril",
+              "name": "Trandolapril",
+              "url": "/drugs/trandolapril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0454e901581d",
+      "title": "RECONOCEN a la primera Clínica de Hemofilia de Chiapas - El Sol de Chiapas",
+      "published": "2026-12-04T05:37:48+00:00",
+      "sources": [
+        {
+          "name": "El Sol de Chiapas",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHIzTXdYb2F0b0hYTFoxX2s0T3pYUjVnci1ldi0xaWVMbXpvazhiNUZyNGJIVUN5bmNkdG82Tnc3NzB4VmhPZzJnUHdseEQ1SGhmTkU5T2U2cUhtVzRUUk1GaXlsWXRGem45Rm9hYXI2U3VpZEJiRTFTZWdRNklIYUsxazN5c3ZSMnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f97d6560bd07",
+      "title": "Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar",
+      "published": "2026-12-03T23:05:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "hipertensión arterial pulmonar",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae27b4b1d4d5",
+      "title": "La brutal llave que ha provocado la muerte de un luchador de 33 años en las MMA por hemorragia cerebral",
+      "published": "2026-12-03T13:48:23+00:00",
+      "sources": [
+        {
+          "name": "Telecinco",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24afd743f469",
+      "title": "José Juan Carrasco: de una hemorragia cerebral a Ingeniería en la UPCT - Cartagena Diario",
+      "published": "2026-12-03T11:09:59+00:00",
+      "sources": [
+        {
+          "name": "Cartagena Diario",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8c9094589f97",
+      "title": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena",
+      "published": "2026-12-03T09:08:49+00:00",
+      "sources": [
+        {
+          "name": "Universidad Politécnica de Cartagena",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "801e13e9aa99",
+      "title": "Mario Alonso Puig: \"No nos cuidamos porque pensamos que el infarto y la hemorragia cerebral siempre le dan al otro\"",
+      "published": "2026-12-03T09:00:21+00:00",
+      "sources": [
+        {
+          "name": "Vitónica",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU91dDZwdFRMNGdYQUZkUml3UkVsLXhEVUNrUDRFcmF1RFlPS2kxbEQzZGJ5NnJBd2VXem1zWFc2bXM0dXl5RkYxUG9fUkMwQnhRdXNzVkRKZ3ZDX2k4b3ZCSEd1a182RGs3YmJpOVdmRU1RQjdSQndCR3VUSzNGbkFwUWtZX0RaZjR2VnNnZjc5VjBYWGROQ2tTWWV4MW1wVWczNmpHTGp3ZVNYV0YtdXVpM0tWdUxTQUpvd05QUXR1LWFHUnpvUjR1aVNEcmpDbNIB2gFBVV95cUxQREpUWElPb1RyQVk1Q2E4a0hORTR6UmxfY2U3MmVHQ2tCZ2RCaFplV29RQV9BMEhEVEVRSTNWdlRuaVppZzhCbkI2a0Rrak5fNzdURlZ1bzlOdmM2dkxaakR6ejFJZ3g2RXJhSHRyMllqUGliU1RuUFdyOGJCTDA0eWJGaGxLR041WDF0X205VDhHVWwyVVZLYTdJam04ZTBtU3FQbXdFMFVlakxVMVRtRWFCU08tdTBYclZkZnMtQWJYejlfYWU1MVpYTDR5SmlHa3lqNG9EU2Nxdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f22b3a831537",
+      "title": "La Asociación Andaluza de Hemofilia (ASANHEMO) recibe el premio Hemofit de Sobi por su proyecto GOLF-IT!",
+      "published": "2026-12-02T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "www.sobi.com",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b00a51bad4f4",
+      "title": "El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso",
+      "published": "2026-12-02T10:42:04+00:00",
+      "sources": [
+        {
+          "name": "LaSexta",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "brain aneurysm",
+          "keyword": "aneurisma cerebral",
+          "related_drugs": [
+            {
+              "slug": "cyclosporine",
+              "name": "Cyclosporine",
+              "url": "/drugs/cyclosporine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffdf67caa27a",
+      "title": "Tragedia en las MMA: muere un luchador de 33 años tras sufrir una hemorragia cerebral por una llave prohibida en la UFC - 20 Minutos",
+      "published": "2026-12-02T09:34:47+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "hemorragia cerebral",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ced4b5076394",
+      "title": "Colecta en Hermosillo apoyará a niño con cáncer mediante reciclaje - El Imparcial",
+      "published": "2026-12-02T01:29:00+00:00",
+      "sources": [
+        {
+          "name": "El Imparcial",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTJnM3kySnAxbEJKWHZjbUJIdU5PaHVIa3N2aFFoLWhERTdNS2E4S2g1OHB4aTNhdXBpQUFhb1YyYnhwTi0xMTdsc19oTE1NVjZpZUNrRGlmOFZHVTNDaS1URkhhT29sY0FXaVJVMHU1eWNwZjZIZzFSb0tNWUhIb2M3X2J1ajRJZzlrVDgyN2FlNVltT1BpeG4wS3RXSjJUTzhWNXpOWEx6alAxakJiSjFicHRhc0tvRHdtMVV30gHYAUFVX3lxTFBXb09PVk55VS1SMHF4c1hpM2JWWE5vQUhWMy1qd0FuLVp0dTE3ekJhWWllcWU2clo3Wk1sUk56LVhiOFVMenlaZjhLWHNvMEdTaEZEa0lpNjFyZm12dmlCcjRvQ29Yc3JFcm9ObHFnYm9yVFcyS2N5S08yeVNhM0k3Ml9vY19VeU1KWkw0MzFoSVdEbnVTS0NZRktpMDRZQXN0WEFxbGl5bUFzWkV2V0tLY1Q3OTNuSTMtbS1wNjVya3FHRFdzY1l5VXJEaWdnXzBEMFhxdkJOdg?oc=5"
         }
       ],
       "keywords": [
@@ -146,6 +676,620 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ae301f2a32a",
+      "title": "Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)",
+      "published": "2026-12-01T23:09:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "hipertensión arterial pulmonar",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2fe96a02886a",
+      "title": "Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo",
+      "published": "2026-12-01T23:05:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "pulmonary arterial hypertension",
+          "keyword": "hipertensión arterial pulmonar",
+          "related_drugs": [
+            {
+              "slug": "minoxidil",
+              "name": "Minoxidil",
+              "url": "/drugs/minoxidil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6403e731b4ec",
+      "title": "Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red",
+      "published": "2026-12-01T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "88a8476019cf",
+      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
+      "published": "2026-12-01T16:36:16+00:00",
+      "sources": [
+        {
+          "name": "Telemundo Chicago",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64db4f6674f8",
+      "title": "Luz verde para denecimig como nuevo tratamiento para la hemofilia A",
+      "published": "2026-12-01T16:01:05+00:00",
+      "sources": [
+        {
+          "name": "Farmacosalud",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpmWmdpN0VLeHZxZWVlOGMwak1sSUNwUUNVTkxZdHFDelB4R001ZFNFcFFiSThQTDNfdVR6RDZMS1RsOGlCbFdPTUs5eGVKRW1EUGFPRlpqSEZQT09Na3FscDc3ZExHTm1kNEhzWUVWYXQzZzY5Ull4UFBfYnp6aEV5VXVhTDBVcVVvQkdScHlzSldoWkJiWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01fbae2d8215",
+      "title": "Día Mundial del SIDA: OMS aboga por un acceso equitativo a los servicios relacionados con el VIH - La Web de la Salud",
+      "published": "2026-12-01T12:52:48+00:00",
+      "sources": [
+        {
+          "name": "La Web de la Salud",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjNmNUgtbzVYcWFhSUhxOHJ3ZVU2enN6UDQwWG1UWG1yWkwzVjhYb0dvMzhXVXhOTkNHNjA3dDFKejM1emZCbV9ZV2tPZGRiellub1hZcTgzYUg1ZTFObjNGdl9Fa1VVa04tVkV5dTF5Q0M2Yl93LTBldmhBVWJYdFNHcDZEbmczNFpsNWlfai16N09kMENXYmtNUVJ4Nm83ZXMwUzNRRjFPRW9LMXJpV2JrX1Fzdjd4NHN5a292TmY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7291d1174fc6",
+      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
+      "published": "2026-12-01T11:00:17+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de093a81af00",
+      "title": "Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2",
+      "published": "2026-11-30T23:30:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "miocardiopatía",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b67bbf392538",
+      "title": "DIARIO DE CUBA. . La hepatitis A afecta a personal de un hospital en Bayamo en medio de la escasez de agua en Cuba El 3 de noviembre, el Instituto Nacional de Recursos Hidráulicos informó que más de 2,6 millones de personas tenían problemas con el",
+      "published": "2026-11-30T19:05:24+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis a virus infection",
+          "keyword": "hepatitis A",
+          "related_drugs": [
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2d8995bfa981",
+      "title": "Casi dos meses de lucha contrarreloj para salvar a un bebé que sufría de shock séptico e insuficiencia respiratoria crítica.",
+      "published": "2026-11-30T16:25:46+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "insuficiencia respiratoria",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f1941657314",
+      "title": "\"Mami, no me deje morir\": el desgarrador pedido de Kevin Acosta, niño que murío con hemofilia - Blu Radio",
+      "published": "2026-11-30T13:55:45+00:00",
+      "sources": [
+        {
+          "name": "Blu Radio",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhndFNRS0hoenJaZGFlWS1ocmlyVHJIUG1zMkFEeVgzMzVqZFk4RGNJZnVENjd0X3Nkd2kyb2haZDQ4ZVlkVUtDOVpReVZwM0hqdmIwLTVfSWRLNW1nTVNnRWdFZ3R5aTdTMzVYX2xpSUJmdHVWRzRjWHE0YUVtTUUzQUdpeTlaQkdVemlRaERzZHVjamZaM0g0aFJ3eDUxSWJfU3d1Z0tTZUwwTEt0UTAxLW53YmFTMkNpZWFNSDRjNTjSAdABQVVfeXFMTUNKLUNMRUdFU3BURENRRHFVcFV5VUh3ZDZZLWVwVlJhU0FENWpxTUVQSV9BLWNiQ0hYNTNxT1l0RDRXRHNHLXFnbU5hVmpVcEluRVIxUTExbldTMzNIYU8td1pGUTZlV0ZIT3l0VlRJVDllVGdlVWxGNzBUcnlic013NHBQSl9nZDlYVGZqeEROeDQzTXZSNmh1ZG41aGJxV2UzRDlheVJFZThSLWtXa3Nwdk1BRmxrREEyaGdwcFBFV1F3dlhtaVY4WnJDX3MyQw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d853c74129d",
+      "title": "El minoxidil, medicamento para la caída del cabello, es altamente tóxico para los gatos (con un 15% de mortalidad, según un nuevo estudio) - La Vanguardia",
+      "published": "2026-11-30T06:00:00+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "6bf9a64f28c3",
+      "title": "El doloroso relato de la mamá de Kevin Acosta, el niño que murió esperando un medicamento para la hemofilia: 'Sentí que todo mi mundo se derrumbaba' - El Tiempo",
+      "published": "2026-11-30T03:52:22+00:00",
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWUt4SWFaZDRVZjNIXzM4V2gyS1BkT3pDQU9NZmRlVGg5WWtYZ1dDVlJKcEpGVG1uUWVZcFFKY2hWV0VHWmFDLTBPYnpMUVhFZEtERlU0OXBCNVQ0eE90cGR3S3F4SUdHQUhqb3hzTnczREc4RldRU0JweklybnluYUZaQUw0TTJxamVPVWg2NGkzTlFKYkhOekxWOC1YeDN4SHJTNXdOWDEweFY2ZmNOMjJaaTN0VXdxYlNRWmhKWWRYQkRoekgxSWhKSE4wcVBDeWVXLVhnNTJXcUx2RHlIdXU0NXowMjN2cGpETjc5bzNKSHFKQ2J2Ql93SWdkQ0d6RDJ0bE1xYjBMYUXSAZACQVVfeXFMUHZNeHYxT0gzdFZzUE9mWVNrRV9tdTBETnhuZHMtdTJyRVhsS1VIcVJMeFZYTTV4NGpwZ2VvVkxPQ1RjVzE5SHIzWU5XQ2ZJYUV5cUFRRGZ4eU1ZdG1qcmVmb3N6UEFkOFAxbTViblBaTTZYdktKOEFJeGhGMEoxTmNLenUxTHM0ak1iUXBjNGFOdC1lTlB0MnQzclVJYi0wNzF6MkxyZmRSeGl2aHB3UDJNckNyNWhLM0JaY0E5ZDI4ejVERHp4NVBuNTUxRWJtOG5wNUNITHA0cmJPdjhEQVhOWFRuaGdQZ0I0dWpGTW14bXpleVhlTEVHaEZyUEt3dk91T2hEbVd1dkNHLWRRSDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b02f61c18e98",
+      "title": "\"Mami, no me deje morir\": el drama de Kevin Acosta, niño con hemofilia que murió tras una caída - Noticias Caracol",
+      "published": "2026-11-30T01:52:50+00:00",
+      "sources": [
+        {
+          "name": "Noticias Caracol",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTZvcEhaRlAwekhaX1dZX2V6Vmt6ZGxvTGZyTjJQMXA0S3E3czVLTFpZejZVZzV3UTFJeUlpS3pGaFB3WDM3M1NrNXI4ZzVRV2FMQnRHem0xbkFJSmdRelpJZjljZmxZano4VzQ2dXp0TmtjaTRDNHBnSXQ4VXpHVGhLNEtLZGVTVjBGOFItUE1rcGZHdElqWE9xMDJUcUlDVU1TRkFWTThqQUFXRDRvWXJySG1Oc25oeHlCbTI1ckdlemtBcWc?oc=5"
+        },
+        {
+          "name": "Noticias Caracol",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTWtBVHd1VW5SZjV6WnRkWHVYcHdhQXhESkc5ZElFclczMkdOUDJiT19ENEFxbFhJMEY0QXY5VFdNbHY2RW14alVIeXdxTS1ackVJVl9oM1NqSVhSZ1dOdHZRUEk2RTV6dzhfYzBTbGY4ZlBFWVlySEQxME5QWnFTc0p2Ull2UkkzaWJfTy1aV0FlanRLYy1UbEVDa1BfTER2UG50UDFSV2tBRHR4X2ZLaVVmV3FpU0Q3MHdWd0dBOXNDMHplXzNMckR4YUY1UFpkbkVGbENkTUoxQk5tcXNMRlNWRS0yaXBl0gH2AUFVX3lxTE1qR1g0eXo4dGlieGk4alk5S2VLUjN5WHQ2TWRzLUdXQnJWd0VLZEhRRENfQks0eFFvbU1NYjlnWjhhNXgzTWg0c2lTQTRGajRwY0pycG45ZUNEZFk1YXBxb2hKV2VfN3RpZ19uaWtXWWpHdU00Z2xVeW4zV3dwY1pWMm9CZ3BCSW9UODFLMGNRUWxJTjRkR1NPZnNVaXFXSlVGMEJHcFFMWXhXT0lEbk1sS1B0RjFZQzBPTk92aXFxOFctSE1waHdnOUlCcXk4aUphVDBIdERtbjVrZGRoVlNGRm82ZnNYcTZrWFNqRXZOaWhnWUZHdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
+          "related_drugs": [
+            {
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21b840ffe63d",
+      "title": "Pocho Prieto, vocalista del Grupo Río, fue operado con éxito por un tumor renal",
+      "published": "2026-12-05T19:59:44+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVhTjNlRno1dUJOS0ZaYTRRYjdDMGJQdEI3VnNwRkN1ck5Bb1UzbXN4WXZzd0c3M0I4LTlkSnRMcG45TjhoYm5OVVZRSzBhWjU0bTFnQng0VDVmdE5VdVdhYmRNWTNpOGhWMlZFemdNX3NFdTNRUDhuR0Y3ME5aRnJiY0s2WUpzcWdfVkZRelJjeldCak9reGpva1pZeGpFV0dySVkweGxzaExGNzlnTW5FWFk5Nk5KX3fSAdQBQVVfeXFMUEhKdElrcVBpNm9DdmlFdmtBYmFKLTNoQ2tGUDlVTlFDZ19ZQkExLVFyaTY4N3NfVzJaTk9mWGJkWFBFMnd3MTlXRDBHRlA2ZUdrR2RWSGJLNzVldm1LS3JQMTRmalk5Q05HWXpUX2pQTF9ibjRCNmJnYlRtT1I0RWRzczk2ZVNyYkg2ZGNkeDJ1OTVyV2FCenhvRDhuSjltbHFqckZCdlhZa2pUbk1kMEY1QkQydzRiaVNyZ2VqeG9YRnZCX2pqUURmTXJVRkRqOE04Nng?oc=5"
+        },
+        {
+          "name": "RPP Noticias",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVhHbnVRVXZTSF9TUU5IWV84Qk9KYTM2Z0Nod3dNdktPR0R4WXNEemZFTWU0UGlTSnNxbjJHSjd4bnRPNXlzcnRFZEVnOHk3ZE1Ndm5sRlB6SGczNkV4VG1rcWZkb1NoTDBzaHYtMzRhX0l5UkhYdlRNbWRhaVpWSEx4MzJVNVJmSHhCYkY5THBvcVk5NFotUTR2QldxZ3NKcWJtcVFPazQ1dDE5TXd0VEduTFNoZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
           "related_drugs": [
             {
               "slug": "axitinib",
@@ -1755,131 +2899,6 @@
       ]
     },
     {
-      "id": "88a8476019cf",
-      "title": "Medicamentos como Ozempic y Wegovy muestran resultados prometedores contra el cáncer de mama - Telemundo Chicago",
-      "published": "2026-12-01T16:36:16+00:00",
-      "sources": [
-        {
-          "name": "Telemundo Chicago",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "19fd3ccdf73a",
       "title": "Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - NOSTÁLGICA cl",
       "published": "2026-12-01T12:33:05+00:00",
@@ -1951,51 +2970,6 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7291d1174fc6",
-      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
-      "published": "2026-12-01T11:00:17+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
             }
           ]
         }
@@ -2161,31 +3135,6 @@
       ]
     },
     {
-      "id": "8f8dccef0b42",
-      "title": "María tuvo un infarto silencioso y desarrolló insuficiencia cardíaca: «Era deportista y se me quedó la capacidad del corazón al 26 %» - La Voz de Galicia",
-      "published": "2026-12-05T13:13:45+00:00",
-      "sources": [
-        {
-          "name": "La Voz de Galicia",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPN2FsRDdkaG5vM1V1bFVWbFFjTGZtdDhuaXQ2dUc0Q2VNQzdtdFhoazkwODdZZVpNbVd4Z1VsNlpzZUNuOFlIM3BvQVNMNWQtcGI0UmVKUU1xWEl4Z0FtTVBNalJlRVZ6d0RSNl96dnh2OU1TTUVNTTU3SENnMnluRTJpOGpyRTd6NDM4dDV2SmF0ZkE5YXVRejU0Q1h1djZVUTRzU0s5SDE4TkwwY2U4cVVQLUJscEZ5S053MmxpY0hNMDQtS2tOeURMSUU5WVNKWTEzelg2VVZmOHBHSjhBVU9xaTZJM2JPTjZ4TjI1N1dSOWRxaG1ac3Y0VGVGS3M2STlVdkxhM2VudHhJNzloMlBWZzI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "insuficiencia cardíaca",
-          "related_drugs": [
-            {
-              "slug": "trandolapril",
-              "name": "Trandolapril",
-              "url": "/drugs/trandolapril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "55715f9a148d",
       "title": "Novedades sobre los últimos avances en la rehabilitación tras un ictus o una lesión cerebral.",
       "published": "2026-12-05T11:42:34+00:00",
@@ -2232,25 +3181,6 @@
               "url": "/drugs/dronedarone/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "591ed5c4ba9b",
-      "title": "Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete",
-      "published": "2026-12-05T09:21:52+00:00",
-      "sources": [
-        {
-          "name": "El Digital de Albacete",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
         }
       ]
     },
@@ -2460,56 +3390,6 @@
       ]
     },
     {
-      "id": "3cacffbae443",
-      "title": "L’ictus y el infarto no llegan de repente: un estudio con 9 millones de personas detecta cuatro factores de riesgo clave - El Món",
-      "published": "2026-12-04T18:30:00+00:00",
-      "sources": [
-        {
-          "name": "El Món",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ3IxRDVzRWRZbzIwb0FCdmVMSTRyeG1PR19nRm5LVGVNSGo3U0VZNkFIZHRZZmIyVy1hWDg3TjBCWGtpbFd6d2c5dXJmaGZ5cHlScUxyYXRITjNZdXRwMWNxamdza3YyanF3S0dxUFI3LUZmN1pjR3hrWmRQeFh2VDlTN2ZhZ3FXZ0toeHAxYVJNVTJRcE9SVy1rZzR0aE9EMHBKakFMOVlETmEwN0RiMDM0VGUzVW9NNWpaSjFYTU5CRmxUdkRNZFM0ZDZWY3RCQ3hxNlpORzdQdURubjQtWFB3cHVxTUdGN2FRNnpoejhJTlZaSkhV?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "ictus",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b62b3b47eda2",
-      "title": "Insuficiencia cardíaca: los avances incluyen una detección más temprana y nuevas opciones de tratamiento, explica un experto de Mayo Clinic - Portal Red Salud",
-      "published": "2026-12-04T17:30:17+00:00",
-      "sources": [
-        {
-          "name": "Portal Red Salud",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNc3RpcF85VTNUMlQ2aVB4R09HeUVyUzJWR2hqMURJWjM3M014WWF3Njkzc1RhU3ZnelZNZk5abVowWC03a2gtV18wM1FzV3U3UFgtRTd3V3RtNmRTQ1JxckprV3A4akFxYUNDRmFxdWl1cnBSYmYwYk5yRzBHWlNwUkg5QkNMcGUtTnIwdThGT0xLbFF2b1hkVmNVUHJoRjZ0THZFWm9CQTE1RnNhb0tFaklmaU1RWmI4OVhORC1WSklWZDBGSUYyR3FHOWRUQmFDZzFMcDI2bGRHZUhZaTdsSlRycUM4ZTUyM0Fxa0U5azF0UVNUZC1YY1BMTXdKNU5mWXdGSkV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "insuficiencia cardíaca",
-          "related_drugs": [
-            {
-              "slug": "trandolapril",
-              "name": "Trandolapril",
-              "url": "/drugs/trandolapril/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3353f1812a41",
       "title": "Impulsar el tratamiento desde el inicio, desafío clave en leucemia mieloide crónica",
       "published": "2026-12-04T11:50:55+00:00",
@@ -2648,37 +3528,6 @@
               "slug": "zanubrutinib",
               "name": "Zanubrutinib",
               "url": "/drugs/zanubrutinib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f97d6560bd07",
-      "title": "Seguimiento de la hipertensión arterial pulmonar en 2026: riesgo en cuatro estratos, pronóstico y cuándo intensificar",
-      "published": "2026-12-03T23:05:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTnZnVTJQQmRqZkg2ejVEZXAwZk1BYVJnaER4b25SeVNhZVNkdUtxU0plLWdaeGU2MmV5Vm5FckVidGxJOVJXRC1IdThZbTRPcElqUlh2T21YbmJ2WGhNMkEwbk50eVc5YklvOFI5LWFXYXRyYVp4RkEtOWxKYS1QTEIxdE5OOWxneEdZMTl1b0hQMUVSYUotMXA3LXgwdHRsQXNsZ21qUDNPUVNmRjNGRmRNT3g2V1NaR0JRc0FKOUNLLVBXSkRiUURJZ3M?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary arterial hypertension",
-          "keyword": "hipertensión arterial pulmonar",
-          "related_drugs": [
-            {
-              "slug": "minoxidil",
-              "name": "Minoxidil",
-              "url": "/drugs/minoxidil/"
             }
           ]
         }
@@ -3160,212 +4009,6 @@
       ]
     },
     {
-      "id": "ced4b5076394",
-      "title": "Colecta en Hermosillo apoyará a niño con cáncer mediante reciclaje - El Imparcial",
-      "published": "2026-12-02T01:29:00+00:00",
-      "sources": [
-        {
-          "name": "El Imparcial",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTJnM3kySnAxbEJKWHZjbUJIdU5PaHVIa3N2aFFoLWhERTdNS2E4S2g1OHB4aTNhdXBpQUFhb1YyYnhwTi0xMTdsc19oTE1NVjZpZUNrRGlmOFZHVTNDaS1URkhhT29sY0FXaVJVMHU1eWNwZjZIZzFSb0tNWUhIb2M3X2J1ajRJZzlrVDgyN2FlNVltT1BpeG4wS3RXSjJUTzhWNXpOWEx6alAxakJiSjFicHRhc0tvRHdtMVV30gHYAUFVX3lxTFBXb09PVk55VS1SMHF4c1hpM2JWWE5vQUhWMy1qd0FuLVp0dTE3ekJhWWllcWU2clo3Wk1sUk56LVhiOFVMenlaZjhLWHNvMEdTaEZEa0lpNjFyZm12dmlCcjRvQ29Yc3JFcm9ObHFnYm9yVFcyS2N5S08yeVNhM0k3Ml9vY19VeU1KWkw0MzFoSVdEbnVTS0NZRktpMDRZQXN0WEFxbGl5bUFzWkV2V0tLY1Q3OTNuSTMtbS1wNjVya3FHRFdzY1l5VXJEaWdnXzBEMFhxdkJOdg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7ae301f2a32a",
-      "title": "Sotatercept, el nuevo fármaco de la hipertensión arterial pulmonar: a quién, cómo se administra y qué vigilar (2026)",
-      "published": "2026-12-01T23:09:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTW1ZQ2o5R0l6aFhBV0YxWFdiek5fMW9idmxxNFhsN0NSZnliMmJONzhuQVBacWJtekh4SnVvYmdFdXBSaDBnVmRlZXhVSGlVRDJBWWxnOFRuU19XUUVuTDc4QnhVOHBnaUljeFp0RGpmN1pRVUZjUXZZMmZoelhqcTlfaVQtSGNTUndxTkFQa0N1X2huemFzUWZSMExFVFJ5a0ZYWDZweE04UW96cHhCVTZ5YzVjbkdLYTdHdjNhc2xhMzY3ZktuZEF1R2ZiRDBsMUtGZ3dn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary arterial hypertension",
-          "keyword": "hipertensión arterial pulmonar",
-          "related_drugs": [
-            {
-              "slug": "minoxidil",
-              "name": "Minoxidil",
-              "url": "/drugs/minoxidil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2fe96a02886a",
-      "title": "Tratamiento de la hipertensión arterial pulmonar en 2026: doble terapia oral o triple con prostanoide según el riesgo",
-      "published": "2026-12-01T23:05:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzVEcFFFbGFSTExPNlRxNmhoZk0zeXo4Wms0SzB0WkN4U2xKeVc5WVJQTmJvcHVCZldjbDFBQjQ4aWoyQzh3MGtzeW9mUGpXV3oyVjZoV3h6QlJFN0txaVNMNmE0VzVjOGxBclRqV0FZR2V5UnltNDYyUXJSUFExNTQ3U3Z3LWRBWTM0RTBadl9MRy0tNTF5ejljalV0YWl5d0NnSkwwai1QNzBfUm9LbzU4RU4xMWdSdXZIZ242VkpEUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "pulmonary arterial hypertension",
-          "keyword": "hipertensión arterial pulmonar",
-          "related_drugs": [
-            {
-              "slug": "minoxidil",
-              "name": "Minoxidil",
-              "url": "/drugs/minoxidil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6403e731b4ec",
-      "title": "Hipertensión resistente: qué cuarto fármaco baja más la presión arterial según un metaanálisis en red",
-      "published": "2026-12-01T23:01:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUc1bk1nbnVhZkVFWHlpY296a05JdVdGaE8wdXgwWFNITktjX0dYc1RVRUkyalBfYmEwX2QzZFlDbUttZF9KLWl1d1d6eFVKNk91RDVNMm1CTERkcTdOcTljVExiWXFTM3hhSnZJT2hPSHNhc293RnFudjMzYjd2MmU2M3FwUHd3MmxkU2VqcFk1MTNLUGNMYTlwb0hWTUMtbTlNV0NNNWNOZDF1aTNURTZCSHk5RjVUT2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "5c188d2e8746",
       "title": "¿Se puede confiar en la IA para detectar el cáncer de piel? - El Debate",
       "published": "2026-12-01T16:07:56+00:00",
@@ -3737,51 +4380,6 @@
               "url": "/drugs/vinblastine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2d8995bfa981",
-      "title": "Casi dos meses de lucha contrarreloj para salvar a un bebé que sufría de shock séptico e insuficiencia respiratoria crítica.",
-      "published": "2026-11-30T16:25:46+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "insuficiencia respiratoria",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d853c74129d",
-      "title": "El minoxidil, medicamento para la caída del cabello, es altamente tóxico para los gatos (con un 15% de mortalidad, según un nuevo estudio) - La Vanguardia",
-      "published": "2026-11-30T06:00:00+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1mYkE4MGtzYXYwRGt0a0NNdVFQU0FhZUUzS3l1SDYzNEdFVFNCckxRdWhSWUNVemlHNnpkem1EY1d5RVV1VF9nSHFwNTBaOEZULTdLMEhxZGtEVnNpT3VyZWN4cGE5bmFNNXRURmxzVHEzbzZoWmdvc3pGMG10VWtFMVAyQjRjVmVROG9ucXVLVDkwWUhpUTlWZkxlTFBSdENIRVFsSzcyWk93T1hPZER0Mmg1OFdneC1xcXlId0s2MXNobTdidTVES2dMcjllUmdDRXlYcUdUdVduczVZN01OR0o0bHFubjg5SjREUDVHQ21VN2w2TlFOM0g5dzZzeEp1aFJGZzQ2a1FKNXZxVERaUdIBmAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
         }
       ]
     },
@@ -5366,31 +5964,6 @@
       ]
     },
     {
-      "id": "de093a81af00",
-      "title": "Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2",
-      "published": "2026-11-30T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5b6523dc05ac",
       "title": "Familia solicita ayuda para joven con cáncer",
       "published": "2026-11-30T22:15:28+00:00",
@@ -5617,45 +6190,6 @@
         {
           "name": "Diario Democracia",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNWFVMHVzUUI4czA2b2JHLVJfX2kzSmRvVWdwTDdya3ppUlJ5UmhIUTMxbU41dFZTREphdVBfclAtdS1rMm1iZXB3akVBZ09MTzBrOW91bThaUzFjd3UwQnowakZJNXZsdkltTXI5djZhVDBrNS1FYVdZY21Fd2hpWUF3Z0N2aGsyVHo1TG96aFVEbnRCaTNqODVhd1hRelBXX0dNQ18xaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "fibromyalgia",
-          "keyword": "fibromialgia",
-          "related_drugs": [
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f1c15c45a879",
-      "title": "El Senado aprobó la ley que garantiza la atención integral a pacientes con fibromialgia - Provincia Noticias",
-      "published": "2026-12-03T22:55:45+00:00",
-      "sources": [
-        {
-          "name": "Provincia Noticias",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkZ1bXlwdk53SlFHZGVwX3U5N3k5Q1FzUnVBZ1ZOajB4UFBhWU9ZMzJFdmVWNDZJUHZFZEN2c2dmdzU4VVl2YVd4NE9rRndKOTVvY3l0RmViN0VnVU5RMS1Gcm1vZU1FLUU1RWs2bUZOZXJfekVYc2g1Sm9TVXNGdUprMmozQVJUanc1c3NTdnE1eTV4M01Za1NieXc1LWNNTHlYUzBCR0hwQjZlWF9Va2NNSGNWZlV0VUh1c3BhX2pOb1ZFaEpsMTFqWnY?oc=5"
-        },
-        {
-          "name": "Senado BA",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWppQ1dyYzg0ZjBxRWhDc2ZLZWdJdkdRRE8xa2gwVV9UQjNzSXVVS0VrVHFXaUJKYmt5SUo5R2hZZlR6ZVFGVU00UUU3elUtcllDaWYtbzA1MndPY2d3N3dKZnotUUcwaXJBQWlIbG9UTjFpS09qMjRQSldHVUtBaA?oc=5"
         }
       ],
       "keywords": [
@@ -9685,41 +10219,6 @@
       ]
     },
     {
-      "id": "8c9094589f97",
-      "title": "De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena",
-      "published": "2026-12-03T00:17:48+00:00",
-      "sources": [
-        {
-          "name": "Universidad Politécnica de Cartagena",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5a174566d57e",
       "title": "Tomar « Ozempic » después de una cirugía habitual de cáncer se asocia con un menor riesgo de recidiva - Fox News",
       "published": "2026-12-02T21:48:48+00:00",
@@ -10360,31 +10859,6 @@
       ]
     },
     {
-      "id": "f22b3a831537",
-      "title": "La Asociación Andaluza de Hemofilia (ASANHEMO) recibe el premio Hemofit de Sobi por su proyecto GOLF-IT!",
-      "published": "2026-12-02T11:00:00+00:00",
-      "sources": [
-        {
-          "name": "www.sobi.com",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "hemofilia",
-          "related_drugs": [
-            {
-              "slug": "caplacizumab",
-              "name": "Caplacizumab",
-              "url": "/drugs/caplacizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c9cbdbffda18",
       "title": "BioSim se inspira en Reino Unido en su Plan Nacional de Biosimilares de 2027",
       "published": "2026-12-02T10:42:42+00:00",
@@ -10424,41 +10898,6 @@
               "slug": "safinamide",
               "name": "Safinamide",
               "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ffdf67caa27a",
-      "title": "Tragedia en las MMA: muere un luchador de 33 años tras sufrir una hemorragia cerebral por una llave prohibida en la UFC - 20 Minutos",
-      "published": "2026-12-02T09:34:47+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "intracerebral hemorrhage",
-          "keyword": "hemorragia cerebral",
-          "related_drugs": [
-            {
-              "slug": "amlodipine",
-              "name": "Amlodipine",
-              "url": "/drugs/amlodipine/"
-            },
-            {
-              "slug": "ramipril",
-              "name": "Ramipril",
-              "url": "/drugs/ramipril/"
-            },
-            {
-              "slug": "telmisartan",
-              "name": "Telmisartan",
-              "url": "/drugs/telmisartan/"
             }
           ]
         }
@@ -10673,31 +11112,6 @@
       ]
     },
     {
-      "id": "64db4f6674f8",
-      "title": "Luz verde para denecimig como nuevo tratamiento para la hemofilia A",
-      "published": "2026-12-01T16:01:05+00:00",
-      "sources": [
-        {
-          "name": "Farmacosalud",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpmWmdpN0VLeHZxZWVlOGMwak1sSUNwUUNVTkxZdHFDelB4R001ZFNFcFFiSThQTDNfdVR6RDZMS1RsOGlCbFdPTUs5eGVKRW1EUGFPRlpqSEZQT09Na3FscDc3ZExHTm1kNEhzWUVWYXQzZzY5Ull4UFBfYnp6aEV5VXVhTDBVcVVvQkdScHlzSldoWkJiWg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "hemofilia",
-          "related_drugs": [
-            {
-              "slug": "caplacizumab",
-              "name": "Caplacizumab",
-              "url": "/drugs/caplacizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9c2dad3166cf",
       "title": "Bogotá aplicó cerca de 235.000 pruebas rápidas de VIH, sífilis y hepatitis B en 2026 y detectó 317 nuevos positivos para VIH - IFM Noticias",
       "published": "2026-12-01T15:33:43+00:00",
@@ -10728,31 +11142,6 @@
       ]
     },
     {
-      "id": "01fbae2d8215",
-      "title": "Día Mundial del SIDA: OMS aboga por un acceso equitativo a los servicios relacionados con el VIH - La Web de la Salud",
-      "published": "2026-12-01T12:52:48+00:00",
-      "sources": [
-        {
-          "name": "La Web de la Salud",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjNmNUgtbzVYcWFhSUhxOHJ3ZVU2enN6UDQwWG1UWG1yWkwzVjhYb0dvMzhXVXhOTkNHNjA3dDFKejM1emZCbV9ZV2tPZGRiellub1hZcTgzYUg1ZTFObjNGdl9Fa1VVa04tVkV5dTF5Q0M2Yl93LTBldmhBVWJYdFNHcDZEbmczNFpsNWlfai16N09kMENXYmtNUVJ4Nm83ZXMwUzNRRjFPRW9LMXJpV2JrX1Fzdjd4NHN5a292TmY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a656b5e7390a",
       "title": "Quince niños con hemofilia recibirán tratamiento preventivo en Santiago - Noticias SIN",
       "published": "2026-11-30T20:25:49+00:00",
@@ -10760,66 +11149,6 @@
         {
           "name": "Noticias SIN",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOONIBywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "hemofilia",
-          "related_drugs": [
-            {
-              "slug": "caplacizumab",
-              "name": "Caplacizumab",
-              "url": "/drugs/caplacizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b67bbf392538",
-      "title": "DIARIO DE CUBA. . La hepatitis A afecta a personal de un hospital en Bayamo en medio de la escasez de agua en Cuba El 3 de noviembre, el Instituto Nacional de Recursos Hidráulicos informó que más de 2,6 millones de personas tenían problemas con el",
-      "published": "2026-11-30T19:05:24+00:00",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hepatitis a virus infection",
-          "keyword": "hepatitis A",
-          "related_drugs": [
-            {
-              "slug": "entecavir",
-              "name": "Entecavir",
-              "url": "/drugs/entecavir/"
-            },
-            {
-              "slug": "sofosbuvir",
-              "name": "Sofosbuvir",
-              "url": "/drugs/sofosbuvir/"
-            },
-            {
-              "slug": "velpatasvir",
-              "name": "Velpatasvir",
-              "url": "/drugs/velpatasvir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f1941657314",
-      "title": "\"Mami, no me deje morir\": el desgarrador pedido de Kevin Acosta, niño que murío con hemofilia - Blu Radio",
-      "published": "2026-11-30T13:55:45+00:00",
-      "sources": [
-        {
-          "name": "Blu Radio",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhndFNRS0hoenJaZGFlWS1ocmlyVHJIUG1zMkFEeVgzMzVqZFk4RGNJZnVENjd0X3Nkd2kyb2haZDQ4ZVlkVUtDOVpReVZwM0hqdmIwLTVfSWRLNW1nTVNnRWdFZ3R5aTdTMzVYX2xpSUJmdHVWRzRjWHE0YUVtTUUzQUdpeTlaQkdVemlRaERzZHVjamZaM0g0aFJ3eDUxSWJfU3d1Z0tTZUwwTEt0UTAxLW53YmFTMkNpZWFNSDRjNTjSAdABQVVfeXFMTUNKLUNMRUdFU3BURENRRHFVcFV5VUh3ZDZZLWVwVlJhU0FENWpxTUVQSV9BLWNiQ0hYNTNxT1l0RDRXRHNHLXFnbU5hVmpVcEluRVIxUTExbldTMzNIYU8td1pGUTZlV0ZIT3l0VlRJVDllVGdlVWxGNzBUcnlic013NHBQSl9nZDlYVGZqeEROeDQzTXZSNmh1ZG41aGJxV2UzRDlheVJFZThSLWtXa3Nwdk1BRmxrREEyaGdwcFBFV1F3dlhtaVY4WnJDX3MyQw?oc=5"
         }
       ],
       "keywords": [
@@ -10930,56 +11259,6 @@
           "name": "Minoxidil",
           "slug": "minoxidil",
           "url": "/drugs/minoxidil/"
-        }
-      ]
-    },
-    {
-      "id": "6bf9a64f28c3",
-      "title": "El doloroso relato de la mamá de Kevin Acosta, el niño que murió esperando un medicamento para la hemofilia: 'Sentí que todo mi mundo se derrumbaba' - El Tiempo",
-      "published": "2026-11-30T03:52:22+00:00",
-      "sources": [
-        {
-          "name": "El Tiempo",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOWUt4SWFaZDRVZjNIXzM4V2gyS1BkT3pDQU9NZmRlVGg5WWtYZ1dDVlJKcEpGVG1uUWVZcFFKY2hWV0VHWmFDLTBPYnpMUVhFZEtERlU0OXBCNVQ0eE90cGR3S3F4SUdHQUhqb3hzTnczREc4RldRU0JweklybnluYUZaQUw0TTJxamVPVWg2NGkzTlFKYkhOekxWOC1YeDN4SHJTNXdOWDEweFY2ZmNOMjJaaTN0VXdxYlNRWmhKWWRYQkRoekgxSWhKSE4wcVBDeWVXLVhnNTJXcUx2RHlIdXU0NXowMjN2cGpETjc5bzNKSHFKQ2J2Ql93SWdkQ0d6RDJ0bE1xYjBMYUXSAZACQVVfeXFMUHZNeHYxT0gzdFZzUE9mWVNrRV9tdTBETnhuZHMtdTJyRVhsS1VIcVJMeFZYTTV4NGpwZ2VvVkxPQ1RjVzE5SHIzWU5XQ2ZJYUV5cUFRRGZ4eU1ZdG1qcmVmb3N6UEFkOFAxbTViblBaTTZYdktKOEFJeGhGMEoxTmNLenUxTHM0ak1iUXBjNGFOdC1lTlB0MnQzclVJYi0wNzF6MkxyZmRSeGl2aHB3UDJNckNyNWhLM0JaY0E5ZDI4ejVERHp4NVBuNTUxRWJtOG5wNUNITHA0cmJPdjhEQVhOWFRuaGdQZ0I0dWpGTW14bXpleVhlTEVHaEZyUEt3dk91T2hEbVd1dkNHLWRRSDA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "hemofilia",
-          "related_drugs": [
-            {
-              "slug": "caplacizumab",
-              "name": "Caplacizumab",
-              "url": "/drugs/caplacizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b02f61c18e98",
-      "title": "\"Mami, no me deje morir\": el drama de Kevin Acosta, niño con hemofilia que murió tras una caída - Noticias Caracol",
-      "published": "2026-11-30T01:57:05+00:00",
-      "sources": [
-        {
-          "name": "Noticias Caracol",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTTZvcEhaRlAwekhaX1dZX2V6Vmt6ZGxvTGZyTjJQMXA0S3E3czVLTFpZejZVZzV3UTFJeUlpS3pGaFB3WDM3M1NrNXI4ZzVRV2FMQnRHem0xbkFJSmdRelpJZjljZmxZano4VzQ2dXp0TmtjaTRDNHBnSXQ4VXpHVGhLNEtLZGVTVjBGOFItUE1rcGZHdElqWE9xMDJUcUlDVU1TRkFWTThqQUFXRDRvWXJySG1Oc25oeHlCbTI1ckdlemtBcWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hemophilia",
-          "keyword": "hemofilia",
-          "related_drugs": [
-            {
-              "slug": "caplacizumab",
-              "name": "Caplacizumab",
-              "url": "/drugs/caplacizumab/"
-            }
-          ]
         }
       ]
     },

@@ -114,12 +114,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Noticias sobre Amlodipine",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/amoxicilina/": [
@@ -393,12 +393,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Noticias sobre Caplacizumab",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/carbamazepine/": [
@@ -620,6 +620,18 @@
       "count": 1
     }
   ],
+  "/drugs/cyclosporine/": [
+    {
+      "url": "/news/cyclosporine/",
+      "title": "Noticias sobre Cyclosporine",
+      "count": 1
+    },
+    {
+      "url": "/news/brain-aneurysm/",
+      "title": "Noticias sobre aneurisma cerebral (brain aneurysm)",
+      "count": 1
+    }
+  ],
   "/drugs/cysteine/": [
     {
       "url": "/news/cysteine/",
@@ -696,12 +708,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Noticias sobre Denosumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/desogestrel/": [
@@ -1067,12 +1079,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "Noticias sobre Guselkumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/imipenem/": [
@@ -1147,6 +1159,18 @@
       "count": 1
     }
   ],
+  "/drugs/iobenguane/": [
+    {
+      "url": "/news/iobenguane/",
+      "title": "Noticias sobre Iobenguane",
+      "count": 1
+    },
+    {
+      "url": "/news/hypotensive-disorder/",
+      "title": "Noticias sobre hipotensión (hypotensive disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/iohexol/": [
     {
       "url": "/news/iohexol/",
@@ -1157,6 +1181,13 @@
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
       "count": 11
+    }
+  ],
+  "/drugs/labetalol/": [
+    {
+      "url": "/news/labetalol/",
+      "title": "Noticias sobre Labetalol",
+      "count": 1
     }
   ],
   "/drugs/lacosamide/": [
@@ -1298,12 +1329,17 @@
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 13
+    },
+    {
+      "url": "/news/hypotensive-disorder/",
+      "title": "Noticias sobre hipotensión (hypotensive disorder)",
+      "count": 1
     }
   ],
   "/drugs/milrinone/": [
@@ -1587,12 +1623,12 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Noticias sobre Pegfilgrastim",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/phenol/": [
@@ -1732,12 +1768,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Noticias sobre Ramipril",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 7
+      "count": 11
     }
   ],
   "/drugs/rasagiline/": [
@@ -1930,17 +1966,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 17
+      "count": 21
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
       "count": 10
-    },
-    {
-      "url": "/news/intracerebral-hemorrhage/",
-      "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 7
     }
   ],
   "/drugs/teprotumumab/": [
