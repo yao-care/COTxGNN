@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Doxorubicin?">
-<strong>Doxorubicin</strong> tiene actualmente <strong>35 noticias</strong> y 8 indicaciones predichas.
+<strong>Doxorubicin</strong> tiene actualmente <strong>39 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Doxorubicin con las 
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (39)
 
 ### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
@@ -182,6 +182,16 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUV2TW
 
 ---
 
+### [Volver a hablar después de un cáncer de laringe - Diario de Sevilla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWhJcjV1WXRKaGZhVUhuQndHZjhaS0ZJenJDT0JLeldNdXdHOGY4cjRXRl9BY1VxLTkwMU1PMVZ0Snl1TDZIR0hzdzJhZFctTzJDNUJxTHBST1oxZ1BpdHhTOFM2d0MtSVI3MDhYeTZ3aV9TXy1DeGx6d0MydzVoS3J4clpKRkR0NjlXZWZqUlg0c3RhZXU2NDBJcnNtVExEdm1jZ9IBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWhJcjV1WXRKaGZhVUhuQndHZjhaS0ZJenJDT0JLeldNdXdHOGY4cjRXRl9BY1VxLTkwMU1PMVZ0Snl1TDZIR0hzdzJhZFctTzJDNUJxTHBST1oxZ1BpdHhTOFM2d0MtSVI3MDhYeTZ3aV9TXy1DeGx6d0MydzVoS3J4clpKRkR0NjlXZWZqUlg0c3RhZXU2NDBJcnNtVExEdm1jZ9IBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
+
+---
+
 ### [Volver a hablar después de un cáncer de laringe - Diario de Sevilla](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUdIBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">cáncer</span>
@@ -202,6 +212,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cU
 
 ---
 
+### [Identifican el momento óptimo para detectar la enfermedad residual molecular en pacientes con cáncer de cabeza y cuello - Universitat de València](https://news.google.com/rss/articles/CBMizgJBVV95cUxObk1zdmpqV2FLeFVuS2RMZTV2YUpxVFNpWjZkRjRIajBwaGxhQTZXVFAtMDFXUDdMUS10RXdMQzhYa0NTNG9sVzlCMkRNcy1pcjVzQ3B0SGFkVmp3bHI5Zy1fQ2p2QmtFcm4tS2oxRGVnMmxyWVJ5MFA1R0Q0ano3VnJ5dXB3enZTVXNfbTBtME5PYWo2ZzByMVNfTlpNZmlmY0FKMmJoYzBERm1ZdnA0VVNIcW1saEQtWV9OMkU1YURKU3pUX252bWRyM1gteHR0d1JtblgzNEVVamFvTlp2VWpqOHIzRWhwN1FlLVVCYU1mckl5TTRWZkdPWXItMDlJSG0zTWhqdUdDb0d2eGh4TGk4Wk9MNTFwZ2JZZENHWFBKbUZZcDRyQ3pIay1tZnNsaEs5SlVqODNhOHBTR2J5Q1A1V1ZORHB1clJzR013?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Universitat de València](https://news.google.com/rss/articles/CBMizgJBVV95cUxObk1zdmpqV2FLeFVuS2RMZTV2YUpxVFNpWjZkRjRIajBwaGxhQTZXVFAtMDFXUDdMUS10RXdMQzhYa0NTNG9sVzlCMkRNcy1pcjVzQ3B0SGFkVmp3bHI5Zy1fQ2p2QmtFcm4tS2oxRGVnMmxyWVJ5MFA1R0Q0ano3VnJ5dXB3enZTVXNfbTBtME5PYWo2ZzByMVNfTlpNZmlmY0FKMmJoYzBERm1ZdnA0VVNIcW1saEQtWV9OMkU1YURKU3pUX252bWRyM1gteHR0d1JtblgzNEVVamFvTlp2VWpqOHIzRWhwN1FlLVVCYU1mckl5TTRWZkdPWXItMDlJSG0zTWhqdUdDb0d2eGh4TGk4Wk9MNTFwZ2JZZENHWFBKbUZZcDRyQ3pIay1tZnNsaEs5SlVqODNhOHBTR2J5Q1A1V1ZORHB1clJzR013?oc=5)
+
+---
+
 ### [Avanza en Cuba estudio Paloma contra el cáncer de pulmón - - Radio Rebelde -](https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXVSa0VSemd2R2k0eEFhVTJuR19KbzBCS29ucnB5SU1vNExhY3JzZ056UHdrNl85SXdTUF9tTE9Kay1GNG14OVZXaFBldlR6Rm5zb1BaNDh6YklWdkFRT0FENDEyTWRXODAtYVNtb0hEWGxrY2hhU2dETm1FOW1ReEpFY0JQdWdaV0sya1VWY2ZYLVBaLXdQN3FB?oc=5)
 
 2026-12-03 <span class="news-indication-tag">cáncer</span>
@@ -219,6 +239,16 @@ Fuente: [Radio Rebelde -](https://news.google.com/rss/articles/CBMimgFBVV95cUxNL
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxON0NqdlhLb0hraVU0c2NFVTcyR3hZZHJQQ0twdWgyUDY1TmlBQVNBTGdOVlFOemI5cVNfaFplc0E2U1lyTk5GdlFXbEM4ZENCcVczN1hHbXRxZzlrd3NJU3ZIMUp3RUp4WnpDSGduQjJMWmVnaXdVc1V5bFpkelRoU0xxZC1tclJUcDM4dFlFVVRNRzF5Uk93ZDJMQTBGTkFY?oc=5)
+
+---
+
+### [Día Mundial del Cáncer de Cabeza y Cuello - Diario Norte](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NRSUFFU3pLMGE2TWdyR3JReEhNdkhXRVM4cVhOR2RSSzRpOEotcWVkOUlDbHgwNTcxSWlrLTNkNHNiQU9Vc2N2VnNxOG1Fd3k4UzF6UllPTmpROTBMVnJfMjhKemxkdUxfUFFtWjdSME5UdmtrX21jTy1XTHF0NGZjX2xpMEptQ195S2xIRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Diario Norte](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NRSUFFU3pLMGE2TWdyR3JReEhNdkhXRVM4cVhOR2RSSzRpOEotcWVkOUlDbHgwNTcxSWlrLTNkNHNiQU9Vc2N2VnNxOG1Fd3k4UzF6UllPTmpROTBMVnJfMjhKemxkdUxfUFFtWjdSME5UdmtrX21jTy1XTHF0NGZjX2xpMEptQ195S2xIRQ?oc=5)
 
 ---
 
@@ -389,6 +419,16 @@ Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi9AFBVV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Remolacha](https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1Z3htbXlYeUFNTFQ4Ti01MW5Vc3FzQ2hmTl9Pd2Q5SXlLYUNJNGdyeVBqemp4bmFqWTBWYUwxWVQxRDI0akpFbjBrZ3VSU1RGV2Iwa3NMSndzTG5udkNKN2dmVdIBaEFVX3lxTFBHeEpuTVlnVmx0Nlkyc0QxZmctUXJrZ3c0SE1abjRldDlJLVBOV2R1Z2ZiMGdmV2ZnWHFyZ0hYNHJycGRvbTE2N0plazVERDBDVGNKcm9xaDQwUm0wTG4wcGlyMVRBdVJC?oc=5)
+
+---
+
+### [Puebla reporta más del doble de casos de cáncer de próstata que hace un año](https://news.google.com/rss/articles/CBMie0FVX3lxTFA3TnJVS0YwTU1aWUZYUWk5aVBfcVJ6WlVFWHJEYkI2NG9hSnNLMVB2R1gwRFFwYTV6Ujg4LVlrZV94VjBIeGprRmI4VENaTzg5MEUxNGtfVTVya0RrT0lncWNWc2s4c1VQaGpvcWdHUmRxZWQ2TmF4dEhzbw?oc=5)
+
+2026-11-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Poblanerías](https://news.google.com/rss/articles/CBMie0FVX3lxTFA3TnJVS0YwTU1aWUZYUWk5aVBfcVJ6WlVFWHJEYkI2NG9hSnNLMVB2R1gwRFFwYTV6Ujg4LVlrZV94VjBIeGprRmI4VENaTzg5MEUxNGtfVTVya0RrT0lncWNWc2s4c1VQaGpvcWdHUmRxZWQ2TmF4dEhzbw?oc=5)
 
 ---
 

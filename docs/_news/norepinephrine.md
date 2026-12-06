@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Norepinephrine. 3 indicaciones predichas."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Noticias sobre Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Norepinephrine?">
-<strong>Norepinephrine</strong> tiene actualmente <strong>5 noticias</strong> y 3 indicaciones predichas.
+<strong>Norepinephrine</strong> tiene actualmente <strong>9 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ Esta página combina las indicaciones predichas por IA para Norepinephrine con l
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (9)
+
+### [Acreditan con nivel de excelencia a la unidad de EPOC de Neumoloxía del CHUF - Diario de Ferrol](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk03NE1yYWhoVlpKU1BTd2lVei02OGdIS0Frb0xxZU1idnBEb2RJTU1GVW9fcUhQQUdTNjBQUkFKYXBpZFBQaG5VTVBiUkM2QW9STUhXeEQtY2RzT1Uwc3ZWZnJRRDBaZWV2bk5PT1NxSVJGRFBXZURIVDZvSGtORjVmTUZBNVZCczR4ZmNDNkh1Undsb2ZwMFdTeFczcHRKR3JJTktoRHA5Mlc0S2M4LXl0MngtX04wNkFac0oxajJfQ1BaYmVWVHdnWVR4LVRvWXVNUFBhTVVac2NmZmlxUE1R?oc=5)
+
+2026-12-04 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Diario de Ferrol](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk03NE1yYWhoVlpKU1BTd2lVei02OGdIS0Frb0xxZU1idnBEb2RJTU1GVW9fcUhQQUdTNjBQUkFKYXBpZFBQaG5VTVBiUkM2QW9STUhXeEQtY2RzT1Uwc3ZWZnJRRDBaZWV2bk5PT1NxSVJGRFBXZURIVDZvSGtORjVmTUZBNVZCczR4ZmNDNkh1Undsb2ZwMFdTeFczcHRKR3JJTktoRHA5Mlc0S2M4LXl0MngtX04wNkFac0oxajJfQ1BaYmVWVHdnWVR4LVRvWXVNUFBhTVVac2NmZmlxUE1R?oc=5)
+
+---
+
+### [Neumología del CHUF logra la acreditación nacional de excelencia en EPOC - Ferrol 360](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkgxd29aUU85ZlBqdzhaSHluWFFJbDdya3ZBUlFJUkZtRmRVNEJzTUhrZnB3MzRLRmRhWUdRczFjQ0xXdkdDaUlqYnJsZVJNcVhVWTNfQWVBNl9PeFVWc2U2WWIyV3hRdTBNRngzV2I5cnNRMzRMN19sVnd0SmdBdlZySk12Y21kMjRzazZhN3pua1M3X2JrZENB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Ferrol 360](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkgxd29aUU85ZlBqdzhaSHluWFFJbDdya3ZBUlFJUkZtRmRVNEJzTUhrZnB3MzRLRmRhWUdRczFjQ0xXdkdDaUlqYnJsZVJNcVhVWTNfQWVBNl9PeFVWc2U2WWIyV3hRdTBNRngzV2I5cnNRMzRMN19sVnd0SmdBdlZySk12Y21kMjRzazZhN3pua1M3X2JrZENB?oc=5)
+
+---
+
+### [EPOC prevención: 5 medidas para cuidar tus pulmones - Revista Selecciones México](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVpDbFJKS08yZDBvaUlWMVBpQVdPb3hqdU1SbkdrX2h4Y3hUSGZmRHBjeGNWaVZfWlBYc055RnZIOFBGbXlId3gxeVBrWVA3U3dVNlpQdVV6aTdONzVzX1NaUGxvbUtWbW9FT0Z5Rkx6cktwTVMyaHp4N0drQUNHbVpUU2cxQQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVpDbFJKS08yZDBvaUlWMVBpQVdPb3hqdU1SbkdrX2h4Y3hUSGZmRHBjeGNWaVZfWlBYc055RnZIOFBGbXlId3gxeVBrWVA3U3dVNlpQdVV6aTdONzVzX1NaUGxvbUtWbW9FT0Z5Rkx6cktwTVMyaHp4N0drQUNHbVpUU2cxQQ?oc=5)
+
+---
+
+### [Siete de cada diez afectados no saben que tienen EPOC: el hospital de Ferrol, referente nacional en su detección precoz - La Voz de Galicia](https://news.google.com/rss/articles/CBMilwJBVV95cUxOczJ0V29hQVZKVElJXzJrbVVMS21hUnBSSkFHanlpSFBCZzVwajh1OGxSU1hkWE9wYnh1UFBIUHBEUFVRNmZvNUYtYmFSRGE2dXRndjc5Q1hPTDRhVlRxNVFwLUg2cVc0b1ZZbGdXSzZYY3V2b3BUWjdhUWZzWF9xcmZMd2NyZ3BuYU8zZ1FZRzRlMnlLMXczVHVZbTF3QlpzSC0yc1dMMFpzMm5SbzhGeTZxdHVObVF3MmJQd0RjQlhfRUpsNDFQdVdBZ3hSdHZGVmh1SDYyUi1QdmtZZUxtbE9wUjFrd1oza212dzFnMl9wU1dhWnFHZ1dYaF9aUUJ2LWlHbmhleDkzb1FIU1A4SU5FMnJiUmfSAZcCQVVfeXFMTnMydFdvYUFWSlRJSV8ya21VTEttYVJwUkpBR2p5aUhQQmc1cGo4dThsUlNYZFhPcGJ4dVBQSFBwRFBVUTZmbzVGLWJhUkRhNnV0Z3Y3OUNYT0w0YVZUcTVRcC1INnFXNG9WWWxnV0s2WGN1dm9wVFo3YVFmc1hfcXJmTHdjcmdwbmFPM2dRWUc0ZTJ5SzF3M1R1WW0xd0Jac0gtMnNXTDBaczJuUm84Rnk2cXR1Tm1RdzJiUHdEY0JYX0VKbDQxUHVXQWd4UnR2RlZodUg2MlItUHZrWWVMbWxPcFIxa3daM2ttdncxZzJfcFNXYVpxR2dXWGhfWlFCdi1pR25oZXg5M29RSFNQOElORTJyYlJn?oc=5)
+
+2026-12-03 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMilwJBVV95cUxOczJ0V29hQVZKVElJXzJrbVVMS21hUnBSSkFHanlpSFBCZzVwajh1OGxSU1hkWE9wYnh1UFBIUHBEUFVRNmZvNUYtYmFSRGE2dXRndjc5Q1hPTDRhVlRxNVFwLUg2cVc0b1ZZbGdXSzZYY3V2b3BUWjdhUWZzWF9xcmZMd2NyZ3BuYU8zZ1FZRzRlMnlLMXczVHVZbTF3QlpzSC0yc1dMMFpzMm5SbzhGeTZxdHVObVF3MmJQd0RjQlhfRUpsNDFQdVdBZ3hSdHZGVmh1SDYyUi1QdmtZZUxtbE9wUjFrd1oza212dzFnMl9wU1dhWnFHZ1dYaF9aUUJ2LWlHbmhleDkzb1FIU1A4SU5FMnJiUmfSAZcCQVVfeXFMTnMydFdvYUFWSlRJSV8ya21VTEttYVJwUkpBR2p5aUhQQmc1cGo4dThsUlNYZFhPcGJ4dVBQSFBwRFBVUTZmbzVGLWJhUkRhNnV0Z3Y3OUNYT0w0YVZUcTVRcC1INnFXNG9WWWxnV0s2WGN1dm9wVFo3YVFmc1hfcXJmTHdjcmdwbmFPM2dRWUc0ZTJ5SzF3M1R1WW0xd0Jac0gtMnNXTDBaczJuUm84Rnk2cXR1Tm1RdzJiUHdEY0JYX0VKbDQxUHVXQWd4UnR2RlZodUg2MlItUHZrWWVMbWxPcFIxa3daM2ttdncxZzJfcFNXYVpxR2dXWGhfWlFCdi1pR25oZXg5M29RSFNQOElORTJyYlJn?oc=5)
+
+---
 
 ### [La "tos del fumador" altera la respiración y es potencialmente mortal: señales de riesgos y tratamiento del EPOC](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODQxVnpDZUgyXzhtdXdJal92SF9Ya2MzdzFzam1tMlRLNF9MVzJvQUVLRUFKb1BCZGk1MW5RdXFHLWJlSlEyMGx4MC1DendXV085aExjVl9Td1pXTFZTMG1DUm43Y2tyNWtCMmk3c2VLOElueDJmb0RWRnl0X0Z6SjR3b2ZldFgzdnVvMmMzamZPbUJOR0NQMEhmMHQ1TUp6YUlHQmlLc3BuMy02OENHQng4aHBhbEtnYWFoLWVzSDFRcG1BYzFEQWNBSXN5S2U0bEZoMTB2UUFRdGtmSkRSUVQtb1NHV2VUTFo2LTBaMTkwVFBaVm5VbWxnd09IRjg?oc=5)
 

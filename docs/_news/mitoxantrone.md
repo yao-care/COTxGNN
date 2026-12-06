@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mitoxantrone?">
-<strong>Mitoxantrone</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Mitoxantrone</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Mitoxantrone con las
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
 
 ### [Una oncóloga explica por qué detectar a tiempo el cáncer de cabeza y cuello puede elevar hasta el 90% las posibilidades de curación - El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
 
@@ -51,6 +51,16 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmh
 
 ---
 
+### [Identifican el momento óptimo para detectar la enfermedad residual molecular en pacientes con cáncer de cabeza y cuello - Universitat de València](https://news.google.com/rss/articles/CBMizgJBVV95cUxObk1zdmpqV2FLeFVuS2RMZTV2YUpxVFNpWjZkRjRIajBwaGxhQTZXVFAtMDFXUDdMUS10RXdMQzhYa0NTNG9sVzlCMkRNcy1pcjVzQ3B0SGFkVmp3bHI5Zy1fQ2p2QmtFcm4tS2oxRGVnMmxyWVJ5MFA1R0Q0ano3VnJ5dXB3enZTVXNfbTBtME5PYWo2ZzByMVNfTlpNZmlmY0FKMmJoYzBERm1ZdnA0VVNIcW1saEQtWV9OMkU1YURKU3pUX252bWRyM1gteHR0d1JtblgzNEVVamFvTlp2VWpqOHIzRWhwN1FlLVVCYU1mckl5TTRWZkdPWXItMDlJSG0zTWhqdUdDb0d2eGh4TGk4Wk9MNTFwZ2JZZENHWFBKbUZZcDRyQ3pIay1tZnNsaEs5SlVqODNhOHBTR2J5Q1A1V1ZORHB1clJzR013?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “Cáncer de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
+
+Fuente: [Universitat de València](https://news.google.com/rss/articles/CBMizgJBVV95cUxObk1zdmpqV2FLeFVuS2RMZTV2YUpxVFNpWjZkRjRIajBwaGxhQTZXVFAtMDFXUDdMUS10RXdMQzhYa0NTNG9sVzlCMkRNcy1pcjVzQ3B0SGFkVmp3bHI5Zy1fQ2p2QmtFcm4tS2oxRGVnMmxyWVJ5MFA1R0Q0ano3VnJ5dXB3enZTVXNfbTBtME5PYWo2ZzByMVNfTlpNZmlmY0FKMmJoYzBERm1ZdnA0VVNIcW1saEQtWV9OMkU1YURKU3pUX252bWRyM1gteHR0d1JtblgzNEVVamFvTlp2VWpqOHIzRWhwN1FlLVVCYU1mckl5TTRWZkdPWXItMDlJSG0zTWhqdUdDb0d2eGh4TGk4Wk9MNTFwZ2JZZENHWFBKbUZZcDRyQ3pIay1tZnNsaEs5SlVqODNhOHBTR2J5Q1A1V1ZORHB1clJzR013?oc=5)
+
+---
+
 ### [Una nueva era en el tratamiento de tumores de cabeza y cuello en Ecuador - Edición Médica](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZTVhc3hFcjdWMVJJX2wycmh3NkcyU2JtMFNjcFQ2ZC1QRHpKaXliOTF6YmNIQ1hPMDZTbHFvMlUwcHFDb2kwT1hlZXhqb09YQzBVeWU5OFhBZnd1VXBkWDRrM21Ja1NGNWdncnBsV2F4OTBwLTJkSnhud1VrOUZ6dXA5WTBzcERzcU1nWXRseWtFd2VURGZPMlZoOTlMWFhzTmdockJtYS1WeDU2UThuOXk4VFlnaDBjUUpsclUxSmZ1WnlZaTNVV1QyX28xUzEzRTBHWkN4YWUzTnNsZUdTX0hjVlpoZHFmN21Ta2JCX1hMT2Q2ajY2U2dCOEUtWElaYnF4aksyczRESzdhOExET1lYd3ZBWU9yeHh1Ml9OaWlDS1lmdXNHNw?oc=5)
 
 2026-12-03 <span class="news-indication-tag">tumores de cabeza y cuello</span>
@@ -58,6 +68,16 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmh
 <span class="news-basis">Relación: “tumores de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
 
 Fuente: [Edición Médica](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZTVhc3hFcjdWMVJJX2wycmh3NkcyU2JtMFNjcFQ2ZC1QRHpKaXliOTF6YmNIQ1hPMDZTbHFvMlUwcHFDb2kwT1hlZXhqb09YQzBVeWU5OFhBZnd1VXBkWDRrM21Ja1NGNWdncnBsV2F4OTBwLTJkSnhud1VrOUZ6dXA5WTBzcERzcU1nWXRseWtFd2VURGZPMlZoOTlMWFhzTmdockJtYS1WeDU2UThuOXk4VFlnaDBjUUpsclUxSmZ1WnlZaTNVV1QyX28xUzEzRTBHWkN4YWUzTnNsZUdTX0hjVlpoZHFmN21Ta2JCX1hMT2Q2ajY2U2dCOEUtWElaYnF4aksyczRESzdhOExET1lYd3ZBWU9yeHh1Ml9OaWlDS1lmdXNHNw?oc=5)
+
+---
+
+### [Día Mundial del Cáncer de Cabeza y Cuello - Diario Norte](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NRSUFFU3pLMGE2TWdyR3JReEhNdkhXRVM4cVhOR2RSSzRpOEotcWVkOUlDbHgwNTcxSWlrLTNkNHNiQU9Vc2N2VnNxOG1Fd3k4UzF6UllPTmpROTBMVnJfMjhKemxkdUxfUFFtWjdSME5UdmtrX21jTy1XTHF0NGZjX2xpMEptQ195S2xIRQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “Cáncer de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
+
+Fuente: [Diario Norte](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NRSUFFU3pLMGE2TWdyR3JReEhNdkhXRVM4cVhOR2RSSzRpOEotcWVkOUlDbHgwNTcxSWlrLTNkNHNiQU9Vc2N2VnNxOG1Fd3k4UzF6UllPTmpROTBMVnJfMjhKemxkdUxfUFFtWjdSME5UdmtrX21jTy1XTHF0NGZjX2xpMEptQ195S2xIRQ?oc=5)
 
 ---
 
