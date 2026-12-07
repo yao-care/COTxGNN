@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 6 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 7 noticias, 5 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>6 noticias</strong> y 5 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>7 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
+
+2026-12-07
+
+Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5)
+
+---
 
 ### [BioSim se inspira en Reino Unido en su Plan Nacional de Biosimilares de 2027](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHphZmxJWnNRd3lJM21UelRfTVAzRTdtcVY0YXZEYmxyQ1NwdklYLWVnUjVHNXZJRXNFVWp2amNTcmRPWm45TXJqcXdITmhtUm0zYzFOckdyZkZBZjh1U1Q2NWFSekhDLWNMWXBHS0t1THRPV3VKSFdPY3JsZnhRblVmZ3FCbzBMNlFlck9vWnJjTm1tYmM4WW5IRTY2eXpmS0V4OFl1MTFHZzh4aHJ6Qg?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 17 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-07
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
 
 ### [VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
 
@@ -117,6 +117,14 @@ Fuente: [新华网](https://news.google.com/rss/articles/CBMifEFVX3lxTE02ZEVlV0V
 2026-12-01
 
 Fuente: [ADN Paraguayo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWNHc19UbkpmMW1McmcyVEZDODlqdVJNS2FORzR4YkR0MWFMMHU4VW5pR1ljZ1JZRm5RLWtadjBsYkZTZ1JFYXJ4bWdXUEo1SGYtMEpmOGEtSnJ0dnl3OVZuQmlIYXcxQ2cwdzZNcWVnbFRMZ3h0T3kwajkwODFhUjI5azlhZjVqVDF2dFpTTC14YVVDZ3ZldEN6ZTE3VzUtSnVFQ2Y5ZnBJQ3lDOHdydlN0dHFSZFpzeWZwTHREbHY?oc=5)
+
+---
+
+### [VIH: 45 años del “paciente cero” de sida que nunca fue tal - La Vanguardia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5)
+
+2026-12-01
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne las últimas noticias de salud sobre «Cáncer de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Una oncóloga explica por qué detectar a tiempo el cáncer de cabeza y cuello puede elevar hasta el 90% las posibilidades de curación - El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
 
 2026-12-04
 
 Fuente: [El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
+
+---
+
+### [El diagnóstico precoz permitiría curar hasta el 90% de los casos de cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDF6S1liUTJ0M1VSejQ1dW5pdmZMTXQ0TksyLWh5Y1NQdEZJRkdoSEVhYUU2ZjJEQTM2bFJuTmY0RFNOQ2d6d2NpN3NMTElfVmFSS3pCa1hKUDU2SVFDM3NaYXB0a2I2M1FDSlVsZVRFZERtS1ZFdzZNRGF6NVdxU2VoLUp0X3RZWVdVRTQ1cE9Cckk3OTZuQW14QXpObDltN2ItdHhIQ2NySkNVRnd2clFXbGpDWjRhREdfMUw2SU90U1pNSnp2OUFn?oc=5)
+
+2026-12-04
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDF6S1liUTJ0M1VSejQ1dW5pdmZMTXQ0TksyLWh5Y1NQdEZJRkdoSEVhYUU2ZjJEQTM2bFJuTmY0RFNOQ2d6d2NpN3NMTElfVmFSS3pCa1hKUDU2SVFDM3NaYXB0a2I2M1FDSlVsZVRFZERtS1ZFdzZNRGF6NVdxU2VoLUp0X3RZWVdVRTQ1cE9Cckk3OTZuQW14QXpObDltN2ItdHhIQ2NySkNVRnd2clFXbGpDWjRhREdfMUw2SU90U1pNSnp2OUFn?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iohexol. 2 indicaciones predichas."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iohexol?">
-<strong>Iohexol</strong> tiene actualmente <strong>11 noticias</strong> y 2 indicaciones predichas.
+<strong>Iohexol</strong> tiene actualmente <strong>13 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,27 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (13)
+
+### [Antoni Bolinches tiene 79 años y es psicólogo: “El estrés solo es un problema de gestión de tiempo, pero la ansiedad aparece cuando te complicas la vida o estás gestionando un tiempo que no es el que te gustaría vivir” - La Vanguardia](https://news.google.com/rss/articles/CBMiigJBVV95cUxNX1U3dm12VWcxN25seVBvTXlqVll1Q1JkRHpYVFpTTUZsVTQzYW5iQ2Q3V2k0QlppZmZ6S0lOc3RWWVJGVE5ISDdmX3MwelpSWWJzbUtDeUdzMFV1RW9POGNFQnBnNWkxUzg4dUh3ZFVTVzVzX29Vck1ENnd1b1R6SW5TZ0pCWjN1RjRRSmJkYXh5RDkzaGNwUGZUMkFMVWM5VGlSb0huUGlCMGhyV25EVWZzNlRBM193NTdSQXNjOFpoOGIycTVMYlVWVDBDN3FnUEVjREp1RndhNUNtMTBvRkdXMkNOLTJ5WWJGQ2EzOHZpSV9CSjJMS0xoemZXSFJEaUNlY3l0bHRxQdIBjwJBVV95cUxOVlROLVRob19jNDJqcW4ya01jcnhZdXFXZlpfMDVvenNKUm1vUUR5WG54S0s0TVAxZVg2NEpFN0RHaktzVGtsWWw2ZnV1NmMyajdVNHRHWnBFWVF3VmdHNUZ6eUhBV1dJdUNtTzJCSWc1Q204U0R5VVdyQXdySVFaRkhQVXhqNHhsQU9mZXNwTm5fem9DSkFCMEJJRlhQNHZUQlJzdlh0U0tsYlp2UWk5RWdLdHg5VWdiMjh5M1Q2LUVnZDJxUjcwRkczMnVLRVZ2czdTSElvekZJZE5HOXZnZnNBRmcwSndreXBSd1VQMmdJRUlWekk1WnlNeXJzenBFU2tYNkloWXRMZVZEdVpj?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiigJBVV95cUxNX1U3dm12VWcxN25seVBvTXlqVll1Q1JkRHpYVFpTTUZsVTQzYW5iQ2Q3V2k0QlppZmZ6S0lOc3RWWVJGVE5ISDdmX3MwelpSWWJzbUtDeUdzMFV1RW9POGNFQnBnNWkxUzg4dUh3ZFVTVzVzX29Vck1ENnd1b1R6SW5TZ0pCWjN1RjRRSmJkYXh5RDkzaGNwUGZUMkFMVWM5VGlSb0huUGlCMGhyV25EVWZzNlRBM193NTdSQXNjOFpoOGIycTVMYlVWVDBDN3FnUEVjREp1RndhNUNtMTBvRkdXMkNOLTJ5WWJGQ2EzOHZpSV9CSjJMS0xoemZXSFJEaUNlY3l0bHRxQdIBjwJBVV95cUxOVlROLVRob19jNDJqcW4ya01jcnhZdXFXZlpfMDVvenNKUm1vUUR5WG54S0s0TVAxZVg2NEpFN0RHaktzVGtsWWw2ZnV1NmMyajdVNHRHWnBFWVF3VmdHNUZ6eUhBV1dJdUNtTzJCSWc1Q204U0R5VVdyQXdySVFaRkhQVXhqNHhsQU9mZXNwTm5fem9DSkFCMEJJRlhQNHZUQlJzdlh0U0tsYlp2UWk5RWdLdHg5VWdiMjh5M1Q2LUVnZDJxUjcwRkczMnVLRVZ2czdTSElvekZJZE5HOXZnZnNBRmcwSndreXBSd1VQMmdJRUlWekk1WnlNeXJzenBFU2tYNkloWXRMZVZEdVpj?oc=5)
+
+---
+
+### [Qué señales de ansiedad pueden aparecer en jóvenes y cuándo consultar](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0VZOG9MNmlHQXBrU3MzT1VuWmF5Y3d0c3kwZWZxOGZFOGRDSHplTWJ4aERDWVlPaVEwZ0VWMFFid0tyQlI3c2ZCbVpQUXREdXFsY1VxVldQVlRxN0JnMXVjbzAyYThlbXRuUDhGLTRLb2xicldrLVRZWU1uVVZ5ajN3b290RHlOZjhMb1JTMVhjSm1xWEQ3QmpYQVlFY2FkdE9nUjhhWGd0NDROdUkzdUNTVEVfc0tldGZZ0gHWAUFVX3lxTFBZbzdmZ0RuUE40TEV3NmxRckFIQ2tPcXVSSENfbjNweWVGMDlTUkRHMGNSMXlXNTBIbXpGZ3pDV0tJelVSam05dml3UGxzaU5tTHFITHRfNTlvaV9MTnhUQlFaYTB2Z2I5WVdGQ1kyby03ZndvUWNsLTU0b3c2YkNYUXVzSUliVy1RYVlKbWtuTWdIV0xKUjJYbExpU2w3TkVwaVlqYmZ1TFNJbV8yeVFjYkN1dldSLU1xVkpzTl9qWExlM09EWmo3VXFPUC1fczk4ZjVKaWc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV0VZOG9MNmlHQXBrU3MzT1VuWmF5Y3d0c3kwZWZxOGZFOGRDSHplTWJ4aERDWVlPaVEwZ0VWMFFid0tyQlI3c2ZCbVpQUXREdXFsY1VxVldQVlRxN0JnMXVjbzAyYThlbXRuUDhGLTRLb2xicldrLVRZWU1uVVZ5ajN3b290RHlOZjhMb1JTMVhjSm1xWEQ3QmpYQVlFY2FkdE9nUjhhWGd0NDROdUkzdUNTVEVfc0tldGZZ0gHWAUFVX3lxTFBZbzdmZ0RuUE40TEV3NmxRckFIQ2tPcXVSSENfbjNweWVGMDlTUkRHMGNSMXlXNTBIbXpGZ3pDV0tJelVSam05dml3UGxzaU5tTHFITHRfNTlvaV9MTnhUQlFaYTB2Z2I5WVdGQ1kyby03ZndvUWNsLTU0b3c2YkNYUXVzSUliVy1RYVlKbWtuTWdIV0xKUjJYbExpU2w3TkVwaVlqYmZ1TFNJbV8yeVFjYkN1dldSLU1xVkpzTl9qWExlM09EWmo3VXFPUC1fczk4ZjVKaWc?oc=5)
+
+---
 
 ### [Cuidado con el círculo vicioso de las enfermedades cardiovasculares y la ansiedad.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0ljRTJpYlJEanlwOHI2OFdfZ3hpcmZldUM2M0xJRmh3SzZIcXRtNmloZ0M5RUYtV09zUE5xcDFyZ3k5cTdudmVYdFJNZUVhYXkwbFdjWmVRaldsaEZNaVh1WElHelBqNV9RdzY0OVF4ZVFaX1l2dlE1X0o5QTE1cg?oc=5)
 

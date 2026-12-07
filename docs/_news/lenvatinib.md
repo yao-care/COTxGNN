@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lenvatinib. 5 indicaciones predichas."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Lenvatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lenvatinib?">
-<strong>Lenvatinib</strong> tiene actualmente <strong>39 noticias</strong> y 5 indicaciones predichas.
+<strong>Lenvatinib</strong> tiene actualmente <strong>47 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,77 @@ Esta página combina las indicaciones predichas por IA para Lenvatinib con las �
 <p><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (47)
+
+### [Asocian nuevos rasgos genéticos al riesgo y la supervivencia en cáncer de páncreas - Salud a Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhWeWljRHQ4eGJCWVl5eG5mdEVISHVBTS00ZHNvdG9fV09JTGNKdEdQUl9hd0E3NGRqZ1hGV0xGeXZLQy1Xa25na1lVR0o0U0hyeU0xdnpmTklWS2x3SmRTYkpVamgzUlFtNDl1WldMVDJfZkN2LWh4UjFSQnY5QkFLLVFaZDJzc0MwYmJySDZzNGttMnJlcWNucU9WZi1wY01RSDNOTGNjV2E5RjZ2eXZSQVNlZ0FnX2t3MkI5UGtWczg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhWeWljRHQ4eGJCWVl5eG5mdEVISHVBTS00ZHNvdG9fV09JTGNKdEdQUl9hd0E3NGRqZ1hGV0xGeXZLQy1Xa25na1lVR0o0U0hyeU0xdnpmTklWS2x3SmRTYkpVamgzUlFtNDl1WldMVDJfZkN2LWh4UjFSQnY5QkFLLVFaZDJzc0MwYmJySDZzNGttMnJlcWNucU9WZi1wY01RSDNOTGNjV2E5RjZ2eXZSQVNlZ0FnX2t3MkI5UGtWczg?oc=5)
+
+---
+
+### [Cáncer de pulmón: cómo la prueba de biomarcadores ayuda a elegir el tratamiento](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1OGRmM0dKdVNTbFBkTHkzUll1UGJTWUNiMkZhakZHZk1ta0NHNUNOOVRvbUx4ekstS2xFZzVDNExtUXVpS1FFeDJtRXJ0bWg0RUJSd1VMOEo1QVRtM0w5OF9SNXdEZnVVdmxPUFVpamRuSVJ1Q3VPQWlPLWxHYUFwMjFleVQyVHJ1VmV6MnkzdEM4UDlhb0hUREFSLTJrazhaUVZ2Mno2UEpmb2p5RTg1SDJZeUVvN9IB1wFBVV95cUxNZkVVN25BWVdkZkk0WUVRaDV4bUJmbW5Qb1RjMW5pcUhCb3JzcktXNXB5enhacW9uSlVuMkVDNDRkb2ZJaVFZdDJVbzNpWF9pYWQtQ2tZZXQxcjQxVFNRcFVyYnR4eFVVTVUzOGtNQzRrOVFYaW85VFFIeHRXOHdwNzktc05aTjUxV3BQWHhiQXBJdUd6bC05TlRFeFMweUZSV2dXX2lRczdicHB5RmVmVldnMS1NM3U1R1NJSGRDWlNLLXRmc3RLay10NnV2aEJFOXduUS1Jaw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1OGRmM0dKdVNTbFBkTHkzUll1UGJTWUNiMkZhakZHZk1ta0NHNUNOOVRvbUx4ekstS2xFZzVDNExtUXVpS1FFeDJtRXJ0bWg0RUJSd1VMOEo1QVRtM0w5OF9SNXdEZnVVdmxPUFVpamRuSVJ1Q3VPQWlPLWxHYUFwMjFleVQyVHJ1VmV6MnkzdEM4UDlhb0hUREFSLTJrazhaUVZ2Mno2UEpmb2p5RTg1SDJZeUVvN9IB1wFBVV95cUxNZkVVN25BWVdkZkk0WUVRaDV4bUJmbW5Qb1RjMW5pcUhCb3JzcktXNXB5enhacW9uSlVuMkVDNDRkb2ZJaVFZdDJVbzNpWF9pYWQtQ2tZZXQxcjQxVFNRcFVyYnR4eFVVTVUzOGtNQzRrOVFYaW85VFFIeHRXOHdwNzktc05aTjUxV3BQWHhiQXBJdUd6bC05TlRFeFMweUZSV2dXX2lRczdicHB5RmVmVldnMS1NM3U1R1NJSGRDWlNLLXRmc3RLay10NnV2aEJFOXduUS1Jaw?oc=5)
+
+---
+
+### [Arequipa: adolescente con tumor cerebral requiere traslado urgente a un hospital en Lima - RPP Noticias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUZjUVNkeF92RkpHeVpidzk0LXd0ZXZBOE1kOUxFZk9UeEdBWDJCaHhXOHcwYW9KVlNtdXdKQnRaNjdtclU0cFIweTFNMGNDQVRWVk56aDNKQ19mNzUzZE5CSldFNEFqTlhsUWljNXEyTzYtWV9mWThfU2RSYkdlRGFOSU50R3Z0RnJNR3ljNzltTTdJUE05a1pKN0ZVa2xpTzRwVnJkcEJrMzIzaDVseG1JTWtVVFdBanpEYTdYYXhXWURsWEFFaldRMDR1V0g1bXJLRUhzNkY5Y2R4eVBEREhOYjFSZVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [RPP Noticias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUZjUVNkeF92RkpHeVpidzk0LXd0ZXZBOE1kOUxFZk9UeEdBWDJCaHhXOHcwYW9KVlNtdXdKQnRaNjdtclU0cFIweTFNMGNDQVRWVk56aDNKQ19mNzUzZE5CSldFNEFqTlhsUWljNXEyTzYtWV9mWThfU2RSYkdlRGFOSU50R3Z0RnJNR3ljNzltTTdJUE05a1pKN0ZVa2xpTzRwVnJkcEJrMzIzaDVseG1JTWtVVFdBanpEYTdYYXhXWURsWEFFaldRMDR1V0g1bXJLRUhzNkY5Y2R4eVBEREhOYjFSZVE?oc=5)
+
+---
+
+### [El desafío de la oncóloga Rocío García Carbonero: "Convertir en crónico un cáncer letal" - El Mundo](https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNVFCQWNMVE1CZUNzU2tRWUZsYmFxLTV6UjNJTWMteHVYeVRDT3YzSlBzV21BWmNOdU9SQW9qRk5JbG1VdXl3ZEpCYk1GcEFkSlVrSUhySnpLc05UYV8zdWJSNjJ5V2kzOGc1Z0VIcWVpeUtwdi01dNIBeEFVX3lxTFB6NmdXOVNaSG1JTVFCYnJTSkRqdXRDUGhmYjBQNXRhd2dXN1ZyYk85Y2QzM252ZnlYUm15VDRaUDgyZnQ1bTRkbG9WbElzaXBDQ3VnSEFVRWFXU25rVTJ2OU01dlRqOTJZYnZXMXB2V1Nwam5SV2dpRQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [El Mundo](https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNVFCQWNMVE1CZUNzU2tRWUZsYmFxLTV6UjNJTWMteHVYeVRDT3YzSlBzV21BWmNOdU9SQW9qRk5JbG1VdXl3ZEpCYk1GcEFkSlVrSUhySnpLc05UYV8zdWJSNjJ5V2kzOGc1Z0VIcWVpeUtwdi01dNIBeEFVX3lxTFB6NmdXOVNaSG1JTVFCYnJTSkRqdXRDUGhmYjBQNXRhd2dXN1ZyYk85Y2QzM252ZnlYUm15VDRaUDgyZnQ1bTRkbG9WbElzaXBDQ3VnSEFVRWFXU25rVTJ2OU01dlRqOTJZYnZXMXB2V1Nwam5SV2dpRQ?oc=5)
+
+---
+
+### [Extirpan a Lula un tumor canceroso de la piel y le practican una cirugía de párpados - Aristegui Noticias](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZklLV3BZcl9MREhPVWxYcWhoaXk3SGloamZ3OFY1aklILV9LS1VSd0VqZi1teXNrTUw3THVlUFpqMFBkOUVRdmt3NWluOHFEUWY3TXA2MC1JQnhtQl96TDMwV0o0dERpRHVNSXJVVkRWcnk1MjlTMHdKemFPWWVoeHFaNXJaNXJjWExYc2dTaXFMZkpVUUE2TERXWjAxZ01CY2FpYmRNaE5QclVNaVRra2lFRjhvWWNlQ3hZMDhTZVpIcTlj?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Aristegui Noticias](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZklLV3BZcl9MREhPVWxYcWhoaXk3SGloamZ3OFY1aklILV9LS1VSd0VqZi1teXNrTUw3THVlUFpqMFBkOUVRdmt3NWluOHFEUWY3TXA2MC1JQnhtQl96TDMwV0o0dERpRHVNSXJVVkRWcnk1MjlTMHdKemFPWWVoeHFaNXJaNXJjWExYc2dTaXFMZkpVUUE2TERXWjAxZ01CY2FpYmRNaE5QclVNaVRra2lFRjhvWWNlQ3hZMDhTZVpIcTlj?oc=5)
+
+---
+
+### [Joven de 21 años supera complejo tumor nasal y sueña con convertirse en piloto](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnF1SkI3dG9jQ0ozLW04d294MGNRNTNpOVdaQVJGTm5nVTNGak1oQ0F3VEtLaHN4VUI1TkRFZERPUUhlbXRXendTWkNiTUM3OW1Gall6SWxpd2lOVm9aQjhTNXFvWE9TbElVM1VqRlMzWmJubWFMaUhqOW9HWGU4THBtQWxfemJKSEprSW9lSVFVTU5uZm5Ta1BKYm5ZM1hTUUZQU2lXY1FCMW5YTVlTaUR4X0NLZmtTTk5VM253?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [tvperu.gob.pe](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnF1SkI3dG9jQ0ozLW04d294MGNRNTNpOVdaQVJGTm5nVTNGak1oQ0F3VEtLaHN4VUI1TkRFZERPUUhlbXRXendTWkNiTUM3OW1Gall6SWxpd2lOVm9aQjhTNXFvWE9TbElVM1VqRlMzWmJubWFMaUhqOW9HWGU4THBtQWxfemJKSEprSW9lSVFVTU5uZm5Ta1BKYm5ZM1hTUUZQU2lXY1FCMW5YTVlTaUR4X0NLZmtTTk5VM253?oc=5)
+
+---
+
+### [Elián, el niño canario de siete años con un tumor cerebral que necesita ayuda - Diario de Avisos](https://news.google.com/rss/articles/CBMingFBVV95cUxPV09QOW02eGFOa1hXT2NTNzdfM09aNGpWZ1FtU0NFdVJUNkx4STNwYjcwdHlMTWNOUmlfaW43MzJnMVljcGkxb25ULXAwaURmUmlOZGZyakFjYjhfZGtiNXlEcDU4eUF5bm44VkdlVHR0d0JyNkdaM0hlNEpOeGJDSHkxY2JXYzV2d1pKc0djQ1YyanJ0VXdnUW9MRVo4Z9IBowFBVV95cUxOLXRBeXg0NXNnQ3luV3FBcE5ocmFwcXNXdnc1RUdudURleUdtd29EUUh4V2lGRDdyVHl0VUF1ZlI0aS1VZG90bHdzWDRrdVpMQ2FPdFg4c2JoRV9KbHdicmlKRXFEQndFcXRDcXd6NUJSd3JQX1JnMUN6ank3VmZaMU4tLW1DTklWUk8xSmV2WGNPX09TTWxKUDBkNHNISkZOUkRj?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Diario de Avisos](https://news.google.com/rss/articles/CBMingFBVV95cUxPV09QOW02eGFOa1hXT2NTNzdfM09aNGpWZ1FtU0NFdVJUNkx4STNwYjcwdHlMTWNOUmlfaW43MzJnMVljcGkxb25ULXAwaURmUmlOZGZyakFjYjhfZGtiNXlEcDU4eUF5bm44VkdlVHR0d0JyNkdaM0hlNEpOeGJDSHkxY2JXYzV2d1pKc0djQ1YyanJ0VXdnUW9MRVo4Z9IBowFBVV95cUxOLXRBeXg0NXNnQ3luV3FBcE5ocmFwcXNXdnc1RUdudURleUdtd29EUUh4V2lGRDdyVHl0VUF1ZlI0aS1VZG90bHdzWDRrdVpMQ2FPdFg4c2JoRV9KbHdicmlKRXFEQndFcXRDcXd6NUJSd3JQX1JnMUN6ank3VmZaMU4tLW1DTklWUk8xSmV2WGNPX09TTWxKUDBkNHNISkZOUkRj?oc=5)
+
+---
 
 ### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
@@ -176,6 +246,16 @@ Fuente: [El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxPWTY
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Demócrata](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUV2TWlLRjB1aDV2RHk3Y1EwbjdmRFFsLUdBdktOSVh5SGcwcXhiWHctbFRPUDNreHFvZUJBOVRsd0hFRTRMZER1cFFwRktLc2xtQnhkU2hWMHk0QWhUQ0x1U0dCMk5pc0R4am1RSmdtNFlla0NiNGhiWnVaTEpCMEY1Ylp5dHRDNzZLOGZRU2VjZ01zT08wU2g4cm3SAZwBQVVfeXFMUGlFdk1pS0YwdWg1dkR5N2NRMG43ZkRRbC1HQXZLTklYeUhnMHF4Ylh3LWxUT1Aza3hxb2VCQTlUbHdIRUU0TGREdXBRcEZLS3NsbUJ4ZFNoVjB5NEFoVENMdVNHQjJOaXNEeGptUUpnbTRZZWtDYjRoYlp1WkxKQjBGNWJaeXR0Qzc2SzhmUVNlY2dNc09PMFNoOHJt?oc=5)
+
+---
+
+### [El diagnóstico precoz permitiría curar hasta el 90% de los casos de cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDF6S1liUTJ0M1VSejQ1dW5pdmZMTXQ0TksyLWh5Y1NQdEZJRkdoSEVhYUU2ZjJEQTM2bFJuTmY0RFNOQ2d6d2NpN3NMTElfVmFSS3pCa1hKUDU2SVFDM3NaYXB0a2I2M1FDSlVsZVRFZERtS1ZFdzZNRGF6NVdxU2VoLUp0X3RZWVdVRTQ1cE9Cckk3OTZuQW14QXpObDltN2ItdHhIQ2NySkNVRnd2clFXbGpDWjRhREdfMUw2SU90U1pNSnp2OUFn?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDF6S1liUTJ0M1VSejQ1dW5pdmZMTXQ0TksyLWh5Y1NQdEZJRkdoSEVhYUU2ZjJEQTM2bFJuTmY0RFNOQ2d6d2NpN3NMTElfVmFSS3pCa1hKUDU2SVFDM3NaYXB0a2I2M1FDSlVsZVRFZERtS1ZFdzZNRGF6NVdxU2VoLUp0X3RZWVdVRTQ1cE9Cckk3OTZuQW14QXpObDltN2ItdHhIQ2NySkNVRnd2clFXbGpDWjRhREdfMUw2SU90U1pNSnp2OUFn?oc=5)
 
 ---
 
