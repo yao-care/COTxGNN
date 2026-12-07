@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Alverine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">trastornos de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
+
+---
+
+### [Trastorno de ansiedad - TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
+
+---
 
 ### [Angellore con “Nocturnes”, construye una caja donde la música gótica se funde con la melancolía del doom y la musicalidad de una ópera.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmozRWl5SF9XNWVwTl91bl9TSFlxU0hYYXdDUFFFS2VZWVdQUWlOTHY1WFpRN1NDSWZ3TjAtMzFCVV9MYk5JOHI3NVRPb1dDbGxNbnh4bHZZWENHVlBKUUZWSFlpOHVURWxtdzdnYzNEN0tVMUtzQmhUYjI2T09sZklSYm1QRngyRXE5blpPanFCTEtZX3VTWHo2RWh5WUd6VFl1UFdwLWFxMzd3MHA4QlJRdUtjV1hBSUY5dzdXSXNDU1R4cnFEOVFnN1plN2s2NUY4dlpDMDZhLWFUVlgyN2QwUDhKckE?oc=5)
 

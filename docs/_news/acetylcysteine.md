@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetylcysteine. 10 indicaciones predichas."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetylcysteine?">
-<strong>Acetylcysteine</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetylcysteine</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acetylcysteine con l
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [La epidemia ambiental del ojo seco y su abordaje clínico](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JjZFRzNzZhU2RDb0NTQ0V1MWhQSjFSUHlkMTlmTDFhM0wyQnhJNmVsYWkxN205aUZmcEdmUkoxZnMxVUhCc0lTSU1PNXZoTFBwcmZZNmhpcFJ3ZS1VeFRvTzBEd0RGdFAtMHVQUks0TUxPcWd5a0ZNVjlKV1JUbzM2c1FxbmI4V3BUN3JWdS1PMEppU0tmNUNiVm9iWlZMZENpTlA0eDEwLTFOR0R5NEFJSQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [SAVALnet](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JjZFRzNzZhU2RDb0NTQ0V1MWhQSjFSUHlkMTlmTDFhM0wyQnhJNmVsYWkxN205aUZmcEdmUkoxZnMxVUhCc0lTSU1PNXZoTFBwcmZZNmhpcFJ3ZS1VeFRvTzBEd0RGdFAtMHVQUks0TUxPcWd5a0ZNVjlKV1JUbzM2c1FxbmI4V3BUN3JWdS1PMEppU0tmNUNiVm9iWlZMZENpTlA0eDEwLTFOR0R5NEFJSQ?oc=5)
+
+---
 
 ### [Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
 
