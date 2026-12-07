@@ -15,12 +15,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Noticias sobre Acetazolamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -581,12 +581,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre malaria",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/clomipramine/": [
@@ -670,12 +670,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "Noticias sobre Cyclosporine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/brain-aneurysm/",
       "title": "Noticias sobre aneurisma cerebral (brain aneurysm)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cysteine/": [
@@ -778,12 +778,17 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Noticias sobre Dexketoprofen",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
       "count": 8
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
@@ -795,7 +800,12 @@
     {
       "url": "/news/dexmedetomidine/",
       "title": "Noticias sobre Dexmedetomidine",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
@@ -827,11 +837,28 @@
       "count": 2
     }
   ],
+  "/drugs/dihydrocodeine/": [
+    {
+      "url": "/news/dihydrocodeine/",
+      "title": "Noticias sobre Dihydrocodeine",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
+    }
+  ],
   "/drugs/dobutamine/": [
     {
       "url": "/news/dobutamine/",
       "title": "Noticias sobre Dobutamine",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
@@ -891,6 +918,11 @@
     {
       "url": "/news/dronabinol/",
       "title": "Noticias sobre Dronabinol",
+      "count": 6
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 3
     },
     {
@@ -1002,7 +1034,12 @@
     {
       "url": "/news/etoricoxib/",
       "title": "Noticias sobre Etoricoxib",
-      "count": 4
+      "count": 7
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1138,6 +1175,18 @@
       "count": 2
     }
   ],
+  "/drugs/hydromorphone/": [
+    {
+      "url": "/news/hydromorphone/",
+      "title": "Noticias sobre Hydromorphone",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
+    }
+  ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
@@ -1190,7 +1239,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1232,6 +1286,30 @@
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
       "count": 11
+    }
+  ],
+  "/drugs/ketamine/": [
+    {
+      "url": "/news/ketamine/",
+      "title": "Noticias sobre Ketamine",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
+    }
+  ],
+  "/drugs/ketorolac/": [
+    {
+      "url": "/news/ketorolac/",
+      "title": "Noticias sobre Ketorolac",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     }
   ],
   "/drugs/labetalol/": [
@@ -1397,7 +1475,12 @@
     {
       "url": "/news/milrinone/",
       "title": "Noticias sobre Milrinone",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1615,6 +1698,18 @@
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
       "count": 1
+    }
+  ],
+  "/drugs/oxymetazoline/": [
+    {
+      "url": "/news/oxymetazoline/",
+      "title": "Noticias sobre Oxymetazoline",
+      "count": 3
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
+      "count": 3
     }
   ],
   "/drugs/palonosetron/": [
@@ -2017,17 +2112,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 21
+      "count": 22
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "Noticias sobre hipertensión (hypertension)",
+      "count": 11
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
       "count": 11
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 10
     }
   ],
   "/drugs/teprotumumab/": [
@@ -2099,12 +2194,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 15
+      "count": 16
     }
   ],
   "/drugs/tocilizumab/": [
@@ -2123,12 +2218,12 @@
     {
       "url": "/news/trandolapril/",
       "title": "Noticias sobre Trandolapril",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/heart-disease/",
       "title": "Noticias sobre insuficiencia cardíaca (heart disease)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/tropicamide/": [

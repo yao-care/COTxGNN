@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazole. 10 indicaciones predichas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
 
 ### [VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
 
@@ -191,6 +191,16 @@ Fuente: [Salud por Derecho](https://news.google.com/rss/articles/CBMiggFBVV95cUx
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [CódigoF](https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1BVLVVheEJ6dThCLTJlMHVDX0stOUlURFU4dTM1dDFqdXFRUkliX2swYTRYNzR2eE9wd3NwS1k0U1pmZFFzN3dIczhUTmhvZHFEeksxWEFnODE5Rmd3X2U0QTltSjRQM2tRdUQ4TkE0eHltNXlPZlRqRWw2TXJBMGxmOVBDZjJqVXVxVUdfSVVGbmNLMEYwSmFzejBhVnpHVGpxWDVR?oc=5)
+
+---
+
+### [La literatura rompe, desde lo íntimo, el estigma del sida y la heroína en los 80](https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMiygFBVV95cUxNV0Z1QndaMFZxY0xjSUxRdGVPQzNIRTVDTUFPRENvUkY0NDgzWUVmS3p3ekpLZ1FXZ0ZjTUQ0WGttcnJNTmloMTdfTTlFaGVUdGFHeDhqY2lhLXFvYUNrLWoxMlA3QXFQNjNmb05uaWhtUlVHbHVwd3E5UWN0SFNhelVkZWVrZERaaV91YU1kV254eWZZekVWbTVOQnJqbTJkSzhIQzVNMFFBNUgwYWhWYkIzRUVDMDN4ZXJBNzBBUVVzQ2Fxc1ROeUtB0gHkAUFVX3lxTFBlMjhOUlhfTkJLZ09BOE5lSVRkeGloYlhVUHFoUjBUMUJCSVpBU1ZONjI1dXlSQkttb3J1Ykt2ZHl4YjF6UExYZjYtaWtxQ2pEN3VaOGI5eks4QlhxbDJ5Mmkwc2Q4cTIzb2dmUFZVNDZONHBhRnE5dWlLMGJnYml3Um03d01SN2lXc0xlOW4yT2RzckV0Qm9ubVF2eC1ZRk1VdVZ4U3Y1SHJWUDlZUFhfSkJsck83WWFnY0trSElhb2xuaWhCV0VZOHhCUE1BdEw0VU9HSmVoS0Y0ZEQzQkRhZzBzdA?oc=5)
 
 ---
 

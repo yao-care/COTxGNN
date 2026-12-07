@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cyclosporine. 7 indicaciones predichas."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Noticias sobre Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cyclosporine?">
-<strong>Cyclosporine</strong> tiene actualmente <strong>1 noticias</strong> y 7 indicaciones predichas.
+<strong>Cyclosporine</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Cyclosporine con las
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [La confesión de Tato Young después del aneurisma cerebral: “Yo ya me morí y le perdí el...” - Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2xBTVNlVGxHTTl1cnMxZ1E5czFkYnBiYnNaRWR1Rmx5NDM3Rm9fNlUyOWtOa3J2RjZneDJiWTNzWEhoQ2xxcGVoWnJDUHpXcFZKNlc3YUJLTGxGTXZLa21MZzFOQ2hlS2VtZVJyTTh3M0Q4dUdPZEluMjJyTEVlN2tPQjItLXktUFB0MFdydEIxLTJ3eWE4YktOdDRRSFVwZUVzZFVibnh5U2xLcU41aUJIRElJdnlhaGFKaWFqSFJ5bEtzMTF2Yk9ILUdPNUZL?oc=5)
+
+2026-12-06 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2xBTVNlVGxHTTl1cnMxZ1E5czFkYnBiYnNaRWR1Rmx5NDM3Rm9fNlUyOWtOa3J2RjZneDJiWTNzWEhoQ2xxcGVoWnJDUHpXcFZKNlc3YUJLTGxGTXZLa21MZzFOQ2hlS2VtZVJyTTh3M0Q4dUdPZEluMjJyTEVlN2tPQjItLXktUFB0MFdydEIxLTJ3eWE4YktOdDRRSFVwZUVzZFVibnh5U2xLcU41aUJIRElJdnlhaGFKaWFqSFJ5bEtzMTF2Yk9ILUdPNUZL?oc=5)
+
+---
 
 ### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
 
