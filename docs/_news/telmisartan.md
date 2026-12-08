@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Las mujeres con hipertensión en el embarazo tienen el doble de probabilidades de sufrir un ataque cardíaco después - El Confidencial](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalg0S2NsNGx3aWRPSnJENEpzbDhCV2QzRW9hX3FjREwwQVphd0FheE5zLUJDdWkzRDAtYUlSekgwaDMtUTF0VFNQd2NCMGRJUG5rcVRwOVhpdEpLX3M3WENEREswd1ducXMyQ2tQUGFfZmJJVEtVdFd4ZGFOclhUcHJNVUJuUEtrcHNyTkw2VkNoWVpmLTU4QkpPRXhDZXQxMTVvbG5TMzRockxab0dHdVNCdzg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalg0S2NsNGx3aWRPSnJENEpzbDhCV2QzRW9hX3FjREwwQVphd0FheE5zLUJDdWkzRDAtYUlSekgwaDMtUTF0VFNQd2NCMGRJUG5rcVRwOVhpdEpLX3M3WENEREswd1ducXMyQ2tQUGFfZmJJVEtVdFd4ZGFOclhUcHJNVUJuUEtrcHNyTkw2VkNoWVpmLTU4QkpPRXhDZXQxMTVvbG5TMzRockxab0dHdVNCdzg?oc=5)
+
+---
 
 ### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
 

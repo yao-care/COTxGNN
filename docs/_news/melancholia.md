@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melancolía (melancholia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melancolía (melancholia). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melancolía (melancholia). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre melancolía (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melancolía (melancholia)?">
-<strong>melancolía (melancholia)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>melancolía (melancholia)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «melancolía» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (7)
+
+### [Depresión blanca, cuando la navidad produce tristeza y melancolía: qué la detona - Crónica de Xalapa](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVFlaXo3SE1xVzFobjJyZ0NsaWNnSmpneVA4ZFVWVHJaNXp1TWtFYnZuSGF4Qk82RG94blV3Q1IwOG1xaWx1ZzdVdTFPRm02YzRzMk9uNEg1N01VT05Wajlrb0ctdnVGVUZCZFJCcTlNTWpZVFlnelAzcjMzNWN1bVdGd2tVTkFJOGhhXzBJaXRrRjJPTG40OHN0QlhNTDZKbUZ3Z2k0ZFBWQzdEUTA0?oc=5)
+
+2026-12-07
+
+Fuente: [Crónica de Xalapa](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVFlaXo3SE1xVzFobjJyZ0NsaWNnSmpneVA4ZFVWVHJaNXp1TWtFYnZuSGF4Qk82RG94blV3Q1IwOG1xaWx1ZzdVdTFPRm02YzRzMk9uNEg1N01VT05Wajlrb0ctdnVGVUZCZFJCcTlNTWpZVFlnelAzcjMzNWN1bVdGd2tVTkFJOGhhXzBJaXRrRjJPTG40OHN0QlhNTDZKbUZ3Z2k0ZFBWQzdEUTA0?oc=5)
+
+---
+
+### [Mayam Edebiyat dedica su tercer número al trauma social y la melancolía](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdi1SWk1CQmFPOTVaREJHenJQdEgyUzRQTnA0Nms1RXJlcW1qOW84amVCc185bUt5bXA0OWRmdjlvbUVBTkZDeFA0dkJDZ21uSF9UUnplOEliX3FRRlluVEtkUWRlUWVoVS1FRmpad3FzTW1ua1dPaUJvNTlQQmtBMU1PMER3NXA4YW9BVEUwUktMMGtUdXl5S0ZoMEN5X1oycWQ1MUwwdW1rWDFaSlE?oc=5)
+
+2026-12-07
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdi1SWk1CQmFPOTVaREJHenJQdEgyUzRQTnA0Nms1RXJlcW1qOW84amVCc185bUt5bXA0OWRmdjlvbUVBTkZDeFA0dkJDZ21uSF9UUnplOEliX3FRRlluVEtkUWRlUWVoVS1FRmpad3FzTW1ua1dPaUJvNTlQQmtBMU1PMER3NXA4YW9BVEUwUktMMGtUdXl5S0ZoMEN5X1oycWQ1MUwwdW1rWDFaSlE?oc=5)
+
+---
+
+### [La melancolía desafina](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZd9IBqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZdw?oc=5)
+
+2026-12-06
+
+Fuente: [naiz:](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZd9IBqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZdw?oc=5)
+
+---
 
 ### [Angellore con “Nocturnes”, construye una caja donde la música gótica se funde con la melancolía del doom y la musicalidad de una ópera.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmozRWl5SF9XNWVwTl91bl9TSFlxU0hYYXdDUFFFS2VZWVdQUWlOTHY1WFpRN1NDSWZ3TjAtMzFCVV9MYk5JOHI3NVRPb1dDbGxNbnh4bHZZWENHVlBKUUZWSFlpOHVURWxtdzdnYzNEN0tVMUtzQmhUYjI2T09sZklSYm1QRngyRXE5blpPanFCTEtZX3VTWHo2RWh5WUd6VFl1UFdwLWFxMzd3MHA4QlJRdUtjV1hBSUY5dzdXSXNDU1R4cnFEOVFnN1plN2s2NUY4dlpDMDZhLWFUVlgyN2QwUDhKckE?oc=5)
 

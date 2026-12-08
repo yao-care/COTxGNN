@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad meningocócica (meningococcal infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 9 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre enfermedad meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad meningocócica (meningococcal infection)?">
-<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
+<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad meningocó
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
+
+2026-12-05
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
+
+---
 
 ### [Ca Mau: Niño de 10 años diagnosticado con enfermedad meningocócica; más de 300 personas recibieron antibióticos profilácticos.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNeS04OURWejRnN2JwVG9FWUx1MkJPTkJTanEtM3F6TmhaeGREUk9LSU1MZjVvbVo3MkxheEwwQkY0LXM1aF9pV05IbmhKMFZWX09ObGtGZW1tTXp0T2hhMnExMFg1YmRxbUNkdEZYdUFYdGoydVZtMm0tTUxMNzZnZGs2LWE3ck1hRGh5cHktS1E0NUNxY2RhcUhWandzcXJHMHpfa2hobERtS3kxWUpFM19pdw?oc=5)
 

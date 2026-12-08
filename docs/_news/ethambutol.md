@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>10 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [El comunicado sobre Rodrigo Tapari tras ser internado por un cuadro de peritonitis: "Transmitimos tranquilidad...](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclJMLUtHS2RzMWMyQ3RjUUN6WC0yRTB6OUtjMzFEQ2VJR3ZZSUVTX2dzMzJHUlZmSEw2S3N4U21JTTdybVhfOWE5LXhzeTFUYklWamZWWGRYYnNpQzlQQ183WDI4VzBCSW5sYUpUZmdRMndUb01Mc21NU2hKSXZ4OFV5UnF5eEo4NENGMkIxbml5amxMRXMtcnRqenVuMU1icFloajg0dDN5Q2NvRHVKZ3JLLTZBbDNOeFNtZWRQcmNFYTlzOGNiQ2ZvTDgxbDNnVDdFa0pQUUo0ZnZIbFA3TnJR0gHnAUFVX3lxTE1ZLWEtLUVKbTlieWN3TGJqamxWZ01MNGlBUEd4RWM4NDBrcDVXUVR5b3VYeXJTWnhHbWdkSDRtUHUwT2pBakVuQm9xcWxMWU9FZEdWN05Sb0VRQlNyQ2wzZnVoQXJNUUZqWm9qMkQ2Z1NyLURaaDVzanR1MkREcXFFdlpwQ3FfcEVtMTFFSmRoWmI2STZVbFJnOERNak0tZjFwakE4YVBrelc5UkJ4XzgzTGJ6MzI1cldLc3kzWTBJM0FWX2NmeDhKNU1kdk9lMVAtWl9MbnhKUVBEUUVtb2NRb1dOVEFMbw?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <span class="news-basis">Relación: “peritonitis” → indicación predicha «peritonitis» (L5)</span>
 
 Fuente: [Exitoina](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclJMLUtHS2RzMWMyQ3RjUUN6WC0yRTB6OUtjMzFEQ2VJR3ZZSUVTX2dzMzJHUlZmSEw2S3N4U21JTTdybVhfOWE5LXhzeTFUYklWamZWWGRYYnNpQzlQQ183WDI4VzBCSW5sYUpUZmdRMndUb01Mc21NU2hKSXZ4OFV5UnF5eEo4NENGMkIxbml5amxMRXMtcnRqenVuMU1icFloajg0dDN5Q2NvRHVKZ3JLLTZBbDNOeFNtZWRQcmNFYTlzOGNiQ2ZvTDgxbDNnVDdFa0pQUUo0ZnZIbFA3TnJR0gHnAUFVX3lxTE1ZLWEtLUVKbTlieWN3TGJqamxWZ01MNGlBUEd4RWM4NDBrcDVXUVR5b3VYeXJTWnhHbWdkSDRtUHUwT2pBakVuQm9xcWxMWU9FZEdWN05Sb0VRQlNyQ2wzZnVoQXJNUUZqWm9qMkQ2Z1NyLURaaDVzanR1MkREcXFFdlpwQ3FfcEVtMTFFSmRoWmI2STZVbFJnOERNak0tZjFwakE4YVBrelc5UkJ4XzgzTGJ6MzI1cldLc3kzWTBJM0FWX2NmeDhKNU1kdk9lMVAtWl9MbnhKUVBEUUVtb2NRb1dOVEFMbw?oc=5)
+
+---
+
+### [Cientos de personas tienen que tomar antibióticos profilácticos para prevenir la enfermedad meningocócica, lo que genera preocupación sobre el riesgo de infección.](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
+
+2026-12-05 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWNCUENReFV4OTlPY2Z0Um8wQjVaSWMxOWlRYzRQNnE2aC11VDhsLXI3YVQxMWhKU2tBN3NkZzVWbTRBRG9Rd0xoNF93R21HQ3g1WjNYZFY3alpEbDZ0SU5yMmtmU3lQVHBXMUtUZHBtcXNQUHZXOTZ2Z1V4VFpaMDREX0dJNm9VX1VLYW9pOFZvQWN2cmhoMmdEb2RRVnBOZHlpaUJPaEQtUi1taTU1ckZCVC0?oc=5)
 
 ---
 

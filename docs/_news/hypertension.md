@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 11 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 12 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Las mujeres con hipertensión en el embarazo tienen el doble de probabilidades de sufrir un ataque cardíaco después - El Confidencial](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalg0S2NsNGx3aWRPSnJENEpzbDhCV2QzRW9hX3FjREwwQVphd0FheE5zLUJDdWkzRDAtYUlSekgwaDMtUTF0VFNQd2NCMGRJUG5rcVRwOVhpdEpLX3M3WENEREswd1ducXMyQ2tQUGFfZmJJVEtVdFd4ZGFOclhUcHJNVUJuUEtrcHNyTkw2VkNoWVpmLTU4QkpPRXhDZXQxMTVvbG5TMzRockxab0dHdVNCdzg?oc=5)
+
+2026-12-08
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalg0S2NsNGx3aWRPSnJENEpzbDhCV2QzRW9hX3FjREwwQVphd0FheE5zLUJDdWkzRDAtYUlSekgwaDMtUTF0VFNQd2NCMGRJUG5rcVRwOVhpdEpLX3M3WENEREswd1ducXMyQ2tQUGFfZmJJVEtVdFd4ZGFOclhUcHJNVUJuUEtrcHNyTkw2VkNoWVpmLTU4QkpPRXhDZXQxMTVvbG5TMzRockxab0dHdVNCdzg?oc=5)
+
+---
 
 ### [Sanidad confirma problemas de suministro de once medicamentos para la diabetes, la depresión y la hipertensión: esta es la lista - El Digital de Albacete](https://news.google.com/rss/articles/CBMihAJBVV95cUxPdkFmWnc5ZHpGQ1BJTW1ZR21WaUdtLXJQSmVqTTNwZVN6Z08xLU4yWTFmc1NRR0lrdENCbE81YlYzYmdTMXVGWi0yb2swSHpYRVllTmwyejdUbzRoT3F1Y3R3Z0FyMk9RSVg4bDVvVnVKbmExQjA0REFITnkyY3BVSWk5dUt0RFUzZDFvc2MtYVJrM3JaZTFJdm1Oa2J5NjNUZ0Q5VGJkVmJRc01uMUQwVTFDdUVrOXlCN1hRY1g2Tm5nZDd2V2ZGNHlmOUJBUmtCWEZNUlhCYTdObGtHRE5zYmExemNqbWwzNExsU09OTURLSmhXOXUxNHpGNTFvZ2t1bHJjYg?oc=5)
 
