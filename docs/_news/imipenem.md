@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonela</span></li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li>chronic rhinosinusitis</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 fiebre tifoidea</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>eosinophilia-myalgia syndrome</li>
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (23)
 
 ### [Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
 
@@ -60,6 +60,16 @@ Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZy
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5)
+
+---
+
+### [Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fiebre tifoidea</span>
+
+<span class="news-basis">Relación: “fiebre tifoidea” → indicación predicha «typhoid fever» (L5)</span>
+
+Fuente: [Atlas Global de Riesgo](https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5)
 
 ---
 
@@ -140,6 +150,16 @@ Fuente: [Agenda Salta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVjd2
 <span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [El Vocero - El Vocero](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5)
+
+---
+
+### [En lo que va del año se notificaron 36 casos de salmonelosis en la provincia - Radio Salta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTQ4TXJVcl9qc3dnazcydG9jVnlHZUl6QUhnblREVFNEZU1UU1N2a0VCOC1nOXZIczA0elRMU1dzSG5nekdkQVlWOXllV0JGTFl2eUdYUnZhdDV2QU5JOG5rZDhtVEZlMFpwUHpENXFUdHQwM0oyb05VcjRCZnlick81WV9Yd0JXMklvY1ppcGw1Z1FuZTZkOHJkTnVDeGJsNUl3bjRDRHNVTy1WV3A1bkVINV8zS3ozYnZBT2N6REp5T2NMVnY3d9IBzgFBVV95cUxOR3ZDZk05UC10Z1FpMUtNYWxuZGswMWNDbkRZbmxueGgyYjNBZFRNcGY2SG1sSk9hcmtGcEdTLXpSb2xsQnlDMURLeHBkQ3kxMWpRUHlqWFdFRFEzZURkeDRPT2o4RnhFQ3F4VGNaVENmOHVoX3VRNWhPV21XX2J0MDNoYWtCNnBmcWlqNVByNDNZNzdQZTZrcGF6TnZ4UTd0cTl5d2JJbHoyN1A5SW9HLXB2Tmd6RzdDaVR1dmdhVmpYbkNwUTlCRU41TVIyZw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Radio Salta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTQ4TXJVcl9qc3dnazcydG9jVnlHZUl6QUhnblREVFNEZU1UU1N2a0VCOC1nOXZIczA0elRMU1dzSG5nekdkQVlWOXllV0JGTFl2eUdYUnZhdDV2QU5JOG5rZDhtVEZlMFpwUHpENXFUdHQwM0oyb05VcjRCZnlick81WV9Yd0JXMklvY1ppcGw1Z1FuZTZkOHJkTnVDeGJsNUl3bjRDRHNVTy1WV3A1bkVINV8zS3ozYnZBT2N6REp5T2NMVnY3d9IBzgFBVV95cUxOR3ZDZk05UC10Z1FpMUtNYWxuZGswMWNDbkRZbmxueGgyYjNBZFRNcGY2SG1sSk9hcmtGcEdTLXpSb2xsQnlDMURLeHBkQ3kxMWpRUHlqWFdFRFEzZURkeDRPT2o4RnhFQ3F4VGNaVENmOHVoX3VRNWhPV21XX2J0MDNoYWtCNnBmcWlqNVByNDNZNzdQZTZrcGF6TnZ4UTd0cTl5d2JJbHoyN1A5SW9HLXB2Tmd6RzdDaVR1dmdhVmpYbkNwUTlCRU41TVIyZw?oc=5)
 
 ---
 

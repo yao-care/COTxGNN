@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (16)
+
+### [Revocan una resolución que anulaba una incapacidad permanente por covid y fibromialgia - Málaga Hoy](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Málaga Hoy](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5)
+
+---
+
+### [Hacer ejercicio con fibromialgia sin acabar en la cama: la clave está en parar por tiempo y no cuando aparece el dolor](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMF9Nc0dSUmRRNGZhY1hmRC1FSnlLTnI3ZlVpWmdQbUZmVUNfYUxiVGtwbV82cS1mWWw1X2JNczlNQ2FYSG9XMnhjQVRhaW5Mazd0WHNfSzdiMjJiSHp6V1plWjdwVmh0cWNqWm40N2NhYlR0dFp5MDNveGxrdmFJYjhzNzU0cTdzbEd3SW9oam9DaS1Ld1VlV20xeS1rWERySEJvSV9xejhDTXozU0l2Vm9aS09RelFwTkhaRi1RUXBGQmRDRHV1bTl1WkltWWdkOWt5WUF5U0g1d042aFNCczJBYTRvc0ZVWjhXWWdUSjA2d3JO?oc=5)
+
+2026-12-08 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMF9Nc0dSUmRRNGZhY1hmRC1FSnlLTnI3ZlVpWmdQbUZmVUNfYUxiVGtwbV82cS1mWWw1X2JNczlNQ2FYSG9XMnhjQVRhaW5Mazd0WHNfSzdiMjJiSHp6V1plWjdwVmh0cWNqWm40N2NhYlR0dFp5MDNveGxrdmFJYjhzNzU0cTdzbEd3SW9oam9DaS1Ld1VlV20xeS1rWERySEJvSV9xejhDTXozU0l2Vm9aS09RelFwTkhaRi1RUXBGQmRDRHV1bTl1WkltWWdkOWt5WUF5U0g1d042aFNCczJBYTRvc0ZVWjhXWWdUSjA2d3JO?oc=5)
+
+---
+
+### [SE APROBÓ UNA LEY QUE GARANTIZA LA ATENCIÓN INTEGRAL A PACIENTES CON FIBROMIALGIA EN LA PROVINCIA DE BUENOS AIRES](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5)
+
+2026-12-07 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [DataTrenque](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5)
+
+---
+
+### [La fibromialgia ya tiene ley de asistencia integral en la provincia de Buenos Aires - LU22 Radio Tandil](https://news.google.com/rss/articles/CBMiugFBVV95cUxPd25MUWNqV3dwdThSZjd4V2NNRzR4bzRmRWg0a2tNME5rUWVCQ0FtZVdTSzdNa1dacXpzdW1LcWlRWTdUUTVfdU92RVN2UHZkeEFKc2NNeFJSTTI5QlRNUHdDSUFYekdTWmg1UGhEZzJsY0QzN1o4SWNNVExBSExEeTVQSU51bGZSbFM0ZGpsblhWSEtiYzN1VjZXTDlVYW1NS3l4TGZXVXE0bWg1MFBSa0llLUR6NmpMeEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [LU22 Radio Tandil](https://news.google.com/rss/articles/CBMiugFBVV95cUxPd25MUWNqV3dwdThSZjd4V2NNRzR4bzRmRWg0a2tNME5rUWVCQ0FtZVdTSzdNa1dacXpzdW1LcWlRWTdUUTVfdU92RVN2UHZkeEFKc2NNeFJSTTI5QlRNUHdDSUFYekdTWmg1UGhEZzJsY0QzN1o4SWNNVExBSExEeTVQSU51bGZSbFM0ZGpsblhWSEtiYzN1VjZXTDlVYW1NS3l4TGZXVXE0bWg1MFBSa0llLUR6NmpMeEE?oc=5)
+
+---
+
+### [Más de 20 años viviendo con fibromialgia: «Nos duele desde la raíz del pelo hasta los pies» - Voces de Cuenca](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEljQTdFRTNUU3ZOdHQ4bS1GMUZBcjRaTzk1R0dIaWNmSjNiMUdxTkhLc05weWVmWmF0NGFYT0drcnpDOWozWTRDMXZHZDhpTkJldEY3S0Q1RUl5SmpQUVhzQTM5U0NBNkFUTExLNTJHaktKUjgtUlp4S1llbkdYUUZZVGd4UmppT3RSLThtNlBWbmNBY3liRTR4d3lzZDd6VU9qLTFyaW83XzEwTlNzc3ZZdHFVaXl0UVVKWXdyRC05RmVQblgxNDk4WWU?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Voces de Cuenca](https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEljQTdFRTNUU3ZOdHQ4bS1GMUZBcjRaTzk1R0dIaWNmSjNiMUdxTkhLc05weWVmWmF0NGFYT0drcnpDOWozWTRDMXZHZDhpTkJldEY3S0Q1RUl5SmpQUVhzQTM5U0NBNkFUTExLNTJHaktKUjgtUlp4S1llbkdYUUZZVGd4UmppT3RSLThtNlBWbmNBY3liRTR4d3lzZDd6VU9qLTFyaW83XzEwTlNzc3ZZdHFVaXl0UVVKWXdyRC05RmVQblgxNDk4WWU?oc=5)
+
+---
+
+### [Deuda saldada en la Legislatura: la fibromialgia ya tiene ley de asistencia integral en Buenos Aires](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3JGZlZyMXp5ZnJnQ2F4YUwxM1ZxamtUcmswN0pudFZzNWpsdGMtb3RabkRTN2w2WXAyVURubl80M0dVYWttYl9sQi1DSWNwU1pHQ2owTzdtQ2pqNUZFZlh6clczamp5VDh4NmRhQ3pzYmR0TVRpZks0NE9MTkxSSE15aFhMRWVsWS1sVEJIRHAxSE1MOEQ0NGJFY3ItaFJKdnprU29Cc2pwcUVRdzNIbkdGZVlmNWdXYW5mT2JaV3k0WUFTVXo0LUhVLXVmaDRERmc5bTViRGJaM2c?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Infocielo](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3JGZlZyMXp5ZnJnQ2F4YUwxM1ZxamtUcmswN0pudFZzNWpsdGMtb3RabkRTN2w2WXAyVURubl80M0dVYWttYl9sQi1DSWNwU1pHQ2owTzdtQ2pqNUZFZlh6clczamp5VDh4NmRhQ3pzYmR0TVRpZks0NE9MTkxSSE15aFhMRWVsWS1sVEJIRHAxSE1MOEQ0NGJFY3ItaFJKdnprU29Cc2pwcUVRdzNIbkdGZVlmNWdXYW5mT2JaV3k0WUFTVXo0LUhVLXVmaDRERmc5bTViRGJaM2c?oc=5)
+
+---
+
+### [Una mujer de 49 años logra la pensión máxima de 3.359,60 euros al reconocerle una incapacidad permanente por depresión y fibromialgia después de que la Seguridad Social se la negara - Noticias Trabajo](https://news.google.com/rss/articles/CBMilwJBVV95cUxOVzJNWHpqTFgxZXEtU21ITUZNVHFnLU9hYWRDZ29MdmJzajI0bzZrMnRqMGk5aVdhLU9vVHlMQlFiVkRZY2JXRFVySXkxblhWSTJ3dHlmMEhYbzNheUQ1MlltZjBHMks3aDJJWl9XNEpkcXl6RXRSTVdrVExwZmNtX0RCaEdMZkZoREdoTnAzSEpTM0JRNnpQeDM3Vy1OakRuaXlZdV9XV1E2eDNvQURRMkdoTW9JQjUwb09xUzFiNjRLbFowUzVkd0JPNVNpZUp4a3JzeGc1bWJuYWZibVJfNG8xR1FZaUpFTmtDdW55c2QwUDNtZG9oTHFnc3FSVno3R3lYS2RtZDRYeXJON3hZRm1BcEJvWm_SAZwCQVVfeXFMTjRiUXdlalNyMTkwSXFCYXlQbkxxaXJyRjRNMUlJUkN1dmFvdC1iV1lfb0pYckVkYWR5ejF4SXg4VEkwbGJRYk9QdDJsSUZoVDJrMWxFdDRhTFNaa2pzYzNjMTZyajNQYnRybmptTWUtSXh2SXI3SDBQWHd0bk4tWjlLTmkySW5pa2E2NWZlT0dYSlpYeHMwSS1jc0UtdFlvcFRXUEhnZTBJX2E0bVlDQkNYaVR2SHdSWTF4QTc3RXhmdDhfWnA1MFZwWndxUUhJeV9pTEFlMTJ2SVYyNlhvMVNLY3dBTHFiX19TN2k1RElyekVjMkFsWk4tczQtdFIwVmJYdm5ZMWF2S0JJcjRCT2syWDFfdkRVdTk4ZUI?oc=5)
+
+2026-12-06 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMilwJBVV95cUxOVzJNWHpqTFgxZXEtU21ITUZNVHFnLU9hYWRDZ29MdmJzajI0bzZrMnRqMGk5aVdhLU9vVHlMQlFiVkRZY2JXRFVySXkxblhWSTJ3dHlmMEhYbzNheUQ1MlltZjBHMks3aDJJWl9XNEpkcXl6RXRSTVdrVExwZmNtX0RCaEdMZkZoREdoTnAzSEpTM0JRNnpQeDM3Vy1OakRuaXlZdV9XV1E2eDNvQURRMkdoTW9JQjUwb09xUzFiNjRLbFowUzVkd0JPNVNpZUp4a3JzeGc1bWJuYWZibVJfNG8xR1FZaUpFTmtDdW55c2QwUDNtZG9oTHFnc3FSVno3R3lYS2RtZDRYeXJON3hZRm1BcEJvWm_SAZwCQVVfeXFMTjRiUXdlalNyMTkwSXFCYXlQbkxxaXJyRjRNMUlJUkN1dmFvdC1iV1lfb0pYckVkYWR5ejF4SXg4VEkwbGJRYk9QdDJsSUZoVDJrMWxFdDRhTFNaa2pzYzNjMTZyajNQYnRybmptTWUtSXh2SXI3SDBQWHd0bk4tWjlLTmkySW5pa2E2NWZlT0dYSlpYeHMwSS1jc0UtdFlvcFRXUEhnZTBJX2E0bVlDQkNYaVR2SHdSWTF4QTc3RXhmdDhfWnA1MFZwWndxUUhJeV9pTEFlMTJ2SVYyNlhvMVNLY3dBTHFiX19TN2k1RElyekVjMkFsWk4tczQtdFIwVmJYdm5ZMWF2S0JJcjRCT2syWDFfdkRVdTk4ZUI?oc=5)
+
+---
 
 ### [Xavi Abat, abogado: "Si tienes fibromialgia, ya puedes obtener la pension de incapacidad; el Tribunal entiende que es incompatible con trabajar" - El Confidencial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWZhakhOUlk4UnFFOHlzRFRvY09mN3JSLWNETWJmTTF6VXI4LTd5MVY0SnFnbWdVbFBqbjN6azhRMHRSUi16ZE9yWVZFNDE0UzkycjM1WTBEQmc0S2tYSDdZSDJlNjVselBJSVBmZl9DOTVUTVFvTG81QndsaU95ZmJpT2RMLVlZMURkUWliM3hDbDhHM2piNlRxaktqZE16VHlhY1JoRGtmaElfOTVTV2RRLWExQV9wSVAwRzF1LU5tQQ?oc=5)
 

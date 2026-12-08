@@ -1,7 +1,939 @@
 {
-  "generated": "2026-12-08T05:04:11.323902+00:00",
-  "count": 333,
+  "generated": "2026-12-08T13:44:32.315724+00:00",
+  "count": 348,
   "news": [
+    {
+      "id": "0de4130f2f7b",
+      "title": "Revocan una resolución que anulaba una incapacidad permanente por covid y fibromialgia - Málaga Hoy",
+      "published": "2026-12-08T11:40:15+00:00",
+      "sources": [
+        {
+          "name": "Málaga Hoy",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "131fe15a79f9",
+      "title": "La Fe se convierte en hospital de referencia para estenosis traqueal en adultos",
+      "published": "2026-12-08T11:11:32+00:00",
+      "sources": [
+        {
+          "name": "vivirEdiciones",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKTi1NSkVJWTltU1N4NU40M2htZ1lUdDh4eGZyYmhoNHVUNGJDcjN6Z0VXS2RWTl8wWWJOcFp6Um9xM25ETDlvbElCenlTNXZpTzVGQnJoRExFVVhxbEFKeEtZanpLNUt0MDNWOTFIal9ockN6eHhzWEVfcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "tracheal stenosis",
+          "keyword": "estenosis traqueal",
+          "related_drugs": [
+            {
+              "slug": "vilanterol",
+              "name": "Vilanterol",
+              "url": "/drugs/vilanterol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a2176f8db1c",
+      "title": "Palabra de Antígona / Derechos fundamentales: esquizofrenia gubernamental - El Sol de México",
+      "published": "2026-12-08T11:10:17+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b69666ede94c",
+      "title": "Hacer ejercicio con fibromialgia sin acabar en la cama: la clave está en parar por tiempo y no cuando aparece el dolor",
+      "published": "2026-12-08T07:30:01+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMF9Nc0dSUmRRNGZhY1hmRC1FSnlLTnI3ZlVpWmdQbUZmVUNfYUxiVGtwbV82cS1mWWw1X2JNczlNQ2FYSG9XMnhjQVRhaW5Mazd0WHNfSzdiMjJiSHp6V1plWjdwVmh0cWNqWm40N2NhYlR0dFp5MDNveGxrdmFJYjhzNzU0cTdzbEd3SW9oam9DaS1Ld1VlV20xeS1rWERySEJvSV9xejhDTXozU0l2Vm9aS09RelFwTkhaRi1RUXBGQmRDRHV1bTl1WkltWWdkOWt5WUF5U0g1d042aFNCczJBYTRvc0ZVWjhXWWdUSjA2d3JO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d7db28e950e",
+      "title": "Archivan el caso del hombre que mató con un lápiz a una residente de la Clínica Álava por sufrir «esquizofrenia» - El Correo",
+      "published": "2026-12-07T23:08:24+00:00",
+      "sources": [
+        {
+          "name": "El Correo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd2NXJLTHp5eUJmcmo4LU1CVmpCWVNRWF9qUTB1MnZNejU2dmdKX1BwcFNseFB5TE9LVGxuMGZOWExud3VzS0dLekgxb2kzMnlXZWdBcnZvcHhHVVVfeXJrUk9abzF1MkpLZS1wbXFVdmcwbDIxWmdUdmVycFR0X0NZdUp2dmUweHdGTXNfdFlNNHYwTDdINEpHalpQeVV0V1ZpMkVYNS14UjE1d3Rn0gG3AUFVX3lxTFA4LWU4MlRDaW1PXzVvRHVWQjZ6cmpXM19hVHZyNWlqTllQV0tITFJWYS1Cam9PalloN0g4VnVGbFVWX1ZhVkp2QTdnNFUyU1hCQnUyUVRDcDg3WnJwU3BSalRXRjhOYTdYVk93cFA3TlBFTkd2YzdUUmNER1dqUEVHRTF0WmxwSHZuSmFVZUhrN0N0bDVaeUR2UTBhTnM5R2t1QnhQeG1xck1IZFBDdmxNUzlZb2NVUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54358b00176a",
+      "title": "SE APROBÓ UNA LEY QUE GARANTIZA LA ATENCIÓN INTEGRAL A PACIENTES CON FIBROMIALGIA EN LA PROVINCIA DE BUENOS AIRES",
+      "published": "2026-12-07T20:16:35+00:00",
+      "sources": [
+        {
+          "name": "DataTrenque",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd408bfc2a15",
+      "title": "FDA aprueba obinutuzumab para el tratamiento del lupus eritematoso sistémico",
+      "published": "2026-12-07T18:44:56+00:00",
+      "sources": [
+        {
+          "name": "CONSULTORSALUD",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fcW56T2FCRll2azR4S2g4Xy04TlNpbXFyd0Y4Mk1naHB4WWFJNWpxZF8tUjJhUHZDNEtQWDF4RlQzVGpobmpNVDZlc2tyRUx3NWZnamdvRDB6c09TSzBZRzFtUTAyVmhyWUtENVZXcjNUXzNFSWhDUEgxdXNJUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "obinutuzumab",
+          "name": "Obinutuzumab",
+          "slug": "obinutuzumab",
+          "url": "/drugs/obinutuzumab/"
+        }
+      ]
+    },
+    {
+      "id": "2039b675f5a3",
+      "title": "La fibromialgia ya tiene ley de asistencia integral en la provincia de Buenos Aires - LU22 Radio Tandil",
+      "published": "2026-12-07T17:12:00+00:00",
+      "sources": [
+        {
+          "name": "LU22 Radio Tandil",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd25MUWNqV3dwdThSZjd4V2NNRzR4bzRmRWg0a2tNME5rUWVCQ0FtZVdTSzdNa1dacXpzdW1LcWlRWTdUUTVfdU92RVN2UHZkeEFKc2NNeFJSTTI5QlRNUHdDSUFYekdTWmg1UGhEZzJsY0QzN1o4SWNNVExBSExEeTVQSU51bGZSbFM0ZGpsblhWSEtiYzN1VjZXTDlVYW1NS3l4TGZXVXE0bWg1MFBSa0llLUR6NmpMeEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f88f12871e6",
+      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
+      "published": "2026-12-07T10:26:44+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5dba03d7ba21",
+      "title": "Aumento de casos de fiebre tifoidea en Filipinas - Atlas Global de Riesgo",
+      "published": "2026-12-06T20:44:35+00:00",
+      "sources": [
+        {
+          "name": "Atlas Global de Riesgo",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMjE0YWtPb3lsZWJOMHJ6SEc3Smhha2NzVU94TmJGQlNnMU5ZQ2NQLWxpMWNxTUdwWlZwSDdpdzVSZFhKTUEwdU5VTFptd3hDLXo5ejdud2lMWTR4clZzRGtIQjJ6NzFsTDVwOVZSTFEwOExDZ3NGMVFVLTZUTXFKMWxVNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "typhoid fever",
+          "keyword": "fiebre tifoidea",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfd689e83c7c",
+      "title": "Más de 20 años viviendo con fibromialgia: «Nos duele desde la raíz del pelo hasta los pies» - Voces de Cuenca",
+      "published": "2026-12-06T18:51:06+00:00",
+      "sources": [
+        {
+          "name": "Voces de Cuenca",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWEljQTdFRTNUU3ZOdHQ4bS1GMUZBcjRaTzk1R0dIaWNmSjNiMUdxTkhLc05weWVmWmF0NGFYT0drcnpDOWozWTRDMXZHZDhpTkJldEY3S0Q1RUl5SmpQUVhzQTM5U0NBNkFUTExLNTJHaktKUjgtUlp4S1llbkdYUUZZVGd4UmppT3RSLThtNlBWbmNBY3liRTR4d3lzZDd6VU9qLTFyaW83XzEwTlNzc3ZZdHFVaXl0UVVKWXdyRC05RmVQblgxNDk4WWU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "85c72eb2aa38",
+      "title": "Kany García confirma que padece de espondilitis anquilosante y habla sobre cómo sobrelleva la enfermedad - La Opinión",
+      "published": "2026-12-06T16:48:11+00:00",
+      "sources": [
+        {
+          "name": "La Opinión",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2hEamZDOTR6SE9jRnVENlBDeWwzVkZoX2NaXzV5d1FFRzlkczFkdDIwYnhkMnE3OVE5X0hhMUpzNk9MZHRJOVhJdU0yVG8xWXdwVGNXTzZjWWFiZ3RSQ09IbkFOY19rWHZGWFFyTDFWTVVSNmlfOU1xQ2tOZ1ZVNGFUN2RDbVpvYmlJTW9IeDl3OEV1RHpCLUVReHFrUHBWenpwR0JsM2pubVRFUmNsaEZFLS1rWFd3alRueHJiMExJeElJTHU5cTdOV3dhWTlsMmx1Rg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "ankylosing spondylitis",
+          "keyword": "espondilitis anquilosante",
+          "related_drugs": [
+            {
+              "slug": "abatacept",
+              "name": "Abatacept",
+              "url": "/drugs/abatacept/"
+            },
+            {
+              "slug": "etofenamate",
+              "name": "Etofenamate",
+              "url": "/drugs/etofenamate/"
+            },
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c61dc8c93c1",
+      "title": "Deuda saldada en la Legislatura: la fibromialgia ya tiene ley de asistencia integral en Buenos Aires",
+      "published": "2026-12-06T14:49:59+00:00",
+      "sources": [
+        {
+          "name": "Infocielo",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLVd3d3JGZlZyMXp5ZnJnQ2F4YUwxM1ZxamtUcmswN0pudFZzNWpsdGMtb3RabkRTN2w2WXAyVURubl80M0dVYWttYl9sQi1DSWNwU1pHQ2owTzdtQ2pqNUZFZlh6clczamp5VDh4NmRhQ3pzYmR0TVRpZks0NE9MTkxSSE15aFhMRWVsWS1sVEJIRHAxSE1MOEQ0NGJFY3ItaFJKdnprU29Cc2pwcUVRdzNIbkdGZVlmNWdXYW5mT2JaV3k0WUFTVXo0LUhVLXVmaDRERmc5bTViRGJaM2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc8e853b5677",
+      "title": "Una mujer de 49 años logra la pensión máxima de 3.359,60 euros al reconocerle una incapacidad permanente por depresión y fibromialgia después de que la Seguridad Social se la negara - Noticias Trabajo",
+      "published": "2026-12-06T09:31:00+00:00",
+      "sources": [
+        {
+          "name": "Noticias Trabajo",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOVzJNWHpqTFgxZXEtU21ITUZNVHFnLU9hYWRDZ29MdmJzajI0bzZrMnRqMGk5aVdhLU9vVHlMQlFiVkRZY2JXRFVySXkxblhWSTJ3dHlmMEhYbzNheUQ1MlltZjBHMks3aDJJWl9XNEpkcXl6RXRSTVdrVExwZmNtX0RCaEdMZkZoREdoTnAzSEpTM0JRNnpQeDM3Vy1OakRuaXlZdV9XV1E2eDNvQURRMkdoTW9JQjUwb09xUzFiNjRLbFowUzVkd0JPNVNpZUp4a3JzeGc1bWJuYWZibVJfNG8xR1FZaUpFTmtDdW55c2QwUDNtZG9oTHFnc3FSVno3R3lYS2RtZDRYeXJON3hZRm1BcEJvWm_SAZwCQVVfeXFMTjRiUXdlalNyMTkwSXFCYXlQbkxxaXJyRjRNMUlJUkN1dmFvdC1iV1lfb0pYckVkYWR5ejF4SXg4VEkwbGJRYk9QdDJsSUZoVDJrMWxFdDRhTFNaa2pzYzNjMTZyajNQYnRybmptTWUtSXh2SXI3SDBQWHd0bk4tWjlLTmkySW5pa2E2NWZlT0dYSlpYeHMwSS1jc0UtdFlvcFRXUEhnZTBJX2E0bVlDQkNYaVR2SHdSWTF4QTc3RXhmdDhfWnA1MFZwWndxUUhJeV9pTEFlMTJ2SVYyNlhvMVNLY3dBTHFiX19TN2k1RElyekVjMkFsWk4tczQtdFIwVmJYdm5ZMWF2S0JJcjRCT2syWDFfdkRVdTk4ZUI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8cd5c9b57772",
+      "title": "La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico",
+      "published": "2026-12-06T08:56:29+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "hematopoietic and lymphoid system neoplasm",
+          "keyword": "cáncer hematológico",
+          "related_drugs": [
+            {
+              "slug": "moxifloxacin",
+              "name": "Moxifloxacin",
+              "url": "/drugs/moxifloxacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c81faa603257",
+      "title": "Superar los retos en el diagnóstico de enfermedades oculares infantiles con tecnología moderna.",
+      "published": "2026-12-04T02:23:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVjdFNmRlYkRuZmJGbkxGdU9PQW5kRUpXLVJmelZBRDc4OEt1V1UxM2VPNV9Vc3VQNDA5TkpzRDdDeFpCRGVGMjhGRDBKZlp5dGZfSTJWdG8teHJMMnVZbzA2ZkxaTWxWMzdqWHAyRjU2QjBHS2RCNWtmUkNLZm9WM01xZmtCTTBrMk01dUhxQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "enfermedades oculares",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0a674db4ab0",
+      "title": "Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero",
+      "published": "2026-12-03T22:03:00+00:00",
+      "sources": [
+        {
+          "name": "El Vocero - El Vocero",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "959caf696792",
+      "title": "En lo que va del año se notificaron 36 casos de salmonelosis en la provincia - Radio Salta",
+      "published": "2026-12-03T21:50:04+00:00",
+      "sources": [
+        {
+          "name": "Radio Salta",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTQ4TXJVcl9qc3dnazcydG9jVnlHZUl6QUhnblREVFNEZU1UU1N2a0VCOC1nOXZIczA0elRMU1dzSG5nekdkQVlWOXllV0JGTFl2eUdYUnZhdDV2QU5JOG5rZDhtVEZlMFpwUHpENXFUdHQwM0oyb05VcjRCZnlick81WV9Yd0JXMklvY1ppcGw1Z1FuZTZkOHJkTnVDeGJsNUl3bjRDRHNVTy1WV3A1bkVINV8zS3ozYnZBT2N6REp5T2NMVnY3d9IBzgFBVV95cUxOR3ZDZk05UC10Z1FpMUtNYWxuZGswMWNDbkRZbmxueGgyYjNBZFRNcGY2SG1sSk9hcmtGcEdTLXpSb2xsQnlDMURLeHBkQ3kxMWpRUHlqWFdFRFEzZURkeDRPT2o4RnhFQ3F4VGNaVENmOHVoX3VRNWhPV21XX2J0MDNoYWtCNnBmcWlqNVByNDNZNzdQZTZrcGF6TnZ4UTd0cTl5d2JJbHoyN1A5SW9HLXB2Tmd6RzdDaVR1dmdhVmpYbkNwUTlCRU41TVIyZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cc92c8bd524b",
+      "title": "Hábitos diarios para evitar resfriados, influenza y bronquitis durante el invierno - El Sol de la Laguna - El Sol de México",
+      "published": "2026-12-03T17:43:55+00:00",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "Bronquitis",
+          "related_drugs": [
+            {
+              "slug": "budesonide",
+              "name": "Budesonide",
+              "url": "/drugs/budesonide/"
+            },
+            {
+              "slug": "cefalotin",
+              "name": "Cefalotin",
+              "url": "/drugs/cefalotin/"
+            },
+            {
+              "slug": "cefazolin",
+              "name": "Cefazolin",
+              "url": "/drugs/cefazolin/"
+            },
+            {
+              "slug": "ciclesonide",
+              "name": "Ciclesonide",
+              "url": "/drugs/ciclesonide/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "dupilumab",
+              "name": "Dupilumab",
+              "url": "/drugs/dupilumab/"
+            },
+            {
+              "slug": "montelukast",
+              "name": "Montelukast",
+              "url": "/drugs/montelukast/"
+            },
+            {
+              "slug": "natalizumab",
+              "name": "Natalizumab",
+              "url": "/drugs/natalizumab/"
+            },
+            {
+              "slug": "omalizumab",
+              "name": "Omalizumab",
+              "url": "/drugs/omalizumab/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "tetracaine",
+              "name": "Tetracaine",
+              "url": "/drugs/tetracaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89eda3c594e8",
+      "title": "Detectan señales de riesgo de trombosis en pacientes con cáncer de pulmón antes de que se forme el coágulo",
+      "published": "2026-12-02T18:25:47+00:00",
+      "sources": [
+        {
+          "name": "iSanidad",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d3ab85dbf93c",
+      "title": "Registra Salud 46 nuevos casos de SIdA en un año - El Diario de Delicias",
+      "published": "2026-12-02T04:01:00+00:00",
+      "sources": [
+        {
+          "name": "El Diario de Delicias",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWxxZ1cwQ1VZZ2t4ZWZ4MmJ0c2k4WjZXTk9qMWZNeVV6LVhPOC1wS0s3cjVZZ2lGNS03RzlBSEdBT2FGYXpvRXBRR1ctWmJzV1BKcF8xN3BSZlZtMUE0ZHdkaERSb3R0OEV5S0FYOVpEeENIcnA2b1RjYzlTTzdva09WOVRLeDBtMkdTZXR6VU9CWGM2VDVLbUVqTVBYN2JyeWVUWkZadENjdGoy0gGyAUFVX3lxTE9WVjZON0R3NmlvVmFlUGJTcVluQWc2cVFRLVpseHNXQmFzbTE4UklmZVZWd3JDVTdWQ19Dc1ZhOENnTm1MM1VHVklISFhwa1ZlQlVscUhWbjNhZXg2YThvSkVGYy1kdU9HejBHM3RPTDltWEtzTzh1dDNCRWJ5ZzJlcjFOa1hPREFOR3hBU1VYUHBkTnhib3hZaXNzdUxSby1UOS1IUlNWSnVwMjNqWlVIOHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "d74c7b15dc12",
       "title": "‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello",
@@ -176,26 +1108,6 @@
               "url": "/drugs/niraparib/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "62c3ec6629b3",
-      "title": "FDA autoriza obinutuzumab para lupus eritematoso sistémico en adultos",
-      "published": "2026-12-07T18:44:56+00:00",
-      "sources": [
-        {
-          "name": "CONSULTORSALUD",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fcW56T2FCRll2azR4S2g4Xy04TlNpbXFyd0Y4Mk1naHB4WWFJNWpxZF8tUjJhUHZDNEtQWDF4RlQzVGpobmpNVDZlc2tyRUx3NWZnamdvRDB6c09TSzBZRzFtUTAyVmhyWUtENVZXcjNUXzNFSWhDUEgxdXNJUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "obinutuzumab",
-          "name": "Obinutuzumab",
-          "slug": "obinutuzumab",
-          "url": "/drugs/obinutuzumab/"
         }
       ]
     },
@@ -399,51 +1311,6 @@
               "slug": "miconazole",
               "name": "Miconazole",
               "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f88f12871e6",
-      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
-      "published": "2026-12-07T10:26:44+00:00",
-      "sources": [
-        {
-          "name": "Diariofarma",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
             }
           ]
         }
@@ -2018,41 +2885,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d0a674db4ab0",
-      "title": "Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero",
-      "published": "2026-12-03T22:03:00+00:00",
-      "sources": [
-        {
-          "name": "El Vocero - El Vocero",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }
@@ -13235,36 +14067,6 @@
       ]
     },
     {
-      "id": "c81faa603257",
-      "title": "Superar los retos en el diagnóstico de enfermedades oculares infantiles con tecnología moderna.",
-      "published": "2026-12-04T02:23:24+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVjdFNmRlYkRuZmJGbkxGdU9PQW5kRUpXLVJmelZBRDc4OEt1V1UxM2VPNV9Vc3VQNDA5TkpzRDdDeFpCRGVGMjhGRDBKZlp5dGZfSTJWdG8teHJMMnVZbzA2ZkxaTWxWMzdqWHAyRjU2QjBHS2RCNWtmUkNLZm9WM01xZmtCTTBrMk01dUhxQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "enfermedades oculares",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0f09bb4ed561",
       "title": "El Senado bonaerense aprobó la ley de fibromialgia: qué te cambia con IOMA y las prepagas",
       "published": "2026-12-04T00:30:00+00:00",
@@ -13360,91 +14162,6 @@
       ]
     },
     {
-      "id": "cc92c8bd524b",
-      "title": "Hábitos diarios para evitar resfriados, influenza y bronquitis durante el invierno - El Sol de la Laguna - El Sol de México",
-      "published": "2026-12-03T17:43:55+00:00",
-      "sources": [
-        {
-          "name": "El Sol de México",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "bronchitis",
-          "keyword": "Bronquitis",
-          "related_drugs": [
-            {
-              "slug": "budesonide",
-              "name": "Budesonide",
-              "url": "/drugs/budesonide/"
-            },
-            {
-              "slug": "cefalotin",
-              "name": "Cefalotin",
-              "url": "/drugs/cefalotin/"
-            },
-            {
-              "slug": "cefazolin",
-              "name": "Cefazolin",
-              "url": "/drugs/cefazolin/"
-            },
-            {
-              "slug": "ciclesonide",
-              "name": "Ciclesonide",
-              "url": "/drugs/ciclesonide/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "dupilumab",
-              "name": "Dupilumab",
-              "url": "/drugs/dupilumab/"
-            },
-            {
-              "slug": "montelukast",
-              "name": "Montelukast",
-              "url": "/drugs/montelukast/"
-            },
-            {
-              "slug": "natalizumab",
-              "name": "Natalizumab",
-              "url": "/drugs/natalizumab/"
-            },
-            {
-              "slug": "omalizumab",
-              "name": "Omalizumab",
-              "url": "/drugs/omalizumab/"
-            },
-            {
-              "slug": "plerixafor",
-              "name": "Plerixafor",
-              "url": "/drugs/plerixafor/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "tetracaine",
-              "name": "Tetracaine",
-              "url": "/drugs/tetracaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "31440a78fcc1",
       "title": "Un trabajador al que el INSS y el juzgado negaron la incapacidad acaba logrando la gran incapacidad por esquizofrenia: \"Necesitaba supervisión para asearse, cuidarse y tomar la medicación\"",
       "published": "2026-12-03T11:16:00+00:00",
@@ -13529,131 +14246,6 @@
               "slug": "rotigotine",
               "name": "Rotigotine",
               "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "89eda3c594e8",
-      "title": "Detectan señales de riesgo de trombosis en pacientes con cáncer de pulmón antes de que se forme el coágulo",
-      "published": "2026-12-02T18:25:47+00:00",
-      "sources": [
-        {
-          "name": "iSanidad",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }

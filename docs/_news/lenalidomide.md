@@ -168,6 +168,16 @@ Fuente: [El Litoral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFg0RX
 
 ---
 
+### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
+
+---
+
 ### [«Hackear» la fábrica de proteínas de un cáncer pediátrico muy agresivo: el reto del malagueño Cristian Prieto-García - Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZGJibktiUVdCY0J6c0YxMUVjamg4M2RBOXpVcjdaUF9KZmJzZHdQX2hSWVpBdWZPdk52a3FBRXFBb2dyMmlfY1RKM3FuUmc4eERPU0NsYWdEM2ZXRkFyNnd3U2lFMTJ4bVZhdU9NcUk1NlBuUFFwR21KR2JqUDZYM2R6ay0xazNVM1ZvOXg1R3hnWUVyWU5URWFvZFAyNTN6NHFlWHJQdWZzbEZFbjhHVXdJX01ZNDR4a9IBwgFBVV95cUxNa3Z4cmxWWDRfT2NDa3RKd2ZlV2pDVkFEWFl2VVJncU9zajRwbVdRQTRndExGT0NvUk5Sc2d4cUpjdC0xdXVVU2FuZHFiZjlDcENLb25mXzJVaXc5MGI1MUxQRXlxQ1ctZlA4NmhKVUNEYXp3UDhLYjA1UkxsRlM5dGZnS3E3M3ZuTXdpeG4xREpPTzJ0elJpck5LUGEzU09Cal9UNE9BU2piS0ZfOWh3WF8xckwzUHBaSzgtY0gydlNadw?oc=5)
 
 2026-12-06 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [La FM](https://news.google.com/rss/articles/CBMirAFBVV95cUxQdEVLVTdKRnp
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcmxmVW1qTFlGSGk5UGdPejFqMkNHak83TGFiZElZbDN1MXp0b2xsSHRJdXlhV3QtaExxd2loUnNNbHlwMUU1TWRRbDkxUXIxNW03UHZCc19wTW9CNzlPRTRvU2FMNEVqdFVueEszVEVMSHpoLVE5SWVfS0txLXJBcUhTWktYMnhadGdvWnloZG9yOUZ1cS05NGxKSkhsVGE1bjZPaFFPaFRTQQ?oc=5)
-
----
-
-### [¿Cómo apoyar a los niños que luchan contra el cáncer en Colombia? - Caracol Radio](https://news.google.com/rss/articles/CBMinwFBVV95cUxORFFXWi14T1V6WVFpTFVWR2pMQS1laVhqSlRCMHZQUWhtYUV2VmNpd1ZDWEtrOEdacFEyck1DU3F4Mi12T3I2bDNFaGRfV2dZbnJCM0U1WVJxT2hxZlM0c0I2ZkFwM0JNNkc5WXJNN3VILWRxQkVwNjdiLUJ6LThSTW0yMWxzalBJLVY0SW1CRHNuYWp5ODdMc0liYUdOVFXSAbMBQVVfeXFMTTNMRHRmMmVLQk9VZnhDRmhuTEhHeTBzbzlMNjJId29OR0NlLXo4VVpDdUhYN1lfb1FaTG0wam82TDRjd0JvZWUyYVRBVU1HSlB5Mjhkb042MjdnRkRDNm5mb0hjQThWNnpOM2NaWmhBQ0VNN19IdnhfSFRYUHVNSGpxZXlhbVV5TkZ3QlFySmp5UlNmYndQcTZWMmp6RkVuLTI4RGtzSm5RUE1tOXJzM2VQVzQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMinwFBVV95cUxORFFXWi14T1V6WVFpTFVWR2pMQS1laVhqSlRCMHZQUWhtYUV2VmNpd1ZDWEtrOEdacFEyck1DU3F4Mi12T3I2bDNFaGRfV2dZbnJCM0U1WVJxT2hxZlM0c0I2ZkFwM0JNNkc5WXJNN3VILWRxQkVwNjdiLUJ6LThSTW0yMWxzalBJLVY0SW1CRHNuYWp5ODdMc0liYUdOVFXSAbMBQVVfeXFMTTNMRHRmMmVLQk9VZnhDRmhuTEhHeTBzbzlMNjJId29OR0NlLXo4VVpDdUhYN1lfb1FaTG0wam82TDRjd0JvZWUyYVRBVU1HSlB5Mjhkb042MjdnRkRDNm5mb0hjQThWNnpOM2NaWmhBQ0VNN19IdnhfSFRYUHVNSGpxZXlhbVV5TkZ3QlFySmp5UlNmYndQcTZWMmp6RkVuLTI4RGtzSm5RUE1tOXJzM2VQVzQ?oc=5)
 
 ---
 

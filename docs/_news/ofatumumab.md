@@ -168,6 +168,16 @@ Fuente: [El Litoral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFg0RX
 
 ---
 
+### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
+
+---
+
 ### [«Hackear» la fábrica de proteínas de un cáncer pediátrico muy agresivo: el reto del malagueño Cristian Prieto-García - Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZGJibktiUVdCY0J6c0YxMUVjamg4M2RBOXpVcjdaUF9KZmJzZHdQX2hSWVpBdWZPdk52a3FBRXFBb2dyMmlfY1RKM3FuUmc4eERPU0NsYWdEM2ZXRkFyNnd3U2lFMTJ4bVZhdU9NcUk1NlBuUFFwR21KR2JqUDZYM2R6ay0xazNVM1ZvOXg1R3hnWUVyWU5URWFvZFAyNTN6NHFlWHJQdWZzbEZFbjhHVXdJX01ZNDR4a9IBwgFBVV95cUxNa3Z4cmxWWDRfT2NDa3RKd2ZlV2pDVkFEWFl2VVJncU9zajRwbVdRQTRndExGT0NvUk5Sc2d4cUpjdC0xdXVVU2FuZHFiZjlDcENLb25mXzJVaXc5MGI1MUxQRXlxQ1ctZlA4NmhKVUNEYXp3UDhLYjA1UkxsRlM5dGZnS3E3M3ZuTXdpeG4xREpPTzJ0elJpck5LUGEzU09Cal9UNE9BU2piS0ZfOWh3WF8xckwzUHBaSzgtY0gydlNadw?oc=5)
 
 2026-12-06 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYklKLW
 <span class="news-basis">Relación: “Linfoma folicular” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNEMlVxeFpRZXdMV2xPanJvTDVIZ05FTHdZa01EaDFBamdwZnZrWnljMmdMQVg3WFZDN2lNN0toR0hqZzRvX1Fmd0t5MTE0WWZLNWlidlBZMV9fVVAxLXFaeHpGSjNHYm9IUWdDb2JlMDE3MmdndXBHZ0NSOTBlYk9fNzBKU2c0Njl4NG9JRDliLU91ejlWeTBOM0VTZkRGbjJvUy1xUFNkZFRtdWYtSmJqcXR5NTJxWjVjWm1iSW5qVjZHZktmSHR6U3V0NVpzRF9GRkFqc9IB3AFBVV95cUxOOGFYeHBWTGRuWWV6QlR1Nm5BU3ZCLTdWUklvOGdwQ3lxaGs1MkVWWm5wRmNfTWotVGhEYU9LWll6ZDhDcTRoRGRsZzQ2VHpiSG03UnhvZjNBWEtVX1AxVGdOaks4eTRmaHBGVC1oNzFFc0VwOEdTcmxMM0ZIbWdGam9VSEFJWnJYV1BVNVpFMi10eURydlNCSzYwb2tOMGxKcGhBMVJ1WHVUdzRYdGZ2NGJVbzJPWmJ3ckxOZTViaXlMMHBMTjB3THVXUUFDSC1vX3ptdTZVNTRBcm9Y?oc=5)
-
----
-
-### [Más de 20 hospitales españoles participan en un ensayo con tafasitamab en linfoma folicular - IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXh6TWFhcDlSUnFYYmpNX1dyU3JUYTNYV1ZROGphNl8tTmoyYlFTV1JUVjdhRHl4dnI1TGFibjZoNTZTTGg3SGU3LWxuWlRPeTF0eElzZWowZ1QzbmFSeXRxanowamNoU0NBd2s4YVR0VWhUMkpnOFhhNjdyb2NqMUNZN2RrN1lKODhsRmU2MFdiRDZrZVRDZ2NJSXJDUHZ2WWFzak9IVmhfYTM5TUpDc1NreU9lZ0lsNFlz0gG7AUFVX3lxTE1BeHpNYWFwOVJScVhiak1fV3JTclRhM1hXVlE4amE2Xy1OajJiUVNXUlRWN2FEeXh2cjVMYWJuNmg1NlNMaDdIZTctbG5aVE95MXR4SXNlajBnVDNuYVJ5dHFqejBqY2hTQ0F3azhhVHRVaFQySmc4WGE2N3JvY2oxQ1k3ZGs3WUo4OGxGZTYwV2JENmtlVENnY0lJckNQdnZZYXNqT0hWaF9hMzlNSkNzU2t5T2VnSWw0WXM?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Linfoma folicular</span>
-
-<span class="news-basis">Relación: “Linfoma folicular” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXh6TWFhcDlSUnFYYmpNX1dyU3JUYTNYV1ZROGphNl8tTmoyYlFTV1JUVjdhRHl4dnI1TGFibjZoNTZTTGg3SGU3LWxuWlRPeTF0eElzZWowZ1QzbmFSeXRxanowamNoU0NBd2s4YVR0VWhUMkpnOFhhNjdyb2NqMUNZN2RrN1lKODhsRmU2MFdiRDZrZVRDZ2NJSXJDUHZ2WWFzak9IVmhfYTM5TUpDc1NreU9lZ0lsNFlz0gG7AUFVX3lxTE1BeHpNYWFwOVJScVhiak1fV3JTclRhM1hXVlE4amE2Xy1OajJiUVNXUlRWN2FEeXh2cjVMYWJuNmg1NlNMaDdIZTctbG5aVE95MXR4SXNlajBnVDNuYVJ5dHFqejBqY2hTQ0F3azhhVHRVaFQySmc4WGE2N3JvY2oxQ1k3ZGs3WUo4OGxGZTYwV2JENmtlVENnY0lJckNQdnZZYXNqT0hWaF9hMzlNSkNzU2t5T2VnSWw0WXM?oc=5) · [ConSalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMzRnN2k2WnNQUVdNd1V5ek1aSGloMFZXSmVRRzdsOElMaUN0OUpLZEhYRy02dmUyRVdfcHFHMWc0b2QyY1AtUU4tbUxGOHZhY2FXTHhkVV9YUktnRHJGWnRoU0JtbkxGcWNFM240c0hGUGdUR3ZGYnRXS0o3R2VEMEFLTmtLWHB6eTdsRlJMUEh4UGtVdWtrOXF3cEp6QndRUXZnTjdPa2w0QlE2VHEyeTRDS1ZxMjdUTndvcmxjTG1qOG1QcHVLSE12ZTFrc3JnZ21QaFNR?oc=5)
 
 ---
 

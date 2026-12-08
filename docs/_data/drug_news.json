@@ -3,6 +3,11 @@
     {
       "url": "/news/abatacept/",
       "title": "Noticias sobre Abatacept",
+      "count": 2
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Noticias sobre espondilitis anquilosante (ankylosing spondylitis)",
       "count": 1
     },
     {
@@ -73,12 +78,17 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 20
+      "count": 21
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Noticias sobre fiebre tifoidea (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/aminofilina/": [
@@ -174,12 +184,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/aprepitant/": [
@@ -535,12 +545,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/bronchitis/",
@@ -848,12 +858,12 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "Noticias sobre Dexketoprofen",
-      "count": 12
+      "count": 19
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 8
+      "count": 15
     },
     {
       "url": "/news/headache-disorder/",
@@ -1110,6 +1120,18 @@
       "count": 1
     }
   ],
+  "/drugs/etofenamate/": [
+    {
+      "url": "/news/etofenamate/",
+      "title": "Noticias sobre Etofenamate",
+      "count": 1
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Noticias sobre espondilitis anquilosante (ankylosing spondylitis)",
+      "count": 1
+    }
+  ],
   "/drugs/etoposide/": [
     {
       "url": "/news/etoposide/",
@@ -1326,12 +1348,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 20
+      "count": 21
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "Noticias sobre fiebre tifoidea (typhoid fever)",
+      "count": 1
     },
     {
       "url": "/news/sinusitis/",
@@ -1776,6 +1803,11 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Noticias sobre Moxifloxacin",
+      "count": 2
+    },
+    {
+      "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
+      "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
       "count": 1
     },
     {
@@ -2123,12 +2155,12 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 9
+      "count": 16
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 8
+      "count": 15
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2277,7 +2309,7 @@
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2287,7 +2319,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/safinamide/": [
@@ -2369,12 +2401,12 @@
     {
       "url": "/news/talc/",
       "title": "Noticias sobre Talc",
-      "count": 11
+      "count": 18
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 8
+      "count": 15
     },
     {
       "url": "/news/bronchitis/",
@@ -2480,18 +2512,23 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/tocilizumab/": [
     {
       "url": "/news/tocilizumab/",
       "title": "Noticias sobre Tocilizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/ankylosing-spondylitis/",
+      "title": "Noticias sobre espondilitis anquilosante (ankylosing spondylitis)",
       "count": 1
     },
     {
@@ -2568,6 +2605,18 @@
       "url": "/news/follicular-lymphoma/",
       "title": "Noticias sobre Linfoma folicular (follicular lymphoma)",
       "count": 2
+    }
+  ],
+  "/drugs/vilanterol/": [
+    {
+      "url": "/news/vilanterol/",
+      "title": "Noticias sobre Vilanterol",
+      "count": 1
+    },
+    {
+      "url": "/news/tracheal-stenosis/",
+      "title": "Noticias sobre estenosis traqueal (tracheal stenosis)",
+      "count": 1
     }
   ],
   "/drugs/vinblastine/": [

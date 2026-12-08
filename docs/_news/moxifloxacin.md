@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxifloxacin. 9 indicaciones predichas."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxifloxacin?">
-<strong>Moxifloxacin</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxifloxacin</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ Esta página combina las indicaciones predichas por IA para Moxifloxacin con las
 <li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 gammapatía monoclonal</span></li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>congenital hematological disorder</li>
-<li>hematopoietic and lymphoid system neoplasm</li>
+<li class="indication-matched">hematopoietic and lymphoid system neoplasm<span class="indication-tag">📰 cáncer hematológico</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer hematológico” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
+
+---
 
 ### [¿Qué es la gammapatía monoclonal, enfermedad que padece Federica Quijano? - TV Azteca](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJvem9QWXRQaXFCXzZ1c0xPMjhpYTVaajJTd01LNDJHT0pqVFp6cHBqOU1HaG5CSTRXU1gzZUJpRG9oSXNNMDdhZktkdm9MMTlJUHhDVFpLUjdYTzRLbDY1MWNSNUpESktybjN3VzZCSm1qeHZIeld4WUNLV19xaDRhb2JqWkczeC1MNGhmUFJrVG1jSEtpc0ZlaHJGazN5ZC15QzVNaGpURjltQUtZOE81NXQ?oc=5)
 

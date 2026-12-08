@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Obinutuzumab con las
 
 ## Noticias relacionadas (1)
 
-### [FDA autoriza obinutuzumab para lupus eritematoso sistémico en adultos](https://news.google.com/rss/articles/CBMifkFVX3lxTE9fcW56T2FCRll2azR4S2g4Xy04TlNpbXFyd0Y4Mk1naHB4WWFJNWpxZF8tUjJhUHZDNEtQWDF4RlQzVGpobmpNVDZlc2tyRUx3NWZnamdvRDB6c09TSzBZRzFtUTAyVmhyWUtENVZXcjNUXzNFSWhDUEgxdXNJUQ?oc=5)
+### [FDA aprueba obinutuzumab para el tratamiento del lupus eritematoso sistémico](https://news.google.com/rss/articles/CBMifkFVX3lxTE9fcW56T2FCRll2azR4S2g4Xy04TlNpbXFyd0Y4Mk1naHB4WWFJNWpxZF8tUjJhUHZDNEtQWDF4RlQzVGpobmpNVDZlc2tyRUx3NWZnamdvRDB6c09TSzBZRzFtUTAyVmhyWUtENVZXcjNUXzNFSWhDUEgxdXNJUQ?oc=5)
 
 2026-12-07 <span class="news-drug-tag">Obinutuzumab</span>
 
