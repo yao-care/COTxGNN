@@ -1,7 +1,1432 @@
 {
-  "generated": "2026-12-07T15:25:05.645179+00:00",
-  "count": 303,
+  "generated": "2026-12-08T02:38:09.026112+00:00",
+  "count": 326,
   "news": [
+    {
+      "id": "8f59d86adbed",
+      "title": "UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA",
+      "published": "2026-12-07T22:45:34+00:00",
+      "sources": [
+        {
+          "name": "Uabjo",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "62c3ec6629b3",
+      "title": "FDA autoriza obinutuzumab para lupus eritematoso sistémico en adultos",
+      "published": "2026-12-07T18:44:56+00:00",
+      "sources": [
+        {
+          "name": "CONSULTORSALUD",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fcW56T2FCRll2azR4S2g4Xy04TlNpbXFyd0Y4Mk1naHB4WWFJNWpxZF8tUjJhUHZDNEtQWDF4RlQzVGpobmpNVDZlc2tyRUx3NWZnamdvRDB6c09TSzBZRzFtUTAyVmhyWUtENVZXcjNUXzNFSWhDUEgxdXNJUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "obinutuzumab",
+          "name": "Obinutuzumab",
+          "slug": "obinutuzumab",
+          "url": "/drugs/obinutuzumab/"
+        }
+      ]
+    },
+    {
+      "id": "ff1a3e3cf65b",
+      "title": "Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia",
+      "published": "2026-12-07T11:56:16+00:00",
+      "sources": [
+        {
+          "name": "www.adn40.mx",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f88f12871e6",
+      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
+      "published": "2026-12-07T10:26:44+00:00",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "90d536621797",
+      "title": "Amplían a más productos y marcas la alerta por salmonela en huevos de gallina - Crónica Balear",
+      "published": "2026-12-07T09:32:00+00:00",
+      "sources": [
+        {
+          "name": "Crónica Balear",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c7f32a477cd",
+      "title": "Actualización de noticias médicas del 7 de diciembre: Se detectó cáncer de piel a partir de un pequeño hematoma alrededor de la uña.",
+      "published": "2026-12-07T07:47:29+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0efe5a4d08af",
+      "title": "Dr. Ricardo Diez: Cáncer: un 80 por ciento vinculado a factores ambientales y hábitos de vida - Diario El Telégrafo",
+      "published": "2026-12-07T03:06:00+00:00",
+      "sources": [
+        {
+          "name": "Diario El Telégrafo",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHBaQkF0d0ZseUdsNld4YWROQnJQdnFCampyUXI5Vk5ZbHB3NnJKRlRqVmFLNWpBMWFLdHJpbm5ra0FjMjJNS2JoN0lRaHowWkswaGdaNHpaTzZIUWNvRDV5VUE1eGdxVy1VSldvaW1kUHMyRVpkeV9nNEhCelA2WEgwMlZMY29sYzZET1dsaTVJVVo4YXZXQzMyUjZydTNMNVdfTG1PMVdxT25JLW9WcksyVUxfYklSOGdpTjhrdDdqWU52Qnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51489f6a407e",
+      "title": "Diputada Francisca Bello y su lucha contra el cáncer: “No pido mucho. Sólo tiempo para estar con mi hija” - Diario Financiero",
+      "published": "2026-12-06T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Financiero",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e8920c5036d8",
+      "title": "Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico - Medicina y Salud Pública",
+      "published": "2026-12-06T00:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1707f9deca28",
+      "title": "Agonistas del receptor de GLP-1 y el ojo: algo más de retinopatía y menos glaucoma en un metaanálisis de 142 estudios",
+      "published": "2026-12-05T23:09:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa1p2VC1rT0xnbm5tTTBranFiRVZMTzVNUjZobTQ1Z2RCd0ZkUGRtN3RsMjBRR3l0dFdZTkp6c2M1U0NBdW1OY3VVVVpWS1FKbUZITVRPdkl4REVFU3U4ZEhudXJJcGpLeFl0RHVtT2UtNi1rRzRjYVlpUThOMFZMeXpacDhOWU5QQmdZSHYxbElWMm9SOTdnUnl2M19OMHFOZ2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "glaucoma",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9d6b15ceaaaa",
+      "title": "Intoxicación masiva en un almuerzo solidaria: Investigan un presunto brote de salmonelosis - Perspectiva Sur",
+      "published": "2026-12-05T22:15:46+00:00",
+      "sources": [
+        {
+          "name": "Perspectiva Sur",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmJkSHlZVmt1bUdmZHh5dkVMaGhNc2ZlNl9Zb2xyUERRMU5hVGNTcTB3TWV3eGxkMDA5aTc0Z1BSRTVvNEpHUTJCUTZ2RHZVNWFELXdiSGJpZmNIMEVCQnU4TXFqM1UtaGVsSUdNSEtXY0tJT0ROb2ptdnhnZXJ4cDBuaW0wRWM2YVFBNFR2X2xGclJ0ZTdCUXBlNEpwMWoxUnNRQXZnaVpkOTFEX1hlc0pkaU1aLUoyMnJfMTBJX2I3ckNFVnppMng1UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c578f0d03a2a",
+      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
+      "published": "2026-12-05T21:39:00+00:00",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "retinopatía diabética",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dbcc12c496ce",
+      "title": "Impacto global y nacional de la mortalidad por enfermedades relacionadas con el sida - IFM Noticias",
+      "published": "2026-12-05T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "IFM Noticias",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFd6R1BVM0d5UExpTDA2czcyTTdFdWpyeHIyRV9wWlJxbjFVZy1palZiazJKQ1FobHpRMi1rb0dib0g2ZDh5UTVvY2Y2dldnRmVFY1g5TjdLV3V2SG5rVWQ1MzZHQWRnYWQ2Z245X1N0UlF5cVRzbTctSGlMazl3M21MYVZfWjhPaDI5bHJrdFo0UG1SQU8zYzl2Z3FaVTJBQ3hnMnp3WVlpOXZlZm1hOUVaVXBlZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56822528c75a",
+      "title": "Amplían a más productos y a más marcas la alerta por la presencia de salmonela en huevos de gallina - Tercera Información",
+      "published": "2026-12-04T23:50:00+00:00",
+      "sources": [
+        {
+          "name": "Tercera Información",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYjVVdnlsMTNSMWVmSTJEOEJBdkdEYThiYUVnMnFaY2xEcmNFVjlVWVcwa0RGZmd2WF8yV05Cb2Q1S2tGZnhkekpPRW8tMEhtaUpVQnk4ZDlsSzIzS1RSMUZHNlFhNjBZVkw4ajFxTXE0cmVxY1dJcGQyYWJpYzljNTNUYy0xN3BhdzFGd2xlVDFDYVdTNlNVTkZuTU9YSEM1akF1LTBFZzlOeEpPU056WjE4NEp5dklaTG8zaG1STGQ3T2IwOWRSXzNwejAzTjV5a3NZelNDaFdUNFNTOWl0VDBFSU1LZ09BSWlHajBQRC1VakRiWE9mMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c17ea63acafe",
+      "title": "Ojo seco en la menopausia afecta a 64% de mujeres y sigue infradiagnosticado - Billie Parker Noticias",
+      "published": "2026-12-04T16:31:23+00:00",
+      "sources": [
+        {
+          "name": "Billie Parker Noticias",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzVqOEpmQWhyaDI1SWRybHdCb0pETjNQMVJKaHJqSjgtSHNVeG1Qa0V4eUdPQlZ4WTRiYWdieVBlU0ZsVllnN0wzMFZLS0xDbHZNcUNWYmxSN3NBRG0weExvVlpnR0FfU3d1ejF3ejlsb3B6SnBvWFFrTlJPNEZRY0kzbkdsTlFZRXB2TDRTNjhJQnRkcW9OTkhMTEczR21INTd1RkkxYnJwRmVZWkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd4fd31ba360",
+      "title": "Fuerte concentración de salmonelosis en Salta Capital - Infonoa Salta",
+      "published": "2026-12-04T15:01:58+00:00",
+      "sources": [
+        {
+          "name": "Infonoa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmdXNmhfTk5DSjlERFJKRndzU0sxXzY4VEFqSHhPb3Q1R01yTzNiNDFwY0FOOWp3aWdFTnk2RWdkSnJvVG41ZVVHTENSNmhUS2VJRHdHUjNGYk9wbHFVMjJFdTNaeU9wRDh6bG9TMlNxVkZxcUx6MFMxNVVialVyS291R0hneE9oekHSAY8BQVVfeXFMTWdaMGF6U1NEdnpodUpTRFZpUjg5M3FVU19ZTGhpTkRJbXBWN3NHQ1lVSlBDMzdzMHJ4UDRjQ2ZlOFFlMlZkX0twekZab3luVk9jQnV6dWNJUHNvX1lBZjVJWUE2bTRnWDV6ZEJPSmV1NE03QTBqRk51Wkg3UVpTXzFLSW9wX0U4RV9pREd5MDA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b76b0fb15e0",
+      "title": "Salmonelosis: cómo se contagia, por qué puede complicarse y qué evitar en las fiestas y el calor - Que Pasa Salta",
+      "published": "2026-12-04T14:43:08+00:00",
+      "sources": [
+        {
+          "name": "Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUdIBzgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7ab5b88f5172",
+      "title": "Por qué el 89% de los casos de salmonelosis se concentra en Salta Capital y cómo prevenirla - Que Pasa Salta",
+      "published": "2026-12-04T14:22:35+00:00",
+      "sources": [
+        {
+          "name": "Que Pasa Salta",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVS1WUGhJcEZhSEF2UVJvcU5sWWtCY1M1UDVFTUNYRXJBaFRkbUE2cHhDR2FIdld1M3NqRUpfZTVLT1RaM1dsZlVjWloxenp3aTJpSDlpWndKRlZFLUtDNGlYQVEtNVZfTF9xYWJMTk9wVWxvdFhZVnE1RVkxQWhhVFVOcU9hMklwbEJYOU9qSkk1RDdfLUVIZ2VtOFQ3YmlacVZfTGtwX09GVTgzSjZjVDc4U2s4VzJKTGZjZ3dKN3VBazlONm9RUdIByAFBVV95cUxQVS1WUGhJcEZhSEF2UVJvcU5sWWtCY1M1UDVFTUNYRXJBaFRkbUE2cHhDR2FIdld1M3NqRUpfZTVLT1RaM1dsZlVjWloxenp3aTJpSDlpWndKRlZFLUtDNGlYQVEtNVZfTF9xYWJMTk9wVWxvdFhZVnE1RVkxQWhhVFVOcU9hMklwbEJYOU9qSkk1RDdfLUVIZ2VtOFQ3YmlacVZfTGtwX09GVTgzSjZjVDc4U2s4VzJKTGZjZ3dKN3VBazlONm9RUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a77ba978180",
+      "title": "Fuerte concentración de salmonelosis en Salta Capital: abarca el 89% del total provincial - Agenda Salta",
+      "published": "2026-12-04T09:28:45+00:00",
+      "sources": [
+        {
+          "name": "Agenda Salta",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVjd2YkN2LXJGdGFycjFKcmNpVkh3ejRzbDBsUjhjdjVqMW1qMmN5WkdLU3d1b1hGX2JRZUVIcjRhSHUwdlFfNDdqekhQYmt2MXB0S3dSQlhBOEJwZkRycmtTM1g5Q3VVQzVVMkV1Sm5sT25KOGcxeUl2bV9xS0hmSTZfeWZUU3pYY29uOEJsb1FDblFYdnpBLTJUb2x6UWw4TFMybjR0OHkxVUZtX0l0Mkk3bkdfa2x6NXY4V1ZaNy1ZczllYmxJSlJtS2FjVzkzanozZ1M1UEtYVGZ2?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aaf865d6dcb1",
+      "title": "Diabetes y salud visual: advierten sobre el riesgo en aumento de retinopatía diabética - Así es nuestra vida",
+      "published": "2026-12-04T05:29:22+00:00",
+      "sources": [
+        {
+          "name": "Así es nuestra vida",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWWNhM3JSbW9tWVFkRTR5azJlc0hDRmJGakR5YXB0OUcxYkVWV3lyck9McDBOTzNmSE9sczB6eUJmVGRveGtWc1ZIVGREN21nNVZaai1KaVZlWGlORGljMFpZRmRKeVEtaFlNWkVsQUFDRUxzVjJLdWFEVkpwQjNNWUx6U21sRFExLVhybnhEOWZ3TmNjODhPNzVvcW8xT182V2Nxa1QwYV9DODhXbHhIZWtKdGNYcE95M2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "retinopatía diabética",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78b826672370",
+      "title": "SIDA: de la muerte a la vida - El Obrero",
+      "published": "2026-12-03T23:10:04+00:00",
+      "sources": [
+        {
+          "name": "El Obrero",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0a674db4ab0",
+      "title": "Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero",
+      "published": "2026-12-03T22:03:00+00:00",
+      "sources": [
+        {
+          "name": "El Vocero - El Vocero",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b5f2000d222",
+      "title": "El mundo contra el sida, ¿avanza o retrocede?",
+      "published": "2026-12-03T20:12:43+00:00",
+      "sources": [
+        {
+          "name": "Granma",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0pHRFdzTEJ3eExLX0RjVzhPOTVzQXR5U2c2NWVjYzdaWFY5VUZaRmtYeTgyVkVjYTN2NFdrdDl6dTUwak5YeWJTTDE1eGVXOXlGaEI3N3AwVnZKaFoteE43c2h2X2R0QXJDeVJFckZad3pyeHVjaUg5ck9mZ0pvM2lWQ2dKUDZiSzRfLVc4RTl4Um1uam8zaXhjcTFDdjNfTkZN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "54828707e665",
+      "title": "Salmonelosis en Salta: se notificaorn 36 casos en lo que va del año - Cuarto Poder",
+      "published": "2026-12-03T19:18:05+00:00",
+      "sources": [
+        {
+          "name": "Cuarto Poder",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE1IRDBjLUxwcUtjLWJUYUdKaGRYRG0zNEdFczlSVFhXQ2Izc2g5QkNQQTg2cUJCeEl4NENPVEpFNTBLZmQxN2Vfa1Y1QWo3NDViQXRLdXJFS3h6R3FfNVNWMElNYjY1Ri1oS1VNZzVXLXBGcXNHUDJsVUxsWVc3ZXNaUGNOU0xVTHB3Nm15R3pOcTlFd0V2WDlVWkx3S2hk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c44cf7ba44b8",
+      "title": "Archivan la investigación a Bolsonaro por asociar la vacuna contra la covid con el sida",
+      "published": "2026-12-03T17:45:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3V0SFVLMUVVSlRZT0RTSFA3My0wN0V0UVlPRjhRQUg3c2RHblM1WklaRy0tS1VFcVV2d05qSVNQNmNmcHJNdGJaUERHdEY3RTZBQko5LW5zQkFyajRMQWdkanpHek1Yd1FJaVFjV0hCUnlxUEE2TDlHRjJELUkya1dlMXU2VVVFR2Etc3RycDRLNkZEN3J1Q0U2SG54ZVBkXzFCSlFVTlZwSTRnbzhLWkFaSjJ5aGhrU1htU0Q3Y2VOWFlxZS1rem44LWhPaEtXa0VVOENYONIB8gFBVV95cUxPN1I3RXdHNjlHY19hbUZOcmFwTkozdUNQOXhoRUJ2U2FwcEVOaUQ4N0tRRDdJM2hNdm0zSWljNTM3VlYzTG85dWNWb1B3eVlTdWRrRHZoRkdBcnFtOXVnOGxDb19yZmRxU0NxV3E4OU9SREZJVkc5YTl4ckt4dHJkdGdqcFlyemJ4eExNMW5od2l6Nk5KZmlyYWJPVXFLT0R6d3VZQ0pkU1F5ZzlRNnd3aE0xc2I4QXd4bUxLNGV2Mld0aXAycnBRbGR6cHZmdDU0SzVCdWJ1ZUtJQkRkY2RzeU00d01wWGRaS0hhMkZFY0o4Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1dce6002b66b",
+      "title": "La Educación como Factor para Combatir el VIH/SIDA - La Crónica de Hoy",
+      "published": "2026-12-03T15:16:24+00:00",
+      "sources": [
+        {
+          "name": "La Crónica de Hoy",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVA5RGhtYTJ6NTg3VFRJclFxdUdQRy1uaGYxSGxScWpjTGNIbGlZeUFUazhfZmQ4TDJRdmVDczRGYTY5czhad1ZDOFF0V0IyajBINTNsRnBzZlliTzRHZV9TYXB6ZjBCbjNLUnBlZTNPUUhnbkdHNkZaek9TQng3MHlwbDl4M2wyUVBNZmhmajFiZkNWVnk0UXgwaFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5b8f2d32733",
+      "title": "Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve",
+      "published": "2026-12-03T12:12:50+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "sequedad ocular",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b108d97df020",
+      "title": "¿Puede el agua transmitir salmonela? Un estudio investiga una variante emergente de la bacteria en Europa - El Confidencial",
+      "published": "2026-12-03T11:59:00+00:00",
+      "sources": [
+        {
+          "name": "El Confidencial",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bcacb34a2b85",
+      "title": "Todavía podemos poner fin al sida en 2030 - El Peruano",
+      "published": "2026-12-03T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "El Peruano",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhfQlBuTldrbzNPTl9MeGFTdHVTR25xQjRrRW1kYklCTTNxNFdNb3ViOHdjZDlBYkh5UjNSODc4LXFJRER6RlFneEVIblZLUG05MVJVdGNveDF3Ym84R19tSl9nN3dVcGVMVGhEZzlzVXpWeTZtSDQxMGQzbXBFdzNlZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e187317abcbf",
+      "title": "Ilumina Gobierno del Estado de rojo palacio de gobierno en el marco del Día Mundial del Sida - Gobierno del Estado de Morelos",
+      "published": "2026-12-03T00:52:35+00:00",
+      "sources": [
+        {
+          "name": "Gobierno del Estado de Morelos",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTldIbnZRZ3I5aEtrYnhnUmVuaXpUeXFVWTNoQ0tmeGxCR0Q4OGJIMGZEUFZNYWg4UHBST3VwcXVkMWR5Y0tIcUF1cnRaZ3R2azVaR0t6OENwOFo0TkJPMllyY3JCWUVrdHg0dGQ3UTdyRWNicHRUNk1tV1lwU0k2LS13dHhhNEhZMlk0SjkzUzdUeEVqWW1hcmNGZ0E5a29tbE5hcHFObGt4NUt6bkswUy1FRnVreVNhcTZRUzhUZFRraHVKUDljV0pabWZhQlVlNVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53e6cc18ab95",
+      "title": "➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció",
+      "published": "2026-12-02T23:58:47+00:00",
+      "sources": [
+        {
+          "name": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "943c0b90b2d5",
+      "title": "Cómo actuar ante la alerta sanitaria por salmonela - Radio Popular de Bilbao",
+      "published": "2026-12-02T09:19:35+00:00",
+      "sources": [
+        {
+          "name": "Radio Popular de Bilbao",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adf11d13ea26",
+      "title": "Cómo hacer en casa una mayonesa saludable y sin riesgo de salmonela - El Debate",
+      "published": "2026-12-02T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc977f75610f",
+      "title": "01 de diciembre, Día Mundial de la Lucha Contra el Sida · ENfoque - Enfoque Noticias",
+      "published": "2026-12-01T14:26:10+00:00",
+      "sources": [
+        {
+          "name": "Enfoque Noticias",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8b8ff4b8bbe",
+      "title": "VIH: 45 años del “paciente cero” de sida que nunca fue tal - La Vanguardia",
+      "published": "2026-12-01T14:08:08+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd8f588922de",
+      "title": "VIH y Sida: El Desafío de Detectar a Tiempo y Garantizar el Acceso al Tratamiento",
+      "published": "2026-12-01T12:44:23+00:00",
+      "sources": [
+        {
+          "name": "N+",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFOb0JGcEtUSmF1dTJSb0JzQ3o5bHBJREZ5bWxOUEF5d1pBNnhNbFZ0T0xJT2ktaGxOOHpmeFdUQ1pucXk0blNSWjJQOWloT0p4bTBuX2hGd21GS0hyWEt5SHBUUmM4ZW1ROG1VZ2ltcFA2cFI2M3VmTGpjZmRteEtBa1lFVkczOUdvdVpESG1mWXU3dHF6LS1oQ3N0TkgwOUw1N015ODlNMUF2LVZWRGlmR0dWX2RrcTJTLUNKbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf849b197e87",
+      "title": "VIH y sida, historia de otra pandemia - Señal Memoria · RTVC",
+      "published": "2026-12-01T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Señal Memoria · RTVC",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WQmtWc3hlaUF1ZmFwNVgwbVF1Y0oxZS10c25sNGxnT1g2MHpETGdjbDlKQUEwMVY3UXRtUWtnaUFOT1Q4NFQ5NzBuWE9FOEs5S1lWTjBONmYxcGp6b2pRN2JPUVd1MS02UWNKZkVIRzljU0tEN19WODE4M3U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4feed1216a59",
       "title": "Plan Navidad 2026 refuerza seguridad en Nariño - Diario del Cauca",
@@ -619,51 +2044,6 @@
         {
           "name": "Caracol Radio",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVV9lNEdmZzEtbFNJRmRsRTBIVkF3aTI1RG9oQ1NNc3pLTUJmNzFZMm01R0k1SVZ2YzYzSU9FN3JfYTZpaWJiVW9IdGNaQ1NqQ3JqQ0hud1l5cHA4cU5CaE9scFkydDlScGN1anBLVkJKYlh0eEM3a3p5Rlp3VTU1MUZUQ1dmeTIweEtYN08xdVVNR2p2TjVVMVZGblE4UEtJVEJrSHFGOWRmM0pGY0xPcmZESGtXQTY1TTBNbVBLNUlvZDFsclB2Ynk3d3DSAeABQVVfeXFMT0ZwRnpZME5aSW5yRjJKajlTT2dEZ0dVaWllVVg1RmZCNGdSeGpnVmwtRklLbTUyalNBQnc5MnpIZ21ndzd5TkhYMHZKREdDd0V2VHg1aHFiUkVzLThHMl9kODlnNGN0U2dDZy02ZDdOMGdWeFpXdDdZcTcxTXFMWXhBTTE3TWVmSkVqdFA1ekdXU1FEQ0RSR1IwYVRNUS1SX1lEOHJxbU9ybFVaWllTbXdJNmVkTWpNOHhVcjBCWnRiTDZjaHJKWnpReXJyODV1ekFtYnFhNUdDTGVjVjRERVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5f88f12871e6",
-      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
-      "published": "2026-12-07T10:21:47+00:00",
-      "sources": [
-        {
-          "name": "Diariofarma",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5"
         }
       ],
       "keywords": [
@@ -4044,31 +5424,6 @@
       ]
     },
     {
-      "id": "d8b8ff4b8bbe",
-      "title": "VIH: 45 años del “paciente cero” de sida que nunca fue tal - La Vanguardia",
-      "published": "2026-12-01T14:08:08+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c8595e3d0370",
       "title": "\"Tengo esquizofrenia y sigo conduciendo\". Sólo el 0,63% de los conductores declara una enfermedad mental al renovar el carnet",
       "published": "2026-12-01T12:32:20+00:00",
@@ -6039,41 +7394,6 @@
               "slug": "midodrine",
               "name": "Midodrine",
               "url": "/drugs/midodrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c578f0d03a2a",
-      "title": "Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca",
-      "published": "2026-12-05T21:39:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "retinopatía diabética",
-          "related_drugs": [
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
             }
           ]
         }
@@ -13720,91 +15040,6 @@
       ]
     },
     {
-      "id": "78b826672370",
-      "title": "SIDA: de la muerte a la vida - El Obrero",
-      "published": "2026-12-03T23:10:04+00:00",
-      "sources": [
-        {
-          "name": "El Obrero",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGMtMjRTREVibTNzUXB5MEctMmQ1N3k0b0dLQnBUUDNGRUJCZGgwOFJONnUtcjZsWi1kT0NOeDVYVWctc1pRQ2U2a0dLMERXRXhkaWFISUpXdlU5WWJmajFNMkx4VDNfZGxEenE0ZFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d0a674db4ab0",
-      "title": "Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero",
-      "published": "2026-12-03T22:03:00+00:00",
-      "sources": [
-        {
-          "name": "El Vocero - El Vocero",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1b5f2000d222",
-      "title": "El mundo contra el sida, ¿avanza o retrocede?",
-      "published": "2026-12-03T20:12:43+00:00",
-      "sources": [
-        {
-          "name": "Granma",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0pHRFdzTEJ3eExLX0RjVzhPOTVzQXR5U2c2NWVjYzdaWFY5VUZaRmtYeTgyVkVjYTN2NFdrdDl6dTUwak5YeWJTTDE1eGVXOXlGaEI3N3AwVnZKaFoteE43c2h2X2R0QXJDeVJFckZad3pyeHVjaUg5ck9mZ0pvM2lWQ2dKUDZiSzRfLVc4RTl4Um1uam8zaXhjcTFDdjNfTkZN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "91a6af891c5c",
       "title": "Salmonelosis en Salta: el 89% de los casos se concentra en Capital - Aries On Line",
       "published": "2026-12-03T18:17:46+00:00",
@@ -13919,101 +15154,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1dce6002b66b",
-      "title": "La Educación como Factor para Combatir el VIH/SIDA - La Crónica de Hoy",
-      "published": "2026-12-03T15:16:24+00:00",
-      "sources": [
-        {
-          "name": "La Crónica de Hoy",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVA5RGhtYTJ6NTg3VFRJclFxdUdQRy1uaGYxSGxScWpjTGNIbGlZeUFUazhfZmQ4TDJRdmVDczRGYTY5czhad1ZDOFF0V0IyajBINTNsRnBzZlliTzRHZV9TYXB6ZjBCbjNLUnBlZTNPUUhnbkdHNkZaek9TQng3MHlwbDl4M2wyUVBNZmhmajFiZkNWVnk0UXgwaFY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c5b8f2d32733",
-      "title": "Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve",
-      "published": "2026-12-03T12:12:50+00:00",
-      "sources": [
-        {
-          "name": "ConSalud",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "sequedad ocular",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b108d97df020",
-      "title": "¿Puede el agua transmitir salmonela? Un estudio investiga una variante emergente de la bacteria en Europa - El Confidencial",
-      "published": "2026-12-03T11:59:00+00:00",
-      "sources": [
-        {
-          "name": "El Confidencial",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }
@@ -14145,81 +15285,6 @@
       ]
     },
     {
-      "id": "bcacb34a2b85",
-      "title": "Todavía podemos poner fin al sida en 2030 - El Peruano",
-      "published": "2026-12-03T10:00:00+00:00",
-      "sources": [
-        {
-          "name": "El Peruano",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhfQlBuTldrbzNPTl9MeGFTdHVTR25xQjRrRW1kYklCTTNxNFdNb3ViOHdjZDlBYkh5UjNSODc4LXFJRER6RlFneEVIblZLUG05MVJVdGNveDF3Ym84R19tSl9nN3dVcGVMVGhEZzlzVXpWeTZtSDQxMGQzbXBFdzNlZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e187317abcbf",
-      "title": "Ilumina Gobierno del Estado de rojo palacio de gobierno en el marco del Día Mundial del Sida - Gobierno del Estado de Morelos",
-      "published": "2026-12-03T00:52:35+00:00",
-      "sources": [
-        {
-          "name": "Gobierno del Estado de Morelos",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTldIbnZRZ3I5aEtrYnhnUmVuaXpUeXFVWTNoQ0tmeGxCR0Q4OGJIMGZEUFZNYWg4UHBST3VwcXVkMWR5Y0tIcUF1cnRaZ3R2azVaR0t6OENwOFo0TkJPMllyY3JCWUVrdHg0dGQ3UTdyRWNicHRUNk1tV1lwU0k2LS13dHhhNEhZMlk0SjkzUzdUeEVqWW1hcmNGZ0E5a29tbE5hcHFObGt4NUt6bkswUy1FRnVreVNhcTZRUzhUZFRraHVKUDljV0pabWZhQlVlNVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "53e6cc18ab95",
-      "title": "➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció",
-      "published": "2026-12-02T23:58:47+00:00",
-      "sources": [
-        {
-          "name": "Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "70d3cc6cdcc1",
       "title": "(Video) Realizan en Perú jornada preventiva en Día Mundial de Lucha contra el Sida",
       "published": "2026-12-02T22:39:33+00:00",
@@ -14239,41 +15304,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "943c0b90b2d5",
-      "title": "Cómo actuar ante la alerta sanitaria por salmonela - Radio Popular de Bilbao",
-      "published": "2026-12-02T09:19:35+00:00",
-      "sources": [
-        {
-          "name": "Radio Popular de Bilbao",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }
@@ -14309,41 +15339,6 @@
               "slug": "pegfilgrastim",
               "name": "Pegfilgrastim",
               "url": "/drugs/pegfilgrastim/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "adf11d13ea26",
-      "title": "Cómo hacer en casa una mayonesa saludable y sin riesgo de salmonela - El Debate",
-      "published": "2026-12-02T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "El Debate",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUhZZzVISjcxVUlvQXh3TFZWMnV4amNfczRfb242cFFZUGVBQmxBOEFkekhWcENmc21lOVF4ZUs0dU9pVVdTcUxfS1ZJd2Z4ZFhEazd0ZW9tSHNEWHNFdzVGN3BRaFVHMU40RDdmU3lvQzcxUlQ4bklwRWZjaWhSMzlZYkpqQXJzZTNCUzZWUWxOYURudTBIdDVkTUNZRDd3X0pYdnBFVDdMRE1QOFotVTdua1pzdjBxYWFR0gHDAUFVX3lxTE15UEN6bm92Q3M0ODhNM0dtcmVDMVJVVXl1cXUyTnRhZk1uTkJoSnBMYmlscjJ4NFlBd2lSdGNSb3EtQVdiUFRBSVd1aExBQ0k5Z1pMUDBsaGVKUVVwY04zaU9TSldOUENDUXhjVmhUTTV1TzZjTGw2T2QyOGtJWXdLX2R6REJsd3IyaERQY3JTNWI0ZW5uZzhLeTdOVGhvbjdqNzRyN1IwTWZ2aU51ZEdVZzBUa3BYT3VmZWk3MF9vWlgzcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }

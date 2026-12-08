@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ribociclib. 4 indicaciones predichas."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Ribociclib
@@ -65,6 +65,26 @@ Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLW
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1OGRmM0dKdVNTbFBkTHkzUll1UGJTWUNiMkZhakZHZk1ta0NHNUNOOVRvbUx4ekstS2xFZzVDNExtUXVpS1FFeDJtRXJ0bWg0RUJSd1VMOEo1QVRtM0w5OF9SNXdEZnVVdmxPUFVpamRuSVJ1Q3VPQWlPLWxHYUFwMjFleVQyVHJ1VmV6MnkzdEM4UDlhb0hUREFSLTJrazhaUVZ2Mno2UEpmb2p5RTg1SDJZeUVvN9IB1wFBVV95cUxNZkVVN25BWVdkZkk0WUVRaDV4bUJmbW5Qb1RjMW5pcUhCb3JzcktXNXB5enhacW9uSlVuMkVDNDRkb2ZJaVFZdDJVbzNpWF9pYWQtQ2tZZXQxcjQxVFNRcFVyYnR4eFVVTVUzOGtNQzRrOVFYaW85VFFIeHRXOHdwNzktc05aTjUxV3BQWHhiQXBJdUd6bC05TlRFeFMweUZSV2dXX2lRczdicHB5RmVmVldnMS1NM3U1R1NJSGRDWlNLLXRmc3RLay10NnV2aEJFOXduUS1Jaw?oc=5)
+
+---
+
+### [Actualización de noticias médicas del 7 de diciembre: Se detectó cáncer de piel a partir de un pequeño hematoma alrededor de la uña.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
+
+---
+
+### [Dr. Ricardo Diez: Cáncer: un 80 por ciento vinculado a factores ambientales y hábitos de vida - Diario El Telégrafo](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHBaQkF0d0ZseUdsNld4YWROQnJQdnFCampyUXI5Vk5ZbHB3NnJKRlRqVmFLNWpBMWFLdHJpbm5ra0FjMjJNS2JoN0lRaHowWkswaGdaNHpaTzZIUWNvRDV5VUE1eGdxVy1VSldvaW1kUHMyRVpkeV9nNEhCelA2WEgwMlZMY29sYzZET1dsaTVJVVo4YXZXQzMyUjZydTNMNVdfTG1PMVdxT25JLW9WcksyVUxfYklSOGdpTjhrdDdqWU52Qnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Diario El Telégrafo](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHBaQkF0d0ZseUdsNld4YWROQnJQdnFCampyUXI5Vk5ZbHB3NnJKRlRqVmFLNWpBMWFLdHJpbm5ra0FjMjJNS2JoN0lRaHowWkswaGdaNHpaTzZIUWNvRDV5VUE1eGdxVy1VSldvaW1kUHMyRVpkeV9nNEhCelA2WEgwMlZMY29sYzZET1dsaTVJVVo4YXZXQzMyUjZydTNMNVdfTG1PMVdxT25JLW9WcksyVUxfYklSOGdpTjhrdDdqWU52Qnc?oc=5)
 
 ---
 
@@ -155,6 +175,16 @@ Fuente: [Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZG
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
+
+### [Diputada Francisca Bello y su lucha contra el cáncer: “No pido mucho. Sólo tiempo para estar con mi hija” - Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMinwFBVV95cUxORFF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxNYklKLWNEZXhJVjNtbi1tYUdrVjJLSkNMQWlrdG5NV0h6S3p5LWRkWUtfZm1ZUW4xb21yZFgtMUdtZWM1cUhTdXM5Z01CR2FjTGljTnU5WUEtMWJvekw0NW1wS254cmhvVHRROE11NnY3cHZGSE5SZEx6aUtyZnN0d1RITGxIRkcyRzJub1dab1RycWtSNDRjNjAyOA?oc=5)
-
----
-
-### [Propuesta para ampliar la lista de medicamentos raros, incluyendo tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPenJXcnNmTzA3dEhsUG1zM1VEb1hzMVpUanIwZHdNRml3al9DN196S1RtUDlScWdtVnM1TVk4SUtQMElpd3NEMHo3cEJCSnFTRi0wM1dSbWtlWXJjb2Eyby13WHVvZXdYTWdLMlAyTlhSdXNRblFxX05BRi1za3Z3ZUtPYzRhenE3UW9IQ3lnS0x2NzFLbV9r?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPenJXcnNmTzA3dEhsUG1zM1VEb1hzMVpUanIwZHdNRml3al9DN196S1RtUDlScWdtVnM1TVk4SUtQMElpd3NEMHo3cEJCSnFTRi0wM1dSbWtlWXJjb2Eyby13WHVvZXdYTWdLMlAyTlhSdXNRblFxX05BRi1za3Z3ZUtPYzRhenE3UW9IQ3lnS0x2NzFLbV9r?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU0yN0VSU200THh6d0tFTmRLLTdnRG9wYVYtdm5taFlWbXloaEpSVVlqVFZzbUd0VW1oazNyOThfUnN5S1oyZWgzUWg3TnNLR2dzODJ4REdEMkVDVi1sZWxYVEVhSUx3YTJSNk95Y3RMc0xha1R4T0s0MUVrdTdsY0xPNGk2V19PaTBRV3FadFB6U2s?oc=5)
-
----
-
-### [El epigenoma revela nuevas claves para comprender y tratar la leucemia mieloide aguda](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXpseEU2UWtneG1mNDdLMGE4LTU0MHRIWm9lV1dNamJ1TEkzcnBPM3JsaDA3QjdEZFY5VkFybXRTLWtOcjM5RXN5RUQxUGNSY0VUYXhlMHA3VTczMkJzbkJrQkhQU2ZqQVhQRXFmUTZRS3hLN1o0VXNENlVjU24yd0NsaEtuQm40TnJJQVR5QjV4RHduZTQxaVpvR3hWN052eVV5aGZ5djFlcUdjMDNzQlhubXVDQzVLSE84MklmbVM3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXpseEU2UWtneG1mNDdLMGE4LTU0MHRIWm9lV1dNamJ1TEkzcnBPM3JsaDA3QjdEZFY5VkFybXRTLWtOcjM5RXN5RUQxUGNSY0VUYXhlMHA3VTczMkJzbkJrQkhQU2ZqQVhQRXFmUTZRS3hLN1o0VXNENlVjU24yd0NsaEtuQm40TnJJQVR5QjV4RHduZTQxaVpvR3hWN052eVV5aGZ5djFlcUdjMDNzQlhubXVDQzVLSE84MklmbVM3?oc=5)
-
----
-
-### [Colecta en Hermosillo apoyará a niño con cáncer mediante reciclaje - El Imparcial](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTJnM3kySnAxbEJKWHZjbUJIdU5PaHVIa3N2aFFoLWhERTdNS2E4S2g1OHB4aTNhdXBpQUFhb1YyYnhwTi0xMTdsc19oTE1NVjZpZUNrRGlmOFZHVTNDaS1URkhhT29sY0FXaVJVMHU1eWNwZjZIZzFSb0tNWUhIb2M3X2J1ajRJZzlrVDgyN2FlNVltT1BpeG4wS3RXSjJUTzhWNXpOWEx6alAxakJiSjFicHRhc0tvRHdtMVV30gHYAUFVX3lxTFBXb09PVk55VS1SMHF4c1hpM2JWWE5vQUhWMy1qd0FuLVp0dTE3ekJhWWllcWU2clo3Wk1sUk56LVhiOFVMenlaZjhLWHNvMEdTaEZEa0lpNjFyZm12dmlCcjRvQ29Yc3JFcm9ObHFnYm9yVFcyS2N5S08yeVNhM0k3Ml9vY19VeU1KWkw0MzFoSVdEbnVTS0NZRktpMDRZQXN0WEFxbGl5bUFzWkV2V0tLY1Q3OTNuSTMtbS1wNjVya3FHRFdzY1l5VXJEaWdnXzBEMFhxdkJOdg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTJnM3kySnAxbEJKWHZjbUJIdU5PaHVIa3N2aFFoLWhERTdNS2E4S2g1OHB4aTNhdXBpQUFhb1YyYnhwTi0xMTdsc19oTE1NVjZpZUNrRGlmOFZHVTNDaS1URkhhT29sY0FXaVJVMHU1eWNwZjZIZzFSb0tNWUhIb2M3X2J1ajRJZzlrVDgyN2FlNVltT1BpeG4wS3RXSjJUTzhWNXpOWEx6alAxakJiSjFicHRhc0tvRHdtMVV30gHYAUFVX3lxTFBXb09PVk55VS1SMHF4c1hpM2JWWE5vQUhWMy1qd0FuLVp0dTE3ekJhWWllcWU2clo3Wk1sUk56LVhiOFVMenlaZjhLWHNvMEdTaEZEa0lpNjFyZm12dmlCcjRvQ29Yc3JFcm9ObHFnYm9yVFcyS2N5S08yeVNhM0k3Ml9vY19VeU1KWkw0MzFoSVdEbnVTS0NZRktpMDRZQXN0WEFxbGl5bUFzWkV2V0tLY1Q3OTNuSTMtbS1wNjVya3FHRFdzY1l5VXJEaWdnXzBEMFhxdkJOdg?oc=5)
 
 ---
 

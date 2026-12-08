@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lenvatinib. 5 indicaciones predichas."
 permalink: /news/lenvatinib/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Lenvatinib
@@ -66,6 +66,26 @@ Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLW
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1OGRmM0dKdVNTbFBkTHkzUll1UGJTWUNiMkZhakZHZk1ta0NHNUNOOVRvbUx4ekstS2xFZzVDNExtUXVpS1FFeDJtRXJ0bWg0RUJSd1VMOEo1QVRtM0w5OF9SNXdEZnVVdmxPUFVpamRuSVJ1Q3VPQWlPLWxHYUFwMjFleVQyVHJ1VmV6MnkzdEM4UDlhb0hUREFSLTJrazhaUVZ2Mno2UEpmb2p5RTg1SDJZeUVvN9IB1wFBVV95cUxNZkVVN25BWVdkZkk0WUVRaDV4bUJmbW5Qb1RjMW5pcUhCb3JzcktXNXB5enhacW9uSlVuMkVDNDRkb2ZJaVFZdDJVbzNpWF9pYWQtQ2tZZXQxcjQxVFNRcFVyYnR4eFVVTVUzOGtNQzRrOVFYaW85VFFIeHRXOHdwNzktc05aTjUxV3BQWHhiQXBJdUd6bC05TlRFeFMweUZSV2dXX2lRczdicHB5RmVmVldnMS1NM3U1R1NJSGRDWlNLLXRmc3RLay10NnV2aEJFOXduUS1Jaw?oc=5)
+
+---
+
+### [Actualización de noticias médicas del 7 de diciembre: Se detectó cáncer de piel a partir de un pequeño hematoma alrededor de la uña.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
+
+---
+
+### [Dr. Ricardo Diez: Cáncer: un 80 por ciento vinculado a factores ambientales y hábitos de vida - Diario El Telégrafo](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHBaQkF0d0ZseUdsNld4YWROQnJQdnFCampyUXI5Vk5ZbHB3NnJKRlRqVmFLNWpBMWFLdHJpbm5ra0FjMjJNS2JoN0lRaHowWkswaGdaNHpaTzZIUWNvRDV5VUE1eGdxVy1VSldvaW1kUHMyRVpkeV9nNEhCelA2WEgwMlZMY29sYzZET1dsaTVJVVo4YXZXQzMyUjZydTNMNVdfTG1PMVdxT25JLW9WcksyVUxfYklSOGdpTjhrdDdqWU52Qnc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Diario El Telégrafo](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHBaQkF0d0ZseUdsNld4YWROQnJQdnFCampyUXI5Vk5ZbHB3NnJKRlRqVmFLNWpBMWFLdHJpbm5ra0FjMjJNS2JoN0lRaHowWkswaGdaNHpaTzZIUWNvRDV5VUE1eGdxVy1VSldvaW1kUHMyRVpkeV9nNEhCelA2WEgwMlZMY29sYzZET1dsaTVJVVo4YXZXQzMyUjZydTNMNVdfTG1PMVdxT25JLW9WcksyVUxfYklSOGdpTjhrdDdqWU52Qnc?oc=5)
 
 ---
 
@@ -156,6 +176,16 @@ Fuente: [Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZG
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
+
+---
+
+### [Diputada Francisca Bello y su lucha contra el cáncer: “No pido mucho. Sólo tiempo para estar con mi hija” - Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
 
 ---
 
@@ -506,36 +536,6 @@ Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTJn
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Telemundo Chicago](https://news.google.com/rss/articles/CBMi6wFBVV95cUxObTFqbGZucG5UYVpwZWx5Y2UwMTBQZVQzUDVJSDBwdV9DTjJkY09lWGJHT3VCR1BfcDhZNkU4YzR6Y1pFYy1ySXl6VlFBR0hwckhyT1E5dnRzV0dMOGVxN1Y5VVh2bmtfbWh2dFBRdk1CeWNidXdkREVNa3lxb1JrQzBMZDk4bF9fMHJPcmhUeDhRYnAtX1lVVWF1NFJHU0FpczRaREFaVEptS2MxY0NHR0pZZWFfM2lUM2lkSUlaUGdPOTAyOV9uLWxQQUtrWTJEVGVSZnpoVFh5blFzVVU4d0hWZ0FtWTF0N1dv0gHzAUFVX3lxTE5Kb01pQm5GVVFOYnRoUXJ0WGhWcm5lWUM1ano4MFczMXRvcmdlY2hfSGRuZHJ6VTEyb2VkQ0psWldVb0U3UEpGeGtsS1lnbWtmUFg3YWFRR3NORWszZGhvUzVaTUZiWGRsS0c2YUlsdlhSM1RUMzdmd1JyZExzX0FFSTVVX2hJLTZKV01YMVF1bTJhYlphcWxLTjRHYkw2SExHZlM1emM4THRteWoyOUt0cXp3d2RXYTRfOXNrc3JRUGxzZHFFYjhiMS1MYjlGQVptY2R1QnVIUFJ3bWNRajlDNWtSd3BMNXdRbFhaRXNMUUtjdw?oc=5)
-
----
-
-### [¿Se puede confiar en la IA para detectar el cáncer de piel? - El Debate](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHZIa3VZam8wNTB4ZkJ1SFZIemlXMzVWS3FFSnlfLTRvVkNiaS1NbHhUZ0dGSWMzVzItd0tIUk1UdWJIX2Y1UC1vbklRVW1ULUlaWW1kZGFDcmtSaXJUcHkxaDdsd28xeG12c0lfS2gyNEFIOUtsNjRWYm9Ib0pQN1ZCOEZkVXM4OEp6MGtObU50d2xOVUdTYTBzLUlPVGZ4VGhtSHFGenM3MVnSAbABQVVfeXFMUE5MU0MtYkFjVjFncmhSN3E1em02aE5DNTBxT19kYTNnT0o4TTh2SVd6ZVA5NXRvb2o5RHJNM19DcHM3YXdVZU9SVE95XzMzbVhMbjZqLWg3b0tVQU1udTNBd00xTGUyUzM0aTRzRW9MN3JqMU1nbTI0S0hhXzVoX1FmQmNmMVBVUDZialc2UjcwVzBOLVUwcmpGcFRBZHJZeXNncmJldGhpOFZyWTF0S1k?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
-
-Fuente: [El Debate](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHZIa3VZam8wNTB4ZkJ1SFZIemlXMzVWS3FFSnlfLTRvVkNiaS1NbHhUZ0dGSWMzVzItd0tIUk1UdWJIX2Y1UC1vbklRVW1ULUlaWW1kZGFDcmtSaXJUcHkxaDdsd28xeG12c0lfS2gyNEFIOUtsNjRWYm9Ib0pQN1ZCOEZkVXM4OEp6MGtObU50d2xOVUdTYTBzLUlPVGZ4VGhtSHFGenM3MVnSAbABQVVfeXFMUE5MU0MtYkFjVjFncmhSN3E1em02aE5DNTBxT19kYTNnT0o4TTh2SVd6ZVA5NXRvb2o5RHJNM19DcHM3YXdVZU9SVE95XzMzbVhMbjZqLWg3b0tVQU1udTNBd00xTGUyUzM0aTRzRW9MN3JqMU1nbTI0S0hhXzVoX1FmQmNmMVBVUDZialc2UjcwVzBOLVUwcmpGcFRBZHJZeXNncmJldGhpOFZyWTF0S1k?oc=5)
-
----
-
-### [¿Se puede confiar en la IA para detectar el cáncer de piel? - El Debate](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkxTQy1iQWNWMWdyaFI3cTV6bTZoTkM1MHFPX2RhM2dPSjhNOHZJV3plUDk1dG9vajlEck0zX0Nwczdhd1VlT1JUT3lfMzNtWExuNmotaDdvS1VBTW51M0F3TTFMZTJTMzRpNHNFb0w3cmoxTWdtMjRLSGFfNWhfUWZCY2YxUFVQNmJqVzZSNzBXME4tVTByakZwVEFkcll5c2dyYmV0aGk4VnJZMXRLWdIBsAFBVV95cUxQTkxTQy1iQWNWMWdyaFI3cTV6bTZoTkM1MHFPX2RhM2dPSjhNOHZJV3plUDk1dG9vajlEck0zX0Nwczdhd1VlT1JUT3lfMzNtWExuNmotaDdvS1VBTW51M0F3TTFMZTJTMzRpNHNFb0w3cmoxTWdtMjRLSGFfNWhfUWZCY2YxUFVQNmJqVzZSNzBXME4tVTByakZwVEFkcll5c2dyYmV0aGk4VnJZMXRLWQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
-
-Fuente: [El Debate](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkxTQy1iQWNWMWdyaFI3cTV6bTZoTkM1MHFPX2RhM2dPSjhNOHZJV3plUDk1dG9vajlEck0zX0Nwczdhd1VlT1JUT3lfMzNtWExuNmotaDdvS1VBTW51M0F3TTFMZTJTMzRpNHNFb0w3cmoxTWdtMjRLSGFfNWhfUWZCY2YxUFVQNmJqVzZSNzBXME4tVTByakZwVEFkcll5c2dyYmV0aGk4VnJZMXRLWdIBsAFBVV95cUxQTkxTQy1iQWNWMWdyaFI3cTV6bTZoTkM1MHFPX2RhM2dPSjhNOHZJV3plUDk1dG9vajlEck0zX0Nwczdhd1VlT1JUT3lfMzNtWExuNmotaDdvS1VBTW51M0F3TTFMZTJTMzRpNHNFb0w3cmoxTWdtMjRLSGFfNWhfUWZCY2YxUFVQNmJqVzZSNzBXME4tVTByakZwVEFkcll5c2dyYmV0aGk4VnJZMXRLWQ?oc=5)
-
----
-
-### [Un estudio revela fallos en las aplicaciones de IA para detectar el cáncer de piel](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1NERVNSclJGOGx6bXViMDM0d0l2NXJ3VnRNZmhfWnoxNjRhNlhGNDg3Zjh2V05UUUtHQ2pHU05xVmJOWTlSdk15T0F6UlJBazc3NFV4dmRxQk51a1B4VmJEUE1vX1hrUzBsNjdEZG1kVDczYnktX2ticnV3Z1lsRmRseWxDUzd3VHcxQ2JR?oc=5)
-
-2026-12-01 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMijgFBVV95cUxNd1NERVNSclJGOGx6bXViMDM0d0l2NXJ3VnRNZmhfWnoxNjRhNlhGNDg3Zjh2V05UUUtHQ2pHU05xVmJOWTlSdk15T0F6UlJBazc3NFV4dmRxQk51a1B4VmJEUE1vX1hrUzBsNjdEZG1kVDczYnktX2ticnV3Z1lsRmRseWxDUzd3VHcxQ2JR?oc=5)
 
 ---
 

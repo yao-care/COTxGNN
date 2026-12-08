@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <li>esclerodermia difusa (diffuse scleroderma)</li>
 <li>fiebre paratifoidea (paratyphoid fever)</li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonela</span></li>
-<li>sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitis</span></li>
 <li>chronic rhinosinusitis</li>
 <li>typhoid fever</li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,97 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (21)
+
+### [Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
+
+---
+
+### [Amplían a más productos y marcas la alerta por salmonela en huevos de gallina - Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5)
+
+---
+
+### [Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5)
+
+---
+
+### [Intoxicación masiva en un almuerzo solidaria: Investigan un presunto brote de salmonelosis - Perspectiva Sur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmJkSHlZVmt1bUdmZHh5dkVMaGhNc2ZlNl9Zb2xyUERRMU5hVGNTcTB3TWV3eGxkMDA5aTc0Z1BSRTVvNEpHUTJCUTZ2RHZVNWFELXdiSGJpZmNIMEVCQnU4TXFqM1UtaGVsSUdNSEtXY0tJT0ROb2ptdnhnZXJ4cDBuaW0wRWM2YVFBNFR2X2xGclJ0ZTdCUXBlNEpwMWoxUnNRQXZnaVpkOTFEX1hlc0pkaU1aLUoyMnJfMTBJX2I3ckNFVnppMng1UQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Perspectiva Sur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmJkSHlZVmt1bUdmZHh5dkVMaGhNc2ZlNl9Zb2xyUERRMU5hVGNTcTB3TWV3eGxkMDA5aTc0Z1BSRTVvNEpHUTJCUTZ2RHZVNWFELXdiSGJpZmNIMEVCQnU4TXFqM1UtaGVsSUdNSEtXY0tJT0ROb2ptdnhnZXJ4cDBuaW0wRWM2YVFBNFR2X2xGclJ0ZTdCUXBlNEpwMWoxUnNRQXZnaVpkOTFEX1hlc0pkaU1aLUoyMnJfMTBJX2I3ckNFVnppMng1UQ?oc=5)
+
+---
+
+### [Amplían a más productos y a más marcas la alerta por la presencia de salmonela en huevos de gallina - Tercera Información](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYjVVdnlsMTNSMWVmSTJEOEJBdkdEYThiYUVnMnFaY2xEcmNFVjlVWVcwa0RGZmd2WF8yV05Cb2Q1S2tGZnhkekpPRW8tMEhtaUpVQnk4ZDlsSzIzS1RSMUZHNlFhNjBZVkw4ajFxTXE0cmVxY1dJcGQyYWJpYzljNTNUYy0xN3BhdzFGd2xlVDFDYVdTNlNVTkZuTU9YSEM1akF1LTBFZzlOeEpPU056WjE4NEp5dklaTG8zaG1STGQ3T2IwOWRSXzNwejAzTjV5a3NZelNDaFdUNFNTOWl0VDBFSU1LZ09BSWlHajBQRC1VakRiWE9mMA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Tercera Información](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYjVVdnlsMTNSMWVmSTJEOEJBdkdEYThiYUVnMnFaY2xEcmNFVjlVWVcwa0RGZmd2WF8yV05Cb2Q1S2tGZnhkekpPRW8tMEhtaUpVQnk4ZDlsSzIzS1RSMUZHNlFhNjBZVkw4ajFxTXE0cmVxY1dJcGQyYWJpYzljNTNUYy0xN3BhdzFGd2xlVDFDYVdTNlNVTkZuTU9YSEM1akF1LTBFZzlOeEpPU056WjE4NEp5dklaTG8zaG1STGQ3T2IwOWRSXzNwejAzTjV5a3NZelNDaFdUNFNTOWl0VDBFSU1LZ09BSWlHajBQRC1VakRiWE9mMA?oc=5)
+
+---
+
+### [Fuerte concentración de salmonelosis en Salta Capital - Infonoa Salta](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmdXNmhfTk5DSjlERFJKRndzU0sxXzY4VEFqSHhPb3Q1R01yTzNiNDFwY0FOOWp3aWdFTnk2RWdkSnJvVG41ZVVHTENSNmhUS2VJRHdHUjNGYk9wbHFVMjJFdTNaeU9wRDh6bG9TMlNxVkZxcUx6MFMxNVVialVyS291R0hneE9oekHSAY8BQVVfeXFMTWdaMGF6U1NEdnpodUpTRFZpUjg5M3FVU19ZTGhpTkRJbXBWN3NHQ1lVSlBDMzdzMHJ4UDRjQ2ZlOFFlMlZkX0twekZab3luVk9jQnV6dWNJUHNvX1lBZjVJWUE2bTRnWDV6ZEJPSmV1NE03QTBqRk51Wkg3UVpTXzFLSW9wX0U4RV9pREd5MDA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmdXNmhfTk5DSjlERFJKRndzU0sxXzY4VEFqSHhPb3Q1R01yTzNiNDFwY0FOOWp3aWdFTnk2RWdkSnJvVG41ZVVHTENSNmhUS2VJRHdHUjNGYk9wbHFVMjJFdTNaeU9wRDh6bG9TMlNxVkZxcUx6MFMxNVVialVyS291R0hneE9oekHSAY8BQVVfeXFMTWdaMGF6U1NEdnpodUpTRFZpUjg5M3FVU19ZTGhpTkRJbXBWN3NHQ1lVSlBDMzdzMHJ4UDRjQ2ZlOFFlMlZkX0twekZab3luVk9jQnV6dWNJUHNvX1lBZjVJWUE2bTRnWDV6ZEJPSmV1NE03QTBqRk51Wkg3UVpTXzFLSW9wX0U4RV9pREd5MDA?oc=5)
+
+---
+
+### [Salmonelosis: cómo se contagia, por qué puede complicarse y qué evitar en las fiestas y el calor - Que Pasa Salta](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUdIBzgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Que Pasa Salta](https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUdIBzgFBVV95cUxQWDJCX1paWDVwSDUxcW81UXZ2VGxIM1RxSDBod3RjVjk3bXNkUTY1eHJxVzV5OWI2US0yOW5tbkJ0UHktM0c2ODJBUXdRRmJrdl94MFZsN3BtNnI4dElLWUhlNzZheklCUDF2V1hKVkRtVF9HU1JjQTdXQjRPb3JNLTRvSzdGdWtweW04MnhiQXh6dWhwQ3QyQ216d1pNenpoTk9OdmVMcHpYcjNkTUJaTlIyR0JqQzNKYUhTWkt2MkNETWJRMGVtM1JmVkdHUQ?oc=5)
+
+---
+
+### [Por qué el 89% de los casos de salmonelosis se concentra en Salta Capital y cómo prevenirla - Que Pasa Salta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVS1WUGhJcEZhSEF2UVJvcU5sWWtCY1M1UDVFTUNYRXJBaFRkbUE2cHhDR2FIdld1M3NqRUpfZTVLT1RaM1dsZlVjWloxenp3aTJpSDlpWndKRlZFLUtDNGlYQVEtNVZfTF9xYWJMTk9wVWxvdFhZVnE1RVkxQWhhVFVOcU9hMklwbEJYOU9qSkk1RDdfLUVIZ2VtOFQ3YmlacVZfTGtwX09GVTgzSjZjVDc4U2s4VzJKTGZjZ3dKN3VBazlONm9RUdIByAFBVV95cUxQVS1WUGhJcEZhSEF2UVJvcU5sWWtCY1M1UDVFTUNYRXJBaFRkbUE2cHhDR2FIdld1M3NqRUpfZTVLT1RaM1dsZlVjWloxenp3aTJpSDlpWndKRlZFLUtDNGlYQVEtNVZfTF9xYWJMTk9wVWxvdFhZVnE1RVkxQWhhVFVOcU9hMklwbEJYOU9qSkk1RDdfLUVIZ2VtOFQ3YmlacVZfTGtwX09GVTgzSjZjVDc4U2s4VzJKTGZjZ3dKN3VBazlONm9RUQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Que Pasa Salta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVS1WUGhJcEZhSEF2UVJvcU5sWWtCY1M1UDVFTUNYRXJBaFRkbUE2cHhDR2FIdld1M3NqRUpfZTVLT1RaM1dsZlVjWloxenp3aTJpSDlpWndKRlZFLUtDNGlYQVEtNVZfTF9xYWJMTk9wVWxvdFhZVnE1RVkxQWhhVFVOcU9hMklwbEJYOU9qSkk1RDdfLUVIZ2VtOFQ3YmlacVZfTGtwX09GVTgzSjZjVDc4U2s4VzJKTGZjZ3dKN3VBazlONm9RUdIByAFBVV95cUxQVS1WUGhJcEZhSEF2UVJvcU5sWWtCY1M1UDVFTUNYRXJBaFRkbUE2cHhDR2FIdld1M3NqRUpfZTVLT1RaM1dsZlVjWloxenp3aTJpSDlpWndKRlZFLUtDNGlYQVEtNVZfTF9xYWJMTk9wVWxvdFhZVnE1RVkxQWhhVFVOcU9hMklwbEJYOU9qSkk1RDdfLUVIZ2VtOFQ3YmlacVZfTGtwX09GVTgzSjZjVDc4U2s4VzJKTGZjZ3dKN3VBazlONm9RUQ?oc=5)
+
+---
+
+### [Fuerte concentración de salmonelosis en Salta Capital: abarca el 89% del total provincial - Agenda Salta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVjd2YkN2LXJGdGFycjFKcmNpVkh3ejRzbDBsUjhjdjVqMW1qMmN5WkdLU3d1b1hGX2JRZUVIcjRhSHUwdlFfNDdqekhQYmt2MXB0S3dSQlhBOEJwZkRycmtTM1g5Q3VVQzVVMkV1Sm5sT25KOGcxeUl2bV9xS0hmSTZfeWZUU3pYY29uOEJsb1FDblFYdnpBLTJUb2x6UWw4TFMybjR0OHkxVUZtX0l0Mkk3bkdfa2x6NXY4V1ZaNy1ZczllYmxJSlJtS2FjVzkzanozZ1M1UEtYVGZ2?oc=5)
+
+2026-12-04 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Agenda Salta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVjd2YkN2LXJGdGFycjFKcmNpVkh3ejRzbDBsUjhjdjVqMW1qMmN5WkdLU3d1b1hGX2JRZUVIcjRhSHUwdlFfNDdqekhQYmt2MXB0S3dSQlhBOEJwZkRycmtTM1g5Q3VVQzVVMkV1Sm5sT25KOGcxeUl2bV9xS0hmSTZfeWZUU3pYY29uOEJsb1FDblFYdnpBLTJUb2x6UWw4TFMybjR0OHkxVUZtX0l0Mkk3bkdfa2x6NXY4V1ZaNy1ZczllYmxJSlJtS2FjVzkzanozZ1M1UEtYVGZ2?oc=5)
+
+---
 
 ### [Salta notificó 36 casos de salmonelosis y 32 corresponden al departamento Capital - El Vocero - El Vocero](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5)
 
@@ -50,6 +140,16 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [El Vocero - El Vocero](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5)
+
+---
+
+### [Salmonelosis en Salta: se notificaorn 36 casos en lo que va del año - Cuarto Poder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE1IRDBjLUxwcUtjLWJUYUdKaGRYRG0zNEdFczlSVFhXQ2Izc2g5QkNQQTg2cUJCeEl4NENPVEpFNTBLZmQxN2Vfa1Y1QWo3NDViQXRLdXJFS3h6R3FfNVNWMElNYjY1Ri1oS1VNZzVXLXBGcXNHUDJsVUxsWVc3ZXNaUGNOU0xVTHB3Nm15R3pOcTlFd0V2WDlVWkx3S2hk?oc=5)
+
+2026-12-03 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Cuarto Poder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE1IRDBjLUxwcUtjLWJUYUdKaGRYRG0zNEdFczlSVFhXQ2Izc2g5QkNQQTg2cUJCeEl4NENPVEpFNTBLZmQxN2Vfa1Y1QWo3NDViQXRLdXJFS3h6R3FfNVNWMElNYjY1Ri1oS1VNZzVXLXBGcXNHUDJsVUxsWVc3ZXNaUGNOU0xVTHB3Nm15R3pOcTlFd0V2WDlVWkx3S2hk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazole. 10 indicaciones predichas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (23)
+
+### [UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA](https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Uabjo](https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5)
+
+---
+
+### [Impacto global y nacional de la mortalidad por enfermedades relacionadas con el sida - IFM Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFd6R1BVM0d5UExpTDA2czcyTTdFdWpyeHIyRV9wWlJxbjFVZy1palZiazJKQ1FobHpRMi1rb0dib0g2ZDh5UTVvY2Y2dldnRmVFY1g5TjdLV3V2SG5rVWQ1MzZHQWRnYWQ2Z245X1N0UlF5cVRzbTctSGlMazl3M21MYVZfWjhPaDI5bHJrdFo0UG1SQU8zYzl2Z3FaVTJBQ3hnMnp3WVlpOXZlZm1hOUVaVXBlZw?oc=5)
+
+2026-12-05 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFd6R1BVM0d5UExpTDA2czcyTTdFdWpyeHIyRV9wWlJxbjFVZy1palZiazJKQ1FobHpRMi1rb0dib0g2ZDh5UTVvY2Y2dldnRmVFY1g5TjdLV3V2SG5rVWQ1MzZHQWRnYWQ2Z245X1N0UlF5cVRzbTctSGlMazl3M21MYVZfWjhPaDI5bHJrdFo0UG1SQU8zYzl2Z3FaVTJBQ3hnMnp3WVlpOXZlZm1hOUVaVXBlZw?oc=5)
+
+---
 
 ### [VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia](https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjZnUldZNTVwVFZ4eXU5R0tVYXdYVlNlNlFDaUctTTQyTmRmbUgzLTRWNFVMRk9xM2w5bU13bWtmbmdTRk85NmVNSVBqeTJBUnpWX0hXdVpieG5paDlVVVUyQ2tTMkN5QzFQaVdYTWdYXzRKbWdkUG1Zb0g3SjU3bDlpbTNPSnVyWWRsbFBGbGk0ZERkUmV6cnd4Ql95cEFSTHYteFNPSHVncFAwZUtsTDZjS0NiTnYwX1hhRXducFJtaVoyVEpqVzNibw?oc=5)
 
@@ -71,6 +91,16 @@ Fuente: [El Obrero](https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdS0xVGM
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [Granma](https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0pHRFdzTEJ3eExLX0RjVzhPOTVzQXR5U2c2NWVjYzdaWFY5VUZaRmtYeTgyVkVjYTN2NFdrdDl6dTUwak5YeWJTTDE1eGVXOXlGaEI3N3AwVnZKaFoteE43c2h2X2R0QXJDeVJFckZad3pyeHVjaUg5ck9mZ0pvM2lWQ2dKUDZiSzRfLVc4RTl4Um1uam8zaXhjcTFDdjNfTkZN?oc=5)
+
+---
+
+### [Archivan la investigación a Bolsonaro por asociar la vacuna contra la covid con el sida](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3V0SFVLMUVVSlRZT0RTSFA3My0wN0V0UVlPRjhRQUg3c2RHblM1WklaRy0tS1VFcVV2d05qSVNQNmNmcHJNdGJaUERHdEY3RTZBQko5LW5zQkFyajRMQWdkanpHek1Yd1FJaVFjV0hCUnlxUEE2TDlHRjJELUkya1dlMXU2VVVFR2Etc3RycDRLNkZEN3J1Q0U2SG54ZVBkXzFCSlFVTlZwSTRnbzhLWkFaSjJ5aGhrU1htU0Q3Y2VOWFlxZS1rem44LWhPaEtXa0VVOENYONIB8gFBVV95cUxPN1I3RXdHNjlHY19hbUZOcmFwTkozdUNQOXhoRUJ2U2FwcEVOaUQ4N0tRRDdJM2hNdm0zSWljNTM3VlYzTG85dWNWb1B3eVlTdWRrRHZoRkdBcnFtOXVnOGxDb19yZmRxU0NxV3E4OU9SREZJVkc5YTl4ckt4dHJkdGdqcFlyemJ4eExNMW5od2l6Nk5KZmlyYWJPVXFLT0R6d3VZQ0pkU1F5ZzlRNnd3aE0xc2I4QXd4bUxLNGV2Mld0aXAycnBRbGR6cHZmdDU0SzVCdWJ1ZUtJQkRkY2RzeU00d01wWGRaS0hhMkZFY0o4Zw?oc=5)
+
+2026-12-03 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV3V0SFVLMUVVSlRZT0RTSFA3My0wN0V0UVlPRjhRQUg3c2RHblM1WklaRy0tS1VFcVV2d05qSVNQNmNmcHJNdGJaUERHdEY3RTZBQko5LW5zQkFyajRMQWdkanpHek1Yd1FJaVFjV0hCUnlxUEE2TDlHRjJELUkya1dlMXU2VVVFR2Etc3RycDRLNkZEN3J1Q0U2SG54ZVBkXzFCSlFVTlZwSTRnbzhLWkFaSjJ5aGhrU1htU0Q3Y2VOWFlxZS1rem44LWhPaEtXa0VVOENYONIB8gFBVV95cUxPN1I3RXdHNjlHY19hbUZOcmFwTkozdUNQOXhoRUJ2U2FwcEVOaUQ4N0tRRDdJM2hNdm0zSWljNTM3VlYzTG85dWNWb1B3eVlTdWRrRHZoRkdBcnFtOXVnOGxDb19yZmRxU0NxV3E4OU9SREZJVkc5YTl4ckt4dHJkdGdqcFlyemJ4eExNMW5od2l6Nk5KZmlyYWJPVXFLT0R6d3VZQ0pkU1F5ZzlRNnd3aE0xc2I4QXd4bUxLNGV2Mld0aXAycnBRbGR6cHZmdDU0SzVCdWJ1ZUtJQkRkY2RzeU00d01wWGRaS0hhMkZFY0o4Zw?oc=5)
 
 ---
 
@@ -154,6 +184,16 @@ Fuente: [ADN Paraguayo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWN
 
 ---
 
+### [01 de diciembre, Día Mundial de la Lucha Contra el Sida · ENfoque - Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
+
+2026-12-01 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
+
+---
+
 ### [VIH: 45 años del “paciente cero” de sida que nunca fue tal - La Vanguardia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5)
 
 2026-12-01 <span class="news-indication-tag">sida</span>
@@ -174,6 +214,16 @@ Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMiwAFBVV95cU
 
 ---
 
+### [VIH y Sida: El Desafío de Detectar a Tiempo y Garantizar el Acceso al Tratamiento](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFOb0JGcEtUSmF1dTJSb0JzQ3o5bHBJREZ5bWxOUEF5d1pBNnhNbFZ0T0xJT2ktaGxOOHpmeFdUQ1pucXk0blNSWjJQOWloT0p4bTBuX2hGd21GS0hyWEt5SHBUUmM4ZW1ROG1VZ2ltcFA2cFI2M3VmTGpjZmRteEtBa1lFVkczOUdvdVpESG1mWXU3dHF6LS1oQ3N0TkgwOUw1N015ODlNMUF2LVZWRGlmR0dWX2RrcTJTLUNKbw?oc=5)
+
+2026-12-01 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [N+](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFOb0JGcEtUSmF1dTJSb0JzQ3o5bHBJREZ5bWxOUEF5d1pBNnhNbFZ0T0xJT2ktaGxOOHpmeFdUQ1pucXk0blNSWjJQOWloT0p4bTBuX2hGd21GS0hyWEt5SHBUUmM4ZW1ROG1VZ2ltcFA2cFI2M3VmTGpjZmRteEtBa1lFVkczOUdvdVpESG1mWXU3dHF6LS1oQ3N0TkgwOUw1N015ODlNMUF2LVZWRGlmR0dWX2RrcTJTLUNKbw?oc=5)
+
+---
+
 ### [Los primeros síntomas del VIH que pueden confundirse con una gripe: cómo se transmite y qué diferencias hay con el sida - El Correo de Andalucía](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmVxSEp0QjNadk5KTjU5bkM0all0dzZXamF3SWtlaERxT21Ic1JNUzlsakg1RXFrS01raXRXUmNTUzkySmhLeHhjR2VBd2pka01MYUYxNTJ4b25EQmdRRlRWR2JRQ1pGZzZ0VUhFcENrbkk0ZG15NF8tc0EtYm92YUdUWDFYZFR6cl9mX1ZhMFlld1lMMzY4RGVxMGVrWUxnQXByQlNzeEVjVXprdWNfZlc1ei1UMFNveEZV0gG7AUFVX3lxTE9OZXFISnRCM1p2TkpONTluQzRqWXR3NldqYXdJa2VoRHFPbUhzUk1TOWxqSDVFcWtLTWtpdFdSY1NTOTJKaEt4eGNHZUF3amRrTUxhRjE1MnhvbkRCZ1FGVFZHYlFDWkZnNnRVSEVwQ2tuSTRkbXk0Xy1zQS1ib3ZhR1RYMVhkVHpyX2ZfVmEwWWV3WUwzNjhEZXEwZWtZTGdBcHJCU3N4RWNVemt1Y19mVzV6LVQwU294RlU?oc=5)
 
 2026-12-01 <span class="news-indication-tag">sida</span>
@@ -181,6 +231,16 @@ Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMiwAFBVV95cU
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [El Correo de Andalucía](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmVxSEp0QjNadk5KTjU5bkM0all0dzZXamF3SWtlaERxT21Ic1JNUzlsakg1RXFrS01raXRXUmNTUzkySmhLeHhjR2VBd2pka01MYUYxNTJ4b25EQmdRRlRWR2JRQ1pGZzZ0VUhFcENrbkk0ZG15NF8tc0EtYm92YUdUWDFYZFR6cl9mX1ZhMFlld1lMMzY4RGVxMGVrWUxnQXByQlNzeEVjVXprdWNfZlc1ei1UMFNveEZV0gG7AUFVX3lxTE9OZXFISnRCM1p2TkpONTluQzRqWXR3NldqYXdJa2VoRHFPbUhzUk1TOWxqSDVFcWtLTWtpdFdSY1NTOTJKaEt4eGNHZUF3amRrTUxhRjE1MnhvbkRCZ1FGVFZHYlFDWkZnNnRVSEVwQ2tuSTRkbXk0Xy1zQS1ib3ZhR1RYMVhkVHpyX2ZfVmEwWWV3WUwzNjhEZXEwZWtZTGdBcHJCU3N4RWNVemt1Y19mVzV6LVQwU294RlU?oc=5)
+
+---
+
+### [VIH y sida, historia de otra pandemia - Señal Memoria · RTVC](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WQmtWc3hlaUF1ZmFwNVgwbVF1Y0oxZS10c25sNGxnT1g2MHpETGdjbDlKQUEwMVY3UXRtUWtnaUFOT1Q4NFQ5NzBuWE9FOEs5S1lWTjBONmYxcGp6b2pRN2JPUVd1MS02UWNKZkVIRzljU0tEN19WODE4M3U?oc=5)
+
+2026-12-01 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Señal Memoria · RTVC](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WQmtWc3hlaUF1ZmFwNVgwbVF1Y0oxZS10c25sNGxnT1g2MHpETGdjbDlKQUEwMVY3UXRtUWtnaUFOT1Q4NFQ5NzBuWE9FOEs5S1lWTjBONmYxcGp6b2pRN2JPUVd1MS02UWNKZkVIRzljU0tEN19WODE4M3U?oc=5)
 
 ---
 

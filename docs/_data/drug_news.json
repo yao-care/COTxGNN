@@ -27,12 +27,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/alverine/": [
@@ -73,12 +73,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 11
+      "count": 20
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 11
+      "title": "Noticias sobre salmonela (salmonellosis)",
+      "count": 20
     }
   ],
   "/drugs/aminofilina/": [
@@ -372,6 +372,18 @@
       "count": 19
     }
   ],
+  "/drugs/cabergoline/": [
+    {
+      "url": "/news/cabergoline/",
+      "title": "Noticias sobre Cabergoline",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Noticias sobre glaucoma",
+      "count": 1
+    }
+  ],
   "/drugs/cabozantinib/": [
     {
       "url": "/news/cabozantinib/",
@@ -506,12 +518,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 12
+      "count": 22
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 11
+      "title": "Noticias sobre salmonela (salmonellosis)",
+      "count": 20
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 1
     },
     {
       "url": "/news/bronchitis/",
@@ -666,6 +683,18 @@
       "count": 1
     }
   ],
+  "/drugs/colistin/": [
+    {
+      "url": "/news/colistin/",
+      "title": "Noticias sobre Colistin",
+      "count": 1
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 1
+    }
+  ],
   "/drugs/cyclopentolate/": [
     {
       "url": "/news/cyclopentolate/",
@@ -694,12 +723,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Noticias sobre Cysteine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cytarabine/": [
@@ -766,12 +795,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Noticias sobre Denosumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/desogestrel/": [
@@ -1230,12 +1259,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "Noticias sobre Guselkumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/hydromorphone/": [
@@ -1254,12 +1283,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 11
+      "count": 21
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 11
+      "title": "Noticias sobre salmonela (salmonellosis)",
+      "count": 20
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
+      "count": 1
     }
   ],
   "/drugs/imipramine/": [
@@ -1693,6 +1727,13 @@
       "count": 1
     }
   ],
+  "/drugs/obinutuzumab/": [
+    {
+      "url": "/news/obinutuzumab/",
+      "title": "Noticias sobre Obinutuzumab",
+      "count": 1
+    }
+  ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
@@ -1849,24 +1890,24 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Noticias sobre Pegfilgrastim",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/phenol/": [
     {
       "url": "/news/phenol/",
       "title": "Noticias sobre Phenol",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/plerixafor/": [
@@ -2065,6 +2106,18 @@
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
       "count": 15
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Noticias sobre Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "Noticias sobre glaucoma",
+      "count": 1
     }
   ],
   "/drugs/rotigotine/": [
@@ -2274,12 +2327,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 17
+      "count": 23
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 17
+      "count": 23
     }
   ],
   "/drugs/tocilizumab/": [
