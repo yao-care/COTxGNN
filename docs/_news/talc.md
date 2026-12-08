@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Talc. 10 indicaciones predichas."
 permalink: /news/talc/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Talc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Talc?">
-<strong>Talc</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
+<strong>Talc</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Talc con las última
 <p><a href="{{ '/drugs/talc/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (11)
+
+### [La bronquitis infantil repunta en Catalunya y los pediatras prevén un aumento de casos antes de Navidad: "Hay más que otros años" - El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
+
+---
+
+### [cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis - El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5)
+
+---
 
 ### [Xavi Abat, abogado: "Si tienes fibromialgia, ya puedes obtener la pension de incapacidad; el Tribunal entiende que es incompatible con trabajar" - El Confidencial](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUWZhakhOUlk4UnFFOHlzRFRvY09mN3JSLWNETWJmTTF6VXI4LTd5MVY0SnFnbWdVbFBqbjN6azhRMHRSUi16ZE9yWVZFNDE0UzkycjM1WTBEQmc0S2tYSDdZSDJlNjVselBJSVBmZl9DOTVUTVFvTG81QndsaU95ZmJpT2RMLVlZMURkUWliM3hDbDhHM2piNlRxaktqZE16VHlhY1JoRGtmaElfOTVTV2RRLWExQV9wSVAwRzF1LU5tQQ?oc=5)
 

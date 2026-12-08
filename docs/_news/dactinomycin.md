@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dactinomycin. 4 indicaciones predichas."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Dactinomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dactinomycin?">
-<strong>Dactinomycin</strong> tiene actualmente <strong>5 noticias</strong> y 4 indicaciones predichas.
+<strong>Dactinomycin</strong> tiene actualmente <strong>6 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Dactinomycin con las
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “Cáncer de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+---
 
 ### [Una oncóloga explica por qué detectar a tiempo el cáncer de cabeza y cuello puede elevar hasta el 90% las posibilidades de curación - El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
 

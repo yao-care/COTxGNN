@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cilastatin?">
-<strong>Cilastatin</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
+<strong>Cilastatin</strong> tiene actualmente <strong>24 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (24)
+
+### [La bronquitis infantil repunta en Catalunya y los pediatras prevén un aumento de casos antes de Navidad: "Hay más que otros años" - El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
+
+---
+
+### [cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis - El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5)
+
+---
 
 ### [Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
 

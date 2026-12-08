@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Natalizumab. 5 indicaciones predichas."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Natalizumab?">
-<strong>Natalizumab</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Natalizumab</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Natalizumab con las 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (3)
+
+### [La bronquitis infantil repunta en Catalunya y los pediatras prevén un aumento de casos antes de Navidad: "Hay más que otros años" - El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
+
+---
+
+### [cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis - El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5)
+
+---
 
 ### [Hábitos diarios para evitar resfriados, influenza y bronquitis durante el invierno - El Sol de la Laguna - El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
 

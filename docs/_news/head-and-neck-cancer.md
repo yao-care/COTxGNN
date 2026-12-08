@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «Cáncer de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+2026-12-08
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+---
 
 ### [Una oncóloga explica por qué detectar a tiempo el cáncer de cabeza y cuello puede elevar hasta el 90% las posibilidades de curación - El Economista](https://news.google.com/rss/articles/CBMivAJBVV95cUxNdmhoRDlZOUJoNHp0UFFWS21VVTU3cmhZS0hNZVZ3Zk9GNEZCY2xqZmduZm1EblZ2UEtGNDdGdllZYjROVER2VDV5OGphSFVKVGs0LVVvdDA1N2dpWTdYdEdyTWk2clRjbzE5Z2F1bW1sNWE1dWcyVnBjTjhWZG1mUUYzS2RJM21BRnpXR2p4b05YQVN4NkVrS0oyVzNJZkZONlZUU2E5emU0WDRQTUEzT0lSODVqZkMyeDh5dlpXXzVqX0F0Mnc2YnBwMjVVOFVnNHYxTm83Nzg2emdXTFpCRDlfN3hVcklUeHJIdUsyQk04aWl3UF9yTlR1T21zcmRyQXA0cDJmWEY1Ujhob0FFd21oOWkwMnlWNi1XbDBlU184c3Vjai00Vm1BWHY5MFFIaTVhN1dCOHJYZkNM?oc=5)
 

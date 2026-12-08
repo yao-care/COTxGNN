@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imiquimod. 10 indicaciones predichas."
 permalink: /news/imiquimod/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-08
 ---
 
 # Noticias sobre Imiquimod
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imiquimod?">
-<strong>Imiquimod</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Imiquimod</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Imiquimod con las ú
 <p><a href="{{ '/drugs/imiquimod/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Estudian biomarcadores para identificar lesiones precancerosas - Plano Informativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEphZ1VPcUVYNzl3LUlSSm9TWHNYazRHNnZJRF81QUVzUm53U3hGbFh4QWFtdG9rUm8yRFJWX2FBQUFyRFpqWGtpXzg3TGxURzhTaTV5SU1DUjlUdms2U0V2Tlk5YUpwSEUzX1NSd0xmbmFndmM5TUd5ekFXMzdoV0R2ajZQNWZKTTJBNHdsR0NuT3hXWFhUZnJnaXNYUlUw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">lesiones precancerosas</span>
+
+<span class="news-basis">Relación: “lesiones precancerosas” → indicación predicha «Neoplasia premaligna (pre-malignant neoplasm)» (L5)</span>
+
+Fuente: [Plano Informativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEphZ1VPcUVYNzl3LUlSSm9TWHNYazRHNnZJRF81QUVzUm53U3hGbFh4QWFtdG9rUm8yRFJWX2FBQUFyRFpqWGtpXzg3TGxURzhTaTV5SU1DUjlUdms2U0V2Tlk5YUpwSEUzX1NSd0xmbmFndmM5TUd5ekFXMzdoV0R2ajZQNWZKTTJBNHdsR0NuT3hXWFhUZnJnaXNYUlUw?oc=5)
+
+---
 
 ### [Cao Thien Trang: Diagnosticada con lesiones precancerosas, a sus 33 años disfruta de una vida plena junto a su marido.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNIbmJFRlNhMmFUeE84Zk9rRG92ZGxGQ1oyN2FSbzF0bmJNelhJZkxMZnBJT3JMTEhiOFNkVGcwRk4taUYzRGlLSTVSd1BEVk9CNVI2Z3VheDdkQ2I2MF9EeFN1bjhLdnU1STI2UHhNZ2lhazlfVWxvQ3JXcm5HeUYzWFk3T21EenF2U3VQQlprMVBpUzhLbUxxdzU?oc=5)
 

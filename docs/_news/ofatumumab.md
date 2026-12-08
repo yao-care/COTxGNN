@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 
 ## Noticias relacionadas (50)
 
+### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+---
+
 ### [Bethesda cumple el sueño de un fan con cáncer: prueba Elder Scrolls 6 Sentinel y conoce a Todd Howard](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Va3dBYm9pd0NtQnRKUUJxUEVjU2ZOSGlEMUtUMy1qNEFmZGVvczdqWnJYMnZWblhDRHVRdUVBTHZfSzRHTmxTMnYzd1lqREJGZVU5a2NMa3ZJVEFNS3dvUGpPU3VjZ05udnlfbWkzLVFLXy1f?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNEMl
 <span class="news-basis">Relación: “Linfoma folicular” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXh6TWFhcDlSUnFYYmpNX1dyU3JUYTNYV1ZROGphNl8tTmoyYlFTV1JUVjdhRHl4dnI1TGFibjZoNTZTTGg3SGU3LWxuWlRPeTF0eElzZWowZ1QzbmFSeXRxanowamNoU0NBd2s4YVR0VWhUMkpnOFhhNjdyb2NqMUNZN2RrN1lKODhsRmU2MFdiRDZrZVRDZ2NJSXJDUHZ2WWFzak9IVmhfYTM5TUpDc1NreU9lZ0lsNFlz0gG7AUFVX3lxTE1BeHpNYWFwOVJScVhiak1fV3JTclRhM1hXVlE4amE2Xy1OajJiUVNXUlRWN2FEeXh2cjVMYWJuNmg1NlNMaDdIZTctbG5aVE95MXR4SXNlajBnVDNuYVJ5dHFqejBqY2hTQ0F3azhhVHRVaFQySmc4WGE2N3JvY2oxQ1k3ZGs3WUo4OGxGZTYwV2JENmtlVENnY0lJckNQdnZZYXNqT0hWaF9hMzlNSkNzU2t5T2VnSWw0WXM?oc=5) · [ConSalud](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMzRnN2k2WnNQUVdNd1V5ek1aSGloMFZXSmVRRzdsOElMaUN0OUpLZEhYRy02dmUyRVdfcHFHMWc0b2QyY1AtUU4tbUxGOHZhY2FXTHhkVV9YUktnRHJGWnRoU0JtbkxGcWNFM240c0hGUGdUR3ZGYnRXS0o3R2VEMEFLTmtLWHB6eTdsRlJMUEh4UGtVdWtrOXF3cEp6QndRUXZnTjdPa2w0QlE2VHEyeTRDS1ZxMjdUTndvcmxjTG1qOG1QcHVLSE12ZTFrc3JnZ21QaFNR?oc=5)
-
----
-
-### [Propuesta para ampliar la lista de medicamentos raros, incluyendo tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMilwFBVV95cUxPenJXcnNmTzA3dEhsUG1zM1VEb1hzMVpUanIwZHdNRml3al9DN196S1RtUDlScWdtVnM1TVk4SUtQMElpd3NEMHo3cEJCSnFTRi0wM1dSbWtlWXJjb2Eyby13WHVvZXdYTWdLMlAyTlhSdXNRblFxX05BRi1za3Z3ZUtPYzRhenE3UW9IQ3lnS0x2NzFLbV9r?oc=5)
-
-2026-12-02 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxPenJXcnNmTzA3dEhsUG1zM1VEb1hzMVpUanIwZHdNRml3al9DN196S1RtUDlScWdtVnM1TVk4SUtQMElpd3NEMHo3cEJCSnFTRi0wM1dSbWtlWXJjb2Eyby13WHVvZXdYTWdLMlAyTlhSdXNRblFxX05BRi1za3Z3ZUtPYzRhenE3UW9IQ3lnS0x2NzFLbV9r?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQU0yN0VSU200THh6d0tFTmRLLTdnRG9wYVYtdm5taFlWbXloaEpSVVlqVFZzbUd0VW1oazNyOThfUnN5S1oyZWgzUWg3TnNLR2dzODJ4REdEMkVDVi1sZWxYVEVhSUx3YTJSNk95Y3RMc0xha1R4T0s0MUVrdTdsY0xPNGk2V19PaTBRV3FadFB6U2s?oc=5)
 
 ---
 
