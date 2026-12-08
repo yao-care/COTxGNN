@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-07T07:04:18.921604",
+  "last_check": "2026-12-08T01:37:07.341146",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -3493,7 +3493,8 @@
       "NCT03751436"
     ],
     "Vilanterol": [
-      "NCT06372496"
+      "NCT06372496",
+      "NCT04536675"
     ],
     "Vildagliptin": [
       "NCT02849899"
@@ -4828,6 +4829,9 @@
     ],
     "Lenalidomida": [
       "NCT01522976"
+    ],
+    "Acyclovir": [
+      "NCT07978256"
     ]
   }
 }
