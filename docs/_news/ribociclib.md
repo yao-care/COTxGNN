@@ -48,6 +48,26 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cU
 
 ---
 
+### ['Guerrera': el cuento de la niña Sol Ramos para investigar el cáncer infantil - Revista Perfiles](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjd5UFdENmdqUmtkLTNudHlOZ29xMldwZGtCeHBsV2xRTjBzVEY4Z2g1OUUtYUFyZjZ0OWxGQzNxT1NLLVlydlpHYTNPMEh4Q0FFdk5fRUVQS1R3US1Uc0VjcldKV2ltXzRmbkJwQmFOQlp5MjFBNC1PSEdWellxZDJyQWpSdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Revista Perfiles](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjd5UFdENmdqUmtkLTNudHlOZ29xMldwZGtCeHBsV2xRTjBzVEY4Z2g1OUUtYUFyZjZ0OWxGQzNxT1NLLVlydlpHYTNPMEh4Q0FFdk5fRUVQS1R3US1Uc0VjcldKV2ltXzRmbkJwQmFOQlp5MjFBNC1PSEdWellxZDJyQWpSdw?oc=5)
+
+---
+
+### [Infosalus.- CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+---
+
 ### [Healing Beyond Medicine: How Music and Art are Helping Her Navigate Cancer - Baptist Health](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQV9aV0gwNV9iZFpUTW9aSG1CbDRtYVFHTkdONXB3ZmRJa0piTmpwX2hETHFZaEpMQ25vaTR4Z0JqRVFYWGJPVjRyUU10QjRtZjRYbjlSQ0duQ3dla090c1hUY3pFUlVpLVZjOWFnWUl6UXd2X1duNi0wODZiU2pIMU1wTzNZaWRkWnhRaHNSczhTNGFtM09FZjR6WGlQUVhkOHdvT2tpVGVBMWM4QUZHOVBldXZvaDNaRG5uYUc5bw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span>
@@ -65,6 +85,16 @@ Fuente: [Baptist Health](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
+
+---
+
+### [Diagnosticada con cáncer terminal lucha por tratamientos - Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
 
 ---
 
@@ -98,16 +128,6 @@ Fuente: [Universidad Veracruzana](https://news.google.com/rss/articles/CBMiogFBV
 
 ---
 
-### [Diagnosticada con cáncer terminal lucha por tratamientos - Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
-
----
-
 ### [Divorcio, cáncer y la anorexia de su hija: Antonio Sanint relató el “caos absoluto” que vivió al separarse - Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span>
@@ -135,6 +155,16 @@ Fuente: [Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3NIZTc0a1lyb2QzLVlLcmlpalNGSnZ3MWRNdjFXcktHVUhlX0NBeVFqTExfVUl0NjMxUjBpcU84VUhnMkVkaGdobnRYelZWMjB4NmNXanZEYXB2UkZWdTdJWTEzcDd3XzNLeWhnTTIyWDl0eTQ3LTMtcncwWWJFUHpsaVB0dC1uTXA3TVl5SWNFUFIya3d5aklXdFNfYkZyNVg2SnRURVV0UjBncVlud19rc1I0QWlWd1ZpZl9DQVltU0ZKdUNWS2s0ZWZySlpMenM0SWw4d2M2ZHNMRmFKYVlScVhERFprZmdB0gHrAUFVX3lxTE1nc0hlNzRrWXJvZDMtWUtyaWlqU0ZKdncxZE12MVdyS0dVSGVfQ0F5UWpMTF9VSXQ2MzFSMGlxTzhVSGcyRWRoZ2hudFh6VlYyMHg2Y1dqdkRhcHZSRlZ1N0lZMTNwN3dfM0t5aGdNMjJYOXR5NDctMy1ydzBZYkVQemxpUHR0LW5NcDdNWXlJY0VQUjJrd3lqSVd0U19iRnI1WDZKdFRFVXRSMGdxWW53X2tzUjRBaVZ3VmlmX0NBWW1TRkp1Q1ZLazRlZnJKWkx6czRJbDh3YzZkc0xGYUphWVJxWEREWmtmZ0E?oc=5)
+
+---
+
+### [El cáncer de colon no entiende de edad: la historia de Sophie - Il Mattino](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnZ6UFBYZXBTN1NFMm42UUs3STJVOEtmOHhTTW1TbHhHUWZhMUJZcWhFcC1IeHFkZUMwSzJkeEd1c2FwcGFxWXd3QUlIV093RkMwVUs2SDI4VmVsTWNjd09PVXZWUU5USVNhQWUwbXAxNzRMbkFkdG5yWHhvTjRlMmgzNjdkZnVDLWg0YUFEdmVLT2xtbE9uUjFwcGwwa01xbmxCOVdrdELSAagBQVVfeXFMTWZ2elBQWGVwUzdTRTJuNlFLN0kyVThLZjh4U01tU2x4R1FmYTFCWXFoRXAtSHhxZGVDMEsyZHhHdXNhcHBhcVl3d0FJSFdPd0ZDMFVLNkgyOFZlbE1jY3dPT1V2VlFOVElTYUFlMG1wMTc0TG5BZHRuclh4b040ZTJoMzY3ZGZ1Qy1oNGFBRHZlS09sbWxPblIxcHBsMGtNcW5sQjlXa3RC?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnZ6UFBYZXBTN1NFMm42UUs3STJVOEtmOHhTTW1TbHhHUWZhMUJZcWhFcC1IeHFkZUMwSzJkeEd1c2FwcGFxWXd3QUlIV093RkMwVUs2SDI4VmVsTWNjd09PVXZWUU5USVNhQWUwbXAxNzRMbkFkdG5yWHhvTjRlMmgzNjdkZnVDLWg0YUFEdmVLT2xtbE9uUjFwcGwwa01xbmxCOVdrdELSAagBQVVfeXFMTWZ2elBQWGVwUzdTRTJuNlFLN0kyVThLZjh4U01tU2x4R1FmYTFCWXFoRXAtSHhxZGVDMEsyZHhHdXNhcHBhcVl3d0FJSFdPd0ZDMFVLNkgyOFZlbE1jY3dPT1V2VlFOVElTYUFlMG1wMTc0TG5BZHRuclh4b040ZTJoMzY3ZGZ1Qy1oNGFBRHZlS09sbWxPblIxcHBsMGtNcW5sQjlXa3RC?oc=5)
 
 ---
 
@@ -348,6 +378,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1O
 
 ---
 
+### [‘Guerrera’, el cuento que una niña de 13 años ha escrito en memoria de su mejor amiga para impulsar la investigación del cáncer infantil - Mujeres a seguir](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPbG5rOHh2QU4ybXVjSl9lZHhpSWtKVEx5akJmSnIwazdZVER4SDFpZ0pKc2EwQ1N0UG10a1YxRTRxdVhfUWVkYmoyZDNjajFtLWozRzdocjB1ZWhwekFfeEtNVm1pSFNGd0liSEpjVWZDam9zQ01lOFdzSG9NZ2VJM3JlOE5wbHM5R2V2ZE1kS2ZMc3pqemh6VE04Rm5naFRVbTg2LUl4dlhrVWJyWVBFRGxtbUw5bTNlek5nTWlub09IVDJrSzIzOUctWGpHVWMtSTRfX0VjdTJKelZlT2xBdzlTV1BQZFlXdHl4VWprNUVVQWxtZ3VJOURfMVRiYUVLSnBnTnZNcVRGSkdlU1N6ZWhzenRkenl0SVlBZzVRbGU5Ni1oMkExVg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
+
+Fuente: [Mujeres a seguir](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPbG5rOHh2QU4ybXVjSl9lZHhpSWtKVEx5akJmSnIwazdZVER4SDFpZ0pKc2EwQ1N0UG10a1YxRTRxdVhfUWVkYmoyZDNjajFtLWozRzdocjB1ZWhwekFfeEtNVm1pSFNGd0liSEpjVWZDam9zQ01lOFdzSG9NZ2VJM3JlOE5wbHM5R2V2ZE1kS2ZMc3pqemh6VE04Rm5naFRVbTg2LUl4dlhrVWJyWVBFRGxtbUw5bTNlek5nTWlub09IVDJrSzIzOUctWGpHVWMtSTRfX0VjdTJKelZlT2xBdzlTV1BQZFlXdHl4VWprNUVVQWxtZ3VJOURfMVRiYUVLSnBnTnZNcVRGSkdlU1N6ZWhzenRkenl0SVlBZzVRbGU5Ni1oMkExVg?oc=5)
+
+---
+
 ### [Actualización de noticias médicas del 7 de diciembre: Se detectó cáncer de piel a partir de un pequeño hematoma alrededor de la uña.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cáncer</span>
@@ -495,46 +535,6 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBo
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
 
 Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
-
----
-
-### [Un hombre de 34 años fue diagnosticado con cáncer colorrectal porque ignoró las señales de alerta.](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5)
-
----
-
-### [Vocalista de Grupo Río, Pocho Prieto, lucha contra un tumor y una lesión cerebral](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ01mTUFKNElRbmYxbXNWX3JaRWFQUG9JQmZPTVlST2RObURSY2RsX0xuQ25YX0J2VF9keXNnRDNjeE83ZFVVNmhVQzA1RDBfSFZyem5Kell4T1VsZ0pKdmpUTnFGSkNqdk5BbU40VEtnYlhNamRoTl9ULUh3Z2lEcUJKbnQxb0hBMERUZ3ViYkFDX285RVh6RTNMYjhjcW1NazF3TDVGdno3dEtWTDJvZUh3WHdxZFlRZmVwcmVrRW10Y01mRnZTNnBnLW0wU3kx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ01mTUFKNElRbmYxbXNWX3JaRWFQUG9JQmZPTVlST2RObURSY2RsX0xuQ25YX0J2VF9keXNnRDNjeE83ZFVVNmhVQzA1RDBfSFZyem5Kell4T1VsZ0pKdmpUTnFGSkNqdk5BbU40VEtnYlhNamRoTl9ULUh3Z2lEcUJKbnQxb0hBMERUZ3ViYkFDX285RVh6RTNMYjhjcW1NazF3TDVGdno3dEtWTDJvZUh3WHdxZFlRZmVwcmVrRW10Y01mRnZTNnBnLW0wU3kx?oc=5)
-
----
-
-### [Grupo Río: Pocho Prieto salió bien de operación por tumor maligno - América TV](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHVrTEJVUGVLS0JKTTJOVHF3MW5vWmdZeGtYWDY5ZDVnOXpPd1g1TWhHcUFndTZ2TEREUHlyT2FNbjVVdVY0ZEhobHhNd0o4YWJNdWJhQ0dvVnA4QmliUU5taEh3S194UDZ5eUV0cUh2MHU2MFJUVzIzTlU4eE5KeURnQnFpZXA5RlZHVGhwVXBXdGd3NFktYURsMjB5Sm5aM3lfNHVmczBBQk05OUl1Qw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [América TV](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHVrTEJVUGVLS0JKTTJOVHF3MW5vWmdZeGtYWDY5ZDVnOXpPd1g1TWhHcUFndTZ2TEREUHlyT2FNbjVVdVY0ZEhobHhNd0o4YWJNdWJhQ0dvVnA4QmliUU5taEh3S194UDZ5eUV0cUh2MHU2MFJUVzIzTlU4eE5KeURnQnFpZXA5RlZHVGhwVXBXdGd3NFktYURsMjB5Sm5aM3lfNHVmczBBQk05OUl1Qw?oc=5)
-
----
-
-### [Pocho Prieto, vocalista del Grupo Río, fue operado con éxito por un tumor renal](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVhTjNlRno1dUJOS0ZaYTRRYjdDMGJQdEI3VnNwRkN1ck5Bb1UzbXN4WXZzd0c3M0I4LTlkSnRMcG45TjhoYm5OVVZRSzBhWjU0bTFnQng0VDVmdE5VdVdhYmRNWTNpOGhWMlZFemdNX3NFdTNRUDhuR0Y3ME5aRnJiY0s2WUpzcWdfVkZRelJjeldCak9reGpva1pZeGpFV0dySVkweGxzaExGNzlnTW5FWFk5Nk5KX3fSAdQBQVVfeXFMUEhKdElrcVBpNm9DdmlFdmtBYmFKLTNoQ2tGUDlVTlFDZ19ZQkExLVFyaTY4N3NfVzJaTk9mWGJkWFBFMnd3MTlXRDBHRlA2ZUdrR2RWSGJLNzVldm1LS3JQMTRmalk5Q05HWXpUX2pQTF9ibjRCNmJnYlRtT1I0RWRzczk2ZVNyYkg2ZGNkeDJ1OTVyV2FCenhvRDhuSjltbHFqckZCdlhZa2pUbk1kMEY1QkQydzRiaVNyZ2VqeG9YRnZCX2pqUURmTXJVRkRqOE04Nng?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L4)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVhTjNlRno1dUJOS0ZaYTRRYjdDMGJQdEI3VnNwRkN1ck5Bb1UzbXN4WXZzd0c3M0I4LTlkSnRMcG45TjhoYm5OVVZRSzBhWjU0bTFnQng0VDVmdE5VdVdhYmRNWTNpOGhWMlZFemdNX3NFdTNRUDhuR0Y3ME5aRnJiY0s2WUpzcWdfVkZRelJjeldCak9reGpva1pZeGpFV0dySVkweGxzaExGNzlnTW5FWFk5Nk5KX3fSAdQBQVVfeXFMUEhKdElrcVBpNm9DdmlFdmtBYmFKLTNoQ2tGUDlVTlFDZ19ZQkExLVFyaTY4N3NfVzJaTk9mWGJkWFBFMnd3MTlXRDBHRlA2ZUdrR2RWSGJLNzVldm1LS3JQMTRmalk5Q05HWXpUX2pQTF9ibjRCNmJnYlRtT1I0RWRzczk2ZVNyYkg2ZGNkeDJ1OTVyV2FCenhvRDhuSjltbHFqckZCdlhZa2pUbk1kMEY1QkQydzRiaVNyZ2VqeG9YRnZCX2pqUURmTXJVRkRqOE04Nng?oc=5) · [RPP Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVhHbnVRVXZTSF9TUU5IWV84Qk9KYTM2Z0Nod3dNdktPR0R4WXNEemZFTWU0UGlTSnNxbjJHSjd4bnRPNXlzcnRFZEVnOHk3ZE1Ndm5sRlB6SGczNkV4VG1rcWZkb1NoTDBzaHYtMzRhX0l5UkhYdlRNbWRhaVpWSEx4MzJVNVJmSHhCYkY5THBvcVk5NFotUTR2QldxZ3NKcWJtcVFPazQ1dDE5TXd0VEduTFNoZw?oc=5)
 
 ---
 

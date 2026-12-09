@@ -54,6 +54,26 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cU
 
 ---
 
+### ['Guerrera': el cuento de la niña Sol Ramos para investigar el cáncer infantil - Revista Perfiles](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjd5UFdENmdqUmtkLTNudHlOZ29xMldwZGtCeHBsV2xRTjBzVEY4Z2g1OUUtYUFyZjZ0OWxGQzNxT1NLLVlydlpHYTNPMEh4Q0FFdk5fRUVQS1R3US1Uc0VjcldKV2ltXzRmbkJwQmFOQlp5MjFBNC1PSEdWellxZDJyQWpSdw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Revista Perfiles](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQjd5UFdENmdqUmtkLTNudHlOZ29xMldwZGtCeHBsV2xRTjBzVEY4Z2g1OUUtYUFyZjZ0OWxGQzNxT1NLLVlydlpHYTNPMEh4Q0FFdk5fRUVQS1R3US1Uc0VjcldKV2ltXzRmbkJwQmFOQlp5MjFBNC1PSEdWellxZDJyQWpSdw?oc=5)
+
+---
+
+### [Infosalus.- CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+---
+
 ### [Healing Beyond Medicine: How Music and Art are Helping Her Navigate Cancer - Baptist Health](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQV9aV0gwNV9iZFpUTW9aSG1CbDRtYVFHTkdONXB3ZmRJa0piTmpwX2hETHFZaEpMQ25vaTR4Z0JqRVFYWGJPVjRyUU10QjRtZjRYbjlSQ0duQ3dla090c1hUY3pFUlVpLVZjOWFnWUl6UXd2X1duNi0wODZiU2pIMU1wTzNZaWRkWnhRaHNSczhTNGFtM09FZjR6WGlQUVhkOHdvT2tpVGVBMWM4QUZHOVBldXZvaDNaRG5uYUc5bw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cancer</span>
@@ -81,6 +101,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
+
+---
+
+### [Diagnosticada con cáncer terminal lucha por tratamientos - Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
 
 ---
 
@@ -114,16 +144,6 @@ Fuente: [Universidad Veracruzana](https://news.google.com/rss/articles/CBMiogFBV
 
 ---
 
-### [Diagnosticada con cáncer terminal lucha por tratamientos - Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
-
----
-
 ### [Divorcio, cáncer y la anorexia de su hija: Antonio Sanint relató el “caos absoluto” que vivió al separarse - Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span>
@@ -151,6 +171,16 @@ Fuente: [Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3NIZTc0a1lyb2QzLVlLcmlpalNGSnZ3MWRNdjFXcktHVUhlX0NBeVFqTExfVUl0NjMxUjBpcU84VUhnMkVkaGdobnRYelZWMjB4NmNXanZEYXB2UkZWdTdJWTEzcDd3XzNLeWhnTTIyWDl0eTQ3LTMtcncwWWJFUHpsaVB0dC1uTXA3TVl5SWNFUFIya3d5aklXdFNfYkZyNVg2SnRURVV0UjBncVlud19rc1I0QWlWd1ZpZl9DQVltU0ZKdUNWS2s0ZWZySlpMenM0SWw4d2M2ZHNMRmFKYVlScVhERFprZmdB0gHrAUFVX3lxTE1nc0hlNzRrWXJvZDMtWUtyaWlqU0ZKdncxZE12MVdyS0dVSGVfQ0F5UWpMTF9VSXQ2MzFSMGlxTzhVSGcyRWRoZ2hudFh6VlYyMHg2Y1dqdkRhcHZSRlZ1N0lZMTNwN3dfM0t5aGdNMjJYOXR5NDctMy1ydzBZYkVQemxpUHR0LW5NcDdNWXlJY0VQUjJrd3lqSVd0U19iRnI1WDZKdFRFVXRSMGdxWW53X2tzUjRBaVZ3VmlmX0NBWW1TRkp1Q1ZLazRlZnJKWkx6czRJbDh3YzZkc0xGYUphWVJxWEREWmtmZ0E?oc=5)
+
+---
+
+### [El cáncer de colon no entiende de edad: la historia de Sophie - Il Mattino](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnZ6UFBYZXBTN1NFMm42UUs3STJVOEtmOHhTTW1TbHhHUWZhMUJZcWhFcC1IeHFkZUMwSzJkeEd1c2FwcGFxWXd3QUlIV093RkMwVUs2SDI4VmVsTWNjd09PVXZWUU5USVNhQWUwbXAxNzRMbkFkdG5yWHhvTjRlMmgzNjdkZnVDLWg0YUFEdmVLT2xtbE9uUjFwcGwwa01xbmxCOVdrdELSAagBQVVfeXFMTWZ2elBQWGVwUzdTRTJuNlFLN0kyVThLZjh4U01tU2x4R1FmYTFCWXFoRXAtSHhxZGVDMEsyZHhHdXNhcHBhcVl3d0FJSFdPd0ZDMFVLNkgyOFZlbE1jY3dPT1V2VlFOVElTYUFlMG1wMTc0TG5BZHRuclh4b040ZTJoMzY3ZGZ1Qy1oNGFBRHZlS09sbWxPblIxcHBsMGtNcW5sQjlXa3RC?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnZ6UFBYZXBTN1NFMm42UUs3STJVOEtmOHhTTW1TbHhHUWZhMUJZcWhFcC1IeHFkZUMwSzJkeEd1c2FwcGFxWXd3QUlIV093RkMwVUs2SDI4VmVsTWNjd09PVXZWUU5USVNhQWUwbXAxNzRMbkFkdG5yWHhvTjRlMmgzNjdkZnVDLWg0YUFEdmVLT2xtbE9uUjFwcGwwa01xbmxCOVdrdELSAagBQVVfeXFMTWZ2elBQWGVwUzdTRTJuNlFLN0kyVThLZjh4U01tU2x4R1FmYTFCWXFoRXAtSHhxZGVDMEsyZHhHdXNhcHBhcVl3d0FJSFdPd0ZDMFVLNkgyOFZlbE1jY3dPT1V2VlFOVElTYUFlMG1wMTc0TG5BZHRuclh4b040ZTJoMzY3ZGZ1Qy1oNGFBRHZlS09sbWxPblIxcHBsMGtNcW5sQjlXa3RC?oc=5)
 
 ---
 
@@ -404,6 +434,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1O
 
 ---
 
+### [‘Guerrera’, el cuento que una niña de 13 años ha escrito en memoria de su mejor amiga para impulsar la investigación del cáncer infantil - Mujeres a seguir](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPbG5rOHh2QU4ybXVjSl9lZHhpSWtKVEx5akJmSnIwazdZVER4SDFpZ0pKc2EwQ1N0UG10a1YxRTRxdVhfUWVkYmoyZDNjajFtLWozRzdocjB1ZWhwekFfeEtNVm1pSFNGd0liSEpjVWZDam9zQ01lOFdzSG9NZ2VJM3JlOE5wbHM5R2V2ZE1kS2ZMc3pqemh6VE04Rm5naFRVbTg2LUl4dlhrVWJyWVBFRGxtbUw5bTNlek5nTWlub09IVDJrSzIzOUctWGpHVWMtSTRfX0VjdTJKelZlT2xBdzlTV1BQZFlXdHl4VWprNUVVQWxtZ3VJOURfMVRiYUVLSnBnTnZNcVRGSkdlU1N6ZWhzenRkenl0SVlBZzVRbGU5Ni1oMkExVg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Mujeres a seguir](https://news.google.com/rss/articles/CBMiqAJBVV95cUxPbG5rOHh2QU4ybXVjSl9lZHhpSWtKVEx5akJmSnIwazdZVER4SDFpZ0pKc2EwQ1N0UG10a1YxRTRxdVhfUWVkYmoyZDNjajFtLWozRzdocjB1ZWhwekFfeEtNVm1pSFNGd0liSEpjVWZDam9zQ01lOFdzSG9NZ2VJM3JlOE5wbHM5R2V2ZE1kS2ZMc3pqemh6VE04Rm5naFRVbTg2LUl4dlhrVWJyWVBFRGxtbUw5bTNlek5nTWlub09IVDJrSzIzOUctWGpHVWMtSTRfX0VjdTJKelZlT2xBdzlTV1BQZFlXdHl4VWprNUVVQWxtZ3VJOURfMVRiYUVLSnBnTnZNcVRGSkdlU1N6ZWhzenRkenl0SVlBZzVRbGU5Ni1oMkExVg?oc=5)
+
+---
+
 ### [Actualización de noticias médicas del 7 de diciembre: Se detectó cáncer de piel a partir de un pequeño hematoma alrededor de la uña.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQTBpQjBGbzQwTk1YZnVIRzNZeU1uMG10d0tWU3NDR3I5d0c1SmNwRFVSS1JiS2pDY2hnWlZqdTM1SmlLRFlSLWMzeTNKckJBcnFMbmxEd3cyZ3FUVXNPaGphUnRSckdBWVlRN2lhWVoxLTZTYk9SZUlGb01HdGJJQUQ4M2stWEhwSjNNR3VXV0hsQlliU1RqOGpCWWdGUXpQ?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cáncer</span>
@@ -501,46 +541,6 @@ Fuente: [Diario de Avisos](https://news.google.com/rss/articles/CBMingFBVV95cUxP
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [La Tercera](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjNtRklJVE84aTEwS3ZzSWc5OUdXdWljQTV4bDV1MlRadzVwMExpV3BybFg1NlFvSzdkNFFCbWxSdFBGTnpLUUYzeEJhbnpWTVpCV1JKbGpWcmkxd1JTVTVCalNfRTVCcDZUT3hpUm91enV2aEZyaUZqclB2RUFiTDdXRVJtZFVDNHVEb0RhLTlNSjg5Tm5EX0EzdjdpTVhUVHhRMGJ6b3F5U3VQdktMalRWMnlHckFBOWhEX1NuNkFVZTZiVE91R1N0S3VnQnI3V1RpTUpBdXNFLTJLbDFDZlU3TmVPeG5p0gGKAkFVX3lxTE5jR0hCd0hhY19YaDJBbVduLXh4MVpiajVReDNpUVY1LTNEbzN2alF3dHAxclAtaEhvdm9KdHlDTHo3cHM1bVZtc2J0Q1lfOWVLR0hnUEZHR3E3WlRDWkFKVHlpVllIek55a0tmWGhFckVmZ1VCX2pqM2hSak9MdmlrNjlCamtiM2s1ZXBMRWZ4ZzZqNzVTbUlNUlVYRmRLSG44TVZNLVlmMlJmQXh6XzRDVW44S25hYThLbG84bXc1TUNkXzZhYWk4SFRPcGV0UTJmWXhManA3ODlDYUFNWno3eTl6UUZ2ZUJ0TnBCTkZ4cW9ybHQ0b3MwODhZX2JGempOd2Q4MElYb1lB?oc=5)
-
----
-
-### [Cáncer: descubren cómo algunos tumores logran frenar las defensas del cuerpo - El Litoral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFg0RXp2WlhWLXFSUGdaVElRYi1FVXVaV0plMHJWOUcxSktxWVFMTG40djJOY0huejY2UG1zTjc5QzREYWtQT3RqVUdCNklhOWxlSjNVV0FnZTAtUmZ0Nmxib203MFJmQkVxRmwtRWdFQlpNOHhzMXp5LTJGUHZ3QTlQX1NaaEs2dTZnUHNpWDlVTjFhWEMzMWptTV9qVjNoWXZab3BWRGxoZGZHOGI2V2Q2ZFVoNklRTlVmWmpuandMWWcxS29TekFYMU5GU1VuZ0RMQTNCZXVpS1FDS1dFNERRX2lQZ3VtaWd3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [El Litoral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFg0RXp2WlhWLXFSUGdaVElRYi1FVXVaV0plMHJWOUcxSktxWVFMTG40djJOY0huejY2UG1zTjc5QzREYWtQT3RqVUdCNklhOWxlSjNVV0FnZTAtUmZ0Nmxib203MFJmQkVxRmwtRWdFQlpNOHhzMXp5LTJGUHZ3QTlQX1NaaEs2dTZnUHNpWDlVTjFhWEMzMWptTV9qVjNoWXZab3BWRGxoZGZHOGI2V2Q2ZFVoNklRTlVmWmpuandMWWcxS29TekFYMU5GU1VuZ0RMQTNCZXVpS1FDS1dFNERRX2lQZ3VtaWd3?oc=5)
-
----
-
-### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
----
-
-### [«Hackear» la fábrica de proteínas de un cáncer pediátrico muy agresivo: el reto del malagueño Cristian Prieto-García - Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZGJibktiUVdCY0J6c0YxMUVjamg4M2RBOXpVcjdaUF9KZmJzZHdQX2hSWVpBdWZPdk52a3FBRXFBb2dyMmlfY1RKM3FuUmc4eERPU0NsYWdEM2ZXRkFyNnd3U2lFMTJ4bVZhdU9NcUk1NlBuUFFwR21KR2JqUDZYM2R6ay0xazNVM1ZvOXg1R3hnWUVyWU5URWFvZFAyNTN6NHFlWHJQdWZzbEZFbjhHVXdJX01ZNDR4a9IBwgFBVV95cUxNa3Z4cmxWWDRfT2NDa3RKd2ZlV2pDVkFEWFl2VVJncU9zajRwbVdRQTRndExGT0NvUk5Sc2d4cUpjdC0xdXVVU2FuZHFiZjlDcENLb25mXzJVaXc5MGI1MUxQRXlxQ1ctZlA4NmhKVUNEYXp3UDhLYjA1UkxsRlM5dGZnS3E3M3ZuTXdpeG4xREpPTzJ0elJpck5LUGEzU09Cal9UNE9BU2piS0ZfOWh3WF8xckwzUHBaSzgtY0gydlNadw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZGJibktiUVdCY0J6c0YxMUVjamg4M2RBOXpVcjdaUF9KZmJzZHdQX2hSWVpBdWZPdk52a3FBRXFBb2dyMmlfY1RKM3FuUmc4eERPU0NsYWdEM2ZXRkFyNnd3U2lFMTJ4bVZhdU9NcUk1NlBuUFFwR21KR2JqUDZYM2R6ay0xazNVM1ZvOXg1R3hnWUVyWU5URWFvZFAyNTN6NHFlWHJQdWZzbEZFbjhHVXdJX01ZNDR4a9IBwgFBVV95cUxNa3Z4cmxWWDRfT2NDa3RKd2ZlV2pDVkFEWFl2VVJncU9zajRwbVdRQTRndExGT0NvUk5Sc2d4cUpjdC0xdXVVU2FuZHFiZjlDcENLb25mXzJVaXc5MGI1MUxQRXlxQ1ctZlA4NmhKVUNEYXp3UDhLYjA1UkxsRlM5dGZnS3E3M3ZuTXdpeG4xREpPTzJ0elJpck5LUGEzU09Cal9UNE9BU2piS0ZfOWh3WF8xckwzUHBaSzgtY0gydlNadw?oc=5)
-
----
-
-### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
 
 ---
 

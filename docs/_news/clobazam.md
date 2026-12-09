@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [¿Necesidad de mover las piernas al acostarte? Qué es el síndrome de piernas inquietas y cómo abordarlo - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWl2SU1vQjRQbkd4QnRYejRBN1ZyVUJhcTBLTXZSRDIxUFcyRkNNblVaY09ram9EQklodW9YaFdObllMTVpUSDBwZXFEVTZtSWkyNnR6enpNSU5WemZ6MlVGRkJNYWg1Q0xuZTlOUC1lM09fTzRaWTJha0RZOG9iVEtQY3JOaW1ZYWRrVWRzeGZvT0dIU1ZBdnIydVItN2htbkVvOEEyQnRuRU1VM01oRDVPNmRQMVljaGRZX0FDdEZ5TTdJQmNFNzJqclNRY2JnSkwtUk4xWjY3QzE4MnhONGEtc21iTWpzbWdDaUpxeVp3QdIB9wFBVV95cUxQaWZZMUxIaENEM3pIS0JqMFRFV3N4R29WUlRTbkg1RGhidlY0RmtpUVlrb0NiTVM5VkJ3dVdfRHE1dmNjVUpMNEQ5a2Y5MlN6QmhpcHlsaDYzdVBuMjBCemx0Z1ZfQXpwWUdXN041T2Y3d05EUmZ1VlphYThBVjRsSFozWFRtN2J1VlQ2WXhPNmhmWFdTVTdGeDZMWUhvVmpOYVc2RDNRRVA1QldmZ3E2c1lGR0RNRkJnZERrcHp2R3FSUDJlZV9yZXFWODlhdXdqTVU5UWN2V3pfMWhJMXhONW9IbDNQTzVIVlktWUZRbHBpZXpCTXJ3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWl2SU1vQjRQbkd4QnRYejRBN1ZyVUJhcTBLTXZSRDIxUFcyRkNNblVaY09ram9EQklodW9YaFdObllMTVpUSDBwZXFEVTZtSWkyNnR6enpNSU5WemZ6MlVGRkJNYWg1Q0xuZTlOUC1lM09fTzRaWTJha0RZOG9iVEtQY3JOaW1ZYWRrVWRzeGZvT0dIU1ZBdnIydVItN2htbkVvOEEyQnRuRU1VM01oRDVPNmRQMVljaGRZX0FDdEZ5TTdJQmNFNzJqclNRY2JnSkwtUk4xWjY3QzE4MnhONGEtc21iTWpzbWdDaUpxeVp3QdIB9wFBVV95cUxQaWZZMUxIaENEM3pIS0JqMFRFV3N4R29WUlRTbkg1RGhidlY0RmtpUVlrb0NiTVM5VkJ3dVdfRHE1dmNjVUpMNEQ5a2Y5MlN6QmhpcHlsaDYzdVBuMjBCemx0Z1ZfQXpwWUdXN041T2Y3d05EUmZ1VlphYThBVjRsSFozWFRtN2J1VlQ2WXhPNmhmWFdTVTdGeDZMWUhvVmpOYVc2RDNRRVA1QldmZ3E2c1lGR0RNRkJnZERrcHp2R3FSUDJlZV9yZXFWODlhdXdqTVU5UWN2V3pfMWhJMXhONW9IbDNQTzVIVlktWUZRbHBpZXpCTXJ3?oc=5)
+
+---
 
 ### [Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5)
 
