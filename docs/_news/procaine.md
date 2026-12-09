@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (19)
 
 ### [Revocan una resolución que anulaba una incapacidad permanente por covid y fibromialgia - Málaga Hoy](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5)
 
@@ -144,6 +144,16 @@ Fuente: [Semanario de Junín](https://news.google.com/rss/articles/CBMiyAFBVV95c
 
 ---
 
+### [Muere adulto mayor por choque anafiláctico tras picaduras de un enjambre de abejas - Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">choque anafiláctico</span>
+
+<span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
+
+---
+
 ### [El Senado bonaerense aprobó la atención integral de pacientes con fibromialgia y avanzó con la regulación de los acompañantes terapéuticos](https://news.google.com/rss/articles/CBMikwJBVV95cUxPc2pLcTAxbmhEVGdSbXpYQlpmS1NkRDN1LUdwY19lX25UZERVMWgzaUFDY2FObWE5UXQ2S0F5Snl5WjV4TDRETDUtU200X2l3b212azJRWXNLOThmVFRTMXhDVW9OMElqUk00Z0xrLXpWal9uUmdZczZkR29mLVZuZm1wVTQzX244N3hRWEc4RmxOc0lpczlWZ3Rzem1FdUJTLWprTGxiSHFZM2FXQ1hQamhtaHhVZ042MDdvbXRrbUlCXzJ4MXh6aTlPckgtaWFqdjdYYmNlSVRaWU1xdFM2UER1RjFYdDRYSWJLanFDdUpKeUlEZWtNZk5pNDFhbldsX0hueTFxdk5UVWxOcDRWeDVWSQ?oc=5)
 
 2026-12-04 <span class="news-indication-tag">fibromialgia</span>
@@ -201,6 +211,16 @@ Fuente: [Provincia Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cU
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Parlamentario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGhFZGMteFpTWmRYMXRsTlEwMDRhYkZucUZiWEdJbVAxVmQ0YjNPMmIxWmtNYmJrbGtkendpQ2FrRHJreklxal83ejNSTG05NXpWYTlPME1GcHJETkNGLUNpTFdjMWZUTTJIS2p5WFlKdWl3cVFpQUZ2MmhKa3EwX3YyWWNkbWNXM1plbjRPR0ZhNEhMRVBWdjN0Mkd2ai04cmdZakY5Nl9iRFlCMDB1djJMb1h6T0pwaUhCNHdyUEM?oc=5)
+
+---
+
+### [Cruz Roja Guasave impartirá curso sobre alergias y choque anafiláctico](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">choque anafiláctico</span>
+
+<span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Debate](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
 
 ---
 

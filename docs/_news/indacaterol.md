@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (8)
 
 ### [Diez alimentos que pueden desencadenar dolor de cabeza y cuándo conviene evitarlos - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
 
@@ -71,6 +71,46 @@ Fuente: [Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiekF
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
+
+---
+
+### [Dolor de cabeza: los síntomas que no se deben pasar por alto y representan una urgencia](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
+
+2026-12-05 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
+
+---
+
+### [Muere adulto mayor por choque anafiláctico tras picaduras de un enjambre de abejas - Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
+
+2026-12-04 <span class="news-indication-tag">choque anafiláctico</span>
+
+<span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
+
+---
+
+### [¿Dolor de cabeza? Conoce las señales de alarma para buscar ayuda médica urgente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
+
+---
+
+### [Cruz Roja Guasave impartirá curso sobre alergias y choque anafiláctico](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
+
+2026-12-02 <span class="news-indication-tag">choque anafiláctico</span>
+
+<span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Debate](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
 
 ---
 

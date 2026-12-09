@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sofosbuvir. 8 indicaciones predichas."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sofosbuvir?">
-<strong>Sofosbuvir</strong> tiene actualmente <strong>10 noticias</strong> y 8 indicaciones predichas.
+<strong>Sofosbuvir</strong> tiene actualmente <strong>11 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Sofosbuvir con las �
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Tras interrumpir su medicación antiviral contra la hepatitis B hace más de 20 años y empezar a beber alcohol con regularidad, el hombre descubrió que tenía cáncer de hígado.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
+
+---
 
 ### [Cuauhtémoc acerca pruebas gratuitas de VIH, sífilis y hepatitis C a la población - El Sol de México](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlY4RXhzVVN2VHpldGFRLWl1aWNHTThsWE5OZ3NTc25BNzd4NUZTekFDd1g0RDl1QU83WEJheFpkTnpPZlFwdXN6U0FvMGtOcGRwR0lPclFEcVc1VEJjcFlvQUhVLXc1ZTd0SHZYdGtuY0I5c0JTZmNmOUpIOGFRVHlYeWotczNhZjBiYjUwUzhFMy1RV1RkbW53WHhvWlp1elpTaWZZNkRQZTVGWkM1eVIwRXB2aHExd2FlX3ozZWRzWEItM3c?oc=5)
 

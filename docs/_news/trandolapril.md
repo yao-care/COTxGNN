@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>5 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>8 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (8)
+
+### [Con tan solo un 1% de probabilidades de supervivencia, la madre con cardiopatía congénita dio a luz a su hijo sin complicaciones.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTV8wQm15c1Rtalg4UHFPTEpYTUI2b1hXdUI2RzAwWExrZHBPRm5DMjc0VHlyU1BFQVRiNzQ2c2Zub2haR3h2MjF0V0tfVmV1WkdVLVFaclZMd0E3d0lhSUZmTkFIdXNzZ1dPSkMtSzlRT2dWcHd5RDdfSTE4YnVXVUhJNF9tV0tUNXNUWVdMNzBpMThkVUZYcWFzcw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cardiopatía</span>
+
+<span class="news-basis">Relación: “cardiopatía” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTV8wQm15c1Rtalg4UHFPTEpYTUI2b1hXdUI2RzAwWExrZHBPRm5DMjc0VHlyU1BFQVRiNzQ2c2Zub2haR3h2MjF0V0tfVmV1WkdVLVFaclZMd0E3d0lhSUZmTkFIdXNzZ1dPSkMtSzlRT2dWcHd5RDdfSTE4YnVXVUhJNF9tV0tUNXNUWVdMNzBpMThkVUZYcWFzcw?oc=5)
+
+---
+
+### [Una investigación israelí podría llevar una prueba económica para detectar la cardiopatía reumática a los países en desarrollo - - AJN Agencia de Noticias](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNWtlb0MtQTdsTkVYdk9ocjZ2U3VyM3p4R1FFOHlMdk03ZjhlcGFhcEhfS0p3Y0l2MW1VdkltdGRFREs3ZXM3SWJqeFBVSFY0NU5PT1dmUTdiZDA0Y1ZaZ1pzZVY2YTdCTVN5T2VXcG5HRVhZZmlacWJBLXlXVVZjZ2g3NXM4RDRobUg5Y19WMGllbmc5VnlRcnBycm1PeVZJOHliM0UwdnFGX1ZWbGcxTnpiQmZyNjB1OHhJV09YUFFXaVlSRWdfN1pDT0x4NFdsc3Y2OUlNSUZmRXF2MkVDc1RrOFV0Z2x2N1NEc0RHc3B1VDNXdTBF?oc=5)
+
+2026-12-05 <span class="news-indication-tag">cardiopatía</span>
+
+<span class="news-basis">Relación: “cardiopatía” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [- AJN Agencia de Noticias](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNWtlb0MtQTdsTkVYdk9ocjZ2U3VyM3p4R1FFOHlMdk03ZjhlcGFhcEhfS0p3Y0l2MW1VdkltdGRFREs3ZXM3SWJqeFBVSFY0NU5PT1dmUTdiZDA0Y1ZaZ1pzZVY2YTdCTVN5T2VXcG5HRVhZZmlacWJBLXlXVVZjZ2g3NXM4RDRobUg5Y19WMGllbmc5VnlRcnBycm1PeVZJOHliM0UwdnFGX1ZWbGcxTnpiQmZyNjB1OHhJV09YUFFXaVlSRWdfN1pDT0x4NFdsc3Y2OUlNSUZmRXF2MkVDc1RrOFV0Z2x2N1NEc0RHc3B1VDNXdTBF?oc=5)
+
+---
 
 ### [María tuvo un infarto silencioso y desarrolló insuficiencia cardíaca: «Era deportista y se me quedó la capacidad del corazón al 26 %» - La Voz de Galicia](https://news.google.com/rss/articles/CBMilAJBVV95cUxPN2FsRDdkaG5vM1V1bFVWbFFjTGZtdDhuaXQ2dUc0Q2VNQzdtdFhoazkwODdZZVpNbVd4Z1VsNlpzZUNuOFlIM3BvQVNMNWQtcGI0UmVKUU1xWEl4Z0FtTVBNalJlRVZ6d0RSNl96dnh2OU1TTUVNTTU3SENnMnluRTJpOGpyRTd6NDM4dDV2SmF0ZkE5YXVRejU0Q1h1djZVUTRzU0s5SDE4TkwwY2U4cVVQLUJscEZ5S053MmxpY0hNMDQtS2tOeURMSUU5WVNKWTEzelg2VVZmOHBHSjhBVU9xaTZJM2JPTjZ4TjI1N1dSOWRxaG1ac3Y0VGVGS3M2STlVdkxhM2VudHhJNzloMlBWZzI?oc=5)
 
@@ -56,6 +76,16 @@ Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMilAJBVV95cUx
 <span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
 
 Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMihgJBVV95cUxNc3RpcF85VTNUMlQ2aVB4R09HeUVyUzJWR2hqMURJWjM3M014WWF3Njkzc1RhU3ZnelZNZk5abVowWC03a2gtV18wM1FzV3U3UFgtRTd3V3RtNmRTQ1JxckprV3A4akFxYUNDRmFxdWl1cnBSYmYwYk5yRzBHWlNwUkg5QkNMcGUtTnIwdThGT0xLbFF2b1hkVmNVUHJoRjZ0THZFWm9CQTE1RnNhb0tFaklmaU1RWmI4OVhORC1WSklWZDBGSUYyR3FHOWRUQmFDZzFMcDI2bGRHZUhZaTdsSlRycUM4ZTUyM0Fxa0U5azF0UVNUZC1YY1BMTXdKNU5mWXdGSkV3?oc=5)
+
+---
+
+### [Estudio israelí podría facilitar prueba accesible para cardiopatía reumática a países en desarrollo - Enlace Judío](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNEFyZ0ZuVnY1djdBaXdyQURrSUJkNXN4VWlwQUxZSlpmdWFzdVJaV0JOdGpmQ2RXcFFObVR4cTdXSVg1WnRORDN2bXU2TUFUOUxIWGtxcGdWblJTelhFcnJxTUpKU1ZnaGJWM3E2UE5rc01OUjZxeG9zNVVjbEZlNTVTWGotbjRCeWdHSFU1X3ZubHhrYWFlbDRDeGtWZ3ZlcnZ4S0tRdkNRamM4TkxFMVBDNzRTWDVRR09zSjRabHdob2JOdzV3cks5SmJuamFUeWwzVTlR?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cardiopatía</span>
+
+<span class="news-basis">Relación: “cardiopatía” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Enlace Judío](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNEFyZ0ZuVnY1djdBaXdyQURrSUJkNXN4VWlwQUxZSlpmdWFzdVJaV0JOdGpmQ2RXcFFObVR4cTdXSVg1WnRORDN2bXU2TUFUOUxIWGtxcGdWblJTelhFcnJxTUpKU1ZnaGJWM3E2UE5rc01OUjZxeG9zNVVjbEZlNTVTWGotbjRCeWdHSFU1X3ZubHhrYWFlbDRDeGtWZ3ZlcnZ4S0tRdkNRamM4TkxFMVBDNzRTWDVRR09zSjRabHdob2JOdzV3cks5SmJuamFUeWwzVTlR?oc=5)
 
 ---
 

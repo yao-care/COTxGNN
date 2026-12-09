@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Alverine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
 
 ### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 
@@ -200,6 +200,16 @@ Fuente: [Metaltrip](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmo
 <span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
 
 Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc25mNVE1bWJPUXBydEZyZ2lSMm9tYUdNeS1pWThJaFN1aThUSWRkTDh3NTM2QmJWdkkzQzlSQ0dGb2hkTjVmVnF0WGpIWktDbTM2X2oxY0c5RzRJbGFiaWtzTXJ4OS1JMlp6alpGQzVLTjNNSHFieDUwY195VE4xaHJHQ0NCTGJBQWtnOUtPMUxmcHp4bWxSOHpOVS1ZM0pVZ0RZbHBZMjBYQU1qVncwWDJtMFNrdTdJUm5sTlJWOU84MDQ5aEFxZ0JGQW1FZjg2dFNtYWJCSlZSMjA2YlI0Q9IB5gFBVV95cUxOYk91SjJqaFBaTVNCWlpBXzYwYzFmb0pvdGFKak9kdjNLd3pGUk8tN3ZvTHpBSUV2bHV0WWhnS2Nlb0pfeEtBOGlXS3hZeWFtOHlfVy1XVDhqcHV5eVJ6VW5sd0h3cFlwV1pqM0tUTktTMXBZQUVWem9VZlhXRGhKbjQzQnFsUmUzUmhVcXZLcTctUzdzZ0UwRmlwLXA2WU80bG5TNE1oaklHWDE5NExDLTU4ZXU0X3p5VUZxQ1d4SER3ZWhwbEFQWC0xckhxN2RlT1NVeDlhcm0wYjU3NWIxODQwa253UQ?oc=5)
+
+---
+
+### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
 
 ---
 

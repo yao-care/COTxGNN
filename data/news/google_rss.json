@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T00:58:54.810263+00:00",
+  "fetched_at": "2026-12-09T02:38:21.295252+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -11,6 +11,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "c4d37c52ce9a",
+      "title": "Johnson & Johnson apunta a nuevos medicamentos para mantener el ritmo de crecimiento de sus ventas - Bloomberg Línea",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG16U3k1RUxWak9hUVd2TUppaHVQLU1od0lVUWpBTk5YbW81V3E0eHJBXzVRYnRvbjYtT25WcDk4ZGttLU9GbkRSYlNpdEhHYzVPeEVVZU8yM2k0Q2dKNVpQSzhPMWlYbXJYNGVVQzd4VmJSam9BTmRtWWdhMXphSld5LTNRZHgxU3pPVmcyLU1naGlwTmFISnB5Vnc2VUZ5aUJKY2NtclE2UUhzOE8tSWdIXzlHbFhBTjJpUUdNMG5qV1BsbjBMY1k0YjFaWU0?oc=5",
+      "published": "2026-12-09T02:00:19+00:00",
+      "source": {
+        "name": "Bloomberg Línea",
+        "url": "https://www.bloomberglinea.com"
       }
     },
     {
@@ -134,16 +144,6 @@
       }
     },
     {
-      "id": "27a97516e730",
-      "title": "INDIA DONA A BOLIVIA 528 PAQUETES DE MEDICAMENTOS PARA FORTALECER LA ATENCIÓN DE EMERGENCIAS SANITARIAS - Ministerio de Salud y Deportes",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkxRQ1h2X2hHRlN6VHRKek9DWUpoZGlONVY2ZzRtNnlNcVdKdDZWRlV3UVdOcjBhZ0h0cGhHczlNN05PZnl3Uk96RTkwUTlHMmdVZGVGY0Q2M1hFNmJGaU5qaHRvQURQNzRDellBbVM1VW5IdWtXYzRxaUdZWDd3NWZoR0ZRZFhadTF3eVdUU2dKejdXOXFQcmw1WFAyd1RhTVRROVpuRUZCN09uMjloUWVLNzM5YmhMYkdNNjlmTGEzTmgycjU3ejFBajNPUE5Memc?oc=5",
-      "published": "2026-12-08T21:50:06+00:00",
-      "source": {
-        "name": "Ministerio de Salud y Deportes",
-        "url": "https://www.minsalud.gob.bo"
-      }
-    },
-    {
       "id": "8b9ba1b17932",
       "title": "Defensoría del Pueblo instala Puesto de Mando Unificado en Salud para garantizar el acceso a medicamentos en el Valle del Cauca - Defensoría del Pueblo de Colombia",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcnJ4aHdSRmtmdEFHeEFWRFNnMTNveWZ4NG1wR0dTREY4ZlRidW1BOFZ6RVZ4cjZBdHphcGk4S0l2dXBtX3NXT0FIaGRQSnhfUk1TNE13WklXY0ZxTU9fQ2Q0eWotMGFqZE9YdGxvV0Q4VW5SSHJrMHM2Y0NIRGhMajdNUkpWN2NjZGtxUFFzcXBwcks0R3Qtd2JLWkVpQXVFY3p1aXNMZzlCNUxlbzN1R0xFRlRBQ0R5elE5eHFNbUxVbC1KQTlCNA?oc=5",
@@ -151,6 +151,16 @@
       "source": {
         "name": "Defensoría del Pueblo de Colombia",
         "url": "https://www.defensoria.gov.co"
+      }
+    },
+    {
+      "id": "27a97516e730",
+      "title": "INDIA DONA A BOLIVIA 528 PAQUETES DE MEDICAMENTOS PARA FORTALECER LA ATENCIÓN DE EMERGENCIAS SANITARIAS - Ministerio de Salud y Deportes",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkxRQ1h2X2hHRlN6VHRKek9DWUpoZGlONVY2ZzRtNnlNcVdKdDZWRlV3UVdOcjBhZ0h0cGhHczlNN05PZnl3Uk96RTkwUTlHMmdVZGVGY0Q2M1hFNmJGaU5qaHRvQURQNzRDellBbVM1VW5IdWtXYzRxaUdZWDd3NWZoR0ZRZFhadTF3eVdUU2dKejdXOXFQcmw1WFAyd1RhTVRROVpuRUZCN09uMjloUWVLNzM5YmhMYkdNNjlmTGEzTmgycjU3ejFBajNPUE5Memc?oc=5",
+      "published": "2026-12-08T21:50:06+00:00",
+      "source": {
+        "name": "Ministerio de Salud y Deportes",
+        "url": "https://www.minsalud.gob.bo"
       }
     },
     {
@@ -204,16 +214,6 @@
       }
     },
     {
-      "id": "c4b2ab873ee1",
-      "title": "Salud anuncia incorporación de nuevos medicamentos para pacientes con hemofilia y enfermedades raras - Proceso Digital",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5",
-      "published": "2026-12-08T18:20:17+00:00",
-      "source": {
-        "name": "Proceso Digital",
-        "url": "https://proceso.hn"
-      }
-    },
-    {
       "id": "2b981d39a96d",
       "title": "Más de 177 mil pacientes han recibido medicamentos en el marco del Plan de Choque en Salud - MinSalud",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOHBNYk1SN09BUjlkdnFHREYxVHJfLWV1Rkh4T0VvQXFSUkd0MERPZm9hM25tbUpEQnpjaXhfUldCbnVVRXoxdmtYVnVCVXFwTnNXaUhKSUVJLTNQMjlYVHlLZThpa2kwNjRRX0lNXzc3WXpVeHFQQ3RRN2NiTmlDZjhFWXhLeGdZb01UVlVyWlFxaHEtZkh4bWFNaU5GQ2tyU05ZNElXbTNXVzV0YkFFa21YUVRJTFozaVYtNVd3MVhqLWpoM09ZZVgwZzExY29OYlFNY3RNZU1xclpWdFRlNDdxRTR5c28yeF9mTW5DZkdTZw?oc=5",
@@ -224,16 +224,6 @@
       }
     },
     {
-      "id": "bf9d4a0f6ae7",
-      "title": "Reciclaje de medicamentos en las farmacias - Comunidad de Madrid |",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5odkJ2UHk3VUE2TVBaWGRqNWIya3F1cUNPYzFsLWtoNFV5aExnYWtRYjZyTHlBNWV0N1ZBNncyZmdOZnZzWF83aWRtS2xkSjVtYmhMQmlEM2hTUG5mVVI3RjRXQ1pVTVlVWkZzNktLY0w3X3pfakE?oc=5",
-      "published": "2026-12-04T12:19:33+00:00",
-      "source": {
-        "name": "Comunidad de Madrid |",
-        "url": "https://www.comunidad.madrid"
-      }
-    },
-    {
       "id": "fb48ba6a7aee",
       "title": "Secretaría de Salud de Manizales mantiene seguimiento a entrega de medicamentos de las EPS - Centro de Información – Alcaldía de Manizales",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVTJSZTZzOXlyTXN3ZmJjVjhSdkFuRmtvVUlScTlDVjByN2V1bFZlTkRmM1c0X1E2MGxTbk9vWW1pbjAycjJ2S0ZlOUVxUjE3TkRmVDM1bG93MUVQTGtqOHRLRlFHeHhiSlVzbm5JSFZOcWdlLVRLVTNlN3ZiSnQ5VWc3djBDZUtPbWpoNGFIcDBhUGVPSFN3a0IzcE0ybnNKaldFWEx1UDF0MVNkdm1ER0swby1xNF9pMTNIcE5QeUllbDBmeFBtcmpjS013RWFyeTlVRm5NaHlnU1UwZXBGUU5PSWNUcVItQ19DTEw0T0Q4QlRhWndoQXI5T3NxQ0E?oc=5",
@@ -241,6 +231,16 @@
       "source": {
         "name": "Centro de Información – Alcaldía de Manizales",
         "url": "https://centrodeinformacion.manizales.gov.co"
+      }
+    },
+    {
+      "id": "bf9d4a0f6ae7",
+      "title": "Reciclaje de medicamentos en las farmacias - Comunidad de Madrid |",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5odkJ2UHk3VUE2TVBaWGRqNWIya3F1cUNPYzFsLWtoNFV5aExnYWtRYjZyTHlBNWV0N1ZBNncyZmdOZnZzWF83aWRtS2xkSjVtYmhMQmlEM2hTUG5mVVI3RjRXQ1pVTVlVWkZzNktLY0w3X3pfakE?oc=5",
+      "published": "2026-12-04T12:19:33+00:00",
+      "source": {
+        "name": "Comunidad de Madrid |",
+        "url": "https://www.comunidad.madrid"
       }
     },
     {
@@ -258,6 +258,26 @@
       "title": "Minsalud fija nuevas reglas para que EPS y gestores garanticen medicamentos completos y a tiempo - Circular Externa 017 - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tZzBnNkFzZHhlTnloREU3cnFqMkZXaUVqckZRYWVVQzBsVFBwZUh4NmhNbnFuMEpiY2IyZldldWZpdk1hbmdFVm1PblhMTWE5T09Lc1l1QzJ4NzZ4cmRac0Z6N2s0b05qa241THlHckVzN3FjaVphYzA3eXBzOWc?oc=5",
       "published": "2026-05-13T07:00:00+00:00",
+      "source": {
+        "name": "consultorsalud",
+        "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "c4b2ab873ee1",
+      "title": "Salud anuncia incorporación de nuevos medicamentos para pacientes con hemofilia y enfermedades raras - Proceso Digital",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5",
+      "published": "2026-12-08T18:20:17+00:00",
+      "source": {
+        "name": "Proceso Digital",
+        "url": "https://proceso.hn"
+      }
+    },
+    {
+      "id": "501780146105",
+      "title": "Desabastecimiento de medicamentos en Colombia: Minsalud prepara nuevas alertas, reportes obligatorios y compras centralizadas - consultorsalud",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkl6TDNLU1UxOHdHVmhUdzl3cEhhMU14OVpsRU01alJYRFFYdU83eGJpeFVva1puVWk1cGE5TENKMUhjVk9DMkxJcV9uU1RJblFFUi1UZEdHYm9uZ3NqRWlIOHNGR0k5TXFrdEpVc3RTYlVob2J5aWJBX2dyLWlnSQ?oc=5",
+      "published": "2026-07-23T07:00:00+00:00",
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
@@ -284,26 +304,6 @@
       }
     },
     {
-      "id": "501780146105",
-      "title": "Desabastecimiento de medicamentos en Colombia: Minsalud prepara nuevas alertas, reportes obligatorios y compras centralizadas - consultorsalud",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkl6TDNLU1UxOHdHVmhUdzl3cEhhMU14OVpsRU01alJYRFFYdU83eGJpeFVva1puVWk1cGE5TENKMUhjVk9DMkxJcV9uU1RJblFFUi1UZEdHYm9uZ3NqRWlIOHNGR0k5TXFrdEpVc3RTYlVob2J5aWJBX2dyLWlnSQ?oc=5",
-      "published": "2026-07-23T07:00:00+00:00",
-      "source": {
-        "name": "consultorsalud",
-        "url": "https://consultorsalud.com"
-      }
-    },
-    {
-      "id": "408f441a570d",
-      "title": "Buscan crear sistema para garantizar medicamento - El Norte",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlJic0FMX243YldrdC15X2ZnYUdwdEFrS3phaEhtbHhzeUQwTFlSSUc0ZEF0N2NIUm1ETU9mdDVJZjRfTTBVWmxabHBtVGEwbzkySHJsSjgwakVPdldvODVVakJlb2Jtek9zZjhjcmVSbHlWQmtLTEdDTTZ1bFJZeGJBUExYN1JFdVE?oc=5",
-      "published": "2026-12-08T21:33:58+00:00",
-      "source": {
-        "name": "El Norte",
-        "url": "https://www.elnorte.com"
-      }
-    },
-    {
       "id": "9e1a0a90be66",
       "title": "Medicamentos bajo nuevas reglas en España: Sanidad propone precios dinámicos y pagos ligados al valor real - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBySU4xSTc5Nldyci01SUpmcEF4aVhNUWo0c0JOVDlfN1ViUV93ekJTVnJJZkhtczZiUWkzU0JrR1BsU2xTd3otQjJycFpib0stcHBhRnAyeTRrUldsSXkzMjU3MjV6VFR2SGZhWHkxZldTR3FyYnhKTnUtV1c4UQ?oc=5",
@@ -311,16 +311,6 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
-      }
-    },
-    {
-      "id": "bfd827c03b60",
-      "title": "Mindy Kaling revela que usa medicamentos para adelgazar tras meses de escrutinio público: “Ha sido muy liberador” - EL PAÍS",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb3ZPemQxd1B6dnJyamhXMmNsUnJRMnNKenJ6Sy16N0lsbFdqcVVieGFWeWdjZHhSQ3F6Zm9YWTQxNWdPOTVPN2VRMi1hNjcxRnFKZFkyc1pGdkFPME9xQkp2LXVUb2RKRW9aUEF1NFJ6enhBX0M5VXZSNmFxbDh0WDI2X01SU1EyMWdqZm56ckk0RVpxbGpNUU11dHRySnpXNlJHYzdIcXBkeWFpaGNkUXRTdjVWc19pUzc5RTdtZExyQlFYNFV0cGxCYndfcXBTN0EtU1hwM3pRN1lZZk5aVWJ1aFBMZ9IB-gFBVV95cUxNRmcxWXZmSmJrbHZFSWRRZE1aMTJiTFN1MnFPbFc2WDNVTVg4MGg3RElFTHJsS21tZGlpOTBfT1BzRHdxdjBTWlVTN1FKRXUta2RVYzlOZVo1dGlINFNwUGxkcU1TZHZMQkxHWFJJbXc5V2VPb1p2QjJja1Z3cF90dkJsV3RnV2hJZnFhT19jOEoxMTlUQUx2ZjNxU0NvcF9JY09PUERiUEJYeUlBVHQ4NzVkRGVzQXFLY2xJbko2R3hNcGhibGZQWXdwbDdpdEt2NHhNNDh4ZkphU1FlUXMzX3k1aG9qM0RZR0hCRFNRaFZ5QWZCTVpuRWtR?oc=5",
-      "published": "2026-12-08T09:48:47+00:00",
-      "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com"
       }
     },
     {
@@ -351,6 +341,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "408f441a570d",
+      "title": "Buscan crear sistema para garantizar medicamento - El Norte",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZlJic0FMX243YldrdC15X2ZnYUdwdEFrS3phaEhtbHhzeUQwTFlSSUc0ZEF0N2NIUm1ETU9mdDVJZjRfTTBVWmxabHBtVGEwbzkySHJsSjgwakVPdldvODVVakJlb2Jtek9zZjhjcmVSbHlWQmtLTEdDTTZ1bFJZeGJBUExYN1JFdVE?oc=5",
+      "published": "2026-12-08T21:33:58+00:00",
+      "source": {
+        "name": "El Norte",
+        "url": "https://www.elnorte.com"
       }
     },
     {
@@ -444,6 +444,16 @@
       }
     },
     {
+      "id": "bfd827c03b60",
+      "title": "Mindy Kaling revela que usa medicamentos para adelgazar tras meses de escrutinio público: “Ha sido muy liberador” - EL PAÍS",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb3ZPemQxd1B6dnJyamhXMmNsUnJRMnNKenJ6Sy16N0lsbFdqcVVieGFWeWdjZHhSQ3F6Zm9YWTQxNWdPOTVPN2VRMi1hNjcxRnFKZFkyc1pGdkFPME9xQkp2LXVUb2RKRW9aUEF1NFJ6enhBX0M5VXZSNmFxbDh0WDI2X01SU1EyMWdqZm56ckk0RVpxbGpNUU11dHRySnpXNlJHYzdIcXBkeWFpaGNkUXRTdjVWc19pUzc5RTdtZExyQlFYNFV0cGxCYndfcXBTN0EtU1hwM3pRN1lZZk5aVWJ1aFBMZ9IB-gFBVV95cUxNRmcxWXZmSmJrbHZFSWRRZE1aMTJiTFN1MnFPbFc2WDNVTVg4MGg3RElFTHJsS21tZGlpOTBfT1BzRHdxdjBTWlVTN1FKRXUta2RVYzlOZVo1dGlINFNwUGxkcU1TZHZMQkxHWFJJbXc5V2VPb1p2QjJja1Z3cF90dkJsV3RnV2hJZnFhT19jOEoxMTlUQUx2ZjNxU0NvcF9JY09PUERiUEJYeUlBVHQ4NzVkRGVzQXFLY2xJbko2R3hNcGhibGZQWXdwbDdpdEt2NHhNNDh4ZkphU1FlUXMzX3k1aG9qM0RZR0hCRFNRaFZ5QWZCTVpuRWtR?oc=5",
+      "published": "2026-12-08T09:48:47+00:00",
+      "source": {
+        "name": "EL PAÍS",
+        "url": "https://elpais.com"
+      }
+    },
+    {
       "id": "d9cc5c82aaa7",
       "title": "IETS identifica registros de medicamentos pagados hasta 1.834 veces el precio máximo regulado - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9STlZGT2ZJTFNScFVRWTQyZHVqckt2YkJJdk1SQmYtOUF5MmVuQmtqaVVIQnllM3QteEpNY085UDBWX0dXTjlDVkxBa0E2UklwY2w5el81RUtOT00zQUl0MXJGNmhHcHo2NnE1QnY1TFJ1YTd4OXBJaVF3THo?oc=5",
@@ -487,7 +497,7 @@
       "id": "7798f0ea8fa0",
       "title": "Medicamentos, deuda hospitalaria y telemedicina: los ejes de la propuesta de salud de Paloma Valencia - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFcU9iaUJ0enJrdzZiU3lpMHBsWEcwNzV3NHpncm1nZC15SXVfYjZfckNkbUdwdElFeGhjSGRWOHlibWh6b0J1dzE5bEJEZTBWazVFdWVJanJMMkhTOFp5MlBLWHdzcWN1LUNrVFY4UV8yRFk?oc=5",
-      "published": "2026-05-04T07:00:00+00:00",
+      "published": "2026-05-07T12:44:11+00:00",
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
@@ -674,6 +684,16 @@
       }
     },
     {
+      "id": "67b251f1af6e",
+      "title": "Autoridades agradecen solidaridad y orientan sobre la gestión de medicamentos - Centro de Información – Alcaldía de Manizales",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWlZmNF9LaWJheS1Wa0NJSUpXR3dJazhObHF3dEExTHBqaVh4MHZxN2I5ejl2akc3Sl9wbW1uakJSTWVyVExzZlhlS0FtcENsZzdFZU0zd3dnc0d0dUZvTHhMZFFpZUhCc043R2tFeUhYQnE4dlhYYVF5SkdiMnFQd2hpU1E1MzQ2S1FsNVhwX2FzWm9YWjRHaVo1R3ZhSllXQ1hKdGlIZDZVVDN6dWVSeHcyR21OQ213SlotVEktRjVMLXRKX2x6al95Zw?oc=5",
+      "published": "2026-08-16T07:00:00+00:00",
+      "source": {
+        "name": "Centro de Información – Alcaldía de Manizales",
+        "url": "https://centrodeinformacion.manizales.gov.co"
+      }
+    },
+    {
       "id": "ec841d1af256",
       "title": "Plan de choque en Salud: medicamentos y procedimientos - Defensores de la Patria",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNS2hMV2JfUnlVU0pIYTJRQXZYQjdhZGJPeUZmdVlWMG9IZllsUFVzYkNGcHhuN0tKd2FxR1dSUW81U3BnODRBT2VBX2lrVnRIWkNpWlZWeHRhWHNvSF81Q2RMLTZEWThPM2tyczNkS2tGRGVLeGtqTEFQdGpyeURpWHBBNG56VXRpNWp0aTQwYWhPaHFwMjdjWXQzSm1EUHJiX1FOV2pTMHBnRVBablJ2RFIxMi1PVTNTYy1QVWVKRzNUWEJIS2tXRUdUWE1lekJzNmhJLWFQQll4U05LenNtSlFrcDZtZXcwR3ZUS1cxdllWcWhpNXdteXpHQ3FsZmg2OXc?oc=5",
@@ -681,16 +701,6 @@
       "source": {
         "name": "Defensores de la Patria",
         "url": "https://defensoresdelapatria.com"
-      }
-    },
-    {
-      "id": "f98a43f9198c",
-      "title": "Crisis de medicamentos en Colombia: acceso limitado y elevado gasto de bolsillo afectan gravemente a los pacientes - Concejo de Bogotá",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVZVNWI4X3FzZGtTeXZ2NEZ4cUtLY1pKbTFOelRTbUR3SWhBUDVHSHlKWU9zYXpTMlQtMXpZYlk5WXhkZmo3SWlrTURJbVdQNmYyeWZWV01kQmtKUS1PUVJET1Z2aEdhWm5lRlpyd1R3S0owVFYzNW1ONXNEUkVTdWlsY01ucWtiV05SMEd5emNuNmFaYU5MUzlpU1F3TUEwTWQydURhOWwzQzBheml2UndWOTBVcmNpcDg2b1diYVJ2U1ZTOE1aXzhB?oc=5",
-      "published": "2026-06-24T07:00:00+00:00",
-      "source": {
-        "name": "Concejo de Bogotá",
-        "url": "https://concejodebogota.gov.co"
       }
     },
     {
@@ -704,13 +714,13 @@
       }
     },
     {
-      "id": "5f88f12871e6",
-      "title": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial - Diariofarma",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORUU3SGN2U1BSQ3pXUnc2ZS1KV1RGZGVIc3lDREM2ZnY0dENOMGNrUWhoXzlEMUhoNGpqSk1KWkNMTVpNaUhOWW5QZTVLTkNGbWdWbmpxVEM5eUwyVi11WmF4dFBaamdLNDFXTnJZSkM3NzNUOHZBcXRrUGx5SjBaaVR5MG14d0NqSjBuM19FdUdaNEpoQ1FYZ2dndWZfUlpIUUVMTVUtbTllWndtTmJqM082LXNWLXBMbWFnSFlPVzdVZw?oc=5",
-      "published": "2026-12-07T10:26:44+00:00",
+      "id": "f98a43f9198c",
+      "title": "Crisis de medicamentos en Colombia: acceso limitado y elevado gasto de bolsillo afectan gravemente a los pacientes - Concejo de Bogotá",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObVZVNWI4X3FzZGtTeXZ2NEZ4cUtLY1pKbTFOelRTbUR3SWhBUDVHSHlKWU9zYXpTMlQtMXpZYlk5WXhkZmo3SWlrTURJbVdQNmYyeWZWV01kQmtKUS1PUVJET1Z2aEdhWm5lRlpyd1R3S0owVFYzNW1ONXNEUkVTdWlsY01ucWtiV05SMEd5emNuNmFaYU5MUzlpU1F3TUEwTWQydURhOWwzQzBheml2UndWOTBVcmNpcDg2b1diYVJ2U1ZTOE1aXzhB?oc=5",
+      "published": "2026-06-24T07:00:00+00:00",
       "source": {
-        "name": "Diariofarma",
-        "url": "https://diariofarma.com"
+        "name": "Concejo de Bogotá",
+        "url": "https://concejodebogota.gov.co"
       }
     },
     {
@@ -724,26 +734,6 @@
       }
     },
     {
-      "id": "659aa248b4c2",
-      "title": "Compra de medicamentos 2027-2028 enfrenta riesgos por adeudos millonarios del sector salud a farmacéuticas - La Onda Oaxaca",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmoyNFBNMUE1cXBUMVV0ZFZERXMtNlpTRlJjUnZEV1pEcklFdkxOeGlkTXFsR2ZsbV9NOVpGM2hZaDF4ZElqQzZUeS1IaFVZN0JDaE1qSW5GSHdYbU9IaTUwREFCWXZ1cUl0SlpsSzBPb18wRTlPNzRiR2RxSHVZTkdiQnhxcVVGbXFCTzJNZFBCa1FBYk1GOGdzd1VveWN6dzhEeU9nc3phTGRKVWlnZGU1X1g3dmloMl9tOUctWU1DMzV5Tk5LU3RRc3NHYUpKeUtKbXlFVWtaZG5aZ3o3Sg?oc=5",
-      "published": "2026-12-08T18:10:27+00:00",
-      "source": {
-        "name": "La Onda Oaxaca",
-        "url": "https://www.laondaoaxaca.com.mx"
-      }
-    },
-    {
-      "id": "34b4ddde9b5a",
-      "title": "La Clínica Popular Tipo I San Fernando garantiza suministro de medicamentos de alto costo a pacientes crónicos - IVSS",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUzU2eVloTkI1eF9sMkN3MVhiYkpBUWIxcXV4ZzM0UUJ5Q2hHVXRIUWdsMGpxd1p2aXdLWG90aDhBVUNyTk9EbEp1b0hXVGpvRVhFZkl5bE5ZQ1kySml2QWlOSFAxX3Q3THRFSENidXhTa2xBWGM2RGhkTGlKSEZEXzhTd2NwamN1TGh4R2RFMFV4NHZ5REJxUHM0eUlqZTF6RGJtWjhUdTNJdmdrTklyUDRId1lzTURaU2ZDZTB5b05aeklhRmpaODJ0MmstZkdXdmVRbWk5ZzhUYlhKajBVZ3FzUklBWWJz?oc=5",
-      "published": "2026-12-08T18:18:10+00:00",
-      "source": {
-        "name": "IVSS",
-        "url": "https://www.ivss.gov.ve"
-      }
-    },
-    {
       "id": "fb5020bf8958",
       "title": "Irregularidades en el sistema de salud obligaron la apertura de 89 investigaciones - El Frente",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTU2YWVTSkdCdS1QdVNHa1Z4RXpYcEFCdWswdlRnLW9LTTBZc1VOUlhLRzhWT3RENFJ3VlRyTnUxUFFabDAxY2hfU20ydW9Jb0tBbXJnRmZfRFJBdVZtV3RhbDhGQnBtVGMxb3gzV0JDRXM0V1VfWE5kWV9LNU9IRGMzdW1CS0VvdmlTaXdtUWFUbEtjd2dMTlpfR3FIZkQ1blpHVXJzUG93UjQ?oc=5",
@@ -751,16 +741,6 @@
       "source": {
         "name": "El Frente",
         "url": "https://elfrente.com.co"
-      }
-    },
-    {
-      "id": "67b251f1af6e",
-      "title": "Autoridades agradecen solidaridad y orientan sobre la gestión de medicamentos - Centro de Información – Alcaldía de Manizales",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWlZmNF9LaWJheS1Wa0NJSUpXR3dJazhObHF3dEExTHBqaVh4MHZxN2I5ejl2akc3Sl9wbW1uakJSTWVyVExzZlhlS0FtcENsZzdFZU0zd3dnc0d0dUZvTHhMZFFpZUhCc043R2tFeUhYQnE4dlhYYVF5SkdiMnFQd2hpU1E1MzQ2S1FsNVhwX2FzWm9YWjRHaVo1R3ZhSllXQ1hKdGlIZDZVVDN6dWVSeHcyR21OQ213SlotVEktRjVMLXRKX2x6al95Zw?oc=5",
-      "published": "2026-08-16T07:00:00+00:00",
-      "source": {
-        "name": "Centro de Información – Alcaldía de Manizales",
-        "url": "https://centrodeinformacion.manizales.gov.co"
       }
     },
     {
@@ -794,6 +774,16 @@
       }
     },
     {
+      "id": "266251de43b3",
+      "title": "Minsalud prepara nuevas reglas para la compra centralizada de medicamentos para VIH: así se ampliaría el acceso al esquema DLT - consultorsalud",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04S191ZDdtcFBnaFU4WlNURnRRN041b2p5Y0tsLW9hd2Z1a2t5RXEyZE5OR2Q5dzZJX0dDQlNvc01HOERfczlaeHV0MlJORHU4UkRmT3dLZ2pPd0xjVlFNb0V1NU9KX004RWpJaGNuWjNtTVNSWGhnYUIwUnNhZw?oc=5",
+      "published": "2026-07-14T07:00:00+00:00",
+      "source": {
+        "name": "consultorsalud",
+        "url": "https://consultorsalud.com"
+      }
+    },
+    {
       "id": "c1b10d7c7c37",
       "title": "Supersalud evidencia fallas en entrega de medicamentos a usuarios de Famisanar en dispensario Ramédicas - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fWU5KcHZtVmt1U1JPSzlHOXRUN3h1ZmNqWnp2emlfLWUzbk9RcVVSQ2R4SHpZU1NGQ0dLMmlnaXQ3Uk5UY2d1SGlIb2FyYmtJTndCM0NlX3BxOFhkNDJOWmU5WG9Kbk9fMHBHRXVyVy1iYTJzTU4tU0NQaHZGdk0?oc=5",
@@ -814,6 +804,16 @@
       }
     },
     {
+      "id": "659aa248b4c2",
+      "title": "Compra de medicamentos 2027-2028 enfrenta riesgos por adeudos millonarios del sector salud a farmacéuticas - La Onda Oaxaca",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQmoyNFBNMUE1cXBUMVV0ZFZERXMtNlpTRlJjUnZEV1pEcklFdkxOeGlkTXFsR2ZsbV9NOVpGM2hZaDF4ZElqQzZUeS1IaFVZN0JDaE1qSW5GSHdYbU9IaTUwREFCWXZ1cUl0SlpsSzBPb18wRTlPNzRiR2RxSHVZTkdiQnhxcVVGbXFCTzJNZFBCa1FBYk1GOGdzd1VveWN6dzhEeU9nc3phTGRKVWlnZGU1X1g3dmloMl9tOUctWU1DMzV5Tk5LU3RRc3NHYUpKeUtKbXlFVWtaZG5aZ3o3Sg?oc=5",
+      "published": "2026-12-08T18:10:27+00:00",
+      "source": {
+        "name": "La Onda Oaxaca",
+        "url": "https://www.laondaoaxaca.com.mx"
+      }
+    },
+    {
       "id": "996f0f7eb22e",
       "title": "ABC del Plan de Choque en Salud: así funcionará el esquema para resolver medicamentos y procedimientos pendientes - Portafolio.co",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbXNqSDBWU1AyVVRyb2F0djlMdFF4YVJvYm90dlliR1V6d0VZTjBXVnl3Y0lYc1JoS2Znc0VXZThUWXR2dU5Bb1FLSTFKRzdqb0VGUkFjTV8yZTBKbTFKZUlIMVhXSG9KdnVpd25SSU5nb3BlcFdoRDFUVDhrbTd3aVVrLUtSMTBVOE15MWJ1cnlQa0dBaDZWT0s3eFRWWE91eFZoakg4el9EcXpDZEk3NW9QZUNqRVVHVEg1TDBMeFRFNTcyNnBLUEptNExGbTliNTAxZ2w0eFZKOTgzV0l1enFqN1J1NzZFSXNMdGtuSlpsVWRiX0HSAfsBQVVfeXFMTmJDY1RTOXVaeTFWRUY3eXZqNGJlVjlJMTRFYXg2MmRtZXo1Y3FRNU4zTVhCelF0NGdtZnk0MC1MdkVHTExXb3RTbGhZWnRQUVV2c0ZmRFpWbWdpLWlHNEl1ejlBeWVxc29GZ2ZtaUpJcUw1ek92Zng1N1FLQ1pDNUx6TndJVGJMUV9PQTUtajJPM01sT3UyTmFndThqcFhqcjB1LUxPQ1dER3MwWVVjMFdjWk92bDVrdzNYOVFvV2wwbEY1VF9KNUQzaHZKaVNJWm1jRERaRnBpM3J2RGNKQjdhRXpQRWU4bFpwU3V0N3B5UVdUR2lOQThhUkE?oc=5",
@@ -821,6 +821,16 @@
       "source": {
         "name": "Portafolio.co",
         "url": "https://www.portafolio.co"
+      }
+    },
+    {
+      "id": "34b4ddde9b5a",
+      "title": "La Clínica Popular Tipo I San Fernando garantiza suministro de medicamentos de alto costo a pacientes crónicos - IVSS",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUzU2eVloTkI1eF9sMkN3MVhiYkpBUWIxcXV4ZzM0UUJ5Q2hHVXRIUWdsMGpxd1p2aXdLWG90aDhBVUNyTk9EbEp1b0hXVGpvRVhFZkl5bE5ZQ1kySml2QWlOSFAxX3Q3THRFSENidXhTa2xBWGM2RGhkTGlKSEZEXzhTd2NwamN1TGh4R2RFMFV4NHZ5REJxUHM0eUlqZTF6RGJtWjhUdTNJdmdrTklyUDRId1lzTURaU2ZDZTB5b05aeklhRmpaODJ0MmstZkdXdmVRbWk5ZzhUYlhKajBVZ3FzUklBWWJz?oc=5",
+      "published": "2026-12-08T18:18:10+00:00",
+      "source": {
+        "name": "IVSS",
+        "url": "https://www.ivss.gov.ve"
       }
     },
     {
@@ -841,6 +851,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "3487e5c11846",
+      "title": "Las familias no necesitan más promesas, necesitan la tranquilidad de contar con medicinas y servicios de salud: Agustín Dorantes - Plaza de Armas | Querétaro",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNamc1dVZBdkJBN0lsVWtSZUo3cXZQZ0FhVzhPQXpUdUZmSFplbEVkMVppNmNhWnB5N3RVUXpURGdsazREb2hqbjNUZHg2R01paGIxSU8zdmtwTEpjY0M1bmNkeFdxYm0xZ21tWmUwb01SN0tlRmhMUF9wRmN2SElOOU5QekV4NVdYaDkyc0UxMFZQX3FaUEpMZVE1MTBqNDdtV2htQXVnbkJVNXdleHM2cTBxQm96OFVmMkNzX0tGdTY4QnI5TTlVM2RIWXN0MkFMMGx6MzdjcDR2UU5XUHh4ZTdVRHJMQXo3LVhR?oc=5",
+      "published": "2026-12-09T02:15:54+00:00",
+      "source": {
+        "name": "Plaza de Armas | Querétaro",
+        "url": "https://plazadearmas.com.mx"
       }
     },
     {
@@ -894,26 +914,6 @@
       }
     },
     {
-      "id": "35c3836ee455",
-      "title": "(((video))) Río Negro: los medicamentos solo pueden venderse en farmacias - InfoBariloche",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGpFWVRaRVZrV0VDaEdfMG9jb1VCSUgxX0FPNTk4QUUyM1UyN1pnMWNNeFJ0SVBvSEVmcnZqczZ3a1RrM04tSkFkWnRRNThIWXRacnpWTFEwNS0tYXhRdU1EMHlvazRtM1ZLTnhCVTJuNHVXTGZua0p4WFFrUFZ6dWFDSnJRbExtRW9KNEdqZ19wTFRLdVRxblE2RkUtVUxhSDY2UU5HLUxWU3k1d2k4NHFVX2g4U3NYYy1B?oc=5",
-      "published": "2026-12-09T00:07:37+00:00",
-      "source": {
-        "name": "InfoBariloche",
-        "url": "https://infobariloche.com.ar"
-      }
-    },
-    {
-      "id": "1e24290f3ba8",
-      "title": "El Servicio de Farmacia La Florida de Alicante incorpora un segundo robot automatizado para dispensar medicamentos - Cadena SER",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORVpxTkhPcWdOU3g5TS1YZzUzOURtbXpFb2I0NkRWakh6VHBhczVNZWl4QWZfVy1IRlJQYVl2UW9WeG0wRVRfaHNxck84bl9JMWVKR2JSSDZHZXEwbXE1N0JyN3BMaUo3OGJQLUlMUENXaERQXzgzb2NkUGdLT1FLQ05TWTl0cTVmb0x0dV8tNVV1V2h5TFRoNnBRdXk3LVlYX1o5VmdRd09YMW1Za0FvWmVVTUdUeFZwLTVXMGU2OExKQTdta2VfM29ya0dKRWljbEczcWxtNHQtSVdMRmpTSnVybnNOMEgxMERnYjJSeVJNdHpFbmlJcW1VMUpqMndobnhSWXJvcVRfRUZqOTdKRzRn0gGmAkFVX3lxTE9fVG9SZU5ncVNKV25ENGkwTHEyQl9vRkU0NXFJeWdpVXdKWnJRcXJHWlF1WXBPTFFXNE1vN3kwTThpLUlCXzRaa0xjbkFXUVFCSTZybGRqLUcydGhvV1A2SzY5ZFpsRU9pbFdGeS1abkV1UjdmQjFseUpHSkxaVFZ0blB2eGU1TGVDc21qYXZ6MlRaN0o0N2xLVVlpTkJxSnVJc2M0dUd6djkzLWR0WDE2RURRcmg1TVNmYzdneU91S25fdWRNYjNSLVdCQ1NBSUJaZVd0YU9zZUN0RG9MR3o1c1JieU9VU0Q1TmN6Y3Q1cEFQQlhCLXhFMEZKMkNBcGgxMF80ZXpxb25GUm1NR0RROEhzYjEzZ2V4WlBKcG5XQnNXSy1WZw?oc=5",
-      "published": "2026-12-08T12:24:24+00:00",
-      "source": {
-        "name": "Cadena SER",
-        "url": "https://cadenaser.com"
-      }
-    },
-    {
       "id": "6b76c8c69b42",
       "title": "Producción de medicamentos en Colombia: camino a la autonomía farmacéutica - Universidad de Antioquia",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVTVZbVVOU1NGMHVyVTlMRVEwNGFBNnBwYWJhT0xpcURJbDN4b0NnQ1FsQ3RIYjF3X0lGNFlROXJ2M1g4SXEwRlZ2QjdGbWhjdF80S1MxQnQtc2ZuODdxREpjX2JROFFzN3BSZ0VxcnhfZ3JOVmF3Rzl1SVJZa2RBMFJ2Q0FyVWpnaGRjQkx5c1ZkUGFWZTltMWdiano1Z1pOZFp2SU9oU1dobWI0RGR3cXd6RENlVjgzWGNUaUFVd1ZYaTd3OUxUMnFzcVZLRnhqMjJkSmZkNkRXRUp1ektBbWJJYw?oc=5",
@@ -934,6 +934,16 @@
       }
     },
     {
+      "id": "0e290c77cba8",
+      "title": "Panamá fortalece el uso racional de medicamentos para mejorar la seguridad de los pacientes y la sostenibilidad del sistema de salud - OPS/OMS | Organización Panamericana de la Salud - Pan American Health Organization (PAHO)",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnJUTWhPZmJUcmFpQk9LdU9Ua2t5aWVJRHFGNEV5NG1ZLXZlSXcyVFVNY01EbnJ3QXJUVWRIVXltU1ZLVXJJWGpZMEJBX3NWelpEd2o2a0dpa0R5WlZsSXpNRHp5S2NtV0hlVmlzOXFYcVluYVBVVDNuRDlsdi14U3JTQVh6WTlaaThkbTdwbE1qZ2hkcXVXd1pBZHVxTE5hVjFKNExka1NUdlJ1d09zcmh6RFFyYng5?oc=5",
+      "published": "2026-07-07T07:00:00+00:00",
+      "source": {
+        "name": "Pan American Health Organization (PAHO)",
+        "url": "https://www.paho.org"
+      }
+    },
+    {
       "id": "9e39e7583910",
       "title": "Mujer clama por medicamentos de alto costo ante el deterioro de su salud en Sabaneta - El Nuevo Diario",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSHkxTDFhbW04RXN0M3g4Z29ZRkY1aW0wRE1CMFQxMGU4V20zdUZTSGxCNlhnM19JaDhYVG50NndobGNKUFR2aGFJRkZNWUtSZ1JaXy1FOGU3VmlQTnlqOHk0bkZUblFMWEFyclhUbk5wWVVna3VMNVBnSHoxMTkwaVVOVmFzLXoyMVU4WG9uUEdjdVNKd1B4NGRhNDZZZlN0YmdMWmRUM1kxelJ0UDVIeg?oc=5",
@@ -944,23 +954,23 @@
       }
     },
     {
-      "id": "a165731dbaeb",
-      "title": "Plan de salud de 120 días alcanza avances en contratación, mantenimiento y abasto de medicamentos - gamavisión",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5",
-      "published": "2026-12-08T20:54:08+00:00",
+      "id": "35c3836ee455",
+      "title": "(((video))) Río Negro: los medicamentos solo pueden venderse en farmacias - InfoBariloche",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbGpFWVRaRVZrV0VDaEdfMG9jb1VCSUgxX0FPNTk4QUUyM1UyN1pnMWNNeFJ0SVBvSEVmcnZqczZ3a1RrM04tSkFkWnRRNThIWXRacnpWTFEwNS0tYXhRdU1EMHlvazRtM1ZLTnhCVTJuNHVXTGZua0p4WFFrUFZ6dWFDSnJRbExtRW9KNEdqZ19wTFRLdVRxblE2RkUtVUxhSDY2UU5HLUxWU3k1d2k4NHFVX2g4U3NYYy1B?oc=5",
+      "published": "2026-12-09T00:07:37+00:00",
       "source": {
-        "name": "gamavisión",
-        "url": "https://gamavision.com"
+        "name": "InfoBariloche",
+        "url": "https://infobariloche.com.ar"
       }
     },
     {
-      "id": "0e290c77cba8",
-      "title": "Panamá fortalece el uso racional de medicamentos para mejorar la seguridad de los pacientes y la sostenibilidad del sistema de salud - OPS/OMS | Organización Panamericana de la Salud - Pan American Health Organization (PAHO)",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnJUTWhPZmJUcmFpQk9LdU9Ua2t5aWVJRHFGNEV5NG1ZLXZlSXcyVFVNY01EbnJ3QXJUVWRIVXltU1ZLVXJJWGpZMEJBX3NWelpEd2o2a0dpa0R5WlZsSXpNRHp5S2NtV0hlVmlzOXFYcVluYVBVVDNuRDlsdi14U3JTQVh6WTlaaThkbTdwbE1qZ2hkcXVXd1pBZHVxTE5hVjFKNExka1NUdlJ1d09zcmh6RFFyYng5?oc=5",
-      "published": "2026-07-07T07:00:00+00:00",
+      "id": "1e24290f3ba8",
+      "title": "El Servicio de Farmacia La Florida de Alicante incorpora un segundo robot automatizado para dispensar medicamentos - Cadena SER",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORVpxTkhPcWdOU3g5TS1YZzUzOURtbXpFb2I0NkRWakh6VHBhczVNZWl4QWZfVy1IRlJQYVl2UW9WeG0wRVRfaHNxck84bl9JMWVKR2JSSDZHZXEwbXE1N0JyN3BMaUo3OGJQLUlMUENXaERQXzgzb2NkUGdLT1FLQ05TWTl0cTVmb0x0dV8tNVV1V2h5TFRoNnBRdXk3LVlYX1o5VmdRd09YMW1Za0FvWmVVTUdUeFZwLTVXMGU2OExKQTdta2VfM29ya0dKRWljbEczcWxtNHQtSVdMRmpTSnVybnNOMEgxMERnYjJSeVJNdHpFbmlJcW1VMUpqMndobnhSWXJvcVRfRUZqOTdKRzRn0gGmAkFVX3lxTE9fVG9SZU5ncVNKV25ENGkwTHEyQl9vRkU0NXFJeWdpVXdKWnJRcXJHWlF1WXBPTFFXNE1vN3kwTThpLUlCXzRaa0xjbkFXUVFCSTZybGRqLUcydGhvV1A2SzY5ZFpsRU9pbFdGeS1abkV1UjdmQjFseUpHSkxaVFZ0blB2eGU1TGVDc21qYXZ6MlRaN0o0N2xLVVlpTkJxSnVJc2M0dUd6djkzLWR0WDE2RURRcmg1TVNmYzdneU91S25fdWRNYjNSLVdCQ1NBSUJaZVd0YU9zZUN0RG9MR3o1c1JieU9VU0Q1TmN6Y3Q1cEFQQlhCLXhFMEZKMkNBcGgxMF80ZXpxb25GUm1NR0RROEhzYjEzZ2V4WlBKcG5XQnNXSy1WZw?oc=5",
+      "published": "2026-12-08T12:24:24+00:00",
       "source": {
-        "name": "Pan American Health Organization (PAHO)",
-        "url": "https://www.paho.org"
+        "name": "Cadena SER",
+        "url": "https://cadenaser.com"
       }
     },
     {
@@ -991,16 +1001,6 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
-      }
-    },
-    {
-      "id": "581236dead62",
-      "title": "Colombia aprueba medicamento clave contra el Chagas y fortalece el acceso a tratamiento para las poblaciones más vulnerables - MinSalud",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbERiSFA2UEw3OUJGczAxb0txSlU4TzJodlRMbzJEMTAxU1d0S0dUT1Z6al9iV0Rldng1SHZ3d09NdWYtcU9IUklvQTZkaXNEREhFaEJ6RnlhcmVCVXZzSDJXNHhxVlV0T2FHMElJNnNmRVVFLWliSDA0blhZNlpZa1FlUUVrMGMtdTZUZVZxU3RUeXN4WTNoT0ZlNnRvLTZtbDNaWjJsTXNpSlJfa0ZZbk1IMDlqajlaZEE?oc=5",
-      "published": "2026-08-13T21:27:18+00:00",
-      "source": {
-        "name": "MinSalud",
-        "url": "https://www.minsalud.gov.co"
       }
     }
   ]
