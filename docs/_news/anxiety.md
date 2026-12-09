@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 21 noticias, 1 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (21)
+
+### [Un detective encuentra a una trabajadora de una cadena de supermercados de baja por ansiedad atendiendo la recepción de la clínica de su marido y la justicia avala su despido](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQRkFDcDlHelJFVF9qZWdXTGZZdWdydzNUckMyUTQxZzB1UGJSczBBZ2txenZNWjN5S2ZlTEtqWGtBQkM0VWM5OGVMSDNXTVZaOEZfLVdfejRGekp1bzd5UVM4aGxUTWJWUWd6cFNZV2RSdjhabFZ0TWxoUFhIcXdkWGF4R1FlZFdEQmhwSDlOTUxsSzZOUnphVTZMMHpmNWlHdTZNSWxsTG1OX0lLdTVFdEJBUy0tcEZ5ZHdyNWNNZ085azl6aUR6WklDV1ZSWk9IZHM5Uy1jUko4bHo2blRsN00yVGFQbXMwakNyUVNocHlsbEdpOTV2QlliRWNnU2dpQ0RJRlAxNDZxaGdwNUdXUUx3anh4aWFsM0F1UG5SOGNPNl9TOXFzWVdpQU9CcG5fUWV6VzFmN2lDY1lOaFpxWTNuNNIByAJBVV95cUxQaEtIa2ZRWW1Lemx0OUNocFEwTlJYaFh0Y28zY3JzOGdrakhlWnluQzVKbTN4dDVyUjVrLVVVNUpxYnlDVERyWVZiaUdTSEJHNXU1c19iejJDLVdiTFI3NzRCVUo5ZDdvRlk2cDg1ZmY0M1R6S29oSDk1VzdfU1VJSk1pdVZxb3pwMXJnNmlwNWlwbDlOcVNMMm9NTkh0cG4wQzNPRzBoMi1xVTFlT0xtVjVUWTRBMTc0R054UndDYXdNQWEtUmtOMnh3OG15eWhVWUdRLWZqVEZBcWFyamozZTdDNmdsZHpEZ2hVT0FFOUpKUUZ2OHlCaC1aYm5Dazlkd09Ib2o3UEhDQ3hmUlotbTNpYTQzMENxZHB5VUNoaExGbXIwTGM5dFR1bndILWJJSkxYalliLTBCTUNiU3lqbENnMG51VnJ0?oc=5)
+
+2026-12-08
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiwwJBVV95cUxQRkFDcDlHelJFVF9qZWdXTGZZdWdydzNUckMyUTQxZzB1UGJSczBBZ2txenZNWjN5S2ZlTEtqWGtBQkM0VWM5OGVMSDNXTVZaOEZfLVdfejRGekp1bzd5UVM4aGxUTWJWUWd6cFNZV2RSdjhabFZ0TWxoUFhIcXdkWGF4R1FlZFdEQmhwSDlOTUxsSzZOUnphVTZMMHpmNWlHdTZNSWxsTG1OX0lLdTVFdEJBUy0tcEZ5ZHdyNWNNZ085azl6aUR6WklDV1ZSWk9IZHM5Uy1jUko4bHo2blRsN00yVGFQbXMwakNyUVNocHlsbEdpOTV2QlliRWNnU2dpQ0RJRlAxNDZxaGdwNUdXUUx3anh4aWFsM0F1UG5SOGNPNl9TOXFzWVdpQU9CcG5fUWV6VzFmN2lDY1lOaFpxWTNuNNIByAJBVV95cUxQaEtIa2ZRWW1Lemx0OUNocFEwTlJYaFh0Y28zY3JzOGdrakhlWnluQzVKbTN4dDVyUjVrLVVVNUpxYnlDVERyWVZiaUdTSEJHNXU1c19iejJDLVdiTFI3NzRCVUo5ZDdvRlk2cDg1ZmY0M1R6S29oSDk1VzdfU1VJSk1pdVZxb3pwMXJnNmlwNWlwbDlOcVNMMm9NTkh0cG4wQzNPRzBoMi1xVTFlT0xtVjVUWTRBMTc0R054UndDYXdNQWEtUmtOMnh3OG15eWhVWUdRLWZqVEZBcWFyamozZTdDNmdsZHpEZ2hVT0FFOUpKUUZ2OHlCaC1aYm5Dazlkd09Ib2o3UEhDQ3hmUlotbTNpYTQzMENxZHB5VUNoaExGbXIwTGM5dFR1bndILWJJSkxYalliLTBCTUNiU3lqbENnMG51VnJ0?oc=5)
+
+---
+
+### [Los psicólogos coinciden: “Las personas con ansiedad suelen compartir tres rasgos de personalidad” - Radio Mitre](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSGFUcmloejl2UlVCeTUtUjhTXzJzR29TX25wVkdrZjBHTVZ2VlVoYXZpUTFkWE1WQWtMT1poTTM1VGNfUURIVk5hazBlcXBfeHAtd0xPWnNoWC15Ynp1cUFUZUJhQXhHbm1yRjFaUl9CMkxxZkxNUVptTWNsS0RGYlMtVnRiWVB5dE5DRUpQWEJvV2lfdnA3SU9wcnRoMm9INVNEdUoxTFhtQmstM0JqeFRmY2JSdUM2c2NkM3JvY2EwR0F4MnNxRGc5RFk0RXZUSVhzbEVQemVYRU0?oc=5)
+
+2026-12-08
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSGFUcmloejl2UlVCeTUtUjhTXzJzR29TX25wVkdrZjBHTVZ2VlVoYXZpUTFkWE1WQWtMT1poTTM1VGNfUURIVk5hazBlcXBfeHAtd0xPWnNoWC15Ynp1cUFUZUJhQXhHbm1yRjFaUl9CMkxxZkxNUVptTWNsS0RGYlMtVnRiWVB5dE5DRUpQWEJvV2lfdnA3SU9wcnRoMm9INVNEdUoxTFhtQmstM0JqeFRmY2JSdUM2c2NkM3JvY2EwR0F4MnNxRGc5RFk0RXZUSVhzbEVQemVYRU0?oc=5)
+
+---
+
+### [La ansiedad no siempre llega con una gran crisis: seis síntomas de que algo va mal según los expertos](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEZUVkRILU5QWTJLRHRWdnUyRk9jSUR4ZnRVVV92aWhqZ3VkOU5sUXcyQ3N1NUk5aFpWS1hNSUhXTk1oN2ZxdzdpT3AzR0szeGd5MXJUeHpSTzlXY3pkeFZjUk5ZWTFSZ21scGlCOG9kc1hqa241ckJ2NDBGZXFkUDhsYWJqamNEek5hTWlfRWNabFlLc01zaXI0VXdubEJpanNHU1VBaTJDNVVPUTJITdIBtgFBVV95cUxNbXdmOEJNcHVZcXhRcUt5NkZmNzA3OUY1Y0M0dXBOUHlvb0pXZkgzNWY5SFcxa002dl9GMFpBaGwyV1hOUWk5eHNoOFVUTktOOHhpWXRGdVhFa1ZMVE0zOU5DRGxYVGluVXpRQ29aUVpoUmJMYWlJQjRNQ3JTdGJPRWkwQWFjdXFRRzZmS1JlUmswRDh0Vmx5VUdWTVhoSGV4MjlOSS1zSVV2dWdhc1VGbkdoSXV5dw?oc=5)
+
+2026-12-08
+
+Fuente: [elDiarioAR.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOEZUVkRILU5QWTJLRHRWdnUyRk9jSUR4ZnRVVV92aWhqZ3VkOU5sUXcyQ3N1NUk5aFpWS1hNSUhXTk1oN2ZxdzdpT3AzR0szeGd5MXJUeHpSTzlXY3pkeFZjUk5ZWTFSZ21scGlCOG9kc1hqa241ckJ2NDBGZXFkUDhsYWJqamNEek5hTWlfRWNabFlLc01zaXI0VXdubEJpanNHU1VBaTJDNVVPUTJITdIBtgFBVV95cUxNbXdmOEJNcHVZcXhRcUt5NkZmNzA3OUY1Y0M0dXBOUHlvb0pXZkgzNWY5SFcxa002dl9GMFpBaGwyV1hOUWk5eHNoOFVUTktOOHhpWXRGdVhFa1ZMVE0zOU5DRGxYVGluVXpRQ29aUVpoUmJMYWlJQjRNQ3JTdGJPRWkwQWFjdXFRRzZmS1JlUmswRDh0Vmx5VUdWTVhoSGV4MjlOSS1zSVV2dWdhc1VGbkdoSXV5dw?oc=5)
+
+---
 
 ### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
 

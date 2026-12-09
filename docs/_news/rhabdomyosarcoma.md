@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Rabdomiosarcoma (rhabdomyosarcoma). 1 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Rabdomiosarcoma (rhabdomyosarcoma). 2 noticias, 8 medicamentos relacionados."
 permalink: /news/rhabdomyosarcoma/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rabdomiosarcoma (rhabdomyosarcoma)?">
-<strong>Rabdomiosarcoma (rhabdomyosarcoma)</strong> tiene actualmente <strong>1 noticias</strong> y 8 medicamentos relacionados.
+<strong>Rabdomiosarcoma (rhabdomyosarcoma)</strong> tiene actualmente <strong>2 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ Esta página reúne las últimas noticias de salud sobre «Rabdomiosarcoma» y e
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [El mercadillo solidario de Torquemada recauda fondos para la investigación del rabdomiosarcoma - El Norte de Castilla](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQ1YU5kTk5tN1Z1d3o0RzNkZG0xYWxxel9zSG1abzRUeDAyZmdKWG9IM3NjRmxGWHVWZHhGbUFENGV6VW9ZLU1iLXhNZ2twYzJxZDU0Sllta21mNmo4WXpGeUdIWl9JdGhoaVNFcDBmSWtJcGtfQTRLZDZsUzFjLTB3N3lscFNxdzVycXowTUREZktUc0VUVmc5RUtvQm82NkpuWkNCX1o2bWdwb0tWN2tmZ2pkbzluY2ZMNXJ5RXcyeTlXSW9wbXkzQXVVSU5QVGtwZnlRSHbSAd4BQVVfeXFMTkszNnl1X0xza1ZjLVlsVEZEdDVOdkxjYWVxTVQ5eWdnNHE2d2xocERjaVFDa3J5cm1uQzIwbG52Zzl0bW9nTTNUS081X09NQUR5RFNBOHBCSTh2U05YUWtqcGozZ0VBWlo4NWJpQ2t0WEtWWEpkd0JUQmtwQXIwdDRNVUdvVmVSRVo2enZxbnY0VXFtVS1IdjNOSUlPeHlJYkc5Q0E4OFlzaUdmMVhuMFNwTy1yTmExbUNkcG5kQ25UalZid0JaWlh3enN0WnFKS25FM29RXzBDZUFzb1pR?oc=5)
+
+2026-12-07
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQ1YU5kTk5tN1Z1d3o0RzNkZG0xYWxxel9zSG1abzRUeDAyZmdKWG9IM3NjRmxGWHVWZHhGbUFENGV6VW9ZLU1iLXhNZ2twYzJxZDU0Sllta21mNmo4WXpGeUdIWl9JdGhoaVNFcDBmSWtJcGtfQTRLZDZsUzFjLTB3N3lscFNxdzVycXowTUREZktUc0VUVmc5RUtvQm82NkpuWkNCX1o2bWdwb0tWN2tmZ2pkbzluY2ZMNXJ5RXcyeTlXSW9wbXkzQXVVSU5QVGtwZnlRSHbSAd4BQVVfeXFMTkszNnl1X0xza1ZjLVlsVEZEdDVOdkxjYWVxTVQ5eWdnNHE2d2xocERjaVFDa3J5cm1uQzIwbG52Zzl0bW9nTTNUS081X09NQUR5RFNBOHBCSTh2U05YUWtqcGozZ0VBWlo4NWJpQ2t0WEtWWEpkd0JUQmtwQXIwdDRNVUdvVmVSRVo2enZxbnY0VXFtVS1IdjNOSUlPeHlJYkc5Q0E4OFlzaUdmMVhuMFNwTy1yTmExbUNkcG5kQ25UalZid0JaWlh3enN0WnFKS25FM29RXzBDZUFzb1pR?oc=5)
+
+---
 
 ### [Torquemada Solidaria celebra su XIV Mercadillo Solidario a beneficio de la lucha contra el rabdomiosarcoma - Cadena SER](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdVdTX01pUnI1cHVOYnRZMGFwYm50SFZKRlMwSTJBXzZtNFB6WWZsYzh0WTU2dmVyODJhX3REencxSnlHVlhYMzRpZ3pNRW5wQUl4WTVuZm5DY2JJMXIySFVYZXFLOWh3XzdaVUtKUEo5LU83dDlGU3RxUFRsYllxbzBHT24tWnlDSjNkVUtWRkhDVHNIZk4wdmhjS3llNFJSblBEZVBpZVg1eEYyb0ctWmxtV0llck5aY0hZYm9LelhucnJsTVk2TVdGMHpiRlRmTlpPTFctOXBHbDdzM0k5TEotTkc0NFNiSmFoVzdDdk8tLWJleUdWaVBqbEQ3Z9IBkgJBVV95cUxQZ2E5TVVlWEc3Nm5SUGo1Q2pFZEg3M3R5TXd5X3FjLWJIYzJPai1KR1VMMVVxRE1JM19rMHN5aHlZVkJfSE1TMk9NTmsyd3M1d3NoTTlyejJYdlIxZ2lyQnRNS0hkRW91NUdDQTkzNnl3WXF2dVhtcjZHcjRZYmJsRHR3Ylpiak9Tam5FMkdpVnltY0sxMVZ5YUdVZzFpY3NsV0Z5YmhITnpWWDBETVhiYTg4R0syLXprZ3paTVRXNy1CVFVLdU1KVGNqb2stckJic2RSck9GYkxlLXF4dFVzb3ZOS3BPUnNDM1NBdE5VNzlUbnhRdF95YkpFZV9UaG1fb1NCd3d2MXZ1eF9EQXBiZzZB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bendamustine. 10 indicaciones predichas."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Bendamustine
@@ -44,6 +44,46 @@ Esta página combina las indicaciones predichas por IA para Bendamustine con las
 
 ## Noticias relacionadas (50)
 
+### [¿Un tumor óseo siempre significa cáncer? Una experta de Mayo Clinic lo explica - Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRExsbFlkcE9oR1JmME85dnlqeVhQUzZiM1NuQUdEbnUwcXAtck9VaGpyZzdoOVkyZEphcTg5T3QwNEhwSmVxeF9hRWJ6LWFfaWV6TTh2WGs3R2VXOE84Vzd1QlY5cnFBVW5selRTM1BPai1hWmo0MGFvYzJoMWJZZ2ZvNEFxeVJ1OEVkMFNhNnZZT1h2OXRscTdIRGw5RmctX3Q4MG9fSHZISmZwS09tbXZPTzdWTmRKYVRwSW1wRV9JdWlWRXh3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRExsbFlkcE9oR1JmME85dnlqeVhQUzZiM1NuQUdEbnUwcXAtck9VaGpyZzdoOVkyZEphcTg5T3QwNEhwSmVxeF9hRWJ6LWFfaWV6TTh2WGs3R2VXOE84Vzd1QlY5cnFBVW5selRTM1BPai1hWmo0MGFvYzJoMWJZZ2ZvNEFxeVJ1OEVkMFNhNnZZT1h2OXRscTdIRGw5RmctX3Q4MG9fSHZISmZwS09tbXZPTzdWTmRKYVRwSW1wRV9JdWlWRXh3?oc=5)
+
+---
+
+### [El cáncer de colon no entiende de edad: la historia de Sophie - Il Mattino](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUx3eUxSTzlydFNXajBPZTJtdjdOMktWSjdqbjlydWxNZ1dBNk5JdkFyLWdEZ21JaVBZN20yQ2ptQ1FmXzVORTVZaUZ6ZFZlUHhkeTBBcTVEVHVhQVplOEd6dFM3SjBRR0F6NjJhQ2NaVE8tcGVXSWlseHN6RHpTenVPa3hSTjM1eWY4UmstYkxicVZoRWF0RFJMRWFXRk1obGdN0gGoAUFVX3lxTE1mdnpQUFhlcFM3U0UybjZRSzdJMlU4S2Y4eFNNbVNseEdRZmExQllxaEVwLUh4cWRlQzBLMmR4R3VzYXBwYXFZd3dBSUhXT3dGQzBVSzZIMjhWZWxNY2N3T09VdlZRTlRJU2FBZTBtcDE3NExuQWR0bnJYeG9ONGUyaDM2N2RmdUMtaDRhQUR2ZUtPbG1sT25SMXBwbDBrTXFubEI5V2t0Qg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUx3eUxSTzlydFNXajBPZTJtdjdOMktWSjdqbjlydWxNZ1dBNk5JdkFyLWdEZ21JaVBZN20yQ2ptQ1FmXzVORTVZaUZ6ZFZlUHhkeTBBcTVEVHVhQVplOEd6dFM3SjBRR0F6NjJhQ2NaVE8tcGVXSWlseHN6RHpTenVPa3hSTjM1eWY4UmstYkxicVZoRWF0RFJMRWFXRk1obGdN0gGoAUFVX3lxTE1mdnpQUFhlcFM3U0UybjZRSzdJMlU4S2Y4eFNNbVNseEdRZmExQllxaEVwLUh4cWRlQzBLMmR4R3VzYXBwYXFZd3dBSUhXT3dGQzBVSzZIMjhWZWxNY2N3T09VdlZRTlRJU2FBZTBtcDE3NExuQWR0bnJYeG9ONGUyaDM2N2RmdUMtaDRhQUR2ZUtPbG1sT25SMXBwbDBrTXFubEI5V2t0Qg?oc=5)
+
+---
+
+### [Diagnosticada con cáncer terminal lucha por tratamientos - Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Gaceta Perú TV](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQy1KamFqTEhQbzZrQTRobG4xYm5SZlV3SkFiT0dadzNDY0ZlRi1SdkZKcmd1TmFfWlREcG1Uc0N0TGlPbVlWT18yY0R1My1uUmFGMmtPMHptWmZoam9Yc0J1TnU4Sm1HTXBHa0prUl9vdi1nbnQtVmwyLVJTWmtfUnFMbzk4bXFzdjBIRU55OVowOFVCTmJkVA?oc=5)
+
+---
+
+### [Divorcio, cáncer y la anorexia de su hija: Antonio Sanint relató el “caos absoluto” que vivió al separarse - Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOENxSlBpXzQ3emt6R0xZeDFlS3hYS3RKNHJtS0dVMm05T0QyeU5jNVg1VkNNWXZpNFZ5UzFIVUhvR3JmNksxWUw4YTdOckdaV3ZkcThxQkptSFFPdXZBeGlneTAxcFEyUWhjTjRvT1JsSllySzVvRWZjOF80Y0xhRnVIX0dWUzkwblZXWVl3NHQ4T0Y4bDQyVnBvR1ZEOHVJWkpFVnRhTW5EQkRraTVkcW1DQ3dsSmtmenJLRzBwX3FHNXZvbktnQlpIMnRja3N3ZlN2MkhtajBxX3ZVUGJsYVVn0gHnAUFVX3lxTE1xZWdSU0dFMzU5dUswQmkydW1TN0lBUEJvSURieF9FWGFESThNQks4RGd3clpoRDJ2ODNyTHVZMDcxZWVUNWc0b1EtYkl3c1VZNlBZWTRKUHJzUzNTcVRCTVhELVVhSHgtdE5hSnBuT0hFZHZqMTZ5Mm95SlBSZDlnbnpBSGtzWFdLbzNjMVFFZ1FPaktDb1VmS1o3WXotYlUwZ2txd1RSalNHMkkyNVZqM3Yxc1A5eW8yM3ZFZThIS09zaTVPd1pUOVZUS3NhYWE0OXdQdW9lLWxWMFJJdlVpclRnY2tiQQ?oc=5)
+
+---
+
 ### [Rusia registró tres nuevos medicamentos contra el cáncer de mama, estómago y sangre - Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2M3LW0tQk1RWHgxTmhuNWptcDFkWTJBVk9oeFZOQkRjRF9BTm5XMVM1NUdDdUtlZk03OW9mQk9aNkU1RU9Ualc5NURETU5faVBmR05YQ0FSeEUyTnNOMERtV3dBV0lJbVFaamRCSGRzQi1HY3ZYOGEzcUVKQXBscWR5ZGJsVjJrcFRBcXc0VWJqaGRLQkd6aUNUczVpUnU0dUJQcnFUeXp4a2VQLW00RlFtYkpENXNxWk1V?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span>
@@ -54,6 +94,16 @@ Fuente: [Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV
 
 ---
 
+### ["Guerrera", el libro escrito por una niña de 13 años para homenajear a Isa, su mejor amiga, tras morir de cáncer](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3NIZTc0a1lyb2QzLVlLcmlpalNGSnZ3MWRNdjFXcktHVUhlX0NBeVFqTExfVUl0NjMxUjBpcU84VUhnMkVkaGdobnRYelZWMjB4NmNXanZEYXB2UkZWdTdJWTEzcDd3XzNLeWhnTTIyWDl0eTQ3LTMtcncwWWJFUHpsaVB0dC1uTXA3TVl5SWNFUFIya3d5aklXdFNfYkZyNVg2SnRURVV0UjBncVlud19rc1I0QWlWd1ZpZl9DQVltU0ZKdUNWS2s0ZWZySlpMenM0SWw4d2M2ZHNMRmFKYVlScVhERFprZmdB0gHrAUFVX3lxTE1nc0hlNzRrWXJvZDMtWUtyaWlqU0ZKdncxZE12MVdyS0dVSGVfQ0F5UWpMTF9VSXQ2MzFSMGlxTzhVSGcyRWRoZ2hudFh6VlYyMHg2Y1dqdkRhcHZSRlZ1N0lZMTNwN3dfM0t5aGdNMjJYOXR5NDctMy1ydzBZYkVQemxpUHR0LW5NcDdNWXlJY0VQUjJrd3lqSVd0U19iRnI1WDZKdFRFVXRSMGdxWW53X2tzUjRBaVZ3VmlmX0NBWW1TRkp1Q1ZLazRlZnJKWkx6czRJbDh3YzZkc0xGYUphWVJxWEREWmtmZ0E?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ3NIZTc0a1lyb2QzLVlLcmlpalNGSnZ3MWRNdjFXcktHVUhlX0NBeVFqTExfVUl0NjMxUjBpcU84VUhnMkVkaGdobnRYelZWMjB4NmNXanZEYXB2UkZWdTdJWTEzcDd3XzNLeWhnTTIyWDl0eTQ3LTMtcncwWWJFUHpsaVB0dC1uTXA3TVl5SWNFUFIya3d5aklXdFNfYkZyNVg2SnRURVV0UjBncVlud19rc1I0QWlWd1ZpZl9DQVltU0ZKdUNWS2s0ZWZySlpMenM0SWw4d2M2ZHNMRmFKYVlScVhERFprZmdB0gHrAUFVX3lxTE1nc0hlNzRrWXJvZDMtWUtyaWlqU0ZKdncxZE12MVdyS0dVSGVfQ0F5UWpMTF9VSXQ2MzFSMGlxTzhVSGcyRWRoZ2hudFh6VlYyMHg2Y1dqdkRhcHZSRlZ1N0lZMTNwN3dfM0t5aGdNMjJYOXR5NDctMy1ydzBZYkVQemxpUHR0LW5NcDdNWXlJY0VQUjJrd3lqSVd0U19iRnI1WDZKdFRFVXRSMGdxWW53X2tzUjRBaVZ3VmlmX0NBWW1TRkp1Q1ZLazRlZnJKWkx6czRJbDh3YzZkc0xGYUphWVJxWEREWmtmZ0E?oc=5)
+
+---
+
 ### [Una mujer de 48 años con cáncer de mama que hizo metástasis en su cerebro admite su error: saltarse las citas de seguimiento porque se sentía sana.](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSURJNkpYMnU1MmlsMWFmbGRqUS04c3RHckVQakc1czR1cTB1aHI2Y3lGM3BjQ2c4YTlSSjI1dlRPbEpRWTAxRFc4eXhHSW9FZnRrTi1zNHludmF5WjF6WWJPUXNxV3d0N1BlRG9SQll3dVN1OEN4by0ydUwzU2lwSHJKa2RRVmFyajlrN0ZJWlJ1NkhIN3k3ZnFPdVlsVzd5dUJpcFVLemxqTWFKYzNRcFNKUDd3eGc?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
@@ -61,6 +111,16 @@ Fuente: [Info del Estero](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxOSURJNkpYMnU1MmlsMWFmbGRqUS04c3RHckVQakc1czR1cTB1aHI2Y3lGM3BjQ2c4YTlSSjI1dlRPbEpRWTAxRFc4eXhHSW9FZnRrTi1zNHludmF5WjF6WWJPUXNxV3d0N1BlRG9SQll3dVN1OEN4by0ydUwzU2lwSHJKa2RRVmFyajlrN0ZJWlJ1NkhIN3k3ZnFPdVlsVzd5dUJpcFVLemxqTWFKYzNRcFNKUDd3eGc?oc=5)
+
+---
+
+### [CRIS Contra el Cáncer presenta ‘Guerrera’, el cuento escrito por una niña de 13 años en homenaje a una amiga](https://news.google.com/rss/articles/CBMixAFBVV95cUxQMmNZZ0c5WVViRWw4akFNMXNMa1FtVjdyMlZFRDhkQVNzT3hrTHpmOUhpU3RGUGs2R24ybGlVWm93WXctVTFxb0c5VmlHbkZFN2dLWEZaVlpfd3YzNG1hQ1VnSXVXQk8xVGh5YnFSak9GTm4wMGIzeC03QmhySlpTRFRUNjlZSTVnSFoyWjRyOVpNM3RkUmo2akdqUXVxSmh3RFZUSmFnZDY1YTBuT3lwcTlsb1Q2Wi1ILWNKcDFHSVNLZFdW?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Servimedia](https://news.google.com/rss/articles/CBMixAFBVV95cUxQMmNZZ0c5WVViRWw4akFNMXNMa1FtVjdyMlZFRDhkQVNzT3hrTHpmOUhpU3RGUGs2R24ybGlVWm93WXctVTFxb0c5VmlHbkZFN2dLWEZaVlpfd3YzNG1hQ1VnSXVXQk8xVGh5YnFSak9GTm4wMGIzeC03QmhySlpTRFRUNjlZSTVnSFoyWjRyOVpNM3RkUmo2akdqUXVxSmh3RFZUSmFnZDY1YTBuT3lwcTlsb1Q2Wi1ILWNKcDFHSVNLZFdW?oc=5)
 
 ---
 
@@ -84,6 +144,16 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQ
 
 ---
 
+### ["Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [BBC](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
+
+---
+
 ### [Argentina aprobó una nueva terapia que disminuye un 83% el riesgo de avance de un cáncer](https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTJHY0J0VXBsS3haaGhVcjdZc3hDVjhSY3Z0WThiWXJEblBlSUJja2ZpMnRXNHdQTU5oZDdhakxoVWhxUUlGR2N3d3M3akpVQS1PTDY4blQ2eFlLSkk1Q3c2d0RFWjM0LWJ0Um5uSUpKSk12VXhfZXhVSFhybE5NcUM4Qmh1c09VZm5CTzBHV1kxb0FMdmE2YTZMZzZDeXNaZjNPSnZGY3NJZ1BC?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cáncer</span>
@@ -91,6 +161,16 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTJHY0J0VXBsS3haaGhVcjdZc3hDVjhSY3Z0WThiWXJEblBlSUJja2ZpMnRXNHdQTU5oZDdhakxoVWhxUUlGR2N3d3M3akpVQS1PTDY4blQ2eFlLSkk1Q3c2d0RFWjM0LWJ0Um5uSUpKSk12VXhfZXhVSFhybE5NcUM4Qmh1c09VZm5CTzBHV1kxb0FMdmE2YTZMZzZDeXNaZjNPSnZGY3NJZ1BC?oc=5)
+
+---
+
+### [Bethesda cumple el sueño de un fan con cáncer terminal y le permite jugar a The Elder Scrolls 6](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEJLX01LcmJDWWV2UGdQckhCWGpQUnR5RXpSQktVYlJuNkdRdzdueXI2T3Y0bzM1b1dUaWhxS2F2azU3TXNqSzlCYVAzTjU5c1BGRlY1UjJPWVB5VmZWWmc3WWVBV1o5QVdicy1uWXRTNTRyQWRlSkd4VVBob3ZGX1A2Qnc5dzM5bDE1czJvM3Y4Q3pwa1pfSHpqSnBtbElTTHRvdmJfUDFrT21PTi1xMXdyZVJyUnEyWDlWak1Lbi01NU85RmtwbXM0TVZGeFF1UmxFVjJQSk01dDI2NTJ4OGlB0gHiAUFVX3lxTE84QktfTUtyYkNZZXZQZ1BySEJYalBSdHlFelJCS1ViUm42R1F3N255cjZPdjRvMzVvV1RpaHFLYXZrNTdNc2pLOUJhUDNONTlzUEZGVjVSMk9ZUHlWZlZaZzdZZUFXWjlBV2JzLW5ZdFM1NHJBZGVKR3hVUGhvdkZfUDZCdzl3MzlsMTVzMm8zdjhDenBrWl9IempKcG1sSVNMdG92Yl9QMWtPbU9OLXExd3JlUnJScTJYOVZqTUtuLTU1TzlGa3BtczRNVkZ4UXVSbEVWMlBKTTV0MjY1Mng4aUE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Vandal](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEJLX01LcmJDWWV2UGdQckhCWGpQUnR5RXpSQktVYlJuNkdRdzdueXI2T3Y0bzM1b1dUaWhxS2F2azU3TXNqSzlCYVAzTjU5c1BGRlY1UjJPWVB5VmZWWmc3WWVBV1o5QVdicy1uWXRTNTRyQWRlSkd4VVBob3ZGX1A2Qnc5dzM5bDE1czJvM3Y4Q3pwa1pfSHpqSnBtbElTTHRvdmJfUDFrT21PTi1xMXdyZVJyUnEyWDlWak1Lbi01NU85RmtwbXM0TVZGeFF1UmxFVjJQSk01dDI2NTJ4OGlB0gHiAUFVX3lxTE84QktfTUtyYkNZZXZQZ1BySEJYalBSdHlFelJCS1ViUm42R1F3N255cjZPdjRvMzVvV1RpaHFLYXZrNTdNc2pLOUJhUDNONTlzUEZGVjVSMk9ZUHlWZlZaZzdZZUFXWjlBV2JzLW5ZdFM1NHJBZGVKR3hVUGhvdkZfUDZCdzl3MzlsMTVzMm8zdjhDenBrWl9IempKcG1sSVNMdG92Yl9QMWtPbU9OLXExd3JlUnJScTJYOVZqTUtuLTU1TzlGa3BtczRNVkZ4UXVSbEVWMlBKTTV0MjY1Mng4aUE?oc=5)
 
 ---
 
@@ -461,86 +541,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUV2TW
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Infosalus](https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDF6S1liUTJ0M1VSejQ1dW5pdmZMTXQ0TksyLWh5Y1NQdEZJRkdoSEVhYUU2ZjJEQTM2bFJuTmY0RFNOQ2d6d2NpN3NMTElfVmFSS3pCa1hKUDU2SVFDM3NaYXB0a2I2M1FDSlVsZVRFZERtS1ZFdzZNRGF6NVdxU2VoLUp0X3RZWVdVRTQ1cE9Cckk3OTZuQW14QXpObDltN2ItdHhIQ2NySkNVRnd2clFXbGpDWjRhREdfMUw2SU90U1pNSnp2OUFn?oc=5)
-
----
-
-### [Impulsar el tratamiento desde el inicio, desafío clave en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
-
-Fuente: [Demócrata](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
-
----
-
-### [Volver a hablar después de un cáncer de laringe - Diario de Sevilla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWhJcjV1WXRKaGZhVUhuQndHZjhaS0ZJenJDT0JLeldNdXdHOGY4cjRXRl9BY1VxLTkwMU1PMVZ0Snl1TDZIR0hzdzJhZFctTzJDNUJxTHBST1oxZ1BpdHhTOFM2d0MtSVI3MDhYeTZ3aV9TXy1DeGx6d0MydzVoS3J4clpKRkR0NjlXZWZqUlg0c3RhZXU2NDBJcnNtVExEdm1jZ9IBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWhJcjV1WXRKaGZhVUhuQndHZjhaS0ZJenJDT0JLeldNdXdHOGY4cjRXRl9BY1VxLTkwMU1PMVZ0Snl1TDZIR0hzdzJhZFctTzJDNUJxTHBST1oxZ1BpdHhTOFM2d0MtSVI3MDhYeTZ3aV9TXy1DeGx6d0MydzVoS3J4clpKRkR0NjlXZWZqUlg0c3RhZXU2NDBJcnNtVExEdm1jZ9IBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
-
----
-
-### [Volver a hablar después de un cáncer de laringe - Diario de Sevilla](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUdIBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUdIBqgFBVV95cUxQT0lfY3BaUEJENHdlaFlqTUVkdXM3eklkVnpQU1h5RFZHNW5faTRFbUwxVk9aaUpuQTFsYTBqR1M4VElPYjV4TDFYQkxxUHc2RzMxUVpaVXozd1BLOTlWUWhjVFY4UHpEbkpFUGpuV2l1Vk1PTHZiV3E5NVZpZ1RrY0FHbG5OaW5zTzlRSTdoLTlFWl9uWEhCWVpPalFsU2VTb3g3Zi1BWWtQUQ?oc=5)
-
----
-
-### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVczVmUyVm90d0U5TlZGdUc0SEp6T3NRMFAxcjB4ckREaDNMbVpzRVlBLU5jMjRBT05BTk1maUN1X2ZFeGR1bU1fQ2gtWnlVX0pKdXZTSHVFWDQxVUhjN1FSQUk4OXBaZXY2WEh3RHI2dEdxZUJKdTMtWFBMOUEzek55SlE1YVVoV2t1dFkwSmFWNHBiMTdlOVZhRjJNOWRHTkg2Q2VieVNOUlRHTVNITHdtU093dDBwTHpyUGpETnFaOW9DVy0wTWdySFdRcDJ2M1Rz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
-
-Fuente: [Notimérica](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVczVmUyVm90d0U5TlZGdUc0SEp6T3NRMFAxcjB4ckREaDNMbVpzRVlBLU5jMjRBT05BTk1maUN1X2ZFeGR1bU1fQ2gtWnlVX0pKdXZTSHVFWDQxVUhjN1FSQUk4OXBaZXY2WEh3RHI2dEdxZUJKdTMtWFBMOUEzek55SlE1YVVoV2t1dFkwSmFWNHBiMTdlOVZhRjJNOWRHTkg2Q2VieVNOUlRHTVNITHdtU093dDBwTHpyUGpETnFaOW9DVy0wTWdySFdRcDJ2M1Rz?oc=5)
-
----
-
-### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZSTENBR2lpYjVQaTZvM0VPaTF2emZieGhWU2VMbFZ1R1p1dVFnekpGcmlDVkNyeDBfbEpZelIxVmxYeTlTd1ZRWUdMQV9JWWg4QlVxdXdNOVc3TmQxVnJiSjYxdy0tV3ZsRl9ZRGUwNTFpMmtTM2VkT3JIZjFwZlhfeXR5dTl0STc5M2g2X2lIS2FUQUlYanAyVTlYeVlqenktd3ZZRms2TkVkR3Z3VVVxOW43YVh4bHZlcF9mallyOU1fN0M4S3JXZXQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
-
-Fuente: [Infosalus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZSTENBR2lpYjVQaTZvM0VPaTF2emZieGhWU2VMbFZ1R1p1dVFnekpGcmlDVkNyeDBfbEpZelIxVmxYeTlTd1ZRWUdMQV9JWWg4QlVxdXdNOVc3TmQxVnJiSjYxdy0tV3ZsRl9ZRGUwNTFpMmtTM2VkT3JIZjFwZlhfeXR5dTl0STc5M2g2X2lIS2FUQUlYanAyVTlYeVlqenktd3ZZRms2TkVkR3Z3VVVxOW43YVh4bHZlcF9mallyOU1fN0M4S3JXZXQ?oc=5)
-
----
-
-### [El nuevo fármaco esperanzador y menos tóxico contra el cáncer de mama: así es el camino hacia España - Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxOSldaVC1vTDIxOXJGbkJMQktfV3B5S2pMS2h6cW9PWk5TTWY2UXMxdjBmb3F4TENmRkxrRGJfa05JeHBkRXFGNFdUVDRhbXdoUDdOU0dxSjNQa21vei1ZaVg5TzZQbWFMeWVvYU54SGpOVDV6dThCbzUyTWtXZ0ZhVDFlZERqbHFmdXZ4cXlRZ2JzbzdEX0ZWVnNsYU5hdmJVSUFtU1dGZjV2ZXY0bnZTREJGYUVZaE5yUGRtYTRPR1JVdU1hMGFBU3VLa0l3ZGMycEhIY3hMZ1dGcUpPQjhaNGhfUE1NelpuM1U4S09uWGl0Vk5sZDhGYU9ZUmlEcnNyNUVmVWU4ZWFUVWtXS2dCZ0Y2WEXSAZoCQVVfeXFMTktBaHFGUGVTTjVra0FINGdFVjNCaFVEMUNXRHptdnNSbWpneENEVzRNRHpkaG5OOFk2QTJIYjFpbUFWYkFwMXQ0SmZhZVJ0RUZFSXN0SGVaR1ROTkRYSmNxTk9leGRZMURvS1ZienJEZmxDLXQ0MVFSeE5qeFFIREJwN010TnRhT0t6U3RyZkEwck5tbnFqeW5uVW5faWtZNjJubmFtQUE2cGNkOEZBQmRKQzF2YmN2VEd1UlM3MzdaWC1iNWEteUF3bDlhUVBGUWlUbWI4b0ppbGxiN2ZMME8weDF6bEg0aEpGTUs1YnFBMGN0Tjh5V00tT1RFd3pOc3NDVWVScDJHamlXUjZSUnN4Q3h2UXIzQjB3?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMilAJBVV95cUxOSldaVC1vTDIxOXJGbkJMQktfV3B5S2pMS2h6cW9PWk5TTWY2UXMxdjBmb3F4TENmRkxrRGJfa05JeHBkRXFGNFdUVDRhbXdoUDdOU0dxSjNQa21vei1ZaVg5TzZQbWFMeWVvYU54SGpOVDV6dThCbzUyTWtXZ0ZhVDFlZERqbHFmdXZ4cXlRZ2JzbzdEX0ZWVnNsYU5hdmJVSUFtU1dGZjV2ZXY0bnZTREJGYUVZaE5yUGRtYTRPR1JVdU1hMGFBU3VLa0l3ZGMycEhIY3hMZ1dGcUpPQjhaNGhfUE1NelpuM1U4S09uWGl0Vk5sZDhGYU9ZUmlEcnNyNUVmVWU4ZWFUVWtXS2dCZ0Y2WEXSAZoCQVVfeXFMTktBaHFGUGVTTjVra0FINGdFVjNCaFVEMUNXRHptdnNSbWpneENEVzRNRHpkaG5OOFk2QTJIYjFpbUFWYkFwMXQ0SmZhZVJ0RUZFSXN0SGVaR1ROTkRYSmNxTk9leGRZMURvS1ZienJEZmxDLXQ0MVFSeE5qeFFIREJwN010TnRhT0t6U3RyZkEwck5tbnFqeW5uVW5faWtZNjJubmFtQUE2cGNkOEZBQmRKQzF2YmN2VEd1UlM3MzdaWC1iNWEteUF3bDlhUVBGUWlUbWI4b0ppbGxiN2ZMME8weDF6bEg0aEpGTUs1YnFBMGN0Tjh5V00tT1RFd3pOc3NDVWVScDJHamlXUjZSUnN4Q3h2UXIzQjB3?oc=5)
-
----
-
-### [Identifican el momento óptimo para detectar la enfermedad residual molecular en pacientes con cáncer de cabeza y cuello - Universitat de València](https://news.google.com/rss/articles/CBMizgJBVV95cUxObk1zdmpqV2FLeFVuS2RMZTV2YUpxVFNpWjZkRjRIajBwaGxhQTZXVFAtMDFXUDdMUS10RXdMQzhYa0NTNG9sVzlCMkRNcy1pcjVzQ3B0SGFkVmp3bHI5Zy1fQ2p2QmtFcm4tS2oxRGVnMmxyWVJ5MFA1R0Q0ano3VnJ5dXB3enZTVXNfbTBtME5PYWo2ZzByMVNfTlpNZmlmY0FKMmJoYzBERm1ZdnA0VVNIcW1saEQtWV9OMkU1YURKU3pUX252bWRyM1gteHR0d1JtblgzNEVVamFvTlp2VWpqOHIzRWhwN1FlLVVCYU1mckl5TTRWZkdPWXItMDlJSG0zTWhqdUdDb0d2eGh4TGk4Wk9MNTFwZ2JZZENHWFBKbUZZcDRyQ3pIay1tZnNsaEs5SlVqODNhOHBTR2J5Q1A1V1ZORHB1clJzR013?oc=5)
-
-2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Universitat de València](https://news.google.com/rss/articles/CBMizgJBVV95cUxObk1zdmpqV2FLeFVuS2RMZTV2YUpxVFNpWjZkRjRIajBwaGxhQTZXVFAtMDFXUDdMUS10RXdMQzhYa0NTNG9sVzlCMkRNcy1pcjVzQ3B0SGFkVmp3bHI5Zy1fQ2p2QmtFcm4tS2oxRGVnMmxyWVJ5MFA1R0Q0ano3VnJ5dXB3enZTVXNfbTBtME5PYWo2ZzByMVNfTlpNZmlmY0FKMmJoYzBERm1ZdnA0VVNIcW1saEQtWV9OMkU1YURKU3pUX252bWRyM1gteHR0d1JtblgzNEVVamFvTlp2VWpqOHIzRWhwN1FlLVVCYU1mckl5TTRWZkdPWXItMDlJSG0zTWhqdUdDb0d2eGh4TGk4Wk9MNTFwZ2JZZENHWFBKbUZZcDRyQ3pIay1tZnNsaEs5SlVqODNhOHBTR2J5Q1A1V1ZORHB1clJzR013?oc=5)
-
----
-
-### [Avanza en Cuba estudio Paloma contra el cáncer de pulmón - - Radio Rebelde -](https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXVSa0VSemd2R2k0eEFhVTJuR19KbzBCS29ucnB5SU1vNExhY3JzZ056UHdrNl85SXdTUF9tTE9Kay1GNG14OVZXaFBldlR6Rm5zb1BaNDh6YklWdkFRT0FENDEyTWRXODAtYVNtb0hEWGxrY2hhU2dETm1FOW1ReEpFY0JQdWdaV0sya1VWY2ZYLVBaLXdQN3FB?oc=5)
-
-2026-12-03 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Radio Rebelde -](https://news.google.com/rss/articles/CBMimgFBVV95cUxNLXVSa0VSemd2R2k0eEFhVTJuR19KbzBCS29ucnB5SU1vNExhY3JzZ056UHdrNl85SXdTUF9tTE9Kay1GNG14OVZXaFBldlR6Rm5zb1BaNDh6YklWdkFRT0FENDEyTWRXODAtYVNtb0hEWGxrY2hhU2dETm1FOW1ReEpFY0JQdWdaV0sya1VWY2ZYLVBaLXdQN3FB?oc=5)
 
 ---
 
