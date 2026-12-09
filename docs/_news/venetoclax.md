@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>15 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>16 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
 
 ### [Nuevos tribunales juzgarán a Xavier Jordán en casos Metástasis y Magnicidio FV - Panorama Ecuador](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2JId0hqWU9TemNidWFpRXNpQVFDN3k4RGxTTXhybmlSbi1KWjBnUzYxYmFyY0l3c1dRZWFFMVJLeE9BcUI5WHJvMEE3MW1YSUpydjRrWFhfbGpVR2dmaDJhZE1mTDZnX1BleXNacTFBWVlnVUltd3RWdVM2ZVhvalNJdnRvU3l4Y3JhQVdPenRqRU9RMTRlMDZtcnB5LVc5OVB2aDVYSEdiSGpEUExINk00Q18tUGVX?oc=5)
 
@@ -127,6 +127,16 @@ Fuente: [Aragón Digital](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd
 <span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
 
 Fuente: [Aragón Hoy](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb0I1elV6dWJsTW1OdV96MHlFSWozWnV1UHdaMUh4ZGJqU3NtNnc3dVpBMWtITUFidGktenVOWVN3SmhnSFhDYVYxdlc4UnBDYWI0dndDazRkcldYZ2FxbFBDaHVxMWVxUW05Y2dfMGZiUzJWNk14UEhCUEFQdEZJemE4bVlNLUt1X01Ec09YMHZPUVFSZlZicFRSNEMwZ0pzeUFOdE5neGxLNkxXMHp0dG9IWmhXTnpCNENsZzgtLUdOWExRQm45WmRwa3g4c09PZFp1MnRubE9wSF810gHcAUFVX3lxTE9vQjV6VXp1YmxNbU51X3oweUVJajNadXVQd1oxSHhkYmpTc202dzd1WkExa0hNQWJ0aS16dU5ZU3dKaGdIWENhVjF2VzhScENhYjR2d0NrNGRyV1hnYXFsUENodXExZXFRbTljZ18wZmJTMlY2TXhQSEJQQVB0Rkl6YThtWU0tS3VfTURzT1gwdk9RUVJmVmJwVFI0QzBnSnN5QU50Tmd4bEs2TFcwenR0b0haaFdOekI0Q2xnOC0tR05YTFFCbjlaZHBreDhzT09kWnUydG5sT3BIXzU?oc=5)
+
+---
+
+### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fuente: [LaCerca.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
 
 ---
 

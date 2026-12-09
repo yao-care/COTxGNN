@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epinephrine. 3 indicaciones predichas."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epinephrine?">
-<strong>Epinephrine</strong> tiene actualmente <strong>9 noticias</strong> y 3 indicaciones predichas.
+<strong>Epinephrine</strong> tiene actualmente <strong>10 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Epinephrine con las 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [El EPOC se puede detectar a tiempo - Sur Multimedios](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmZCcWlMRTFNU2xvYkswREZNcjV6MWl5aUdMb1dlc0lsT0ZTaDRjaTBKODlmYjdSczVGN3Q2QlYzOGxCNUxEb2JUX3dSdFZzSHlmdllhZGVCaVV0TWdnSGFySEhpd3ltSGRqOU50VFE5MnlKR1U4MTZDVnpxeWh2eG5EaDA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Sur Multimedios](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmZCcWlMRTFNU2xvYkswREZNcjV6MWl5aUdMb1dlc0lsT0ZTaDRjaTBKODlmYjdSczVGN3Q2QlYzOGxCNUxEb2JUX3dSdFZzSHlmdllhZGVCaVV0TWdnSGFySEhpd3ltSGRqOU50VFE5MnlKR1U4MTZDVnpxeWh2eG5EaDA?oc=5)
+
+---
 
 ### [Acreditan con nivel de excelencia a la unidad de EPOC de Neumoloxía del CHUF - Diario de Ferrol](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk03NE1yYWhoVlpKU1BTd2lVei02OGdIS0Frb0xxZU1idnBEb2RJTU1GVW9fcUhQQUdTNjBQUkFKYXBpZFBQaG5VTVBiUkM2QW9STUhXeEQtY2RzT1Uwc3ZWZnJRRDBaZWV2bk5PT1NxSVJGRFBXZURIVDZvSGtORjVmTUZBNVZCczR4ZmNDNkh1Undsb2ZwMFdTeFczcHRKR3JJTktoRHA5Mlc0S2M4LXl0MngtX04wNkFac0oxajJfQ1BaYmVWVHdnWVR4LVRvWXVNUFBhTVVac2NmZmlxUE1R?oc=5)
 

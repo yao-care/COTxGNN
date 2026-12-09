@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Doxorubicin con las 
 
 ## Noticias relacionadas (50)
 
+### [La Aemps amplía las indicaciones de 11 fármacos: del VIH al cáncer - Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlFRQVFiTnlOVjM2QW0wUV94VHVQeDRxRERNZkNUVU1NTk9UeW1mT1VMWFgwYjE0Snp6TXItMGRoZGpwUV9YUEptMGdnWnNzeklGUHE0R3MzOFI1UTkzRF8zaWxLdDIwVmo4OGdzOFJhS0QyYTNtb0NjWkxmSEl2c1Vwb3UzYkJfc2cyeFE1SXRRZ0tlSmxXZGhaWmpRWlNKMXpGZzZDaU42QUJLUTJjZmFGNEtGdVI0T2VBejh6OUw2aUYzUVcyOUFGNHFleUpYWEg3UWdfazdnc2VFbWprSVBMMNIB6AFBVV95cUxPQUNMNGppTjd4eDc5WlhwN1BCU0VBRTNocFdnMzVRdXdmNHlHWERMRWxKTEFxZkJrSnMxWHN4dVdJemc1Q0tLRnEzX0o0TDNudjU2WFdMUXBYcldSRVZBN2Z4MFVBdjBpX2d2TXJMRDBpdDZUWkdlQWx4WFBuM19Nb2ZaRlVTVzA3dVg4bjNDQ1FTYmN3RUp5NjE5VG1VT0Y2TWFRalV5VV91R3QwWVhXZlBOSkVTRk5fbUdncmdVaEtjQmZyek1kb0x1RTA2Nnd0UW9STlRCZWhNdmttWU5zWFdEUEc5dHVo?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlFRQVFiTnlOVjM2QW0wUV94VHVQeDRxRERNZkNUVU1NTk9UeW1mT1VMWFgwYjE0Snp6TXItMGRoZGpwUV9YUEptMGdnWnNzeklGUHE0R3MzOFI1UTkzRF8zaWxLdDIwVmo4OGdzOFJhS0QyYTNtb0NjWkxmSEl2c1Vwb3UzYkJfc2cyeFE1SXRRZ0tlSmxXZGhaWmpRWlNKMXpGZzZDaU42QUJLUTJjZmFGNEtGdVI0T2VBejh6OUw2aUYzUVcyOUFGNHFleUpYWEg3UWdfazdnc2VFbWprSVBMMNIB6AFBVV95cUxPQUNMNGppTjd4eDc5WlhwN1BCU0VBRTNocFdnMzVRdXdmNHlHWERMRWxKTEFxZkJrSnMxWHN4dVdJemc1Q0tLRnEzX0o0TDNudjU2WFdMUXBYcldSRVZBN2Z4MFVBdjBpX2d2TXJMRDBpdDZUWkdlQWx4WFBuM19Nb2ZaRlVTVzA3dVg4bjNDQ1FTYmN3RUp5NjE5VG1VT0Y2TWFRalV5VV91R3QwWVhXZlBOSkVTRk5fbUdncmdVaEtjQmZyek1kb0x1RTA2Nnd0UW9STlRCZWhNdmttWU5zWFdEUEc5dHVo?oc=5)
+
+---
+
+### [Healing Beyond Medicine: How Music and Art are Helping Her Navigate Cancer - Baptist Health](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQV9aV0gwNV9iZFpUTW9aSG1CbDRtYVFHTkdONXB3ZmRJa0piTmpwX2hETHFZaEpMQ25vaTR4Z0JqRVFYWGJPVjRyUU10QjRtZjRYbjlSQ0duQ3dla090c1hUY3pFUlVpLVZjOWFnWUl6UXd2X1duNi0wODZiU2pIMU1wTzNZaWRkWnhRaHNSczhTNGFtM09FZjR6WGlQUVhkOHdvT2tpVGVBMWM4QUZHOVBldXZvaDNaRG5uYUc5bw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Relación: “cancer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Baptist Health](https://news.google.com/rss/articles/CBMivwFBVV95cUxPQV9aV0gwNV9iZFpUTW9aSG1CbDRtYVFHTkdONXB3ZmRJa0piTmpwX2hETHFZaEpMQ25vaTR4Z0JqRVFYWGJPVjRyUU10QjRtZjRYbjlSQ0duQ3dla090c1hUY3pFUlVpLVZjOWFnWUl6UXd2X1duNi0wODZiU2pIMU1wTzNZaWRkWnhRaHNSczhTNGFtM09FZjR6WGlQUVhkOHdvT2tpVGVBMWM4QUZHOVBldXZvaDNaRG5uYUc5bw?oc=5)
+
+---
+
+### [La herencia de Mónica García: el freno a nuevos medicamentos contra el cáncer o el alzhéimer marca otro cap...](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2JGZGVWblAwOC1aN2FiU1hMRndqMC1YdW1wSERRdEp3Zko3cFhtbE56a1RQOW1KRkNRWmZBZ2VHYTdKQ3loUjY3SUdnQmZKaFJ6TjJfTUpxaHh5WXJiRU1NbEx2d3AzaFJ5eXZwZHVYQTVlVVdtVHJCYzFJSkVRS3J2RWJlSElrZjdNOUR2cTBDRnk1czMxLVE4bGFvYVFZT0Zab2w3MjJaZWlfNm1XRzNhVXRQdkY1TU9EanZnOU1Qd2dPMXBsTXVJRlRzdkdLc2xkVDJKNFZWMkZWVTdr0gHkAUFVX3lxTE9tXzZwclBHQjRldnNyazVCcHNiTnNORkZEYm5FSk11Q3BLYnpMWGVnY1BQYWRwcXRtckRSQVpHdjFjLUtTSlZURjJ2YU16VGdoN3ZtY1N5TlltTmdDVHNEYTBSb3pqSmNEdVhBTHFIb2pseHFhZzJESzE2LWExSUJfMjREQnBDa1lnSGNQUmhZMlo0Tm9tUHM0bjRrbURpUmp4a2hsR2xQY0RHUmcwbHd3ZDZzLWMyT1N1dVUzNTItNFFha0I1TGFBaTlXN0JDWDJ1b1NiUVJOV0xSb0Zwd2RKckgzeA?oc=5)
+
+---
+
 ### [¿Un tumor óseo siempre significa cáncer? Una experta de Mayo Clinic lo explica - Periódico Digital Centroamericano y del Caribe](https://news.google.com/rss/articles/CBMixwFBVV95cUxQRExsbFlkcE9oR1JmME85dnlqeVhQUzZiM1NuQUdEbnUwcXAtck9VaGpyZzdoOVkyZEphcTg5T3QwNEhwSmVxeF9hRWJ6LWFfaWV6TTh2WGs3R2VXOE84Vzd1QlY5cnFBVW5selRTM1BPai1hWmo0MGFvYzJoMWJZZ2ZvNEFxeVJ1OEVkMFNhNnZZT1h2OXRscTdIRGw5RmctX3Q4MG9fSHZISmZwS09tbXZPTzdWTmRKYVRwSW1wRV9JdWlWRXh3?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span>
@@ -509,36 +539,6 @@ Fuente: [Perú 21](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTTVfRFJJ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNR1ozemZ1eHFRMm1NMkR6anF3bFdicHF6UFA0d0xWbUJrWHRDWWRlakNaR2ZQRHRfOTdRNWk5VlJEMWhsa3BkNU16a0lTWVJXMHdldDlkVDg2UC1feVNkZklXalJzTGl2NVE5ZU1kanl1cGRKMFhNUVBoMHZaMmdXd3JWRk5mQkxkQXNISjNGTlRuVVdadW9hVjY2RWVVdHRkTENmUXphbnFmQkIyUEI1M2xiM2JsSzB6cmk1bDF0a1I3YV90N04zRU5Uc0xSM19wb0MzbGpQV01jR2FaVFlqN2VsY3dBVC0tOTMzVWs4aHJ5ajB2OU5N?oc=5)
-
----
-
-### [Madres de niños con cáncer denuncian falta de medicamentos e insumos básicos en IPS - Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [Más Encarnación](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOEVUeWpGSzkxbmY0enItd3NDUVB2bm16N2lWa3daY1p2TXBOTDRac1NSa3czY3VkMUNTR3h2SGFDM3JlR2R0ZzZoWE5UX1h4S0dodmI3ODNXdENJQ1JHaGJ2amdQNXlGdUhOZFp3TDhIS1puY21tckR1N2JMdmhsUmYxaVkyY1dKTnhEV2RpRnFzU3ZZZzQwTEhnTlpGalBwcWtKTEVWYjdaelR6SG96a0R4T1YwUXJCampRNENGWGI?oc=5)
-
----
-
-### [Interruptor contra el cáncer de mama - La Tecla](https://news.google.com/rss/articles/CBMid0FVX3lxTE9iYk5HanBtWi1sdzhnWW5MX3BtNlFKdU1iNlhOeHp3TVFfeUN6aHJreHdRcVI1UmRpa2Y0LXdHU3NKejFhc3prX2x6SkFHZk1BVHFDdk9uSmpNZDI5WF9VT2hCLVBCZTdZNHA5b3o2OVM0R3RHQWo4?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [La Tecla](https://news.google.com/rss/articles/CBMid0FVX3lxTE9iYk5HanBtWi1sdzhnWW5MX3BtNlFKdU1iNlhOeHp3TVFfeUN6aHJreHdRcVI1UmRpa2Y0LXdHU3NKejFhc3prX2x6SkFHZk1BVHFDdk9uSmpNZDI5WF9VT2hCLVBCZTdZNHA5b3o2OVM0R3RHQWo4?oc=5)
-
----
-
-### [Aplicación de alta tecnología en el diagnóstico y tratamiento del cáncer.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1I3RWlidkFScUlCZG9CdkZJMkNCcHRiUndWQ2lXYUZVQkFBY3RTMDFHR3phbkNlQ2VNdFNuc0kybnFWYWdpcHhzZDBPbVNDN2Z5NEhFenhOR3YtdXF6U0hFOW1VdUxpbWZIZU9CTWZZdXlEVUhqMmpGM2ZmUG8zMlZJZkZpQW5nU0I4Sw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1I3RWlidkFScUlCZG9CdkZJMkNCcHRiUndWQ2lXYUZVQkFBY3RTMDFHR3phbkNlQ2VNdFNuc0kybnFWYWdpcHhzZDBPbVNDN2Z5NEhFenhOR3YtdXF6U0hFOW1VdUxpbWZIZU9CTWZZdXlEVUhqMmpGM2ZmUG8zMlZJZkZpQW5nU0I4Sw?oc=5)
 
 ---
 

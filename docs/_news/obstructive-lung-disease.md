@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre EPOC (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 9 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre EPOC (obstructive lung disease). 10 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre EPOC (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
+<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [El EPOC se puede detectar a tiempo - Sur Multimedios](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmZCcWlMRTFNU2xvYkswREZNcjV6MWl5aUdMb1dlc0lsT0ZTaDRjaTBKODlmYjdSczVGN3Q2QlYzOGxCNUxEb2JUX3dSdFZzSHlmdllhZGVCaVV0TWdnSGFySEhpd3ltSGRqOU50VFE5MnlKR1U4MTZDVnpxeWh2eG5EaDA?oc=5)
+
+2026-12-07
+
+Fuente: [Sur Multimedios](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmZCcWlMRTFNU2xvYkswREZNcjV6MWl5aUdMb1dlc0lsT0ZTaDRjaTBKODlmYjdSczVGN3Q2QlYzOGxCNUxEb2JUX3dSdFZzSHlmdllhZGVCaVV0TWdnSGFySEhpd3ltSGRqOU50VFE5MnlKR1U4MTZDVnpxeWh2eG5EaDA?oc=5)
+
+---
 
 ### [Acreditan con nivel de excelencia a la unidad de EPOC de Neumoloxía del CHUF - Diario de Ferrol](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk03NE1yYWhoVlpKU1BTd2lVei02OGdIS0Frb0xxZU1idnBEb2RJTU1GVW9fcUhQQUdTNjBQUkFKYXBpZFBQaG5VTVBiUkM2QW9STUhXeEQtY2RzT1Uwc3ZWZnJRRDBaZWV2bk5PT1NxSVJGRFBXZURIVDZvSGtORjVmTUZBNVZCczR4ZmNDNkh1Undsb2ZwMFdTeFczcHRKR3JJTktoRHA5Mlc0S2M4LXl0MngtX04wNkFac0oxajJfQ1BaYmVWVHdnWVR4LVRvWXVNUFBhTVVac2NmZmlxUE1R?oc=5)
 

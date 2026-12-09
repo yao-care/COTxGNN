@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>20 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (20)
+
+### [Tras muchos años de hipertiroidismo, el bocio se extendió profundamente en la cavidad torácica.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Hipertiroidismo</span>
+
+<span class="news-basis">Relación: “Hipertiroidismo” → indicación predicha «Hipertiroidismo (hyperthyroidism)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
+
+---
 
 ### [Revocan una resolución que anulaba una incapacidad permanente por covid y fibromialgia - Málaga Hoy](https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVdPTWtfOEVYNG5SNlRMaVVGSk0xM0ladC1rbUFXVWo5ZEozRURFRWZ2SXMtaHU4OUV6TFV6VXVNMEpXVnhVb3hZTUh6VVN6ZW5BVWlTcWhKQ3hGU1pac1ZoYkR2SUxUa1ZYZ0t3VkhDQ1ZWZlp4NFM4QXh3Y1RhM1ZuWUxlV3ZFeUF4aDY5bnNhTWFxalFOazU0amJ3T3Ro0gGmAUFVX3lxTE5Zd2tzMzk2dHlOd183bkdZdjltaXpTV2NPZDBUNlY5UUtNUmZjY3Fwc2xzNmZuUjFYRm5CMkd2UjVCSVVMNF9FaWxuQklkWUJIUHJNQkVCZWw5N1F4dXpkbl94T05PSXdQeXd3Q3dmZG5Bc3NkSnFxWnpDcTl6MTl4TWVRbGdwbWFGQ0xvdFhJZUFPcXlzS2JleFBtc1JheFA3akw1dHc?oc=5)
 

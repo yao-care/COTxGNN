@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5)
+
+2026-12-08
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEtVN2oyVFJyRDNkTVJRTVJDc25xU21NNEFYaktDaXlPVTBQa1RVUl83NWZUeDhra1BTUm43UWlUOE5oUnFNdHJPcWxKMmNPTF9kdm5mbE1lYlZLTWZFZHVWUWZJdjB5SUJZNFBwb2RFOGVXLTJMVFlrVkNsaWZmcERjTk92c19wamhtWElNYVZRVVlJckVaSTluQlRDWXFvZ0xXTTZRcVc5U1FMT1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJMbjdwdVFCZFMtUFJuNDhNeUZ2SmY4Yjc0UEVoZ1ZRSGxBSHZoc1R3UlJlYUxuYlYxc0VSSjJ2TU1lSW93TU8wSE5tZ2lCSDNfenVmVXppVE41MEMyQV8tQW1KZzlYRGxKQkpydlFJOHp3TmJQV3VNTnJJRllRbDdLRlVZOW9wU2YyLWxYQ2xzU2ZSRzZ6Z2dSQzFxSUlVVUdfMVM3R0s0ZmtaTFVQTzZOYkFfUmpDMjZDdW9KcEVueGpIbVY4?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0o2T2JhQmxtZURTdnJPYUZvLU1waFd4VEdSRWI2aTNkaDdmRkZDQ1BEUzNmb211eEtFWDBRR29YSHBXOWlUbDFaU2hjaEMwTWR4Qnd6dHlyZUxscE5xaFRiM3N6dXYwVWYzWlpMNnotS0RJT0gxaXBFN1pvZk1wT1JQSEpuRzJnMXg0SjlEaXh6dVBEWUNhd2NCeWNOOGh6LXp4RUs3dFRTTm1ST0E?oc=5)
+
+---
+
+### [Bozorov fires Pakhtakor to a 3-2 win over Tractor and keeps their qualification hopes alive - السعودية نيوز](https://news.google.com/rss/articles/CBMizwFBVV95cUxOS2V1bTR2VmpiaVJFeVZndk02V1c3dG14ZFl0eEpmWmNVcGZNQ2I0UG9McHN1bmNBeU9hRXdHTS1rTG9hVHdNRHFuSFI5TW9XcG54Njh6NWlOU0hUVkZHb3hIeGZRdlNSRk5NaDJNNTFuQnVzUUFtYjcwOXRlRTV1ZmExWFB4ZTMwNWhlZTNJY1dVYnNaNlQwamdhU1BhQnNycWVYanEwVWU4blg3ZGgxS0Vzb09fLTFvelpsSmNqSnd4Nm5za21lNk5xRjctNU0?oc=5)
+
+2026-12-07
+
+Fuente: [السعودية نيوز](https://news.google.com/rss/articles/CBMizwFBVV95cUxOS2V1bTR2VmpiaVJFeVZndk02V1c3dG14ZFl0eEpmWmNVcGZNQ2I0UG9McHN1bmNBeU9hRXdHTS1rTG9hVHdNRHFuSFI5TW9XcG54Njh6NWlOU0hUVkZHb3hIeGZRdlNSRk5NaDJNNTFuQnVzUUFtYjcwOXRlRTV1ZmExWFB4ZTMwNWhlZTNJY1dVYnNaNlQwamdhU1BhQnNycWVYanEwVWU4blg3ZGgxS0Vzb09fLTFvelpsSmNqSnd4Nm5za21lNk5xRjctNU0?oc=5)
+
+---
+
+### [Ruby Rose Fires Back at Report That Katy Perry Sexual Misconduct Investigation Is Closed](https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbjVCM0M1dkw4MVZKYTIyVW1kbmVyd3VtQjJkb1dQc2pCSy1vZHI2ZFVHVzlsblA5dXRLckxkbGw3UG80Q0lEcFJOLWNXLWI2YU0tOVg1WGU1QnNXaDhHeXJXcTU3RnVzeHc?oc=5)
+
+2026-12-07
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbjVCM0M1dkw4MVZKYTIyVW1kbmVyd3VtQjJkb1dQc2pCSy1vZHI2ZFVHVzlsblA5dXRLckxkbGw3UG80Q0lEcFJOLWNXLWI2YU0tOVg1WGU1QnNXaDhHeXJXcTU3RnVzeHc?oc=5)
+
+---
+
+### [Verizon Fires Up Broadband Battle With Two Deals Worth $8 Billion](https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFZkTVE3WG9LQ2hOdmttWlJjWTZJcE5ldndBd2x2bXltaEhIN1dIMjN5c283Uk1FOEwzUWtSQ0FjRVpQb1NjNDd3aGZ0enZhRUlHWU9WU09acUQtUl9hVXdlVVVFVWIxcEJmeDlqZGJ5cDdCazh6MWUtN0ZfN185ZzctM1F2aHFVcl9xQ2FFb3NiUTJUYlVteG5zMnR3SnFYNUd6VGZaal9BUUxPLVZNRHFDUndXNVViUW9iU1ptVQ?oc=5)
+
+2026-12-07
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFZkTVE3WG9LQ2hOdmttWlJjWTZJcE5ldndBd2x2bXltaEhIN1dIMjN5c283Uk1FOEwzUWtSQ0FjRVpQb1NjNDd3aGZ0enZhRUlHWU9WU09acUQtUl9hVXdlVVVFVWIxcEJmeDlqZGJ5cDdCazh6MWUtN0ZfN185ZzctM1F2aHFVcl9xQ2FFb3NiUTJUYlVteG5zMnR3SnFYNUd6VGZaal9BUUxPLVZNRHFDUndXNVViUW9iU1ptVQ?oc=5)
+
+---
 
 ### [MATCHDAY LIVE! HAALAND FIRES CITY AHEAD | Brentford 0-1 Man City | Premier League](https://news.google.com/rss/articles/CBMirgFBVV95cUxNS1pDSlhKcDZmV1h3cklEd05JWk9uczlldkh2SjdNZVhRRlVEOEV2ajMyNzFtanNVSk9qWDFVOTVyODF4N2Y5dUtLb1lIQ3U1RnMxYUFiUzVvT2NkX3ZyMVNLSW9sdmhfVzgwakVEVW5jeFEycS0xRHJCTlFtSF9PREhxMWx1RHJrTDctRlFKZm5jbHk4cjZ0VG91YmRKVk9USEdvXy01Q1BvRFA1aXc?oc=5)
 

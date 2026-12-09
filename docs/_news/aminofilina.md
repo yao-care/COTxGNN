@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Aminofilina?">
-<strong>Aminofilina</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Aminofilina</strong> tiene actualmente <strong>14 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,14 +34,24 @@ Esta página combina las indicaciones predichas por IA para Aminofilina con las 
 <li>Prinzmetal angina</li>
 <li class="indication-matched">pulmonary hypertension<span class="indication-tag">📰 Hipertensión pulmonar</span></li>
 <li>sciatic neuropathy</li>
-<li>hyperthyroidism</li>
+<li class="indication-matched">hyperthyroidism<span class="indication-tag">📰 Hipertiroidismo</span></li>
 <li>kyphoscoliotic heart disease</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/aminofilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Tras muchos años de hipertiroidismo, el bocio se extendió profundamente en la cavidad torácica.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Hipertiroidismo</span>
+
+<span class="news-basis">Relación: “Hipertiroidismo” → indicación predicha «hyperthyroidism» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
+
+---
 
 ### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 

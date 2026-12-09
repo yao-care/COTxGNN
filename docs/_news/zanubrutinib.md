@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Zanubrutinib. 6 indicaciones predichas."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Zanubrutinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Zanubrutinib?">
-<strong>Zanubrutinib</strong> tiene actualmente <strong>6 noticias</strong> y 6 indicaciones predichas.
+<strong>Zanubrutinib</strong> tiene actualmente <strong>10 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ Esta página combina las indicaciones predichas por IA para Zanubrutinib con las
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Leucemia mieloide aguda: reconocer las señales a tiempo puede cambiar el pronóstico - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmxZdmp4dlNGRWVPNW9pdTR1aW9oU254UEZWOURqU3BxdGRiUTNydjROLUdnOVNHbGVZRXktTWc0YWJXaWg2ZlNCQXBsUDcyUUY1aGFvWVVVZG82MUFGN1hLdHRTeHhGQlNsQWMyc0VJNGg2RHdBZ2FmSGpMeXhsZV82S1VfMEVCV3JoQm5Fc3YwY3JNT25uQjFWT1czYXV6eUJmTzhodjFKSTVrX3ZCam1HVm5pbGNsb1HSAb8BQVVfeXFMTk5DbXdlQ25yZVJSYmtJSkliWTV6TEhwd2hQX3lWZU92WFZUZ0RhUnBqdjBWZnRNOVpfUHlTM29sVlM3dlUyLWJBZVhYS3REZVZEQnV3WmFOd1FETGdKQk5MMXJaNU9RQ2xXZ3FyUy1QOHgtWE81TkVnTHVfUERoR1h4Vm1FTklSTUpORTlTWlAtWV9EbmxhY2V1STdlUWhKTURKTUE3QWd5cHMwYWJUN3hpTWREQkE0ZlRyUTVOU2M?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmxZdmp4dlNGRWVPNW9pdTR1aW9oU254UEZWOURqU3BxdGRiUTNydjROLUdnOVNHbGVZRXktTWc0YWJXaWg2ZlNCQXBsUDcyUUY1aGFvWVVVZG82MUFGN1hLdHRTeHhGQlNsQWMyc0VJNGg2RHdBZ2FmSGpMeXhsZV82S1VfMEVCV3JoQm5Fc3YwY3JNT25uQjFWT1czYXV6eUJmTzhodjFKSTVrX3ZCam1HVm5pbGNsb1HSAb8BQVVfeXFMTk5DbXdlQ25yZVJSYmtJSkliWTV6TEhwd2hQX3lWZU92WFZUZ0RhUnBqdjBWZnRNOVpfUHlTM29sVlM3dlUyLWJBZVhYS3REZVZEQnV3WmFOd1FETGdKQk5MMXJaNU9RQ2xXZ3FyUy1QOHgtWE81TkVnTHVfUERoR1h4Vm1FTklSTUpORTlTWlAtWV9EbmxhY2V1STdlUWhKTURKTUE3QWd5cHMwYWJUN3hpTWREQkE0ZlRyUTVOU2M?oc=5)
+
+---
+
+### [Datos clave: SELLAS recauda $172.5 millones; las tasas de respuesta de SLS009 en la leucemia mieloide aguda alcanzan el 54%-57%](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlS0VLMnBVUUMyQjI2U2QySE5id2ptSW5rRmJPY3RMenZic3J0MDVXdmtua056dWxwYVM4clNRNFoxcXhLa1ZIUkxsNUI5RTBXbFRCaTREVEhBX01iMXZuaGM3c0tkU05OLWU1aGRn?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlS0VLMnBVUUMyQjI2U2QySE5id2ptSW5rRmJPY3RMenZic3J0MDVXdmtua056dWxwYVM4clNRNFoxcXhLa1ZIUkxsNUI5RTBXbFRCaTREVEhBX01iMXZuaGM3c0tkU05OLWU1aGRn?oc=5)
+
+---
+
+### [Moleculin Biotech celebra una jornada para inversores sobre la leucemia mieloide aguda y su programa de Annamycin](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FU1FRMHJQTVFJVmRBVktNYVJrOUd0Q1JsMlNSc2oxSl9qZkNtRnV2ZTFfV2hxZ09vUDVBb1NaWEJEc21yYjUzM3hFNDVPY3RrcjhrMjRlWWw1dVhGeUd2RHNYTkY0UlRYVC1VdA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FU1FRMHJQTVFJVmRBVktNYVJrOUd0Q1JsMlNSc2oxSl9qZkNtRnV2ZTFfV2hxZ09vUDVBb1NaWEJEc21yYjUzM3hFNDVPY3RrcjhrMjRlWWw1dVhGeUd2RHNYTkY0UlRYVC1VdA?oc=5)
+
+---
+
+### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [LaCerca.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
+
+---
 
 ### [Impulsar el tratamiento desde el inicio, desafío clave en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1Nvc2dENjE2MlRSNVpMNGItYU0yR2NWMy1icVh6ZnpBNGdPMXhZWmctTDNsdUQxUHJKMy0yS25Qb0JSVEZHcnJmZFkxQTVNZUpybEFVa0JXNW1rRExfSTJuLTlRMVNDRlg4ckVJMW1GLXZWVU8wcy1uUlJxb1hsTFNVMFZRbzZtQTE1X1lydlF4OXEyekdtcDBOTm5adEl3OVpQQ0hSWkYzZGxrWEh6dDhlcU1fUUnSAbwBQVVfeXFMTzZuQmlDaVN0ZDB6b09fR21FN1FNdlRpbVE3M05qMkRnTHFiWmprU01DMFY1ODFHc1kybWpWUDNDajlYQUFiRXU0cjlRdTRJRFhzTFRybGJ0dEgzVllzZTZfd1UtMUdZcmdaUWlXWFdYcWljaGxqWm1fVkdDdk1ER0RXRk40Tm5LMFpLT1ZWSjRvQVFHcXNNQXNnZmZEMTNoLW5JT0dJRTlGQUdKWUVEY1VUa2hMVVlheHRVNms?oc=5)
 

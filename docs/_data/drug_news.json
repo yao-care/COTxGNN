@@ -66,12 +66,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/amikacin/": [
@@ -95,7 +95,7 @@
     {
       "url": "/news/aminofilina/",
       "title": "Noticias sobre Aminofilina",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/migraine-disorder/",
@@ -106,18 +106,23 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 2
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Noticias sobre Amiodarone",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/amlodipine/": [
@@ -196,7 +201,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
-      "count": 2
+      "count": 7
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Noticias sobre Lepra (leprosy)",
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -225,12 +235,12 @@
     {
       "url": "/news/articaina/",
       "title": "Noticias sobre Articaina",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/atosiban/": [
@@ -307,7 +317,7 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/benralizumab/": [
@@ -350,7 +360,7 @@
     {
       "url": "/news/biperiden/",
       "title": "Noticias sobre Biperiden",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -360,19 +370,19 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/bromazepam/": [
@@ -421,6 +431,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 23
+    }
+  ],
+  "/drugs/cabazitaxel/": [
+    {
+      "url": "/news/cabazitaxel/",
+      "title": "Noticias sobre Cabazitaxel",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/cabergoline/": [
@@ -637,12 +659,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 7
+      "count": 11
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -664,7 +686,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/clofazimine/": [
@@ -1115,12 +1137,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/entecavir/": [
@@ -1144,24 +1166,24 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/epirubicin/": [
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/ethambutol/": [
@@ -1324,6 +1346,11 @@
       "url": "/news/plasma-cell-myeloma/",
       "title": "Noticias sobre mieloma múltiple (plasma cell myeloma)",
       "count": 7
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1336,6 +1363,18 @@
       "url": "/news/eye-disease/",
       "title": "Noticias sobre enfermedades oculares (eye disease)",
       "count": 5
+    }
+  ],
+  "/drugs/fluorescein/": [
+    {
+      "url": "/news/fluorescein/",
+      "title": "Noticias sobre Fluorescein",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
     }
   ],
   "/drugs/fluorouracil/": [
@@ -1653,7 +1692,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/lenvatinib/": [
@@ -1773,19 +1812,19 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/metamizole/": [
     {
       "url": "/news/metamizole/",
       "title": "Noticias sobre Metamizole",
-      "count": 26
+      "count": 32
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1995,12 +2034,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/norfloxacin/": [
@@ -2131,6 +2170,18 @@
       "count": 5
     }
   ],
+  "/drugs/palbociclib/": [
+    {
+      "url": "/news/palbociclib/",
+      "title": "Noticias sobre Palbociclib",
+      "count": 1
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
+    }
+  ],
   "/drugs/palonosetron/": [
     {
       "url": "/news/palonosetron/",
@@ -2212,12 +2263,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/bronchitis/",
@@ -2241,12 +2292,17 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
-      "count": 13
+      "count": 18
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 11
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Noticias sobre Lepra (leprosy)",
+      "count": 5
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2304,7 +2360,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2315,6 +2371,11 @@
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre choque anafiláctico (anaphylaxis)",
       "count": 3
+    },
+    {
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 1
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2355,12 +2416,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/regorafenib/": [
@@ -2389,14 +2450,19 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/rifabutin/": [
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 1
+      "count": 6
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Noticias sobre Lepra (leprosy)",
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2419,6 +2485,18 @@
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
       "count": 1
+    }
+  ],
+  "/drugs/rifapentine/": [
+    {
+      "url": "/news/rifapentine/",
+      "title": "Noticias sobre Rifapentine",
+      "count": 5
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Noticias sobre Lepra (leprosy)",
+      "count": 5
     }
   ],
   "/drugs/risankizumab/": [
@@ -2444,12 +2522,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Noticias sobre Rivaroxaban",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 15
+      "count": 21
     }
   ],
   "/drugs/rivastigmine/": [
@@ -2485,12 +2563,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/salbutamol/": [
@@ -2787,7 +2865,7 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -2797,7 +2875,7 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -2838,12 +2916,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 6
+      "count": 10
     }
   ],
   "/drugs/ziprasidone/": [

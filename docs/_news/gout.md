@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Gota (gout)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Gota (gout). 15 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre Gota (gout). 21 noticias, 5 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # Noticias sobre Gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Gota (gout)?">
-<strong>Gota (gout)</strong> tiene actualmente <strong>15 noticias</strong> y 5 medicamentos relacionados.
+<strong>Gota (gout)</strong> tiene actualmente <strong>21 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,55 @@ Esta página reúne las últimas noticias de salud sobre «Gota» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (21)
+
+### [La guerra del 'gota a gota' en Brasil que terminó con el asesinato de colombiano prófugo en Sao Paulo - El Tiempo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU19IQ1hlMGYwNXpfNHN5Q1FzbEJITEMxY282S3habFpHS0FtRjFhU1V4QVpxei1nVXpjUXZOSUViUlMtaVJPYlVSbzUwZHJNaDBNOUlTaklaQVdVdnlxYkZaczZYUVFReDhrMGFGU3VZRGE1eVg2SnJqWHBla21Pb01uVGVIX25qemtQaHAyb1lxNmpMVEJxY3JVTDFkLWp0NTBKT2ZfLS13Zmp1RzZXekpKd1lFTTZ2REJXS1JqRVJUdjdrZC1fSzUwUklHNUtBejdUQkJia0ZmVUQxUHdxM2hCLTBzZ01T?oc=5)
+
+2026-12-09
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU19IQ1hlMGYwNXpfNHN5Q1FzbEJITEMxY282S3habFpHS0FtRjFhU1V4QVpxei1nVXpjUXZOSUViUlMtaVJPYlVSbzUwZHJNaDBNOUlTaklaQVdVdnlxYkZaczZYUVFReDhrMGFGU3VZRGE1eVg2SnJqWHBla21Pb01uVGVIX25qemtQaHAyb1lxNmpMVEJxY3JVTDFkLWp0NTBKT2ZfLS13Zmp1RzZXekpKd1lFTTZ2REJXS1JqRVJUdjdrZC1fSzUwUklHNUtBejdUQkJia0ZmVUQxUHdxM2hCLTBzZ01T?oc=5)
+
+---
+
+### [Pleito por préstamos gota a gota provocó balacera en la que murió Dereck, el niño de 13 años - La Teja](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnAybkttUXZVdTdyQllDZWlvcHNBSEdzM3pJM1BvUHFzUVNGdTdkMkREeE5nNXI0S05xMUhkdzE4MWJSM3hoNGUwS1J5XzdxakhlUkNxYmhZbEo5VlhZSGZzZzJ1SEprVHBBaVhoUFYwenlEMmM2WDVqSG1ZZDJhQjBudkgtRk1ySGlHcVNjRG1lRjlsYTVkZmxnOFFpbk1nOGhNUEd3SGIwMmViTGV5X1dfYw?oc=5)
+
+2026-12-09
+
+Fuente: [La Teja](https://news.google.com/rss/articles/CBMiswFBVV95cUxQMnAybkttUXZVdTdyQllDZWlvcHNBSEdzM3pJM1BvUHFzUVNGdTdkMkREeE5nNXI0S05xMUhkdzE4MWJSM3hoNGUwS1J5XzdxakhlUkNxYmhZbEo5VlhZSGZzZzJ1SEprVHBBaVhoUFYwenlEMmM2WDVqSG1ZZDJhQjBudkgtRk1ySGlHcVNjRG1lRjlsYTVkZmxnOFFpbk1nOGhNUEd3SGIwMmViTGV5X1dfYw?oc=5)
+
+---
+
+### [Vale más una gota de miel… - quiero tv](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01TF9oeldDbkx2YlU2MkM0cjRUQzV0a0VjTHVJVEkzTkFuVkEwc2ZOVWktS0hUQUtvQWlZbnBRNVZIQmptRzM3RW9PQk9XSmY4LTIyVkpzWldnZUVlYm5hTFQ1bzVlYU0?oc=5)
+
+2026-12-09
+
+Fuente: [quiero tv](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01TF9oeldDbkx2YlU2MkM0cjRUQzV0a0VjTHVJVEkzTkFuVkEwc2ZOVWktS0hUQUtvQWlZbnBRNVZIQmptRzM3RW9PQk9XSmY4LTIyVkpzWldnZUVlYm5hTFQ1bzVlYU0?oc=5)
+
+---
+
+### [De una gota escultural a una cruz dorada: las joyas de Viceroy para brillar a diario - Vanity Fair España](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHg0UVdpbXdnbGJQVThNQlJ3SVpnWnNTSXM3RkxQaEpuS2xBQkMwQl9UaXhUWHpJRGIteUFNWUpJTFVGTDgzS0RLbk1YNkZreWVPNFNtRmh6UVFBTm9HSlI2czBlamMwU1A0cE54dnlZYXFWdENvZ1hXT1hoUmxvdFZlNmVpVjJ5bnpSUHI2Tk5GbVlSck1CS2p1QkFpVlRfSU82RjR1ZDB5NkJKNGJlcDNYMUg?oc=5)
+
+2026-12-09
+
+Fuente: [Vanity Fair España](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHg0UVdpbXdnbGJQVThNQlJ3SVpnWnNTSXM3RkxQaEpuS2xBQkMwQl9UaXhUWHpJRGIteUFNWUpJTFVGTDgzS0RLbk1YNkZreWVPNFNtRmh6UVFBTm9HSlI2czBlamMwU1A0cE54dnlZYXFWdENvZ1hXT1hoUmxvdFZlNmVpVjJ5bnpSUHI2Tk5GbVlSck1CS2p1QkFpVlRfSU82RjR1ZDB5NkJKNGJlcDNYMUg?oc=5)
+
+---
+
+### [De Córdoba a la Costa del Sol sin gastar una gota de gasolina: el reto del nuevo Lynk & Co 08 - Diario Córdoba](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTBDcU92ZUFlODBtT3U1czJlTDJReWJqT3FtMW9NeUdEMXpTclJFRWN5Z2ppZHVEVzliMU1HcGJVbThTMnZNeW1IYWpnMTNkTG1JQ3M4V25VZTgyblJpVlJjTGxHYlBLbXZJVTVfa1N4THpsV29qZ3VsbF9ZREhrVVVTZkVlUFJwLUhWZ0VKTjBaS0MzSVRvVlZR0gGfAUFVX3lxTE5yQjFlLUZRTzZ6ekJPUVdQVzc3dmNublhURUdfXzhueXBabHkweXlaemJHTTNocGFkdm9MUXp1TEZQRllXUTE2Y0JjRlBWakw1d0o2TXVUaFNuZ1E5a2ZmaVdBN0FFUVhLTlIzU2NWOGdvdXdtNkRWNzEyQll4Z0dZSC13TENyVHNsUEVtOWdxMjNISkpKUzRzcVBpRFBvaw?oc=5)
+
+2026-12-09
+
+Fuente: [Diario Córdoba](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTBDcU92ZUFlODBtT3U1czJlTDJReWJqT3FtMW9NeUdEMXpTclJFRWN5Z2ppZHVEVzliMU1HcGJVbThTMnZNeW1IYWpnMTNkTG1JQ3M4V25VZTgyblJpVlJjTGxHYlBLbXZJVTVfa1N4THpsV29qZ3VsbF9ZREhrVVVTZkVlUFJwLUhWZ0VKTjBaS0MzSVRvVlZR0gGfAUFVX3lxTE5yQjFlLUZRTzZ6ekJPUVdQVzc3dmNublhURUdfXzhueXBabHkweXlaemJHTTNocGFkdm9MUXp1TEZQRllXUTE2Y0JjRlBWakw1d0o2TXVUaFNuZ1E5a2ZmaVdBN0FFUVhLTlIzU2NWOGdvdXdtNkRWNzEyQll4Z0dZSC13TENyVHNsUEVtOWdxMjNISkpKUzRzcVBpRFBvaw?oc=5)
+
+---
+
+### [Ourense registra el inicio de diciembre más seco en 13 años, con diez estaciones sin una gota de lluvia - Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0tPUWZPLWxSdWJsZ2kzRGZEaEpLeXpvU2x2ZURmcmR2dEFIc2lTVFpJTTdqMUVLSlZhQjFRZjh6X0xrTktieDFLMHRpeFkxaTUwUWhQcGhsRkJYdjJVQkJmZmJsbXVfQjdnNV92QlZtekZGVEZTSUNFZmJlZklfNm9CRndaRHRKeXVEd0pJS21iaFdXeVNzWTVlbjh3UFXSAaQBQVVfeXFMTUUtRVNuUENtWVgxMmprdVVKVXpmTEFQZGpTdjNsQThZV3lPVEstV05MQ2hIT081WHlzY3hJcFNTZUZwTHZ0UU1wMVhUTWhrYklpaFZ0T3VqaXIzbDRBTi1UTERZU0o5Y1doLVhtUjJ0N0NnMHY0NXphNjB5eWwxVmt6NlRLSkZMWnRCeXo2Qmt6U0tuMlFCYmNadmhQR3RFcTdrMXE?oc=5)
+
+2026-12-09
+
+Fuente: [Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0tPUWZPLWxSdWJsZ2kzRGZEaEpLeXpvU2x2ZURmcmR2dEFIc2lTVFpJTTdqMUVLSlZhQjFRZjh6X0xrTktieDFLMHRpeFkxaTUwUWhQcGhsRkJYdjJVQkJmZmJsbXVfQjdnNV92QlZtekZGVEZTSUNFZmJlZklfNm9CRndaRHRKeXVEd0pJS21iaFdXeVNzWTVlbjh3UFXSAaQBQVVfeXFMTUUtRVNuUENtWVgxMmprdVVKVXpmTEFQZGpTdjNsQThZV3lPVEstV05MQ2hIT081WHlzY3hJcFNTZUZwTHZ0UU1wMVhUTWhrYklpaFZ0T3VqaXIzbDRBTi1UTERZU0o5Y1doLVhtUjJ0N0NnMHY0NXphNjB5eWwxVmt6NlRLSkZMWnRCeXo2Qmt6U0tuMlFCYmNadmhQR3RFcTdrMXE?oc=5)
+
+---
 
 ### [Cada gota cuenta: Por qué el mundo se reúne para hablar del agua - UN News](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2QjBHd2VkZzV5eEJjSHVOXzlfZEg3ZUtacTVGM3lyVW54b2t1c3VUQ2w1NW9pWjJTeFhTVk1EVHcyclNnbXp6M296eFBwdXhVLUdYbUlQbw?oc=5)
 
