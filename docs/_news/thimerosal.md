@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thimerosal. 10 indicaciones predichas."
 permalink: /news/thimerosal/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Thimerosal
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thimerosal?">
-<strong>Thimerosal</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Thimerosal</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Thimerosal con las �
 <p><a href="{{ '/drugs/thimerosal/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Deficiencia de potasio</span>
+
+<span class="news-basis">Relación: “Deficiencia de potasio” → indicación predicha «Deficiencia de potasio (potassium deficiency disease)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
+
+---
 
 ### [¿El fin de la calvicie masculina? Un nuevo tratamiento podría cambiarlo todo - El Sol de México](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG8tc2lIUTlyRFAtZzhkWFJUNlVzeW1SVDJPMk1rVWU0V0xNdXdrdXRHTDFWejVORUR0M211YVJrQjFYcklfV2NQUExjc0tDMnlJaXQ0Zk9tSm1TYnh2bFV5VldrdFJIN2VtS1FRVTNGMXZhaXhxYUctRkw0OEV0blJudW1NSkZxU0FubXlkTUNFcTNGeE5rREJjWl81U3lXUmJudWdUUEVhMGhqaEh5SEt3SExjVlZvWHh6Y2F3d01YcE16Y3k1dnREWFFrUQ?oc=5)
 

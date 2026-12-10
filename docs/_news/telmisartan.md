@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>24 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
+
+### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Deficiencia de potasio</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
+
+---
 
 ### [Las mujeres con hipertensión en el embarazo tienen el doble de probabilidades de sufrir un ataque cardíaco después - El Confidencial](https://news.google.com/rss/articles/CBMitAFBVV95cUxPalg0S2NsNGx3aWRPSnJENEpzbDhCV2QzRW9hX3FjREwwQVphd0FheE5zLUJDdWkzRDAtYUlSekgwaDMtUTF0VFNQd2NCMGRJUG5rcVRwOVhpdEpLX3M3WENEREswd1ducXMyQ2tQUGFfZmJJVEtVdFd4ZGFOclhUcHJNVUJuUEtrcHNyTkw2VkNoWVpmLTU4QkpPRXhDZXQxMTVvbG5TMzRockxab0dHdVNCdzg?oc=5)
 

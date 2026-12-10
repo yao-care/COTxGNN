@@ -38,6 +38,26 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 
 ## Noticias relacionadas (50)
 
+### [Documental sobre cáncer de cabeza y cuello - Somos Pacientes](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVElJYmJrdUZvdUV6QjJpVkZUWTg3OUFUWjR4dWNwd1BVWE9hb196ODVXam9rY0V5VTExSVpwOGUycmFab2M3Y1o0UFQ0VkpVX0s3SGtCNzFKeVdTcnZ3dlZiSzlEaGstV3AxY1VFMU9mWkoyY0dQQkwtTVdlUkV5cDBvc2cydkJacFZKOC1MblVYRkZWUDVkMEQ0OThRUU5ycUtsN09WOGNxUkVIUllBX1F1UWtIU3lxNlJ2YXZWM1dRX1p1X0dGaGF1OTVpNlczNlVSd21WMlpDcGV4N3ZSMXlsRHJPQnp5LXY5ZTlReW5KN285MlhHb2hXTEp0ZHNVS3NSaU1Ebw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVElJYmJrdUZvdUV6QjJpVkZUWTg3OUFUWjR4dWNwd1BVWE9hb196ODVXam9rY0V5VTExSVpwOGUycmFab2M3Y1o0UFQ0VkpVX0s3SGtCNzFKeVdTcnZ3dlZiSzlEaGstV3AxY1VFMU9mWkoyY0dQQkwtTVdlUkV5cDBvc2cydkJacFZKOC1MblVYRkZWUDVkMEQ0OThRUU5ycUtsN09WOGNxUkVIUllBX1F1UWtIU3lxNlJ2YXZWM1dRX1p1X0dGaGF1OTVpNlczNlVSd21WMlpDcGV4N3ZSMXlsRHJPQnp5LXY5ZTlReW5KN285MlhHb2hXTEp0ZHNVS3NSaU1Ebw?oc=5)
+
+---
+
+### [Europa abre la puerta a dos terapias chinas que amenazan el dominio de las grandes 'farma' en oncología - El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
+
+---
+
 ### [Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: "Tengo una vida normal mejor que la que tenía" - El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0ONIBgAJBVV95cUxORk9iMnVYRURrS2k5eFFBSjhxalFubTU1Z0JpakNlSWxzaW5jYUllTWlERGVud1hnMWJQTE9hQUE2b181SGdmc2RjMUYwWjhIU0dCZkJDQi1jMjZjMTk4dU5DTFFmZjRlWDMxN1BTWDhTSFNrNk9TdUdrekpKUzZ0Y19lR2dlOFZqcW1aekRrZ28tX2NiX1BYdzdmdXNqc1pyNDlRc2tpLU9NZ2ZUYk82Q3pTUnVMeXVnUUNuamx1dXRGMjNpTlRNX0U1T1RURVJyY0g0dGhvNTBTbXlCQkYyM0Zjd3dfTDNwV0xOdE54T0gxb0ZNXzF3cWN5d2Q2VXZZ?oc=5)
 
 2026-12-10 <span class="news-indication-tag">cáncer</span>
@@ -95,6 +115,16 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiogJBVV95cU
 <span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5) · [altavoz.pe](https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGNPV0ZFaWFBOFJKcTZDaWxuZUk1aE5hVG80azB4MUMwSmZob1RzLWR1MkxuMGt4eGN6RllBN1Fpbkx1eXI3ZjZrUHZMT3N6RXJBbUJGZ0VKNUpNZjhoak5GYmR3ZWozSktoOEV0QzZHYkU2LUEwLVZmeEhuM3RJbW93X1Z1MjFzRFVQYVlXT0hHZ2xrM1BVZVBIaEtkY2dEb3Q4UWVQUEdyTlpZdEctS2VFNGJPNEk?oc=5)
+
+---
+
+### [Marcelo Chorny, el entrenador de rugby que tuvo cáncer de laringe: «Pensé que no volvería a hablar y he recuperado hasta el acento argentino»](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5)
 
 ---
 
@@ -403,6 +433,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDN5S0
 
 ---
 
+### [MicroARN: la apuesta de la UASLP para avanzar en la detección temprana del cáncer de cabeza y cuello - El Sol de México](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0VvMW9CVTBKRDNyMUU4eFJIb2lYbU1pcFRjLXFtZ1pkVzlubmNGRHd2ekw5QTA3VkROZndsZUlET1dnTDhyZ3Q4X1NEeFplYnY3X1o4NVJvYm51dmtTMkpVaHhuWVBnS2xzeHREdmZSMmxpTW5JMklUMmxoSEdJVXRlb1VnU3dHaW5KbEdHLVF5a2czbHk3cDlLS0pTSVpUd0RXVlVUbmFUNUxISC04RENqaHE2RHMydWF0NGpDdlVrMm5LU3c3Q1d0dFpicUwyRWNqRG5NWkl0cURES1JvM2x3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0VvMW9CVTBKRDNyMUU4eFJIb2lYbU1pcFRjLXFtZ1pkVzlubmNGRHd2ekw5QTA3VkROZndsZUlET1dnTDhyZ3Q4X1NEeFplYnY3X1o4NVJvYm51dmtTMkpVaHhuWVBnS2xzeHREdmZSMmxpTW5JMklUMmxoSEdJVXRlb1VnU3dHaW5KbEdHLVF5a2czbHk3cDlLS0pTSVpUd0RXVlVUbmFUNUxISC04RENqaHE2RHMydWF0NGpDdlVrMm5LU3c3Q1d0dFpicUwyRWNqRG5NWkl0cURES1JvM2x3?oc=5)
+
+---
+
 ### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
@@ -463,6 +503,16 @@ Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMirAFB
 
 ---
 
+### [Investigadoras de la UASLP estudian biomarcadores asociados con lesiones que pueden evolucionar a cáncer de cabeza y cuello - Código San Luis](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tWnZIdm81QU9iem5YSDJ4Rm5HZ3NPTXZhNWVtSGpDQ0thR3IzWUNDclFwbW5DMU8zZ0VHQmJjVjJTWVFyMEZVS3h2WVhQbVFTd25oRGc0S3lRdTBWc2N4cEhUYmhZalM2eFdVQTNjSQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Código San Luis](https://news.google.com/rss/articles/CBMib0FVX3lxTE5tWnZIdm81QU9iem5YSDJ4Rm5HZ3NPTXZhNWVtSGpDQ0thR3IzWUNDclFwbW5DMU8zZ0VHQmJjVjJTWVFyMEZVS3h2WVhQbVFTd25oRGc0S3lRdTBWc2N4cEhUYmhZalM2eFdVQTNjSQ?oc=5)
+
+---
+
 ### [Bethesda cumple el sueño de un fan con cáncer terminal y le permite jugar a The Elder Scrolls 6](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEJLX01LcmJDWWV2UGdQckhCWGpQUnR5RXpSQktVYlJuNkdRdzdueXI2T3Y0bzM1b1dUaWhxS2F2azU3TXNqSzlCYVAzTjU5c1BGRlY1UjJPWVB5VmZWWmc3WWVBV1o5QVdicy1uWXRTNTRyQWRlSkd4VVBob3ZGX1A2Qnc5dzM5bDE1czJvM3Y4Q3pwa1pfSHpqSnBtbElTTHRvdmJfUDFrT21PTi1xMXdyZVJyUnEyWDlWak1Lbi01NU85RmtwbXM0TVZGeFF1UmxFVjJQSk01dDI2NTJ4OGlB0gHiAUFVX3lxTE84QktfTUtyYkNZZXZQZ1BySEJYalBSdHlFelJCS1ViUm42R1F3N255cjZPdjRvMzVvV1RpaHFLYXZrNTdNc2pLOUJhUDNONTlzUEZGVjVSMk9ZUHlWZlZaZzdZZUFXWjlBV2JzLW5ZdFM1NHJBZGVKR3hVUGhvdkZfUDZCdzl3MzlsMTVzMm8zdjhDenBrWl9IempKcG1sSVNMdG92Yl9QMWtPbU9OLXExd3JlUnJScTJYOVZqTUtuLTU1TzlGa3BtczRNVkZ4UXVSbEVWMlBKTTV0MjY1Mng4aUE?oc=5)
 
 2026-12-07 <span class="news-indication-tag">cáncer</span>
@@ -490,56 +540,6 @@ Fuente: [Qué.es](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Va3dBYm9pd
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [» Cholila Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pLbWRoekR6R3pGdEN4dnZ5UElzZnR1dmdFRjM4b3pqVjB0SU9KV0JNSFZEUDRnM1d6emQyME5Oc3R3NnhNTEsyVHRkSlctcGpmaHhfclN1TTRnUExiUks4SXN6VGhTVGVLOFEwMXVWR3B0TExsTTVSQ3FkcEN1LVdEME4tTHRqYl9aWnBzcGU3QlFrMnJOaXgxTl9aZ21VZU41UA?oc=5)
-
----
-
-### [De la etapa 3 del cáncer de mama al diagnóstico de metástasis… La esposa, que recibió una “sentencia de muerte”, confiesa: “Es muy difícil porque mi hijo es demasiado pequeño” [Inferno Matrimonial] [SeulTV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHRCckVkT1ZqY19sR3hmdFBOZGVLWi1BN1RrVFRobzh4MVp6X2F3ZmlwOFVGc05Va1JwNC1jRDRZQi1ycjhmd1ZYWnVUYk13OTlyZ2J5ME9rbHZQM1R4QmdXcU9wWkZqMXAwdjJZU2Q4UkoxRUVmQ1ByTzRURTBCNmFfMkU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1); “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
-
-Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZHRCckVkT1ZqY19sR3hmdFBOZGVLWi1BN1RrVFRobzh4MVp6X2F3ZmlwOFVGc05Va1JwNC1jRDRZQi1ycjhmd1ZYWnVUYk13OTlyZ2J5ME9rbHZQM1R4QmdXcU9wWkZqMXAwdjJZU2Q4UkoxRUVmQ1ByTzRURTBCNmFfMkU?oc=5)
-
----
-
-### [Estrenan en el país "Metástasis", adaptación latina de "Breaking Bad" - El Espectador](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDdETzc3WjVyMmJxRnpMeUlUejVzbHJBQnU4WUQtdG5Za0FxamwwWW5Bd1hLTF9zNll4WmJrVDIwR2tsbW1jQjFDUW9sMnNiUnJ6OWdRdjhkNUNwbkMwa19BZDBldHJ2Z1UyWjRVNklpcGR2YVdWTU8tOUlzYU05UkJ6WlVnUHlQVTVvZERjLV8tWmZUZ0dlckVtd2g5bVBmTE14NEkyVlU5blhXbTJN0gHDAUFVX3lxTE9BMzJVUDRrdGxFekxFenM5SFFyTEtwTnlOWkhkZks5eS0xcld0NVpDMFlZQTlEdG5uclluQkNqSktfeGpuTTZZME9MOW9wLXk0ODZjQmtjbE1KelJoZWZ6YnZZZVVvOUVFV3RGSDBkVGxFZTFNUmt4Vk53RS1LOTJsa2lhamRSTDhZdVJlN0lZeUJPclFWcmtYWWNWb0tTN2RyLTlEaXBicTVkU1dBOTl6QnpWOU5Lai1rdFBQbE1ZQU56OA?oc=5)
-
-2026-12-07 <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
-
-Fuente: [El Espectador](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDdETzc3WjVyMmJxRnpMeUlUejVzbHJBQnU4WUQtdG5Za0FxamwwWW5Bd1hLTF9zNll4WmJrVDIwR2tsbW1jQjFDUW9sMnNiUnJ6OWdRdjhkNUNwbkMwa19BZDBldHJ2Z1UyWjRVNklpcGR2YVdWTU8tOUlzYU05UkJ6WlVnUHlQVTVvZERjLV8tWmZUZ0dlckVtd2g5bVBmTE14NEkyVlU5blhXbTJN0gHDAUFVX3lxTE9BMzJVUDRrdGxFekxFenM5SFFyTEtwTnlOWkhkZks5eS0xcld0NVpDMFlZQTlEdG5uclluQkNqSktfeGpuTTZZME9MOW9wLXk0ODZjQmtjbE1KelJoZWZ6YnZZZVVvOUVFV3RGSDBkVGxFZTFNUmt4Vk53RS1LOTJsa2lhamRSTDhZdVJlN0lZeUJPclFWcmtYWWNWb0tTN2RyLTlEaXBicTVkU1dBOTl6QnpWOU5Lai1rdFBQbE1ZQU56OA?oc=5)
-
----
-
-### [Dos nuevos tribunales conocerán las etapas de juzgamiento de los casos Metástasis y Magnicidio FV contra Xavier Jordán - El Universo](https://news.google.com/rss/articles/CBMiggJBVV95cUxNMjF1N0NzSXZlWWFKZTdzSHF5ZVIwNHRVNjg0TEpCZmRPM2RlaWZCTXQ3SWZ6Z2hsNXB4TFI5Tld4YVVuck5oaFh3Umg4eVh1SUpwMld5Z1pCdFh0ZjgyMXhoeFNBR2hCMWxvdjBwZmVnRWtuelcyTVJYVUxKUlk1SmQ2VnpHRVl5X2lkanBsY0h4QzU4UGMxSFZ1RnNEbHpDRXotMGJCT0NLUVJTU2JqdFVzYmFOVDAxYlJDLWZ2eXEtMHlCYU12ZHRPcU45QlBxSHZvQ1N2MjdscGZRRkJ1N3hFVmVHUWYxa3U2cUZxMFNfNTRUckVGdFF0ZzdYSHgyanfSAZYCQVVfeXFMTzNPY2FOYXliNDY5eG5QcEVVMDhvWDNFLXBCMEVmMmFQU0IxbzVyTUU4MUlMdmhyV0pVeXRMV1ZBRXNHb0JTR0ZXTTJYSGhIME55aFVJYkRsRHVKcUJ3eWw3RnE1WTA5LWljUzBMQmVlVFZUbGI2TmEzUzl4QTdhQlVPODh4R3RrVld6VWRGQ1F6VVpuaHhVMWdZNXV5WEIwQWdodElDZ0lKS2tZdTU4TlJBZ1Q0czRHOUY3M1JZeDE3MDZxcTk4cjVpVHFWMG9ER2c4U2c0MFFyS2F2ODQ1R2owV1dYNm5vbUd0cUxTckNSVzdrMXQ0R2NGNW9hay1IQnNTelQ3UmpCd1I4NVBsZEYxWVV5eXc?oc=5)
-
-2026-12-07 <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
-
-Fuente: [El Universo](https://news.google.com/rss/articles/CBMiggJBVV95cUxNMjF1N0NzSXZlWWFKZTdzSHF5ZVIwNHRVNjg0TEpCZmRPM2RlaWZCTXQ3SWZ6Z2hsNXB4TFI5Tld4YVVuck5oaFh3Umg4eVh1SUpwMld5Z1pCdFh0ZjgyMXhoeFNBR2hCMWxvdjBwZmVnRWtuelcyTVJYVUxKUlk1SmQ2VnpHRVl5X2lkanBsY0h4QzU4UGMxSFZ1RnNEbHpDRXotMGJCT0NLUVJTU2JqdFVzYmFOVDAxYlJDLWZ2eXEtMHlCYU12ZHRPcU45QlBxSHZvQ1N2MjdscGZRRkJ1N3hFVmVHUWYxa3U2cUZxMFNfNTRUckVGdFF0ZzdYSHgyanfSAZYCQVVfeXFMTzNPY2FOYXliNDY5eG5QcEVVMDhvWDNFLXBCMEVmMmFQU0IxbzVyTUU4MUlMdmhyV0pVeXRMV1ZBRXNHb0JTR0ZXTTJYSGhIME55aFVJYkRsRHVKcUJ3eWw3RnE1WTA5LWljUzBMQmVlVFZUbGI2TmEzUzl4QTdhQlVPODh4R3RrVld6VWRGQ1F6VVpuaHhVMWdZNXV5WEIwQWdodElDZ0lKS2tZdTU4TlJBZ1Q0czRHOUY3M1JZeDE3MDZxcTk4cjVpVHFWMG9ER2c4U2c0MFFyS2F2ODQ1R2owV1dYNm5vbUd0cUxTckNSVzdrMXQ0R2NGNW9hay1IQnNTelQ3UmpCd1I4NVBsZEYxWVV5eXc?oc=5)
-
----
-
-### [Asocian nuevos rasgos genéticos al riesgo y la supervivencia en cáncer de páncreas - Salud a Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhWeWljRHQ4eGJCWVl5eG5mdEVISHVBTS00ZHNvdG9fV09JTGNKdEdQUl9hd0E3NGRqZ1hGV0xGeXZLQy1Xa25na1lVR0o0U0hyeU0xdnpmTklWS2x3SmRTYkpVamgzUlFtNDl1WldMVDJfZkN2LWh4UjFSQnY5QkFLLVFaZDJzc0MwYmJySDZzNGttMnJlcWNucU9WZi1wY01RSDNOTGNjV2E5RjZ2eXZSQVNlZ0FnX2t3MkI5UGtWczg?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWhWeWljRHQ4eGJCWVl5eG5mdEVISHVBTS00ZHNvdG9fV09JTGNKdEdQUl9hd0E3NGRqZ1hGV0xGeXZLQy1Xa25na1lVR0o0U0hyeU0xdnpmTklWS2x3SmRTYkpVamgzUlFtNDl1WldMVDJfZkN2LWh4UjFSQnY5QkFLLVFaZDJzc0MwYmJySDZzNGttMnJlcWNucU9WZi1wY01RSDNOTGNjV2E5RjZ2eXZSQVNlZ0FnX2t3MkI5UGtWczg?oc=5)
-
----
-
-### [Cáncer de pulmón: cómo la prueba de biomarcadores ayuda a elegir el tratamiento](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1OGRmM0dKdVNTbFBkTHkzUll1UGJTWUNiMkZhakZHZk1ta0NHNUNOOVRvbUx4ekstS2xFZzVDNExtUXVpS1FFeDJtRXJ0bWg0RUJSd1VMOEo1QVRtM0w5OF9SNXdEZnVVdmxPUFVpamRuSVJ1Q3VPQWlPLWxHYUFwMjFleVQyVHJ1VmV6MnkzdEM4UDlhb0hUREFSLTJrazhaUVZ2Mno2UEpmb2p5RTg1SDJZeUVvN9IB1wFBVV95cUxNZkVVN25BWVdkZkk0WUVRaDV4bUJmbW5Qb1RjMW5pcUhCb3JzcktXNXB5enhacW9uSlVuMkVDNDRkb2ZJaVFZdDJVbzNpWF9pYWQtQ2tZZXQxcjQxVFNRcFVyYnR4eFVVTVUzOGtNQzRrOVFYaW85VFFIeHRXOHdwNzktc05aTjUxV3BQWHhiQXBJdUd6bC05TlRFeFMweUZSV2dXX2lRczdicHB5RmVmVldnMS1NM3U1R1NJSGRDWlNLLXRmc3RLay10NnV2aEJFOXduUS1Jaw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEg4TVV1OGRmM0dKdVNTbFBkTHkzUll1UGJTWUNiMkZhakZHZk1ta0NHNUNOOVRvbUx4ekstS2xFZzVDNExtUXVpS1FFeDJtRXJ0bWg0RUJSd1VMOEo1QVRtM0w5OF9SNXdEZnVVdmxPUFVpamRuSVJ1Q3VPQWlPLWxHYUFwMjFleVQyVHJ1VmV6MnkzdEM4UDlhb0hUREFSLTJrazhaUVZ2Mno2UEpmb2p5RTg1SDJZeUVvN9IB1wFBVV95cUxNZkVVN25BWVdkZkk0WUVRaDV4bUJmbW5Qb1RjMW5pcUhCb3JzcktXNXB5enhacW9uSlVuMkVDNDRkb2ZJaVFZdDJVbzNpWF9pYWQtQ2tZZXQxcjQxVFNRcFVyYnR4eFVVTVUzOGtNQzRrOVFYaW85VFFIeHRXOHdwNzktc05aTjUxV3BQWHhiQXBJdUd6bC05TlRFeFMweUZSV2dXX2lRczdicHB5RmVmVldnMS1NM3U1R1NJSGRDWlNLLXRmc3RLay10NnV2aEJFOXduUS1Jaw?oc=5)
 
 ---
 

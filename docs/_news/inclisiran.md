@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Inclisiran. 9 indicaciones predichas."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Inclisiran
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Inclisiran?">
-<strong>Inclisiran</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
+<strong>Inclisiran</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Inclisiran con las �
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Deficiencia de potasio</span>
+
+<span class="news-basis">Relación: “Deficiencia de potasio” → indicación predicha «Deficiencia de potasio (potassium deficiency disease)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZnRtclpyZzQtQ01CR0ZyVTBEcnFQWENTeG9QTkMzQ1BDc3R2WDVXUlByeUdzU2Zqc2dEbFVWMUpwMDJKVnlYaFV0a1d6ck0wWGVWLURpTXBITExuNEF0amxlSFZGckdYZllnTEdsVy0zQUxsdEQxNXN6M0tHRjBJTndFX0otTmtIT1NoQWNaNnV5NkZwLXJfNmw4ZVF5NDQ1Z2ljQzlCaVVnWk9DYWI2aVFGQzNUWUdfRXZGSGZ1WU5NUdIBvAFBVV95cUxOY1RCU29wZTQ4V21IcllzU1ZkcFg5NlJ6V051MVBVTGJtNnU1aFNUREdqdnlpdDdLdV81bjg2ZUlpZ1A1WDlsWndOWUt5TXRCNUFkdjg1UkQ1dnpEWHRzcjhHVld4czIxX1FvZUg0RXcxbjY3dG9OZzVmZ0ZYQXZUaERqNThLWnc3ck83emE2WmNsODJMTFB5U2VCdnlkbUVCYVdlWG16bEc4MTRYSGRNdUk3X2tHZjNpbEh5Uw?oc=5)
+
+---
 
 ### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 
