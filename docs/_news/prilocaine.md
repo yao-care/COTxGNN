@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prilocaine. 10 indicaciones predichas."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prilocaine?">
-<strong>Prilocaine</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
+<strong>Prilocaine</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Prilocaine con las �
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [El VRS impulsa los casos de bronquitis y bronquiolitis entre niños de corta edad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+---
 
 ### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 

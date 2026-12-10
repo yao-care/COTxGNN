@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagiline. 6 indicaciones predichas."
 permalink: /news/rasagiline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Rasagiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rasagiline?">
-<strong>Rasagiline</strong> tiene actualmente <strong>29 noticias</strong> y 6 indicaciones predichas.
+<strong>Rasagiline</strong> tiene actualmente <strong>30 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Rasagiline con las �
 <p><a href="{{ '/drugs/rasagiline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
+
+### [El nuevo plan de estudios de Farmacia incorpora contenidos en genética, inmunología y farmacoeconomía](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
+
+---
 
 ### [Andalucía aprueba su Plan de Investigación e Innovación en Salud Pública - Gaceta Médica](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXg2SU1EWjdEcF9PUEh5UFE1VlpsT29TbWlmdlpILTJTZVBJQWJaaW1tMWpEdmZUUUdvelpHZTJMaVZmQ2JMNk0tbGZDc0V0a24wNXlQbXBFX2QzcU1xZ2hLbDhnbU1xYk43aGV5V3ItT1RyRlFBUkhydEV2TjI1WlZHa3NmTUdVTzI2Z3c2S2E0Zw?oc=5)
 

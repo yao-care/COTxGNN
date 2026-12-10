@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Plerixafor. 6 indicaciones predichas."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Plerixafor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Plerixafor?">
-<strong>Plerixafor</strong> tiene actualmente <strong>13 noticias</strong> y 6 indicaciones predichas.
+<strong>Plerixafor</strong> tiene actualmente <strong>14 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [El VRS impulsa los casos de bronquitis y bronquiolitis entre niños de corta edad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+---
 
 ### [Leucemia mieloide aguda: reconocer las señales a tiempo puede cambiar el pronóstico - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmxZdmp4dlNGRWVPNW9pdTR1aW9oU254UEZWOURqU3BxdGRiUTNydjROLUdnOVNHbGVZRXktTWc0YWJXaWg2ZlNCQXBsUDcyUUY1aGFvWVVVZG82MUFGN1hLdHRTeHhGQlNsQWMyc0VJNGg2RHdBZ2FmSGpMeXhsZV82S1VfMEVCV3JoQm5Fc3YwY3JNT25uQjFWT1czYXV6eUJmTzhodjFKSTVrX3ZCam1HVm5pbGNsb1HSAb8BQVVfeXFMTk5DbXdlQ25yZVJSYmtJSkliWTV6TEhwd2hQX3lWZU92WFZUZ0RhUnBqdjBWZnRNOVpfUHlTM29sVlM3dlUyLWJBZVhYS3REZVZEQnV3WmFOd1FETGdKQk5MMXJaNU9RQ2xXZ3FyUy1QOHgtWE81TkVnTHVfUERoR1h4Vm1FTklSTUpORTlTWlAtWV9EbmxhY2V1STdlUWhKTURKTUE3QWd5cHMwYWJUN3hpTWREQkE0ZlRyUTVOU2M?oc=5)
 

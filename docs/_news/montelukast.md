@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Montelukast. 2 indicaciones predichas."
 permalink: /news/montelukast/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Montelukast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Montelukast?">
-<strong>Montelukast</strong> tiene actualmente <strong>3 noticias</strong> y 2 indicaciones predichas.
+<strong>Montelukast</strong> tiene actualmente <strong>4 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Montelukast con las 
 <p><a href="{{ '/drugs/montelukast/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [El VRS impulsa los casos de bronquitis y bronquiolitis entre niños de corta edad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L2)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+---
 
 ### [La bronquitis infantil repunta en Catalunya y los pediatras prevén un aumento de casos antes de Navidad: "Hay más que otros años" - El Periódico](https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5)
 

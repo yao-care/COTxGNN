@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Teprotumumab. 10 indicaciones predichas."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Teprotumumab?">
-<strong>Teprotumumab</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Teprotumumab</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Esta página combina las indicaciones predichas por IA para Teprotumumab con las
 <li>Turner syndrome due to structural X chromosome anomalies</li>
 <li>mosaic monosomy X</li>
 <li>sex chromosome disorder of sex development</li>
-<li>varicose disease</li>
+<li class="indication-matched">varicose disease<span class="indication-tag">📰 varices</span></li>
 <li>X chromosome number anomaly</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Varices: un problema de salud que hoy puede tratarse sin cirugía en Alicante - AQUÍ Medios de Comunicación](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVVSTnZKZTIyelNKQ3RZRFRYcEtWalI3NGJGeXhrVU00bHJCM1JiaEx5YXhial8wVGNjOE1RckN3S2NOdHBGMk5tek5oT1V3ekxIY0Q0OGRvLTEwVHJ1ak1jOUdxVUJyckJfTzVvV2VzZ2Y5bERtNlAxQUd4WEp3ejNQLTR4bm5hZmRxTWpiem5mMGI1NFVCeVdPR3M5ZE9VY1YtSmVKSEJxQWRhc09iVTJYenBFX2ZRSVpvZFpDQ1JFUQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">varices</span>
+
+<span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
+
+Fuente: [AQUÍ Medios de Comunicación](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVVSTnZKZTIyelNKQ3RZRFRYcEtWalI3NGJGeXhrVU00bHJCM1JiaEx5YXhial8wVGNjOE1RckN3S2NOdHBGMk5tek5oT1V3ekxIY0Q0OGRvLTEwVHJ1ak1jOUdxVUJyckJfTzVvV2VzZ2Y5bERtNlAxQUd4WEp3ejNQLTR4bm5hZmRxTWpiem5mMGI1NFVCeVdPR3M5ZE9VY1YtSmVKSEJxQWRhc09iVTJYenBFX2ZRSVpvZFpDQ1JFUQ?oc=5)
+
+---
 
 ### [Resumen semanal: Aprobación de Sogroya para el síndrome de Turner y recompra de 44.8 millones de acciones](https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdDhzdU5wR2xFSzcyeDAwUmJRY2l6S1JqZjhMdXhRTzM5UjNqaEFrcmo5OXg5bnlQcHAxbXNlUE5qaTgzVi1ud3lTekhJTmJNVmpkMkhNRWNieGk2NXVXVkM2RWJtcEtNbXZNS3hB?oc=5)
 

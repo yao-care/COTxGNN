@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Miconazole. 1 indicaciones predichas."
 permalink: /news/miconazole/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Miconazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Miconazole?">
-<strong>Miconazole</strong> tiene actualmente <strong>2 noticias</strong> y 1 indicaciones predichas.
+<strong>Miconazole</strong> tiene actualmente <strong>6 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,47 @@ Esta página combina las indicaciones predichas por IA para Miconazole con las �
 <p><a href="{{ '/drugs/miconazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (6)
+
+### [VIDEO | Natta Flores, la dermatocosmiatra que convirtió su lucha contra el acné en una profesión de casi 20 años - Agencia NOVA](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RTW1VYjQ4dnVMRTFEUFROek1EYnZPRW5hVHQzMl9WeUtUNFJkYjdhWVJINjFJQkVLTW9qRmlfcjNoVTNnUnZCa2hmWnhYSVZUeWhhRDVUZHRTRXlEWDF5M0lIamRwNmdzRlBjVW5xdGdIc3dDR1BZdkk1OHFMZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [Agencia NOVA](https://news.google.com/rss/articles/CBMifkFVX3lxTE5RTW1VYjQ4dnVMRTFEUFROek1EYnZPRW5hVHQzMl9WeUtUNFJkYjdhWVJINjFJQkVLTW9qRmlfcjNoVTNnUnZCa2hmWnhYSVZUeWhhRDVUZHRTRXlEWDF5M0lIamRwNmdzRlBjVW5xdGdIc3dDR1BZdkk1OHFMZw?oc=5)
+
+---
+
+### [Eucerin® y una veintena de dermatólogos forman a más de 500 médicos sobre impacto emocional del acné - Staff5 News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOU15X3Q2RG45eE1jUFNEeEZVUnNnQUp5N1RkM0VnMUF2LVd5YUh5dTNkS2tLYnVrbmpSX0pwem1Nb1JXbkRwdFJPU3NYOHBTVzRsTUk5YWJrZFVrQVN5TEZqMHlIT3VjNDhEYWFmeUhmdzQwS2hkR3MzWEF1WXp0ZjI4QjFyUTlCMTJOdldxakVLYVpYQThZSk1lVzFHVk9waVpLSHVXNjFpVjluRmR1UkVCR0pubm5lWG4yZWtCRzZDdXJyWUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [Staff5 News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNOU15X3Q2RG45eE1jUFNEeEZVUnNnQUp5N1RkM0VnMUF2LVd5YUh5dTNkS2tLYnVrbmpSX0pwem1Nb1JXbkRwdFJPU3NYOHBTVzRsTUk5YWJrZFVrQVN5TEZqMHlIT3VjNDhEYWFmeUhmdzQwS2hkR3MzWEF1WXp0ZjI4QjFyUTlCMTJOdldxakVLYVpYQThZSk1lVzFHVk9waVpLSHVXNjFpVjluRmR1UkVCR0pubm5lWG4yZWtCRzZDdXJyWUE?oc=5)
+
+---
+
+### [Dermatólogos y médicos de Atención Primaria promueven un abordaje integral del acné - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnA1NlRTZVUtT05ySnVZUjM3VWpxMmFDQ2Jad01ZdFNnODB1R2VfVWQ4TXdnQ3ZpSVFXZzRSZGVYR2h0eG5CbzVPUTgwTVZaZHNHVUw1enZYN0poblh4Y3p0cFVCTVp3d043a0c5Q1dJZkZSY0FDZWlPQ2FZblBfQ0t2Z25MTVBrZl8zdXZHNUl4R0JOZEloWGdLbHc5a2U1bWljaWdGUjJPQ2x5emFVRFJBYWN3ZHp4UHVjTHFza9IBugFBVV95cUxNdndUdGFCaEotV0QxRTFVeEJrUmZuN3J0dUNGQkxhUDk1N0dwWWk5em94OVA1OVpJSDkwSGFmT21xQU95VzZONTJNLUZMM19fQmxFZHM4RUVrNUhoQUoyM0FmaXEtaXI1ellMSGlDY2hCazJWbk14aW1SY25URzIwb0phVENjQklTbWptWGF3ZmZWMl9zQlE2U0E3YnhJX1lSLTFtM0ZkWDIzZHhSUVdXMmFDQy1ickZNcmc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnA1NlRTZVUtT05ySnVZUjM3VWpxMmFDQ2Jad01ZdFNnODB1R2VfVWQ4TXdnQ3ZpSVFXZzRSZGVYR2h0eG5CbzVPUTgwTVZaZHNHVUw1enZYN0poblh4Y3p0cFVCTVp3d043a0c5Q1dJZkZSY0FDZWlPQ2FZblBfQ0t2Z25MTVBrZl8zdXZHNUl4R0JOZEloWGdLbHc5a2U1bWljaWdGUjJPQ2x5emFVRFJBYWN3ZHp4UHVjTHFza9IBugFBVV95cUxNdndUdGFCaEotV0QxRTFVeEJrUmZuN3J0dUNGQkxhUDk1N0dwWWk5em94OVA1OVpJSDkwSGFmT21xQU95VzZONTJNLUZMM19fQmxFZHM4RUVrNUhoQUoyM0FmaXEtaXI1ellMSGlDY2hCazJWbk14aW1SY25URzIwb0phVENjQklTbWptWGF3ZmZWMl9zQlE2U0E3YnhJX1lSLTFtM0ZkWDIzZHhSUVdXMmFDQy1ickZNcmc?oc=5)
+
+---
+
+### [Acné, caída del pelo y engrosamiento de la voz: peligros de los chips de testosterona para mujeres - Cooperativa Ciencia](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZngtQ1pwU1FaV3Y4R29ROWw3NmZtWDh1bktWbWF6LVlGeng4dUhaUl9ZRmp0UnV2U21DcGpjTkZoWEZZSmtYczlQbXp2cnh0cjZiQVJidkNLMDN0Uk04ZVVjV3lTRDlRLWhTNU9GbFI3dXBwVHZlbklSZHJSWE5jSnlaZ05LR2M1TTVFWkRBNmpFRVlsd2M1SUlvXzI4WEhjRmFqQlRJeEtxekRXQnktZFFxNkpsWGpSMUQ5eVp2aEdXdklPSkpRVXNRbzE1TU1IZTEwTGRLRWtWNVdIX0VlYTNn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L4)</span>
+
+Fuente: [Cooperativa Ciencia](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZngtQ1pwU1FaV3Y4R29ROWw3NmZtWDh1bktWbWF6LVlGeng4dUhaUl9ZRmp0UnV2U21DcGpjTkZoWEZZSmtYczlQbXp2cnh0cjZiQVJidkNLMDN0Uk04ZVVjV3lTRDlRLWhTNU9GbFI3dXBwVHZlbklSZHJSWE5jSnlaZ05LR2M1TTVFWkRBNmpFRVlsd2M1SUlvXzI4WEhjRmFqQlRJeEtxekRXQnktZFFxNkpsWGpSMUQ5eVp2aEdXdklPSkpRVXNRbzE1TU1IZTEwTGRLRWtWNVdIX0VlYTNn?oc=5)
+
+---
 
 ### ["Dejé de salir por vergüenza y no tenía autoestima": el testimonio de Lucía sobre el acné y cómo lo superó - Los Andes](https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ3AyNmFPeXByZXpJUmh4a09kQU9MenY0N1RicVl5Yldlb3loR1phZXhDUDZ0YmdrQkR0XzR0Tmg0Rl94SFd3UFdsTEZqcDFjVnVpX0tOZWFmYzZMcGtBNFlqd3V3RGNiRE9ab2JYbVZvczNRZU90Z2lUSmN5SFl2RWU4NUtselUtNzdlcUlCdFIzQVI5S1FrRmo0TURsaVJKTHQ1bjBpQ2I5TzNtV0dBempDZDFzb1o1WDh5NUwyaTR2WHBsbHZxSHBVTURHQQ?oc=5)
 

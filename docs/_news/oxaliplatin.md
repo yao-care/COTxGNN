@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxaliplatin. 4 indicaciones predichas."
 permalink: /news/oxaliplatin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Oxaliplatin
@@ -38,6 +38,121 @@ Esta página combina las indicaciones predichas por IA para Oxaliplatin con las 
 
 ## Noticias relacionadas (50)
 
+### [Un sevillano demanda al SAS tras ser operado de un tumor de páncreas que no tenía - Diario de Sevilla](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1pKX2M5X3lNVVFhX183OHV2bkQ2U3M1cEdVVDFBVE5seHIwYnpTUXM0Z0l0NUtCb1VtSVFuTndXcUwxRHFWWUtYMkhTMDkzalNUdkhHSEZTV2RyeVo0VmFQT1dXcE9nUy1WUU10c3BZSklhbDhIQV9rOUNfdUFFVmZ6S0VYNHZTbkhId19zU0NmSFJCUkVKLVZQbmtzRDNlX2xhMktiVUpLR25jMnJyWnloMG9hdXphdDY2R2NGSW1rX0sz0gHKAUFVX3lxTE5sOEV6NWJqUkwwQTVuV3J1NG1VM1J1YmlMMllxTFRxTnFXY3owRTdBMmhNMTBIdmdwRW1ZYVhZYlVJQ0syTElYeGFGSFNYVTBoWlFDUFctbW13UGk3YjhaZ29XckxzVFlBLTFzODV4NU5TTTkwU1lCQjhjLWd1WlJ3ejdmZVh0Z1pxbWszMWV0VmZ2QnVMcm12b1I4amZRUXJ4VThyQ3pxb1gwNi1OcEM0UEhfSy1nZDdDRTJPRk40SWc5cnVuQ2lVN1E?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1pKX2M5X3lNVVFhX183OHV2bkQ2U3M1cEdVVDFBVE5seHIwYnpTUXM0Z0l0NUtCb1VtSVFuTndXcUwxRHFWWUtYMkhTMDkzalNUdkhHSEZTV2RyeVo0VmFQT1dXcE9nUy1WUU10c3BZSklhbDhIQV9rOUNfdUFFVmZ6S0VYNHZTbkhId19zU0NmSFJCUkVKLVZQbmtzRDNlX2xhMktiVUpLR25jMnJyWnloMG9hdXphdDY2R2NGSW1rX0sz0gHKAUFVX3lxTE5sOEV6NWJqUkwwQTVuV3J1NG1VM1J1YmlMMllxTFRxTnFXY3owRTdBMmhNMTBIdmdwRW1ZYVhZYlVJQ0syTElYeGFGSFNYVTBoWlFDUFctbW13UGk3YjhaZ29XckxzVFlBLTFzODV4NU5TTTkwU1lCQjhjLWd1WlJ3ejdmZVh0Z1pxbWszMWV0VmZ2QnVMcm12b1I4amZRUXJ4VThyQ3pxb1gwNi1OcEM0UEhfSy1nZDdDRTJPRk40SWc5cnVuQ2lVN1E?oc=5)
+
+---
+
+### [Las bacterias que dejan huella en el ADN podrían anticipar el cáncer colorrectal](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVU0c3NuODlnTS1YZlhzbk96NWVYWUs3N09jTi1ZTGZha1ltMkxNRlprSWxlWi1yZW96X2xwVmNraDBZLUlGM1pKdlpoUzk2VkE1UkV4c2pUZk51VDdtTERKTDJlVnVLQm0zY2dkbXhGRnUwdWFEdVVSekhUeHpBelVkaWxnQkRaUThxcg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVU0c3NuODlnTS1YZlhzbk96NWVYWUs3N09jTi1ZTGZha1ltMkxNRlprSWxlWi1yZW96X2xwVmNraDBZLUlGM1pKdlpoUzk2VkE1UkV4c2pUZk51VDdtTERKTDJlVnVLQm0zY2dkbXhGRnUwdWFEdVVSekhUeHpBelVkaWxnQkRaUThxcg?oc=5)
+
+---
+
+### [El viaje de las bacterias en nuestro ADN: la huella que dejan en la microbiota puede favorecer la aparición del cáncer de colon](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanJFaWU0ZUE1WXdPOG9xT01fOXh2YWVXV0JtN1dyUl9MNmpiRk4xR3JSb2Z3elVBaThrTmxOXzcyYWhIZ1N2NFVZTzhSMHNUTWc1ZC14SmdWaWJDSTdjSEpzWWxvVlY2SDduQmx2QVJrSGdPeUpUdjhCTTc4eHQ2VTg3THA3dW1HWU9CSmpYR3hhbDlOY1N3bW96Q0FndmpWQnZTQzllSkRDV21USVVHNWdTSXJBM0I0UlpQcXdMUXltMWNzWi1yb3dpVE55UFptTDRtajlueE8zM1VVckZmdHBsaHJIaFFnc3RuQ1Z3c2NhanJsbnAxcWdUV2Z2Z9IBmAJBVV95cUxOdW56V3BIMkd1MVE1WmFFRlJFSDk2ckFyTkY5LW5uZWZ0Y1NCZGNYNnVsR2w4SWktdVMxNC1oZDNFbXhNb0g2U3dyUUVqZXJzVmRESjU5c29KaTJSbEFLaDQ5a0ZWeEJxVEJwZk5JYXBUYmI3bFUzd2RZYmdZbUR0bVJWVktwT1hDYmdKb2JobEFfbmFBNzlUY1BFY2tCN2R1Vk5jY1ZuUnZkbW9jWFBvMnJ0bkNqdHBwR0ZacmxqTWxUVzI4LVViNTkxQTFpUVp3eXhiYzRZOHJSMGJkLWdHOFEyQmRsdzhfbDBnSzcyTTF4b3h6b2VKd1dOVTI1cjZEaWtRSC0wN095Rm8zb2YzMTNLdzRSZUM3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanJFaWU0ZUE1WXdPOG9xT01fOXh2YWVXV0JtN1dyUl9MNmpiRk4xR3JSb2Z3elVBaThrTmxOXzcyYWhIZ1N2NFVZTzhSMHNUTWc1ZC14SmdWaWJDSTdjSEpzWWxvVlY2SDduQmx2QVJrSGdPeUpUdjhCTTc4eHQ2VTg3THA3dW1HWU9CSmpYR3hhbDlOY1N3bW96Q0FndmpWQnZTQzllSkRDV21USVVHNWdTSXJBM0I0UlpQcXdMUXltMWNzWi1yb3dpVE55UFptTDRtajlueE8zM1VVckZmdHBsaHJIaFFnc3RuQ1Z3c2NhanJsbnAxcWdUV2Z2Z9IBmAJBVV95cUxOdW56V3BIMkd1MVE1WmFFRlJFSDk2ckFyTkY5LW5uZWZ0Y1NCZGNYNnVsR2w4SWktdVMxNC1oZDNFbXhNb0g2U3dyUUVqZXJzVmRESjU5c29KaTJSbEFLaDQ5a0ZWeEJxVEJwZk5JYXBUYmI3bFUzd2RZYmdZbUR0bVJWVktwT1hDYmdKb2JobEFfbmFBNzlUY1BFY2tCN2R1Vk5jY1ZuUnZkbW9jWFBvMnJ0bkNqdHBwR0ZacmxqTWxUVzI4LVViNTkxQTFpUVp3eXhiYzRZOHJSMGJkLWdHOFEyQmRsdzhfbDBnSzcyTTF4b3h6b2VKd1dOVTI1cjZEaWtRSC0wN095Rm8zb2YzMTNLdzRSZUM3?oc=5)
+
+---
+
+### [Dos factores genéticos se alían para mejorar el pronóstico del cáncer de páncreas: "Esta interacción no se había descrito antes" - Redacción Médica](https://news.google.com/rss/articles/CBMiogJBVV95cUxPd0EwYTVIa0dFaDRRYUVxdU1CLWlFeHdlX2tZd2k1cFg4RDl1TTNnMG12MEdmbk41UE9YVkp6TVZ0a2R1MmV4eGZiNllWOVlzMlp3blhFMGNkX1RWR2IyZHY2RnZJT2EyTGpXdFhHNnNzZFlnTWVjVVg5bHVvcHJaNDFXV0taRjc2cEdtdlE2bDJLaktxbnJNSkF1VGtRbXlubXl4OGZXWGhhUDJhRDE3MUxTdU1xTXRROG41ZDQxTTRlcHZnQ0dUSmYxSTF5X1h6SmNrcjlPcVg0ei02dnhfXzdnNnlSVWJCam5nNTViQnZoRkFCUXJHdldlX2l4WTB0TnNtTlpUcnBRX3ZaamF0SXF3N3RZdmNTODlYQzlwMjBXQdIBpwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiogJBVV95cUxPd0EwYTVIa0dFaDRRYUVxdU1CLWlFeHdlX2tZd2k1cFg4RDl1TTNnMG12MEdmbk41UE9YVkp6TVZ0a2R1MmV4eGZiNllWOVlzMlp3blhFMGNkX1RWR2IyZHY2RnZJT2EyTGpXdFhHNnNzZFlnTWVjVVg5bHVvcHJaNDFXV0taRjc2cEdtdlE2bDJLaktxbnJNSkF1VGtRbXlubXl4OGZXWGhhUDJhRDE3MUxTdU1xTXRROG41ZDQxTTRlcHZnQ0dUSmYxSTF5X1h6SmNrcjlPcVg0ei02dnhfXzdnNnlSVWJCam5nNTViQnZoRkFCUXJHdldlX2l4WTB0TnNtTlpUcnBRX3ZaamF0SXF3N3RZdmNTODlYQzlwMjBXQdIBpwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w?oc=5)
+
+---
+
+### [Extirpan tumor maligno y evitan extracción total del pulmón de joven de 35 años - Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5)
+
+---
+
+### [Marcelo Chorny, el entrenador de rugby que tuvo cáncer de laringe: «Pensé que no volvería a hablar y he recuperado hasta el acento argentino»](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF0gG4AUFVX3lxTE82bWVqTWxZZFdGUXQ0cG5RRjlMLVB5MzM1Rlo1ajNQaEVHMXF6b1dPNGNUR2JZYXZpbnk3RG9mUVpXZm0zUWRkU3Bzc3lHcmZVNndjR2RQb2dITWYyMzhWVjVHQmFWZ1B3bVd1Q1pTUXB4THo1cVVDSWM5SUZtMXRfbVNyUmhZWjJfbENUS1l6U1VXQXFGWnpkNWdCTXMzdldJNl9mWnF6clI0d182SWVyNWJ4TXMzakU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF0gG4AUFVX3lxTE82bWVqTWxZZFdGUXQ0cG5RRjlMLVB5MzM1Rlo1ajNQaEVHMXF6b1dPNGNUR2JZYXZpbnk3RG9mUVpXZm0zUWRkU3Bzc3lHcmZVNndjR2RQb2dITWYyMzhWVjVHQmFWZ1B3bVd1Q1pTUXB4THo1cVVDSWM5SUZtMXRfbVNyUmhZWjJfbENUS1l6U1VXQXFGWnpkNWdCTXMzdldJNl9mWnF6clI0d182SWVyNWJ4TXMzakU?oc=5)
+
+---
+
+### [¿Qué enfermedad padecía Éder Pacheco? Pensaron que tenía un tumor cerebral, pero los médicos encontraron algo distinto - Guillermo Ortega - Tu sitio de noticias](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC0wUHB5eW4tbDNSZU9nRzJueU9uR1ZUOWVValpqMjhvT2lLQjNoaEJqSGpieWR2bk5Sb01TMXBObXV3bDhtS1B4QXZhUFoyOExSbUFiV0o0RFNkcnJ3bFMwb1h1UkMwajl5MDhwQUtYWldWbTRRSXRXZk15dUJXWjVIWVJybl8xRW5vZllR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Guillermo Ortega - Tu sitio de noticias](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC0wUHB5eW4tbDNSZU9nRzJueU9uR1ZUOWVValpqMjhvT2lLQjNoaEJqSGpieWR2bk5Sb01TMXBObXV3bDhtS1B4QXZhUFoyOExSbUFiV0o0RFNkcnJ3bFMwb1h1UkMwajl5MDhwQUtYWldWbTRRSXRXZk15dUJXWjVIWVJybl8xRW5vZllR?oc=5)
+
+---
+
+### [¡Volver a vivir! EsSalud extirpa tumor maligno y evita extracción del pulmón a joven abogado - El Peruano](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWRFcWRaekE2OFdvMnFVNDh1LU56WHlSNEJlTGxFS2pLWXBTZWdWSXZkTjgzLV9fQVh6Y3ZRV2hYYk5teWFBWk1WdkhTVHlYVUExaFA4enp3ODdEZHBsQm4wN1pfdGhMX2dsMkw1UlhRZl9GN3FKOHR5Y3JaNGhXWjRWR2ljOEQ2elJvWldQbTJmV0FOYnRScmUxbzM5RGZuVF9RQ05UUTExdjJvWWhHY1kyZUxKV3JEdHlxc1pveVBKRFdt?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [El Peruano](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWRFcWRaekE2OFdvMnFVNDh1LU56WHlSNEJlTGxFS2pLWXBTZWdWSXZkTjgzLV9fQVh6Y3ZRV2hYYk5teWFBWk1WdkhTVHlYVUExaFA4enp3ODdEZHBsQm4wN1pfdGhMX2dsMkw1UlhRZl9GN3FKOHR5Y3JaNGhXWjRWR2ljOEQ2elJvWldQbTJmV0FOYnRScmUxbzM5RGZuVF9RQ05UUTExdjJvWWhHY1kyZUxKV3JEdHlxc1pveVBKRFdt?oc=5)
+
+---
+
+### [¡Una nueva oportunidad de vida! Médicos extirpan tumor maligno y evitan retirar todo el pulmón de joven de 35 años - La República](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3VOaEhpY2prZWlCblpVOHpSOEU4T01hdFZHMk5oMGNpdy04WXZySzJZenpVMWRUaWxCT3UyRHVUdHhEd05Cb1c0Wk5xbGRMX1BETUdkVHJBSGhiR1o2OWRpQkRIZUdHYUxYQWdJZnZsM2JySVE2WWptX1N1MzhUUEc0MHRZY0FjcTB3WFJwc0Q5WG9zWVY1RXItNHpvSzUxZHJKUVRQUF9tRmtDT3FKMXU2dHU1NC02UThIZzdFMGdPcThpTUg4ek43N3dJSVM0LU11b3lNNFNvd1ZzTjh3M2VXRHBscVcxMG9sVm1oNF9SSWZq0gH6AUFVX3lxTE83SzlQc2FPb0NjczVLRDZ3ZjExQmN3VXJwZjRvd1E1VGJBMEFib3h4VmNiNmJjZUtwR05QV19xajRCLW14QTl6N2ZGMF9VaGJLak1HR1hfOWJsZ2Z0bWJDdzZzcTlTcVpySjBoclZhUHA3b2FGMGtRelhKd0VVVDA4Vlg2YmhJTm83SGg5dGZzMVV0ZWxNd1JjWW1SRXRLajJqa0lqaEJhemh1R21LTXdjT2Z2ejhYenZ6bUdzMi1IYmFGeVdIQU42dGwxcVNubkZFOTJXbWo5ZE9MNmI3MTI5ZEVsUGhlbzNkOXUxTS1Nd1U5Q1NEczY4aGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [La República](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3VOaEhpY2prZWlCblpVOHpSOEU4T01hdFZHMk5oMGNpdy04WXZySzJZenpVMWRUaWxCT3UyRHVUdHhEd05Cb1c0Wk5xbGRMX1BETUdkVHJBSGhiR1o2OWRpQkRIZUdHYUxYQWdJZnZsM2JySVE2WWptX1N1MzhUUEc0MHRZY0FjcTB3WFJwc0Q5WG9zWVY1RXItNHpvSzUxZHJKUVRQUF9tRmtDT3FKMXU2dHU1NC02UThIZzdFMGdPcThpTUg4ek43N3dJSVM0LU11b3lNNFNvd1ZzTjh3M2VXRHBscVcxMG9sVm1oNF9SSWZq0gH6AUFVX3lxTE83SzlQc2FPb0NjczVLRDZ3ZjExQmN3VXJwZjRvd1E1VGJBMEFib3h4VmNiNmJjZUtwR05QV19xajRCLW14QTl6N2ZGMF9VaGJLak1HR1hfOWJsZ2Z0bWJDdzZzcTlTcVpySjBoclZhUHA3b2FGMGtRelhKd0VVVDA4Vlg2YmhJTm83SGg5dGZzMVV0ZWxNd1JjWW1SRXRLajJqa0lqaEJhemh1R21LTXdjT2Z2ejhYenZ6bUdzMi1IYmFGeVdIQU42dGwxcVNubkZFOTJXbWo5ZE9MNmI3MTI5ZEVsUGhlbzNkOXUxTS1Nd1U5Q1NEczY4aGc?oc=5)
+
+---
+
+### [🔴🔵 #ExitosaTeEscucha 🎤 | Una joven madre ha pedido al Instituto Nacional de Enfermedades Neoplásicas (INEN) que atienda a su pequeño de 6 años que tiene un tumor en el tronco encefálico. Según señaló desde hace una semana no recibe alguna respuesta por parte de la entidad y enfatizó que no es la primera vez.
+
+📻 95.5 FM
+📡 6.1 señal digital abierta
+📺 Movistar: 34 SD - 734 HD
+🌐 http://exitosanoticias.pe](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVp1LVl5QkFaMUJ1X2F0OENFMlo4VldBems3N2wyT2lfUUdOTmhYTVRkQi1pZnpsZ1VSZE1kVVNfNXJMTW9ybnNpZ2NFQTFJajF0c3ZmWWtVSXQ0VWd3SWJzdUF2ajBfSDM4Q0VEY0J5c1FVRmt6dGE0V0J6TWdkckpXT1l6dU55UVplRWcxZURuSl9iZER3NXQtNmxpbFRFcm9idU1VN056cXZHOHIzcVdHS0M2MjBHcjI3UXluSXN4YU1xc19XS1RKU25jaWNXLXNkeVNhS1pYb3ByNVE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVp1LVl5QkFaMUJ1X2F0OENFMlo4VldBems3N2wyT2lfUUdOTmhYTVRkQi1pZnpsZ1VSZE1kVVNfNXJMTW9ybnNpZ2NFQTFJajF0c3ZmWWtVSXQ0VWd3SWJzdUF2ajBfSDM4Q0VEY0J5c1FVRmt6dGE0V0J6TWdkckpXT1l6dU55UVplRWcxZURuSl9iZER3NXQtNmxpbFRFcm9idU1VN056cXZHOHIzcVdHS0M2MjBHcjI3UXluSXN4YU1xc19XS1RKU25jaWNXLXNkeVNhS1pYb3ByNVE?oc=5) · [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOem5rUkF0N29tQXhaeFVQMVpQb2lXR1F3VmJ6NGRaVExiZHNUMmdocnAxWUJWOVA3bEVjV2ttZzM0b1hHaWlOWWtvVjkwNlVDRFFNMjlldEFaWW5sSnpZb2tuU0NlejJ3bGpDX0ZKYVY1b0YtVUg2T2lhb2xseUJsWXZnSHJKNTlWd2I1WTFrNVlYQWNCaWY0TTd4cExwMDZWNVlCcjM4Y1UzWU8wRkhGZEQ5YTE5elgtQy1sQXdXNHFNXzQySExXT2wxQlhKUEFNdTVjRE9lN2I5djZkV0E?oc=5)
+
+---
+
+### [Vacuna contra el VPH: por qué es clave aplicarla a los 11 años y qué tipos de cáncer previene - El Litoral](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnlON3U3aXlQcm1fVW5YSzItT1VSQ1BtaWxPNTJSdHNadmdGMWJDdDJHUS1SVzdDcjFRR0NoYnBwZ2lCWHhZVkttbUluM1Q1b25yMU9VLUxvX1lpemp5OFNnTVEzNDNBVFRwYXRMblViNGlTdFBoT2wyVDRrOWNrTEliT0RlWkpnUE9FT2ZJNF9OajI0VGxvTExCQXl5azVPSXpOdTE3djlQNklWQWg2QWtEWDZ3UWJWUG9pUVlDN0hSQjhG?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [El Litoral](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnlON3U3aXlQcm1fVW5YSzItT1VSQ1BtaWxPNTJSdHNadmdGMWJDdDJHUS1SVzdDcjFRR0NoYnBwZ2lCWHhZVkttbUluM1Q1b25yMU9VLUxvX1lpemp5OFNnTVEzNDNBVFRwYXRMblViNGlTdFBoT2wyVDRrOWNrTEliT0RlWkpnUE9FT2ZJNF9OajI0VGxvTExCQXl5azVPSXpOdTE3djlQNklWQWg2QWtEWDZ3UWJWUG9pUVlDN0hSQjhG?oc=5)
+
+---
+
 ### [La Aemps amplía las indicaciones de 11 fármacos: del VIH al cáncer - Redacción Médica](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYlFRQVFiTnlOVjM2QW0wUV94VHVQeDRxRERNZkNUVU1NTk9UeW1mT1VMWFgwYjE0Snp6TXItMGRoZGpwUV9YUEptMGdnWnNzeklGUHE0R3MzOFI1UTkzRF8zaWxLdDIwVmo4OGdzOFJhS0QyYTNtb0NjWkxmSEl2c1Vwb3UzYkJfc2cyeFE1SXRRZ0tlSmxXZGhaWmpRWlNKMXpGZzZDaU42QUJLUTJjZmFGNEtGdVI0T2VBejh6OUw2aUYzUVcyOUFGNHFleUpYWEg3UWdfazdnc2VFbWprSVBMMNIB6AFBVV95cUxPQUNMNGppTjd4eDc5WlhwN1BCU0VBRTNocFdnMzVRdXdmNHlHWERMRWxKTEFxZkJrSnMxWHN4dVdJemc1Q0tLRnEzX0o0TDNudjU2WFdMUXBYcldSRVZBN2Z4MFVBdjBpX2d2TXJMRDBpdDZUWkdlQWx4WFBuM19Nb2ZaRlVTVzA3dVg4bjNDQ1FTYmN3RUp5NjE5VG1VT0Y2TWFRalV5VV91R3QwWVhXZlBOSkVTRk5fbUdncmdVaEtjQmZyek1kb0x1RTA2Nnd0UW9STlRCZWhNdmttWU5zWFdEUEc5dHVo?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cáncer</span>
@@ -58,6 +173,16 @@ Fuente: [Revista Perfiles](https://news.google.com/rss/articles/CBMihgFBVV95cUxN
 
 ---
 
+### [Investigan qué bacterias dejan huellas en nuestro ADN y están detrás del cáncer colorrectal - La Razón](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRUdtZkRqblQ1V1ZBSjZnYTRoQzAwVHVtYTZUeXpPN3pXbTNIWUtqY0hwZTRMdDQ0dWhRb3NQRlNsLTdUT0V2bjl6ZlEzSU0wOFhuYzNRenpoUlFOaXJLSk9IMHZ3dURURXRUb0pQNUl0YUNJYjl0YU1MT3VUQW1scDF6Sm5QSkoyQ29JZDl6Ni1jUkJFMmt0d3JUU0loR1VUaXhtYTRYM2xkQ2dvNTBWRXVnb19KcHBwZ3VTYTlmbkxobi1rS1otTTV5b1FUbVNxRkliZXN2S1FDcTdNWm9QVVVBQdIB9wFBVV95cUxOMnQ1R2FlaFlNcW1zeGM3bVE0QzFHcTNtTnctYmdMSDFmTGxTdGpJUjRPVHhuWE1CY3VYZGNZRUY5OGp3dXI0X21DM2VRTnE1aHR0VDBROFBZbVZTVjJHQVhkUFZkMzZ2dGh5Y0t0WllpWnJFd1ZvUHFtQWVmVEVUVlVZMy1aOUhJMVRFS0lJMWpUcW42Qk40XzZfUGprY0NMSDdXQ0VlNzBmcUJFcU5Zc0dNdHp6WGNEdTVsaHBTZ3NmU0VmSDBWV0c4MFNRNDNJalNuUTl2TWRSQVA5LUdlT3I5OXBsazhtZmFHUXpEWEp6V3V2blhj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRUdtZkRqblQ1V1ZBSjZnYTRoQzAwVHVtYTZUeXpPN3pXbTNIWUtqY0hwZTRMdDQ0dWhRb3NQRlNsLTdUT0V2bjl6ZlEzSU0wOFhuYzNRenpoUlFOaXJLSk9IMHZ3dURURXRUb0pQNUl0YUNJYjl0YU1MT3VUQW1scDF6Sm5QSkoyQ29JZDl6Ni1jUkJFMmt0d3JUU0loR1VUaXhtYTRYM2xkQ2dvNTBWRXVnb19KcHBwZ3VTYTlmbkxobi1rS1otTTV5b1FUbVNxRkliZXN2S1FDcTdNWm9QVVVBQdIB9wFBVV95cUxOMnQ1R2FlaFlNcW1zeGM3bVE0QzFHcTNtTnctYmdMSDFmTGxTdGpJUjRPVHhuWE1CY3VYZGNZRUY5OGp3dXI0X21DM2VRTnE1aHR0VDBROFBZbVZTVjJHQVhkUFZkMzZ2dGh5Y0t0WllpWnJFd1ZvUHFtQWVmVEVUVlVZMy1aOUhJMVRFS0lJMWpUcW42Qk40XzZfUGprY0NMSDdXQ0VlNzBmcUJFcU5Zc0dNdHp6WGNEdTVsaHBTZ3NmU0VmSDBWV0c4MFNRNDNJalNuUTl2TWRSQVA5LUdlT3I5OXBsazhtZmFHUXpEWEp6V3V2blhj?oc=5)
+
+---
+
 ### [Infosalus.- CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
 
 2026-12-09 <span class="news-indication-tag">cáncer</span>
@@ -65,6 +190,26 @@ Fuente: [Revista Perfiles](https://news.google.com/rss/articles/CBMihgFBVV95cUxN
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fuente: [Notimérica](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+---
+
+### [CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfekMyTmphLTZaQlQ4N21yQzdHa0xXTXJmb0c2VS0weWpkM2czaDU5M2tLYVVoMnpPSzJlaFBmVVdtQ1hENm9ndTZOU2hDcTc2VWxRTmV5STUtT2VuQ3FIOFZ3U3ExSkl6T0FoWHFhODZ1YTBNSDlpMXl2NEk3U3lLMnc0NnZpTkgxai04RU1Yem95ZlNWZGdReUdISjZvNHhmb0ZhWG9ZN3pPaFlUVmRyMjlNSlZSM1dlY3BXTjVDSlZZY3IzWUlkUlVvWmJ0bFRrZ3RuRDVjWnZzQVVlSmFiWnJ6aU9fRFHSAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfekMyTmphLTZaQlQ4N21yQzdHa0xXTXJmb0c2VS0weWpkM2czaDU5M2tLYVVoMnpPSzJlaFBmVVdtQ1hENm9ndTZOU2hDcTc2VWxRTmV5STUtT2VuQ3FIOFZ3U3ExSkl6T0FoWHFhODZ1YTBNSDlpMXl2NEk3U3lLMnc0NnZpTkgxai04RU1Yem95ZlNWZGdReUdISjZvNHhmb0ZhWG9ZN3pPaFlUVmRyMjlNSlZSM1dlY3BXTjVDSlZZY3IzWUlkUlVvWmJ0bFRrZ3RuRDVjWnZzQVVlSmFiWnJ6aU9fRFHSAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5)
+
+---
+
+### [CRIS Contra el Cáncer financia un estudio que analiza si algunas bacterias intestinales favorecen el cáncer colorrectal](https://news.google.com/rss/articles/CBMijAJBVV95cUxOSWZ3UnU3QVlaZnhqVS00ZE8zVUZRdXM1QmVORWFvaVJ1Z2p0RUlmTHBheUU1WVZaa0RXMDRBb05JSHRQVm5WNmZjTlBTa3RmdmZWcFJuWTNodUZVSV9mNkw4Q0lkN0lfQTlrdVN6Sm5qdVJaT1piNV9ySkRqQnVpcjdsSlZFWTBfR1p3SVhTLVNoTlZ5RUZmeFpwUVJHWVJmcm9Pdnc4RFBCd01obEJrQ0M2eXhwNG13d1NYRXRoVjZONWVHdFVOR2xncmVmMFREQ0J6LWRGeGVUb1M5N2lacUlQSTdvMWVhZGFfZW11R2xxU1gyWFpXRDdVLW5BcGZ1N2VXNXdrbXBBQUd2?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMijAJBVV95cUxOSWZ3UnU3QVlaZnhqVS00ZE8zVUZRdXM1QmVORWFvaVJ1Z2p0RUlmTHBheUU1WVZaa0RXMDRBb05JSHRQVm5WNmZjTlBTa3RmdmZWcFJuWTNodUZVSV9mNkw4Q0lkN0lfQTlrdVN6Sm5qdVJaT1piNV9ySkRqQnVpcjdsSlZFWTBfR1p3SVhTLVNoTlZ5RUZmeFpwUVJHWVJmcm9Pdnc4RFBCd01obEJrQ0M2eXhwNG13d1NYRXRoVjZONWVHdFVOR2xncmVmMFREQ0J6LWRGeGVUb1M5N2lacUlQSTdvMWVhZGFfZW11R2xxU1gyWFpXRDdVLW5BcGZ1N2VXNXdrbXBBQUd2?oc=5)
 
 ---
 
@@ -228,6 +373,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDN5S0
 
 ---
 
+### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
+
+---
+
 ### [Horóscopo de Cáncer hoy 8 de diciembre de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZqQi03S1JCR0NRZHFlT1JsanFRcy14ME5Qamk3R1dWSlY1NkstYmxFR203SVpqRmRZcXZwS1JseURRVGI4TTBLMVd3R2k0NWh0Z2dLdXJ6Tm8yTGZ3Q0RsUFdsWU9ZdGdwaE5VaVgxRUNqTWlsMkpQMHduY1VJM3J0ZnNXb2ZqanFtdXB3MHRPeHJJc00yYQ?oc=5)
 
 2026-12-08 <span class="news-indication-tag">cáncer</span>
@@ -255,16 +410,6 @@ Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fuente: [El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FCUWpJVGtGekQ0NFN4ZmpzY3pRREptcm91YUdoTXlmcEdjT3VwX3BxcGFPWGxpR1lPZXQwd2g2Wk85TnFGUzdjWC1XTEhkSVVxTkd1bG1SeHFmQUFDXzExdldEeTFfLWVUT1JaZ1EwalFFM1ZrN0ZvdlM2WDJUSlRlTVd5YVQyTXBhMmhWeEhKTF9Ocm9reDBJSThFZ0hfLUxfR1RyeWtkTU9wU2ltLVlDaExkV1F2S0RHZlN2eEQwV19zUWZGVnNWX2tzbzh1SHdlUXBzNlBubFRZckE?oc=5)
-
----
-
-### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
 
 ---
 
@@ -395,146 +540,6 @@ Fuente: [Diario El Telégrafo](https://news.google.com/rss/articles/CBMixgFBVV95
 <span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fuente: [RPP Noticias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbUZjUVNkeF92RkpHeVpidzk0LXd0ZXZBOE1kOUxFZk9UeEdBWDJCaHhXOHcwYW9KVlNtdXdKQnRaNjdtclU0cFIweTFNMGNDQVRWVk56aDNKQ19mNzUzZE5CSldFNEFqTlhsUWljNXEyTzYtWV9mWThfU2RSYkdlRGFOSU50R3Z0RnJNR3ljNzltTTdJUE05a1pKN0ZVa2xpTzRwVnJkcEJrMzIzaDVseG1JTWtVVFdBanpEYTdYYXhXWURsWEFFaldRMDR1V0g1bXJLRUhzNkY5Y2R4eVBEREhOYjFSZVE?oc=5)
-
----
-
-### [Un fan con cáncer prueba The Elder Scrolls 6 antes de tiempo - Anmo Sugoi](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSDFkMHB1dzNZWkdqZ0FOVlBxNmVHOWJlUVlHTUxrbV9EUG53ZFdZXzdYaXh3emVWdW1jMmFldU45M1p1MVROZnBQb3NCdWJtRXA0TjZUeTVXSTBqd3ltQndmYmFPLTk2SXdobWRJYVdkaS1OT19XUmtlR2VvMWVTdzR6cldSVUIyWG9V?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Anmo Sugoi](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSDFkMHB1dzNZWkdqZ0FOVlBxNmVHOWJlUVlHTUxrbV9EUG53ZFdZXzdYaXh3emVWdW1jMmFldU45M1p1MVROZnBQb3NCdWJtRXA0TjZUeTVXSTBqd3ltQndmYmFPLTk2SXdobWRJYVdkaS1OT19XUmtlR2VvMWVTdzR6cldSVUIyWG9V?oc=5)
-
----
-
-### [El desafío de la oncóloga Rocío García Carbonero: "Convertir en crónico un cáncer letal" - El Mundo](https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNVFCQWNMVE1CZUNzU2tRWUZsYmFxLTV6UjNJTWMteHVYeVRDT3YzSlBzV21BWmNOdU9SQW9qRk5JbG1VdXl3ZEpCYk1GcEFkSlVrSUhySnpLc05UYV8zdWJSNjJ5V2kzOGc1Z0VIcWVpeUtwdi01dNIBeEFVX3lxTFB6NmdXOVNaSG1JTVFCYnJTSkRqdXRDUGhmYjBQNXRhd2dXN1ZyYk85Y2QzM252ZnlYUm15VDRaUDgyZnQ1bTRkbG9WbElzaXBDQ3VnSEFVRWFXU25rVTJ2OU01dlRqOTJZYnZXMXB2V1Nwam5SV2dpRQ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [El Mundo](https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNVFCQWNMVE1CZUNzU2tRWUZsYmFxLTV6UjNJTWMteHVYeVRDT3YzSlBzV21BWmNOdU9SQW9qRk5JbG1VdXl3ZEpCYk1GcEFkSlVrSUhySnpLc05UYV8zdWJSNjJ5V2kzOGc1Z0VIcWVpeUtwdi01dNIBeEFVX3lxTFB6NmdXOVNaSG1JTVFCYnJTSkRqdXRDUGhmYjBQNXRhd2dXN1ZyYk85Y2QzM252ZnlYUm15VDRaUDgyZnQ1bTRkbG9WbElzaXBDQ3VnSEFVRWFXU25rVTJ2OU01dlRqOTJZYnZXMXB2V1Nwam5SV2dpRQ?oc=5)
-
----
-
-### [Extirpan a Lula un tumor canceroso de la piel y le practican una cirugía de párpados - Aristegui Noticias](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZklLV3BZcl9MREhPVWxYcWhoaXk3SGloamZ3OFY1aklILV9LS1VSd0VqZi1teXNrTUw3THVlUFpqMFBkOUVRdmt3NWluOHFEUWY3TXA2MC1JQnhtQl96TDMwV0o0dERpRHVNSXJVVkRWcnk1MjlTMHdKemFPWWVoeHFaNXJaNXJjWExYc2dTaXFMZkpVUUE2TERXWjAxZ01CY2FpYmRNaE5QclVNaVRra2lFRjhvWWNlQ3hZMDhTZVpIcTlj?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Aristegui Noticias](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZklLV3BZcl9MREhPVWxYcWhoaXk3SGloamZ3OFY1aklILV9LS1VSd0VqZi1teXNrTUw3THVlUFpqMFBkOUVRdmt3NWluOHFEUWY3TXA2MC1JQnhtQl96TDMwV0o0dERpRHVNSXJVVkRWcnk1MjlTMHdKemFPWWVoeHFaNXJaNXJjWExYc2dTaXFMZkpVUUE2TERXWjAxZ01CY2FpYmRNaE5QclVNaVRra2lFRjhvWWNlQ3hZMDhTZVpIcTlj?oc=5)
-
----
-
-### [Joven de 21 años supera complejo tumor nasal y sueña con convertirse en piloto](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnF1SkI3dG9jQ0ozLW04d294MGNRNTNpOVdaQVJGTm5nVTNGak1oQ0F3VEtLaHN4VUI1TkRFZERPUUhlbXRXendTWkNiTUM3OW1Gall6SWxpd2lOVm9aQjhTNXFvWE9TbElVM1VqRlMzWmJubWFMaUhqOW9HWGU4THBtQWxfemJKSEprSW9lSVFVTU5uZm5Ta1BKYm5ZM1hTUUZQU2lXY1FCMW5YTVlTaUR4X0NLZmtTTk5VM253?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [tvperu.gob.pe](https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnF1SkI3dG9jQ0ozLW04d294MGNRNTNpOVdaQVJGTm5nVTNGak1oQ0F3VEtLaHN4VUI1TkRFZERPUUhlbXRXendTWkNiTUM3OW1Gall6SWxpd2lOVm9aQjhTNXFvWE9TbElVM1VqRlMzWmJubWFMaUhqOW9HWGU4THBtQWxfemJKSEprSW9lSVFVTU5uZm5Ta1BKYm5ZM1hTUUZQU2lXY1FCMW5YTVlTaUR4X0NLZmtTTk5VM253?oc=5)
-
----
-
-### [Elián, el niño canario de siete años con un tumor cerebral que necesita ayuda - Diario de Avisos](https://news.google.com/rss/articles/CBMingFBVV95cUxPV09QOW02eGFOa1hXT2NTNzdfM09aNGpWZ1FtU0NFdVJUNkx4STNwYjcwdHlMTWNOUmlfaW43MzJnMVljcGkxb25ULXAwaURmUmlOZGZyakFjYjhfZGtiNXlEcDU4eUF5bm44VkdlVHR0d0JyNkdaM0hlNEpOeGJDSHkxY2JXYzV2d1pKc0djQ1YyanJ0VXdnUW9MRVo4Z9IBowFBVV95cUxOLXRBeXg0NXNnQ3luV3FBcE5ocmFwcXNXdnc1RUdudURleUdtd29EUUh4V2lGRDdyVHl0VUF1ZlI0aS1VZG90bHdzWDRrdVpMQ2FPdFg4c2JoRV9KbHdicmlKRXFEQndFcXRDcXd6NUJSd3JQX1JnMUN6ank3VmZaMU4tLW1DTklWUk8xSmV2WGNPX09TTWxKUDBkNHNISkZOUkRj?oc=5)
-
-2026-12-06 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Diario de Avisos](https://news.google.com/rss/articles/CBMingFBVV95cUxPV09QOW02eGFOa1hXT2NTNzdfM09aNGpWZ1FtU0NFdVJUNkx4STNwYjcwdHlMTWNOUmlfaW43MzJnMVljcGkxb25ULXAwaURmUmlOZGZyakFjYjhfZGtiNXlEcDU4eUF5bm44VkdlVHR0d0JyNkdaM0hlNEpOeGJDSHkxY2JXYzV2d1pKc0djQ1YyanJ0VXdnUW9MRVo4Z9IBowFBVV95cUxOLXRBeXg0NXNnQ3luV3FBcE5ocmFwcXNXdnc1RUdudURleUdtd29EUUh4V2lGRDdyVHl0VUF1ZlI0aS1VZG90bHdzWDRrdVpMQ2FPdFg4c2JoRV9KbHdicmlKRXFEQndFcXRDcXd6NUJSd3JQX1JnMUN6ank3VmZaMU4tLW1DTklWUk8xSmV2WGNPX09TTWxKUDBkNHNISkZOUkRj?oc=5)
-
----
-
-### [La terapia experimental para el cáncer que tuvo resultados prometedores en un niño de 3 años con metástasis - La Tercera](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjNtRklJVE84aTEwS3ZzSWc5OUdXdWljQTV4bDV1MlRadzVwMExpV3BybFg1NlFvSzdkNFFCbWxSdFBGTnpLUUYzeEJhbnpWTVpCV1JKbGpWcmkxd1JTVTVCalNfRTVCcDZUT3hpUm91enV2aEZyaUZqclB2RUFiTDdXRVJtZFVDNHVEb0RhLTlNSjg5Tm5EX0EzdjdpTVhUVHhRMGJ6b3F5U3VQdktMalRWMnlHckFBOWhEX1NuNkFVZTZiVE91R1N0S3VnQnI3V1RpTUpBdXNFLTJLbDFDZlU3TmVPeG5p0gGKAkFVX3lxTE5jR0hCd0hhY19YaDJBbVduLXh4MVpiajVReDNpUVY1LTNEbzN2alF3dHAxclAtaEhvdm9KdHlDTHo3cHM1bVZtc2J0Q1lfOWVLR0hnUEZHR3E3WlRDWkFKVHlpVllIek55a0tmWGhFckVmZ1VCX2pqM2hSak9MdmlrNjlCamtiM2s1ZXBMRWZ4ZzZqNzVTbUlNUlVYRmRLSG44TVZNLVlmMlJmQXh6XzRDVW44S25hYThLbG84bXc1TUNkXzZhYWk4SFRPcGV0UTJmWXhManA3ODlDYUFNWno3eTl6UUZ2ZUJ0TnBCTkZ4cW9ybHQ0b3MwODhZX2JGempOd2Q4MElYb1lB?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [La Tercera](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUjNtRklJVE84aTEwS3ZzSWc5OUdXdWljQTV4bDV1MlRadzVwMExpV3BybFg1NlFvSzdkNFFCbWxSdFBGTnpLUUYzeEJhbnpWTVpCV1JKbGpWcmkxd1JTVTVCalNfRTVCcDZUT3hpUm91enV2aEZyaUZqclB2RUFiTDdXRVJtZFVDNHVEb0RhLTlNSjg5Tm5EX0EzdjdpTVhUVHhRMGJ6b3F5U3VQdktMalRWMnlHckFBOWhEX1NuNkFVZTZiVE91R1N0S3VnQnI3V1RpTUpBdXNFLTJLbDFDZlU3TmVPeG5p0gGKAkFVX3lxTE5jR0hCd0hhY19YaDJBbVduLXh4MVpiajVReDNpUVY1LTNEbzN2alF3dHAxclAtaEhvdm9KdHlDTHo3cHM1bVZtc2J0Q1lfOWVLR0hnUEZHR3E3WlRDWkFKVHlpVllIek55a0tmWGhFckVmZ1VCX2pqM2hSak9MdmlrNjlCamtiM2s1ZXBMRWZ4ZzZqNzVTbUlNUlVYRmRLSG44TVZNLVlmMlJmQXh6XzRDVW44S25hYThLbG84bXc1TUNkXzZhYWk4SFRPcGV0UTJmWXhManA3ODlDYUFNWno3eTl6UUZ2ZUJ0TnBCTkZ4cW9ybHQ0b3MwODhZX2JGempOd2Q4MElYb1lB?oc=5)
-
----
-
-### [Cáncer: descubren cómo algunos tumores logran frenar las defensas del cuerpo - El Litoral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFg0RXp2WlhWLXFSUGdaVElRYi1FVXVaV0plMHJWOUcxSktxWVFMTG40djJOY0huejY2UG1zTjc5QzREYWtQT3RqVUdCNklhOWxlSjNVV0FnZTAtUmZ0Nmxib203MFJmQkVxRmwtRWdFQlpNOHhzMXp5LTJGUHZ3QTlQX1NaaEs2dTZnUHNpWDlVTjFhWEMzMWptTV9qVjNoWXZab3BWRGxoZGZHOGI2V2Q2ZFVoNklRTlVmWmpuandMWWcxS29TekFYMU5GU1VuZ0RMQTNCZXVpS1FDS1dFNERRX2lQZ3VtaWd3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [El Litoral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVFg0RXp2WlhWLXFSUGdaVElRYi1FVXVaV0plMHJWOUcxSktxWVFMTG40djJOY0huejY2UG1zTjc5QzREYWtQT3RqVUdCNklhOWxlSjNVV0FnZTAtUmZ0Nmxib203MFJmQkVxRmwtRWdFQlpNOHhzMXp5LTJGUHZ3QTlQX1NaaEs2dTZnUHNpWDlVTjFhWEMzMWptTV9qVjNoWXZab3BWRGxoZGZHOGI2V2Q2ZFVoNklRTlVmWmpuandMWWcxS29TekFYMU5GU1VuZ0RMQTNCZXVpS1FDS1dFNERRX2lQZ3VtaWd3?oc=5)
-
----
-
-### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
----
-
-### [«Hackear» la fábrica de proteínas de un cáncer pediátrico muy agresivo: el reto del malagueño Cristian Prieto-García - Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZGJibktiUVdCY0J6c0YxMUVjamg4M2RBOXpVcjdaUF9KZmJzZHdQX2hSWVpBdWZPdk52a3FBRXFBb2dyMmlfY1RKM3FuUmc4eERPU0NsYWdEM2ZXRkFyNnd3U2lFMTJ4bVZhdU9NcUk1NlBuUFFwR21KR2JqUDZYM2R6ay0xazNVM1ZvOXg1R3hnWUVyWU5URWFvZFAyNTN6NHFlWHJQdWZzbEZFbjhHVXdJX01ZNDR4a9IBwgFBVV95cUxNa3Z4cmxWWDRfT2NDa3RKd2ZlV2pDVkFEWFl2VVJncU9zajRwbVdRQTRndExGT0NvUk5Sc2d4cUpjdC0xdXVVU2FuZHFiZjlDcENLb25mXzJVaXc5MGI1MUxQRXlxQ1ctZlA4NmhKVUNEYXp3UDhLYjA1UkxsRlM5dGZnS3E3M3ZuTXdpeG4xREpPTzJ0elJpck5LUGEzU09Cal9UNE9BU2piS0ZfOWh3WF8xckwzUHBaSzgtY0gydlNadw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Diario Sur](https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW9KZGJibktiUVdCY0J6c0YxMUVjamg4M2RBOXpVcjdaUF9KZmJzZHdQX2hSWVpBdWZPdk52a3FBRXFBb2dyMmlfY1RKM3FuUmc4eERPU0NsYWdEM2ZXRkFyNnd3U2lFMTJ4bVZhdU9NcUk1NlBuUFFwR21KR2JqUDZYM2R6ay0xazNVM1ZvOXg1R3hnWUVyWU5URWFvZFAyNTN6NHFlWHJQdWZzbEZFbjhHVXdJX01ZNDR4a9IBwgFBVV95cUxNa3Z4cmxWWDRfT2NDa3RKd2ZlV2pDVkFEWFl2VVJncU9zajRwbVdRQTRndExGT0NvUk5Sc2d4cUpjdC0xdXVVU2FuZHFiZjlDcENLb25mXzJVaXc5MGI1MUxQRXlxQ1ctZlA4NmhKVUNEYXp3UDhLYjA1UkxsRlM5dGZnS3E3M3ZuTXdpeG4xREpPTzJ0elJpck5LUGEzU09Cal9UNE9BU2piS0ZfOWh3WF8xckwzUHBaSzgtY0gydlNadw?oc=5)
-
----
-
-### [Nuevos fármacos para la diabetes 2, heridas EBD, adenocarcinoma gástrico, cáncer de mama, astrocitoma y retraso del crecimiento](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWnBobENGeTdfR3hRRHNyd0M3MEE2TDZNcnYzVGgwQzZTTHFXY1lIanBidjFkOFNJaWRfZmVnU2t0UkpKV1RzVGRuOFB3OFFJTTRxTFVKMHRsVWJqMjZqeEowbERhLTg2LTRrVkNKaDF1NlREUTVLWlJnYkV2THF3dXk1TXd6Q1MyekVucDBIOEJRS1lyV1RDb3NZWnpPUmxhMm1Oc25sUkpuTDdfRE9VQVQzWnY0Q2U4ZF9fQmt4enRPVUNOU3pIclhVbWtjWHdSbjQ3azhjUkdPSFdxSzg2WmhLYw?oc=5)
-
----
-
-### [Diputada Francisca Bello y su lucha contra el cáncer: “No pido mucho. Sólo tiempo para estar con mi hija” - Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Diario Financiero](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMnZzZzJhbVBzcW5od2ZSZUNiRmxiN09nQVIwaFNmTXY4MXpMLUZtTC1IMk8zbi1BS2dNOE55NXhiZlNVbkNNdUp5LWhVZFNxcHd4aU9sWElpU0pEUy1rQVYxU1V3b3ByZEp3T1VnNlZUNUVCMW0zR0k2WXYzZHdNMGVwN2xyZHJjVzY4SzBmZktxcGg2aDk0Sk9lMkViOVJ2YkhrQlVWU0NrZw?oc=5)
-
----
-
-### [Un hombre de 34 años fue diagnosticado con cáncer colorrectal porque ignoró las señales de alerta.](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxObHMtZTJkeVFZR1B2RlVnVFJVZnI1ajRZZ0pqOVZxTjFsZDd2N2FzalRvSkRVdzJnRDVBdzNyVkNyb054Yk0xRDVJRkZERkpwb3k5d0treUpUZTZtekFTMzJ3My1RMUFaMHRLeUdzRU1udDYxbnJqdkpGbjRxcVUyWU96aXFTQllvaERzbHRvSkVBUQ?oc=5)
-
----
-
-### [Vocalista de Grupo Río, Pocho Prieto, lucha contra un tumor y una lesión cerebral](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ01mTUFKNElRbmYxbXNWX3JaRWFQUG9JQmZPTVlST2RObURSY2RsX0xuQ25YX0J2VF9keXNnRDNjeE83ZFVVNmhVQzA1RDBfSFZyem5Kell4T1VsZ0pKdmpUTnFGSkNqdk5BbU40VEtnYlhNamRoTl9ULUh3Z2lEcUJKbnQxb0hBMERUZ3ViYkFDX285RVh6RTNMYjhjcW1NazF3TDVGdno3dEtWTDJvZUh3WHdxZFlRZmVwcmVrRW10Y01mRnZTNnBnLW0wU3kx?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ01mTUFKNElRbmYxbXNWX3JaRWFQUG9JQmZPTVlST2RObURSY2RsX0xuQ25YX0J2VF9keXNnRDNjeE83ZFVVNmhVQzA1RDBfSFZyem5Kell4T1VsZ0pKdmpUTnFGSkNqdk5BbU40VEtnYlhNamRoTl9ULUh3Z2lEcUJKbnQxb0hBMERUZ3ViYkFDX285RVh6RTNMYjhjcW1NazF3TDVGdno3dEtWTDJvZUh3WHdxZFlRZmVwcmVrRW10Y01mRnZTNnBnLW0wU3kx?oc=5)
-
----
-
-### [Grupo Río: Pocho Prieto salió bien de operación por tumor maligno - América TV](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHVrTEJVUGVLS0JKTTJOVHF3MW5vWmdZeGtYWDY5ZDVnOXpPd1g1TWhHcUFndTZ2TEREUHlyT2FNbjVVdVY0ZEhobHhNd0o4YWJNdWJhQ0dvVnA4QmliUU5taEh3S194UDZ5eUV0cUh2MHU2MFJUVzIzTlU4eE5KeURnQnFpZXA5RlZHVGhwVXBXdGd3NFktYURsMjB5Sm5aM3lfNHVmczBBQk05OUl1Qw?oc=5)
-
-2026-12-05 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [América TV](https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHVrTEJVUGVLS0JKTTJOVHF3MW5vWmdZeGtYWDY5ZDVnOXpPd1g1TWhHcUFndTZ2TEREUHlyT2FNbjVVdVY0ZEhobHhNd0o4YWJNdWJhQ0dvVnA4QmliUU5taEh3S194UDZ5eUV0cUh2MHU2MFJUVzIzTlU4eE5KeURnQnFpZXA5RlZHVGhwVXBXdGd3NFktYURsMjB5Sm5aM3lfNHVmczBBQk05OUl1Qw?oc=5)
 
 ---
 

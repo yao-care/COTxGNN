@@ -66,12 +66,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/amikacin/": [
@@ -263,7 +263,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -311,7 +311,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -365,7 +365,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -413,12 +413,12 @@
     {
       "url": "/news/budesonide/",
       "title": "Noticias sobre Budesonide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/bupropion/": [
@@ -528,7 +528,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -536,24 +536,24 @@
     {
       "url": "/news/cefalotin/",
       "title": "Noticias sobre Cefalotin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cefazolin/": [
     {
       "url": "/news/cefazolin/",
       "title": "Noticias sobre Cefazolin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cefuroxime/": [
@@ -584,19 +584,19 @@
     {
       "url": "/news/ciclesonide/",
       "title": "Noticias sobre Ciclesonide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/cilastatin/": [
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/salmonellosis/",
@@ -606,7 +606,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -680,7 +680,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -763,7 +763,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/cobimetinib/": [
@@ -834,7 +834,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -870,7 +870,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -882,7 +882,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -900,6 +900,11 @@
   ],
   "/drugs/desogestrel/": [
     {
+      "url": "/news/acne/",
+      "title": "Noticias sobre Acné (acne)",
+      "count": 6
+    },
+    {
       "url": "/news/desogestrel/",
       "title": "Noticias sobre Desogestrel",
       "count": 2
@@ -907,11 +912,6 @@
     {
       "url": "/news/primary-ovarian-failure/",
       "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
-      "count": 2
-    },
-    {
-      "url": "/news/acne/",
-      "title": "Noticias sobre Acné (acne)",
       "count": 2
     }
   ],
@@ -1032,7 +1032,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -1078,7 +1078,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -1125,24 +1125,24 @@
     {
       "url": "/news/dupilumab/",
       "title": "Noticias sobre Dupilumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/entacapone/": [
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/entecavir/": [
@@ -1262,7 +1262,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -1275,7 +1275,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/fenoterol/": [
@@ -1323,12 +1323,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fludarabine/": [
@@ -1339,7 +1339,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -1405,7 +1405,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/glucagon/": [
@@ -1622,12 +1622,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/ketorolac/": [
@@ -1674,7 +1674,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -1686,7 +1686,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -1703,7 +1703,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -1723,12 +1723,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/loperamide/": [
@@ -1764,14 +1764,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/mebendazole/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/mecasermin/": [
@@ -1806,7 +1806,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -1860,12 +1860,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Noticias sobre Miconazole",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/midodrine/": [
@@ -1935,12 +1935,12 @@
     {
       "url": "/news/montelukast/",
       "title": "Noticias sobre Montelukast",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/morphine/": [
@@ -1998,12 +1998,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "Noticias sobre Natalizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/nifurtimox/": [
@@ -2069,7 +2069,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -2109,12 +2109,12 @@
     {
       "url": "/news/omalizumab/",
       "title": "Noticias sobre Omalizumab",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
@@ -2130,7 +2130,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -2263,7 +2263,7 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -2273,7 +2273,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/polidocanol/": [
@@ -2326,7 +2326,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "Noticias sobre Prilocaine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2336,7 +2336,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/primaquine/": [
@@ -2416,12 +2416,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/regorafenib/": [
@@ -2432,7 +2432,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -2444,7 +2444,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {
@@ -2474,7 +2474,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/rifampicin/",
@@ -2515,7 +2515,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 2
+      "count": 6
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -2563,12 +2563,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/salbutamol/": [
@@ -2630,7 +2630,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     }
   ],
@@ -2638,7 +2638,7 @@
     {
       "url": "/news/talc/",
       "title": "Noticias sobre Talc",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2648,7 +2648,7 @@
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/tamsulosin/": [
@@ -2696,6 +2696,11 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Noticias sobre Teprotumumab",
+      "count": 2
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Noticias sobre varices (varicose disease)",
       "count": 1
     },
     {
@@ -2725,12 +2730,12 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2783,12 +2788,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 24
+      "count": 25
     }
   ],
   "/drugs/tocilizumab/": [
@@ -2903,7 +2908,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre tumor (cancer)",
       "count": 50
     },
     {

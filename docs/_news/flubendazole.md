@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flubendazole. 10 indicaciones predichas."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # Noticias sobre Flubendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flubendazole?">
-<strong>Flubendazole</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
+<strong>Flubendazole</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Flubendazole con las
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Comprender las opciones: cómo el diálogo entre el médico y el paciente puede mejorar la atención del cáncer de vejiga - Primera Hora](https://news.google.com/rss/articles/CBMikwJBVV95cUxQN2hKZGxPVjBRQTJxSkkzdEpLQU54TDVmTGQ3NUJ5c2tjQ2x2d1RmWDY0MUVPRThROF9CQy1MZEdzSUZUS3pzTXd2NnplcUxyTXJRTFNNMlRRT3NLZG45SVozVnU4Q0x4QzU5aE1iYl9wQ214dnlXSTNucXJSUHZsVFFRaFVtREg0bmRBLXZYbTVvbkZOU3U3X3FELXpCbHdTaVYwNzZWQkpIQkhILXpONWVHRURfa2JJZGpOY2RCMGdMcXltSWtmZE41Y2QtcGlqb2lUTjVKQ2ozMGlmZE1hNFV5OHFjeFRRS0U3c2Z6RFM4NlFPV0szVUlySTBIOUh1a1UyV1htZ2VrSi1qUG5sSUc2SQ?oc=5)
+
+2026-12-04 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMikwJBVV95cUxQN2hKZGxPVjBRQTJxSkkzdEpLQU54TDVmTGQ3NUJ5c2tjQ2x2d1RmWDY0MUVPRThROF9CQy1MZEdzSUZUS3pzTXd2NnplcUxyTXJRTFNNMlRRT3NLZG45SVozVnU4Q0x4QzU5aE1iYl9wQ214dnlXSTNucXJSUHZsVFFRaFVtREg0bmRBLXZYbTVvbkZOU3U3X3FELXpCbHdTaVYwNzZWQkpIQkhILXpONWVHRURfa2JJZGpOY2RCMGdMcXltSWtmZE41Y2QtcGlqb2lUTjVKQ2ozMGlmZE1hNFV5OHFjeFRRS0U3c2Z6RFM4NlFPV0szVUlySTBIOUh1a1UyV1htZ2VrSi1qUG5sSUc2SQ?oc=5)
+
+---
 
 ### [Comprender las opciones: cómo el diálogo entre el médico y el paciente puede mejorar la atención del cáncer de vejiga - El Nuevo Día](https://news.google.com/rss/articles/CBMikgJBVV95cUxONGs2QWpXVDdHRDdfRC1Db0R3U2ZIRzdTWTJGUmg5UVV4d3dMUkdtVHItaGJZWlFGOU5peUpudDV6TVUwS25NZlViY1RmRWRjMi1wN1JGUEhSNkpRZUNZT3F1MV9CbjJYT09kNjBZYXBXb0NaMlFMOXdKRnl0ZFhBZVRpLW1JTXZ3anpwQnlBOW9TRGYzUnZKbDdsME85UlA5LTJJQjhsYXo3NDZNcGpVaE04SUkxdVMtRDB6WU1fbVJWQk5GX3AxaExoWHdldDRzM2I2SzlOWmFqbEQtak13UU5hY2JTWlJhZk9ZeHRULWNNWmRsZmlNRkFXRWQ5cWJUUmJHMURxZFlPbE03YVBtRVBB?oc=5)
 
