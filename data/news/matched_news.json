@@ -1,8 +1,27 @@
 {
-  "last_updated": "2026-12-10T06:29:55.891669+00:00",
-  "total_count": 578,
-  "matched_count": 496,
+  "last_updated": "2026-12-10T06:55:50.385105+00:00",
+  "total_count": 580,
+  "matched_count": 498,
   "news": [
+    {
+      "id": "801e6b6dde91",
+      "title": "Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: \"Tengo una vida normal mejor que la que tenía\" - El HuffPost",
+      "published": "2026-12-10T06:14:15+00:00",
+      "summary": "Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: \"Tengo una vida normal mejor que la que tenía\"&nbsp;&nbsp;El HuffPost",
+      "sources": [
+        {
+          "name": "El HuffPost",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0ONIBgAJBVV95cUxORk9iMnVYRURrS2k5eFFBSjhxalFubTU1Z0JpakNlSWxzaW5jYUllTWlERGVud1hnMWJQTE9hQUE2b181SGdmc2RjMUYwWjhIU0dCZkJDQi1jMjZjMTk4dU5DTFFmZjRlWDMxN1BTWDhTSFNrNk9TdUdrekpKUzZ0Y19lR2dlOFZqcW1aekRrZ28tX2NiX1BYdzdmdXNqc1pyNDlRc2tpLU9NZ2ZUYk82Q3pTUnVMeXVnUUNuamx1dXRGMjNpTlRNX0U1T1RURVJyY0g0dGhvNTBTbXlCQkYyM0Zjd3dfTDNwV0xOdE54T0gxb0ZNXzF3cWN5d2Q2VXZZ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
     {
       "id": "de2e912ba917",
       "title": "Un sevillano demanda al SAS tras ser operado de un tumor de páncreas que no tenía - Diario de Sevilla",
@@ -40,6 +59,19 @@
           "keyword": "cáncer"
         }
       ]
+    },
+    {
+      "id": "1aa3001ea374",
+      "title": "Mapa mundial de la prohibición de las redes sociales para menores: ¿Qué pasará en España?",
+      "published": "2026-12-10T05:01:15+00:00",
+      "summary": "Mapa mundial de la prohibición de las redes sociales para menores: ¿Qué pasará en España?&nbsp;&nbsp;Información",
+      "sources": [
+        {
+          "name": "Información",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ0o2VDZGcHNwWFFNV1oxYkdmMXQ2YnY3ZUVTODJPUHJPOTNnSVNrRy1GblZRWnhaRGY5Z0JjT214VmQ1SVFIcldObkN6Rl9xN0pGNG1DbWZ2MDE5elhoMkJ4MGR1TGJjSHNqcUNaUWE0SzVIUWpHeEFUSnZCRTY1SHhNdVZGQm8xOGxBODhOZ0xnNjRSVVUxNEY5SjBVSmk5cEotbGUxclMzSVhETFRaNVlxQWVfcEZZaVRObmxWWUQzTEpycGpTVjhHNA?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "123131470b50",
@@ -106,6 +138,19 @@
       ]
     },
     {
+      "id": "74685d694014",
+      "title": "El Desabasto de Medicinas Persiste y la Salud No Va al Lado Positivo",
+      "published": "2026-12-10T03:46:48+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "N+",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHY4OWJlNnBILUl5UUJtejFjbkV0c2ZNQzBBLUxKQ0I5THhBWlF5LWFkaVFoNmRZdTlYcWdOb2Z1WXByM0JleTdHS0Znb2U2THA5ZzFmSXJWZmt0Vk1OcUV4aFVyUXNYZzBkem14UmlHd0QwdFYwd2c5VmNuMDMydzVvNFZ2TFBSa2dILTY0bWlOb3VsbTdkQU00ekxuSXJBeGJhZzNsQml0SFBOVWJhR1M4TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "5f27a319fb6a",
       "title": "Los riesgos y errores en el consumo de suplementos naturales en tendencia - El Nuevo Día",
       "published": "2026-12-10T03:00:00+00:00",
@@ -121,12 +166,16 @@
     {
       "id": "8cc2da0a5cd5",
       "title": "Extirpan tumor maligno y evitan extracción total del pulmón de joven de 35 años - Agencia Andina",
-      "published": "2026-12-10T02:36:59+00:00",
+      "published": "2026-12-10T00:21:02+00:00",
       "summary": "Extirpan tumor maligno y evitan extracción total del pulmón de joven de 35 años&nbsp;&nbsp;Agencia Andina",
       "sources": [
         {
           "name": "Agencia Andina",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5"
+        },
+        {
+          "name": "altavoz.pe",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGNPV0ZFaWFBOFJKcTZDaWxuZUk1aE5hVG80azB4MUMwSmZob1RzLWR1MkxuMGt4eGN6RllBN1Fpbkx1eXI3ZjZrUHZMT3N6RXJBbUJGZ0VKNUpNZjhoak5GYmR3ZWozSktoOEV0QzZHYkU2LUEwLVZmeEhuM3RJbW93X1Z1MjFzRFVQYVlXT0hHZ2xrM1BVZVBIaEtkY2dEb3Q4UWVQUEdyTlpZdEctS2VFNGJPNEk?oc=5"
         }
       ],
       "matched_keywords": [
@@ -202,25 +251,6 @@
       "matched_keywords": []
     },
     {
-      "id": "3b8579c0ec7b",
-      "title": "¿Qué enfermedad padecía Éder Pacheco? Pensaron que tenía un tumor cerebral, pero los médicos encontraron algo distinto - Guillermo Ortega - Tu sitio de noticias",
-      "published": "2026-12-09T21:11:00+00:00",
-      "summary": "¿Qué enfermedad padecía Éder Pacheco? Pensaron que tenía un tumor cerebral, pero los médicos encontraron algo distinto&nbsp;&nbsp;Guillermo Ortega - Tu sitio de noticias",
-      "sources": [
-        {
-          "name": "Guillermo Ortega - Tu sitio de noticias",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC0wUHB5eW4tbDNSZU9nRzJueU9uR1ZUOWVValpqMjhvT2lLQjNoaEJqSGpieWR2bk5Sb01TMXBObXV3bDhtS1B4QXZhUFoyOExSbUFiV0o0RFNkcnJ3bFMwb1h1UkMwajl5MDhwQUtYWldWbTRRSXRXZk15dUJXWjVIWVJybl8xRW5vZllR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor"
-        }
-      ]
-    },
-    {
       "id": "e1b411be0943",
       "title": "¡Volver a vivir! EsSalud extirpa tumor maligno y evita extracción del pulmón a joven abogado - El Peruano",
       "published": "2026-12-09T21:10:00+00:00",
@@ -278,14 +308,14 @@
       ]
     },
     {
-      "id": "22589cc3ded1",
-      "title": "El Moncaleano fortalece la seguridad en la preparación de medicamentos con infraestructura y tecnología - Diario del Huila",
-      "published": "2026-12-09T20:48:56+00:00",
+      "id": "6c189b95ab8f",
+      "title": "lnfarma Barcelona 2027 abre inscripciones para una nueva edición bajo el lema \"saber, innovar, cuidar\" - Colegio Oficial de Farmacéuticos de Madrid",
+      "published": "2026-12-09T20:43:26+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Diario del Huila",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVTVTcUZIcmI3bi1wYUowUHRWbWZpR0s2a3Q1a3M1LXJjTFZ2b1NMX2RQTGppRUhrTmZLVUhKVHNBMmw1REIydG8xODJ1Y3lRYmlpcVlCNEx2S21xamxBdERZM2pEdXE4a1hVcWg3N0dQdDJ4Y3VCRTRxMkZxblZNS3l6cVg4b211aTdTVV9TRHJmVU5YQm4zNEdFUnRSUGpzcUp6SnFTNXMweUhONUZIaFFsalNMRkxmZTBZcFUzVUIxV0tkM3U1U3RSVQ?oc=5"
+          "name": "Colegio Oficial de Farmacéuticos de Madrid",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3hkYzFCdzk4OUFBYUlKYXQteDk3QUVIS0dMTmlFdk9WWWtvamxaWmVFNDVVMlRUS1dOb0tQUGtJRkZMWW9oVkFSRVNIcWFObW1HZTUtcDRmVVpRUWlSeDRNbjhnYWRXZTRSS0tsMlA5clhLelY1YnRId0I1Wl9OTUZsWmNMa0QteTI2b0FBRjd5OXhqdGk4cnBOT01nT1lWd1pKSUFDQ2ZwY3J3V0o2NWEyckIxOWZnR3BobWFqb0dSUEt2V2xpS25EWQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -391,14 +421,14 @@
       ]
     },
     {
-      "id": "07467b31c3ed",
-      "title": "La oficina de farmacia como agente de salud de proximidad - Diario Sur",
-      "published": "2026-12-09T18:11:51+00:00",
+      "id": "8cc14012ada1",
+      "title": "Cataluña consolida sus acuerdos innovadores de financiación y diseña mejoras en su gestión",
+      "published": "2026-12-09T17:27:12+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Diario Sur",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM05kdTFaVHB6cEdJYTVLbmNJZ1FnZzRQX2dCelpPZHBwSFg5eU43UXNOTllYaGRBcG1DUGR4dm40VmdjTWQydmNFa3E1WmZNLWt2UTRUR29Ka3Jzd0YtUkNHS2oxazBhbnQ1cGhUanNQVVRhcTBJNFNRMXUzb0pvOFNDVlhvWkNycnpJNkJrQ3NoeEFVaHFTUDNRRXBocG5iR3g1c0h30gGrAUFVX3lxTE5NenhVamR4TGhmTTF3RkQyQmViREJPdlF0Z080ZjAzVjZKdG94Ny1mbjV0X3Z1RHFVVzBRZTRGdTBkb0hfV1h6WS1HUmJ6cW5nVkQtNTYweGJtelBka21MaG8xTUdLSmtEVXExLWMzTG9fNHA0WlQ3MmZlRUJGRHd3QXhBZHowbF9kUDBBMDU1c2JVaXNKVUZMcjJVbDFLNEpGNEJoM1VrMnRxTQ?oc=5"
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0h2SER6dVdpcHpnY3Y3eldELTlyajJ1RW15X3JYRXEwTEJMRm5Kc18xWVlabi1ibTN3dWRhYUNBakZvdDhZaHAzRjFXVFdUaFcxWkpfNTdENWlOdnR1RDlnN0d1LUdyUHRtMHFSbmswNkthc1hyanpQUS1TLTYyb0hrRHI5YTQzZGJkdldZaUVMSzg1d05temk2eVdYY0lUQmgweGFucFFXNTFmdmR6UmFmdWZlSUFJZF8zR1Z0QkMwekU?oc=5"
         }
       ],
       "matched_keywords": []
@@ -566,19 +596,6 @@
       "matched_keywords": []
     },
     {
-      "id": "71afd54275e8",
-      "title": "Gobierno reporta entrega de 19,6 millones de medicamentos a 389.000 pacientes - Diario La Libertad",
-      "published": "2026-12-09T13:36:31+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Diario La Libertad",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaWtDeE1wdGR1dnpmWXRkU2NPZjVYZWlBaUdrX2VmTWdjd1hJTnFIVER4X3lwNE9TSkJTbkpSUk4tR2xKQ3BrbGZTWTZOT1RlOUlzRFo2YlBubXNpSlZjT0tSWTVMZGVfaDhueWdlRmlyd210SXp4NzFNOW8wR1BBRnQ0b1htLWY0dmRSMW52SFFhUjd3dWhTZGtZUW9vNXlWUWlIanhocktZWl8xR2czSXNWVGY0RmRW?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f926daa7db3f",
       "title": "Morena presume salud gratuita, pero obliga a las familias a pagarla: Mario Vázquez - Senado de la Republica",
       "published": "2026-12-09T13:33:34+00:00",
@@ -656,6 +673,19 @@
       "matched_keywords": []
     },
     {
+      "id": "7e669dd7e19d",
+      "title": "El CGCOF sobre la orden del Grado: “Garantiza una formación sólida y de calidad”",
+      "published": "2026-12-09T12:27:25+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Diariofarma",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2dYZGFJV1hHZHFqMkVGY0t5Y1F2a3drTldtMWxhYnVEZm9rZjBtMHhIZk13S0dMaWp0UUVFSFRTdHZRcEtsYzBxNmtkWVdQNzV0YkFUWlQ4NDRnZUNWcEJxdWttT3NxMWprUHhVbzdoMVZqRXJrLWNWU0NISGg0WmVMWEZNWG9WcGJ2SUdJSEY1NTFNX3pvYlk2OHdoTVlIZldUei1kMEFmcnIxUG5VU0R3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "d3090fd2675a",
       "title": "Claves para proteger a los mayores de la gripe y el covid - Diario de Sevilla",
       "published": "2026-12-09T11:24:26+00:00",
@@ -664,32 +694,6 @@
         {
           "name": "Diario de Sevilla",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVTlNY3lYY1RwUU1DWHhhV3VxRGFzQXNOMmNlQW5hUVpLNk50QTNvdEZUeko3TXZzSXFpV1VJcHpDYkJrbWxsaUxONXJIdjRZSGM2Y2F6U0FfTkNORFJtWkVxOWFfSkRjeUtiM0VGWThnZFE1WTdLOENXSW5UZUZpcWNJdEUwc1BvMTQ2SVpaWWYwUlU0eHNqaWFJYllyQllVZEJn0gGoAUFVX3lxTE5TRFpkQXQxb1hBNnpaOVdqNjc1RUFQb3hWR1ZES2tHMVBWdGNyaExZT2tBWHJBVFZDb1kzc29fXzA4bTVhTVgwRmhlS3ZqVlIyRE1ZR21IVk52UDZCZG9YRnFlZlN6RWEwc1hoUUlkekU0Zm5KbE1DQ1hYTFctd0ZBOUVwWWd6MHZvNFlVY0Q0bmFOMzFNeHBTemIwc3JqR2tWdlpseWlXZg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "086101330bb9",
-      "title": "Gobierno anuncia cambios en salud y salida de más de 1.500 contratistas - Diario La Libertad",
-      "published": "2026-12-09T11:10:30+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Diario La Libertad",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdnIzSTZxRTlhU2lsbUFQZFNOQ2JvOVhsOEpTcEhsY20wZGdpVU9zTmY2N29MZ3YwbmV6cGk5Ym5kbG51elJvZkY3Zk1UQUhaTHFpR3BPa2taMnRTbmxkREE4NktKNHFOQXVmMVRCSEE0VWFrcGZqSDJTUWR5WWdZU2RmMy13Ym9XLWw1NjY0MDkteFRwVWpkVXBmUjVzQk9fblNlQkh5SnJTMXhSM2JpZ3pB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "305b5cd6a1cd",
-      "title": "Senado aprueba nueva Ley del IMSS-Bienestar para garantizar servicios médicos gratuitos",
-      "published": "2026-12-09T11:03:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHB5NUhfR0pqck5CbE5oTVJuMnF2MlRPMjV4VDNPNHVSN0ViVkdvMlpVeElaTEdtaWx0TDFxX3Bra09KcEN6UE42SHV4Y1JPcGJ4RmJHTUNTZ2o0MGp6UFd0SG83SmZJamowdHV5MmY5NVpSVnliZ21rejRDWmZVU0gyeWNkSVpPT0JtUGdDWVpmaHJOMXM4R2ZqTnBqcDhaTEpVekRRWnJOODZqbGd1S0dsX3NWMmFZSm9KZVlUOW9LeVIyR09MX3hR0gHkAUFVX3lxTFBTNkV1d2JwNGUzOUNvN18zY2VaRTV0Zi1fbm1aRjJKYUo3OUxYOWt1Z3RhbXFKUGxzWTNmSVhOVERWNmNGRlNjSm1PSmF1eDE1VHVHM05ZcGp0c3M3Y180alBRelJ4ZUJsaF84azZRMVVCM1Vob0hXTG8wZFBzelNPYUdPR1hYOVRmelphTjM5ZWJRQWNtS0ZFaFNheGZqMVdXREpXUDc5RUNqYXdrRFhCcjc0Z09kSlh4VzlsME4xQkVmOXkzd2hWMUFCVkozendIN0d3VnpHR3RxWGV2bndfaFd5WA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -753,14 +757,14 @@
       ]
     },
     {
-      "id": "c1745f875802",
+      "id": "180512ffbd87",
       "title": "CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal",
       "published": "2026-12-09T09:45:34+00:00",
       "summary": "CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal&nbsp;&nbsp;Demócrata",
       "sources": [
         {
           "name": "Demócrata",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfekMyTmphLTZaQlQ4N21yQzdHa0xXTXJmb0c2VS0weWpkM2czaDU5M2tLYVVoMnpPSzJlaFBmVVdtQ1hENm9ndTZOU2hDcTc2VWxRTmV5STUtT2VuQ3FIOFZ3U3ExSkl6T0FoWHFhODZ1YTBNSDlpMXl2NEk3U3lLMnc0NnZpTkgxai04RU1Yem95ZlNWZGdReUdISjZvNHhmb0ZhWG9ZN3pPaFlUVmRyMjlNSlZSM1dlY3BXTjVDSlZZY3IzWUlkUlVvWmJ0bFRrZ3RuRDVjWnZzQVVlSmFiWnJ6aU9fRFHSAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGI4MVplc0VEaHhBWVJUbm8yZXNYZUFGSEx5M3hUYVoxVGpLc1pXdGRRUElMamIyU1l4VXVrQzVrdWpXZUxSazc4WnFzanFLLVhfaUxZSWNNbnV3TGx0NDQ1Qk1sb0RlY21UYXB3Si05THNCWllVNS1rVlFIV0hNdXBwMWpFb2tkZmxGNFpYLVQxUUdEVW0tMFN2UEhZdXZXdVZUTUFOeE1mcENWbmV3MzhiV1FpSWxxRFk1QVdXemtpdk9vYXY1b1hvS25OalpPVlc2NFFnVkVpcVdUc2s3U2lVRE7SAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5"
         }
       ],
       "matched_keywords": [
@@ -812,6 +816,19 @@
         {
           "name": "CardioTeca",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmgxVVBXVWRFSzJSQ1pHQnBqemhGUUVkYjJRUk1NdG1iSWZwWXREbnlQVGppaDlkcU45dGxZQUk2bUxPMWFkZTdnNjhfUEJkR0F5VmNPMzQyb0JWQndoMmZ0aThDRmtYN2c0bE1qLXE1M3E0ODNudEktZXpzVGJQbjQyOVpPdlU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ad8a678581fd",
+      "title": "Los avances de la medicina permiten prevenir el VIH (o tener buena calidad de vida si lo sufre)",
+      "published": "2026-12-09T08:17:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Telemundo",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdGpDcEFkTFZHRG9hcEJPWHljTXduQmZldUp3NG8wSzNtc1hhRlhsTTJBTG5qYkZoWkZmSzV0MkpXTl9ZTTZGSDhsQlF5Z1RyUnFBTmUzNkhtNmpsVGZ2UHhBRDMtemhwczVMWnZfaE9nLTRrdjZYR0V5N1VkWGRtLTFtMk1LVl94dVJ3RkxTTUhFblREZW43MEpyN05FclNiZFRMdi1HOUV6VE53cXhsUkRLXzJsTE9YNUxmck9DZlNCakRFaEhuS0g2dzlXVzBLT0FLUnZ5T1hFNDMyRkJTeVpLdDBhc2Y5OHRuMWxiOVd3UExFZEsteW1nbk03UkwtVUE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -1068,19 +1085,6 @@
       "matched_keywords": []
     },
     {
-      "id": "aa3347edae26",
-      "title": "UPC 2027: Minsalud propone cambios en medicamentos y servicios de salud financiados - hoy diario del magdalena",
-      "published": "2026-12-07T20:08:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "hoy diario del magdalena",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM3pGWnllUm5aZnBPOS1hOUdVdWZJQkZqaFFiVDh0SlVsaHFjRnpfRE5TMHdsbjdZMkFWNUpZYk9iTUM2bmprV18yc1BuajVsV09tdm1Id21BMkpqbDhodHc2VGZ0T1RJNFZnNVh4RVNLcWdEekptNmQxS1ozbUtQamx4T05zQlhjOFo0QnljLXVjVWdHS0R5TDV2REI3M25oc1QtM0tqeU0tMkhHNVFhZ3JXc1E3NzViTkQwU3JmemJ0VlJzaHhsa0FILXVvODd2V21j?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "457ecc64e295",
       "title": "Los hospitales de Granada reorganizan los circuitos y agilizan las altas ante el ligero repunte de los virus respiratorios",
       "published": "2026-12-07T19:02:28+00:00",
@@ -1115,25 +1119,6 @@
         {
           "name": "El Periódico",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0kzSUtEdmhPa3VBLVI0RjZ6LTZxQmVGcVQ3dDZ1NXBTNE1CZWRfeGJvakFabmJNS0FadTJNTk5OZ1RxUmQ3cDdndmIwOEZjQXVLcTFLbWpqenh4aU5rVS1OdVBmRFpUQzg1cmIwbk04amphbTM2OFRwR080U2lHT0lVMVFHYlU3R2J2Sml1NV9tNTBJYmJYaTF5b0hvRXI4Q0I2SGp4U1FNcVhfZl9ubS1hbEpEY0tiSHNOU0hxcUlQdVNhbFdxa2NYbTXSAcwBQVVfeXFMUEJtLUktS1Z6Y2Mta2lISDRPLXVBODdwQ2l4UDJMV0R3eWE0V3NmM0UzOThZM3ZfbFZRLUZZMnRsSEVSMHZNY202NFlZamg2aDZNSkpicGw1c2Ztb2ZybTVFbmlZdGc5QnZpYlp2NVBQLUo4N2xsSVJHaURGblQ0YkRuZEdkQWpKZkF0dGhSalNLSXdEWjJQWnBWR1lYeWlCT1IzRFljalBGOExhNm5GcGxZNDN2MEZQZm05Mk9UYlFMSHpiR0hVRlZJRHEx?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "bronchitis",
-          "keyword": "Bronquitis"
-        }
-      ]
-    },
-    {
-      "id": "f22730058bc8",
-      "title": "cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis - El Momento Nacional",
-      "published": "2026-12-07T16:12:05+00:00",
-      "summary": "cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis&nbsp;&nbsp;El Momento Nacional",
-      "sources": [
-        {
-          "name": "El Momento Nacional",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5"
         }
       ],
       "matched_keywords": [
@@ -1695,6 +1680,63 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "3b8579c0ec7b",
+      "title": "¿Qué enfermedad padecía Éder Pacheco? Pensaron que tenía un tumor cerebral, pero los médicos encontraron algo distinto - Guillermo Ortega - Tu sitio de noticias",
+      "published": "2026-12-09T21:11:00+00:00",
+      "summary": "¿Qué enfermedad padecía Éder Pacheco? Pensaron que tenía un tumor cerebral, pero los médicos encontraron algo distinto&nbsp;&nbsp;Guillermo Ortega - Tu sitio de noticias",
+      "sources": [
+        {
+          "name": "Guillermo Ortega - Tu sitio de noticias",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC0wUHB5eW4tbDNSZU9nRzJueU9uR1ZUOWVValpqMjhvT2lLQjNoaEJqSGpieWR2bk5Sb01TMXBObXV3bDhtS1B4QXZhUFoyOExSbUFiV0o0RFNkcnJ3bFMwb1h1UkMwajl5MDhwQUtYWldWbTRRSXRXZk15dUJXWjVIWVJybl8xRW5vZllR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
+        }
+      ]
+    },
+    {
+      "id": "c1745f875802",
+      "title": "CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal",
+      "published": "2026-12-09T09:45:34+00:00",
+      "summary": "CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal&nbsp;&nbsp;Demócrata",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVpfekMyTmphLTZaQlQ4N21yQzdHa0xXTXJmb0c2VS0weWpkM2czaDU5M2tLYVVoMnpPSzJlaFBmVVdtQ1hENm9ndTZOU2hDcTc2VWxRTmV5STUtT2VuQ3FIOFZ3U3ExSkl6T0FoWHFhODZ1YTBNSDlpMXl2NEk3U3lLMnc0NnZpTkgxai04RU1Yem95ZlNWZGdReUdISjZvNHhmb0ZhWG9ZN3pPaFlUVmRyMjlNSlZSM1dlY3BXTjVDSlZZY3IzWUlkUlVvWmJ0bFRrZ3RuRDVjWnZzQVVlSmFiWnJ6aU9fRFHSAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer"
+        }
+      ]
+    },
+    {
+      "id": "f22730058bc8",
+      "title": "cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis - El Momento Nacional",
+      "published": "2026-12-07T16:12:05+00:00",
+      "summary": "cuidados gallinas ponedoras invierno corrientes de aire frío vacunación Newcastle bronquitis&nbsp;&nbsp;El Momento Nacional",
+      "sources": [
+        {
+          "name": "El Momento Nacional",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHVJS1p0bGpWYkI1NmdrT0cxWDNVM3ZfcnZYRU5ROHkyZjF3ZExCOHNkUDBXSGZEM2lQZjE3ZVlfS2NqLXFqZ2JDcUFGdXMyOWpNeVQwNFRSbldhOUxVeERna1F5aGZVanZNcV9peDhkSWcyR1lNZUlXRnpiRngtb3pMN1J5bHFVVDNwV1ExN2RubVpPTzhTcll6aWdnMU1xdm5EZktHREhuQzJkUTQ4cTlDVkZNdENoMVE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "bronchitis",
+          "keyword": "Bronquitis"
+        }
+      ]
     },
     {
       "id": "1d7450068d8c",

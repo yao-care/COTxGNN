@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: "Tengo una vida normal mejor que la que tenía" - El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0ONIBgAJBVV95cUxORk9iMnVYRURrS2k5eFFBSjhxalFubTU1Z0JpakNlSWxzaW5jYUllTWlERGVud1hnMWJQTE9hQUE2b181SGdmc2RjMUYwWjhIU0dCZkJDQi1jMjZjMTk4dU5DTFFmZjRlWDMxN1BTWDhTSFNrNk9TdUdrekpKUzZ0Y19lR2dlOFZqcW1aekRrZ28tX2NiX1BYdzdmdXNqc1pyNDlRc2tpLU9NZ2ZUYk82Q3pTUnVMeXVnUUNuamx1dXRGMjNpTlRNX0U1T1RURVJyY0g0dGhvNTBTbXlCQkYyM0Zjd3dfTDNwV0xOdE54T0gxb0ZNXzF3cWN5d2Q2VXZZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0ONIBgAJBVV95cUxORk9iMnVYRURrS2k5eFFBSjhxalFubTU1Z0JpakNlSWxzaW5jYUllTWlERGVud1hnMWJQTE9hQUE2b181SGdmc2RjMUYwWjhIU0dCZkJDQi1jMjZjMTk4dU5DTFFmZjRlWDMxN1BTWDhTSFNrNk9TdUdrekpKUzZ0Y19lR2dlOFZqcW1aekRrZ28tX2NiX1BYdzdmdXNqc1pyNDlRc2tpLU9NZ2ZUYk82Q3pTUnVMeXVnUUNuamx1dXRGMjNpTlRNX0U1T1RURVJyY0g0dGhvNTBTbXlCQkYyM0Zjd3dfTDNwV0xOdE54T0gxb0ZNXzF3cWN5d2Q2VXZZ?oc=5)
+
+---
+
 ### [Un sevillano demanda al SAS tras ser operado de un tumor de páncreas que no tenía - Diario de Sevilla](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1pKX2M5X3lNVVFhX183OHV2bkQ2U3M1cEdVVDFBVE5seHIwYnpTUXM0Z0l0NUtCb1VtSVFuTndXcUwxRHFWWUtYMkhTMDkzalNUdkhHSEZTV2RyeVo0VmFQT1dXcE9nUy1WUU10c3BZSklhbDhIQV9rOUNfdUFFVmZ6S0VYNHZTbkhId19zU0NmSFJCUkVKLVZQbmtzRDNlX2xhMktiVUpLR25jMnJyWnloMG9hdXphdDY2R2NGSW1rX0sz0gHKAUFVX3lxTE5sOEV6NWJqUkwwQTVuV3J1NG1VM1J1YmlMMllxTFRxTnFXY3owRTdBMmhNMTBIdmdwRW1ZYVhZYlVJQ0syTElYeGFGSFNYVTBoWlFDUFctbW13UGk3YjhaZ29XckxzVFlBLTFzODV4NU5TTTkwU1lCQjhjLWd1WlJ3ejdmZVh0Z1pxbWszMWV0VmZ2QnVMcm12b1I4amZRUXJ4VThyQ3pxb1gwNi1OcEM0UEhfSy1nZDdDRTJPRk40SWc5cnVuQ2lVN1E?oc=5)
 
 2026-12-10 <span class="news-indication-tag">tumor</span>
@@ -90,7 +100,7 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiogJBVV95cU
 
 <span class="news-basis">Relación: “tumor” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
-Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5)
+Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5) · [altavoz.pe](https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGNPV0ZFaWFBOFJKcTZDaWxuZUk1aE5hVG80azB4MUMwSmZob1RzLWR1MkxuMGt4eGN6RllBN1Fpbkx1eXI3ZjZrUHZMT3N6RXJBbUJGZ0VKNUpNZjhoak5GYmR3ZWozSktoOEV0QzZHYkU2LUEwLVZmeEhuM3RJbW93X1Z1MjFzRFVQYVlXT0hHZ2xrM1BVZVBIaEtkY2dEb3Q4UWVQUEdyTlpZdEctS2VFNGJPNEk?oc=5)
 
 ---
 
@@ -196,6 +206,16 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRUdtZkR
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Notimérica](https://news.google.com/rss/articles/CBMihwJBVV95cUxQNGkyNzlfN1BtSUlGRmJ2ZXNYNExnSG4xVkw1RkRIZ1dPMUR5aFZpVG5qVWU0NHRZbHFXNzZHb2h1eU9CTUF6anhpTXd1ZjIxWXhpV25xZzRzZ3lQcV9MYUxtSWxhNUpqdUpGQzBWcWVXeVdwUDlld1lwVnNpWVoydmlDSTM5MnVXWS1zVC1SaWVmLXByRFZtZzVVRHZEYWNDZEhIbkNaQ0p6dEtjcWIwSThYQ093c1FUZlNMRGFzMnQ1ZGh1OUFyMkFielpUZHVVREYwdWJfT0tjX0piSjNOYkxVWHZpb3dHbnhobFpxaURwTzR2RTZsd3JFTTlrV0NmTF83ZWR5TQ?oc=5)
+
+---
+
+### [CRIS Contra el Cáncer impulsa un estudio sobre bacterias intestinales y su posible vínculo con el cáncer colorrectal](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGI4MVplc0VEaHhBWVJUbm8yZXNYZUFGSEx5M3hUYVoxVGpLc1pXdGRRUElMamIyU1l4VXVrQzVrdWpXZUxSazc4WnFzanFLLVhfaUxZSWNNbnV3TGx0NDQ1Qk1sb0RlY21UYXB3Si05THNCWllVNS1rVlFIV0hNdXBwMWpFb2tkZmxGNFpYLVQxUUdEVW0tMFN2UEhZdXZXdVZUTUFOeE1mcENWbmV3MzhiV1FpSWxxRFk1QVdXemtpdk9vYXY1b1hvS25OalpPVlc2NFFnVkVpcVdUc2s3U2lVRE7SAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5)
+
+2026-12-09 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZGI4MVplc0VEaHhBWVJUbm8yZXNYZUFGSEx5M3hUYVoxVGpLc1pXdGRRUElMamIyU1l4VXVrQzVrdWpXZUxSazc4WnFzanFLLVhfaUxZSWNNbnV3TGx0NDQ1Qk1sb0RlY21UYXB3Si05THNCWllVNS1rVlFIV0hNdXBwMWpFb2tkZmxGNFpYLVQxUUdEVW0tMFN2UEhZdXZXdVZUTUFOeE1mcENWbmV3MzhiV1FpSWxxRFk1QVdXemtpdk9vYXY1b1hvS25OalpPVlc2NFFnVkVpcVdUc2s3U2lVRE7SAeoBQVVfeXFMUGVaX3pDMk5qYS02WkJUODdtckM3R2tMV01yZm9HNlUtMHlqZDNnM2g1OTNrS2FVaDJ6T0syZWhQZlVXbUNYRDZvZ3U2TlNoQ3E3NlVsUU5leUk1LU9lbkNxSDhWd1NxMUpJek9BaFhxYTg2dWEwTUg5aTF5djRJN1N5SzJ3NDZ2aU5IMWotOEVNWHpveWZTVmRnUXlHSEo2bzR4Zm9GYVhvWTd6T2hZVFZkcjI5TUpWUjNXZWNwV041Q0pWWWNyM1lJZFJVb1pidGxUa2d0bkQ1Y1p2c0FVZUphYlpyemlPX0RR?oc=5)
 
 ---
 
@@ -526,26 +546,6 @@ Fuente: [Qué.es](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Va3dBYm9pd
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [» Cholila Online](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0pLbWRoekR6R3pGdEN4dnZ5UElzZnR1dmdFRjM4b3pqVjB0SU9KV0JNSFZEUDRnM1d6emQyME5Oc3R3NnhNTEsyVHRkSlctcGpmaHhfclN1TTRnUExiUks4SXN6VGhTVGVLOFEwMXVWR3B0TExsTTVSQ3FkcEN1LVdEME4tTHRqYl9aWnBzcGU3QlFrMnJOaXgxTl9aZ21VZU41UA?oc=5)
-
----
-
-### [mieloma múltiple - Diario Época Corrientes](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tUzYzS2t3VFdtX2JGc1QyREl3LW1ZLXJvckk1VVFCWVpBRnlqTUJ3cXl1YU9Dd21xdVJFODdjQWhjaEdBVG4zRngyNjR3bkR2RkJReE1TTW1WaEhya21ITQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Diario Época Corrientes](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tUzYzS2t3VFdtX2JGc1QyREl3LW1ZLXJvckk1VVFCWVpBRnlqTUJ3cXl1YU9Dd21xdVJFODdjQWhjaEdBVG4zRngyNjR3bkR2RkJReE1TTW1WaEhya21ITQ?oc=5)
-
----
-
-### [Mieloma múltiple: ANMAT aprobó una nueva combinación de medicamentos para tratar la enfermedad - Aire de Santa Fe](https://news.google.com/rss/articles/CBMizAFBVV95cUxNVVJSRDdUUWlzWGtybGRaS2VndEtzUEI4ZWlzcHg5YmRxZW1rZlVZQ3JkYlhLNGRDZGNYYkdyOGxoSmRERWpoUkVXTmZHWGh4cFh5UDBPUi1XNTVtdUFiRnVaR0VKMV9XYVlaSTNJb0pUTnpxTFM4cXliOEZjV1VJbXVyLXNnZmF1RkdtLU8tVHNIVzJlREVFQndjdjE0RG9aZzdDZ2hGRWpnX2drMTctWXdDaExSQkk0SDFhWC0zeGltZzNGeFBOM1NGV2E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Aire de Santa Fe](https://news.google.com/rss/articles/CBMizAFBVV95cUxNVVJSRDdUUWlzWGtybGRaS2VndEtzUEI4ZWlzcHg5YmRxZW1rZlVZQ3JkYlhLNGRDZGNYYkdyOGxoSmRERWpoUkVXTmZHWGh4cFh5UDBPUi1XNTVtdUFiRnVaR0VKMV9XYVlaSTNJb0pUTnpxTFM4cXliOEZjV1VJbXVyLXNnZmF1RkdtLU8tVHNIVzJlREVFQndjdjE0RG9aZzdDZ2hGRWpnX2drMTctWXdDaExSQkk0SDFhWC0zeGltZzNGeFBOM1NGV2E?oc=5) · [Diario Popular](https://news.google.com/rss/articles/CBMizAFBVV95cUxObTRVMm9mOGlpVldPaTM1NEl0ZU1CMk0wSkMyRkJyaUVkSW12RVJfZ194Nk44WlBlYXhSeGdwZjlaMFB1RXFzVE9nZVBzRUxWNnVlNDd2T1VFN2FqZDExVVJVRzVYSVNKZ29oOGZpU25NVlVZMFpuTGhfU3djVlNSSWdFVC1Xb3lUbW5GQkM0UzVDUWhNSVZvT05tQzFsTTlnQXViT3c2ajF4UzJqXzBONjdGTEpXdVpocVNJVnZWbTJLS2h3ZUZkRlUtSmI?oc=5)
 
 ---
 
