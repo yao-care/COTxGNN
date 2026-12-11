@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metronidazole. 10 indicaciones predichas."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Metronidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metronidazole?">
-<strong>Metronidazole</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Metronidazole</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Metronidazole con la
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Yucatán suma dos nuevos casos de miasis por gusano barrenador y eleva a 58 las personas afectadas - Por Esto!](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEszZnJzTXMwUmZ1ZDN3M1ViMEZlN240bFpDLS13clBRMTh1NXlzcnlTVzlnSnhkVk1NVmxFcDRmX1cyVEkzcE5Kcnl3SklPa0dHbDVtUl9GZGg1ZVktMnRWc0ktbkY1QjVEeFdOYVhjUHd2S0ltOWNDZW5yV2VwbWdKcUtfUjZTZ1ZIZEJrWHlvdkNkZGxudkpXNnNZZnFQcEV1SjZ6a29EaGc1cHFFVUw5QkhrMm1OX25lU1Q3Q1BuWUdwYnfSAcsBQVVfeXFMTnZaYVpvOWJDTEYwSHhpM1VZc3lZd1FzM3hjZjUwU2RfWmlZV1M4LUV3MVhIb1hMX3NSYVRqS2JQTzlBR0FXNlNmbEZPQlNoa0s5Qldpanh4WmlsVkxyakpQelFhQjJUQ2lSMFRUN3l6aXFsNm9pUEJxblZzenE1Q1otclktNWp3ejY0R2QwcGVGQmhfUEMtYnhtXzRBRTNNR0pMN29TQmxaNmRyYXV4QUl2VDBtOGlIT3BZSmN5Mkl5eExNcTk0VDNRSUU?oc=5)
+
+2026-12-10 <span class="news-indication-tag">Miasis</span>
+
+<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
+
+Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEszZnJzTXMwUmZ1ZDN3M1ViMEZlN240bFpDLS13clBRMTh1NXlzcnlTVzlnSnhkVk1NVmxFcDRmX1cyVEkzcE5Kcnl3SklPa0dHbDVtUl9GZGg1ZVktMnRWc0ktbkY1QjVEeFdOYVhjUHd2S0ltOWNDZW5yV2VwbWdKcUtfUjZTZ1ZIZEJrWHlvdkNkZGxudkpXNnNZZnFQcEV1SjZ6a29EaGc1cHFFVUw5QkhrMm1OX25lU1Q3Q1BuWUdwYnfSAcsBQVVfeXFMTnZaYVpvOWJDTEYwSHhpM1VZc3lZd1FzM3hjZjUwU2RfWmlZV1M4LUV3MVhIb1hMX3NSYVRqS2JQTzlBR0FXNlNmbEZPQlNoa0s5Qldpanh4WmlsVkxyakpQelFhQjJUQ2lSMFRUN3l6aXFsNm9pUEJxblZzenE1Q1otclktNWp3ejY0R2QwcGVGQmhfUEMtYnhtXzRBRTNNR0pMN29TQmxaNmRyYXV4QUl2VDBtOGlIT3BZSmN5Mkl5eExNcTk0VDNRSUU?oc=5)
+
+---
 
 ### [Miasis cutánea: causas, síntomas y claves para prevenirla - El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0ZtSXgxMFNpaWdVSFpGREl0WXFuZ1JYU0Rkcy1OWTJ3Q19yNFFTRlhlSGlhV0tRdFhWTWdyYkRDalpLTHF1RXZFMXNVc254cExCRWM4OXoxQjMwVnRqaDg2UlZvS01RaG92RWVsUC1idnBJRE9lcWhlbkcwUlFGalBjeFZhcm92cnFFV2RZMFnSAZMBQVVfeXFMUExZVmtGbUl4MTBTaWlnVUhaRkRJdFlxbmdSWFNEZHMtTlkyd0NfcjRRU0ZYZUhpYVdLUXRYVk1ncmJEQ2paS0xxdUV2RTFzVXNueHBMQkVjODl6MUIzMFZ0amg4NlJWb0tNUWhvdkVlbFAtYnZwSURPZXFoZW5HMFJRRmpQY3hWYXJvdnJxRVdkWTBZ?oc=5)
 

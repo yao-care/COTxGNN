@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Biperiden
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
+
+---
+
+### [SPY: the exit plan comes before the entry, here's why para AMEX:SPY de quantsignals_alpha](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FlU2dqX0tnb1h6NVZwWmF6WDR6OEUzYllMb0l3ZEJaWnJZaGRkRkEwcmpWY2xnc1RrYmJMTVJmVnd4TXZsWFVpNTJKWFNPekp3X1NyZGpyWEpEZnJESUtHUVZ3Q01lVGZaOXJPQU9RbmptZURtbmFtMzVjMk1lNTJBWnlQZUtMZ3hBZG81WHBIMW51amVBcVdndmhlZGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FlU2dqX0tnb1h6NVZwWmF6WDR6OEUzYllMb0l3ZEJaWnJZaGRkRkEwcmpWY2xnc1RrYmJMTVJmVnd4TXZsWFVpNTJKWFNPekp3X1NyZGpyWEpEZnJESUtHUVZ3Q01lVGZaOXJPQU9RbmptZURtbmFtMzVjMk1lNTJBWnlQZUtMZ3hBZG81WHBIMW51amVBcVdndmhlZGc?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cU
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZmeEZhM3RqOWxPRmk3UVhIX0dmdmZybjMtLUlKV3Z1TzY2ZS0xTDN3VGZERVZ1Y3RYNjdrQnBvZllaZWpjTV9DcGtOUmI0b1REb1dtV21JbHh6d2haN3NvbGNKQzlZd1RQUTE5MFNDZ09sR05TVW96Ql9WLTUwalFnR3prRGFMLUhIS1FMb2V1VnF6ZDlwMWRoXy1rY2dCMEV5OWF1cXBEeGh3cm5NOHNpYmpZZ0ladk1NcTFtQQ?oc=5) · [Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1FVeUtQTGNpMHRUVmhvS2RtVDZlWlEza0NxZVBucUdiLTFpOWhqLVBBTzZlN1hTaVdfUDFXZFBGVFJHZE9kQUluNXpEZUFRZExaT2Nla2NQYzZVN3JBaEdFbHI4MWszREozVUtmbkNTVE5TbVlhYVRXaVJfNDVVRUtxSDlBRFhCemRQTTB3SmcxQjBKT2pETkxuTmNwaTNmaW5lTVE0cmVfa0NiYjJvR3V3?oc=5)
-
----
-
-### [Plan de Choque en Salud supera 50 % de avance: así van los pendientes en medicamentos y tratamientos - La Voz del Cinaruco](https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUtGX0FYc0RfRWlEWDdDVF9feXVrVDdzTzVhWnZSSmRnMVBnLWFNTmtKTnN5SWZUaE5sbGxMRFByd0k0WWpSem9NNzRjRVpqN0N2d0gtOVVJVmhuMXFoMTdyTlhrQ21TZjBCMEVmeXFvNUJoTVNyMWRSQVBCN0FmekdjbEFBVURaSFlLdXFidHQ3bTRLZEZxaUJqNU92ZkdXTTVNU2pidHpEem42V2s1QWs2aWR2b183V0dOVGNPNTRYUkFsekE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [La Voz del Cinaruco](https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUtGX0FYc0RfRWlEWDdDVF9feXVrVDdzTzVhWnZSSmRnMVBnLWFNTmtKTnN5SWZUaE5sbGxMRFByd0k0WWpSem9NNzRjRVpqN0N2d0gtOVVJVmhuMXFoMTdyTlhrQ21TZjBCMEVmeXFvNUJoTVNyMWRSQVBCN0FmekdjbEFBVURaSFlLdXFidHQ3bTRLZEZxaUJqNU92ZkdXTTVNU2pidHpEem42V2s1QWs2aWR2b183V0dOVGNPNTRYUkFsekE?oc=5)
 
 ---
 

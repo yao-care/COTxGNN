@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epirubicin. 7 indicaciones predichas."
 permalink: /news/epirubicin/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Epirubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epirubicin?">
-<strong>Epirubicin</strong> tiene actualmente <strong>10 noticias</strong> y 7 indicaciones predichas.
+<strong>Epirubicin</strong> tiene actualmente <strong>11 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Epirubicin con las �
 <p><a href="{{ '/drugs/epirubicin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Leucemia mieloide aguda: reconocer las señales a tiempo puede cambiar el pronóstico - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmxZdmp4dlNGRWVPNW9pdTR1aW9oU254UEZWOURqU3BxdGRiUTNydjROLUdnOVNHbGVZRXktTWc0YWJXaWg2ZlNCQXBsUDcyUUY1aGFvWVVVZG82MUFGN1hLdHRTeHhGQlNsQWMyc0VJNGg2RHdBZ2FmSGpMeXhsZV82S1VfMEVCV3JoQm5Fc3YwY3JNT25uQjFWT1czYXV6eUJmTzhodjFKSTVrX3ZCam1HVm5pbGNsb1HSAb8BQVVfeXFMTk5DbXdlQ25yZVJSYmtJSkliWTV6TEhwd2hQX3lWZU92WFZUZ0RhUnBqdjBWZnRNOVpfUHlTM29sVlM3dlUyLWJBZVhYS3REZVZEQnV3WmFOd1FETGdKQk5MMXJaNU9RQ2xXZ3FyUy1QOHgtWE81TkVnTHVfUERoR1h4Vm1FTklSTUpORTlTWlAtWV9EbmxhY2V1STdlUWhKTURKTUE3QWd5cHMwYWJUN3hpTWREQkE0ZlRyUTVOU2M?oc=5)
 
@@ -78,6 +78,16 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FU1FRM
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [LaCerca.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
+
+---
+
+### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm9ZcDdCejVwcHZvTG1fNllGOXBDLU0yZ2hIbXhVNzUxWlpSWDFlU2JTeU9WdXMwd2xfTmg2N2xTa0lVUUh0b2hxbFJPamMxNmhGeDV5Y1JQMnNOeU5WdlNuWEZTX05ka3pNSTVidWJlT0J6YnJtYXRJTjJYZ2tEYTMtTU14MmlZX1FyYmtaM3R5bkRDckd6X0Fzak9mMTlGSUg3YXVLZEtnR1B1SnBaUXJCRFFuUjdWMlZXTDZXekRybWp5Q0hKLTZmQnlPMHFycnfSAewBQVVfeXFMTkM0eUFfWV9OZmxrQmw5eW4zZjJ1TGFQS2lxcGt4RmY4dm41RGVVVzdZWEltN1hfRXRjZDRQSDJJSjVVQ3pJTzUtaG0zOEhnV2t3dnJfN3VKeUp4ckh5T0RnTlVpMnJJU18tMXVpSEx3WmxEZFBmNFVCM1kxOTRaVVd3VURfYXpjVmRjSFBySmpzeUZQU1lLVnFRbVducFZWUGxiNVVwOG9MRkNWTnFJMEduMjZVbF9lWmNROHJkOVdCQi1LUERIZEwxTzk2VDlCUUR0VDJWdW13b1VNbzlPdnhkS1F5cmhiN195aHA?oc=5)
+
+2026-12-04 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm9ZcDdCejVwcHZvTG1fNllGOXBDLU0yZ2hIbXhVNzUxWlpSWDFlU2JTeU9WdXMwd2xfTmg2N2xTa0lVUUh0b2hxbFJPamMxNmhGeDV5Y1JQMnNOeU5WdlNuWEZTX05ka3pNSTVidWJlT0J6YnJtYXRJTjJYZ2tEYTMtTU14MmlZX1FyYmtaM3R5bkRDckd6X0Fzak9mMTlGSUg3YXVLZEtnR1B1SnBaUXJCRFFuUjdWMlZXTDZXekRybWp5Q0hKLTZmQnlPMHFycnfSAewBQVVfeXFMTkM0eUFfWV9OZmxrQmw5eW4zZjJ1TGFQS2lxcGt4RmY4dm41RGVVVzdZWEltN1hfRXRjZDRQSDJJSjVVQ3pJTzUtaG0zOEhnV2t3dnJfN3VKeUp4ckh5T0RnTlVpMnJJU18tMXVpSEx3WmxEZFBmNFVCM1kxOTRaVVd3VURfYXpjVmRjSFBySmpzeUZQU1lLVnFRbVducFZWUGxiNVVwOG9MRkNWTnFJMEduMjZVbF9lWmNROHJkOVdCQi1LUERIZEwxTzk2VDlCUUR0VDJWdW13b1VNbzlPdnhkS1F5cmhiN195aHA?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 12 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (12)
+
+### [Imágenes y fotos de la serie Little Fires Everywhere](https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5)
+
+2026-12-10
+
+Fuente: [kinoafisha.info](https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5)
+
+---
+
+### [Lewis Hamilton Fires Back After Elon Musk Calls Him a ‘Hypocrite’ Over Views on Gaza](https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWnI3OENTbGtuUWtyejYwd3dEQ3RHdF9qQ1RVN3RKMXpnMDBFeU5yQkpOMzNfNDUtM0dNRFJYOVlMWHBRcnctWk1mVHVHTjZQU2lTb0U0YTVld3kzaW1lemd2M3FGalIybXc?oc=5)
+
+2026-12-10
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWnI3OENTbGtuUWtyejYwd3dEQ3RHdF9qQ1RVN3RKMXpnMDBFeU5yQkpOMzNfNDUtM0dNRFJYOVlMWHBRcnctWk1mVHVHTjZQU2lTb0U0YTVld3kzaW1lemd2M3FGalIybXc?oc=5)
+
+---
 
 ### [Pitchside Angle: José Castillo fires Chivas into Apertura 2026 final](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5)
 
 2026-12-08
 
-Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEtVN2oyVFJyRDNkTVJRTVJDc25xU21NNEFYaktDaXlPVTBQa1RVUl83NWZUeDhra1BTUm43UWlUOE5oUnFNdHJPcWxKMmNPTF9kdm5mbE1lYlZLTWZFZHVWUWZJdjB5SUJZNFBwb2RFOGVXLTJMVFlrVkNsaWZmcERjTk92c19wamhtWElNYVZRVVlJckVaSTluQlRDWXFvZ0xXTTZRcVc5U1FMT1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJMbjdwdVFCZFMtUFJuNDhNeUZ2SmY4Yjc0UEVoZ1ZRSGxBSHZoc1R3UlJlYUxuYlYxc0VSSjJ2TU1lSW93TU8wSE5tZ2lCSDNfenVmVXppVE41MEMyQV8tQW1KZzlYRGxKQkpydlFJOHp3TmJQV3VNTnJJRllRbDdLRlVZOW9wU2YyLWxYQ2xzU2ZSRzZ6Z2dSQzFxSUlVVUdfMVM3R0s0ZmtaTFVQTzZOYkFfUmpDMjZDdW9KcEVueGpIbVY4?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0o2T2JhQmxtZURTdnJPYUZvLU1waFd4VEdSRWI2aTNkaDdmRkZDQ1BEUzNmb211eEtFWDBRR29YSHBXOWlUbDFaU2hjaEMwTWR4Qnd6dHlyZUxscE5xaFRiM3N6dXYwVWYzWlpMNnotS0RJT0gxaXBFN1pvZk1wT1JQSEpuRzJnMXg0SjlEaXh6dVBEWUNhd2NCeWNOOGh6LXp4RUs3dFRTTm1ST0E?oc=5)
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0o2T2JhQmxtZURTdnJPYUZvLU1waFd4VEdSRWI2aTNkaDdmRkZDQ1BEUzNmb211eEtFWDBRR29YSHBXOWlUbDFaU2hjaEMwTWR4Qnd6dHlyZUxscE5xaFRiM3N6dXYwVWYzWlpMNnotS0RJT0gxaXBFN1pvZk1wT1JQSEpuRzJnMXg0SjlEaXh6dVBEWUNhd2NCeWNOOGh6LXp4RUs3dFRTTm1ST0E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEtVN2oyVFJyRDNkTVJRTVJDc25xU21NNEFYaktDaXlPVTBQa1RVUl83NWZUeDhra1BTUm43UWlUOE5oUnFNdHJPcWxKMmNPTF9kdm5mbE1lYlZLTWZFZHVWUWZJdjB5SUJZNFBwb2RFOGVXLTJMVFlrVkNsaWZmcERjTk92c19wamhtWElNYVZRVVlJckVaSTluQlRDWXFvZ0xXTTZRcVc5U1FMT1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJMbjdwdVFCZFMtUFJuNDhNeUZ2SmY4Yjc0UEVoZ1ZRSGxBSHZoc1R3UlJlYUxuYlYxc0VSSjJ2TU1lSW93TU8wSE5tZ2lCSDNfenVmVXppVE41MEMyQV8tQW1KZzlYRGxKQkpydlFJOHp3TmJQV3VNTnJJRllRbDdLRlVZOW9wU2YyLWxYQ2xzU2ZSRzZ6Z2dSQzFxSUlVVUdfMVM3R0s0ZmtaTFVQTzZOYkFfUmpDMjZDdW9KcEVueGpIbVY4?oc=5)
 
 ---
 

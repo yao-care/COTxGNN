@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagiline. 6 indicaciones predichas."
 permalink: /news/rasagiline/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Rasagiline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rasagiline?">
-<strong>Rasagiline</strong> tiene actualmente <strong>30 noticias</strong> y 6 indicaciones predichas.
+<strong>Rasagiline</strong> tiene actualmente <strong>31 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Rasagiline con las �
 <p><a href="{{ '/drugs/rasagiline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (31)
 
 ### [El nuevo plan de estudios de Farmacia incorpora contenidos en genética, inmunología y farmacoeconomía](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
 
@@ -47,6 +47,16 @@ Esta página combina las indicaciones predichas por IA para Rasagiline con las �
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
+
+---
+
+### [SPY: the exit plan comes before the entry, here's why para AMEX:SPY de quantsignals_alpha](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FlU2dqX0tnb1h6NVZwWmF6WDR6OEUzYllMb0l3ZEJaWnJZaGRkRkEwcmpWY2xnc1RrYmJMTVJmVnd4TXZsWFVpNTJKWFNPekp3X1NyZGpyWEpEZnJESUtHUVZ3Q01lVGZaOXJPQU9RbmptZURtbmFtMzVjMk1lNTJBWnlQZUtMZ3hBZG81WHBIMW51amVBcVdndmhlZGc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FlU2dqX0tnb1h6NVZwWmF6WDR6OEUzYllMb0l3ZEJaWnJZaGRkRkEwcmpWY2xnc1RrYmJMTVJmVnd4TXZsWFVpNTJKWFNPekp3X1NyZGpyWEpEZnJESUtHUVZ3Q01lVGZaOXJPQU9RbmptZURtbmFtMzVjMk1lNTJBWnlQZUtMZ3hBZG81WHBIMW51amVBcVdndmhlZGc?oc=5)
 
 ---
 

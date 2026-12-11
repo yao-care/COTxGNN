@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Methotrexate. 7 indicaciones predichas."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Methotrexate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Methotrexate?">
-<strong>Methotrexate</strong> tiene actualmente <strong>2 noticias</strong> y 7 indicaciones predichas.
+<strong>Methotrexate</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Methotrexate con las
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [El mercadillo solidario de Torquemada recauda fondos para la investigación del rabdomiosarcoma - El Norte de Castilla](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQ1YU5kTk5tN1Z1d3o0RzNkZG0xYWxxel9zSG1abzRUeDAyZmdKWG9IM3NjRmxGWHVWZHhGbUFENGV6VW9ZLU1iLXhNZ2twYzJxZDU0Sllta21mNmo4WXpGeUdIWl9JdGhoaVNFcDBmSWtJcGtfQTRLZDZsUzFjLTB3N3lscFNxdzVycXowTUREZktUc0VUVmc5RUtvQm82NkpuWkNCX1o2bWdwb0tWN2tmZ2pkbzluY2ZMNXJ5RXcyeTlXSW9wbXkzQXVVSU5QVGtwZnlRSHbSAd4BQVVfeXFMTkszNnl1X0xza1ZjLVlsVEZEdDVOdkxjYWVxTVQ5eWdnNHE2d2xocERjaVFDa3J5cm1uQzIwbG52Zzl0bW9nTTNUS081X09NQUR5RFNBOHBCSTh2U05YUWtqcGozZ0VBWlo4NWJpQ2t0WEtWWEpkd0JUQmtwQXIwdDRNVUdvVmVSRVo2enZxbnY0VXFtVS1IdjNOSUlPeHlJYkc5Q0E4OFlzaUdmMVhuMFNwTy1yTmExbUNkcG5kQ25UalZid0JaWlh3enN0WnFKS25FM29RXzBDZUFzb1pR?oc=5)
 
@@ -48,6 +48,16 @@ Esta página combina las indicaciones predichas por IA para Methotrexate con las
 <span class="news-basis">Relación: “Rabdomiosarcoma” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L5)</span>
 
 Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQ1YU5kTk5tN1Z1d3o0RzNkZG0xYWxxel9zSG1abzRUeDAyZmdKWG9IM3NjRmxGWHVWZHhGbUFENGV6VW9ZLU1iLXhNZ2twYzJxZDU0Sllta21mNmo4WXpGeUdIWl9JdGhoaVNFcDBmSWtJcGtfQTRLZDZsUzFjLTB3N3lscFNxdzVycXowTUREZktUc0VUVmc5RUtvQm82NkpuWkNCX1o2bWdwb0tWN2tmZ2pkbzluY2ZMNXJ5RXcyeTlXSW9wbXkzQXVVSU5QVGtwZnlRSHbSAd4BQVVfeXFMTkszNnl1X0xza1ZjLVlsVEZEdDVOdkxjYWVxTVQ5eWdnNHE2d2xocERjaVFDa3J5cm1uQzIwbG52Zzl0bW9nTTNUS081X09NQUR5RFNBOHBCSTh2U05YUWtqcGozZ0VBWlo4NWJpQ2t0WEtWWEpkd0JUQmtwQXIwdDRNVUdvVmVSRVo2enZxbnY0VXFtVS1IdjNOSUlPeHlJYkc5Q0E4OFlzaUdmMVhuMFNwTy1yTmExbUNkcG5kQ25UalZid0JaWlh3enN0WnFKS25FM29RXzBDZUFzb1pR?oc=5)
+
+---
+
+### [Linfoma de Hodgkin: células CAR T con un GPS celular](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjltYUNGN280bG94RGZqWHU5V2NLb3lTcXBjMDJMUm04U3M2WVk5Z1hjTHk4dTZuaHB0OE9NTThjVFVGZHJzSFBFbllEb3pnUWEwOU5vWXVBS010MGZDZTQ1VTVhTHRJRjctTzZQMktLTjZDaVcyRGcxbVNFaFRUMjhLSnJxdDNpX3EtUzVpSUE2ZlRScUVKWFFhdU5wNnhmelBzTmVON0ludG5GR0ZkdmwtejA0U0JReXMw0gHAAUFVX3lxTE9SLXc4ZlNCUlBvN1ZvUGllU25wVHN2REFXQUxhYlpzX19GTjhXOW1WQk1ZZlc0UTBkQWJTUWl3cmdLaXdIZ3VHN1l1X0Y2Wlp4UHdReHBjNXNRaFhIcjBPZXQxb0l4MXY1NmpJdzRJT1RnekNsY2ltcXFXXzFoR1pEUUVJbTB3c1hQckw4ZFlmX05TdkwyN1ptLThoOEN6aTN5azVJS21IaVNfVE44RVRLLWUyRkprSlZSLURkVGRneQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">Linfoma de Hodgkin</span>
+
+<span class="news-basis">Relación: “Linfoma de Hodgkin” → indicación predicha «Linfoma de Hodgkin (Hodgkins lymphoma)» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjltYUNGN280bG94RGZqWHU5V2NLb3lTcXBjMDJMUm04U3M2WVk5Z1hjTHk4dTZuaHB0OE9NTThjVFVGZHJzSFBFbllEb3pnUWEwOU5vWXVBS010MGZDZTQ1VTVhTHRJRjctTzZQMktLTjZDaVcyRGcxbVNFaFRUMjhLSnJxdDNpX3EtUzVpSUE2ZlRScUVKWFFhdU5wNnhmelBzTmVON0ludG5GR0ZkdmwtejA0U0JReXMw0gHAAUFVX3lxTE9SLXc4ZlNCUlBvN1ZvUGllU25wVHN2REFXQUxhYlpzX19GTjhXOW1WQk1ZZlc0UTBkQWJTUWl3cmdLaXdIZ3VHN1l1X0Y2Wlp4UHdReHBjNXNRaFhIcjBPZXQxb0l4MXY1NmpJdzRJT1RnekNsY2ltcXFXXzFoR1pEUUVJbTB3c1hQckw4ZFlmX05TdkwyN1ptLThoOEN6aTN5azVJS21IaVNfVE44RVRLLWUyRkprSlZSLURkVGRneQ?oc=5)
 
 ---
 

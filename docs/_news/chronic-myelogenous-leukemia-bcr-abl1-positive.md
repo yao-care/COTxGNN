@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,21 @@ Esta página reúne las últimas noticias de salud sobre «leucemia mieloide cr�
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
 
 ### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
 
 2026-12-04
 
 Fuente: [LaCerca.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
+
+---
+
+### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm9ZcDdCejVwcHZvTG1fNllGOXBDLU0yZ2hIbXhVNzUxWlpSWDFlU2JTeU9WdXMwd2xfTmg2N2xTa0lVUUh0b2hxbFJPamMxNmhGeDV5Y1JQMnNOeU5WdlNuWEZTX05ka3pNSTVidWJlT0J6YnJtYXRJTjJYZ2tEYTMtTU14MmlZX1FyYmtaM3R5bkRDckd6X0Fzak9mMTlGSUg3YXVLZEtnR1B1SnBaUXJCRFFuUjdWMlZXTDZXekRybWp5Q0hKLTZmQnlPMHFycnfSAewBQVVfeXFMTkM0eUFfWV9OZmxrQmw5eW4zZjJ1TGFQS2lxcGt4RmY4dm41RGVVVzdZWEltN1hfRXRjZDRQSDJJSjVVQ3pJTzUtaG0zOEhnV2t3dnJfN3VKeUp4ckh5T0RnTlVpMnJJU18tMXVpSEx3WmxEZFBmNFVCM1kxOTRaVVd3VURfYXpjVmRjSFBySmpzeUZQU1lLVnFRbVducFZWUGxiNVVwOG9MRkNWTnFJMEduMjZVbF9lWmNROHJkOVdCQi1LUERIZEwxTzk2VDlCUUR0VDJWdW13b1VNbzlPdnhkS1F5cmhiN195aHA?oc=5)
+
+2026-12-04
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQm9ZcDdCejVwcHZvTG1fNllGOXBDLU0yZ2hIbXhVNzUxWlpSWDFlU2JTeU9WdXMwd2xfTmg2N2xTa0lVUUh0b2hxbFJPamMxNmhGeDV5Y1JQMnNOeU5WdlNuWEZTX05ka3pNSTVidWJlT0J6YnJtYXRJTjJYZ2tEYTMtTU14MmlZX1FyYmtaM3R5bkRDckd6X0Fzak9mMTlGSUg3YXVLZEtnR1B1SnBaUXJCRFFuUjdWMlZXTDZXekRybWp5Q0hKLTZmQnlPMHFycnfSAewBQVVfeXFMTkM0eUFfWV9OZmxrQmw5eW4zZjJ1TGFQS2lxcGt4RmY4dm41RGVVVzdZWEltN1hfRXRjZDRQSDJJSjVVQ3pJTzUtaG0zOEhnV2t3dnJfN3VKeUp4ckh5T0RnTlVpMnJJU18tMXVpSEx3WmxEZFBmNFVCM1kxOTRaVVd3VURfYXpjVmRjSFBySmpzeUZQU1lLVnFRbVducFZWUGxiNVVwOG9MRkNWTnFJMEduMjZVbF9lWmNROHJkOVdCQi1LUERIZEwxTzk2VDlCUUR0VDJWdW13b1VNbzlPdnhkS1F5cmhiN195aHA?oc=5)
 
 ---
 

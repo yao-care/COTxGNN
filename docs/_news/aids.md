@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 25 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 27 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>25 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
 
 ### [UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA](https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5)
 
@@ -48,11 +48,27 @@ Fuente: [ElCato.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTJDd0
 
 ---
 
+### [El objetivo de acabar con el SIDA: Un camino aún plagado de obstáculos.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2tHMEdkeHBKYmtPWEVybFBNOXRYOUkxTkV4aU13REVBdFlxaTN5a0RueWZYM3lmS24zeFd1NlJRTkFLUmlnWmtJYjU4SzRqRVFQc3BPNUViRzFpendBV2M1WU5OYmtpcmI5V0FMN3VKQ2xubjBYU012b0tseGhYSk5ocnBpdw?oc=5)
+
+2026-12-06
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2tHMEdkeHBKYmtPWEVybFBNOXRYOUkxTkV4aU13REVBdFlxaTN5a0RueWZYM3lmS24zeFd1NlJRTkFLUmlnWmtJYjU4SzRqRVFQc3BPNUViRzFpendBV2M1WU5OYmtpcmI5V0FMN3VKQ2xubjBYU012b0tseGhYSk5ocnBpdw?oc=5)
+
+---
+
 ### [Impacto global y nacional de la mortalidad por enfermedades relacionadas con el sida - IFM Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFd6R1BVM0d5UExpTDA2czcyTTdFdWpyeHIyRV9wWlJxbjFVZy1palZiazJKQ1FobHpRMi1rb0dib0g2ZDh5UTVvY2Y2dldnRmVFY1g5TjdLV3V2SG5rVWQ1MzZHQWRnYWQ2Z245X1N0UlF5cVRzbTctSGlMazl3M21MYVZfWjhPaDI5bHJrdFo0UG1SQU8zYzl2Z3FaVTJBQ3hnMnp3WVlpOXZlZm1hOUVaVXBlZw?oc=5)
 
 2026-12-05
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFd6R1BVM0d5UExpTDA2czcyTTdFdWpyeHIyRV9wWlJxbjFVZy1palZiazJKQ1FobHpRMi1rb0dib0g2ZDh5UTVvY2Y2dldnRmVFY1g5TjdLV3V2SG5rVWQ1MzZHQWRnYWQ2Z245X1N0UlF5cVRzbTctSGlMazl3M21MYVZfWjhPaDI5bHJrdFo0UG1SQU8zYzl2Z3FaVTJBQ3hnMnp3WVlpOXZlZm1hOUVaVXBlZw?oc=5)
+
+---
+
+### [VIH y sida en el mundo: cifras, avances y desafíos a 45 años del inicio de la epidemia - Publimetro México](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV3FQeElSSW85M2ZiQklRVlhMT0Fwdkh0Szl6TU5TVzB0YWI5RTZwa3M3Nk5qZlhUV2FoTzQtaG9FZ1lMRTRxVWVyVVBNcFcxTjFlZEZqTnhINjA2ZnVrcHVWNWxVYnBheVFPQUFUdktpak9OZ3liYzJDejZyR2FoQzlzdDEydV80Nnl4cjBwWHJqSXpwX3Fpd2RNMGk5RXU1WjBmdXZsLUJNNHJMc2YyMENkbkhrZjVPVlEwSWZRZ050ZEZwT2QtYzRjVGpObW11?oc=5)
+
+2026-12-04
+
+Fuente: [Publimetro México](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV3FQeElSSW85M2ZiQklRVlhMT0Fwdkh0Szl6TU5TVzB0YWI5RTZwa3M3Nk5qZlhUV2FoTzQtaG9FZ1lMRTRxVWVyVVBNcFcxTjFlZEZqTnhINjA2ZnVrcHVWNWxVYnBheVFPQUFUdktpak9OZ3liYzJDejZyR2FoQzlzdDEydV80Nnl4cjBwWHJqSXpwX3Fpd2RNMGk5RXU1WjBmdXZsLUJNNHJMc2YyMENkbkhrZjVPVlEwSWZRZ050ZEZwT2QtYzRjVGpObW11?oc=5)
 
 ---
 

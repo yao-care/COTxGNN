@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (14)
+
+### [Imágenes y fotos de la serie Little Fires Everywhere](https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
+
+Fuente: [kinoafisha.info](https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5)
+
+---
+
+### [Lewis Hamilton Fires Back After Elon Musk Calls Him a ‘Hypocrite’ Over Views on Gaza](https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWnI3OENTbGtuUWtyejYwd3dEQ3RHdF9qQ1RVN3RKMXpnMDBFeU5yQkpOMzNfNDUtM0dNRFJYOVlMWHBRcnctWk1mVHVHTjZQU2lTb0U0YTVld3kzaW1lemd2M3FGalIybXc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
+
+Fuente: [IMDb](https://news.google.com/rss/articles/CBMiakFVX3lxTE9GWnI3OENTbGtuUWtyejYwd3dEQ3RHdF9qQ1RVN3RKMXpnMDBFeU5yQkpOMzNfNDUtM0dNRFJYOVlMWHBRcnctWk1mVHVHTjZQU2lTb0U0YTVld3kzaW1lemd2M3FGalIybXc?oc=5)
+
+---
 
 ### [¿Necesidad de mover las piernas al acostarte? Qué es el síndrome de piernas inquietas y cómo abordarlo - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWl2SU1vQjRQbkd4QnRYejRBN1ZyVUJhcTBLTXZSRDIxUFcyRkNNblVaY09ram9EQklodW9YaFdObllMTVpUSDBwZXFEVTZtSWkyNnR6enpNSU5WemZ6MlVGRkJNYWg1Q0xuZTlOUC1lM09fTzRaWTJha0RZOG9iVEtQY3JOaW1ZYWRrVWRzeGZvT0dIU1ZBdnIydVItN2htbkVvOEEyQnRuRU1VM01oRDVPNmRQMVljaGRZX0FDdEZ5TTdJQmNFNzJqclNRY2JnSkwtUk4xWjY3QzE4MnhONGEtc21iTWpzbWdDaUpxeVp3QdIB9wFBVV95cUxQaWZZMUxIaENEM3pIS0JqMFRFV3N4R29WUlRTbkg1RGhidlY0RmtpUVlrb0NiTVM5VkJ3dVdfRHE1dmNjVUpMNEQ5a2Y5MlN6QmhpcHlsaDYzdVBuMjBCemx0Z1ZfQXpwWUdXN041T2Y3d05EUmZ1VlphYThBVjRsSFozWFRtN2J1VlQ2WXhPNmhmWFdTVTdGeDZMWUhvVmpOYVc2RDNRRVA1QldmZ3E2c1lGR0RNRkJnZERrcHp2R3FSUDJlZV9yZXFWODlhdXdqTVU5UWN2V3pfMWhJMXhONW9IbDNQTzVIVlktWUZRbHBpZXpCTXJ3?oc=5)
 
@@ -60,7 +80,7 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi8gF
 
 <span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
 
-Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEtVN2oyVFJyRDNkTVJRTVJDc25xU21NNEFYaktDaXlPVTBQa1RVUl83NWZUeDhra1BTUm43UWlUOE5oUnFNdHJPcWxKMmNPTF9kdm5mbE1lYlZLTWZFZHVWUWZJdjB5SUJZNFBwb2RFOGVXLTJMVFlrVkNsaWZmcERjTk92c19wamhtWElNYVZRVVlJckVaSTluQlRDWXFvZ0xXTTZRcVc5U1FMT1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJMbjdwdVFCZFMtUFJuNDhNeUZ2SmY4Yjc0UEVoZ1ZRSGxBSHZoc1R3UlJlYUxuYlYxc0VSSjJ2TU1lSW93TU8wSE5tZ2lCSDNfenVmVXppVE41MEMyQV8tQW1KZzlYRGxKQkpydlFJOHp3TmJQV3VNTnJJRllRbDdLRlVZOW9wU2YyLWxYQ2xzU2ZSRzZ6Z2dSQzFxSUlVVUdfMVM3R0s0ZmtaTFVQTzZOYkFfUmpDMjZDdW9KcEVueGpIbVY4?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0o2T2JhQmxtZURTdnJPYUZvLU1waFd4VEdSRWI2aTNkaDdmRkZDQ1BEUzNmb211eEtFWDBRR29YSHBXOWlUbDFaU2hjaEMwTWR4Qnd6dHlyZUxscE5xaFRiM3N6dXYwVWYzWlpMNnotS0RJT0gxaXBFN1pvZk1wT1JQSEpuRzJnMXg0SjlEaXh6dVBEWUNhd2NCeWNOOGh6LXp4RUs3dFRTTm1ST0E?oc=5)
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTdOSmN2MzJwQWpPa1pCZHlMd0JBek9ScUYxZU8zNkdMbGw4eDhTVmltYU8xUXdtaEo3OGlYM3ROUGkyb3pZX3N4NGhaRW9oSXQya1U1WFR4QW5NVXBCcVFFUEZYcmM1Q2VRN3hkaVpaZ24wNFBKSUxpQU9zV3pnZ0hUOXBmUy1GTzJ2VDU3Ny1mMnpyV09vcTF5WkJhRk9OQ0FyVC0tem1TOW5la2c?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0o2T2JhQmxtZURTdnJPYUZvLU1waFd4VEdSRWI2aTNkaDdmRkZDQ1BEUzNmb211eEtFWDBRR29YSHBXOWlUbDFaU2hjaEMwTWR4Qnd6dHlyZUxscE5xaFRiM3N6dXYwVWYzWlpMNnotS0RJT0gxaXBFN1pvZk1wT1JQSEpuRzJnMXg0SjlEaXh6dVBEWUNhd2NCeWNOOGh6LXp4RUs3dFRTTm1ST0E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEtVN2oyVFJyRDNkTVJRTVJDc25xU21NNEFYaktDaXlPVTBQa1RVUl83NWZUeDhra1BTUm43UWlUOE5oUnFNdHJPcWxKMmNPTF9kdm5mbE1lYlZLTWZFZHVWUWZJdjB5SUJZNFBwb2RFOGVXLTJMVFlrVkNsaWZmcERjTk92c19wamhtWElNYVZRVVlJckVaSTluQlRDWXFvZ0xXTTZRcVc5U1FMT1E?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSmJMbjdwdVFCZFMtUFJuNDhNeUZ2SmY4Yjc0UEVoZ1ZRSGxBSHZoc1R3UlJlYUxuYlYxc0VSSjJ2TU1lSW93TU8wSE5tZ2lCSDNfenVmVXppVE41MEMyQV8tQW1KZzlYRGxKQkpydlFJOHp3TmJQV3VNTnJJRllRbDdLRlVZOW9wU2YyLWxYQ2xzU2ZSRzZ6Z2dSQzFxSUlVVUdfMVM3R0s0ZmtaTFVQTzZOYkFfUmpDMjZDdW9KcEVueGpIbVY4?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Gota (gout)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Gota (gout). 21 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre Gota (gout). 30 noticias, 5 medicamentos relacionados."
 permalink: /news/gout/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Gota (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Gota (gout)?">
-<strong>Gota (gout)</strong> tiene actualmente <strong>21 noticias</strong> y 5 medicamentos relacionados.
+<strong>Gota (gout)</strong> tiene actualmente <strong>30 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,79 @@ Esta página reúne las últimas noticias de salud sobre «Gota» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (30)
+
+### [Yusef: “Mengíbar fue la gota que colmó el vaso por el desgaste de los viajes” - Melilla Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPalNXX3lrYmhMZzZ4WHdPVVBmbXVMYkp0SnZ0bDY5YjQ4SjBxcGhpZ08yYVNnakNTUVlfUC1BREJESTZxem5BdlFDRVY1Q3BtbzFJNHBOZFFidDBUTzJFdlNXc3MzWjQwUmxZNWFzNWtpYzhhZ0V2VVJIWUpCUTdaSTlpWnFIVGdTSmp5ai11Ri00VXBPN1ZfNWJWNGRseUJUbm5n0gGjAUFVX3lxTE9qU1dfeWtiaExnNnhYd09VUGZtdUxiSnRKdnRsNjliNDhKMHFwaGlnTzJhU2dqQ1NRWV9QLUFEQkRJNnF6bkF2UUNFVjVDcG1vMUk0cE5kUWJ0MFRPMkV2U1dzczNaNDBSbFk1YXM1a2ljOGFnRXZVUkhZSkJRN1pJOWlacUhUZ1NKanlqLXVGLTRVcE83Vl81YlY0ZGx5QlRubmc?oc=5)
+
+2026-12-10
+
+Fuente: [Melilla Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPalNXX3lrYmhMZzZ4WHdPVVBmbXVMYkp0SnZ0bDY5YjQ4SjBxcGhpZ08yYVNnakNTUVlfUC1BREJESTZxem5BdlFDRVY1Q3BtbzFJNHBOZFFidDBUTzJFdlNXc3MzWjQwUmxZNWFzNWtpYzhhZ0V2VVJIWUpCUTdaSTlpWnFIVGdTSmp5ai11Ri00VXBPN1ZfNWJWNGRseUJUbm5n0gGjAUFVX3lxTE9qU1dfeWtiaExnNnhYd09VUGZtdUxiSnRKdnRsNjliNDhKMHFwaGlnTzJhU2dqQ1NRWV9QLUFEQkRJNnF6bkF2UUNFVjVDcG1vMUk0cE5kUWJ0MFRPMkV2U1dzczNaNDBSbFk1YXM1a2ljOGFnRXZVUkhZSkJRN1pJOWlacUhUZ1NKanlqLXVGLTRVcE83Vl81YlY0ZGx5QlRubmc?oc=5)
+
+---
+
+### [Vinculan a proceso al regidor de Santa Lucía del Camino Ader Reyes Méndez por narcomenudeo, mientras la Fiscalía investiga una red de préstamos «gota a gota»](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUGZxV0hYaEhjckN1Vmt6YjNsSlhWcjlPWko3WWQ4RkZkbWZ6QVNIbXZWMGJfZHF2VG1HNkdzU0k1Nmc5ajhPeXJZSXhXcFZjc2IyWm96OTRTUGZCNF9LZUl5R1NWSWtmZjR3dl9PSFg4aDBDLVp6b2xZa25aWS1oNjluaTRTcWJNM3VFUVJOWkk0QWlZWW5haVQybGFfbUFfTm5iZUVsV1ZCTlVYU1REN0RvYVlJNDMtd2p2S0tGaw?oc=5)
+
+2026-12-10
+
+Fuente: [Pagina3](https://news.google.com/rss/articles/CBMivwFBVV95cUxOUGZxV0hYaEhjckN1Vmt6YjNsSlhWcjlPWko3WWQ4RkZkbWZ6QVNIbXZWMGJfZHF2VG1HNkdzU0k1Nmc5ajhPeXJZSXhXcFZjc2IyWm96OTRTUGZCNF9LZUl5R1NWSWtmZjR3dl9PSFg4aDBDLVp6b2xZa25aWS1oNjluaTRTcWJNM3VFUVJOWkk0QWlZWW5haVQybGFfbUFfTm5iZUVsV1ZCTlVYU1REN0RvYVlJNDMtd2p2S0tGaw?oc=5)
+
+---
+
+### [“No llega ni una gota”: reclamos por falta de agua en varios sectores de Machala - Machala Móvil](https://news.google.com/rss/articles/CBMipgFBVV95cUxPajZZZzNfMEJXOW9vWWFPdGdUOWRDZWNlVGxaVGtsY3VkRmhsUjU0MlMzODVGczd4NkRmdmZQYlp3bmZFbEJhZFk2dnBSbUNFNjlJS2NNT3NFOHp4RnhPT0JBSGw5aU80bjlUdXgxSFphN1RRSUFJQUE5bEw3eXhmUDI1Z1JWNHJDcG9vbkpVUnlMR0FwdFctU2JTOGFiNGxTMHZwSFp3?oc=5)
+
+2026-12-10
+
+Fuente: [Machala Móvil](https://news.google.com/rss/articles/CBMipgFBVV95cUxPajZZZzNfMEJXOW9vWWFPdGdUOWRDZWNlVGxaVGtsY3VkRmhsUjU0MlMzODVGczd4NkRmdmZQYlp3bmZFbEJhZFk2dnBSbUNFNjlJS2NNT3NFOHp4RnhPT0JBSGw5aU80bjlUdXgxSFphN1RRSUFJQUE5bEw3eXhmUDI1Z1JWNHJDcG9vbkpVUnlMR0FwdFctU2JTOGFiNGxTMHZwSFp3?oc=5)
+
+---
+
+### [La columna / Apoderamiento de Morena sobre el INE: la gota que derramó el vaso - El Sol de México](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ01JaGhJd2VreG40MjJBbXVkdklKZHNBb3RqVVh6U0NwNGVHSHhZRE9iaDlzanVrcnQ4d2R5RHllZ2cteUw2WVNPdHBqUzNEd1hEU29uVXU2S3Z2bnZSc2ZnR0lfV0hCY0lRZk1FYS1IV3ZONHZtR1VQNWYydWdTTnJNN2ZxdGFkM09Wc3ZzOWk4WEV2V2dkeHMxWjVYNVoyeTh2X1ZpNlQzamNYQXFuWG9jeHE4UEtNcFRTN2l0dmxxZzFBVlF5eGRJRnB5UQ?oc=5)
+
+2026-12-10
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ01JaGhJd2VreG40MjJBbXVkdklKZHNBb3RqVVh6U0NwNGVHSHhZRE9iaDlzanVrcnQ4d2R5RHllZ2cteUw2WVNPdHBqUzNEd1hEU29uVXU2S3Z2bnZSc2ZnR0lfV0hCY0lRZk1FYS1IV3ZONHZtR1VQNWYydWdTTnJNN2ZxdGFkM09Wc3ZzOWk4WEV2V2dkeHMxWjVYNVoyeTh2X1ZpNlQzamNYQXFuWG9jeHE4UEtNcFRTN2l0dmxxZzFBVlF5eGRJRnB5UQ?oc=5)
+
+---
+
+### [Cae exregidor ligado a red de préstamos gota a gota en Oaxaca](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXltR3JsTFZDNGxzaGNKNmRxT2FicDhPYmVjeTRVLUVvNThxWTVMblNkalNtaWpudDcydm9mSmZ3QUx4SHpUWGlhdFNFWGszVXU1UkIxNzUzNjgtbGs4RWptdS10alNKRnVZT3pfSHhRUFl3dkEzU0tRYnhXelptQ1RwUU5qNUhaS2VyMzdFVHNRZ0Q0M0E?oc=5)
+
+2026-12-10
+
+Fuente: [UnoTV](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXltR3JsTFZDNGxzaGNKNmRxT2FicDhPYmVjeTRVLUVvNThxWTVMblNkalNtaWpudDcydm9mSmZ3QUx4SHpUWGlhdFNFWGszVXU1UkIxNzUzNjgtbGs4RWptdS10alNKRnVZT3pfSHhRUFl3dkEzU0tRYnhXelptQ1RwUU5qNUhaS2VyMzdFVHNRZ0Q0M0E?oc=5)
+
+---
+
+### [Evangelina Anderson se mostró sin una gota de maquillaje y su apariencia sorprendió a todos - Vía País](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFMwaFlHOEhfbU5UNXhHOEhYandCZ3VRcXQtSGgwSFJsdzV2TVpJQnh1UXJ5UjBuNmwzX0FjaHdKanIyOW9jQm12RmVIX0xQODFvVFhJTUU2T3ZDVUlidmxVN3BOMF9kcVRhZTZPMElXSGNFRGVHTHVmdF9CQ0NucTVQX1pSUGE3ODZxSl9xVklLM2ozS25NNkFUbTVlcTZpc2RhZUVSVWEtLTNiTzdPSmFRZUdHdExXQ1FnRndR?oc=5)
+
+2026-12-10
+
+Fuente: [Vía País](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFMwaFlHOEhfbU5UNXhHOEhYandCZ3VRcXQtSGgwSFJsdzV2TVpJQnh1UXJ5UjBuNmwzX0FjaHdKanIyOW9jQm12RmVIX0xQODFvVFhJTUU2T3ZDVUlidmxVN3BOMF9kcVRhZTZPMElXSGNFRGVHTHVmdF9CQ0NucTVQX1pSUGE3ODZxSl9xVklLM2ozS25NNkFUbTVlcTZpc2RhZUVSVWEtLTNiTzdPSmFRZUdHdExXQ1FnRndR?oc=5)
+
+---
+
+### [Regidor de Santa Lucía queda en prisión preventiva; lo investigan por préstamos “gota a gota” - La Nigua](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVY2bnNuYm5hMDc2aGRlaFZaMExJUEhIdDc1LXNDaXI4czROTHVtaFVvN3o5ZWYzU0NGaDVBbi1Tb2I5c25wdTJkUDJJb21iWGZwWXhjN0dSU1lmVEZQLVpoeVp6dVpPZHNBcVllT0R0RGxTMTE0d1FKUHJWNC1PZW1lZGVPRnRCdmRvb2VCVDFIOFZERnJNZy1FempnRnFmVDlpYk9xZnd2Q25BaGpOdE5oS1A?oc=5)
+
+2026-12-10
+
+Fuente: [La Nigua](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVY2bnNuYm5hMDc2aGRlaFZaMExJUEhIdDc1LXNDaXI4czROTHVtaFVvN3o5ZWYzU0NGaDVBbi1Tb2I5c25wdTJkUDJJb21iWGZwWXhjN0dSU1lmVEZQLVpoeVp6dVpPZHNBcVllT0R0RGxTMTE0d1FKUHJWNC1PZW1lZGVPRnRCdmRvb2VCVDFIOFZERnJNZy1FempnRnFmVDlpYk9xZnd2Q25BaGpOdE5oS1A?oc=5)
+
+---
+
+### [“Garroteras o gota a gota”: ANDE sale a defender la Caja de ANDE del proyecto de Villalobos - Culturacr.net](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tZ0tOYXZoUUhHRWx1Q3ZNcF8xX2pRVnQ5LV81TEZVZkNYcTBZTndEVUpZTEYtUktwNnpremtBVEJXOVhtbno4QThtZW51eW9YTzVrMklGVHNfanRjc3BkWXBfRlBZZ9IBa0FVX3lxTFBsOGdTekd3VUI2T0kzcVp1ZFdhaGJxMUVSak5VQWRaRjJPQ05zekhnOHRoWUVENGFDSDFIeDlNcFM3VWlhNEJuY2FXVlV4WVp4OEZFNU9YR19YNUh2djg4dzZvZG1sd290RG1Z?oc=5)
+
+2026-12-10
+
+Fuente: [Culturacr.net](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tZ0tOYXZoUUhHRWx1Q3ZNcF8xX2pRVnQ5LV81TEZVZkNYcTBZTndEVUpZTEYtUktwNnpremtBVEJXOVhtbno4QThtZW51eW9YTzVrMklGVHNfanRjc3BkWXBfRlBZZ9IBa0FVX3lxTFBsOGdTekd3VUI2T0kzcVp1ZFdhaGJxMUVSak5VQWRaRjJPQ05zekhnOHRoWUVENGFDSDFIeDlNcFM3VWlhNEJuY2FXVlV4WVp4OEZFNU9YR19YNUh2djg4dzZvZG1sd290RG1Z?oc=5)
+
+---
+
+### [Una gota de esperanza para la humanidad: Abu Dabi acoge la tercera Conferencia del Agua de la ONU](https://news.google.com/rss/articles/CBMirwFBVV95cUxOclFmdzNaNm5MYkxiaDk2cWNKaktacFJpRDE5THpsMV94THB1Nk00c2k1TVhTYnUwRFgwMFc5TndINjl2MUtNQVh0a1RTeWJlNkJZcUxhM1kxd0hoNkxoM1YyQi1qYU1wcEQzTVJ2R1Vmb0pDTzExclVCWnV1QkxNendyWnQzbVZ2YUpueHBSTDUybWdYMHdXMzZUQW9FeVZnSThLSGlucE1HdnRUV29n0gG0AUFVX3lxTE5vQVlRbmRxb2NqdnhnWXM4X1pqemhHd21FUFNINk13X01NY2ZNY0c5RWJKUk1aMnBmOTg0NWd6TUw2SlA5Z2ZDR2NLZGhjRmVRV3FBa2NjN3Q0T3JTZWhDN0M2NlE5VEdkbEZ3MGJTaUZSbS1fSVBoRU9tLUJvUkRHVk5ORUZ2ejA4MFVxVHJ3REJNRlJBQVNzbzRVSGkxaWdGVlNLWlMyTF91SE1zWVFRN1QtTw?oc=5)
+
+2026-12-10
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxOclFmdzNaNm5MYkxiaDk2cWNKaktacFJpRDE5THpsMV94THB1Nk00c2k1TVhTYnUwRFgwMFc5TndINjl2MUtNQVh0a1RTeWJlNkJZcUxhM1kxd0hoNkxoM1YyQi1qYU1wcEQzTVJ2R1Vmb0pDTzExclVCWnV1QkxNendyWnQzbVZ2YUpueHBSTDUybWdYMHdXMzZUQW9FeVZnSThLSGlucE1HdnRUV29n0gG0AUFVX3lxTE5vQVlRbmRxb2NqdnhnWXM4X1pqemhHd21FUFNINk13X01NY2ZNY0c5RWJKUk1aMnBmOTg0NWd6TUw2SlA5Z2ZDR2NLZGhjRmVRV3FBa2NjN3Q0T3JTZWhDN0M2NlE5VEdkbEZ3MGJTaUZSbS1fSVBoRU9tLUJvUkRHVk5ORUZ2ejA4MFVxVHJ3REJNRlJBQVNzbzRVSGkxaWdGVlNLWlMyTF91SE1zWVFRN1QtTw?oc=5)
+
+---
 
 ### [La guerra del 'gota a gota' en Brasil que terminó con el asesinato de colombiano prófugo en Sao Paulo - El Tiempo](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU19IQ1hlMGYwNXpfNHN5Q1FzbEJITEMxY282S3habFpHS0FtRjFhU1V4QVpxei1nVXpjUXZOSUViUlMtaVJPYlVSbzUwZHJNaDBNOUlTaklaQVdVdnlxYkZaczZYUVFReDhrMGFGU3VZRGE1eVg2SnJqWHBla21Pb01uVGVIX25qemtQaHAyb1lxNmpMVEJxY3JVTDFkLWp0NTBKT2ZfLS13Zmp1RzZXekpKd1lFTTZ2REJXS1JqRVJUdjdrZC1fSzUwUklHNUtBejdUQkJia0ZmVUQxUHdxM2hCLTBzZ01T?oc=5)
 
