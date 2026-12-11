@@ -1,0 +1,46 @@
+---
+layout: default
+title: "Noticias sobre tabaquismo (nicotine dependence)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 1 noticias, 1 medicamentos relacionados."
+permalink: /news/nicotine-dependence/
+last_modified_at: 2026-12-11
+---
+
+# Noticias sobre tabaquismo (nicotine dependence)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (1)
+
+### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
+
+2026-12-10
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

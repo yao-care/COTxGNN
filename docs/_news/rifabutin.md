@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifabutin?">
-<strong>Rifabutin</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifabutin</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [Empresas.- La EMA da visto bueno condicional a 'Yorlivi' para colangitis esclerosante primaria de conductos grandes](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemR6TWdtQlVYRlNxRkpaaEpZSTJvQnJ4OE9YbmxraDFTZkNuUklVQnNCMG5mT2VsT3JSQVFOVEdRZGFCSTYzNXRHWmFvclRYaHFoNDlPSzNBRXdNYW5yczhaQ3RXaXU4SW1tVHR1UEdPY2t1TW5LaXYxa0F1dFA1Mm5jMzhfZ1ZqSDU1ZENFMUFSUUFTbUxuRTlqTUtSb0FrdWJXbXBqQ3I0dzN1bmZMY3VndXl3OFB4Tno5Vzk0UVJIOV9WdzNCZjhxcTNCXzFuQUpWUkpBY0RYcWtBaUFYNVlvTzNXTWFUSld0amlZdDJfdWM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Colangitis esclerosante</span>
+
+<span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemR6TWdtQlVYRlNxRkpaaEpZSTJvQnJ4OE9YbmxraDFTZkNuUklVQnNCMG5mT2VsT3JSQVFOVEdRZGFCSTYzNXRHWmFvclRYaHFoNDlPSzNBRXdNYW5yczhaQ3RXaXU4SW1tVHR1UEdPY2t1TW5LaXYxa0F1dFA1Mm5jMzhfZ1ZqSDU1ZENFMUFSUUFTbUxuRTlqTUtSb0FrdWJXbXBqQ3I0dzN1bmZMY3VndXl3OFB4Tno5Vzk0UVJIOV9WdzNCZjhxcTNCXzFuQUpWUkpBY0RYcWtBaUFYNVlvTzNXTWFUSld0amlZdDJfdWM?oc=5)
+
+---
 
 ### [El Tomba, el Lobo y la Lepra ya saben cuándo comienza el Apertura 2027 - Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
 

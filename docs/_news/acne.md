@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 7 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 8 noticias, 11 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>7 noticias</strong> y 11 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>8 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Acné, filtros y autoestima: la presión de verse perfectos - Fundación Valle del Lili](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW9lMGpkWld5VExnd1pxazZXTmVCcWNTLUNDVkZ1UmxNTC0zOGJJQXRhZWxSMlBuWmZSWGo4a3dsSTZ1S2tXREUxYi02ZDF5WHpJaEdPSmhGaFZ2ajZfdVN6TVdjY01QdmoyS1lZZlBHZlJDYkhQdWh5Z0wzRlB4VVdiTFVLc3JhcUl0ZzMwYndGdTV1ZUE?oc=5)
+
+2026-12-10
+
+Fuente: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW9lMGpkWld5VExnd1pxazZXTmVCcWNTLUNDVkZ1UmxNTC0zOGJJQXRhZWxSMlBuWmZSWGo4a3dsSTZ1S2tXREUxYi02ZDF5WHpJaEdPSmhGaFZ2ajZfdVN6TVdjY01QdmoyS1lZZlBHZlJDYkhQdWh5Z0wzRlB4VVdiTFVLc3JhcUl0ZzMwYndGdTV1ZUE?oc=5)
+
+---
 
 ### [Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5)
 

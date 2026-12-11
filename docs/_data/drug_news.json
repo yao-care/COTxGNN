@@ -66,12 +66,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 31
+      "count": 35
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 31
+      "count": 35
     }
   ],
   "/drugs/amikacin/": [
@@ -295,12 +295,17 @@
     {
       "url": "/news/baclofen/",
       "title": "Noticias sobre Baclofen",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 24
+    },
+    {
+      "url": "/news/nicotine-dependence/",
+      "title": "Noticias sobre tabaquismo (nicotine dependence)",
+      "count": 1
     }
   ],
   "/drugs/bendamustine/": [
@@ -382,7 +387,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 31
+      "count": 35
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -780,7 +785,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/cobimetinib/": [
@@ -924,7 +929,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/desogestrel/",
@@ -1147,7 +1152,7 @@
     {
       "url": "/news/dupilumab/",
       "title": "Noticias sobre Dupilumab",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
@@ -1159,12 +1164,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 31
+      "count": 35
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 31
+      "count": 35
     }
   ],
   "/drugs/entecavir/": [
@@ -1297,7 +1302,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/fenoterol/": [
@@ -1345,12 +1350,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/fludarabine/": [
@@ -1427,7 +1432,19 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
+    }
+  ],
+  "/drugs/gemfibrozil/": [
+    {
+      "url": "/news/gemfibrozil/",
+      "title": "Noticias sobre Gemfibrozil",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
+      "count": 1
     }
   ],
   "/drugs/glucagon/": [
@@ -1538,7 +1555,7 @@
     {
       "url": "/news/inclisiran/",
       "title": "Noticias sobre Inclisiran",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1548,7 +1565,7 @@
     {
       "url": "/news/potassium-deficiency-disease/",
       "title": "Noticias sobre Deficiencia de potasio (potassium deficiency disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/indacaterol/": [
@@ -1572,6 +1589,11 @@
     {
       "url": "/news/inotersen/",
       "title": "Noticias sobre Inotersen",
+      "count": 2
+    },
+    {
+      "url": "/news/appendicitis/",
+      "title": "Noticias sobre apendicitis (appendicitis)",
       "count": 1
     },
     {
@@ -1649,12 +1671,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ketorolac/": [
@@ -1750,12 +1772,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/loperamide/": [
@@ -1791,14 +1813,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/mebendazole/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/mecasermin/": [
@@ -1897,12 +1919,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Noticias sobre Miconazole",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/midodrine/": [
@@ -2301,6 +2323,18 @@
       "count": 4
     }
   ],
+  "/drugs/piperacillin/": [
+    {
+      "url": "/news/piperacillin/",
+      "title": "Noticias sobre Piperacillin",
+      "count": 1
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
+      "count": 1
+    }
+  ],
   "/drugs/plerixafor/": [
     {
       "url": "/news/plerixafor/",
@@ -2458,12 +2492,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 31
+      "count": 35
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 31
+      "count": 35
     }
   ],
   "/drugs/regorafenib/": [
@@ -2499,12 +2533,17 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
       "count": 9
+    },
+    {
+      "url": "/news/sclerosing-cholangitis/",
+      "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
+      "count": 1
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2516,7 +2555,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/rifampicin/",
@@ -2557,7 +2596,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -2605,12 +2644,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 31
+      "count": 35
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 31
+      "count": 35
     }
   ],
   "/drugs/salbutamol/": [
@@ -2721,12 +2760,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -2789,7 +2828,7 @@
     {
       "url": "/news/thimerosal/",
       "title": "Noticias sobre Thimerosal",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -2799,7 +2838,7 @@
     {
       "url": "/news/potassium-deficiency-disease/",
       "title": "Noticias sobre Deficiencia de potasio (potassium deficiency disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/thiopental/": [

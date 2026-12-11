@@ -44,6 +44,36 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 
 ## Noticias relacionadas (50)
 
+### [Plan de choque en salud supera 632.000 atenciones, pero persisten trabas por deudas de las EPS](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyWXRnWHVIRTJKRHRmQVNPQzQ0YWx5YUdjcnM2RnJ5YTYwTjdtckhQRnJxcVAxSHdGajk3VThzc05kOEU4Rm5BU0pVN01fckFuUEM3XzZaT0M2QjJkUE5OU3EtWHgtNS1oMkcxV25haXAzdXRpRlRYam02dzFmMEhQMWNkVHAzLXQ4blBmUmJ6bTNPX1RwUWxRajJ4a29hU1NXV3JydmJ2eDBrWHlKU2p4aHpIbVFmUTZkckpoMDdISFJETjlUTTA0YW5TS1Iw0gHuAUFVX3lxTE5LSU14bFo1NVJhR2VDbDBmS0wzOVoxXzlQSTVjU05SM21MdlRRbGpJSDdtSC1DQ2lJZ2lnVHRkNzVHQ2pPZTd5aFYyVjV6UzZlYTBsazlFS2h6azJBMnFoNlVRcXlGZ2RtR25JMnB6SExfeWhoTE44TU5rb0Flelk2d1Q4UEJpcjNxQUR1X3RNX1dGMWJDZWtKaS00M05mNncwSEtnNlBiZXFOU0pzUDJYakJIR1MwWWVXZTFuUHZpOTNmeld1UVF5eFp6V3dPRVRvdjcwcVJIbER1VTJVaEFhaEtmdTBPd1ZTVmg4Ync?oc=5)
+
+2026-12-11 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyWXRnWHVIRTJKRHRmQVNPQzQ0YWx5YUdjcnM2RnJ5YTYwTjdtckhQRnJxcVAxSHdGajk3VThzc05kOEU4Rm5BU0pVN01fckFuUEM3XzZaT0M2QjJkUE5OU3EtWHgtNS1oMkcxV25haXAzdXRpRlRYam02dzFmMEhQMWNkVHAzLXQ4blBmUmJ6bTNPX1RwUWxRajJ4a29hU1NXV3JydmJ2eDBrWHlKU2p4aHpIbVFmUTZkckpoMDdISFJETjlUTTA0YW5TS1Iw0gHuAUFVX3lxTE5LSU14bFo1NVJhR2VDbDBmS0wzOVoxXzlQSTVjU05SM21MdlRRbGpJSDdtSC1DQ2lJZ2lnVHRkNzVHQ2pPZTd5aFYyVjV6UzZlYTBsazlFS2h6azJBMnFoNlVRcXlGZ2RtR25JMnB6SExfeWhoTE44TU5rb0Flelk2d1Q4UEJpcjNxQUR1X3RNX1dGMWJDZWtKaS00M05mNncwSEtnNlBiZXFOU0pzUDJYakJIR1MwWWVXZTFuUHZpOTNmeld1UVF5eFp6V3dPRVRvdjcwcVJIbER1VTJVaEFhaEtmdTBPd1ZTVmg4Ync?oc=5)
+
+---
+
+### [Plan de choque en Salud: MinSalud confirmó avance del 67,5 % en entrega de medicamentos - Canal 1 En vivo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXAxRGtkV3VVMk8zc19DTy1JTVZ0dHZ6bVRxVUtNQ21WR3kxVE5LZ1QxQ0hVaXlEYWlGZVJqRVAxYm0ybS1DS2NTZFBUTkw5eFVOT09EWkZLdnRxU0EzUm5xZW1UQ0o2eUdvejR4Y0RjS2ZpWFhTZTcyS2lONDhJRXFIc2R3NFJIMWZYSEVSaU8zNVotdFZ4TU9FdXl5aVRISjlJWTRncFRkOHprbHhCU0xVaE5aaWhYRDR3cE5jaUlpZ9IBxwFBVV95cUxOZ2NWQlpvU1FOMEtFOERyVXV3cEl5ajVqclF3b2dqeTdXYVIySlo5QkZPMFR5ZlhuUXljQktMOVpubUotTHkxUGEyUTJvV0lRQVlTUDg0dGRUdHJrWVlsbjNKa3B0WkVPUFlDY0RBNkVXOUEzaTY5VW9JeWExS1QyVVRZVU1pbnY2MEhuNVBuVTZodmdLZUpjMENxZUhxdC03bEg2ZzZkbWxlTGVfTUN1aVdnUTFtSXlReHlJaGFQMFVlSDJkWUZB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Canal 1 En vivo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXAxRGtkV3VVMk8zc19DTy1JTVZ0dHZ6bVRxVUtNQ21WR3kxVE5LZ1QxQ0hVaXlEYWlGZVJqRVAxYm0ybS1DS2NTZFBUTkw5eFVOT09EWkZLdnRxU0EzUm5xZW1UQ0o2eUdvejR4Y0RjS2ZpWFhTZTcyS2lONDhJRXFIc2R3NFJIMWZYSEVSaU8zNVotdFZ4TU9FdXl5aVRISjlJWTRncFRkOHprbHhCU0xVaE5aaWhYRDR3cE5jaUlpZ9IBxwFBVV95cUxOZ2NWQlpvU1FOMEtFOERyVXV3cEl5ajVqclF3b2dqeTdXYVIySlo5QkZPMFR5ZlhuUXljQktMOVpubUotTHkxUGEyUTJvV0lRQVlTUDg0dGRUdHJrWVlsbjNKa3B0WkVPUFlDY0RBNkVXOUEzaTY5VW9JeWExS1QyVVRZVU1pbnY2MEhuNVBuVTZodmdLZUpjMENxZUhxdC03bEg2ZzZkbWxlTGVfTUN1aVdnUTFtSXlReHlJaGFQMFVlSDJkWUZB?oc=5)
+
+---
+
+### [Plan de choque en salud: Gobierno reporta avance del 67,5 % en entrega de medicamentos - La FM](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZdk9WdU1qUGhTc21SVlNwODAwRFBtY3piWGh6eDkxR1JiUVVpNThEbWEwRjRPdEk2NHdEbzNmQUxJbWFJMy1sVkhubnEwZEJpaEVEcmF2Tjh3cFhES201WXZ1ejl6UGJvM2tPdmZhSnRFRXg2aWo5MElKLVVQR2tHdGV3Q2FHaE1NSGVMSmV4Zm1PTVNYYWJsckIzakgySVFjRmppYWhiOVVMZGloX3JFWWNpcFd3RjR6MW1zY2U5VTRyNkHSAcYBQVVfeXFMTTZtQlBhRHRfX2pUY1dNbndQWkphdTgza1U0VW5vMFppbFZvbG1OUTFXRDhoaTRMQVE4bVd1T2FvYWxSVVBYWlgzbmxkQTByMGg0NEdBUXNyUDU1Uk56Nkk3WjJtY0g2VEdIVXh6TjZlV081SEIzQnRuSHVoMFNRMXB6Y0k1czBPanE4NTJYNmZUdW9iRkw1dUpIcGVueHJOTmRNd25JbTlCUndLWmNVc0lyY093eW1lU1BwaktkbjBUd3FZOER3?oc=5)
+
+2026-12-10 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [La FM](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZdk9WdU1qUGhTc21SVlNwODAwRFBtY3piWGh6eDkxR1JiUVVpNThEbWEwRjRPdEk2NHdEbzNmQUxJbWFJMy1sVkhubnEwZEJpaEVEcmF2Tjh3cFhES201WXZ1ejl6UGJvM2tPdmZhSnRFRXg2aWo5MElKLVVQR2tHdGV3Q2FHaE1NSGVMSmV4Zm1PTVNYYWJsckIzakgySVFjRmppYWhiOVVMZGloX3JFWWNpcFd3RjR6MW1zY2U5VTRyNkHSAcYBQVVfeXFMTTZtQlBhRHRfX2pUY1dNbndQWkphdTgza1U0VW5vMFppbFZvbG1OUTFXRDhoaTRMQVE4bVd1T2FvYWxSVVBYWlgzbmxkQTByMGg0NEdBUXNyUDU1Uk56Nkk3WjJtY0g2VEdIVXh6TjZlV081SEIzQnRuSHVoMFNRMXB6Y0k1czBPanE4NTJYNmZUdW9iRkw1dUpIcGVueHJOTmRNd25JbTlCUndLWmNVc0lyY093eW1lU1BwaktkbjBUd3FZOER3?oc=5)
+
+---
+
 ### [El nuevo plan de estudios de Farmacia incorpora contenidos en genética, inmunología y farmacoeconomía](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFHTmd2Zkdic29ZYV9nNWpsNWc5Ym1pSVAtOGtCNGdoMHNZQVBORVVHMkV5T0todUNoSHZ0SGwwMjFucTN3VmF3bnRHbFVqY2lHN0J2M3YxQkpZcGNNaHZ3Sk8tZTl0OEt1WlBtc3A3YU4yY1UzTXJVVEJObDlrZ0hZcWJhVGcyanhYY1JIMFBuaHVXUGVlZExWVDVRTkNUTWVUZ2ZNUXV4eF84TzlJWmZ5dw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">PLAN</span>
@@ -511,36 +541,6 @@ Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
----
-
-### [BioSim se inspira en Reino Unido en su Plan Nacional de Biosimilares de 2027](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHphZmxJWnNRd3lJM21UelRfTVAzRTdtcVY0YXZEYmxyQ1NwdklYLWVnUjVHNXZJRXNFVWp2amNTcmRPWm45TXJqcXdITmhtUm0zYzFOckdyZkZBZjh1U1Q2NWFSekhDLWNMWXBHS0t1THRPV3VKSFdPY3JsZnhRblVmZ3FCbzBMNlFlck9vWnJjTm1tYmM4WW5IRTY2eXpmS0V4OFl1MTFHZzh4aHJ6Qg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHphZmxJWnNRd3lJM21UelRfTVAzRTdtcVY0YXZEYmxyQ1NwdklYLWVnUjVHNXZJRXNFVWp2amNTcmRPWm45TXJqcXdITmhtUm0zYzFOckdyZkZBZjh1U1Q2NWFSekhDLWNMWXBHS0t1THRPV3VKSFdPY3JsZnhRblVmZ3FCbzBMNlFlck9vWnJjTm1tYmM4WW5IRTY2eXpmS0V4OFl1MTFHZzh4aHJ6Qg?oc=5)
-
----
-
-### [Tres biotipos cerebrales vinculados al TDAH y ansiedad infantil - Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Consulta Monterrey](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV3l3Q1E1UTAwSVAwbXJwSEZwS200LUp1WnFsbzhObmpueXN0a2xMUm4wZjNaWmxRNW9CRlEtNnVxa01xY0l5RkVHWDZUNlJabjJLcnFQV1laWVEtY3MzOS1LcDFSeG44NG1ib1BHNC1JdmRJRjBOUkpwbXlqSmpNYVdoY0xWQ1owUS1ab25mM05GLXBqZ1U1N0Vn?oc=5)
-
----
-
-### [Identifican 3 biotipos cerebrales detrás del TDAH y la ansiedad en niños - Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZmeEZhM3RqOWxPRmk3UVhIX0dmdmZybjMtLUlKV3Z1TzY2ZS0xTDN3VGZERVZ1Y3RYNjdrQnBvZllaZWpjTV9DcGtOUmI0b1REb1dtV21JbHh6d2haN3NvbGNKQzlZd1RQUTE5MFNDZ09sR05TVW96Ql9WLTUwalFnR3prRGFMLUhIS1FMb2V1VnF6ZDlwMWRoXy1rY2dCMEV5OWF1cXBEeGh3cm5NOHNpYmpZZ0ladk1NcTFtQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Quadratín San Luis Potosí](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZmeEZhM3RqOWxPRmk3UVhIX0dmdmZybjMtLUlKV3Z1TzY2ZS0xTDN3VGZERVZ1Y3RYNjdrQnBvZllaZWpjTV9DcGtOUmI0b1REb1dtV21JbHh6d2haN3NvbGNKQzlZd1RQUTE5MFNDZ09sR05TVW96Ql9WLTUwalFnR3prRGFMLUhIS1FMb2V1VnF6ZDlwMWRoXy1rY2dCMEV5OWF1cXBEeGh3cm5NOHNpYmpZZ0ladk1NcTFtQQ?oc=5) · [Quadratín Tabasco](https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1FVeUtQTGNpMHRUVmhvS2RtVDZlWlEza0NxZVBucUdiLTFpOWhqLVBBTzZlN1hTaVdfUDFXZFBGVFJHZE9kQUluNXpEZUFRZExaT2Nla2NQYzZVN3JBaEdFbHI4MWszREozVUtmbkNTVE5TbVlhYVRXaVJfNDVVRUtxSDlBRFhCemRQTTB3SmcxQjBKT2pETkxuTmNwaTNmaW5lTVE0cmVfa0NiYjJvR3V3?oc=5)
 
 ---
 

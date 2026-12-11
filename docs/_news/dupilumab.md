@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dupilumab. 9 indicaciones predichas."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # Noticias sobre Dupilumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dupilumab?">
-<strong>Dupilumab</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Dupilumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Dupilumab con las ú
 <p><a href="{{ '/drugs/dupilumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [En un estudio se informa que los eventos oculares son poco frecuentes con el dupilumab en el penfigoide ampolloso](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3ZPREE3N05lZ2M1RmhZbDVmQUMySEd3d05NQV9vdDJaNnJJY184UkRMM05tT1IzUG9pblh6WWhjWjFyZ0RPTW1LTVc0TUdlMjY4TUlRelR6Rmt1NHhRNFJaTU9DbTJQWW9lYnV3V3JucnQyOWFHY2x1OFZyMTVLUVMxbkhHMFdmVHRWRjdpalhER3ZQbi1FTXlCbW9VZDNVVC1UdlNoa1E5bHU3MElZTWMza2gyN3JXQXNoS0lsNGR0RVlyT3NaMk5rLVJTdndZNURVNWdEOE5CUQ?oc=5)
+
+2026-12-11 <span class="news-drug-tag">Dupilumab</span>
+
+<span class="news-basis">Relación: “dupilumab” → la noticia menciona este medicamento</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3ZPREE3N05lZ2M1RmhZbDVmQUMySEd3d05NQV9vdDJaNnJJY184UkRMM05tT1IzUG9pblh6WWhjWjFyZ0RPTW1LTVc0TUdlMjY4TUlRelR6Rmt1NHhRNFJaTU9DbTJQWW9lYnV3V3JucnQyOWFHY2x1OFZyMTVLUVMxbkhHMFdmVHRWRjdpalhER3ZQbi1FTXlCbW9VZDNVVC1UdlNoa1E5bHU3MElZTWMza2gyN3JXQXNoS0lsNGR0RVlyT3NaMk5rLVJTdndZNURVNWdEOE5CUQ?oc=5)
+
+---
 
 ### [Bronquiolitis y bronquitis en menores de cinco años: la tasa sube a 416 casos por 100.000 en España y avanzan la gripe y el VRS - Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
 
