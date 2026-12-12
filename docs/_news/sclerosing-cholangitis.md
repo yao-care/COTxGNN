@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre Colangitis esclerosante (sclerosing cholangitis). 1 noticias, 4 medicamentos relacionados."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Colangitis esclerosante (sclerosing cholangitis)
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «Colangitis esclerosan
 
 ## Noticias relacionadas (1)
 
-### [Empresas.- La EMA da visto bueno condicional a 'Yorlivi' para colangitis esclerosante primaria de conductos grandes](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemR6TWdtQlVYRlNxRkpaaEpZSTJvQnJ4OE9YbmxraDFTZkNuUklVQnNCMG5mT2VsT3JSQVFOVEdRZGFCSTYzNXRHWmFvclRYaHFoNDlPSzNBRXdNYW5yczhaQ3RXaXU4SW1tVHR1UEdPY2t1TW5LaXYxa0F1dFA1Mm5jMzhfZ1ZqSDU1ZENFMUFSUUFTbUxuRTlqTUtSb0FrdWJXbXBqQ3I0dzN1bmZMY3VndXl3OFB4Tno5Vzk0UVJIOV9WdzNCZjhxcTNCXzFuQUpWUkpBY0RYcWtBaUFYNVlvTzNXTWFUSld0amlZdDJfdWM?oc=5)
+### [La EMA da visto bueno condicional a 'Yorlivi' para colangitis esclerosante primaria de conductos grandes](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOemR6TWdtQlVYRlNxRkpaaEpZSTJvQnJ4OE9YbmxraDFTZkNuUklVQnNCMG5mT2VsT3JSQVFOVEdRZGFCSTYzNXRHWmFvclRYaHFoNDlPSzNBRXdNYW5yczhaQ3RXaXU4SW1tVHR1UEdPY2t1TW5LaXYxa0F1dFA1Mm5jMzhfZ1ZqSDU1ZENFMUFSUUFTbUxuRTlqTUtSb0FrdWJXbXBqQ3I0dzN1bmZMY3VndXl3OFB4Tno5Vzk0UVJIOV9WdzNCZjhxcTNCXzFuQUpWUkpBY0RYcWtBaUFYNVlvTzNXTWFUSld0amlZdDJfdWM?oc=5)
 
 2026-12-11
 

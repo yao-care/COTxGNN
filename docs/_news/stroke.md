@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>ictus (stroke)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+2026-12-12
+
+Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+---
 
 ### [El padre de Elon Musk sufre un ictus y tiene que ser hospitalizado en Roma](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHpyZ1djVGpuUm1CYjBIYm9TeHlXb2R6UFBwTjhVX3ZmNWZEQm8xRGp2bDdydXk4VllzQ2s0VVJRdzJsLVBxd3F4YWJQOGVkbDA0aXdlUGhpUHQ0LTdCU1JyVkFNSF8yZ3NqdTBoTlR6UVdUdzdxS2tNWjgxajd3YjhiZ2ZhbTFWOVJwRVhsTUE0Y2pINFJ3SlVsdlpXYTJnTlFra0VubHJteGdv?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 14 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (14)
+
+### [Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExocVRyS1BJOHpMa0V2MlE0Z0dadmZjUW4yNGs0eDNoTXp2Y05ueG5TWGxIcEJQbFBkYm5GckdpdTNpVnhPMndXRGp6VnRMYnYyc2FCWXIwVlNGUy1fUjFPM0dNcDVtcjlMT3NsLXBSdS1BT3BqS1ZGV1BDNlRpTWlDaWJqQTRIUW5TRlpqSGtlaEpjWHE0NkRlWUxiMzVWM0VQaGVuVTBWX0U5U0FZSkR5Q1M?oc=5)
+
+2026-12-11
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExocVRyS1BJOHpMa0V2MlE0Z0dadmZjUW4yNGs0eDNoTXp2Y05ueG5TWGxIcEJQbFBkYm5GckdpdTNpVnhPMndXRGp6VnRMYnYyc2FCWXIwVlNGUy1fUjFPM0dNcDVtcjlMT3NsLXBSdS1BT3BqS1ZGV1BDNlRpTWlDaWJqQTRIUW5TRlpqSGtlaEpjWHE0NkRlWUxiMzVWM0VQaGVuVTBWX0U5U0FZSkR5Q1M?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxPblZtQ1NZZnVKMFJkRDRQc05SMW5nS0dodVZTZ3dsTEZTdTlxTUFxbnc4NW5KWWtpbDNhOGFLNkNMS25ZNWVJSEtOREpRWUhTTGRqYUd3ZXM3Wkl2R19RY2NlSVo4M0F2aU9CMUVJclZnTlpCay16amFPQXNlWG1xSWdGdllfLTlJWnNJQzU1dzhTNlhlOTZoS2tpSTV3WG1kX1FkdDg0NExwNUlHRV9nVVhRSWQ?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUnlsYmVyZXRtVUhQREF3Y3V0YktIQ1hqaEh0eEZTS2RlQzdzQW4tS3VQVWpJdTBteFd3N09hTmdubzNnVmZXdk1sWF9FMXN1LV9HTnJuSnEweWZ5MThPc2YwRGhjR0ZZd195MkFYdTFTd0s4aE9nYnloUjJzU1MyVVB5a3I2QVp4ei16cGZPSXdwenVtTjRUVHcxdWFlQVNHcGIxZlRoYTBoSzZMZUVGSFBrSVd6ZUZPTHRFUVc2Q0hURy1EY0hfMTRuLU1Jdw?oc=5)
+
+---
+
+### [Bill Gates Fires Back at Elon Musk Over Accusations of Using Taxpayer Money for His Philanthropy: ‘Our Foundation Has Never Gotten…’](https://news.google.com/rss/articles/CBMilAJBVV95cUxPNGl4bUtuNi1vT21tNV83eWlZSEh4RjBvYWVMdEZkRzhxUmhRclduSGRTTEh5M1dFVFRyVXg2Rl9ZR21tZS02RzczNXJEem00eFNWNFBCb0w5SGExUXhkMnlyNjc0eUkyZnQzQnVyY2p3Z0p2VUdleU14clRrZXFwZlJMVHByQ3AxOXJxV3RmSjJSdDNKMWQxTEdId2U3bFpjRlVwNXpodkxQT3A5Tlg2ZHYwU0s1NVlDR0xvVVNibVJ3RjE2SElVSUk2LWpyaTRCc3AtMXN4SUNSVHlzNmF6eFZZcE80ai03NW9xZ1ZVcG5xd093SmRBWFdfeWo1UmdNYnBZXzQzOFJYRVJMNWR6cm5oV24?oc=5)
+
+2026-12-11
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMilAJBVV95cUxPNGl4bUtuNi1vT21tNV83eWlZSEh4RjBvYWVMdEZkRzhxUmhRclduSGRTTEh5M1dFVFRyVXg2Rl9ZR21tZS02RzczNXJEem00eFNWNFBCb0w5SGExUXhkMnlyNjc0eUkyZnQzQnVyY2p3Z0p2VUdleU14clRrZXFwZlJMVHByQ3AxOXJxV3RmSjJSdDNKMWQxTEdId2U3bFpjRlVwNXpodkxQT3A5Tlg2ZHYwU0s1NVlDR0xvVVNibVJ3RjE2SElVSUk2LWpyaTRCc3AtMXN4SUNSVHlzNmF6eFZZcE80ai03NW9xZ1ZVcG5xd093SmRBWFdfeWo1UmdNYnBZXzQzOFJYRVJMNWR6cm5oV24?oc=5)
+
+---
 
 ### [Imágenes y fotos de la serie Little Fires Everywhere](https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5)
 

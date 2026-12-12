@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bosentan. 8 indicaciones predichas."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bosentan?">
-<strong>Bosentan</strong> tiene actualmente <strong>30 noticias</strong> y 8 indicaciones predichas.
+<strong>Bosentan</strong> tiene actualmente <strong>38 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,87 @@ Esta página combina las indicaciones predichas por IA para Bosentan con las úl
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (38)
+
+### [Jordi Cruz, chef catalán: «Para que el huevo frito quede bueno usando una sola gota de aceite, primero echa agua para comprobar el efecto Leidenfrost y luego no lo toques - The Objective](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1lwNlBMMTBmM2sxY2I5UEFmRXk0bHZEdzJheWZKaWNpN2JTQkk4U19zOTJUR2E1NmhxbDVaNU1JU2ttLXBiS1NhUHJOZzI0MTgtOTlkRXFsY09YY09SaEZTeDE1dHlseDg1T1RHNW9BUllmMG5HVUVNT2hVbWtyMTVlTWN0c0Z2ZmwxTkRROVBiQlpZQXdtZGxvS216VER5UUFES1p3TGVNQlptQ3MxY2ZDc21JelZ4YXhuT0ZDV1lYWGZVZ1pDcDRWYU9wTWpSaGJ2WU1WZnhUSTZ5eVBmVWV2S3JWU1AxZU1wcnMya3l0cHdQR3hsb0xZNTNoM1g0SWpZMGZ1OV9mUnc2UXBDdjYtWnIxUldESG16RGRURGg2X0JtOFBmT0hpT3hISkNMQXRiZHE5d3BOdllvRUlYTUlR0gHCAkFVX3lxTE53WXA2UEwxMGYzazFjYjlQQWZFeTRsdkR3MmF5ZkppY2k3YlNCSThTX3M5MlRHYTU2aHFsNVo1TUlTa20tcGJLU2FQck5nMjQxOC05OWRFcWxjT1hjT1JoRlN4MTV0eWx4ODVPVEc1b0FSWWYwbkdVRU1PaFVta3IxNWVNY3RzRnZmbDFORFE5UGJCWllBd21kbG9LbXpURHlRQURLWndMZU1CWm1DczFjZkNzbUl6VnhheG5PRkNXWVhYZlVnWkNwNFZhT3BNalJoYnZZTVZmeFRJNnl5UGZVZXZLclZTUDFlTXByczJreXRwd1BHeGxvTFk1M2gzWDRJalkwZnU5X2ZSdzZRcEN2Ni1acjFSV0RIbXpEZFREaDZfQm04UGZPSGlPeEhKQ0xBdGJkcTl3cE52WW9FSVhNSVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [The Objective](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1lwNlBMMTBmM2sxY2I5UEFmRXk0bHZEdzJheWZKaWNpN2JTQkk4U19zOTJUR2E1NmhxbDVaNU1JU2ttLXBiS1NhUHJOZzI0MTgtOTlkRXFsY09YY09SaEZTeDE1dHlseDg1T1RHNW9BUllmMG5HVUVNT2hVbWtyMTVlTWN0c0Z2ZmwxTkRROVBiQlpZQXdtZGxvS216VER5UUFES1p3TGVNQlptQ3MxY2ZDc21JelZ4YXhuT0ZDV1lYWGZVZ1pDcDRWYU9wTWpSaGJ2WU1WZnhUSTZ5eVBmVWV2S3JWU1AxZU1wcnMya3l0cHdQR3hsb0xZNTNoM1g0SWpZMGZ1OV9mUnc2UXBDdjYtWnIxUldESG16RGRURGg2X0JtOFBmT0hpT3hISkNMQXRiZHE5d3BOdllvRUlYTUlR0gHCAkFVX3lxTE53WXA2UEwxMGYzazFjYjlQQWZFeTRsdkR3MmF5ZkppY2k3YlNCSThTX3M5MlRHYTU2aHFsNVo1TUlTa20tcGJLU2FQck5nMjQxOC05OWRFcWxjT1hjT1JoRlN4MTV0eWx4ODVPVEc1b0FSWWYwbkdVRU1PaFVta3IxNWVNY3RzRnZmbDFORFE5UGJCWllBd21kbG9LbXpURHlRQURLWndMZU1CWm1DczFjZkNzbUl6VnhheG5PRkNXWVhYZlVnWkNwNFZhT3BNalJoYnZZTVZmeFRJNnl5UGZVZXZLclZTUDFlTXByczJreXRwd1BHeGxvTFk1M2gzWDRJalkwZnU5X2ZSdzZRcEN2Ni1acjFSV0RIbXpEZFREaDZfQm04UGZPSGlPeEhKQ0xBdGJkcTl3cE52WW9FSVhNSVE?oc=5)
+
+---
+
+### [Extorsión en CDMX: llamadas, cobro de piso y préstamos gota a gota mantienen en alerta a ciudadanos - TV Azteca Jalisco](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0dhc3liWW5HNGZPNEx6TVdUNEtaOUJKRmROZXZqWTZWZzhKeXQya2U3T0JKZVAwaWt6UEgwLUJDM1MzT2NIRjhqZ0M4R2JodWV2cGdQNF9Ma3FnQnFlRVVHM1J4amk2bGJLeXo3VDN2eTFSQkNkeWNlc2FjZDZnM3haRndOc3o0b1ZuMVJFWU9kdV96akZ5NDV5S2J4RS1YVXVWelVMUUh5Q0VuTHY1NUQ0SC1pQmg2UmN3Rm5sYndscFhrMW5RVmNGbWtpMHVETVJ1NU5rUmhxc0R2Yy1RcE9lbGRZdw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [TV Azteca Jalisco](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0dhc3liWW5HNGZPNEx6TVdUNEtaOUJKRmROZXZqWTZWZzhKeXQya2U3T0JKZVAwaWt6UEgwLUJDM1MzT2NIRjhqZ0M4R2JodWV2cGdQNF9Ma3FnQnFlRVVHM1J4amk2bGJLeXo3VDN2eTFSQkNkeWNlc2FjZDZnM3haRndOc3o0b1ZuMVJFWU9kdV96akZ5NDV5S2J4RS1YVXVWelVMUUh5Q0VuTHY1NUQ0SC1pQmg2UmN3Rm5sYndscFhrMW5RVmNGbWtpMHVETVJ1NU5rUmhxc0R2Yy1RcE9lbGRZdw?oc=5)
+
+---
+
+### [La guerra entre ‘gota a gota’ colombianos en Brasil cobró una nueva víctima: los orígenes de esta práctica en Medellín se extienden por el continente](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcWJaVVBKclBFMDVtTzFneVYtdVVYaFFCdjBFVC1VSjJoakxDbWRPcno4Sm9SR0xaU2xGeEN4MExzNEpoYVRCdzJHNU1xT0FhRVZQQmxSZlFKWk1VSjg4RGVQeEplNzFBZjNybGVsNmxhREsxMXlyaTROVlZWTkJiSnRadm8tcTEyVnZxTG10RHVVS0Z5d0pRRXVUalFVT2JjOGRFa1dFSFpOaTYwNDhkVGh3SVpwMG51SzdlUUR2TTNHaTRjMVdVSzhldG5VMzh2R1dsa2s0UEgxMmktNVFQcHc1dEk2WFBRN0lzT180eV9kT3BjTkFJUmlSaUpNSjVwUUo4MGZxckdlaUU1dFJ1WFpQTWJYV2RKak1R0gG2AkFVX3lxTE9pUU1hNDRoNXNpajRxa2NoLWdSTHZaQjY1V25ITmlnMENTYUJISkxKUEtJZTZDcGxBMVpNZG9GZ29IcnpRMEh4bzZaU2ctOGI3ZGNzX0pqRGlDQzlISU5ZaXlDLU1pUDU5dDZNSENJRUVmSlQ0QzRDWmZHcTRmQmRyUzQtSzM4Y0E5enpzR2lpRHQyUTBIQXgwSjJIdkpMVDNCZDNqOWEzOS1md21rclNubnRWWnNzRWtGaTN0OTBweHAzNFpnVGQ4Rko0dlppSzdzMEp0dVJzcDlqWXdBLWVnOEhXTy1pd0wzSEdxd2diSUZvQWktY3B2bndSRTlTYlpfQXgzMnF6VDFjQkt3aEFUbnFXM2xxeVFnRUxiT0pNaWUzbTB3RlJjTnUxMzFwNV9rd3RxQmc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcWJaVVBKclBFMDVtTzFneVYtdVVYaFFCdjBFVC1VSjJoakxDbWRPcno4Sm9SR0xaU2xGeEN4MExzNEpoYVRCdzJHNU1xT0FhRVZQQmxSZlFKWk1VSjg4RGVQeEplNzFBZjNybGVsNmxhREsxMXlyaTROVlZWTkJiSnRadm8tcTEyVnZxTG10RHVVS0Z5d0pRRXVUalFVT2JjOGRFa1dFSFpOaTYwNDhkVGh3SVpwMG51SzdlUUR2TTNHaTRjMVdVSzhldG5VMzh2R1dsa2s0UEgxMmktNVFQcHc1dEk2WFBRN0lzT180eV9kT3BjTkFJUmlSaUpNSjVwUUo4MGZxckdlaUU1dFJ1WFpQTWJYV2RKak1R0gG2AkFVX3lxTE9pUU1hNDRoNXNpajRxa2NoLWdSTHZaQjY1V25ITmlnMENTYUJISkxKUEtJZTZDcGxBMVpNZG9GZ29IcnpRMEh4bzZaU2ctOGI3ZGNzX0pqRGlDQzlISU5ZaXlDLU1pUDU5dDZNSENJRUVmSlQ0QzRDWmZHcTRmQmRyUzQtSzM4Y0E5enpzR2lpRHQyUTBIQXgwSjJIdkpMVDNCZDNqOWEzOS1md21rclNubnRWWnNzRWtGaTN0OTBweHAzNFpnVGQ4Rko0dlppSzdzMEp0dVJzcDlqWXdBLWVnOEhXTy1pd0wzSEdxd2diSUZvQWktY3B2bndSRTlTYlpfQXgzMnF6VDFjQkt3aEFUbnFXM2xxeVFnRUxiT0pNaWUzbTB3RlJjTnUxMzFwNV9rd3RxQmc?oc=5)
+
+---
+
+### [Cobro de piso y préstamos gota a gota: así opera la extorsión en CDMX](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUN6YzZFN01PbGtNS2RuOVItY3hKMGhrYkJBMGExSVdYRmtYUlBrUFJsN2kwNE1Ba3EyWjR1TGhjN2tWX1VLcGEwYzdlSG5YR3QzR0tkS211aWJ0MVFodHVwTnFhVGp3SjZCU3E4c1ZvNmo0MHd3NXEyTVl4b1dLeWxoRDA2Zm9Qek1jVjRNb3g1S0NiR1ZtVU5QWlNKeTJrdmtHNzFjcUdGMUw3dk4xTzFkRGtrSWxvaERlUFZ3?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [https://www.aztecamichoacan.com/](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUN6YzZFN01PbGtNS2RuOVItY3hKMGhrYkJBMGExSVdYRmtYUlBrUFJsN2kwNE1Ba3EyWjR1TGhjN2tWX1VLcGEwYzdlSG5YR3QzR0tkS211aWJ0MVFodHVwTnFhVGp3SjZCU3E4c1ZvNmo0MHd3NXEyTVl4b1dLeWxoRDA2Zm9Qek1jVjRNb3g1S0NiR1ZtVU5QWlNKeTJrdmtHNzFjcUdGMUw3dk4xTzFkRGtrSWxvaERlUFZ3?oc=5)
+
+---
+
+### [MEIC alerta sobre los riesgos de los prestamos informales “gota a gota”](https://news.google.com/rss/articles/CBMidEFVX3lxTE14blhYSHBmQ2thMFZyOHhMdlR1bkRLNlhpZW54Y2JhN1Faa0QzRDhzQnpHaWNzY0NoUEtvb3E2MnBBV19BeThfT0JvUzEyV0pNaThrNHRPNFB2SWJwNGdtUlVmNWRHMDl4Ym1FODJTTk5tTnlY?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [aDiarioCR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE14blhYSHBmQ2thMFZyOHhMdlR1bkRLNlhpZW54Y2JhN1Faa0QzRDhzQnpHaWNzY0NoUEtvb3E2MnBBV19BeThfT0JvUzEyV0pNaThrNHRPNFB2SWJwNGdtUlVmNWRHMDl4Ym1FODJTTk5tTnlY?oc=5)
+
+---
+
+### [Préstamos “gota a gota” podrían agravar las dificultades económicas durante la cuesta de enero - CRC 891](https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGdJZHNva0ZiUjFXZThWeGREdE5VRHc3a1hvdVNneG5QVldqTnkybl9PV1czU0VnNWdFbUdEUGVTaGlLbDhja05XQ1ZwdzBvc1Byd2FZM2J1MDEzd1JJeWRqNVB1ZWxzRzl0TlBERnc4djl6elZLdDlNeUtTV2g4ZnFGcXdTQnd4ZVEycFp5TG1RaGtRZ0tRd29qY1d4X1JlWmctSlBDUldiLWxNb1lfMEZxRW5wT1RaMDhnWUU0TjBEUUhUTDBpQ3ZPRTU?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [CRC 891](https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGdJZHNva0ZiUjFXZThWeGREdE5VRHc3a1hvdVNneG5QVldqTnkybl9PV1czU0VnNWdFbUdEUGVTaGlLbDhja05XQ1ZwdzBvc1Byd2FZM2J1MDEzd1JJeWRqNVB1ZWxzRzl0TlBERnc4djl6elZLdDlNeUtTV2g4ZnFGcXdTQnd4ZVEycFp5TG1RaGtRZ0tRd29qY1d4X1JlWmctSlBDUldiLWxNb1lfMEZxRW5wT1RaMDhnWUU0TjBEUUhUTDBpQ3ZPRTU?oc=5)
+
+---
+
+### [Economía alerta sobre riesgos de préstamos gota a gota ante la cuesta de enero](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmtBYWhvbE93WFdGSDJ6NXZVei0xWGpJN3o1UzRsZXhVYkFteUFtVVZvdWRud3JGdmcteWRlSnZLWnY0SFNwTWR5Y2Zyajd5dmlLMThVM0FtZ1ZnVVZhcWRVeC1tSngydXJlUFlQSFAxZHdPcFlWSHVCd285WUp5ZlpJRWY5Qng4U2ZnOW9iVmxmUHZSVEJlQlhxdUpRM1pTdHVmU3dTdWZzYXlDdDNoLUFIR3pabENOdzhucmUwVQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Teletica](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmtBYWhvbE93WFdGSDJ6NXZVei0xWGpJN3o1UzRsZXhVYkFteUFtVVZvdWRud3JGdmcteWRlSnZLWnY0SFNwTWR5Y2Zyajd5dmlLMThVM0FtZ1ZnVVZhcWRVeC1tSngydXJlUFlQSFAxZHdPcFlWSHVCd285WUp5ZlpJRWY5Qng4U2ZnOW9iVmxmUHZSVEJlQlhxdUpRM1pTdHVmU3dTdWZzYXlDdDNoLUFIR3pabENOdzhucmUwVQ?oc=5) · [Teletica](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFdzc0JDRTYxUWF0a1hpRjVIdmxDbDhKWVN0Zms0LV9sYklYcFg4RnlYaklQNE1IN21fRUF3N2VlQzdrOGtoT2FIVC1EWDNMYklDWFN2X0d2cWlPc2Q5Z1FRVTFXVEMzdjBHUlZNclEtU3pMc2t1M0FjaDRtREhBT2oyVld0b0pmMGhlSklHQkhFc0FiZ3V0SXRqSmc3QkFmSFlnd3pDNF9xaGRPemRuNUh3?oc=5)
+
+---
+
+### [Quiénes son los 3 hombres de Ford negra que intimidan en Bogotá; hablan de supuestos 'gota a gota'](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJKWi11OXBDZ05TUXp4MGNoaUZCQ2lVZlYtQTh3aDlLR2ZyNVh0bEhzN1dtRnRZbWtEbDFfNk1YT19wcDlKZXE3emN6emIySWZxeTlweW0tV0psc19UZ2tFVk9TQTM1cWtTay1XMDZUSVRMWFcxYk9iYzUwMWdSY0R0R2gtUFBza2QyZEltXzBOLUnSAZgBQVVfeXFMTzlsQS00OU9HQUlFNEtuV3NXdFh6UVFqdjR5SkktVkROSlRpRzh1VTZrZ3VmWjhkZ3diMTJTeURCRU5UbUdBRkQ4UWFtQzdnalNLaGJVdmZTeW96MDA4RDI0OUhhYVZBV0V3aDhNNl9oZ3B0T0NDZnVkTTBpVFcteTRQMHdLWnNubTRiWU83LXJwamh1ZU5tQmc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Pulzo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJKWi11OXBDZ05TUXp4MGNoaUZCQ2lVZlYtQTh3aDlLR2ZyNVh0bEhzN1dtRnRZbWtEbDFfNk1YT19wcDlKZXE3emN6emIySWZxeTlweW0tV0psc19UZ2tFVk9TQTM1cWtTay1XMDZUSVRMWFcxYk9iYzUwMWdSY0R0R2gtUFBza2QyZEltXzBOLUnSAZgBQVVfeXFMTzlsQS00OU9HQUlFNEtuV3NXdFh6UVFqdjR5SkktVkROSlRpRzh1VTZrZ3VmWjhkZ3diMTJTeURCRU5UbUdBRkQ4UWFtQzdnalNLaGJVdmZTeW96MDA4RDI0OUhhYVZBV0V3aDhNNl9oZ3B0T0NDZnVkTTBpVFcteTRQMHdLWnNubTRiWU83LXJwamh1ZU5tQmc?oc=5)
+
+---
 
 ### [Yusef: “Mengíbar fue la gota que colmó el vaso por el desgaste de los viajes” - Melilla Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPalNXX3lrYmhMZzZ4WHdPVVBmbXVMYkp0SnZ0bDY5YjQ4SjBxcGhpZ08yYVNnakNTUVlfUC1BREJESTZxem5BdlFDRVY1Q3BtbzFJNHBOZFFidDBUTzJFdlNXc3MzWjQwUmxZNWFzNWtpYzhhZ0V2VVJIWUpCUTdaSTlpWnFIVGdTSmp5ai11Ri00VXBPN1ZfNWJWNGRseUJUbm5n0gGjAUFVX3lxTE9qU1dfeWtiaExnNnhYd09VUGZtdUxiSnRKdnRsNjliNDhKMHFwaGlnTzJhU2dqQ1NRWV9QLUFEQkRJNnF6bkF2UUNFVjVDcG1vMUk0cE5kUWJ0MFRPMkV2U1dzczNaNDBSbFk1YXM1a2ljOGFnRXZVUkhZSkJRN1pJOWlacUhUZ1NKanlqLXVGLTRVcE83Vl81YlY0ZGx5QlRubmc?oc=5)
 

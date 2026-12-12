@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epinephrine. 3 indicaciones predichas."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epinephrine?">
-<strong>Epinephrine</strong> tiene actualmente <strong>10 noticias</strong> y 3 indicaciones predichas.
+<strong>Epinephrine</strong> tiene actualmente <strong>14 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ Esta página combina las indicaciones predichas por IA para Epinephrine con las 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (14)
+
+### [El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+---
+
+### [Mercado de dispositivos inhaladores de dosis medida hasta 2035: la carga de asma y EPOC sostiene el crecimiento - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUlVCcHNSUi1Xd2Nidzl6R05LcDNaWlg1UzR1LUNmeV8wRkpZZ254RU9rY2RMaEdSUVFBVGZsaGZsMFRGZ2ZhUjhHTXlMbENfaG82ZFJsS000UVFqVHZCQU9ORnkwdVVPU084dVFFZEdBZk90NDdrY3NmV0gxYmEwQlBqV0xLR3ppV3lLVV9mMGpVdFRvQks5akRucHZsMjl3ZW9NU1EyaHhLZjhMQ1ZNcEpPbXFmQXd4d0ZZMUFneE1NSDVRVTRvUw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUlVCcHNSUi1Xd2Nidzl6R05LcDNaWlg1UzR1LUNmeV8wRkpZZ254RU9rY2RMaEdSUVFBVGZsaGZsMFRGZ2ZhUjhHTXlMbENfaG82ZFJsS000UVFqVHZCQU9ORnkwdVVPU084dVFFZEdBZk90NDdrY3NmV0gxYmEwQlBqV0xLR3ppV3lLVV9mMGpVdFRvQks5akRucHZsMjl3ZW9NU1EyaHhLZjhMQ1ZNcEpPbXFmQXd4d0ZZMUFneE1NSDVRVTRvUw?oc=5)
+
+---
+
+### [El Hospital de León se alza con un premio nacional por una investigación sobre la EPOC - Heraldo de León](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFk4UWdFYTJqUFluR1VWams3bGh0MEZfYnpxSHdJdDJ2M1NDNnFwSzlqMVM5WnVCNklDcGJKeXdLR0VVMTZpTElENUxiRVNNdTVTMzh3bE9IS0drM0xkMGFUT055V0FDN3gzWU9ydmI0RWNrT3hLVFJCRDhhbEMtdUdBYmV3dVdPUjNiQ1ZPeDNnWWJLUGwxODk3UHhIZmNKempwNUl2ZFNpTmstanRvcVMyZ3hzR1hKa2VPelFoS1NOYkZoR2fSAcsBQVVfeXFMUERZQ2F4M3hfR0VyZ0x1Sm9XZTZjOFl4bGRBeExGNWh1bjFaOWpmNHBIS0xhT1dMbWhFR25pQWJ0aUFYZl8tSlJxa0JybG91eVJfb2lVWmZIc0FxVUp6WmRaVExLQ09rN2JTSXVZWl9CUmltMHNNbFpqa2JDWk9qdVNCM0ZKS1B6T2NZY0I4dkVEazIzdnNKc0NJMFpTVXk3b2lwOHJ0MnZkMm5IMDN6WkVJM0FZZTlzSThwbzJoSlBiQVlVSFVqT2c1S2s?oc=5)
+
+2026-12-11 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Heraldo de León](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFk4UWdFYTJqUFluR1VWams3bGh0MEZfYnpxSHdJdDJ2M1NDNnFwSzlqMVM5WnVCNklDcGJKeXdLR0VVMTZpTElENUxiRVNNdTVTMzh3bE9IS0drM0xkMGFUT055V0FDN3gzWU9ydmI0RWNrT3hLVFJCRDhhbEMtdUdBYmV3dVdPUjNiQ1ZPeDNnWWJLUGwxODk3UHhIZmNKempwNUl2ZFNpTmstanRvcVMyZ3hzR1hKa2VPelFoS1NOYkZoR2fSAcsBQVVfeXFMUERZQ2F4M3hfR0VyZ0x1Sm9XZTZjOFl4bGRBeExGNWh1bjFaOWpmNHBIS0xhT1dMbWhFR25pQWJ0aUFYZl8tSlJxa0JybG91eVJfb2lVWmZIc0FxVUp6WmRaVExLQ09rN2JTSXVZWl9CUmltMHNNbFpqa2JDWk9qdVNCM0ZKS1B6T2NZY0I4dkVEazIzdnNKc0NJMFpTVXk3b2lwOHJ0MnZkMm5IMDN6WkVJM0FZZTlzSThwbzJoSlBiQVlVSFVqT2c1S2s?oc=5)
+
+---
+
+### [El EPOC se puede detectar a tiempo - Sur Multimedios](https://news.google.com/rss/articles/CBMif0FVX3lxTE9EblZpVDl2bDFhdVRWWWxWV0VDN3FzNDM1dGc2a3ZSOGlwaTdqaFJFTFdwSkQwaTNyaVd1QUhlZGJIeWpnQXdLVlpSeW9kU2c4RmJjLXQ0T2FibGJGR2s2VlZuRTRzWExERkl6U09nbmhsR2w4ZnctazItYkZ3N1U?oc=5)
+
+2026-12-07 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Sur Multimedios](https://news.google.com/rss/articles/CBMif0FVX3lxTE9EblZpVDl2bDFhdVRWWWxWV0VDN3FzNDM1dGc2a3ZSOGlwaTdqaFJFTFdwSkQwaTNyaVd1QUhlZGJIeWpnQXdLVlpSeW9kU2c4RmJjLXQ0T2FibGJGR2s2VlZuRTRzWExERkl6U09nbmhsR2w4ZnctazItYkZ3N1U?oc=5)
+
+---
 
 ### [El EPOC se puede detectar a tiempo - Sur Multimedios](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmZCcWlMRTFNU2xvYkswREZNcjV6MWl5aUdMb1dlc0lsT0ZTaDRjaTBKODlmYjdSczVGN3Q2QlYzOGxCNUxEb2JUX3dSdFZzSHlmdllhZGVCaVV0TWdnSGFySEhpd3ltSGRqOU50VFE5MnlKR1U4MTZDVnpxeWh2eG5EaDA?oc=5)
 

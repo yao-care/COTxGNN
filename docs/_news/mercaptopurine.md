@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mercaptopurine. 8 indicaciones predichas."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Mercaptopurine
@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Mercaptopurine con l
 </div>
 
 ## Noticias relacionadas (50)
+
+### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
+
+---
 
 ### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 
@@ -534,16 +544,6 @@ Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZqQi0
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
 
 Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUpHNWJtemF2dkdoX3dYY3Y2RVFkQWN6aG1rN0Ziald2ZnE0T2RRUGJCUUZCTnpVR1pHYkUxYWpsTFRkaEc1TWhjd2ZLbzV5UEpyWm13bzVjNDlUMjFTb19XaWZ4U3N0WHhOYzNUQ3NOZUliT2hpSVcxX2pIUG51V05Wb2J6dko5aUhDclNIX05TLXZiM3BwN2pGTHpNTVJ5bENkaTNwRGZQYjBNZlBnNVphc190dTh4TUxhT3h0N3BTSnpQbFcyLTAzSmdvdw?oc=5)
-
----
-
-### [Mike Love, de los Beach Boys, enfrentaba cáncer y una enfermedad arterial; confirman causa de su muerte - El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FCUWpJVGtGekQ0NFN4ZmpzY3pRREptcm91YUdoTXlmcEdjT3VwX3BxcGFPWGxpR1lPZXQwd2g2Wk85TnFGUzdjWC1XTEhkSVVxTkd1bG1SeHFmQUFDXzExdldEeTFfLWVUT1JaZ1EwalFFM1ZrN0ZvdlM2WDJUSlRlTVd5YVQyTXBhMmhWeEhKTF9Ocm9reDBJSThFZ0hfLUxfR1RyeWtkTU9wU2ltLVlDaExkV1F2S0RHZlN2eEQwV19zUWZGVnNWX2tzbzh1SHdlUXBzNlBubFRZckE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L3)</span>
-
-Fuente: [El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FCUWpJVGtGekQ0NFN4ZmpzY3pRREptcm91YUdoTXlmcEdjT3VwX3BxcGFPWGxpR1lPZXQwd2g2Wk85TnFGUzdjWC1XTEhkSVVxTkd1bG1SeHFmQUFDXzExdldEeTFfLWVUT1JaZ1EwalFFM1ZrN0ZvdlM2WDJUSlRlTVd5YVQyTXBhMmhWeEhKTF9Ocm9reDBJSThFZ0hfLUxfR1RyeWtkTU9wU2ltLVlDaExkV1F2S0RHZlN2eEQwV19zUWZGVnNWX2tzbzh1SHdlUXBzNlBubFRZckE?oc=5)
 
 ---
 

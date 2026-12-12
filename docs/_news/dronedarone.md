@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>18 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>19 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+---
 
 ### [El padre de Elon Musk sufre un ictus y tiene que ser hospitalizado en Roma](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHpyZ1djVGpuUm1CYjBIYm9TeHlXb2R6UFBwTjhVX3ZmNWZEQm8xRGp2bDdydXk4VllzQ2s0VVJRdzJsLVBxd3F4YWJQOGVkbDA0aXdlUGhpUHQ0LTdCU1JyVkFNSF8yZ3NqdTBoTlR6UVdUdzdxS2tNWjgxajd3YjhiZ2ZhbTFWOVJwRVhsTUE0Y2pINFJ3SlVsdlpXYTJnTlFra0VubHJteGdv?oc=5)
 

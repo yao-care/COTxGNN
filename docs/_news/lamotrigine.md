@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Lamotrigine. 2 indicaciones predichas."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Lamotrigine
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Lamotrigine con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L2)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
+
+---
 
 ### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 
@@ -528,16 +538,6 @@ Fuente: [El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FC
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L2)</span>
 
 Fuente: [BBC](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
-
----
-
-### [Argentina aprobó una nueva terapia que disminuye un 83% el riesgo de avance de un cáncer](https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTJHY0J0VXBsS3haaGhVcjdZc3hDVjhSY3Z0WThiWXJEblBlSUJja2ZpMnRXNHdQTU5oZDdhakxoVWhxUUlGR2N3d3M3akpVQS1PTDY4blQ2eFlLSkk1Q3c2d0RFWjM0LWJ0Um5uSUpKSk12VXhfZXhVSFhybE5NcUM4Qmh1c09VZm5CTzBHV1kxb0FMdmE2YTZMZzZDeXNaZjNPSnZGY3NJZ1BC?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L2)</span>
-
-Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMirAFBVV95cUxNLTJHY0J0VXBsS3haaGhVcjdZc3hDVjhSY3Z0WThiWXJEblBlSUJja2ZpMnRXNHdQTU5oZDdhakxoVWhxUUlGR2N3d3M3akpVQS1PTDY4blQ2eFlLSkk1Q3c2d0RFWjM0LWJ0Um5uSUpKSk12VXhfZXhVSFhybE5NcUM4Qmh1c09VZm5CTzBHV1kxb0FMdmE2YTZMZzZDeXNaZjNPSnZGY3NJZ1BC?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biotin. 2 indicaciones predichas."
 permalink: /news/biotin/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Biotin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Biotin?">
-<strong>Biotin</strong> tiene actualmente <strong>3 noticias</strong> y 2 indicaciones predichas.
+<strong>Biotin</strong> tiene actualmente <strong>4 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Biotin con las últi
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [La guía Roma V sitúa ciertos tratamientos de fitoterapia entre las primeras opciones para la dispepsia funcional](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUIxQW9keXRMUWw2NUJ4ZXN6RS1IQjZfVmhxSFkzZWQ1Y3BYa0haUWJEdVVGN3JvVlV4cUFYeFJsZzVHZGZsUHhpUnFEN3FsWWpHUnZmTmlGSWNfY0xNV0NBemZET3JPV3dNNndRUllwOU5kT1Z1a1Y2bVdUMjdTN0FKcUJ4a05BYUJocTFUbHU0S3poVzJuVG5CejZpYjE4blh3bUpRVjVubnR6ZlAwbHNMMEM5RXhhVFZta3FvcjFfQ21kRXM4R2M4TS1HRWhlYXhjS1NfN1loSjJtZ09zQ1JTdW7SAeQBQVVfeXFMTmVCMUFvZHl0TFFsNjVCeGVzekUtSEI2X1ZocUhZM2VkNWNwWGtIWlFiRHVVRjdyb1ZVeHFBWHhSbGc1R2RmbFB4aVJxRDdxbFlqR1J2Zk5pRkljX2NMTVdDQXpmRE9yT1d3TTZ3UVJZcDlOZE9WdWtWNm1XVDI3UzdBSnFCeGtOQWFCaHExVGx1NEt6aFcyblRuQno2aWIxOG5Yd21KUVY1bm50emZQMGxzTDBDOUV4YVRWbWtxb3IxX0NtZEVzOEdjOE0tR0VoZWF4Y0tTXzdZaEoybWdPc0NSU3Vu?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dispepsia funcional</span>
+
+<span class="news-basis">Relación: “dispepsia funcional” → indicación predicha «Dispepsia (dyspepsia)» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUIxQW9keXRMUWw2NUJ4ZXN6RS1IQjZfVmhxSFkzZWQ1Y3BYa0haUWJEdVVGN3JvVlV4cUFYeFJsZzVHZGZsUHhpUnFEN3FsWWpHUnZmTmlGSWNfY0xNV0NBemZET3JPV3dNNndRUllwOU5kT1Z1a1Y2bVdUMjdTN0FKcUJ4a05BYUJocTFUbHU0S3poVzJuVG5CejZpYjE4blh3bUpRVjVubnR6ZlAwbHNMMEM5RXhhVFZta3FvcjFfQ21kRXM4R2M4TS1HRWhlYXhjS1NfN1loSjJtZ09zQ1JTdW7SAeQBQVVfeXFMTmVCMUFvZHl0TFFsNjVCeGVzekUtSEI2X1ZocUhZM2VkNWNwWGtIWlFiRHVVRjdyb1ZVeHFBWHhSbGc1R2RmbFB4aVJxRDdxbFlqR1J2Zk5pRkljX2NMTVdDQXpmRE9yT1d3TTZ3UVJZcDlOZE9WdWtWNm1XVDI3UzdBSnFCeGtOQWFCaHExVGx1NEt6aFcyblRuQno2aWIxOG5Yd21KUVY1bm50emZQMGxzTDBDOUV4YVRWbWtxb3IxX0NtZEVzOEdjOE0tR0VoZWF4Y0tTXzdZaEoybWdPc0NSU3Vu?oc=5)
+
+---
 
 ### [La guía Roma V sitúa ciertos tratamientos de fitoterapia entre las primeras opciones para la dispepsia funcional](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaFd0VUxtbGRLYUdBbUg0V09tVXNuTVA0Q2FIMmJ2TzdmOEFoUkNmR3ZyMDQ0TWZ4eGd6cTRibjFEdUFHTTR4UlV6MUpYM09yNXNQV25OMkQxdkF4VFh5VGluMXk4TTVqLXBsRWtYdTR3dC1aSC02RnN4WlNiLXdBWGNrZDN1dTF2TWZOTzJpOS1TS1VZSGN5ZWduNWFteUtNWkhnUzdCVUhuWVVwbGVSa3FKc0MtZGRiNGxhTVBjMXVUQjlnN1ltd3FhaEFWdGREc1pPUkg4TG1SRjc0X0VV0gHkAUFVX3lxTE5lQjFBb2R5dExRbDY1Qnhlc3pFLUhCNl9WaHFIWTNlZDVjcFhrSFpRYkR1VUY3cm9WVXhxQVh4UmxnNUdkZmxQeGlScUQ3cWxZakdSdmZOaUZJY19jTE1XQ0F6ZkRPck9Xd002d1FSWXA5TmRPVnVrVjZtV1QyN1M3QUpxQnhrTkFhQmhxMVRsdTRLemhXMm5UbkJ6NmliMThuWHdtSlFWNW5udHpmUDBsc0wwQzlFeGFUVm1rcW9yMV9DbWRFczhHYzhNLUdFaGVheGNLU183WWhKMm1nT3NDUlN1bg?oc=5)
 

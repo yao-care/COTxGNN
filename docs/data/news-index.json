@@ -1,10 +1,446 @@
 {
-  "generated": "2026-12-11T15:24:49.474853+00:00",
-  "count": 550,
+  "generated": "2026-12-12T08:16:46.454395+00:00",
+  "count": 566,
   "news": [
     {
-      "id": "cd05d8d99465",
-      "title": "Empresas.- La EMA da visto bueno condicional a 'Yorlivi' para colangitis esclerosante primaria de conductos grandes",
+      "id": "12ed3b3b0fc6",
+      "title": "El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas",
+      "published": "2026-12-12T08:04:51+00:00",
+      "sources": [
+        {
+          "name": "León 24 Horas",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "ictus",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0eada1a0a17",
+      "title": "Jordi Cruz, chef catalán: «Para que el huevo frito quede bueno usando una sola gota de aceite, primero echa agua para comprobar el efecto Leidenfrost y luego no lo toques - The Objective",
+      "published": "2026-12-12T04:27:51+00:00",
+      "sources": [
+        {
+          "name": "The Objective",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1lwNlBMMTBmM2sxY2I5UEFmRXk0bHZEdzJheWZKaWNpN2JTQkk4U19zOTJUR2E1NmhxbDVaNU1JU2ttLXBiS1NhUHJOZzI0MTgtOTlkRXFsY09YY09SaEZTeDE1dHlseDg1T1RHNW9BUllmMG5HVUVNT2hVbWtyMTVlTWN0c0Z2ZmwxTkRROVBiQlpZQXdtZGxvS216VER5UUFES1p3TGVNQlptQ3MxY2ZDc21JelZ4YXhuT0ZDV1lYWGZVZ1pDcDRWYU9wTWpSaGJ2WU1WZnhUSTZ5eVBmVWV2S3JWU1AxZU1wcnMya3l0cHdQR3hsb0xZNTNoM1g0SWpZMGZ1OV9mUnc2UXBDdjYtWnIxUldESG16RGRURGg2X0JtOFBmT0hpT3hISkNMQXRiZHE5d3BOdllvRUlYTUlR0gHCAkFVX3lxTE53WXA2UEwxMGYzazFjYjlQQWZFeTRsdkR3MmF5ZkppY2k3YlNCSThTX3M5MlRHYTU2aHFsNVo1TUlTa20tcGJLU2FQck5nMjQxOC05OWRFcWxjT1hjT1JoRlN4MTV0eWx4ODVPVEc1b0FSWWYwbkdVRU1PaFVta3IxNWVNY3RzRnZmbDFORFE5UGJCWllBd21kbG9LbXpURHlRQURLWndMZU1CWm1DczFjZkNzbUl6VnhheG5PRkNXWVhYZlVnWkNwNFZhT3BNalJoYnZZTVZmeFRJNnl5UGZVZXZLclZTUDFlTXByczJreXRwd1BHeGxvTFk1M2gzWDRJalkwZnU5X2ZSdzZRcEN2Ni1acjFSV0RIbXpEZFREaDZfQm04UGZPSGlPeEhKQ0xBdGJkcTl3cE52WW9FSVhNSVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7e216638133",
+      "title": "Extorsión en CDMX: llamadas, cobro de piso y préstamos gota a gota mantienen en alerta a ciudadanos - TV Azteca Jalisco",
+      "published": "2026-12-12T01:19:02+00:00",
+      "sources": [
+        {
+          "name": "TV Azteca Jalisco",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0dhc3liWW5HNGZPNEx6TVdUNEtaOUJKRmROZXZqWTZWZzhKeXQya2U3T0JKZVAwaWt6UEgwLUJDM1MzT2NIRjhqZ0M4R2JodWV2cGdQNF9Ma3FnQnFlRVVHM1J4amk2bGJLeXo3VDN2eTFSQkNkeWNlc2FjZDZnM3haRndOc3o0b1ZuMVJFWU9kdV96akZ5NDV5S2J4RS1YVXVWelVMUUh5Q0VuTHY1NUQ0SC1pQmg2UmN3Rm5sYndscFhrMW5RVmNGbWtpMHVETVJ1NU5rUmhxc0R2Yy1RcE9lbGRZdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2da4cfabac11",
+      "title": "La guerra entre ‘gota a gota’ colombianos en Brasil cobró una nueva víctima: los orígenes de esta práctica en Medellín se extienden por el continente",
+      "published": "2026-12-12T00:38:54+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcWJaVVBKclBFMDVtTzFneVYtdVVYaFFCdjBFVC1VSjJoakxDbWRPcno4Sm9SR0xaU2xGeEN4MExzNEpoYVRCdzJHNU1xT0FhRVZQQmxSZlFKWk1VSjg4RGVQeEplNzFBZjNybGVsNmxhREsxMXlyaTROVlZWTkJiSnRadm8tcTEyVnZxTG10RHVVS0Z5d0pRRXVUalFVT2JjOGRFa1dFSFpOaTYwNDhkVGh3SVpwMG51SzdlUUR2TTNHaTRjMVdVSzhldG5VMzh2R1dsa2s0UEgxMmktNVFQcHc1dEk2WFBRN0lzT180eV9kT3BjTkFJUmlSaUpNSjVwUUo4MGZxckdlaUU1dFJ1WFpQTWJYV2RKak1R0gG2AkFVX3lxTE9pUU1hNDRoNXNpajRxa2NoLWdSTHZaQjY1V25ITmlnMENTYUJISkxKUEtJZTZDcGxBMVpNZG9GZ29IcnpRMEh4bzZaU2ctOGI3ZGNzX0pqRGlDQzlISU5ZaXlDLU1pUDU5dDZNSENJRUVmSlQ0QzRDWmZHcTRmQmRyUzQtSzM4Y0E5enpzR2lpRHQyUTBIQXgwSjJIdkpMVDNCZDNqOWEzOS1md21rclNubnRWWnNzRWtGaTN0OTBweHAzNFpnVGQ4Rko0dlppSzdzMEp0dVJzcDlqWXdBLWVnOEhXTy1pd0wzSEdxd2diSUZvQWktY3B2bndSRTlTYlpfQXgzMnF6VDFjQkt3aEFUbnFXM2xxeVFnRUxiT0pNaWUzbTB3RlJjTnUxMzFwNV9rd3RxQmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06e778eee7c5",
+      "title": "Cobro de piso y préstamos gota a gota: así opera la extorsión en CDMX",
+      "published": "2026-12-11T22:07:21+00:00",
+      "sources": [
+        {
+          "name": "https://www.aztecamichoacan.com/",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUN6YzZFN01PbGtNS2RuOVItY3hKMGhrYkJBMGExSVdYRmtYUlBrUFJsN2kwNE1Ba3EyWjR1TGhjN2tWX1VLcGEwYzdlSG5YR3QzR0tkS211aWJ0MVFodHVwTnFhVGp3SjZCU3E4c1ZvNmo0MHd3NXEyTVl4b1dLeWxoRDA2Zm9Qek1jVjRNb3g1S0NiR1ZtVU5QWlNKeTJrdmtHNzFjcUdGMUw3dk4xTzFkRGtrSWxvaERlUFZ3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2720f9e150f2",
+      "title": "MEIC alerta sobre los riesgos de los prestamos informales “gota a gota”",
+      "published": "2026-12-11T22:06:55+00:00",
+      "sources": [
+        {
+          "name": "aDiarioCR.com",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14blhYSHBmQ2thMFZyOHhMdlR1bkRLNlhpZW54Y2JhN1Faa0QzRDhzQnpHaWNzY0NoUEtvb3E2MnBBV19BeThfT0JvUzEyV0pNaThrNHRPNFB2SWJwNGdtUlVmNWRHMDl4Ym1FODJTTk5tTnlY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "440d81aa4ba9",
+      "title": "Mercado de dispositivos inhaladores de dosis medida hasta 2035: la carga de asma y EPOC sostiene el crecimiento - Noticias y Estadísticas",
+      "published": "2026-12-11T20:56:05+00:00",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUlVCcHNSUi1Xd2Nidzl6R05LcDNaWlg1UzR1LUNmeV8wRkpZZ254RU9rY2RMaEdSUVFBVGZsaGZsMFRGZ2ZhUjhHTXlMbENfaG82ZFJsS000UVFqVHZCQU9ORnkwdVVPU084dVFFZEdBZk90NDdrY3NmV0gxYmEwQlBqV0xLR3ppV3lLVV9mMGpVdFRvQks5akRucHZsMjl3ZW9NU1EyaHhLZjhMQ1ZNcEpPbXFmQXd4d0ZZMUFneE1NSDVRVTRvUw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1451427c8085",
+      "title": "Préstamos “gota a gota” podrían agravar las dificultades económicas durante la cuesta de enero - CRC 891",
+      "published": "2026-12-11T19:32:32+00:00",
+      "sources": [
+        {
+          "name": "CRC 891",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGdJZHNva0ZiUjFXZThWeGREdE5VRHc3a1hvdVNneG5QVldqTnkybl9PV1czU0VnNWdFbUdEUGVTaGlLbDhja05XQ1ZwdzBvc1Byd2FZM2J1MDEzd1JJeWRqNVB1ZWxzRzl0TlBERnc4djl6elZLdDlNeUtTV2g4ZnFGcXdTQnd4ZVEycFp5TG1RaGtRZ0tRd29qY1d4X1JlWmctSlBDUldiLWxNb1lfMEZxRW5wT1RaMDhnWUU0TjBEUUhUTDBpQ3ZPRTU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94c99f9cac31",
+      "title": "Economía alerta sobre riesgos de préstamos gota a gota ante la cuesta de enero",
+      "published": "2026-12-11T17:55:00+00:00",
+      "sources": [
+        {
+          "name": "Teletica",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmtBYWhvbE93WFdGSDJ6NXZVei0xWGpJN3o1UzRsZXhVYkFteUFtVVZvdWRud3JGdmcteWRlSnZLWnY0SFNwTWR5Y2Zyajd5dmlLMThVM0FtZ1ZnVVZhcWRVeC1tSngydXJlUFlQSFAxZHdPcFlWSHVCd285WUp5ZlpJRWY5Qng4U2ZnOW9iVmxmUHZSVEJlQlhxdUpRM1pTdHVmU3dTdWZzYXlDdDNoLUFIR3pabENOdzhucmUwVQ?oc=5"
+        },
+        {
+          "name": "Teletica",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFdzc0JDRTYxUWF0a1hpRjVIdmxDbDhKWVN0Zms0LV9sYklYcFg4RnlYaklQNE1IN21fRUF3N2VlQzdrOGtoT2FIVC1EWDNMYklDWFN2X0d2cWlPc2Q5Z1FRVTFXVEMzdjBHUlZNclEtU3pMc2t1M0FjaDRtREhBT2oyVld0b0pmMGhlSklHQkhFc0FiZ3V0SXRqSmc3QkFmSFlnd3pDNF9xaGRPemRuNUh3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3685a1026804",
+      "title": "Quiénes son los 3 hombres de Ford negra que intimidan en Bogotá; hablan de supuestos 'gota a gota'",
+      "published": "2026-12-11T17:06:55+00:00",
+      "sources": [
+        {
+          "name": "Pulzo",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJKWi11OXBDZ05TUXp4MGNoaUZCQ2lVZlYtQTh3aDlLR2ZyNVh0bEhzN1dtRnRZbWtEbDFfNk1YT19wcDlKZXE3emN6emIySWZxeTlweW0tV0psc19UZ2tFVk9TQTM1cWtTay1XMDZUSVRMWFcxYk9iYzUwMWdSY0R0R2gtUFBza2QyZEltXzBOLUnSAZgBQVVfeXFMTzlsQS00OU9HQUlFNEtuV3NXdFh6UVFqdjR5SkktVkROSlRpRzh1VTZrZ3VmWjhkZ3diMTJTeURCRU5UbUdBRkQ4UWFtQzdnalNLaGJVdmZTeW96MDA4RDI0OUhhYVZBV0V3aDhNNl9oZ3B0T0NDZnVkTTBpVFcteTRQMHdLWnNubTRiWU83LXJwamh1ZU5tQmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f384ab10a1dd",
+      "title": "La EMA da visto bueno condicional a 'Yorlivi' para colangitis esclerosante primaria de conductos grandes",
       "published": "2026-12-11T14:34:54+00:00",
       "sources": [
         {
@@ -45,6 +481,10 @@
         {
           "name": "Univadis",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3ZPREE3N05lZ2M1RmhZbDVmQUMySEd3d05NQV9vdDJaNnJJY184UkRMM05tT1IzUG9pblh6WWhjWjFyZ0RPTW1LTVc0TUdlMjY4TUlRelR6Rmt1NHhRNFJaTU9DbTJQWW9lYnV3V3JucnQyOWFHY2x1OFZyMTVLUVMxbkhHMFdmVHRWRjdpalhER3ZQbi1FTXlCbW9VZDNVVC1UdlNoa1E5bHU3MElZTWMza2gyN3JXQXNoS0lsNGR0RVlyT3NaMk5rLVJTdndZNURVNWdEOE5CUQ?oc=5"
+        },
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFVDSG9Yb3ZWVWlDNDhKQVltdDNUMVVXNG04c05JMG1kUDFocm5SNnFNYURwU1AtYTFiT1RIQVRCS2h2b1V0dFpTYzNsdkctSjRBYldoSVgxRnBYRlRPMVZ1TlhmZjFaRW5hbmN3WF9NU1pqb0trM1JLRF9qQU5QaWR1dkF2NjFxS1JOdGFhV3l5ZWxpYWw5ampmNVBGV21kZ3c?oc=5"
         }
       ],
       "keywords": [
@@ -54,6 +494,36 @@
           "name": "Dupilumab",
           "slug": "dupilumab",
           "url": "/drugs/dupilumab/"
+        }
+      ]
+    },
+    {
+      "id": "86ce7655f8fb",
+      "title": "El Hospital de León se alza con un premio nacional por una investigación sobre la EPOC - Heraldo de León",
+      "published": "2026-12-11T11:38:02+00:00",
+      "sources": [
+        {
+          "name": "Heraldo de León",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMFk4UWdFYTJqUFluR1VWams3bGh0MEZfYnpxSHdJdDJ2M1NDNnFwSzlqMVM5WnVCNklDcGJKeXdLR0VVMTZpTElENUxiRVNNdTVTMzh3bE9IS0drM0xkMGFUT055V0FDN3gzWU9ydmI0RWNrT3hLVFJCRDhhbEMtdUdBYmV3dVdPUjNiQ1ZPeDNnWWJLUGwxODk3UHhIZmNKempwNUl2ZFNpTmstanRvcVMyZ3hzR1hKa2VPelFoS1NOYkZoR2fSAcsBQVVfeXFMUERZQ2F4M3hfR0VyZ0x1Sm9XZTZjOFl4bGRBeExGNWh1bjFaOWpmNHBIS0xhT1dMbWhFR25pQWJ0aUFYZl8tSlJxa0JybG91eVJfb2lVWmZIc0FxVUp6WmRaVExLQ09rN2JTSXVZWl9CUmltMHNNbFpqa2JDWk9qdVNCM0ZKS1B6T2NZY0I4dkVEazIzdnNKc0NJMFpTVXk3b2lwOHJ0MnZkMm5IMDN6WkVJM0FZZTlzSThwbzJoSlBiQVlVSFVqT2c1S2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
         }
       ]
     },
@@ -88,6 +558,64 @@
               "slug": "thimerosal",
               "name": "Thimerosal",
               "url": "/drugs/thimerosal/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d15a4d25359a",
+      "title": "Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas",
+      "published": "2026-12-11T07:39:03+00:00",
+      "sources": [
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExocVRyS1BJOHpMa0V2MlE0Z0dadmZjUW4yNGs0eDNoTXp2Y05ueG5TWGxIcEJQbFBkYm5GckdpdTNpVnhPMndXRGp6VnRMYnYyc2FCWXIwVlNGUy1fUjFPM0dNcDVtcjlMT3NsLXBSdS1BT3BqS1ZGV1BDNlRpTWlDaWJqQTRIUW5TRlpqSGtlaEpjWHE0NkRlWUxiMzVWM0VQaGVuVTBWX0U5U0FZSkR5Q1M?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPblZtQ1NZZnVKMFJkRDRQc05SMW5nS0dodVZTZ3dsTEZTdTlxTUFxbnc4NW5KWWtpbDNhOGFLNkNMS25ZNWVJSEtOREpRWUhTTGRqYUd3ZXM3Wkl2R19RY2NlSVo4M0F2aU9CMUVJclZnTlpCay16amFPQXNlWG1xSWdGdllfLTlJWnNJQzU1dzhTNlhlOTZoS2tpSTV3WG1kX1FkdDg0NExwNUlHRV9nVVhRSWQ?oc=5"
+        },
+        {
+          "name": "OneFootball",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUnlsYmVyZXRtVUhQREF3Y3V0YktIQ1hqaEh0eEZTS2RlQzdzQW4tS3VQVWpJdTBteFd3N09hTmdubzNnVmZXdk1sWF9FMXN1LV9HTnJuSnEweWZ5MThPc2YwRGhjR0ZZd195MkFYdTFTd0s4aE9nYnloUjJzU1MyVVB5a3I2QVp4ei16cGZPSXdwenVtTjRUVHcxdWFlQVNHcGIxZlRoYTBoSzZMZUVGSFBrSVd6ZUZPTHRFUVc2Q0hURy1EY0hfMTRuLU1Jdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77ef6000bb24",
+      "title": "Bill Gates Fires Back at Elon Musk Over Accusations of Using Taxpayer Money for His Philanthropy: ‘Our Foundation Has Never Gotten…’",
+      "published": "2026-12-11T06:45:00+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNGl4bUtuNi1vT21tNV83eWlZSEh4RjBvYWVMdEZkRzhxUmhRclduSGRTTEh5M1dFVFRyVXg2Rl9ZR21tZS02RzczNXJEem00eFNWNFBCb0w5SGExUXhkMnlyNjc0eUkyZnQzQnVyY2p3Z0p2VUdleU14clRrZXFwZlJMVHByQ3AxOXJxV3RmSjJSdDNKMWQxTEdId2U3bFpjRlVwNXpodkxQT3A5Tlg2ZHYwU0s1NVlDR0xvVVNibVJ3RjE2SElVSUk2LWpyaTRCc3AtMXN4SUNSVHlzNmF6eFZZcE80ai03NW9xZ1ZVcG5xd093SmRBWFdfeWo1UmdNYnBZXzQzOFJYRVJMNWR6cm5oV24?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -139,6 +667,131 @@
       ]
     },
     {
+      "id": "16aa71d0b974",
+      "title": "México busca ampliar la detección temprana del cáncer de pulmón",
+      "published": "2026-12-11T02:50:01+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "ff32b8a6c55b",
       "title": "Plan de choque en Salud: MinSalud confirmó avance del 67,5 % en entrega de medicamentos - Canal 1 En vivo",
       "published": "2026-12-11T00:39:12+00:00",
@@ -184,41 +837,6 @@
       ]
     },
     {
-      "id": "415c7582b5cd",
-      "title": "Acné, filtros y autoestima: la presión de verse perfectos - Fundación Valle del Lili",
-      "published": "2026-12-10T22:17:22+00:00",
-      "sources": [
-        {
-          "name": "Fundación Valle del Lili",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW9lMGpkWld5VExnd1pxazZXTmVCcWNTLUNDVkZ1UmxNTC0zOGJJQXRhZWxSMlBuWmZSWGo4a3dsSTZ1S2tXREUxYi02ZDF5WHpJaEdPSmhGaFZ2ajZfdVN6TVdjY01QdmoyS1lZZlBHZlJDYkhQdWh5Z0wzRlB4VVdiTFVLc3JhcUl0ZzMwYndGdTV1ZUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "28033cd4d49c",
       "title": "Plan de choque en salud: Gobierno reporta avance del 67,5 % en entrega de medicamentos - La FM",
       "published": "2026-12-10T18:15:24+00:00",
@@ -258,6 +876,111 @@
               "slug": "safinamide",
               "name": "Safinamide",
               "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04a0a25ea90d",
+      "title": "Faes Farma abre la puerta al mercado británico para su terapia contra una enfermedad ocular ultrarrara - El Economista",
+      "published": "2026-12-10T18:11:53+00:00",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Enfermedad ocular",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f6392fd595c",
+      "title": "La guía Roma V sitúa ciertos tratamientos de fitoterapia entre las primeras opciones para la dispepsia funcional",
+      "published": "2026-12-10T17:48:54+00:00",
+      "sources": [
+        {
+          "name": "Demócrata",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUIxQW9keXRMUWw2NUJ4ZXN6RS1IQjZfVmhxSFkzZWQ1Y3BYa0haUWJEdVVGN3JvVlV4cUFYeFJsZzVHZGZsUHhpUnFEN3FsWWpHUnZmTmlGSWNfY0xNV0NBemZET3JPV3dNNndRUllwOU5kT1Z1a1Y2bVdUMjdTN0FKcUJ4a05BYUJocTFUbHU0S3poVzJuVG5CejZpYjE4blh3bUpRVjVubnR6ZlAwbHNMMEM5RXhhVFZta3FvcjFfQ21kRXM4R2M4TS1HRWhlYXhjS1NfN1loSjJtZ09zQ1JTdW7SAeQBQVVfeXFMTmVCMUFvZHl0TFFsNjVCeGVzekUtSEI2X1ZocUhZM2VkNWNwWGtIWlFiRHVVRjdyb1ZVeHFBWHhSbGc1R2RmbFB4aVJxRDdxbFlqR1J2Zk5pRkljX2NMTVdDQXpmRE9yT1d3TTZ3UVJZcDlOZE9WdWtWNm1XVDI3UzdBSnFCeGtOQWFCaHExVGx1NEt6aFcyblRuQno2aWIxOG5Yd21KUVY1bm50emZQMGxzTDBDOUV4YVRWbWtxb3IxX0NtZEVzOEdjOE0tR0VoZWF4Y0tTXzdZaEoybWdPc0NSU3Vu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dispepsia funcional",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01f4184502bc",
+      "title": "La guía 'Roma V' reconoce determinados tratamientos de fitoterapia como opción de primera línea para dispepsia funcional",
+      "published": "2026-12-10T17:48:07+00:00",
+      "sources": [
+        {
+          "name": "Infosalus",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM3dScjJITjZKLWpmeEJEMmo4ekctVXJfOVpKQkFyWWtDYnFUbFV4NThNQld3RWdRclRWN05LWTVjMThLdUZUamR0dnJGUGFtUzdTcEthbTBtdjlhZGNVX01EVGoyRWR2ellfVURMT3hIODVQVGhJbW5ldGIzTVdIemZmTTJwOHAwS29vT19jTndLVmJGeHdUd25GSmR4RFFWeWFuLUg4Yk5Bc2xtX2dzOFd2V1NMQmxPRTdZU01YTExBZ2JrVU82bGJWYWFOUDdkRlgtUW9Hd1JCdUFnN3RFZGZ6cmlYeHJBVF85XzRrVGl3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dyspepsia",
+          "keyword": "dispepsia funcional",
+          "related_drugs": [
+            {
+              "slug": "biotin",
+              "name": "Biotin",
+              "url": "/drugs/biotin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d70e69abb3b3",
+      "title": "Imágenes y fotos de la serie Little Fires Everywhere",
+      "published": "2026-12-10T17:44:37+00:00",
+      "sources": [
+        {
+          "name": "kinoafisha.info",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "febrile infection-related epilepsy syndrome",
+          "keyword": "FIRES",
+          "related_drugs": [
+            {
+              "slug": "clobazam",
+              "name": "Clobazam",
+              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -407,6 +1130,36 @@
               "slug": "flubendazole",
               "name": "Flubendazole",
               "url": "/drugs/flubendazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a7663c5f5fa",
+      "title": "El organismo sanitario británico NICE respalda Akantior de Faes Farma como tratamiento para una enfermedad ocular rara.",
+      "published": "2026-12-10T16:16:16+00:00",
+      "sources": [
+        {
+          "name": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVYtM2d0c1lJQ1d4cUt3N3FVOGlmdWg5MmtFdGxlWHY2TFBuTTVmLVNhVF9nRFF1OVo2cmpscHJOdDVYeGUxbDdDRF9kOC1tT0M3a1F2Ry1zZnhIOUxGSjlnTVZiM1VlRUd1eHR3WkNoZ1dabFZqNVF0U1JpYm9nZjU1aUl2emI3STNxU0VNNWF2UVh4RmNIcERpUDFmbW9kVkpr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Enfermedad ocular",
+          "related_drugs": [
+            {
+              "slug": "bromfenac",
+              "name": "Bromfenac",
+              "url": "/drugs/bromfenac/"
+            },
+            {
+              "slug": "fludrocortisone",
+              "name": "Fludrocortisone",
+              "url": "/drugs/fludrocortisone/"
             }
           ]
         }
@@ -665,66 +1418,6 @@
       ]
     },
     {
-      "id": "b5fc73c46f97",
-      "title": "Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias",
-      "published": "2026-12-10T14:00:00+00:00",
-      "sources": [
-        {
-          "name": "IM Farmacias",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ffc1ebe4bf9c",
-      "title": "Cristina Kirchner finalizó su internación por su cuadro de apendicitis y fue dada de alta - Perspectiva Sur",
-      "published": "2026-12-10T10:24:21+00:00",
-      "sources": [
-        {
-          "name": "Perspectiva Sur",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTNNSlM1X2lIQ1Y2YkdlTkxucThVSXhhMDlqWm42elVvQ2V0X0ROOTh4djZWclJiaWk2ZzJwdlhQZUdpb2stNzhUbDY2aFVGTTNNT3ZuWjFtWm1WUzZ6TzVRenpZWW51Yi15dklaRVI0VUhHLURIcGgwMGlJZnVjVVF6dkQtZFRHUk1aUHAzM01NQzk0bnpxcnplN2pPZVBTUHl6UEJaMlp1MUFUMzBPSERsaHNScTQwakRiTHRoa3VIRTVXRnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "appendicitis",
-          "keyword": "apendicitis",
-          "related_drugs": [
-            {
-              "slug": "inotersen",
-              "name": "Inotersen",
-              "url": "/drugs/inotersen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "9f463678b8f2",
       "title": "Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: 'Tengo una vida normal mejor que la que tenía' - El HuffPost",
       "published": "2026-12-10T06:14:15+00:00",
@@ -857,236 +1550,6 @@
         {
           "name": "ABC",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "35afdc96200a",
-      "title": "VIDEO | Natta Flores, la dermatocosmiatra que convirtió su lucha contra el acné en una profesión de casi 20 años - Agencia NOVA",
-      "published": "2026-12-09T23:27:50+00:00",
-      "sources": [
-        {
-          "name": "Agencia NOVA",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RTW1VYjQ4dnVMRTFEUFROek1EYnZPRW5hVHQzMl9WeUtUNFJkYjdhWVJINjFJQkVLTW9qRmlfcjNoVTNnUnZCa2hmWnhYSVZUeWhhRDVUZHRTRXlEWDF5M0lIamRwNmdzRlBjVW5xdGdIc3dDR1BZdkk1OHFMZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e52d69f79d91",
-      "title": "Dermatólogos y médicos de Atención Primaria promueven un abordaje integral del acné - IM Médico",
-      "published": "2026-12-09T16:00:00+00:00",
-      "sources": [
-        {
-          "name": "IM Médico",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnA1NlRTZVUtT05ySnVZUjM3VWpxMmFDQ2Jad01ZdFNnODB1R2VfVWQ4TXdnQ3ZpSVFXZzRSZGVYR2h0eG5CbzVPUTgwTVZaZHNHVUw1enZYN0poblh4Y3p0cFVCTVp3d043a0c5Q1dJZkZSY0FDZWlPQ2FZblBfQ0t2Z25MTVBrZl8zdXZHNUl4R0JOZEloWGdLbHc5a2U1bWljaWdGUjJPQ2x5emFVRFJBYWN3ZHp4UHVjTHFza9IBugFBVV95cUxNdndUdGFCaEotV0QxRTFVeEJrUmZuN3J0dUNGQkxhUDk1N0dwWWk5em94OVA1OVpJSDkwSGFmT21xQU95VzZONTJNLUZMM19fQmxFZHM4RUVrNUhoQUoyM0FmaXEtaXI1ellMSGlDY2hCazJWbk14aW1SY25URzIwb0phVENjQklTbWptWGF3ZmZWMl9zQlE2U0E3YnhJX1lSLTFtM0ZkWDIzZHhSUVdXMmFDQy1ickZNcmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ba16169b5393",
-      "title": "Acné, caída del pelo y engrosamiento de la voz: peligros de los chips de testosterona para mujeres - Cooperativa Ciencia",
-      "published": "2026-12-09T13:12:16+00:00",
-      "sources": [
-        {
-          "name": "Cooperativa Ciencia",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZngtQ1pwU1FaV3Y4R29ROWw3NmZtWDh1bktWbWF6LVlGeng4dUhaUl9ZRmp0UnV2U21DcGpjTkZoWEZZSmtYczlQbXp2cnh0cjZiQVJidkNLMDN0Uk04ZVVjV3lTRDlRLWhTNU9GbFI3dXBwVHZlbklSZHJSWE5jSnlaZ05LR2M1TTVFWkRBNmpFRVlsd2M1SUlvXzI4WEhjRmFqQlRJeEtxekRXQnktZFFxNkpsWGpSMUQ5eVp2aEdXdklPSkpRVXNRbzE1TU1IZTEwTGRLRWtWNVdIX0VlYTNn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f431a9648536",
-      "title": "Vacuna contra el VPH: por qué es clave aplicarla a los 11 años y qué tipos de cáncer previene - El Litoral",
-      "published": "2026-12-09T12:52:51+00:00",
-      "sources": [
-        {
-          "name": "El Litoral",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnlON3U3aXlQcm1fVW5YSzItT1VSQ1BtaWxPNTJSdHNadmdGMWJDdDJHUS1SVzdDcjFRR0NoYnBwZ2lCWHhZVkttbUluM1Q1b25yMU9VLUxvX1lpemp5OFNnTVEzNDNBVFRwYXRMblViNGlTdFBoT2wyVDRrOWNrTEliT0RlWkpnUE9FT2ZJNF9OajI0VGxvTExCQXl5azVPSXpOdTE3djlQNklWQWg2QWtEWDZ3UWJWUG9pUVlDN0hSQjhG?oc=5"
         }
       ],
       "keywords": [
@@ -1489,25 +1952,30 @@
       ]
     },
     {
-      "id": "9951940e203b",
-      "title": "En el Día Mundial del SIDA de 2026, las pruebas son claras: la humanidad está ganando la guerra contra el SIDA",
-      "published": "2026-12-07T10:30:00+00:00",
+      "id": "cc51494ebdd5",
+      "title": "El EPOC se puede detectar a tiempo - Sur Multimedios",
+      "published": "2026-12-07T20:57:48+00:00",
       "sources": [
         {
-          "name": "ElCato.org",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTJDd0JPZFJReGhlYkw5WnRrTDFNaVQtM0JkOHVsbEVDOHZfeUpMOVdkcTFEZ3pPajBVbngydndNdGU4V2NCdi1RcmNnVWVuX3AwbGNaTG5XX2l5YUp1UUtDSGRIN19BLXFxUVpNY0ZmRE9ZTFNpbDU3bVlEc2VyTmtPYkZBUFZhQ3RqanFpWWNsTDI0cENvYzVXZ2JIUGR3RFFod0JTVFU0d3N4YV9ubTBsTGNYd1lYdUdSUGhhQ2w?oc=5"
+          "name": "Sur Multimedios",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EblZpVDl2bDFhdVRWWWxWV0VDN3FzNDM1dGc2a3ZSOGlwaTdqaFJFTFdwSkQwaTNyaVd1QUhlZGJIeWpnQXdLVlpSeW9kU2c4RmJjLXQ0T2FibGJGR2s2VlZuRTRzWExERkl6U09nbmhsR2w4ZnctazItYkZ3N1U?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
           "related_drugs": [
             {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
             }
           ]
         }
@@ -1553,6 +2021,356 @@
               "slug": "safinamide",
               "name": "Safinamide",
               "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "415c7582b5cd",
+      "title": "Acné, filtros y autoestima: la presión de verse perfectos - Fundación Valle del Lili",
+      "published": "2026-12-10T22:17:22+00:00",
+      "sources": [
+        {
+          "name": "Fundación Valle del Lili",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW9lMGpkWld5VExnd1pxazZXTmVCcWNTLUNDVkZ1UmxNTC0zOGJJQXRhZWxSMlBuWmZSWGo4a3dsSTZ1S2tXREUxYi02ZDF5WHpJaEdPSmhGaFZ2ajZfdVN6TVdjY01QdmoyS1lZZlBHZlJDYkhQdWh5Z0wzRlB4VVdiTFVLc3JhcUl0ZzMwYndGdTV1ZUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5fc73c46f97",
+      "title": "Eucerin® promueve una atención al acné que va más allá del cuidado de la piel - IM Farmacias",
+      "published": "2026-12-10T14:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Farmacias",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnZCRUZXX1RnaTNlMi10U1haR28xVUV6M21mZXRZUjVDWlljWkY4eGRPX2JYemVGR3ZYZl8zeUFJc00yVkhtZGRVYzc3Nk5OQkFDTkVjdzlid3Vpc3dNZ3FwajF1RWFUNm95RWdMWDFtMzNMa1VRRHkwRUZpbDc2ek9KVU56VTk3VVd5a2ZvbFBvazk0VklVNjhNN0wwNWRVUFRqTFhONWk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffc1ebe4bf9c",
+      "title": "Cristina Kirchner finalizó su internación por su cuadro de apendicitis y fue dada de alta - Perspectiva Sur",
+      "published": "2026-12-10T10:24:21+00:00",
+      "sources": [
+        {
+          "name": "Perspectiva Sur",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZTNNSlM1X2lIQ1Y2YkdlTkxucThVSXhhMDlqWm42elVvQ2V0X0ROOTh4djZWclJiaWk2ZzJwdlhQZUdpb2stNzhUbDY2aFVGTTNNT3ZuWjFtWm1WUzZ6TzVRenpZWW51Yi15dklaRVI0VUhHLURIcGgwMGlJZnVjVVF6dkQtZFRHUk1aUHAzM01NQzk0bnpxcnplN2pPZVBTUHl6UEJaMlp1MUFUMzBPSERsaHNScTQwakRiTHRoa3VIRTVXRnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "appendicitis",
+          "keyword": "apendicitis",
+          "related_drugs": [
+            {
+              "slug": "inotersen",
+              "name": "Inotersen",
+              "url": "/drugs/inotersen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35afdc96200a",
+      "title": "VIDEO | Natta Flores, la dermatocosmiatra que convirtió su lucha contra el acné en una profesión de casi 20 años - Agencia NOVA",
+      "published": "2026-12-09T23:27:50+00:00",
+      "sources": [
+        {
+          "name": "Agencia NOVA",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RTW1VYjQ4dnVMRTFEUFROek1EYnZPRW5hVHQzMl9WeUtUNFJkYjdhWVJINjFJQkVLTW9qRmlfcjNoVTNnUnZCa2hmWnhYSVZUeWhhRDVUZHRTRXlEWDF5M0lIamRwNmdzRlBjVW5xdGdIc3dDR1BZdkk1OHFMZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e52d69f79d91",
+      "title": "Dermatólogos y médicos de Atención Primaria promueven un abordaje integral del acné - IM Médico",
+      "published": "2026-12-09T16:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnA1NlRTZVUtT05ySnVZUjM3VWpxMmFDQ2Jad01ZdFNnODB1R2VfVWQ4TXdnQ3ZpSVFXZzRSZGVYR2h0eG5CbzVPUTgwTVZaZHNHVUw1enZYN0poblh4Y3p0cFVCTVp3d043a0c5Q1dJZkZSY0FDZWlPQ2FZblBfQ0t2Z25MTVBrZl8zdXZHNUl4R0JOZEloWGdLbHc5a2U1bWljaWdGUjJPQ2x5emFVRFJBYWN3ZHp4UHVjTHFza9IBugFBVV95cUxNdndUdGFCaEotV0QxRTFVeEJrUmZuN3J0dUNGQkxhUDk1N0dwWWk5em94OVA1OVpJSDkwSGFmT21xQU95VzZONTJNLUZMM19fQmxFZHM4RUVrNUhoQUoyM0FmaXEtaXI1ellMSGlDY2hCazJWbk14aW1SY25URzIwb0phVENjQklTbWptWGF3ZmZWMl9zQlE2U0E3YnhJX1lSLTFtM0ZkWDIzZHhSUVdXMmFDQy1ickZNcmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba16169b5393",
+      "title": "Acné, caída del pelo y engrosamiento de la voz: peligros de los chips de testosterona para mujeres - Cooperativa Ciencia",
+      "published": "2026-12-09T13:12:16+00:00",
+      "sources": [
+        {
+          "name": "Cooperativa Ciencia",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZngtQ1pwU1FaV3Y4R29ROWw3NmZtWDh1bktWbWF6LVlGeng4dUhaUl9ZRmp0UnV2U21DcGpjTkZoWEZZSmtYczlQbXp2cnh0cjZiQVJidkNLMDN0Uk04ZVVjV3lTRDlRLWhTNU9GbFI3dXBwVHZlbklSZHJSWE5jSnlaZ05LR2M1TTVFWkRBNmpFRVlsd2M1SUlvXzI4WEhjRmFqQlRJeEtxekRXQnktZFFxNkpsWGpSMUQ5eVp2aEdXdklPSkpRVXNRbzE1TU1IZTEwTGRLRWtWNVdIX0VlYTNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f431a9648536",
+      "title": "Vacuna contra el VPH: por qué es clave aplicarla a los 11 años y qué tipos de cáncer previene - El Litoral",
+      "published": "2026-12-09T12:52:51+00:00",
+      "sources": [
+        {
+          "name": "El Litoral",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnlON3U3aXlQcm1fVW5YSzItT1VSQ1BtaWxPNTJSdHNadmdGMWJDdDJHUS1SVzdDcjFRR0NoYnBwZ2lCWHhZVkttbUluM1Q1b25yMU9VLUxvX1lpemp5OFNnTVEzNDNBVFRwYXRMblViNGlTdFBoT2wyVDRrOWNrTEliT0RlWkpnUE9FT2ZJNF9OajI0VGxvTExCQXl5azVPSXpOdTE3djlQNklWQWg2QWtEWDZ3UWJWUG9pUVlDN0hSQjhG?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9951940e203b",
+      "title": "En el Día Mundial del SIDA de 2026, las pruebas son claras: la humanidad está ganando la guerra contra el SIDA",
+      "published": "2026-12-07T10:30:00+00:00",
+      "sources": [
+        {
+          "name": "ElCato.org",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTJDd0JPZFJReGhlYkw5WnRrTDFNaVQtM0JkOHVsbEVDOHZfeUpMOVdkcTFEZ3pPajBVbngydndNdGU4V2NCdi1RcmNnVWVuX3AwbGNaTG5XX2l5YUp1UUtDSGRIN19BLXFxUVpNY0ZmRE9ZTFNpbDU3bVlEc2VyTmtPYkZBUFZhQ3RqanFpWWNsTDI0cENvYzVXZ2JIUGR3RFFod0JTVFU0d3N4YV9ubTBsTGNYd1lYdUdSUGhhQ2w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
             }
           ]
         }
@@ -1763,31 +2581,6 @@
               "slug": "rifapentine",
               "name": "Rifapentine",
               "url": "/drugs/rifapentine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d70e69abb3b3",
-      "title": "Imágenes y fotos de la serie Little Fires Everywhere",
-      "published": "2026-12-10T17:44:37+00:00",
-      "sources": [
-        {
-          "name": "kinoafisha.info",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vbVozZTRjSnhEY1pLQ05jMTVDakY1YndHM0pvOFFkY1ZMQmRKc1pSUDBOQ2QwbTZYT2MyMkNTUE5jeVBwM2hSY3lMa0dPWTBmbmNNTi11VGI3Y3BYQkF0YjNyVWd3RjBsbDdNUVdLQUJldlhnOWxB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "febrile infection-related epilepsy syndrome",
-          "keyword": "FIRES",
-          "related_drugs": [
-            {
-              "slug": "clobazam",
-              "name": "Clobazam",
-              "url": "/drugs/clobazam/"
             }
           ]
         }
@@ -3965,36 +4758,6 @@
       ]
     },
     {
-      "id": "04a0a25ea90d",
-      "title": "Faes Farma abre la puerta al mercado británico para su terapia contra una enfermedad ocular ultrarrara - El Economista",
-      "published": "2026-12-10T18:11:53+00:00",
-      "sources": [
-        {
-          "name": "El Economista",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSDF2N2FtNzd5NXAtX0hqQXVJb2dYaEt2MVVyX0gyMHA1S1NUc2tlTC1US0ZuRDJjbWF3eU85Y0hjdWhBLXRmQUl3dHlvMEtnQVYwMV9ISk9LMDFiN3EyNEFfZFNvZlhidUprcmlQWHlla0hxa0VoUTVESEtweGkxaDlMZlg2UFIzcjZGMmNkOGVZenYyTHp2MmxmZGxSeUtTVGUyRjJvVVlxbVc0b3BUNUNDZzlXcnNpbkpMZjhudkxnd0RlRzNHRUVUbXNGLUlyV1FYdzhwTUljcmJ5OUVRa2tkOF8wcndIN3o3WVRlbkFKbm1WM21HX2tUSzFWZFlxRWF3UHdR0gHwAUFVX3lxTE1qd0V2UWFzZ29uVGlfTm9WTmRpUDdZNVNTd1pqalZ4WUZQMWx1Vi1lN2EwSzl4b3VTd05xek1NZ09sOHV1VEFvSGZCTlNua2NKRkY0cVpNN1pHT1dZV0cyRG1tNEcwbTFWVlBaWFQ1OWtWU1JaV3djZnplaEpXNlNEQWcwTHJDaDJYRXExUjlLU2NIRmFJZm5jdkIxWU5qUUpZZHdMQ0steTRhUXFtQTRBMEdWcUdpTTlXRUQ0QUtNTWFaVF9DZzh3RGlEdDg5cHdRT0RSUUR4c1ZHZm5yTkNvTVowTUxWeTZDVFl4QUZJUg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Enfermedad ocular",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "bce80d47906a",
       "title": "La guía Roma V sitúa ciertos tratamientos de fitoterapia entre las primeras opciones para la dispepsia funcional",
       "published": "2026-12-10T17:48:54+00:00",
@@ -4014,61 +4777,6 @@
               "slug": "biotin",
               "name": "Biotin",
               "url": "/drugs/biotin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "01f4184502bc",
-      "title": "La guía 'Roma V' reconoce determinados tratamientos de fitoterapia como opción de primera línea para dispepsia funcional",
-      "published": "2026-12-10T17:48:07+00:00",
-      "sources": [
-        {
-          "name": "Infosalus",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM3dScjJITjZKLWpmeEJEMmo4ekctVXJfOVpKQkFyWWtDYnFUbFV4NThNQld3RWdRclRWN05LWTVjMThLdUZUamR0dnJGUGFtUzdTcEthbTBtdjlhZGNVX01EVGoyRWR2ellfVURMT3hIODVQVGhJbW5ldGIzTVdIemZmTTJwOHAwS29vT19jTndLVmJGeHdUd25GSmR4RFFWeWFuLUg4Yk5Bc2xtX2dzOFd2V1NMQmxPRTdZU01YTExBZ2JrVU82bGJWYWFOUDdkRlgtUW9Hd1JCdUFnN3RFZGZ6cmlYeHJBVF85XzRrVGl3dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dyspepsia",
-          "keyword": "dispepsia funcional",
-          "related_drugs": [
-            {
-              "slug": "biotin",
-              "name": "Biotin",
-              "url": "/drugs/biotin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7a7663c5f5fa",
-      "title": "El organismo sanitario británico NICE respalda Akantior de Faes Farma como tratamiento para una enfermedad ocular rara.",
-      "published": "2026-12-10T16:16:16+00:00",
-      "sources": [
-        {
-          "name": "Yahoo",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVYtM2d0c1lJQ1d4cUt3N3FVOGlmdWg5MmtFdGxlWHY2TFBuTTVmLVNhVF9nRFF1OVo2cmpscHJOdDVYeGUxbDdDRF9kOC1tT0M3a1F2Ry1zZnhIOUxGSjlnTVZiM1VlRUd1eHR3WkNoZ1dabFZqNVF0U1JpYm9nZjU1aUl2emI3STNxU0VNNWF2UVh4RmNIcERpUDFmbW9kVkpr?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Enfermedad ocular",
-          "related_drugs": [
-            {
-              "slug": "bromfenac",
-              "name": "Bromfenac",
-              "url": "/drugs/bromfenac/"
-            },
-            {
-              "slug": "fludrocortisone",
-              "name": "Fludrocortisone",
-              "url": "/drugs/fludrocortisone/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dupilumab. 9 indicaciones predichas."
 permalink: /news/dupilumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Noticias sobre Dupilumab
@@ -49,7 +49,7 @@ Esta página combina las indicaciones predichas por IA para Dupilumab con las ú
 
 <span class="news-basis">Relación: “dupilumab” → la noticia menciona este medicamento</span>
 
-Fuente: [Univadis](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3ZPREE3N05lZ2M1RmhZbDVmQUMySEd3d05NQV9vdDJaNnJJY184UkRMM05tT1IzUG9pblh6WWhjWjFyZ0RPTW1LTVc0TUdlMjY4TUlRelR6Rmt1NHhRNFJaTU9DbTJQWW9lYnV3V3JucnQyOWFHY2x1OFZyMTVLUVMxbkhHMFdmVHRWRjdpalhER3ZQbi1FTXlCbW9VZDNVVC1UdlNoa1E5bHU3MElZTWMza2gyN3JXQXNoS0lsNGR0RVlyT3NaMk5rLVJTdndZNURVNWdEOE5CUQ?oc=5)
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3ZPREE3N05lZ2M1RmhZbDVmQUMySEd3d05NQV9vdDJaNnJJY184UkRMM05tT1IzUG9pblh6WWhjWjFyZ0RPTW1LTVc0TUdlMjY4TUlRelR6Rmt1NHhRNFJaTU9DbTJQWW9lYnV3V3JucnQyOWFHY2x1OFZyMTVLUVMxbkhHMFdmVHRWRjdpalhER3ZQbi1FTXlCbW9VZDNVVC1UdlNoa1E5bHU3MElZTWMza2gyN3JXQXNoS0lsNGR0RVlyT3NaMk5rLVJTdndZNURVNWdEOE5CUQ?oc=5) · [Univadis](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFVDSG9Yb3ZWVWlDNDhKQVltdDNUMVVXNG04c05JMG1kUDFocm5SNnFNYURwU1AtYTFiT1RIQVRCS2h2b1V0dFpTYzNsdkctSjRBYldoSVgxRnBYRlRPMVZ1TlhmZjFaRW5hbmN3WF9NU1pqb0trM1JLRF9qQU5QaWR1dkF2NjFxS1JOdGFhV3l5ZWxpYWw5ampmNVBGV21kZ3c?oc=5)
 
 ---
 
