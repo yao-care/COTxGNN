@@ -1,0 +1,56 @@
+---
+layout: default
+title: "Noticias sobre úlcera péptica (peptic ulcer disease)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre úlcera péptica (peptic ulcer disease). 2 noticias, 3 medicamentos relacionados."
+permalink: /news/peptic-ulcer-disease/
+last_modified_at: 2026-12-13
+---
+
+# Noticias sobre úlcera péptica (peptic ulcer disease)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre úlcera péptica (peptic ulcer disease)?">
+<strong>úlcera péptica (peptic ulcer disease)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «úlcera péptica» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/flavoxate/' | relative_url }}">Flavoxate</a></li>
+<li><a href="{{ '/drugs/mepivacaine/' | relative_url }}">Mepivacaine</a></li>
+<li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (2)
+
+### [Kenny Avilés, de ‘La Granja VIP’, es hospitalizada de emergencia: ‘Tiene la úlcera péptica perforada’ - El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
+
+2026-12-12
+
+Fuente: [El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
+
+---
+
+### [Hospitalizan de emergencia a Kenny Avilés; fue operada por una úlcera péptica perforada - Tribuna de la Bahia](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlRWTVfY0ZPRkRtUHdjelpJdlhVcUktakYwYk5PME1iNV8wVi12OTVobTJqN2FvNTlWc0NpVURIOUtmVjJ1T281RWhWbHphczBGZHFENGxmRmJkb2hVSm1mWWdTbXpMR2pubHdiX1VlZ3dzRHVRR0ZZSjctSWhqamNhekYyLWlpYmpUTw?oc=5)
+
+2026-12-12
+
+Fuente: [Tribuna de la Bahia](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlRWTVfY0ZPRkRtUHdjelpJdlhVcUktakYwYk5PME1iNV8wVi12OTVobTJqN2FvNTlWc0NpVURIOUtmVjJ1T281RWhWbHphczBGZHFENGxmRmJkb2hVSm1mWWdTbXpMR2pubHdiX1VlZ3dzRHVRR0ZZSjctSWhqamNhekYyLWlpYmpUTw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

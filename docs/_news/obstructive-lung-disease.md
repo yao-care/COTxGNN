@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre EPOC (obstructive lung disease)"
+title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 14 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
-# Noticias sobre EPOC (obstructive lung disease)
+# Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
+<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar obstructiva crónica» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Desentrañando las complejidades del diagnóstico y tratamiento de la enfermedad pulmonar obstructiva crónica.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmx2Mm0zcTdUS3NSMlBITF9kZXcwdW90SGJqdzhrOXdDUGU5UHNwb3J0eFVZUnN5aFp2VjJFdnFsOHNvUVpTTXpNamNuX05SalZTVnNtczlhYVAxdjhUYVd5MFMzejhtaFlFMl85UHpEakxjMTcydlpZRUF4aXJoZTdKZWI0WTg3cC01TW0yTGROVVptYmc?oc=5)
+
+2026-12-12
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmx2Mm0zcTdUS3NSMlBITF9kZXcwdW90SGJqdzhrOXdDUGU5UHNwb3J0eFVZUnN5aFp2VjJFdnFsOHNvUVpTTXpNamNuX05SalZTVnNtczlhYVAxdjhUYVd5MFMzejhtaFlFMl85UHpEakxjMTcydlpZRUF4aXJoZTdKZWI0WTg3cC01TW0yTGROVVptYmc?oc=5)
+
+---
 
 ### [El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
 

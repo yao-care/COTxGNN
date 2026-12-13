@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flavoxate. 8 indicaciones predichas."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Flavoxate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flavoxate?">
-<strong>Flavoxate</strong> tiene actualmente <strong>26 noticias</strong> y 8 indicaciones predichas.
+<strong>Flavoxate</strong> tiene actualmente <strong>28 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,33 @@ Esta página combina las indicaciones predichas por IA para Flavoxate con las ú
 <li>Síndrome de la cauda equina (cauda equina syndrome)</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>gastroduodenitis</li>
-<li>peptic ulcer disease</li>
+<li class="indication-matched">peptic ulcer disease<span class="indication-tag">📰 úlcera péptica</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (28)
+
+### [Kenny Avilés, de ‘La Granja VIP’, es hospitalizada de emergencia: ‘Tiene la úlcera péptica perforada’ - El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
+
+2026-12-12 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
+
+---
+
+### [Hospitalizan de emergencia a Kenny Avilés; fue operada por una úlcera péptica perforada - Tribuna de la Bahia](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlRWTVfY0ZPRkRtUHdjelpJdlhVcUktakYwYk5PME1iNV8wVi12OTVobTJqN2FvNTlWc0NpVURIOUtmVjJ1T281RWhWbHphczBGZHFENGxmRmJkb2hVSm1mWWdTbXpMR2pubHdiX1VlZ3dzRHVRR0ZZSjctSWhqamNhekYyLWlpYmpUTw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [Tribuna de la Bahia](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUTlRWTVfY0ZPRkRtUHdjelpJdlhVcUktakYwYk5PME1iNV8wVi12OTVobTJqN2FvNTlWc0NpVURIOUtmVjJ1T281RWhWbHphczBGZHFENGxmRmJkb2hVSm1mWWdTbXpMR2pubHdiX1VlZ3dzRHVRR0ZZSjctSWhqamNhekYyLWlpYmpUTw?oc=5)
+
+---
 
 ### [Fani García, especialista en digestión: "Cuando hay un colon irritable, normalmente hay un desajuste en la microbiota" - El Confidencial](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5)
 

@@ -785,7 +785,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/cobimetinib/": [
@@ -929,7 +929,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/desogestrel/",
@@ -1193,12 +1193,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 14
+      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
+      "count": 15
     }
   ],
   "/drugs/epirubicin/": [
@@ -1302,7 +1302,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/fenoterol/": [
@@ -1333,12 +1333,17 @@
     {
       "url": "/news/flavoxate/",
       "title": "Noticias sobre Flavoxate",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 24
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
+      "count": 2
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1432,7 +1437,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -1671,12 +1676,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/ketorolac/": [
@@ -1772,12 +1777,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/loperamide/": [
@@ -1813,14 +1818,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/mebendazole/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/mecasermin/": [
@@ -1845,6 +1850,18 @@
       "url": "/news/tourette-syndrome/",
       "title": "Noticias sobre Tourette (tourette syndrome)",
       "count": 1
+    }
+  ],
+  "/drugs/mepivacaine/": [
+    {
+      "url": "/news/mepivacaine/",
+      "title": "Noticias sobre Mepivacaine",
+      "count": 2
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
+      "count": 2
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -1919,12 +1936,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Noticias sobre Miconazole",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/midodrine/": [
@@ -2093,12 +2110,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 14
+      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
+      "count": 15
     }
   ],
   "/drugs/norfloxacin/": [
@@ -2209,6 +2226,11 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Noticias sobre Oxybutynin",
+      "count": 4
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
       "count": 2
     },
     {
@@ -2555,7 +2577,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/rifampicin/",
@@ -2596,7 +2618,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/rivaroxaban/": [
