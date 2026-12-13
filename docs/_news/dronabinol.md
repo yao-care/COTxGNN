@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronabinol?">
-<strong>Dronabinol</strong> tiene actualmente <strong>21 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronabinol</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 <p><a href="{{ '/drugs/dronabinol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
 
 ### [Infosalus.- La Fundación contra la Hipertensión Pulmonar concede nuevas aportaciones para impulsar los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
 
@@ -70,6 +70,16 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbV
 <span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
 
 Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+---
+
+### [Dolor de cabeza en verano: cuándo hay que consultar con urgencia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Pronto](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
 
 ---
 

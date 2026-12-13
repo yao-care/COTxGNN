@@ -41,6 +41,16 @@ Esta página combina las indicaciones predichas por IA para Docetaxel con las ú
 
 ## Noticias relacionadas (50)
 
+### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+---
+
 ### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQdIBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">cáncer</span>
@@ -48,6 +58,26 @@ Esta página combina las indicaciones predichas por IA para Docetaxel con las ú
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQdIBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+---
+
+### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Farmacias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1iQVZndVZuVHJJNlVBT1pSV0NMY0pOUVVtc2RYdC1BTTRfZmxpdk5IQUU0RzV3ajZjMHIyUmxteHFGbGtfM19WaWZONjRMbm9oaTI1TnZRb1lIRWVfZDFFc1BGZGRpWXczSHNYZGdmWHJ1UTB2Mzd1M2tuZXNIVjFFOWtYY1NQZ29JVFZfS2dhb18yVGNEZ1pJV1M5Z2d2a2ZZZ1liNVN4cE4yWDhB0gGvAUFVX3lxTE5pbWJBVmd1Vm5Uckk2VUFPWlJXQ0xjSk5RVW1zZFh0LUFNNF9mbGl2TkhBRTRHNXdqNmMwcjJSbG14cUZsa18zX1ZpZk42NExub2hpMjVOdlFvWUhFZV9kMUVzUEZkZGlZdzNIc1hkZ2ZYcnVRMHYzN3Uza25lc0hWMUU5a1hjU1Bnb0lUVl9LZ2FvXzJUY0RnWklXUzlnZ3ZrZllnWWI1U3hwTjJYOEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">tabaquismo</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1iQVZndVZuVHJJNlVBT1pSV0NMY0pOUVVtc2RYdC1BTTRfZmxpdk5IQUU0RzV3ajZjMHIyUmxteHFGbGtfM19WaWZONjRMbm9oaTI1TnZRb1lIRWVfZDFFc1BGZGRpWXczSHNYZGdmWHJ1UTB2Mzd1M2tuZXNIVjFFOWtYY1NQZ29JVFZfS2dhb18yVGNEZ1pJV1M5Z2d2a2ZZZ1liNVN4cE4yWDhB0gGvAUFVX3lxTE5pbWJBVmd1Vm5Uckk2VUFPWlJXQ0xjSk5RVW1zZFh0LUFNNF9mbGl2TkhBRTRHNXdqNmMwcjJSbG14cUZsa18zX1ZpZk42NExub2hpMjVOdlFvWUhFZV9kMUVzUEZkZGlZdzNIc1hkZ2ZYcnVRMHYzN3Uza25lc0hWMUU5a1hjU1Bnb0lUVl9LZ2FvXzJUY0RnWklXUzlnZ3ZrZllnWWI1U3hwTjJYOEE?oc=5)
+
+---
+
+### [Fumar y beber alcohol, los dos hábitos que más elevan el riesgo de cáncer después de los 60](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaEZ4WEdBWEhhdkNfRkhCckRmam5qVFl2SnhXZVZLdE1Na3pkMlliQWN0RTRFaGtNNmVBN3hJZ1haUkZKSmF4ejJvRi1PT2lkaC1ZZVdSYUIza2R3bXhBMXJNWEE5b1ktRnhEUzExRjNiOWtSb0NaemkyR2JLZ0dxVElsZFhXVUc0YlhNd0ZJdUFNbWg4X2laZVdqVTdsMlpOS1E3SEFpQ3RDanA1V1FuZHRGODhMVUNtYllJMlRBbjhjTms0ZXRwd0l6SEd1U0x5aUNWZ3IyYUEzRkpS0gH3AUFVX3lxTE93THhkMEUxMnZ1YjFKb09oQkQtNUdOZzBpWUJNc3AzQ0VzRnhSWEc4OElPTjVZVkhqWnI5VzRFUGxYTTl5NEJVZTNGZ0t3dU1NR2NybjJwOUl5TkpoQTZ2UzhGQXhrWGNGV3o3b2pZbVlNVENDWmV3V2ZMNU4yeDFpMWp2YWx6bkpXbTV5S3NSdDd6SGUtX1NmMWZ2d3RualROWmlCZTJoZG9ZaGpVSGhFcVR0S1pMcUMxR2VDckRZREJUTFBqTktqbVdyNnNqamdMNnJtVmRlSHJPT3ZCWFlucTBBRFFuRXpJZUc5ajdjUWliVjM5Tk0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaEZ4WEdBWEhhdkNfRkhCckRmam5qVFl2SnhXZVZLdE1Na3pkMlliQWN0RTRFaGtNNmVBN3hJZ1haUkZKSmF4ejJvRi1PT2lkaC1ZZVdSYUIza2R3bXhBMXJNWEE5b1ktRnhEUzExRjNiOWtSb0NaemkyR2JLZ0dxVElsZFhXVUc0YlhNd0ZJdUFNbWg4X2laZVdqVTdsMlpOS1E3SEFpQ3RDanA1V1FuZHRGODhMVUNtYllJMlRBbjhjTms0ZXRwd0l6SEd1U0x5aUNWZ3IyYUEzRkpS0gH3AUFVX3lxTE93THhkMEUxMnZ1YjFKb09oQkQtNUdOZzBpWUJNc3AzQ0VzRnhSWEc4OElPTjVZVkhqWnI5VzRFUGxYTTl5NEJVZTNGZ0t3dU1NR2NybjJwOUl5TkpoQTZ2UzhGQXhrWGNGV3o3b2pZbVlNVENDWmV3V2ZMNU4yeDFpMWp2YWx6bkpXbTV5S3NSdDd6SGUtX1NmMWZ2d3RualROWmlCZTJoZG9ZaGpVSGhFcVR0S1pMcUMxR2VDckRZREJUTFBqTktqbVdyNnNqamdMNnJtVmRlSHJPT3ZCWFlucTBBRFFuRXpJZUc5ajdjUWliVjM5Tk0?oc=5)
 
 ---
 
@@ -513,36 +543,6 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi4gFBVV95cUx
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
-
----
-
-### [Horóscopo de Cáncer hoy 8 de diciembre de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZqQi03S1JCR0NRZHFlT1JsanFRcy14ME5Qamk3R1dWSlY1NkstYmxFR203SVpqRmRZcXZwS1JseURRVGI4TTBLMVd3R2k0NWh0Z2dLdXJ6Tm8yTGZ3Q0RsUFdsWU9ZdGdwaE5VaVgxRUNqTWlsMkpQMHduY1VJM3J0ZnNXb2ZqanFtdXB3MHRPeHJJc00yYQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmZqQi03S1JCR0NRZHFlT1JsanFRcy14ME5Qamk3R1dWSlY1NkstYmxFR203SVpqRmRZcXZwS1JseURRVGI4TTBLMVd3R2k0NWh0Z2dLdXJ6Tm8yTGZ3Q0RsUFdsWU9ZdGdwaE5VaVgxRUNqTWlsMkpQMHduY1VJM3J0ZnNXb2ZqanFtdXB3MHRPeHJJc00yYQ?oc=5)
-
----
-
-### [De cáncer de laringe a lesiones en la piel: este es el historial médico de Lula da Silva - Reporte Indigo](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUpHNWJtemF2dkdoX3dYY3Y2RVFkQWN6aG1rN0Ziald2ZnE0T2RRUGJCUUZCTnpVR1pHYkUxYWpsTFRkaEc1TWhjd2ZLbzV5UEpyWm13bzVjNDlUMjFTb19XaWZ4U3N0WHhOYzNUQ3NOZUliT2hpSVcxX2pIUG51V05Wb2J6dko5aUhDclNIX05TLXZiM3BwN2pGTHpNTVJ5bENkaTNwRGZQYjBNZlBnNVphc190dTh4TUxhT3h0N3BTSnpQbFcyLTAzSmdvdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUpHNWJtemF2dkdoX3dYY3Y2RVFkQWN6aG1rN0Ziald2ZnE0T2RRUGJCUUZCTnpVR1pHYkUxYWpsTFRkaEc1TWhjd2ZLbzV5UEpyWm13bzVjNDlUMjFTb19XaWZ4U3N0WHhOYzNUQ3NOZUliT2hpSVcxX2pIUG51V05Wb2J6dko5aUhDclNIX05TLXZiM3BwN2pGTHpNTVJ5bENkaTNwRGZQYjBNZlBnNVphc190dTh4TUxhT3h0N3BTSnpQbFcyLTAzSmdvdw?oc=5)
-
----
-
-### [Mike Love, de los Beach Boys, enfrentaba cáncer y una enfermedad arterial; confirman causa de su muerte - El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FCUWpJVGtGekQ0NFN4ZmpzY3pRREptcm91YUdoTXlmcEdjT3VwX3BxcGFPWGxpR1lPZXQwd2g2Wk85TnFGUzdjWC1XTEhkSVVxTkd1bG1SeHFmQUFDXzExdldEeTFfLWVUT1JaZ1EwalFFM1ZrN0ZvdlM2WDJUSlRlTVd5YVQyTXBhMmhWeEhKTF9Ocm9reDBJSThFZ0hfLUxfR1RyeWtkTU9wU2ltLVlDaExkV1F2S0RHZlN2eEQwV19zUWZGVnNWX2tzbzh1SHdlUXBzNlBubFRZckE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FCUWpJVGtGekQ0NFN4ZmpzY3pRREptcm91YUdoTXlmcEdjT3VwX3BxcGFPWGxpR1lPZXQwd2g2Wk85TnFGUzdjWC1XTEhkSVVxTkd1bG1SeHFmQUFDXzExdldEeTFfLWVUT1JaZ1EwalFFM1ZrN0ZvdlM2WDJUSlRlTVd5YVQyTXBhMmhWeEhKTF9Ocm9reDBJSThFZ0hfLUxfR1RyeWtkTU9wU2ltLVlDaExkV1F2S0RHZlN2eEQwV19zUWZGVnNWX2tzbzh1SHdlUXBzNlBubFRZckE?oc=5)
 
 ---
 

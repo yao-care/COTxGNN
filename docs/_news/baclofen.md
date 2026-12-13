@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofen. 2 indicaciones predichas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofen?">
-<strong>Baclofen</strong> tiene actualmente <strong>25 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofen</strong> tiene actualmente <strong>26 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Baclofen con las úl
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
+
+### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Farmacias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1iQVZndVZuVHJJNlVBT1pSV0NMY0pOUVVtc2RYdC1BTTRfZmxpdk5IQUU0RzV3ajZjMHIyUmxteHFGbGtfM19WaWZONjRMbm9oaTI1TnZRb1lIRWVfZDFFc1BGZGRpWXczSHNYZGdmWHJ1UTB2Mzd1M2tuZXNIVjFFOWtYY1NQZ29JVFZfS2dhb18yVGNEZ1pJV1M5Z2d2a2ZZZ1liNVN4cE4yWDhB0gGvAUFVX3lxTE5pbWJBVmd1Vm5Uckk2VUFPWlJXQ0xjSk5RVW1zZFh0LUFNNF9mbGl2TkhBRTRHNXdqNmMwcjJSbG14cUZsa18zX1ZpZk42NExub2hpMjVOdlFvWUhFZV9kMUVzUEZkZGlZdzNIc1hkZ2ZYcnVRMHYzN3Uza25lc0hWMUU5a1hjU1Bnb0lUVl9LZ2FvXzJUY0RnWklXUzlnZ3ZrZllnWWI1U3hwTjJYOEE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">tabaquismo</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1iQVZndVZuVHJJNlVBT1pSV0NMY0pOUVVtc2RYdC1BTTRfZmxpdk5IQUU0RzV3ajZjMHIyUmxteHFGbGtfM19WaWZONjRMbm9oaTI1TnZRb1lIRWVfZDFFc1BGZGRpWXczSHNYZGdmWHJ1UTB2Mzd1M2tuZXNIVjFFOWtYY1NQZ29JVFZfS2dhb18yVGNEZ1pJV1M5Z2d2a2ZZZ1liNVN4cE4yWDhB0gGvAUFVX3lxTE5pbWJBVmd1Vm5Uckk2VUFPWlJXQ0xjSk5RVW1zZFh0LUFNNF9mbGl2TkhBRTRHNXdqNmMwcjJSbG14cUZsa18zX1ZpZk42NExub2hpMjVOdlFvWUhFZV9kMUVzUEZkZGlZdzNIc1hkZ2ZYcnVRMHYzN3Uza25lc0hWMUU5a1hjU1Bnb0lUVl9LZ2FvXzJUY0RnWklXUzlnZ3ZrZllnWWI1U3hwTjJYOEE?oc=5)
+
+---
 
 ### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
 
