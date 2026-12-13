@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Aminofilina. 9 indicaciones predichas."
 permalink: /news/aminofilina/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Aminofilina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Aminofilina?">
-<strong>Aminofilina</strong> tiene actualmente <strong>14 noticias</strong> y 9 indicaciones predichas.
+<strong>Aminofilina</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Aminofilina con las 
 <p><a href="{{ '/drugs/aminofilina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (17)
+
+### [Infosalus.- La Fundación contra la Hipertensión Pulmonar concede nuevas aportaciones para impulsar los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «pulmonary hypertension» (L5)</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
+
+---
+
+### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «pulmonary hypertension» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
+
+---
+
+### [CIBER refuerza la investigación en hipertensión pulmonar a través de los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «pulmonary hypertension» (L5)</span>
+
+Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+---
 
 ### [Tras muchos años de hipertiroidismo, el bocio se extendió profundamente en la cavidad torácica.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
 

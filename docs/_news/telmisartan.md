@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>25 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (28)
+
+### [Infosalus.- La Fundación contra la Hipertensión Pulmonar concede nuevas aportaciones para impulsar los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
+
+---
+
+### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
+
+---
+
+### [CIBER refuerza la investigación en hipertensión pulmonar a través de los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
+
+---
 
 ### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
 

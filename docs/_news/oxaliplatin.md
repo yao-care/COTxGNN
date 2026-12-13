@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Oxaliplatin con las 
 
 ## Noticias relacionadas (50)
 
+### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQdIBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQdIBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
+
+---
+
 ### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
 
 2026-12-11 <span class="news-indication-tag">cáncer</span>
@@ -530,16 +540,6 @@ Fuente: [Reporte Indigo](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
 
 Fuente: [El Universal](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0FCUWpJVGtGekQ0NFN4ZmpzY3pRREptcm91YUdoTXlmcEdjT3VwX3BxcGFPWGxpR1lPZXQwd2g2Wk85TnFGUzdjWC1XTEhkSVVxTkd1bG1SeHFmQUFDXzExdldEeTFfLWVUT1JaZ1EwalFFM1ZrN0ZvdlM2WDJUSlRlTVd5YVQyTXBhMmhWeEhKTF9Ocm9reDBJSThFZ0hfLUxfR1RyeWtkTU9wU2ltLVlDaExkV1F2S0RHZlN2eEQwV19zUWZGVnNWX2tzbzh1SHdlUXBzNlBubFRZckE?oc=5)
-
----
-
-### ["Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad"](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
-
-2026-12-07 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mesotelioma pleural maligno (malignant pleural mesothelioma)» (L2)</span>
-
-Fuente: [BBC](https://news.google.com/rss/articles/CBMiXEFVX3lxTE53X1ZEQ0pmME4yTVdjRnlQeW9TZzk2RVRYM3N5cGdPdFVUTnl1WWtfblhFNUpZamxTXzBUb0ppQVNrRk9Cd2lPVVFlSDAyV29wallXUnZmT2Z1Vk9x0gFiQVVfeXFMUEhMb3g0S2Z6OXpycUhwS05pQjdnVmJoMHY2RWo1dGk5amxFc2VZMURjeWZxSk1HQ2NiWXFnOUFLWGM4YzV1WFdmeUtLLVBVZFNPNHdueVhLcTh5b2ItRTA2a1E?oc=5)
 
 ---
 

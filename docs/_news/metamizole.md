@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Metamizole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metamizole?">
-<strong>Metamizole</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
+<strong>Metamizole</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,87 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 <p><a href="{{ '/drugs/metamizole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [Golpe a la extorsión: enviaron a la cárcel a integrantes de La Oficina que amenazaban a deudores de “gota a gota” en el Eje Cafetero y el Valle](https://news.google.com/rss/articles/CBMikwJBVV95cUxNM1dSRG02ODJheXdxVV8zSTNCeGF2bUZCRUlOWTU4TXZuQnE2aVRwVGE0cVFiQWJFTU4tMHB0cjJFenR3VzQta3F5M001bThlaUxCYlU0NEJ6LUdKM2diZ0c4SDBqbFhFMVVjTHhEWFRENnNjQjlLYXZVbjFrdlRxbjVHa2VKeWVUbU9CdjR6cktVSXJ4aW9uNzJPMHprd1h2aDZGRTM0amRuSzJTRTRmMW5WbVItajh5cEFMZ3ZBekFOVUZnSHl2N1JIdU5rMEZuQjZJcWMxOFRIVTFiMGM5dTJjX3h0cUpJeEVEYmtVeVN3dXd4TFhycnZlSTdLcTU1U1ljb0JfMXNHZVBDdVJ0bTQ1Z9IBrgJBVV95cUxQcktUSng5MnktMHlXWjZhSXpJcXVJWjM1U3JRWDlDVml5eVM5LVhoZWN5QzBqU18tWUZfcXZNajZOSWxfZFJZSmc0T3hKaXhFVDhTUEtEcDRuZW1jWGRVVnkzWVVSMVREUU92TGx1X1NDOVVZMy1fcFczaDAxRU5ISVVTVkQxUFZfcVFURlhRd1l3SG90b2lESXFST0RNZWhzY0J1eDUwS2JtQkFZWmR4ci00Tzc3bmxpZDVBWTdVVTlmT0N3T0NUM0ZlMWU0Z2V0ODZpaTRyT2t0VmYxU0NYT3E4MzU1aXFFNDlfZlgzYUFtUjVRQnlxVHV3dU5IcG1hN1B1V0tMc19ITjNfTE5IVDJDU0JWeXNPdW9hbm1hQWZkc2NUSG54Y3lCVDEzUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMikwJBVV95cUxNM1dSRG02ODJheXdxVV8zSTNCeGF2bUZCRUlOWTU4TXZuQnE2aVRwVGE0cVFiQWJFTU4tMHB0cjJFenR3VzQta3F5M001bThlaUxCYlU0NEJ6LUdKM2diZ0c4SDBqbFhFMVVjTHhEWFRENnNjQjlLYXZVbjFrdlRxbjVHa2VKeWVUbU9CdjR6cktVSXJ4aW9uNzJPMHprd1h2aDZGRTM0amRuSzJTRTRmMW5WbVItajh5cEFMZ3ZBekFOVUZnSHl2N1JIdU5rMEZuQjZJcWMxOFRIVTFiMGM5dTJjX3h0cUpJeEVEYmtVeVN3dXd4TFhycnZlSTdLcTU1U1ljb0JfMXNHZVBDdVJ0bTQ1Z9IBrgJBVV95cUxQcktUSng5MnktMHlXWjZhSXpJcXVJWjM1U3JRWDlDVml5eVM5LVhoZWN5QzBqU18tWUZfcXZNajZOSWxfZFJZSmc0T3hKaXhFVDhTUEtEcDRuZW1jWGRVVnkzWVVSMVREUU92TGx1X1NDOVVZMy1fcFczaDAxRU5ISVVTVkQxUFZfcVFURlhRd1l3SG90b2lESXFST0RNZWhzY0J1eDUwS2JtQkFZWmR4ci00Tzc3bmxpZDVBWTdVVTlmT0N3T0NUM0ZlMWU0Z2V0ODZpaTRyT2t0VmYxU0NYT3E4MzU1aXFFNDlfZlgzYUFtUjVRQnlxVHV3dU5IcG1hN1B1V0tMc19ITjNfTE5IVDJDU0JWeXNPdW9hbm1hQWZkc2NUSG54Y3lCVDEzUQ?oc=5) · [Infobae](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNX2tOTksxUHdHbFhpUS1GMENJU2dHTVNqaEtuS3YyU21TSTU0V3dlWE8yMmZmaExtbVZBbkdRVUNtSTYyeWROTVNiTHQxbmFKZjFfaUwwOU1sZ1QxQkhOd1c3eFhPdHlIb3JtUlVpSkhzLU1ha1ZwVldBSlg4MzRzZUVQLXJjN0RGZHdTNzJDQm01TzgyT3NlUE5qeWlDV1hZYm05ZnRocExKRTdBanBBdEpsWFMyRnk4bXRNdUMyN2xGQlY5SEhnczFtdnlYTGNkMkFUTy01ZnhkZ2ViY0MxaDJLUFZtallULVFjRmxPX3BtQjNvMXpEUk9zSTU?oc=5)
+
+---
+
+### [LA MAFIA DE LOS ‘GOTA A GOTA’ EN EL PAÍS - Diario del Sur](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWC1IUUlfRlBpRzY5UjdveTFaTkZyc2Zld1dFQnF3MG80Z3lDRHJ2YWluZTZrWVN0d3dOOWRnSkJtUkVnR2dJMERVcjctMGx3a19vcmVVU0k5ZndGbUcyYUo0dDA0YW5lNFJONXUxdE1aVzlNMzBwanJHck9YVTg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Diario del Sur](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWC1IUUlfRlBpRzY5UjdveTFaTkZyc2Zld1dFQnF3MG80Z3lDRHJ2YWluZTZrWVN0d3dOOWRnSkJtUkVnR2dJMERVcjctMGx3a19vcmVVU0k5ZndGbUcyYUo0dDA0YW5lNFJONXUxdE1aVzlNMzBwanJHck9YVTg?oc=5)
+
+---
+
+### [Cayeron los integrantes de ‘La Oficina’: la red de ‘gota a gota’ señalada de extorsionar a deudores en el Valle del Cauca - Revista Semana](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1Xb1piWTV6N0lBeklDWkEtbmJobDNfeThSMzJYeE1zMU8yQ3JSdzdaazBxZUZCcTRldnZVNjRjNlFRS19PRThSSC1PbVh2Z0JBS2NKM2JzWkQ3Q3gxTEJYOEZHalRmaFBVXzB6YW85T1pmQlBTSXJhN2lxdTY3bFhRaEZUdTc3VjJHUzE3Wm5GYnBIWEJlNG9HLWpTa1g2M2dYMzhIbk1MVUpzVDk2eFNMLWcxLTZBd2phejh3TmZ0WjVIbkw1cGhGLXdvSUNRVTFWR1pHSk9KWVg0THFTY3ZZTnV1R19oX2hRQlBnN0xRUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1Xb1piWTV6N0lBeklDWkEtbmJobDNfeThSMzJYeE1zMU8yQ3JSdzdaazBxZUZCcTRldnZVNjRjNlFRS19PRThSSC1PbVh2Z0JBS2NKM2JzWkQ3Q3gxTEJYOEZHalRmaFBVXzB6YW85T1pmQlBTSXJhN2lxdTY3bFhRaEZUdTc3VjJHUzE3Wm5GYnBIWEJlNG9HLWpTa1g2M2dYMzhIbk1MVUpzVDk2eFNMLWcxLTZBd2phejh3TmZ0WjVIbkw1cGhGLXdvSUNRVTFWR1pHSk9KWVg0THFTY3ZZTnV1R19oX2hRQlBnN0xRUQ?oc=5)
+
+---
+
+### [Cae red de gota a gota en Valle Del Cauca y Eje Cafetero - hoy diario del magdalena](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ1J4YThRYmZZdFRtUE5oRmVSU19XNmw0RTNaNV9aNmlweXREbkZHYmdIWUpuUm9EMzVaekdOTDVNZVA2SUlJXzRlYThIZGJBdlNNMGFPY29pNW9KeGZtb0V1eXptUnFRY1pwVnZWNW0yMUk5Y0FWXzhzdVU2c0E2dC1Bc2hRMm9ONzRkYWhRUGd6dXRsNFlFSGFNNU9scWNacVVBTDJfZkVVWi1CR0sxaA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [hoy diario del magdalena](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ1J4YThRYmZZdFRtUE5oRmVSU19XNmw0RTNaNV9aNmlweXREbkZHYmdIWUpuUm9EMzVaekdOTDVNZVA2SUlJXzRlYThIZGJBdlNNMGFPY29pNW9KeGZtb0V1eXptUnFRY1pwVnZWNW0yMUk5Y0FWXzhzdVU2c0E2dC1Bc2hRMm9ONzRkYWhRUGd6dXRsNFlFSGFNNU9scWNacVVBTDJfZkVVWi1CR0sxaA?oc=5)
+
+---
+
+### [Queman mototaxi de la CROC en Cancún; presuntos cobradores del 'Gota a Gota' serían los responsables - La Revista Peninsular](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTdBVVVjb1M3dERITEFrYzRQY29vQVFkaVFrbExrZHpzRjA5c3pZQWhSbU1sd0NfV3BZYmxVcW96bkxZOXZlWVRXeWhCdXpUREE2NmRZaWJfMFlfc0d2aGI0OWgxLW9vWHhwbTRGRy16Uk9VUkFLaTNuUTNndkIzRk1uTWJmbkFUSTA4ZWN0WkFOUVRaejAwclM2azJWRHBPYlIwSTRzdVFPQl9NUmFtSHUzMzlIMlc0ajhWemN1dHM0Zw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [La Revista Peninsular](https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTdBVVVjb1M3dERITEFrYzRQY29vQVFkaVFrbExrZHpzRjA5c3pZQWhSbU1sd0NfV3BZYmxVcW96bkxZOXZlWVRXeWhCdXpUREE2NmRZaWJfMFlfc0d2aGI0OWgxLW9vWHhwbTRGRy16Uk9VUkFLaTNuUTNndkIzRk1uTWJmbkFUSTA4ZWN0WkFOUVRaejAwclM2azJWRHBPYlIwSTRzdVFPQl9NUmFtSHUzMzlIMlc0ajhWemN1dHM0Zw?oc=5)
+
+---
+
+### [‘La Oficina’ habría usado el ‘gota a gota’ para financiar extorsiones y secuestros](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDNFWHg0OEczRUFLVjBQOEhCVEhVaGFWMHQtR3dzWlVEVW5GcHJRelB3VkJjWlRBcUNwUGFZaWVyczNZTGUtWUIyUmpZRnNkSG1BNjVqSlZ6Njd0bzc0cGhwdXFoRHgydFk5NzVudFZCeVpoUlhKWVBaMlRKa3JMZFMzaTA0VGRDemNsbVJkdVJTeVppUDR2N3dpLU56eXhKSlRmMDhYV2pfN0xUX01MWG52czd3MGVacjFZcS1rNVJtRi1kZWQ1eA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Eluniversal.com.co](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdDNFWHg0OEczRUFLVjBQOEhCVEhVaGFWMHQtR3dzWlVEVW5GcHJRelB3VkJjWlRBcUNwUGFZaWVyczNZTGUtWUIyUmpZRnNkSG1BNjVqSlZ6Njd0bzc0cGhwdXFoRHgydFk5NzVudFZCeVpoUlhKWVBaMlRKa3JMZFMzaTA0VGRDemNsbVJkdVJTeVppUDR2N3dpLU56eXhKSlRmMDhYV2pfN0xUX01MWG52czd3MGVacjFZcS1rNVJtRi1kZWQ1eA?oc=5)
+
+---
+
+### [Queman mototaxi por presunta deuda de préstamos ‘Gota a Gota’ en Paseos del Mar, Cancún - Por Esto!](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRmNjSWwyQndhc0JZOHJGbDE2MGlrR3FnbHpIQS1VQWVUX04zUDQ3RHNnc3AtNy1fbWk2T0ppTXI3TkdnTi1PSFVHdGdPLWg0OVFvT3BnOTc2QkZ3eEZwTXZGXzZiR1ZQa2FtYzI1cUZvZkxSSXlCc0tudlExNVJ2WFlDQjFJbWp3ZDNmTkpUV2pBZmlJYXdlSHNfNnNZbm03RGRfa1JKY3ZRV2hRQW1RamlpYjM3a3lfa0FEaWQtazlOSkFGWnZUUtIBzgFBVV95cUxOdVVqd2Yzb1RtamViMU85bnotUVdrUzhBLTMySVliTng5cEhqOURaTUl6UFVacFdiM29FQXozN3UwX19DRmtkM1FuZDRnOEZjVEJ2N1ZBZlJJbDdLLVFrT1ZXY0ZnTFNnbGpCcS14a3Yxdlg2ZHNMMDBNU2RKamVlX3hocGpMcnYxLUlnXzVLb2lpc0k0ejIycUQ2TS1xdWt6c2dKMTdwcnpyQnpUUjc3TnExUzMtX1pkd2pPYVJEc0VtS213cXBubHQ5SEdodw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRmNjSWwyQndhc0JZOHJGbDE2MGlrR3FnbHpIQS1VQWVUX04zUDQ3RHNnc3AtNy1fbWk2T0ppTXI3TkdnTi1PSFVHdGdPLWg0OVFvT3BnOTc2QkZ3eEZwTXZGXzZiR1ZQa2FtYzI1cUZvZkxSSXlCc0tudlExNVJ2WFlDQjFJbWp3ZDNmTkpUV2pBZmlJYXdlSHNfNnNZbm03RGRfa1JKY3ZRV2hRQW1RamlpYjM3a3lfa0FEaWQtazlOSkFGWnZUUtIBzgFBVV95cUxOdVVqd2Yzb1RtamViMU85bnotUVdrUzhBLTMySVliTng5cEhqOURaTUl6UFVacFdiM29FQXozN3UwX19DRmtkM1FuZDRnOEZjVEJ2N1ZBZlJJbDdLLVFrT1ZXY0ZnTFNnbGpCcS14a3Yxdlg2ZHNMMDBNU2RKamVlX3hocGpMcnYxLUlnXzVLb2lpc0k0ejIycUQ2TS1xdWt6c2dKMTdwcnpyQnpUUjc3TnExUzMtX1pkd2pPYVJEc0VtS213cXBubHQ5SEdodw?oc=5)
+
+---
+
+### [Mercado de kits de ensayo de ácido úrico hasta 2035: la carga de la gota y el control de calidad en biofabricación impulsan el crecimiento - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDlwbkFjcTNSd3BRdDVlTkV1WnkzcTBJNEdjdTJJVmh3eHg0d2dtWVFrZHJPeW9TYmFMWnZEdEl6c0wxWk9ZMmYtNHRzcm9wbW44QVNmelZVT2JtZW5VdkEzZDhVR0V6WnBNWkpPeVg2MjFYTEljYkVYNVBBd3lIX0YtS0JnSF9uZGFZbm83Ujk5eHpHdGF6ZUZBYWpkMHZJVFJEc3BYR2NLa3ZVMTI4azZFVVlXWlY3Qkp6Z20tZURtcTJaVWwxSUdxUDdYRHVqRndhaQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDlwbkFjcTNSd3BRdDVlTkV1WnkzcTBJNEdjdTJJVmh3eHg0d2dtWVFrZHJPeW9TYmFMWnZEdEl6c0wxWk9ZMmYtNHRzcm9wbW44QVNmelZVT2JtZW5VdkEzZDhVR0V6WnBNWkpPeVg2MjFYTEljYkVYNVBBd3lIX0YtS0JnSF9uZGFZbm83Ujk5eHpHdGF6ZUZBYWpkMHZJVFJEc3BYR2NLa3ZVMTI4azZFVVlXWlY3Qkp6Z20tZURtcTJaVWwxSUdxUDdYRHVqRndhaQ?oc=5)
+
+---
 
 ### [Jordi Cruz, chef catalán: «Para que el huevo frito quede bueno usando una sola gota de aceite, primero echa agua para comprobar el efecto Leidenfrost y luego no lo toques - The Objective](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1lwNlBMMTBmM2sxY2I5UEFmRXk0bHZEdzJheWZKaWNpN2JTQkk4U19zOTJUR2E1NmhxbDVaNU1JU2ttLXBiS1NhUHJOZzI0MTgtOTlkRXFsY09YY09SaEZTeDE1dHlseDg1T1RHNW9BUllmMG5HVUVNT2hVbWtyMTVlTWN0c0Z2ZmwxTkRROVBiQlpZQXdtZGxvS216VER5UUFES1p3TGVNQlptQ3MxY2ZDc21JelZ4YXhuT0ZDV1lYWGZVZ1pDcDRWYU9wTWpSaGJ2WU1WZnhUSTZ5eVBmVWV2S3JWU1AxZU1wcnMya3l0cHdQR3hsb0xZNTNoM1g0SWpZMGZ1OV9mUnc2UXBDdjYtWnIxUldESG16RGRURGg2X0JtOFBmT0hpT3hISkNMQXRiZHE5d3BOdllvRUlYTUlR0gHCAkFVX3lxTE53WXA2UEwxMGYzazFjYjlQQWZFeTRsdkR3MmF5ZkppY2k3YlNCSThTX3M5MlRHYTU2aHFsNVo1TUlTa20tcGJLU2FQck5nMjQxOC05OWRFcWxjT1hjT1JoRlN4MTV0eWx4ODVPVEc1b0FSWWYwbkdVRU1PaFVta3IxNWVNY3RzRnZmbDFORFE5UGJCWllBd21kbG9LbXpURHlRQURLWndMZU1CWm1DczFjZkNzbUl6VnhheG5PRkNXWVhYZlVnWkNwNFZhT3BNalJoYnZZTVZmeFRJNnl5UGZVZXZLclZTUDFlTXByczJreXRwd1BHeGxvTFk1M2gzWDRJalkwZnU5X2ZSdzZRcEN2Ni1acjFSV0RIbXpEZFREaDZfQm04UGZPSGlPeEhKQ0xBdGJkcTl3cE52WW9FSVhNSVE?oc=5)
 
@@ -460,76 +540,6 @@ Fuente: [El Imparcial de Oaxaca](https://news.google.com/rss/articles/CBMiswFBVV
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [Noticias RCN](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmRabFRYV2ViUEQweXlVV2NKdFZQX3dDczNSbzBXdURLUjQxd283YU9DeDVjZUFjaS1adEdScHJkaElyaE5aN0RGdGJza1N3bm9BRkpvN3BNVzNJOFNwcWpCd2pNUXZwMkhMUW5fNTZuUkpvNG9mNWJCcExWUFBBQU1vd2ZrNVRpZzF0eU9ZbkR1VzBYdGxhdjBqWS1GOTlDbFRYVWlkRmloV2Zod2NENWdocUZYdTgzVGZKbWdiS21xUFl0NXpF0gHHAUFVX3lxTFBiamtudi15cEZUYk5MSE1ueEtWU1B5ZTd1QnM3LXJzZUkxWV90UzZGczY3TkZCTUJqUUFVaXM2YW5kc1dvc01WR1B4N1Z4dEp1UlZKaTk3OExkMVd3X19Xd2szVThTSHp3cVo5RURPMW9ZZkhoajFBRzRZeWJFd2tfS0pMUGxrd09WOUk5bzVkMmkxRm5jd3diZjVmaWFPQzNrUjJ6UWZfeExIa0draGJvd01jUUFfanpBLWZIT1B6Vl9ES3FxaEU?oc=5)
-
----
-
-### [Guardó una gota de sangre como trofeo: cadena perpetua a estudiante que imitó a “Dexter” para matar a mujer - Primera Hora](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNFEyRDg3N09VTkxUZDZOOExoUlN6ZldGcU9uT0l1SURGelhjZmNxRmdZanpOa21nSWhtUkZjUUNHX2hnempJZ1h0ODV3UExNVEJseHlBTTFDTHlyS0w3NURzOF9jdi11NFQwVU1mVno2SXlGXzJjMnZSOV8xRlFjd3AzSlhNT3JSSEdjWFhOTjBWSHZPNTFGdGR3YzkzRW1mNXRJX2ROeElPb3VWUjVtZFdyRTR2ZDBEallNZTVQMW1wYWpfd0c0UkRRX3NNS3p1UmhNM2piVzZUdWtERk1oOC1veFNMMktHaUE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNFEyRDg3N09VTkxUZDZOOExoUlN6ZldGcU9uT0l1SURGelhjZmNxRmdZanpOa21nSWhtUkZjUUNHX2hnempJZ1h0ODV3UExNVEJseHlBTTFDTHlyS0w3NURzOF9jdi11NFQwVU1mVno2SXlGXzJjMnZSOV8xRlFjd3AzSlhNT3JSSEdjWFhOTjBWSHZPNTFGdGR3YzkzRW1mNXRJX2ROeElPb3VWUjVtZFdyRTR2ZDBEallNZTVQMW1wYWpfd0c0UkRRX3NNS3p1UmhNM2piVzZUdWtERk1oOC1veFNMMktHaUE?oc=5)
-
----
-
-### [DESMANTELAN BANDA DE “PRESTAMISTAS GOTA A GOTA” EN TEQUISQUIAPAN - El Conspirador](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RNzdsc0h0VTR0Nk5kQXFIWDJlWWJJRzRDTzBlUm50cjV3NVZCRUdFVWpTZEtRS0hkdmQxX1B2bTVmbGVJQWZKY2pZYkwxZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [El Conspirador](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RNzdsc0h0VTR0Nk5kQXFIWDJlWWJJRzRDTzBlUm50cjV3NVZCRUdFVWpTZEtRS0hkdmQxX1B2bTVmbGVJQWZKY2pZYkwxZw?oc=5)
-
----
-
-### [Detiene Semar a 2 por presunta cobranza gota a gota en Juchitán - Quadratin Oaxaca](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVNWdXI0NzZ2aXRPSGxUNEc4QTYtM09rWHVoYjc1VVh5RHpaMjNXUWFQS3VqekY5S2ZEa2p0TmVWX3ltTnMxNVdyWE1pX2Rtem9hVjFfd1dXTE9JZTVYcUp4NnBXSmg5dURBSTFEY2NCZkx6LVlFQk5HNFBzYmtWTDQ5dktERW5lbkNDcU0xQnVZUW12NTg2VkdBX3M?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Quadratin Oaxaca](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNVNWdXI0NzZ2aXRPSGxUNEc4QTYtM09rWHVoYjc1VVh5RHpaMjNXUWFQS3VqekY5S2ZEa2p0TmVWX3ltTnMxNVdyWE1pX2Rtem9hVjFfd1dXTE9JZTVYcUp4NnBXSmg5dURBSTFEY2NCZkx6LVlFQk5HNFBzYmtWTDQ5dktERW5lbkNDcU0xQnVZUW12NTg2VkdBX3M?oc=5)
-
----
-
-### [Abrigo, nieblas y alguna gota: así se presenta el puente en La Rioja](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEZlc21LdjZWUnFzYV80Y0xXNXNhUVVMcEdfVGFnVE85dTVGbUFrcG0wNnNJVnAyV2hXbUx1QTYtUDVJRWZTUW5KaktkVk5XV3JWQll1NEduWFFuRDdLMTNBNnBka1ZhdXhJZmpUQlU4VDhHNmRyUFVQNGNiU3VQMmFKdlJEc0Y2XzlmZE1iMzUzZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [NueveCuatroUno](https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEZlc21LdjZWUnFzYV80Y0xXNXNhUVVMcEdfVGFnVE85dTVGbUFrcG0wNnNJVnAyV2hXbUx1QTYtUDVJRWZTUW5KaktkVk5XV3JWQll1NEduWFFuRDdLMTNBNnBka1ZhdXhJZmpUQlU4VDhHNmRyUFVQNGNiU3VQMmFKdlJEc0Y2XzlmZE1iMzUzZw?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
----
-
-### [Vacunar contra la brucelosis en Lavalle: una gota de agua en el medio del desierto - Periodico El Despertador](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNZbm84ZF9fRFBYS0l2TDUxbWFJSWM5aWxxbVpBdVp2UU56MDByTDB1YUtNQ3dnR2dXUVlnd281dlNFbngzdTRSSlBJZS1wWE5aYW43TTg1V3lDa2ZBU0FXTTZpel9DelRaQkI5Wms4NUUtS2xfeVJSQWVjcjNGZDlYbjJvbEFJaVBtcXlyZUZTX1hSWWtKdjVpM2JKbFJTMjBlbm85Sm1YdHh2WkRsZThuMlpLTzF3YmdRbnRyNHNRdw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Periodico El Despertador](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzNZbm84ZF9fRFBYS0l2TDUxbWFJSWM5aWxxbVpBdVp2UU56MDByTDB1YUtNQ3dnR2dXUVlnd281dlNFbngzdTRSSlBJZS1wWE5aYW43TTg1V3lDa2ZBU0FXTTZpel9DelRaQkI5Wms4NUUtS2xfeVJSQWVjcjNGZDlYbjJvbEFJaVBtcXlyZUZTX1hSWWtKdjVpM2JKbFJTMjBlbm85Sm1YdHh2WkRsZThuMlpLTzF3YmdRbnRyNHNRdw?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

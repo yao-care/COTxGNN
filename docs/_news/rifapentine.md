@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifapentine. 10 indicaciones predichas."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Rifapentine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifapentine?">
-<strong>Rifapentine</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifapentine</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Rifapentine con las 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (13)
+
+### [Gimnasia goleó a la Lepra, se quedó con el clásico y va por la corona del fútbol femenino - Los Andes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0luOFB0WE5Md1hOTVpPLWtZcmhBQkZSdVVSRGFPWFJWMlhhdndfblljaUtIVmM5SUxLX3NXS0tIT29iaTYzUDZQaWJXUzhXY1MwVVhfNkd1TG1lcnNoWXJlanJqOEQwLXJ5VjFTRGNyQWVaVWpRd3AtakNNdmxHR3pmbGdXRWZORUFWTjVUd0lMaXl3eldfaEJXQ085Y04wcnZ4cFlWNF9IdWlEYlp2bEhNQU5nMmpCbWZYc2YwdE0xUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Los Andes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0luOFB0WE5Md1hOTVpPLWtZcmhBQkZSdVVSRGFPWFJWMlhhdndfblljaUtIVmM5SUxLX3NXS0tIT29iaTYzUDZQaWJXUzhXY1MwVVhfNkd1TG1lcnNoWXJlanJqOEQwLXJ5VjFTRGNyQWVaVWpRd3AtakNNdmxHR3pmbGdXRWZORUFWTjVUd0lMaXl3eldfaEJXQ085Y04wcnZ4cFlWNF9IdWlEYlp2bEhNQU5nMmpCbWZYc2YwdE0xUQ?oc=5)
+
+---
+
+### [Llegó para ser titular, no jugó nada, pero la Lepra puede recibir una gran suma de dinero por él - MDZ Online](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYTFNQlFQLXNNekNrcGwwR2VvSTVXdGpvMGRDMXRTV056ZG5FZ0xZSFBWUUUxaThwR3JQUHAyWWdXekN3VnJ0S3pQaVhrcDRVc3RRcWRrNHVVMWtVNVFJRURQMkVfdUU4RGtMN1RyQk03ajZ0d3FFVXNqbkY4M2NsbjNnUkkxbU5BX28ycTdNUzQxXzA5S1YwZ1NVcGliN1FjeXkzR3FUMEhnQXlFQU10UklnVDlFcGhoUEFOb2Q0U3I4OXZYRVd2ZUI1UVlDQ0VHSlc3Y2NGZzNLLUhGYnN3UFNkWHFGaThUbkRlell3a3NUNGxpY0dpZWVMVno1U3hhVWxYLXVMUXE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPYTFNQlFQLXNNekNrcGwwR2VvSTVXdGpvMGRDMXRTV056ZG5FZ0xZSFBWUUUxaThwR3JQUHAyWWdXekN3VnJ0S3pQaVhrcDRVc3RRcWRrNHVVMWtVNVFJRURQMkVfdUU4RGtMN1RyQk03ajZ0d3FFVXNqbkY4M2NsbjNnUkkxbU5BX28ycTdNUzQxXzA5S1YwZ1NVcGliN1FjeXkzR3FUMEhnQXlFQU10UklnVDlFcGhoUEFOb2Q0U3I4OXZYRVd2ZUI1UVlDQ0VHSlc3Y2NGZzNLLUhGYnN3UFNkWHFGaThUbkRlell3a3NUNGxpY0dpZWVMVno1U3hhVWxYLXVMUXE?oc=5)
+
+---
+
+### [La Lepra espera una ayuda de Rosario Central para evitar el repechaje de la Libertadores - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1Y2NFdaOURwaExaMVlJMU5zeVVpWkFuYldXOGVoZ2xGZU14NXJBeXNMeEEwTWFoanVxZXVjVmRMOEJOTVlpMVdvM1BtdXZuQ193MnlNQzQ1ZDRNcmd1SDFmVWVjZkdZQzRvbzZMUHNaSUpDZ1ZzYXQxNS1ZM2xwQUMycHVyM1pGUDBRRDlsSWY4VzdEY2pQdjZsWkR3VjE5Rkc3cDUzdHBXcGFtZkVqR2FLaUowNEhyOXJzaHgyLW8?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1Y2NFdaOURwaExaMVlJMU5zeVVpWkFuYldXOGVoZ2xGZU14NXJBeXNMeEEwTWFoanVxZXVjVmRMOEJOTVlpMVdvM1BtdXZuQ193MnlNQzQ1ZDRNcmd1SDFmVWVjZkdZQzRvbzZMUHNaSUpDZ1ZzYXQxNS1ZM2xwQUMycHVyM1pGUDBRRDlsSWY4VzdEY2pQdjZsWkR3VjE5Rkc3cDUzdHBXcGFtZkVqR2FLaUowNEhyOXJzaHgyLW8?oc=5)
+
+---
+
+### [Confirmaron cuándo comenzarán los torneos Apertura y Clausura, con la Lepra, el Lobo y el Tomba - Diario NDI](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb21CdmVFMHpPZ19YdnZXek84Z0picnJ3UU9rNmlBUldsd2tmNk9LRFltdTNEdmtXdnBQVkswQjdVTHV5TVprWXZMM192TlEtUnc0bGN0VjJYRTBrR0hJZ0J0d3UtMldaSUt0TTU1QWJkUmxaS085dGpKbVViSWYxX0w4Um1oSU5BWUtMSWw5QkJtRjBTX3JuTE5BWlBTS2Z6QV9vRXpXWEx5TFI1eWhZZWh1bUJqUFE?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Diario NDI](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb21CdmVFMHpPZ19YdnZXek84Z0picnJ3UU9rNmlBUldsd2tmNk9LRFltdTNEdmtXdnBQVkswQjdVTHV5TVprWXZMM192TlEtUnc0bGN0VjJYRTBrR0hJZ0J0d3UtMldaSUt0TTU1QWJkUmxaS085dGpKbVViSWYxX0w4Um1oSU5BWUtMSWw5QkJtRjBTX3JuTE5BWlBTS2Z6QV9vRXpXWEx5TFI1eWhZZWh1bUJqUFE?oc=5)
+
+---
 
 ### [El Tomba, el Lobo y la Lepra ya saben cuándo comienza el Apertura 2027 - Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
 

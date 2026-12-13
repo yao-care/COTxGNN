@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 27 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 28 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>28 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Eliminar el estigma para ampliar las oportunidades de acabar con el VIH/SIDA.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2pZZTJOWXF6QVBqZUJGbHFmSVhVTmxyUzBGUmpyeGEtdE9XYThmOEpReDkzWDB1QjkxMUtnM01iSjNXVW1QcVY5RWhmb0FYMk1QUkRLYnlKOG84S2Z6eHVkbi1hblRQMUdjYTltR2VRLS14TUQzX0pFWWhuWjVYekVNWkg?oc=5)
+
+2026-12-09
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2pZZTJOWXF6QVBqZUJGbHFmSVhVTmxyUzBGUmpyeGEtdE9XYThmOEpReDkzWDB1QjkxMUtnM01iSjNXVW1QcVY5RWhmb0FYMk1QUkRLYnlKOG84S2Z6eHVkbi1hblRQMUdjYTltR2VRLS14TUQzX0pFWWhuWjVYekVNWkg?oc=5)
+
+---
 
 ### [UABJO PARTICIPA EN CONMEMORACIÓN DEL DÍA MUNDIAL DEL SIDA](https://news.google.com/rss/articles/CBMihAFBVV95cUxORnM0SUxtTnJ4T0JWcjY1LUdka0ZjaVhRRUdDVkpDd25IZ3NhOEZFN2FxOEpoQmM2enRIc3ZYYUVCVTZDT0J6MmwycjA5M3JsOHdUcTB2WFFiT2szZWd4TlBtZ3FKeXpPTDBoQ1FMdWw5dnZTLUk5WE1oLTFNdk1BUWxtUXA?oc=5)
 

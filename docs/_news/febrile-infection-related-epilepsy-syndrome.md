@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 14 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 16 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (16)
+
+### [Michigan coach Jake Dickert fires Kyle Whittingham's assistants and strength staff, AP source says - La Nación](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWRJVWt0akdjOXBOLTl3VlV2YkwyVFBCR2NnOG5sS25HSzkxLTQ0NEl2WHkzUlRzX2xkZ3pwcXNyXzBLUGpuZlBHek9ZOTd1RFRSdnVHWVZBTXV1WkpQQnlVOVZsZ1JpZFN2bWMyWnEwRlZ1d3ExMVljaFFHSWctcG91ZTloRDRnNnRWZWhpcm1pNDlsSXdUZWowUldfZTN6M0ZMYWhGZnROUlM3ak1WZDBLbnRsOHAwdFo5Sml0bHhjS1dpMnNMWk1QaHpKN1I5V09vV1RuYWE?oc=5)
+
+2026-12-12
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWRJVWt0akdjOXBOLTl3VlV2YkwyVFBCR2NnOG5sS25HSzkxLTQ0NEl2WHkzUlRzX2xkZ3pwcXNyXzBLUGpuZlBHek9ZOTd1RFRSdnVHWVZBTXV1WkpQQnlVOVZsZ1JpZFN2bWMyWnEwRlZ1d3ExMVljaFFHSWctcG91ZTloRDRnNnRWZWhpcm1pNDlsSXdUZWowUldfZTN6M0ZMYWhGZnROUlM3ak1WZDBLbnRsOHAwdFo5Sml0bHhjS1dpMnNMWk1QaHpKN1I5V09vV1RuYWE?oc=5)
+
+---
+
+### [NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEdzTjZLUVRRSG0yOHQ4UUNTYkNHZGRuMnBBN05ucm9XOVEtdmY5dnVfY3Vjb2k2ZXB0bXVfanBreUIzNGZpak5XVkxiTjJ0WHBSdEZxMG1ISXY1akxBZ1cxVzRCQlVETG9aUTQ5ejdJeU1KLUJ3TUowV0dFaUxxWGhWVUU2OVBrUXlmOURzZ2puNlN2aUhldjh4anhhRDJTTmdwNmFsNGc2M0JGeUE?oc=5)
+
+2026-12-12
+
+Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEdzTjZLUVRRSG0yOHQ4UUNTYkNHZGRuMnBBN05ucm9XOVEtdmY5dnVfY3Vjb2k2ZXB0bXVfanBreUIzNGZpak5XVkxiTjJ0WHBSdEZxMG1ISXY1akxBZ1cxVzRCQlVETG9aUTQ5ejdJeU1KLUJ3TUowV0dFaUxxWGhWVUU2OVBrUXlmOURzZ2puNlN2aUhldjh4anhhRDJTTmdwNmFsNGc2M0JGeUE?oc=5)
+
+---
 
 ### [Pitchside: Alicia Cervantes fires Chivas Femenil in front against Rayadas](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExocVRyS1BJOHpMa0V2MlE0Z0dadmZjUW4yNGs0eDNoTXp2Y05ueG5TWGxIcEJQbFBkYm5GckdpdTNpVnhPMndXRGp6VnRMYnYyc2FCWXIwVlNGUy1fUjFPM0dNcDVtcjlMT3NsLXBSdS1BT3BqS1ZGV1BDNlRpTWlDaWJqQTRIUW5TRlpqSGtlaEpjWHE0NkRlWUxiMzVWM0VQaGVuVTBWX0U5U0FZSkR5Q1M?oc=5)
 
 2026-12-11
 
-Fuente: [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExocVRyS1BJOHpMa0V2MlE0Z0dadmZjUW4yNGs0eDNoTXp2Y05ueG5TWGxIcEJQbFBkYm5GckdpdTNpVnhPMndXRGp6VnRMYnYyc2FCWXIwVlNGUy1fUjFPM0dNcDVtcjlMT3NsLXBSdS1BT3BqS1ZGV1BDNlRpTWlDaWJqQTRIUW5TRlpqSGtlaEpjWHE0NkRlWUxiMzVWM0VQaGVuVTBWX0U5U0FZSkR5Q1M?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxPblZtQ1NZZnVKMFJkRDRQc05SMW5nS0dodVZTZ3dsTEZTdTlxTUFxbnc4NW5KWWtpbDNhOGFLNkNMS25ZNWVJSEtOREpRWUhTTGRqYUd3ZXM3Wkl2R19RY2NlSVo4M0F2aU9CMUVJclZnTlpCay16amFPQXNlWG1xSWdGdllfLTlJWnNJQzU1dzhTNlhlOTZoS2tpSTV3WG1kX1FkdDg0NExwNUlHRV9nVVhRSWQ?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUnlsYmVyZXRtVUhQREF3Y3V0YktIQ1hqaEh0eEZTS2RlQzdzQW4tS3VQVWpJdTBteFd3N09hTmdubzNnVmZXdk1sWF9FMXN1LV9HTnJuSnEweWZ5MThPc2YwRGhjR0ZZd195MkFYdTFTd0s4aE9nYnloUjJzU1MyVVB5a3I2QVp4ei16cGZPSXdwenVtTjRUVHcxdWFlQVNHcGIxZlRoYTBoSzZMZUVGSFBrSVd6ZUZPTHRFUVc2Q0hURy1EY0hfMTRuLU1Jdw?oc=5)
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeExocVRyS1BJOHpMa0V2MlE0Z0dadmZjUW4yNGs0eDNoTXp2Y05ueG5TWGxIcEJQbFBkYm5GckdpdTNpVnhPMndXRGp6VnRMYnYyc2FCWXIwVlNGUy1fUjFPM0dNcDVtcjlMT3NsLXBSdS1BT3BqS1ZGV1BDNlRpTWlDaWJqQTRIUW5TRlpqSGtlaEpjWHE0NkRlWUxiMzVWM0VQaGVuVTBWX0U5U0FZSkR5Q1M?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMitAFBVV95cUxPblZtQ1NZZnVKMFJkRDRQc05SMW5nS0dodVZTZ3dsTEZTdTlxTUFxbnc4NW5KWWtpbDNhOGFLNkNMS25ZNWVJSEtOREpRWUhTTGRqYUd3ZXM3Wkl2R19RY2NlSVo4M0F2aU9CMUVJclZnTlpCay16amFPQXNlWG1xSWdGdllfLTlJWnNJQzU1dzhTNlhlOTZoS2tpSTV3WG1kX1FkdDg0NExwNUlHRV9nVVhRSWQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cabozantinib. 5 indicaciones predichas."
 permalink: /news/cabozantinib/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Cabozantinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cabozantinib?">
-<strong>Cabozantinib</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Cabozantinib</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Cabozantinib con las
 <p><a href="{{ '/drugs/cabozantinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [10 celebridades que han luchado como Yolanda Andrade contra la esclerosis lateral amiotrófica - Show News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcl9mS2k5bUdKVW1wRWhENzJ4RTl5TFJfTDY0bUJLQW9WUzdScUdLWWhBUWVOUXRUWDFDREV3OFc1UnpWdmNScmttc1dHOWdZc0YyQWlIc3ktUm5mbWhQX0gyX0xFdjBKaEtqRXhjbmdldm1uZGc0RDUwdnA5eWZ4UTVXWGFSNVJyYllrb24ydnRaR3ktMGZjS2w4dzJWdmlsV0EtVUZCV1JhelczN01OeUk4VVMwalZuRXd1WUQ5bldxdzNpdzhSNWprUXFSSkU?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Esclerosis lateral amiotrófica</span>
+
+<span class="news-basis">Relación: “Esclerosis lateral amiotrófica” → indicación predicha «Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)» (L5)</span>
+
+Fuente: [Show News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcl9mS2k5bUdKVW1wRWhENzJ4RTl5TFJfTDY0bUJLQW9WUzdScUdLWWhBUWVOUXRUWDFDREV3OFc1UnpWdmNScmttc1dHOWdZc0YyQWlIc3ktUm5mbWhQX0gyX0xFdjBKaEtqRXhjbmdldm1uZGc0RDUwdnA5eWZ4UTVXWGFSNVJyYllrb24ydnRaR3ktMGZjS2w4dzJWdmlsV0EtVUZCV1JhelczN01OeUk4VVMwalZuRXd1WUQ5bldxdzNpdzhSNWprUXFSSkU?oc=5)
+
+---
 
 ### [💊 “Tu cuerpo no puede más”: Yolanda Andrade hace un último intento frente a la esclerosis lateral amiotrófica https://mile.io/4flY7u1](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeThXMGFtN2docTZDM2M4azVqaE1PZkREV3R2RWV6VVZFWnF2M00ySkRwN1dscTB0RTZFMEN6VTNyT2MtRC11Mkl3OVZ4RjI3Vy12UFBfQmZPa2YzckRYSUVsWmN5UVVIQk1laDd2SDJyakZDMHhUbWV3Y0liOHQxUTJPUzBpYjliY01DTUViMEhGM1hlcWh5blQtRkc4dXlxRnVuWElTNTMtSGtmU3lPZjJ0eV9JZnZEMFEwZEhQRGozMkgtYldGV21HN1R2em1NT1dfXzJ6SXpLMWhCTmdEbm5tSWQtcGhlTUE?oc=5)
 
