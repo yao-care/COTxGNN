@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>23 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>32 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (32)
+
+### [¡Alerta por té contaminado con salmonela! Retiran producto que podría provocar infecciones graves - TV Azteca Laguna](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUQ1RVp3NU9RcG04dHZuaTVQUUNqRHpSME0xMERiTTRPWlRqZDlNakZsY1pfdTNIb3RWcGNZRTU4WHY5ZkdjNVhnblJ3YS1BMmhOZ1NXWkk2c19HY2duLXVIb2wzUXIteUdRd2ZnYlIzRnZEXzlVM25fWFVuTk9EVEFYdWtTMU03Ymw3Q1ZJaklkNExRSXZ3UWxDQ3BiZVJCSExGR3hOM0dqUVdhWXFiZGhtdlVqQXVjQ0VPV0dkeFpXaWlfaFl5U2x3?oc=5)
+
+2026-12-12 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [TV Azteca Laguna](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUQ1RVp3NU9RcG04dHZuaTVQUUNqRHpSME0xMERiTTRPWlRqZDlNakZsY1pfdTNIb3RWcGNZRTU4WHY5ZkdjNVhnblJ3YS1BMmhOZ1NXWkk2c19HY2duLXVIb2wzUXIteUdRd2ZnYlIzRnZEXzlVM25fWFVuTk9EVEFYdWtTMU03Ymw3Q1ZJaklkNExRSXZ3UWxDQ3BiZVJCSExGR3hOM0dqUVdhWXFiZGhtdlVqQXVjQ0VPV0dkeFpXaWlfaFl5U2x3?oc=5)
+
+---
+
+### [¿Navidad en peligro? Detectan salmonela en carne de pavo previo a los festejos de diciembre - TV Azteca Morelos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDkteGdNaGl0UFFrQW9pQUU2QlVwUTZpem1JV2N5RnZGeTRHRk10NVVZaWdoUVB0eUo3a3hwSzF6eXdHTkRoU3FBQlViQUE3TVhXeUxZYi03VVI3UjdhUWZaa1RtWDRuNllYQnYtS3FPeU5pTjBoWlVZZk1vMi1SbHlrbERCZm9OZWx3QUpHcThrWk9fY3NfSWlqWVlqWER2cVpKVnhNaDlrbXcxU0lNMEFVVThfYlpZOC1tellRbE55OWdTeVJock5NTTEyNU15NEkxbA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [TV Azteca Morelos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDkteGdNaGl0UFFrQW9pQUU2QlVwUTZpem1JV2N5RnZGeTRHRk10NVVZaWdoUVB0eUo3a3hwSzF6eXdHTkRoU3FBQlViQUE3TVhXeUxZYi03VVI3UjdhUWZaa1RtWDRuNllYQnYtS3FPeU5pTjBoWlVZZk1vMi1SbHlrbERCZm9OZWx3QUpHcThrWk9fY3NfSWlqWVlqWER2cVpKVnhNaDlrbXcxU0lNMEFVVThfYlpZOC1tellRbE55OWdTeVJock5NTTEyNU15NEkxbA?oc=5)
+
+---
+
+### [Castilla y León destina 650.000 euros a reforzar la vacunación contra la salmonela en gallinas ponedoras - Radio Espinosa Merindades](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQmI5V2xUTkR4S25PT0Z1WTZCZUVJbjVTd0dXa0MwdWZTb3dvOHQxcC12RVczdm8tWEJ6azR3Qy1sV2I3dlhITFc5azBCa2FrSjVocHRlQ0hIT2FkV2NEUk05Vy1naHQzQ1BKNGt6TUd1N2lwN2tzaFVoaHB2c0VuTzMzQnpxdFRiNFZlWF9meFlaYTNpOTZ2aW5RRWhFRHUtNTJPakh6LW1kVW9WN1VwSFVTYlRBNTByVV9zTmZDQUVVdnVEMUxycFRqSUphV3pUQXc4cHhteXVpM0lQRnIxMlctcw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Radio Espinosa Merindades](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQmI5V2xUTkR4S25PT0Z1WTZCZUVJbjVTd0dXa0MwdWZTb3dvOHQxcC12RVczdm8tWEJ6azR3Qy1sV2I3dlhITFc5azBCa2FrSjVocHRlQ0hIT2FkV2NEUk05Vy1naHQzQ1BKNGt6TUd1N2lwN2tzaFVoaHB2c0VuTzMzQnpxdFRiNFZlWF9meFlaYTNpOTZ2aW5RRWhFRHUtNTJPakh6LW1kVW9WN1VwSFVTYlRBNTByVV9zTmZDQUVVdnVEMUxycFRqSUphV3pUQXc4cHhteXVpM0lQRnIxMlctcw?oc=5)
+
+---
+
+### [Carne de pollo con salmonela en Albania, AUV aumenta los controles en Kosovo para la carne originaria de Brasil - Bota Sot](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1A1akgwR0lQMG82WThobC1kS0ZBblRrMFQ4d1FDMmhrRjM4S29UcWpzY05tamtOSERTTDNCaEtOeWlVVVpPVmpIYlU0cnFWeUFieFdJWXpWNG1kaUJ5TU5sZVhCWVFKeEowa24waFoyYTRiRFJUdExUdVhWaG9oNzMtMV9rTHhoMEd3NC1fNFl3MjJGbmpjcFZYY24xcXhKLW41eWpxTEk5NlF2NFJIVVdIOUZ4Tm10SWhyY2FGREhSSVJCQzU3eGFfQWpWWkRGTWIzNG5KRXdNSW1Mek5vNDJpUVd0N21LNnNMZg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Bota Sot](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1A1akgwR0lQMG82WThobC1kS0ZBblRrMFQ4d1FDMmhrRjM4S29UcWpzY05tamtOSERTTDNCaEtOeWlVVVpPVmpIYlU0cnFWeUFieFdJWXpWNG1kaUJ5TU5sZVhCWVFKeEowa24waFoyYTRiRFJUdExUdVhWaG9oNzMtMV9rTHhoMEd3NC1fNFl3MjJGbmpjcFZYY24xcXhKLW41eWpxTEk5NlF2NFJIVVdIOUZ4Tm10SWhyY2FGREhSSVJCQzU3eGFfQWpWWkRGTWIzNG5KRXdNSW1Mek5vNDJpUVd0N21LNnNMZg?oc=5)
+
+---
+
+### [Huevos y derivados encabezan los brotes de salmonela en la UE: reportan 1.200 casos en 2025 - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXptanJlOGNxdGh4U0dxTm9jOTRuWFUwQXFhM09uRy1IVkVaR2gwYjlmOU9ucDE2c3FVaXhmbUJmZ0V5b1RxUHhUX3c2RTc2a0FPOTRYV2dBendBZWNLTnFpNWcwR0hmeFZfQmI0aE5vSHdnWVlZanZ1aXR0VHBZTWJPVXFGdDEwdnZtZ0dZTlV1bkdSOWF0eko1UHZsQXhwRlQ4U00yT2RlYlRpYnJzelF0dlNOd9IBuwFBVV95cUxNMzFLU0JIZkg3M3dOTjMyTGR4Z3RvQ0Y1UkNMN2ExOEVXZjUwWGxiX21ZMlhCYVFVMWxjVDlfM0xUS1JnUGM5NnM1TV9JbHY5ZDJ2c1Q4bkJLdkRSY2VBTTg1Vm1XbG1qNzlNcldLaWQ1T0Q4TW1oaUtzU3NEMVpIOEhFTDNYWWdzVzdzbHpROHlTdDlLb1Zmb2NPRkx4X1YzOURVVTdFd0lVcnYzRVFCcHVST1BhLWNOc2hz?oc=5)
+
+2026-12-10 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXptanJlOGNxdGh4U0dxTm9jOTRuWFUwQXFhM09uRy1IVkVaR2gwYjlmOU9ucDE2c3FVaXhmbUJmZ0V5b1RxUHhUX3c2RTc2a0FPOTRYV2dBendBZWNLTnFpNWcwR0hmeFZfQmI0aE5vSHdnWVlZanZ1aXR0VHBZTWJPVXFGdDEwdnZtZ0dZTlV1bkdSOWF0eko1UHZsQXhwRlQ4U00yT2RlYlRpYnJzelF0dlNOd9IBuwFBVV95cUxNMzFLU0JIZkg3M3dOTjMyTGR4Z3RvQ0Y1UkNMN2ExOEVXZjUwWGxiX21ZMlhCYVFVMWxjVDlfM0xUS1JnUGM5NnM1TV9JbHY5ZDJ2c1Q4bkJLdkRSY2VBTTg1Vm1XbG1qNzlNcldLaWQ1T0Q4TW1oaUtzU3NEMVpIOEhFTDNYWWdzVzdzbHpROHlTdDlLb1Zmb2NPRkx4X1YzOURVVTdFd0lVcnYzRVFCcHVST1BhLWNOc2hz?oc=5)
+
+---
+
+### [Brote de salmonela en ostras: 37 casos en 16 estados de EE. UU. - Sur Noticias](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHZzRmdOSzJlQ1VlVGFjM2hkUzAyelVzSlFUWldtU3VwWGQyeVlOQkpYaGNnTHpwWG9YaEM2bWFCOC1TWXBDWXNhT0xQd08wS28tRUFuZ1pVMlRvTmRiaW9tZGV1dk05ZGRFTV9fbE1SOUNTUXBNdTlXWXNySXk5Ui02bWJsZXV2R2pFTUFPRXVlZFZCX204?oc=5)
+
+2026-12-10 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHZzRmdOSzJlQ1VlVGFjM2hkUzAyelVzSlFUWldtU3VwWGQyeVlOQkpYaGNnTHpwWG9YaEM2bWFCOC1TWXBDWXNhT0xQd08wS28tRUFuZ1pVMlRvTmRiaW9tZGV1dk05ZGRFTV9fbE1SOUNTUXBNdTlXWXNySXk5Ui02bWJsZXV2R2pFTUFPRXVlZFZCX204?oc=5)
+
+---
+
+### [La salmonela presente en los huevos sigue siendo una de las principales causas de los brotes de infección de origen alimentario en la UE](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlc2V0xYVVdGbVNJUjRBZkJvNWV5bl9QWTdMbkhGLTNYbnl3YTg1SFFGUFJUWU9hYlZmRy1heVJCMk44WlVTX3dHOHNXTHh5LTA3RmFDRXRxMDlJMkRoRVByRFdWUHVlQ1NVNkkwU0FEa1U3QkhFOGk0ZzM4ZG92cldwYUtvNDNFTmNyXzB3M2JwS050S2VSbHctcw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [EFSA](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlc2V0xYVVdGbVNJUjRBZkJvNWV5bl9QWTdMbkhGLTNYbnl3YTg1SFFGUFJUWU9hYlZmRy1heVJCMk44WlVTX3dHOHNXTHh5LTA3RmFDRXRxMDlJMkRoRVByRFdWUHVlQ1NVNkkwU0FEa1U3QkhFOGk0ZzM4ZG92cldwYUtvNDNFTmNyXzB3M2JwS050S2VSbHctcw?oc=5)
+
+---
+
+### [Los huevos y ovoproductos causaron 83 brotes de salmonela en la UE durante 2025](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMklzeE1weTNQalRmZXE0MDFzQUJsWENETnB3cFZuTXlYeWNtY2NzQUpLTDRKc3VZVEVKTlhCenkyc2NKc3BzUHlSVjRUcDZUSHBnZVRpVDFXRkh0YUkzb25CUmpyaHp1R2JMZk1FZTJtYk1wakUzSmJoUWl5WkhHME9RZVlEMElXdF9mZldoUmZNYWJ1V3NIa1BDZDJNYlQzVElUN01fUWZaQll5cUJZN2VYTdIBuAFBVV95cUxOb1RJRHJrSENGeWtHcE5oOVBLLVR6dFRvTi1VWkdQU093V1ZOeDhVWDNqSUZULTdIdTFVaWRLcUxxX0pvdmhHV3JhUjVIQzNGYWZLWlBJX1JHaHA5S084cVpFWUlJUXd1TmJxa1NXWEN5bEF6WjFMRU50VEpOOUJKMkFLbFRUWUpmMGN2dmcxTnhra21EVlAwM0pXSlRXOWk0YjR1MlRnQTN4ck5Bb3R1OG4wSDFoa1Vu?oc=5)
+
+2026-12-10 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMklzeE1weTNQalRmZXE0MDFzQUJsWENETnB3cFZuTXlYeWNtY2NzQUpLTDRKc3VZVEVKTlhCenkyc2NKc3BzUHlSVjRUcDZUSHBnZVRpVDFXRkh0YUkzb25CUmpyaHp1R2JMZk1FZTJtYk1wakUzSmJoUWl5WkhHME9RZVlEMElXdF9mZldoUmZNYWJ1V3NIa1BDZDJNYlQzVElUN01fUWZaQll5cUJZN2VYTdIBuAFBVV95cUxOb1RJRHJrSENGeWtHcE5oOVBLLVR6dFRvTi1VWkdQU093V1ZOeDhVWDNqSUZULTdIdTFVaWRLcUxxX0pvdmhHV3JhUjVIQzNGYWZLWlBJX1JHaHA5S084cVpFWUlJUXd1TmJxa1NXWEN5bEF6WjFMRU50VEpOOUJKMkFLbFRUWUpmMGN2dmcxTnhra21EVlAwM0pXSlRXOWk0YjR1MlRnQTN4ck5Bb3R1OG4wSDFoa1Vu?oc=5)
+
+---
+
+### [Mercado de alergias y sinusitis hasta 2035: la demanda se acelera con el cuidado durante todo el año y los formatos premium - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlZ0YndBNzBfdUJmVkVvQlJGOVFFOHZUOWNVMHNKWTlzdzZLN0hOZjEzWlZlUXRxSEJibVZfSzBNdUZMT1l3ZUMwVHhmNDV1VEllT3ZiTkdUVkg3R3poWFFCaVBpTHJib3JFT2lrMjh2SGVTYmJGdnlRNVE1cG9ERmowV2kwX3FyTndTbnBTM1MwVFpBVkMzd2VsVGV6b1FvZ1lNOUkteFZWNVR0cU5BWDRtdG9WVU8zajQ0bENhNnIzLVl1RXR2UzY5UmJpLWNCanJrYklYTzZDazBWb1VGYg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [IndexBox](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlZ0YndBNzBfdUJmVkVvQlJGOVFFOHZUOWNVMHNKWTlzdzZLN0hOZjEzWlZlUXRxSEJibVZfSzBNdUZMT1l3ZUMwVHhmNDV1VEllT3ZiTkdUVkg3R3poWFFCaVBpTHJib3JFT2lrMjh2SGVTYmJGdnlRNVE1cG9ERmowV2kwX3FyTndTbnBTM1MwVFpBVkMzd2VsVGV6b1FvZ1lNOUkteFZWNVR0cU5BWDRtdG9WVU8zajQ0bENhNnIzLVl1RXR2UzY5UmJpLWNCanJrYklYTzZDazBWb1VGYg?oc=5)
+
+---
 
 ### [Clara de huevo en la cara: qué dicen los expertos sobre la salmonela, las alergias y la falta de evidencia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
 

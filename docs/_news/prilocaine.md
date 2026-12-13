@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prilocaine. 10 indicaciones predichas."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prilocaine?">
-<strong>Prilocaine</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
+<strong>Prilocaine</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Esta página combina las indicaciones predichas por IA para Prilocaine con las �
 <li>migraña con aura del tronco encefálico (migraine with brainstem aura)</li>
 <li>Eccema atópico (atopic eczema)</li>
 <li>allergic asthma</li>
-<li>rhinitis</li>
+<li class="indication-matched">rhinitis<span class="indication-tag">📰 rinitis</span></li>
 <li>Conjuntivitis rosácea (rosacea conjunctivitis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
+
+### [Dile ADIÓS a las ALERGIAS y RINITIS con este PLAN Natural (Haz esto)](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV1lieEExeHpjVzNtaEk0REFUQW1KWWYzTlNONkRIZE9fTWlDRzhjSE9LS1VseWgxaEpHUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">rinitis</span>
+
+<span class="news-basis">Relación: “rinitis” → indicación predicha «rhinitis» (L5)</span>
+
+Fuente: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV1lieEExeHpjVzNtaEk0REFUQW1KWWYzTlNONkRIZE9fTWlDRzhjSE9LS1VseWgxaEpHUQ?oc=5)
+
+---
 
 ### [Bronquiolitis y bronquitis en menores de cinco años: la tasa sube a 416 casos por 100.000 en España y avanzan la gripe y el VRS - Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
 
@@ -61,6 +71,16 @@ Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hse
 <span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUTczYkNFbERGZHlWSncyYVgzX3RCX0dtd0x6ZVdqVTBsNS1weTBKSVNGTk9QbkF2Z3NmZTVhUWVHY2hhUUpYTjhYUVJvYU9hcGJ2UGdBZ2kyRFhhUjhoa2hNZmFJQWp3dmxscVdkWHFRaXJXX1NjenpUSV84cU9rZ1dvUGRQc2l3VEE3ZmVRNmkxWVV5cjVkM09aSWZtQXB5Y2FGQXZGcFNsc213WlNyYm1kazRVQU11M0pWZkJ0aGhaN1phcWdQNlBDekdZcDBGSEY3WDhRWC05bnczN1Bn0gHkAUFVX3lxTE5NR1BjcnNIYzQyZU5pZVZxOXc1ZXBKQ29LdHB5V282ZG1zdUlPYlhJZDdLbHh0Nll2Mk1ITFFnWG5oQWpheE9adHVUZXF3ODZzNEg1b2c3bmk0Z1I4TVlnYWQzdHVSd1B5ZW9EbzZZc2RRWW9jS0t5N3NhZUhoX1F3TXFUQm04bkJrUDNwNDdHc1lMaXRqbGd2YU1WbGl4c2I5SEpzOGZxQ2JtOEZNdGl6MlJtb1p6aF9XSjJINUxCemJQMkNpNXZtQ2NwcVo5aGFqWU1nMTlmRExtV0RZcGs3NmZVMw?oc=5)
+
+---
+
+### [La alergia más allá de la primavera: cómo puede ayudar el farmacéutico ante la rinitis alérgica y la congestión nasal durante todo el año - El Globalfarma](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRHNQUXQ0WjFab3dZX2JrQ0U1RnZxNXFZMnd1eExWd2o2UE0wY0xRQi1icHg2NWNTUTRLVkFxaU9IODdrQ0owWG1VZmNqN3lsaXdRZ1BsTmpIQl9BV2JxS1RZY0ZuaUI4V2tKTmFHTF9lOW41blF4TVZhcjl4Wm9JZnY0MVJEQjlRWDFheTE0emV0a0JCZE5VNUV6Um9zSGZWNlNQbzlDOVFidkZVTGlTaDJjZW1kRW92S0lj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">rinitis</span>
+
+<span class="news-basis">Relación: “rinitis” → indicación predicha «rhinitis» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRHNQUXQ0WjFab3dZX2JrQ0U1RnZxNXFZMnd1eExWd2o2UE0wY0xRQi1icHg2NWNTUTRLVkFxaU9IODdrQ0owWG1VZmNqN3lsaXdRZ1BsTmpIQl9BV2JxS1RZY0ZuaUI4V2tKTmFHTF9lOW41blF4TVZhcjl4Wm9JZnY0MVJEQjlRWDFheTE0emV0a0JCZE5VNUV6Um9zSGZWNlNQbzlDOVFidkZVTGlTaDJjZW1kRW92S0lj?oc=5)
 
 ---
 

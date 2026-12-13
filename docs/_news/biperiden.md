@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Biperiden
@@ -61,6 +61,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyW
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Canal 1 En vivo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXAxRGtkV3VVMk8zc19DTy1JTVZ0dHZ6bVRxVUtNQ21WR3kxVE5LZ1QxQ0hVaXlEYWlGZVJqRVAxYm0ybS1DS2NTZFBUTkw5eFVOT09EWkZLdnRxU0EzUm5xZW1UQ0o2eUdvejR4Y0RjS2ZpWFhTZTcyS2lONDhJRXFIc2R3NFJIMWZYSEVSaU8zNVotdFZ4TU9FdXl5aVRISjlJWTRncFRkOHprbHhCU0xVaE5aaWhYRDR3cE5jaUlpZ9IBxwFBVV95cUxOZ2NWQlpvU1FOMEtFOERyVXV3cEl5ajVqclF3b2dqeTdXYVIySlo5QkZPMFR5ZlhuUXljQktMOVpubUotTHkxUGEyUTJvV0lRQVlTUDg0dGRUdHJrWVlsbjNKa3B0WkVPUFlDY0RBNkVXOUEzaTY5VW9JeWExS1QyVVRZVU1pbnY2MEhuNVBuVTZodmdLZUpjMENxZUhxdC03bEg2ZzZkbWxlTGVfTUN1aVdnUTFtSXlReHlJaGFQMFVlSDJkWUZB?oc=5)
+
+---
+
+### [Dile ADIÓS a las ALERGIAS y RINITIS con este PLAN Natural (Haz esto)](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV1lieEExeHpjVzNtaEk0REFUQW1KWWYzTlNONkRIZE9fTWlDRzhjSE9LS1VseWgxaEpHUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">rinitis</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV1lieEExeHpjVzNtaEk0REFUQW1KWWYzTlNONkRIZE9fTWlDRzhjSE9LS1VseWgxaEpHUQ?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORW
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
----
-
-### [¿Te vuelve el TDAH más creativo? - Twist - Ver la emisión completa](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
 
 ---
 

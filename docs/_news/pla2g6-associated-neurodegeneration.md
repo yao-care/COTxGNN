@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 35 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 36 noticias, 5 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>35 noticias</strong> y 5 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>36 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (36)
 
 ### [Plan de choque en salud supera 632.000 atenciones, pero persisten trabas por deudas de las EPS](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyWXRnWHVIRTJKRHRmQVNPQzQ0YWx5YUdjcnM2RnJ5YTYwTjdtckhQRnJxcVAxSHdGajk3VThzc05kOEU4Rm5BU0pVN01fckFuUEM3XzZaT0M2QjJkUE5OU3EtWHgtNS1oMkcxV25haXAzdXRpRlRYam02dzFmMEhQMWNkVHAzLXQ4blBmUmJ6bTNPX1RwUWxRajJ4a29hU1NXV3JydmJ2eDBrWHlKU2p4aHpIbVFmUTZkckpoMDdISFJETjlUTTA0YW5TS1Iw0gHuAUFVX3lxTE5LSU14bFo1NVJhR2VDbDBmS0wzOVoxXzlQSTVjU05SM21MdlRRbGpJSDdtSC1DQ2lJZ2lnVHRkNzVHQ2pPZTd5aFYyVjV6UzZlYTBsazlFS2h6azJBMnFoNlVRcXlGZ2RtR25JMnB6SExfeWhoTE44TU5rb0Flelk2d1Q4UEJpcjNxQUR1X3RNX1dGMWJDZWtKaS00M05mNncwSEtnNlBiZXFOU0pzUDJYakJIR1MwWWVXZTFuUHZpOTNmeld1UVF5eFp6V3dPRVRvdjcwcVJIbER1VTJVaEFhaEtmdTBPd1ZTVmg4Ync?oc=5)
 
@@ -49,6 +49,14 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQk13QXAyW
 2026-12-11
 
 Fuente: [Canal 1 En vivo](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXAxRGtkV3VVMk8zc19DTy1JTVZ0dHZ6bVRxVUtNQ21WR3kxVE5LZ1QxQ0hVaXlEYWlGZVJqRVAxYm0ybS1DS2NTZFBUTkw5eFVOT09EWkZLdnRxU0EzUm5xZW1UQ0o2eUdvejR4Y0RjS2ZpWFhTZTcyS2lONDhJRXFIc2R3NFJIMWZYSEVSaU8zNVotdFZ4TU9FdXl5aVRISjlJWTRncFRkOHprbHhCU0xVaE5aaWhYRDR3cE5jaUlpZ9IBxwFBVV95cUxOZ2NWQlpvU1FOMEtFOERyVXV3cEl5ajVqclF3b2dqeTdXYVIySlo5QkZPMFR5ZlhuUXljQktMOVpubUotTHkxUGEyUTJvV0lRQVlTUDg0dGRUdHJrWVlsbjNKa3B0WkVPUFlDY0RBNkVXOUEzaTY5VW9JeWExS1QyVVRZVU1pbnY2MEhuNVBuVTZodmdLZUpjMENxZUhxdC03bEg2ZzZkbWxlTGVfTUN1aVdnUTFtSXlReHlJaGFQMFVlSDJkWUZB?oc=5)
+
+---
+
+### [Dile ADIÓS a las ALERGIAS y RINITIS con este PLAN Natural (Haz esto)](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV1lieEExeHpjVzNtaEk0REFUQW1KWWYzTlNONkRIZE9fTWlDRzhjSE9LS1VseWgxaEpHUQ?oc=5)
+
+2026-12-10
+
+Fuente: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV1lieEExeHpjVzNtaEk0REFUQW1KWWYzTlNONkRIZE9fTWlDRzhjSE9LS1VseWgxaEpHUQ?oc=5)
 
 ---
 

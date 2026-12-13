@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Atosiban. 10 indicaciones predichas."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Atosiban?">
-<strong>Atosiban</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Atosiban</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Atosiban con las úl
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [La FDA paraliza los ensayos de ImageneBio y pone en riesgo sus estudios contra el eccema y la alopecia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONm1YdjFLcjBORk55b2hXeEk1UmttV3J5RmdZZW5jX1ZpNjNaaExRNFd3RkUzMzNFY3YxZDRvVEthS2JqYW1OVkRkRVFvZjd4UkJCMVJxQjRibWk4YzZZZnI1V0ZQOFRUVkV6MDhJek1oalZLSmNmOTNIdnhOa2Q1Z3FETm1ZWkY3M1VqVUNPMUt5R3h4UEs1cWNEdV9ScE5OVEtvZGkySGwzR2JPeEJBUXBLN3Y1RXBUWkEwbVhzMkFqNmFPeWJ6LXZvd1BuY240Y3F3NWxoRFFWWG5sdUpJWEQ4QXo2NkpF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONm1YdjFLcjBORk55b2hXeEk1UmttV3J5RmdZZW5jX1ZpNjNaaExRNFd3RkUzMzNFY3YxZDRvVEthS2JqYW1OVkRkRVFvZjd4UkJCMVJxQjRibWk4YzZZZnI1V0ZQOFRUVkV6MDhJek1oalZLSmNmOTNIdnhOa2Q1Z3FETm1ZWkY3M1VqVUNPMUt5R3h4UEs1cWNEdV9ScE5OVEtvZGkySGwzR2JPeEJBUXBLN3Y1RXBUWkEwbVhzMkFqNmFPeWJ6LXZvd1BuY240Y3F3NWxoRFFWWG5sdUpJWEQ4QXo2NkpF?oc=5)
+
+---
 
 ### [¿El fin de la calvicie masculina? Un nuevo tratamiento podría cambiarlo todo - El Sol de México](https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG8tc2lIUTlyRFAtZzhkWFJUNlVzeW1SVDJPMk1rVWU0V0xNdXdrdXRHTDFWejVORUR0M211YVJrQjFYcklfV2NQUExjc0tDMnlJaXQ0Zk9tSm1TYnh2bFV5VldrdFJIN2VtS1FRVTNGMXZhaXhxYUctRkw0OEV0blJudW1NSkZxU0FubXlkTUNFcTNGeE5rREJjWl81U3lXUmJudWdUUEVhMGhqaEh5SEt3SExjVlZvWHh6Y2F3d01YcE16Y3k1dnREWFFrUQ?oc=5)
 

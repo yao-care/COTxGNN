@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>4 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <li>faringitis (pharyngitis)</li>
 <li>acute laryngopharyngitis</li>
 <li class="indication-matched">anaphylaxis<span class="indication-tag">📰 shock anafiláctico</span></li>
-<li>common cold</li>
+<li class="indication-matched">common cold<span class="indication-tag">📰 catarro</span></li>
 <li>atopic conjunctivitis</li>
 <li>Estenosis anorrectal (anorectal stricture)</li>
 </ul></li>
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Cuando el catarro se va... pero la tos se queda - Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
+
+---
 
 ### [Muere adulto mayor por choque anafiláctico tras picaduras de un enjambre de abejas - Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
 

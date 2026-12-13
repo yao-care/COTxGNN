@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thimerosal. 10 indicaciones predichas."
 permalink: /news/thimerosal/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Thimerosal
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thimerosal?">
-<strong>Thimerosal</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Thimerosal</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Thimerosal con las �
 <p><a href="{{ '/drugs/thimerosal/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [La FDA paraliza los ensayos de ImageneBio y pone en riesgo sus estudios contra el eccema y la alopecia](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONm1YdjFLcjBORk55b2hXeEk1UmttV3J5RmdZZW5jX1ZpNjNaaExRNFd3RkUzMzNFY3YxZDRvVEthS2JqYW1OVkRkRVFvZjd4UkJCMVJxQjRibWk4YzZZZnI1V0ZQOFRUVkV6MDhJek1oalZLSmNmOTNIdnhOa2Q1Z3FETm1ZWkY3M1VqVUNPMUt5R3h4UEs1cWNEdV9ScE5OVEtvZGkySGwzR2JPeEJBUXBLN3Y1RXBUWkEwbVhzMkFqNmFPeWJ6LXZvd1BuY240Y3F3NWxoRFFWWG5sdUpJWEQ4QXo2NkpF?oc=5)
+
+2026-12-11 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6AFBVV95cUxONm1YdjFLcjBORk55b2hXeEk1UmttV3J5RmdZZW5jX1ZpNjNaaExRNFd3RkUzMzNFY3YxZDRvVEthS2JqYW1OVkRkRVFvZjd4UkJCMVJxQjRibWk4YzZZZnI1V0ZQOFRUVkV6MDhJek1oalZLSmNmOTNIdnhOa2Q1Z3FETm1ZWkY3M1VqVUNPMUt5R3h4UEs1cWNEdV9ScE5OVEtvZGkySGwzR2JPeEJBUXBLN3Y1RXBUWkEwbVhzMkFqNmFPeWJ6LXZvd1BuY240Y3F3NWxoRFFWWG5sdUpJWEQ4QXo2NkpF?oc=5)
+
+---
 
 ### [Señalan la deficiencia de potasio como un factor determinante de la hipertensión - IM Farmacias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOU04Nk9wTHl4SzFGMGxBT0VMOXlDOVVEMkVZZGI1UzcxbE82aW1jRS1fNmYwOU1SX2hfS2N0eU1hbzFJeXFkd0dXa18zQ1A3TmZ0Tm1qZFRkeExwMUZQeHFZUXY5anlMcWZ3eVQyc1F4LW9sdi1vOGVSX1lMcHp5SVRWQ0QyWFZyLThQZW5MSEpSYjFIYzdpNU1Xb1RlZmlOVE92UjVsamtveE4xU1JEeXRDNG9oZ9IBsAFBVV95cUxQbkJPdHBRZV82UFdPenRPbkVjWWV5Um9JTzhOZTd2cVIxR3VMVXd6U3NkenBLeXJra1JtZWtTd0docXd0Q3BILWVmekhRZXlMWF96X1BiZ1RRclFXd2VvU05TR2VOcjM2WG5kYWZkLTlKQjFWYlRCR3hHbGM0b1hNM2JwYkpRTjlsajhCQ1hDMlZPQkZZWV9TY3ZndXVNNDIxaWJCM2c5WGZNYkg2X0ZQag?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 28 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 31 noticias, 1 medicamentos relacionados."
 permalink: /news/aids/
 last_modified_at: 2026-12-13
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>28 noticias</strong> y 1 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>31 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (31)
+
+### [Apple celebra 20 años de alianza con (RED) y lanza cinco productos para combatir el sida](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWRrRHFDYU1uY01fUXZnWEFhUERjVk0xSzVpdmdtM09ScE1rR285ckdIaUdjQkJKM3lNRWY2eDFXUFUwM1JzRlhvc21YNGNHOVdobVlOcENnVlBib2FGb19xVlRGckdrMVVyeEM5TnN3ZnBoSjVpb0d4Z2R0eDllbkloeFlrcUR1QWtLcnAyRU5nRWRVSUc3WA?oc=5)
+
+2026-12-12
+
+Fuente: [SoyChile.cl](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWRrRHFDYU1uY01fUXZnWEFhUERjVk0xSzVpdmdtM09ScE1rR285ckdIaUdjQkJKM3lNRWY2eDFXUFUwM1JzRlhvc21YNGNHOVdobVlOcENnVlBib2FGb19xVlRGckdrMVVyeEM5TnN3ZnBoSjVpb0d4Z2R0eDllbkloeFlrcUR1QWtLcnAyRU5nRWRVSUc3WA?oc=5)
+
+---
+
+### [Día Mundial del Sida: Cascada de atención al VIH en México en 2026 - El Economista](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEZXaTZGSFphc29NR3dUOUF2Z19vd0tsLWZpN1ltVEJfYTRwTDVIT0FJRC1RZXhZMkM2aEl5SlpkT2l1cXI2aWZtVWpVUDg0aXFlcVdvMjdTOXNqU1dOanJqS3ZHOWpld0Y4YmRBVXZ4bm9Sb2dyRHJhc2h1UFd1aUJJcWdUdEx1b0RKc2FMdGRHZzhMOFFpajB2Xy1hTHM0NlRsNzZNZ3VzUdIBrwFBVV95cUxNQkFQZ0FWRF93UU5zZTY4NW5hRWI2N1ZXVmNtUUJwcHhMUXJaNlh1NDhnUHBZaUg2UVhyblZJQWNhbDF6WmtLb1VZOXlWd0xqYXpqQ2FKcjZFLTdBbENieHF4N25ZN2JmaUJ3N193RG5zMk00dGhRNkc5Z045RGFEdndMLUU3a3Y0SkVwZHdyczlKbnJBZ1NjXzhTY3czeTFPb2s3Tm9uMERhSHNILU9J?oc=5)
+
+2026-12-12
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbEZXaTZGSFphc29NR3dUOUF2Z19vd0tsLWZpN1ltVEJfYTRwTDVIT0FJRC1RZXhZMkM2aEl5SlpkT2l1cXI2aWZtVWpVUDg0aXFlcVdvMjdTOXNqU1dOanJqS3ZHOWpld0Y4YmRBVXZ4bm9Sb2dyRHJhc2h1UFd1aUJJcWdUdEx1b0RKc2FMdGRHZzhMOFFpajB2Xy1hTHM0NlRsNzZNZ3VzUdIBrwFBVV95cUxNQkFQZ0FWRF93UU5zZTY4NW5hRWI2N1ZXVmNtUUJwcHhMUXJaNlh1NDhnUHBZaUg2UVhyblZJQWNhbDF6WmtLb1VZOXlWd0xqYXpqQ2FKcjZFLTdBbENieHF4N25ZN2JmaUJ3N193RG5zMk00dGhRNkc5Z045RGFEdndMLUU3a3Y0SkVwZHdyczlKbnJBZ1NjXzhTY3czeTFPb2s3Tm9uMERhSHNILU9J?oc=5)
+
+---
+
+### [15% de nuevos casos de VIH llega en etapa avanzada; Grupo CAVA reporta cuatro muertes de jóvenes por SIDA en noviembre - BI Noticias](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEl6cmRDdFZPMGZlVHVucFFYS1pJRUpvbG5waTZSMTNOd1otb1VicW4tMnhITWd6Q05OQVN3bjZQU2xxMkt4R1JleVRNUjEyeS0tVnBLQm1oWEtKR2J4bE1weFFBNng5a3hVRDlud3dlMEFJRnVQUTgzZEtWUkplMjU0MTFxTGpSeE03SVlLRzdkQ0Z4ZXZCNVY2RVA3UzUtZWdZY1dfMV9JUVlvaVR1akMxWVNQQ2piX3FjZVA1WUY5M1U?oc=5)
+
+2026-12-12
+
+Fuente: [BI Noticias](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbEl6cmRDdFZPMGZlVHVucFFYS1pJRUpvbG5waTZSMTNOd1otb1VicW4tMnhITWd6Q05OQVN3bjZQU2xxMkt4R1JleVRNUjEyeS0tVnBLQm1oWEtKR2J4bE1weFFBNng5a3hVRDlud3dlMEFJRnVQUTgzZEtWUkplMjU0MTFxTGpSeE03SVlLRzdkQ0Z4ZXZCNVY2RVA3UzUtZWdZY1dfMV9JUVlvaVR1akMxWVNQQ2piX3FjZVA1WUY5M1U?oc=5)
+
+---
 
 ### [Eliminar el estigma para ampliar las oportunidades de acabar con el VIH/SIDA.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd2pZZTJOWXF6QVBqZUJGbHFmSVhVTmxyUzBGUmpyeGEtdE9XYThmOEpReDkzWDB1QjkxMUtnM01iSjNXVW1QcVY5RWhmb0FYMk1QUkRLYnlKOG84S2Z6eHVkbi1hblRQMUdjYTltR2VRLS14TUQzX0pFWWhuWjVYekVNWkg?oc=5)
 

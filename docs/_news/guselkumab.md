@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Guselkumab. 8 indicaciones predichas."
 permalink: /news/guselkumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # Noticias sobre Guselkumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Guselkumab?">
-<strong>Guselkumab</strong> tiene actualmente <strong>3 noticias</strong> y 8 indicaciones predichas.
+<strong>Guselkumab</strong> tiene actualmente <strong>5 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Guselkumab con las �
 <p><a href="{{ '/drugs/guselkumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (5)
+
+### [La retinopatía diabética puede dañar la visión sin dar síntomas en sus primeras fases](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDBDQy0yc1h5WlZ3M0pvTHFjSDBCZU9BeDZITmxQc0l0djB3RDJveU9KalhieVJ4eFhCLTJFX2lLOWwyZVF1T1FrZ0tNZnhjYV9HS0dwV0g5MDU0Ti1QR01DeU5VTGt2NUFBaG5EWkRsSktqbGtDcHduY1NueVBJVnA0WlpobDNXTWhmbTVrRkp4SXRLQjd4NHNJQWVYeDRVMnJwOWlZUVZrOE15eVBUaUdR0gG3AUFVX3lxTFBHb0h4N05aMHVRU3UwaE9fLW4zbUdWMHJBeFVvcnVKT005Vks2d3FDRE1TeUdfc0h6aW5aSlVTNWpMYU5UMklmcjZDZlVGdkZpYW5wVV9Wb1dEaVNnVUdzT0tOZ2lWVFhiT0hNenBIVzJHTkpVUndXclg5OENBUGZKZ25wVmcwWkhvUEdGV1dRenk2RHlYcmNXbjJFZ3RvWjVxVlhMZ09YQUFNNk9tV192T1NubjVlSQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">retinopatía diabética</span>
+
+<span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDBDQy0yc1h5WlZ3M0pvTHFjSDBCZU9BeDZITmxQc0l0djB3RDJveU9KalhieVJ4eFhCLTJFX2lLOWwyZVF1T1FrZ0tNZnhjYV9HS0dwV0g5MDU0Ti1QR01DeU5VTGt2NUFBaG5EWkRsSktqbGtDcHduY1NueVBJVnA0WlpobDNXTWhmbTVrRkp4SXRLQjd4NHNJQWVYeDRVMnJwOWlZUVZrOE15eVBUaUdR0gG3AUFVX3lxTFBHb0h4N05aMHVRU3UwaE9fLW4zbUdWMHJBeFVvcnVKT005Vks2d3FDRE1TeUdfc0h6aW5aSlVTNWpMYU5UMklmcjZDZlVGdkZpYW5wVV9Wb1dEaVNnVUdzT0tOZ2lWVFhiT0hNenBIVzJHTkpVUndXclg5OENBUGZKZ25wVmcwWkhvUEdGV1dRenk2RHlYcmNXbjJFZ3RvWjVxVlhMZ09YQUFNNk9tV192T1NubjVlSQ?oc=5)
+
+---
+
+### [Diabetes y salud visual: advierten sobre el riesgo en aumento de retinopatía diabética - Diario El Sureño](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGRwOVc2VWhKcTlvYW1UUGVjSkpRRi0tZ3JneXhEMTFrOVk4cWIzN1NRWG9KdU5EVFZZdWtfWHpkV1pUbVFxSmF6N085cFRSWm1TdTRiVFNFVkNzaWptb2hILVh4NnZuVzhGYS1WY3U2czE0SzhfQmZzb1YwTDZxM1lSLU1NcVpZN1h2X3pzMVVoZ2ZYSEhhVlJqdGRManpYRUs5SGN6ZmFWOVhrOC1BU0lGZUtLSXlhWWU1QlhRV0xuOXhBRkJKU0JEbE12RllkTG5YTlFnVHBma05DMjN6RFN3?oc=5)
+
+2026-12-08 <span class="news-indication-tag">retinopatía diabética</span>
+
+<span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
+
+Fuente: [Diario El Sureño](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGRwOVc2VWhKcTlvYW1UUGVjSkpRRi0tZ3JneXhEMTFrOVk4cWIzN1NRWG9KdU5EVFZZdWtfWHpkV1pUbVFxSmF6N085cFRSWm1TdTRiVFNFVkNzaWptb2hILVh4NnZuVzhGYS1WY3U2czE0SzhfQmZzb1YwTDZxM1lSLU1NcVpZN1h2X3pzMVVoZ2ZYSEhhVlJqdGRManpYRUs5SGN6ZmFWOVhrOC1BU0lGZUtLSXlhWWU1QlhRV0xuOXhBRkJKU0JEbE12RllkTG5YTlFnVHBma05DMjN6RFN3?oc=5)
+
+---
 
 ### [Retinopatía diabética: la revisión del fondo de ojo y cada cuánto toca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWxKMVo4TUpRbW1UcUR5WVBkb0ZiVUFnN3ExWjBpY0JLNWVJeFNaazhLWTBuMUxzb1V3R3Y5QVAtMVBMQkpLMmxna0dmLXBRZFRhNDlTUm9VTHF2T0FFc25qakZDYlNGUnltbW9DaEpwLWE3OFhKSXc5QXBNMnR3NTV2bnVFV0ZZZnp5U201dFcweXhfbXc?oc=5)
 
