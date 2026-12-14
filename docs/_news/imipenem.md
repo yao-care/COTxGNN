@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>32 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>33 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
+
+### [¡ALERTA! Retiran té por riesgo de salmonela: así puedes identificarlo - TV Azteca Morelos](https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0hzUFUzWloyQVVZLXZSaFlkV19Ock93X2JzbExHaVNoVmhoNUp0T0luTVZnbXRkZGE0SWEzczhTYXZLdTI3ZWNtTHNtRFAtV001ZXgybEtXbmRGUHVyYkI0Zml4cTNsdjh6TzY3OThIN0ZPcHN4Tzh0YmRhcUp6ajdhZ0pqaTFzbkdsSnNPcXZRVDN1MDN6SWNIX2d6a3NFTFNVT2N3a2JqSVBKUnlwYUxoQ0pYUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [TV Azteca Morelos](https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0hzUFUzWloyQVVZLXZSaFlkV19Ock93X2JzbExHaVNoVmhoNUp0T0luTVZnbXRkZGE0SWEzczhTYXZLdTI3ZWNtTHNtRFAtV001ZXgybEtXbmRGUHVyYkI0Zml4cTNsdjh6TzY3OThIN0ZPcHN4Tzh0YmRhcUp6ajdhZ0pqaTFzbkdsSnNPcXZRVDN1MDN6SWNIX2d6a3NFTFNVT2N3a2JqSVBKUnlwYUxoQ0pYUQ?oc=5)
+
+---
 
 ### [¡Alerta por té contaminado con salmonela! Retiran producto que podría provocar infecciones graves - TV Azteca Laguna](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUQ1RVp3NU9RcG04dHZuaTVQUUNqRHpSME0xMERiTTRPWlRqZDlNakZsY1pfdTNIb3RWcGNZRTU4WHY5ZkdjNVhnblJ3YS1BMmhOZ1NXWkk2c19HY2duLXVIb2wzUXIteUdRd2ZnYlIzRnZEXzlVM25fWFVuTk9EVEFYdWtTMU03Ymw3Q1ZJaklkNExRSXZ3UWxDQ3BiZVJCSExGR3hOM0dqUVdhWXFiZGhtdlVqQXVjQ0VPV0dkeFpXaWlfaFl5U2x3?oc=5)
 
@@ -89,7 +99,7 @@ Fuente: [Bota Sot](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd1A1akgw
 
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
-Fuente: [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXptanJlOGNxdGh4U0dxTm9jOTRuWFUwQXFhM09uRy1IVkVaR2gwYjlmOU9ucDE2c3FVaXhmbUJmZ0V5b1RxUHhUX3c2RTc2a0FPOTRYV2dBendBZWNLTnFpNWcwR0hmeFZfQmI0aE5vSHdnWVlZanZ1aXR0VHBZTWJPVXFGdDEwdnZtZ0dZTlV1bkdSOWF0eko1UHZsQXhwRlQ4U00yT2RlYlRpYnJzelF0dlNOd9IBuwFBVV95cUxNMzFLU0JIZkg3M3dOTjMyTGR4Z3RvQ0Y1UkNMN2ExOEVXZjUwWGxiX21ZMlhCYVFVMWxjVDlfM0xUS1JnUGM5NnM1TV9JbHY5ZDJ2c1Q4bkJLdkRSY2VBTTg1Vm1XbG1qNzlNcldLaWQ1T0Q4TW1oaUtzU3NEMVpIOEhFTDNYWWdzVzdzbHpROHlTdDlLb1Zmb2NPRkx4X1YzOURVVTdFd0lVcnYzRVFCcHVST1BhLWNOc2hz?oc=5)
+Fuente: [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXptanJlOGNxdGh4U0dxTm9jOTRuWFUwQXFhM09uRy1IVkVaR2gwYjlmOU9ucDE2c3FVaXhmbUJmZ0V5b1RxUHhUX3c2RTc2a0FPOTRYV2dBendBZWNLTnFpNWcwR0hmeFZfQmI0aE5vSHdnWVlZanZ1aXR0VHBZTWJPVXFGdDEwdnZtZ0dZTlV1bkdSOWF0eko1UHZsQXhwRlQ4U00yT2RlYlRpYnJzelF0dlNOd9IBuwFBVV95cUxNMzFLU0JIZkg3M3dOTjMyTGR4Z3RvQ0Y1UkNMN2ExOEVXZjUwWGxiX21ZMlhCYVFVMWxjVDlfM0xUS1JnUGM5NnM1TV9JbHY5ZDJ2c1Q4bkJLdkRSY2VBTTg1Vm1XbG1qNzlNcldLaWQ1T0Q4TW1oaUtzU3NEMVpIOEhFTDNYWWdzVzdzbHpROHlTdDlLb1Zmb2NPRkx4X1YzOURVVTdFd0lVcnYzRVFCcHVST1BhLWNOc2hz?oc=5) · [El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMzFLU0JIZkg3M3dOTjMyTGR4Z3RvQ0Y1UkNMN2ExOEVXZjUwWGxiX21ZMlhCYVFVMWxjVDlfM0xUS1JnUGM5NnM1TV9JbHY5ZDJ2c1Q4bkJLdkRSY2VBTTg1Vm1XbG1qNzlNcldLaWQ1T0Q4TW1oaUtzU3NEMVpIOEhFTDNYWWdzVzdzbHpROHlTdDlLb1Zmb2NPRkx4X1YzOURVVTdFd0lVcnYzRVFCcHVST1BhLWNOc2hz0gG7AUFVX3lxTE0zMUtTQkhmSDczd05OMzJMZHhndG9DRjVSQ0w3YTE4RVdmNTBYbGJfbVkyWEJhUVUxbGNUOV8zTFRLUmdQYzk2czVNX0lsdjlkMnZzVDhuQkt2RFJjZUFNODVWbVdsbWo3OU1yV0tpZDVPRDhNbWhpS3NTc0QxWkg4SEVMM1hZZ3NXN3NselE4eVN0OUtvVmZvY09GTHhfVjM5RFVVN0V3SVVydjNFUUJwdVJPUGEtY05zaHM?oc=5)
 
 ---
 

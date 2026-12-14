@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Guselkumab. 8 indicaciones predichas."
 permalink: /news/guselkumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # Noticias sobre Guselkumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Guselkumab?">
-<strong>Guselkumab</strong> tiene actualmente <strong>5 noticias</strong> y 8 indicaciones predichas.
+<strong>Guselkumab</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Guselkumab con las �
 <p><a href="{{ '/drugs/guselkumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Retinar y el Hospital Lanteri recibieron el Premio SAD por su investigación sobre retinopatía diabética - El Eco](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWG1XbG9iRWI1LXNMNndKbG1QSjM1bjZTZWZ0Z0dMRjFUdy0tLTZ4ck1pTklldGlzQ3pTcFlTT25zSkZ1WmVfb3kyN0FpdENzTEY1czI3aTl1MVkwd0ZGZ1dYcGxoQ2ZHSVJpOHU5U0RIVEc4RXFEbWJKeTVWWlVqRUFmUmMwRllvN3R5azg0aHluTTBiYXNGN2llc3hYRVZucmpGVTM5S1R3VGFBdTdVUG5yY2h4ZlFqeTNCWDF2VzVsV2o4NWtKUTVIVDNqQ2RiWnROSg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">retinopatía diabética</span>
+
+<span class="news-basis">Relación: “retinopatía diabética” → indicación predicha «diabetic retinopathy» (L5)</span>
+
+Fuente: [El Eco](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWG1XbG9iRWI1LXNMNndKbG1QSjM1bjZTZWZ0Z0dMRjFUdy0tLTZ4ck1pTklldGlzQ3pTcFlTT25zSkZ1WmVfb3kyN0FpdENzTEY1czI3aTl1MVkwd0ZGZ1dYcGxoQ2ZHSVJpOHU5U0RIVEc4RXFEbWJKeTVWWlVqRUFmUmMwRllvN3R5azg0aHluTTBiYXNGN2llc3hYRVZucmpGVTM5S1R3VGFBdTdVUG5yY2h4ZlFqeTNCWDF2VzVsV2o4NWtKUTVIVDNqQ2RiWnROSg?oc=5)
+
+---
 
 ### [La retinopatía diabética puede dañar la visión sin dar síntomas en sus primeras fases](https://news.google.com/rss/articles/CBMisgFBVV95cUxNVDBDQy0yc1h5WlZ3M0pvTHFjSDBCZU9BeDZITmxQc0l0djB3RDJveU9KalhieVJ4eFhCLTJFX2lLOWwyZVF1T1FrZ0tNZnhjYV9HS0dwV0g5MDU0Ti1QR01DeU5VTGt2NUFBaG5EWkRsSktqbGtDcHduY1NueVBJVnA0WlpobDNXTWhmbTVrRkp4SXRLQjd4NHNJQWVYeDRVMnJwOWlZUVZrOE15eVBUaUdR0gG3AUFVX3lxTFBHb0h4N05aMHVRU3UwaE9fLW4zbUdWMHJBeFVvcnVKT005Vks2d3FDRE1TeUdfc0h6aW5aSlVTNWpMYU5UMklmcjZDZlVGdkZpYW5wVV9Wb1dEaVNnVUdzT0tOZ2lWVFhiT0hNenBIVzJHTkpVUndXclg5OENBUGZKZ25wVmcwWkhvUEdGV1dRenk2RHlYcmNXbjJFZ3RvWjVxVlhMZ09YQUFNNk9tV192T1NubjVlSQ?oc=5)
 
