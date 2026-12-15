@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>20 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (24)
+
+### [Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: por qué no confundir una anafilaxia con un atracón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Novamas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: cómo distinguir una indigestión de una anafilaxia y cómo actuar - El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+---
+
+### [La Municipalidad de Paraná capacitó a su personal para actuar ante casos de anafilaxia - Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+---
 
 ### [Tras muchos años de hipertiroidismo, el bocio se extendió profundamente en la cavidad torácica.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
 

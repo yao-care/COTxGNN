@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiopental. 8 indicaciones predichas."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>12 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>13 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <li>Síndrome de Tourette (Tourette syndrome)</li>
 <li>migraña con aura del tronco encefálico (migraine with brainstem aura)</li>
 <li>Bloqueo de rama (término obsoleto) (obsolete bundle branch block)</li>
-<li>substance abuse/dependence</li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 adicción a las drogas</span></li>
 <li>Síndrome nefrogénico de antidiuresis inapropiada (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### ['El Día del Retorno': acompañamiento a quienes se recuperan de la adicción a las drogas.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQazZkcUpIclNPUW52aEJuQUg4MjJ0ZWZ3VWFKcVUySk8wMVJqdWJ6NnpXRnNMNlQtYjBfM0l5RG9PQVlJdkoydkplNV82Qk5IS3RIQjZocVJ4VTQxTHpTSnpPLUtXOXh5UGt6Z1JnWmNWNzJVRHl3Z2t6WE5uMGFZd0N2VGlSQmM?oc=5)
+
+---
 
 ### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 

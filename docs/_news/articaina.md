@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Articaina. 4 indicaciones predichas."
 permalink: /news/articaina/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Articaina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Articaina?">
-<strong>Articaina</strong> tiene actualmente <strong>46 noticias</strong> y 4 indicaciones predichas.
+<strong>Articaina</strong> tiene actualmente <strong>48 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,14 +29,14 @@ Esta página combina las indicaciones predichas por IA para Articaina con las ú
 <li><strong>Indicaciones predichas (4)</strong>:<ul>
 <li>Gota (gout)</li>
 <li>exostosis</li>
-<li>allergic asthma</li>
+<li class="indication-matched">allergic asthma<span class="indication-tag">📰 asma alérgica</span></li>
 <li>intrinsic asthma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/articaina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (48)
 
 ### [Golpe a la extorsión: enviaron a la cárcel a integrantes de La Oficina que amenazaban a deudores de “gota a gota” en el Eje Cafetero y el Valle](https://news.google.com/rss/articles/CBMikwJBVV95cUxNM1dSRG02ODJheXdxVV8zSTNCeGF2bUZCRUlOWTU4TXZuQnE2aVRwVGE0cVFiQWJFTU4tMHB0cjJFenR3VzQta3F5M001bThlaUxCYlU0NEJ6LUdKM2diZ0c4SDBqbFhFMVVjTHhEWFRENnNjQjlLYXZVbjFrdlRxbjVHa2VKeWVUbU9CdjR6cktVSXJ4aW9uNzJPMHprd1h2aDZGRTM0amRuSzJTRTRmMW5WbVItajh5cEFMZ3ZBekFOVUZnSHl2N1JIdU5rMEZuQjZJcWMxOFRIVTFiMGM5dTJjX3h0cUpJeEVEYmtVeVN3dXd4TFhycnZlSTdLcTU1U1ljb0JfMXNHZVBDdVJ0bTQ1Z9IBrgJBVV95cUxQcktUSng5MnktMHlXWjZhSXpJcXVJWjM1U3JRWDlDVml5eVM5LVhoZWN5QzBqU18tWUZfcXZNajZOSWxfZFJZSmc0T3hKaXhFVDhTUEtEcDRuZW1jWGRVVnkzWVVSMVREUU92TGx1X1NDOVVZMy1fcFczaDAxRU5ISVVTVkQxUFZfcVFURlhRd1l3SG90b2lESXFST0RNZWhzY0J1eDUwS2JtQkFZWmR4ci00Tzc3bmxpZDVBWTdVVTlmT0N3T0NUM0ZlMWU0Z2V0ODZpaTRyT2t0VmYxU0NYT3E4MzU1aXFFNDlfZlgzYUFtUjVRQnlxVHV3dU5IcG1hN1B1V0tMc19ITjNfTE5IVDJDU0JWeXNPdW9hbm1hQWZkc2NUSG54Y3lCVDEzUQ?oc=5)
 
@@ -195,6 +195,26 @@ Fuente: [Teletica](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmtBYWhv
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [Pulzo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJKWi11OXBDZ05TUXp4MGNoaUZCQ2lVZlYtQTh3aDlLR2ZyNVh0bEhzN1dtRnRZbWtEbDFfNk1YT19wcDlKZXE3emN6emIySWZxeTlweW0tV0psc19UZ2tFVk9TQTM1cWtTay1XMDZUSVRMWFcxYk9iYzUwMWdSY0R0R2gtUFBza2QyZEltXzBOLUnSAZgBQVVfeXFMTzlsQS00OU9HQUlFNEtuV3NXdFh6UVFqdjR5SkktVkROSlRpRzh1VTZrZ3VmWjhkZ3diMTJTeURCRU5UbUdBRkQ4UWFtQzdnalNLaGJVdmZTeW96MDA4RDI0OUhhYVZBV0V3aDhNNl9oZ3B0T0NDZnVkTTBpVFcteTRQMHdLWnNubTRiWU83LXJwamh1ZU5tQmc?oc=5)
+
+---
+
+### [El CIBIR busca nuevas vías para combatir el asma alérgica grave - La Rioja](https://news.google.com/rss/articles/CBMingFBVV95cUxQQWEyOE9FSTl6QmI0VlBPWDBEX1prTTRVcG1XTk9URlc1eEVlTzd6dFIxY1JCV2pqOEZITEFCUjFjM25FYjR1TlYxd3VnYXZPWkd2VEJaU0Q0RktYSEl1cEdIeXZ0eHByWjNPVGF3dXgwcVhBejBGQy1QVERiZEhucFFPdDhLY3hNSnVOZUlxUkYzZlFZTzFzZE9fTVMtUdIBowFBVV95cUxQYjdqVkV6VWJpTXZib2REeE52VnJweXhYUGhmMXVRdGVneDlDQXJ6MnlsLWRhSUs3QU9MUTFydW9oQ2M4VEZwTWNzT2t4YjJuS2xPb1lhNHVYMUx2QUdyNkR1N1BYQlh3MEQ3Rm02RlNfQTU0bXYtUzBkdlIzLVJpVGZxbm5JRGVmZDdkYlg3R3RtQ0cxX1FXbTQ1OHpIekZPWXdZ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asma alérgica</span>
+
+<span class="news-basis">Relación: “asma alérgica” → indicación predicha «allergic asthma» (L5)</span>
+
+Fuente: [La Rioja](https://news.google.com/rss/articles/CBMingFBVV95cUxQQWEyOE9FSTl6QmI0VlBPWDBEX1prTTRVcG1XTk9URlc1eEVlTzd6dFIxY1JCV2pqOEZITEFCUjFjM25FYjR1TlYxd3VnYXZPWkd2VEJaU0Q0RktYSEl1cEdIeXZ0eHByWjNPVGF3dXgwcVhBejBGQy1QVERiZEhucFFPdDhLY3hNSnVOZUlxUkYzZlFZTzFzZE9fTVMtUdIBowFBVV95cUxQYjdqVkV6VWJpTXZib2REeE52VnJweXhYUGhmMXVRdGVneDlDQXJ6MnlsLWRhSUs3QU9MUTFydW9oQ2M4VEZwTWNzT2t4YjJuS2xPb1lhNHVYMUx2QUdyNkR1N1BYQlh3MEQ3Rm02RlNfQTU0bXYtUzBkdlIzLVJpVGZxbm5JRGVmZDdkYlg3R3RtQ0cxX1FXbTQ1OHpIekZPWXdZ?oc=5)
+
+---
+
+### [El Cibir investiga el papel de los telómeros en el asma alérgica grave y explora una terapia intranasal - La Rioja](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDYyamVnYUFEcDQzMHYzUlBPbWl4Z3hRVmtqTHhWVDA0UkFPcHRiNWY1TkZYTWZGcUZLVVlXZ0FVRUQ1bzZrOVZILTFDNUc3YzZEMG10NGFQQWxjS2hzTjBXSWRMY3BLVlRqLUhSZVRCbnItbjctQk5Eckhqb3Y4WU03WjM1bDNfYnA1S2hLRTc4TzU4OTVhWWVOSW9yYUlMNHF0ZUJNS2VKY2vSAbABQVVfeXFMUEpwWVQ0VkVLWmJIaUpXWk1VQ210M01aV3VHUHM1czRWY2F5S1B5XzNUcnFvZWVtVGQxeWpzejNEM2JNQ1p0N2R3WF9weXlJSWV3VFRnZkhENTVaSDlfeTR6aHZaUzluWXpCRFNHNVNqS3lNaXBac0t0aXhvOWF4S2pxRTNsRGdXeG9SNzY0NG1OelNQeFpqVk54NDRyVDN5Q1d6eVEwN0Z0YVlxd1ZZTEc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">asma alérgica</span>
+
+<span class="news-basis">Relación: “asma alérgica” → indicación predicha «allergic asthma» (L5)</span>
+
+Fuente: [La Rioja](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeDYyamVnYUFEcDQzMHYzUlBPbWl4Z3hRVmtqTHhWVDA0UkFPcHRiNWY1TkZYTWZGcUZLVVlXZ0FVRUQ1bzZrOVZILTFDNUc3YzZEMG10NGFQQWxjS2hzTjBXSWRMY3BLVlRqLUhSZVRCbnItbjctQk5Eckhqb3Y4WU03WjM1bDNfYnA1S2hLRTc4TzU4OTVhWWVOSW9yYUlMNHF0ZUJNS2VKY2vSAbABQVVfeXFMUEpwWVQ0VkVLWmJIaUpXWk1VQ210M01aV3VHUHM1czRWY2F5S1B5XzNUcnFvZWVtVGQxeWpzejNEM2JNQ1p0N2R3WF9weXlJSWV3VFRnZkhENTVaSDlfeTR6aHZaUzluWXpCRFNHNVNqS3lNaXBac0t0aXhvOWF4S2pxRTNsRGdXeG9SNzY0NG1OelNQeFpqVk54NDRyVDN5Q1d6eVEwN0Z0YVlxd1ZZTEc?oc=5)
 
 ---
 
