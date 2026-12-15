@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 10 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 11 noticias, 11 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>10 noticias</strong> y 11 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>11 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,13 +40,21 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Silvia Quirós, experta en maquillaje: “Si tienes la piel sensible o tienes acné lo mejor es trabajar a toques” - Radio Mitre](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEYyWFVpT1JfLUw2aWtVS0pZNVoxMllUVkI2d2tWUTdLZm9HOXRITnoyRENwdkd1Y3N1VVRqUXdka3d6ZlFxUDFTV0ZKenVZOEdhbWFSWlpONzlScGl3dzJ0am82MFVRVDNjNGFhWE4wZXhRMU03UHNxRnFNbU1Pc3M0VFctWVFtb1B5enlMM0x3UXQ1LWpVMUxuS2dGRHBGQ2pmcGk4Xzc3aXBsUklxbVZ6TF96T200Q2g4U3QxYTM4TzFkYnFncVNReFlOZzl3N25pWnIxNkFXc0EtNXM1UG1SR1R5ZnNfNnc?oc=5)
 
 2026-12-12
 
 Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEYyWFVpT1JfLUw2aWtVS0pZNVoxMllUVkI2d2tWUTdLZm9HOXRITnoyRENwdkd1Y3N1VVRqUXdka3d6ZlFxUDFTV0ZKenVZOEdhbWFSWlpONzlScGl3dzJ0am82MFVRVDNjNGFhWE4wZXhRMU03UHNxRnFNbU1Pc3M0VFctWVFtb1B5enlMM0x3UXQ1LWpVMUxuS2dGRHBGQ2pmcGk4Xzc3aXBsUklxbVZ6TF96T200Q2g4U3QxYTM4TzFkYnFncVNReFlOZzl3N25pWnIxNkFXc0EtNXM1UG1SR1R5ZnNfNnc?oc=5)
+
+---
+
+### [Eucerin y una veintena de dermatólogos forman a más de 500 médicos sobre impacto emocional del acné - Europa Press](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGpHYm9RcVRqMC1fZEJuVjBMYlNBNTZxNk5EWVg2aHVnTmE1YWFlRnJ6ZC0tM2JtSGFrVFFVWDNRZ2dXaDZVMnpkZFNZWFlvU0dXYUFRNXpmbVBZYVFqRzk2RFota2cwSmVpQlRRSms2U24yQmVtaFo1YjBnRy1yUXhpVjgtN1FiUGdUVXh2QV94YWlrRDJVb2JmdTJTaGZDakw0Y280ZkxtdzhCblVPLVFGd2JiRzNHOHdqaWdGOVBMOHZ6emtiTi10b0lKR1V4YUJIN0ZZbVFWTFc5cUNsekduLWI0cmVBSzcwanIwZndOX0NpTXgzRVYyb00?oc=5)
+
+2026-12-11
+
+Fuente: [Europa Press](https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZGpHYm9RcVRqMC1fZEJuVjBMYlNBNTZxNk5EWVg2aHVnTmE1YWFlRnJ6ZC0tM2JtSGFrVFFVWDNRZ2dXaDZVMnpkZFNZWFlvU0dXYUFRNXpmbVBZYVFqRzk2RFota2cwSmVpQlRRSms2U24yQmVtaFo1YjBnRy1yUXhpVjgtN1FiUGdUVXh2QV94YWlrRDJVb2JmdTJTaGZDakw0Y280ZkxtdzhCblVPLVFGd2JiRzNHOHdqaWdGOVBMOHZ6emtiTi10b0lKR1V4YUJIN0ZZbVFWTFc5cUNsekduLWI0cmVBSzcwanIwZndOX0NpTXgzRVYyb00?oc=5)
 
 ---
 

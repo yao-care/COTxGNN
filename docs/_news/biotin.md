@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biotin. 2 indicaciones predichas."
 permalink: /news/biotin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Biotin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Biotin?">
-<strong>Biotin</strong> tiene actualmente <strong>4 noticias</strong> y 2 indicaciones predichas.
+<strong>Biotin</strong> tiene actualmente <strong>5 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Biotin con las últi
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Los criterios Roma V contemplan determinados tratamientos fitoterápicos como primera línea para la dispepsia funcional](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFY3YTM5UHRCVm1iRmJqMW1KanpzZE9uVV9VTi1zUjZQcmdGQjRlSFFxU1FkXzdlSm1SWGdxbXpyTVFDZVdjZVJrTGN6TUx2bWZzZDdqbWJyQ2Z6YXJxTkt1MkhpNjBhVjIzZW1UV0RUTXpSRExrLTVuRGlLNUx2LThoSjdTMk10OWlxNjIzTUFrSHJVOGpLTzlBdXR2eV9IUDJWdl9QMnJLRUc2eUdWemplUmJNUWQzRlhxVlIwSll6azZIR19ubXVSYW9UM2FqcTdvN01oZE9qUW90dnpRZg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">dispepsia funcional</span>
+
+<span class="news-basis">Relación: “dispepsia funcional” → indicación predicha «Dispepsia (dyspepsia)» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFY3YTM5UHRCVm1iRmJqMW1KanpzZE9uVV9VTi1zUjZQcmdGQjRlSFFxU1FkXzdlSm1SWGdxbXpyTVFDZVdjZVJrTGN6TUx2bWZzZDdqbWJyQ2Z6YXJxTkt1MkhpNjBhVjIzZW1UV0RUTXpSRExrLTVuRGlLNUx2LThoSjdTMk10OWlxNjIzTUFrSHJVOGpLTzlBdXR2eV9IUDJWdl9QMnJLRUc2eUdWemplUmJNUWQzRlhxVlIwSll6azZIR19ubXVSYW9UM2FqcTdvN01oZE9qUW90dnpRZg?oc=5)
+
+---
 
 ### [La guía Roma V sitúa ciertos tratamientos de fitoterapia entre las primeras opciones para la dispepsia funcional](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZUIxQW9keXRMUWw2NUJ4ZXN6RS1IQjZfVmhxSFkzZWQ1Y3BYa0haUWJEdVVGN3JvVlV4cUFYeFJsZzVHZGZsUHhpUnFEN3FsWWpHUnZmTmlGSWNfY0xNV0NBemZET3JPV3dNNndRUllwOU5kT1Z1a1Y2bVdUMjdTN0FKcUJ4a05BYUJocTFUbHU0S3poVzJuVG5CejZpYjE4blh3bUpRVjVubnR6ZlAwbHNMMEM5RXhhVFZta3FvcjFfQ21kRXM4R2M4TS1HRWhlYXhjS1NfN1loSjJtZ09zQ1JTdW7SAeQBQVVfeXFMTmVCMUFvZHl0TFFsNjVCeGVzekUtSEI2X1ZocUhZM2VkNWNwWGtIWlFiRHVVRjdyb1ZVeHFBWHhSbGc1R2RmbFB4aVJxRDdxbFlqR1J2Zk5pRkljX2NMTVdDQXpmRE9yT1d3TTZ3UVJZcDlOZE9WdWtWNm1XVDI3UzdBSnFCeGtOQWFCaHExVGx1NEt6aFcyblRuQno2aWIxOG5Yd21KUVY1bm50emZQMGxzTDBDOUV4YVRWbWtxb3IxX0NtZEVzOEdjOE0tR0VoZWF4Y0tTXzdZaEoybWdPc0NSU3Vu?oc=5)
 

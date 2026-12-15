@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flavoxate. 8 indicaciones predichas."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Flavoxate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flavoxate?">
-<strong>Flavoxate</strong> tiene actualmente <strong>28 noticias</strong> y 8 indicaciones predichas.
+<strong>Flavoxate</strong> tiene actualmente <strong>29 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Flavoxate con las ú
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (29)
+
+### [Kenny Avilés no tenía apendicitis: la operaron durante siete horas por una úlcera péptica perforada y pide más apoyo económico - Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">úlcera péptica</span> <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
+
+---
 
 ### [Kenny Avilés, de ‘La Granja VIP’, es hospitalizada de emergencia: ‘Tiene la úlcera péptica perforada’ - El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlZEUk1iVTdLRWdKOGY0N1ZfVWpFa1dzaU0yV0xia1dSNUVsZ1lZNGZFcVdvOU55NEdhWFA4cUM5SEIwV2VILVhDLWgwQ2tUTlQ5V2twTUhYcjd6NmV0ZWtzdGNDdDI1Q2tjZ2VhTnNaQlRsejd6aWl2M3BENEdxcXl1NmxOeVE5Q2FKanFsRnVQVk0xWVN5LXk4T3NhOFJqVFBrSzZaNTlWQ2ZFOXJXYmVDVExDUzZa?oc=5)
 

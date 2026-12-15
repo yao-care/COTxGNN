@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifabutin. 10 indicaciones predichas."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifabutin?">
-<strong>Rifabutin</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifabutin</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [EMA recomienda Yorlivi para colangitis esclerosante primaria de gran conducto](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Colangitis esclerosante</span>
+
+<span class="news-basis">Relación: “Colangitis esclerosante” → indicación predicha «Colangitis esclerosante (sclerosing cholangitis)» (L5)</span>
+
+Fuente: [CONSULTORSALUD](https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU1lYVktWG4tUGxYYk4ySE9lVkxBNG42aVBMazBCVEdGaUZjRVRBSFJmUXQ3eVJCTTlTbUxfeXFKZWh5TmlhRUJuZU5ReVhlSnpBOF9JaXdqX1ZhSUkzYUt5OXZTZER1aW9MazNjY1dwbl9obk9qemp4cW1mc1NHag?oc=5)
+
+---
 
 ### [Gimnasia goleó a la Lepra, se quedó con el clásico y va por la corona del fútbol femenino - Los Andes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0luOFB0WE5Md1hOTVpPLWtZcmhBQkZSdVVSRGFPWFJWMlhhdndfblljaUtIVmM5SUxLX3NXS0tIT29iaTYzUDZQaWJXUzhXY1MwVVhfNkd1TG1lcnNoWXJlanJqOEQwLXJ5VjFTRGNyQWVaVWpRd3AtakNNdmxHR3pmbGdXRWZORUFWTjVUd0lMaXl3eldfaEJXQ085Y04wcnZ4cFlWNF9IdWlEYlp2bEhNQU5nMmpCbWZYc2YwdE0xUQ?oc=5)
 

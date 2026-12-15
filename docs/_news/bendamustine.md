@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bendamustine. 10 indicaciones predichas."
 permalink: /news/bendamustine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Bendamustine
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Bendamustine con las
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cáncer de cuello uterino por VPH en Costa Rica: 98 % de casos - Diario Extra](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yV0Z0QXpmRDFjd25Vb1k4RVZYTlpDbVN3cHN1WjljWWhKRy1FMlNDYzNyZ3JUbU1vVmQyQUU3c2ZCN2FyMHdla0JoUmI1RFd3QkFHT2JkR2N3OThUUkI4VVZqTkxuRFJOWFZud0VEenV1Mmh5MEkwN19OUFI?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yV0Z0QXpmRDFjd25Vb1k4RVZYTlpDbVN3cHN1WjljWWhKRy1FMlNDYzNyZ3JUbU1vVmQyQUU3c2ZCN2FyMHdla0JoUmI1RFd3QkFHT2JkR2N3OThUUkI4VVZqTkxuRFJOWFZud0VEenV1Mmh5MEkwN19OUFI?oc=5)
+
+---
+
+### [Toda una odisea vive un paciente con cáncer en Armenia por la falta de entrega de medicamentos - Caracol Radio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnJFSnMzQkFmNElGZUN5d3hPQXNVeFNmUXVfMlQwLUpZYXBNRHItY2MzNWloQmFZamlYMzdPNVR5RjViYmFkXzB4N3BzeFNsck12QXBFTGJxdEVzNEtiR08tWXREOXpRcjQ0b2dGMDFSZHBvYVlpc1l2dFE1ZFZxV2x3aXp0SnFsT2I4UlVpdVJKYnBkUjVQQ09UVlRwelBoeUpieFV4WUxJTmhQUGhta0Y5VFBJbDMwS0hna2lrS3dzdWJsZ2xvV9IB3AFBVV95cUxQQVkxbGNRU3NKWVNvTGJ4YkNsSFNEQS1RZ3NBdjVvcF94eGJzaWtobXlMTksyeVF6RXJoYzFHOUtPMHZCanpDcVpjbTF2M252bWxBNnhfbGNQclYwYlQ0c0FHa0pyZlh0MzNweVkyN082c3UyYzBZS0k5VjdGZi1lYnd6VVd1ZDdscExDZHBSbnlxX0RCTVE5eGRzNlFybHdtcTZJQTBnMjdoWm1VSjZkaGRNeFBUTXpNNENtYzB1R2VrdG9leTE4aFRZQXVMZHlzWXdrbWdlR0puLXl4?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnJFSnMzQkFmNElGZUN5d3hPQXNVeFNmUXVfMlQwLUpZYXBNRHItY2MzNWloQmFZamlYMzdPNVR5RjViYmFkXzB4N3BzeFNsck12QXBFTGJxdEVzNEtiR08tWXREOXpRcjQ0b2dGMDFSZHBvYVlpc1l2dFE1ZFZxV2x3aXp0SnFsT2I4UlVpdVJKYnBkUjVQQ09UVlRwelBoeUpieFV4WUxJTmhQUGhta0Y5VFBJbDMwS0hna2lrS3dzdWJsZ2xvV9IB3AFBVV95cUxQQVkxbGNRU3NKWVNvTGJ4YkNsSFNEQS1RZ3NBdjVvcF94eGJzaWtobXlMTksyeVF6RXJoYzFHOUtPMHZCanpDcVpjbTF2M252bWxBNnhfbGNQclYwYlQ0c0FHa0pyZlh0MzNweVkyN082c3UyYzBZS0k5VjdGZi1lYnd6VVd1ZDdscExDZHBSbnlxX0RCTVE5eGRzNlFybHdtcTZJQTBnMjdoWm1VSjZkaGRNeFBUTXpNNENtYzB1R2VrdG9leTE4aFRZQXVMZHlzWXdrbWdlR0puLXl4?oc=5)
+
+---
+
+### [Marcelo Chorny, paciente de cáncer de laringe: “Empecé con ronquera varios años antes. Al principio no le di i - Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
+
+2026-12-13 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
+
+---
 
 ### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
 
@@ -516,36 +546,6 @@ Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcHhuQ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBSVmxVd2ZUaURsb3NnVXEwUkQxODloMFh5YXlJek1VbFk0OG1HaXN5V1h5U2IxY21aRS1XZDNhSmgwQ1VNcjNvVEEwNjQ1azRyaF9BYllGeHA1cldYb3JYaUhTNmpyVi1CUWJoVE5LRHhpcUlfeEtF?oc=5)
-
----
-
-### [Cáncer de piel detectado a partir de una lesión indolora y que no produce picazón en el dedo.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDN5S0ZBajFwa2psVkFPTUhNY2FJbEFRb2ZZakxlc29VV2YwaHNqbnUzU04zUHRBS1VMYmtvTTlDRXllVU5KdGhWbkgyS1JtZFBOQUtXeWJrS3dsT3R3VU0zRFd3ZldmeG1xeUxYeHRFeC0zYXFpOXhERWNXd3BzYmFhZlE2SzBSWFdEbDlfQmpLVExjYnVB?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUDN5S0ZBajFwa2psVkFPTUhNY2FJbEFRb2ZZakxlc29VV2YwaHNqbnUzU04zUHRBS1VMYmtvTTlDRXllVU5KdGhWbkgyS1JtZFBOQUtXeWJrS3dsT3R3VU0zRFd3ZldmeG1xeUxYeHRFeC0zYXFpOXhERWNXd3BzYmFhZlE2SzBSWFdEbDlfQmpLVExjYnVB?oc=5)
-
----
-
-### [MicroARN: la apuesta de la UASLP para avanzar en la detección temprana del cáncer de cabeza y cuello - El Sol de México](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0VvMW9CVTBKRDNyMUU4eFJIb2lYbU1pcFRjLXFtZ1pkVzlubmNGRHd2ekw5QTA3VkROZndsZUlET1dnTDhyZ3Q4X1NEeFplYnY3X1o4NVJvYm51dmtTMkpVaHhuWVBnS2xzeHREdmZSMmxpTW5JMklUMmxoSEdJVXRlb1VnU3dHaW5KbEdHLVF5a2czbHk3cDlLS0pTSVpUd0RXVlVUbmFUNUxISC04RENqaHE2RHMydWF0NGpDdlVrMm5LU3c3Q1d0dFpicUwyRWNqRG5NWkl0cURES1JvM2x3?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0VvMW9CVTBKRDNyMUU4eFJIb2lYbU1pcFRjLXFtZ1pkVzlubmNGRHd2ekw5QTA3VkROZndsZUlET1dnTDhyZ3Q4X1NEeFplYnY3X1o4NVJvYm51dmtTMkpVaHhuWVBnS2xzeHREdmZSMmxpTW5JMklUMmxoSEdJVXRlb1VnU3dHaW5KbEdHLVF5a2czbHk3cDlLS0pTSVpUd0RXVlVUbmFUNUxISC04RENqaHE2RHMydWF0NGpDdlVrMm5LU3c3Q1d0dFpicUwyRWNqRG5NWkl0cURES1JvM2x3?oc=5)
-
----
-
-### [‘El silencio roto’: una historia de superación frente al cáncer de cabeza y cuello](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
-
-2026-12-08 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVGRQaUppaUttdWFtbmw5UWs0VVpGR0tlVHJYeEs0OXdHdEF0UUdVdFpjeWhvRXJUWFExSU9DV3RfcW1uT3IzYzV6d05aN19sYjhCNVV3NUhjSEUwS19BUTVSS2J6ak5uQXlpQ0NVcTc5cWRieWtMOXpSYjFVd1hUUjhsdkx0MmJ4MnVNWi0tN0twMVpIRUpDTDFNWGphUnhMSzNmZ2k2OGU?oc=5)
 
 ---
 

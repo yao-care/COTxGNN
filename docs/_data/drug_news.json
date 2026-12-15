@@ -375,12 +375,12 @@
     {
       "url": "/news/biotin/",
       "title": "Noticias sobre Biotin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/dyspepsia/",
       "title": "Noticias sobre dispepsia funcional (dyspepsia)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/biperiden/": [
@@ -494,6 +494,18 @@
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "Noticias sobre Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)",
       "count": 2
+    }
+  ],
+  "/drugs/calcitriol/": [
+    {
+      "url": "/news/calcitriol/",
+      "title": "Noticias sobre Calcitriol",
+      "count": 1
+    },
+    {
+      "url": "/news/obsolete-vitamin-d-deficiency/",
+      "title": "Noticias sobre Deficiencia de vitamina D (obsolete vitamin d deficiency)",
+      "count": 1
     }
   ],
   "/drugs/canakinumab/": [
@@ -790,7 +802,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/cobimetinib/": [
@@ -934,7 +946,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/desogestrel/",
@@ -1145,12 +1157,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/dupilumab/": [
@@ -1307,7 +1319,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/fenoterol/": [
@@ -1338,7 +1350,7 @@
     {
       "url": "/news/flavoxate/",
       "title": "Noticias sobre Flavoxate",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1348,7 +1360,7 @@
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1442,19 +1454,19 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/gemfibrozil/": [
     {
       "url": "/news/gemfibrozil/",
       "title": "Noticias sobre Gemfibrozil",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/glucagon/": [
@@ -1599,12 +1611,12 @@
     {
       "url": "/news/inotersen/",
       "title": "Noticias sobre Inotersen",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/appendicitis/",
       "title": "Noticias sobre apendicitis (appendicitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/peritonitis/",
@@ -1681,12 +1693,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/ketorolac/": [
@@ -1794,12 +1806,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/loperamide/": [
@@ -1835,14 +1847,14 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/mebendazole/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/mecasermin/": [
@@ -1885,12 +1897,12 @@
     {
       "url": "/news/mepivacaine/",
       "title": "Noticias sobre Mepivacaine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -1965,12 +1977,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Noticias sobre Miconazole",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/midodrine/": [
@@ -2255,12 +2267,12 @@
     {
       "url": "/news/oxybutynin/",
       "title": "Noticias sobre Oxybutynin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -2378,12 +2390,12 @@
     {
       "url": "/news/piperacillin/",
       "title": "Noticias sobre Piperacillin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/plerixafor/": [
@@ -2589,7 +2601,7 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/leprosy/",
@@ -2599,7 +2611,7 @@
     {
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
@@ -2611,7 +2623,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/rifampicin/",
@@ -2652,7 +2664,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -2964,12 +2976,12 @@
     {
       "url": "/news/trandolapril/",
       "title": "Noticias sobre Trandolapril",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Noticias sobre cardiopatía (heart disease)",
-      "count": 8
+      "title": "Noticias sobre insuficiencia cardíaca (heart disease)",
+      "count": 9
     }
   ],
   "/drugs/tropicamide/": [
