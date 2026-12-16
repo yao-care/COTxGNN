@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 2 noticias, 1 medicamentos relacionados."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)?">
-<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer hematológico
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [AbbVie presenta nuevos datos de investigación en cinco tipos de cáncer hematológico en ASH 2026 - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
+
+2026-12-14
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
+
+---
 
 ### [La cronificación del cáncer hematológico exige integrar los cuidados paliativos desde el diagnóstico](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramine. 8 indicaciones predichas."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramine?">
-<strong>Clomipramine</strong> tiene actualmente <strong>29 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramine</strong> tiene actualmente <strong>30 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Clomipramine con las
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L1)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
 
 ### [Cornejo y la agorafobia de los gobernadores poderosos - Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
 

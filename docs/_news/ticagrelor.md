@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>1 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>2 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,23 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <li>livedo reticularis</li>
 <li>vascular ectasia</li>
 <li>angiodysplasia</li>
-<li>venous thromboembolism</li>
+<li class="indication-matched">venous thromboembolism<span class="indication-tag">📰 tromboembolismo venoso</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [El estadio del cáncer colorrectal influye sobre el riesgo de tromboembolismo venoso postoperatorio - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQzcEhHYUh0b251OG5IaktnaUpld3FLWm1oRUpZSHdHREZHZjNYdnNXZHFVQzVFNTB5b2cwQ2U4cmVLbG1vX3RaVDRubUpyVGNock9EanlVbm1DSHVaRWRkRXpSTlhqYUQzOEZuclowZjBNazgzVXFWM1ZaV1d0RG9ib1pheEdLb2Y5bUpXQ0I5NF9fWnpweTNvaF9BZkttdTBZTXdjb3BKQjVrV3FBN2pUVmlZa0M2Wmgtb3k5ZDJmUdIBvAFBVV95cUxQVG5hbUlrWnNRN3pMelNXVGE0V1BJRFdiNHZ2QW5fQVRtUHd0QUx4cWQtNzFtOWdyUDBCZEpSbHFucFZvQkFXN0ZVTmFpWnEtN0JZYUt2Sk9NVXB1d1loR0RORDhqRGx6M0tiR1Qwcm5ocENhUnJKei1vQm1IUnRKd3BMWU1Vd0tnNml5eUlkbzIyNXROZFZDMWhJRFcxOEhtc0hJNzNjeDluNl9xVlVLd3hwYnlxYmliMkpZbA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">tromboembolismo venoso</span>
+
+<span class="news-basis">Relación: “tromboembolismo venoso” → indicación predicha «venous thromboembolism» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQzcEhHYUh0b251OG5IaktnaUpld3FLWm1oRUpZSHdHREZHZjNYdnNXZHFVQzVFNTB5b2cwQ2U4cmVLbG1vX3RaVDRubUpyVGNock9EanlVbm1DSHVaRWRkRXpSTlhqYUQzOEZuclowZjBNazgzVXFWM1ZaV1d0RG9ib1pheEdLb2Y5bUpXQ0I5NF9fWnpweTNvaF9BZkttdTBZTXdjb3BKQjVrV3FBN2pUVmlZa0M2Wmgtb3k5ZDJmUdIBvAFBVV95cUxQVG5hbUlrWnNRN3pMelNXVGE0V1BJRFdiNHZ2QW5fQVRtUHd0QUx4cWQtNzFtOWdyUDBCZEpSbHFucFZvQkFXN0ZVTmFpWnEtN0JZYUt2Sk9NVXB1d1loR0RORDhqRGx6M0tiR1Qwcm5ocENhUnJKei1vQm1IUnRKd3BMWU1Vd0tnNml5eUlkbzIyNXROZFZDMWhJRFcxOEhtc0hJNzNjeDluNl9xVlVLd3hwYnlxYmliMkpZbA?oc=5)
+
+---
 
 ### [Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
 

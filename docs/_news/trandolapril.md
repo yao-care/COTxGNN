@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>9 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>10 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Marta Cobo, cardióloga: “La hinchazón de los tobillos puede ser una señal de insuficiencia cardíaca si va acompañada de falta de aire o de dificultad para respirar al acostarse” - La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL?oc=5)
+
+2026-12-14 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL?oc=5)
+
+---
 
 ### [Tobillos hinchados al final del día, una posible señal de insuficiencia cardíaca: “Nos fijamos en si la hinchazón progresa, si afecta a ambas piernas y si sube hasta las rodillas” - La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL0gGqAkFVX3lxTE9yZHhkUkFIZ2VBdXF6QmNRMVhHU2x5Yy1RMHprWVJHRFpYQWszQTBWaDdSN0JUeWhWRGgyY0pBa3RKNkNtTUJacXB6UFFTRS1YeWlJNFFrNWM0SmZSQlpXM1BTUXpVMk9yUU1xSUVOMmk3SnlMSmpId3BSSnVvd2R2cDI4bm5sODdCSE1oeGJJTndZdFAtNk9VVGUzbGpQU0RKXzFwWVRsMlYyVkRDUWx1Y3hhMmRrZ3ZzdkhITm0tWlM5OUtEOHc1bF9UMFJDWWNnWk5NTGtlVWhsb1BwUEZGaXk1clBZSXVnT2VFTDd0cWlBQV9zclQySE5nTW1qZVBpTF9KN1NPcWpDS0k4WDdwZEdWeWgyaGp2QUlMbWVaMkF3SHRHRXdxRlE?oc=5)
 

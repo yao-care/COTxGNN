@@ -61,7 +61,7 @@
     {
       "url": "/news/alverine/",
       "title": "Noticias sobre Alverine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/migraine-disorder/",
@@ -75,8 +75,8 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
-      "count": 4
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
@@ -88,12 +88,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/amikacin/": [
@@ -361,6 +361,11 @@
     {
       "url": "/news/benralizumab/",
       "title": "Noticias sobre Benralizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/thrombocytopenia-due-to-immune-destruction/",
+      "title": "Noticias sobre trombocitopenia inmunitaria (thrombocytopenia due to immune destruction)",
       "count": 1
     },
     {
@@ -419,7 +424,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -783,7 +788,7 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -792,8 +797,8 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
-      "count": 4
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
@@ -1261,12 +1266,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/entecavir/": [
@@ -1431,6 +1436,18 @@
       "count": 1
     }
   ],
+  "/drugs/fenticonazole/": [
+    {
+      "url": "/news/fenticonazole/",
+      "title": "Noticias sobre Fenticonazole",
+      "count": 2
+    },
+    {
+      "url": "/news/trichomonal-vulvovaginitis/",
+      "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
+      "count": 2
+    }
+  ],
   "/drugs/flavoxate/": [
     {
       "url": "/news/flavoxate/",
@@ -1527,12 +1544,12 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Noticias sobre Fluvoxamine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
-      "count": 4
+      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
+      "count": 5
     },
     {
       "url": "/news/agoraphobia/",
@@ -1747,12 +1764,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 28
+      "count": 35
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 28
+      "count": 35
     }
   ],
   "/drugs/ioversol/": [
@@ -1916,6 +1933,18 @@
       "count": 11
     }
   ],
+  "/drugs/lomitapide/": [
+    {
+      "url": "/news/lomitapide/",
+      "title": "Noticias sobre Lomitapide",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "Noticias sobre trombocitopenia (thrombocytopenia)",
+      "count": 1
+    }
+  ],
   "/drugs/loperamide/": [
     {
       "url": "/news/loperamide/",
@@ -2005,6 +2034,18 @@
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
       "count": 3
+    }
+  ],
+  "/drugs/mepolizumab/": [
+    {
+      "url": "/news/mepolizumab/",
+      "title": "Noticias sobre Mepolizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombocytopenia-due-to-immune-destruction/",
+      "title": "Noticias sobre trombocitopenia inmunitaria (thrombocytopenia due to immune destruction)",
+      "count": 1
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -2188,12 +2229,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Noticias sobre Moxifloxacin",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -2439,6 +2480,11 @@
     {
       "url": "/news/papaverine/",
       "title": "Noticias sobre Papaverine",
+      "count": 2
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "Noticias sobre tromboembolismo venoso (venous thromboembolism)",
       "count": 1
     },
     {
@@ -2696,12 +2742,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/regorafenib/": [
@@ -2731,6 +2777,11 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 11
+    },
+    {
+      "url": "/news/thrombocytopenia/",
+      "title": "Noticias sobre trombocitopenia (thrombocytopenia)",
+      "count": 1
     }
   ],
   "/drugs/rifabutin/": [
@@ -2848,12 +2899,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/salbutamol/": [
@@ -2986,12 +3037,12 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Noticias sobre Teprotumumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/varicose-disease/",
       "title": "Noticias sobre varices (varicose disease)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/monosomy-x/",
@@ -3014,6 +3065,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 11
+    }
+  ],
+  "/drugs/terconazole/": [
+    {
+      "url": "/news/terconazole/",
+      "title": "Noticias sobre Terconazole",
+      "count": 2
+    },
+    {
+      "url": "/news/trichomonal-vulvovaginitis/",
+      "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
+      "count": 2
     }
   ],
   "/drugs/tetracaine/": [
@@ -3076,6 +3139,11 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
+      "count": 2
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "Noticias sobre tromboembolismo venoso (venous thromboembolism)",
       "count": 1
     },
     {
@@ -3129,12 +3197,12 @@
     {
       "url": "/news/trandolapril/",
       "title": "Noticias sobre Trandolapril",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/heart-disease/",
       "title": "Noticias sobre insuficiencia cardíaca (heart disease)",
-      "count": 9
+      "count": 10
     }
   ],
   "/drugs/trazodone/": [
