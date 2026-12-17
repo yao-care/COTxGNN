@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [FDA amplía las opciones de tratamiento para pacientes con mieloma múltiple en recaída - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYU5SR09KcTJTYWZnQmZlaDdJdjVTNmExZmhhSF9HYXlpMnhUSHdNUmVzeTV6VzBsdWwycXFLMHVZQWoxc0R3RWdFQ05FaUdoVlFxWUV0WGpxRVdCd284ZDc0ajJyT05iMlRyRWZmVEdDbjFwM1ZwZXFXOGlHSnZqM3oyeEdaMFdUZUk3VGhlVE8zaE9WOU9qX0ZUeFlvM1hpM3ljNlZ2N1c3S3dDX3hmdFBOa1JnNlVBR1lTa05sWnE2dG1qcFhYbXBKdXQ2eTR2UnN6YmZaNHhFMER1WnBBQ3JHX0FSa1JMdEtRRmtR0gHyAUFVX3lxTFA3SWJ1eC1zMVA3d2dMWEdWUi1nWC1uQ3Exa1BHWTdmd1BZcVhEdk5saU9USHZvU3J1SEFkX3VlWDBPOTlYOVJMOGNaOFgwbzhWeklNMEhPNy00X1I4OUNJM3loYU9yMHdzLVFMQm00VjktNnI2dGpFLW8xVnhHMnh6enN5aEN2Q3lKTWFmeFZ0X0R6bGhrTjhPS2pzN0pRblZ0djFkSVVQM0dnd1EySU1lWlNmY1I0bE5ETmRWa2pnQmktZ1B3WC0xbkFCbHpaSmM3ZmhqNVhfY0VfZFV6eHJEV3dpZXRqckdqY1pEYTNSSXF3?oc=5)
+
+2026-12-16
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYU5SR09KcTJTYWZnQmZlaDdJdjVTNmExZmhhSF9HYXlpMnhUSHdNUmVzeTV6VzBsdWwycXFLMHVZQWoxc0R3RWdFQ05FaUdoVlFxWUV0WGpxRVdCd284ZDc0ajJyT05iMlRyRWZmVEdDbjFwM1ZwZXFXOGlHSnZqM3oyeEdaMFdUZUk3VGhlVE8zaE9WOU9qX0ZUeFlvM1hpM3ljNlZ2N1c3S3dDX3hmdFBOa1JnNlVBR1lTa05sWnE2dG1qcFhYbXBKdXQ2eTR2UnN6YmZaNHhFMER1WnBBQ3JHX0FSa1JMdEtRRmtR0gHyAUFVX3lxTFA3SWJ1eC1zMVA3d2dMWEdWUi1nWC1uQ3Exa1BHWTdmd1BZcVhEdk5saU9USHZvU3J1SEFkX3VlWDBPOTlYOVJMOGNaOFgwbzhWeklNMEhPNy00X1I4OUNJM3loYU9yMHdzLVFMQm00VjktNnI2dGpFLW8xVnhHMnh6enN5aEN2Q3lKTWFmeFZ0X0R6bGhrTjhPS2pzN0pRblZ0djFkSVVQM0dnd1EySU1lWlNmY1I0bE5ETmRWa2pnQmktZ1B3WC0xbkFCbHpaSmM3ZmhqNVhfY0VfZFV6eHJEV3dpZXRqckdqY1pEYTNSSXF3?oc=5)
+
+---
 
 ### [¿Estamos más cerca de curar el mieloma múltiple? - Publimetro Colombia](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSlRjZ09NX3VEQkk5ckdSbkxuQnloUjlQS3JJcGJqbzJuQ2s5aFktQXVXR05xM0dNRExtV3NLVFZDazV6V2dod0NGWmNSWHpfZXhIZVJnTWxERzBwY0JXZ2swNmZ6R01oLUdISkFNWGpfeVlfYktJd2ZLbFBwX21uRF9KRThmV1d5OVdxRHVNX1BEclR0eHg0cA?oc=5)
 

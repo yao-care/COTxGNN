@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Alverine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>24 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>25 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+---
 
 ### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iohexol. 2 indicaciones predichas."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iohexol?">
-<strong>Iohexol</strong> tiene actualmente <strong>35 noticias</strong> y 2 indicaciones predichas.
+<strong>Iohexol</strong> tiene actualmente <strong>38 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,17 +34,7 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
-
-### [Ansiedad, problemas de sueño y depresión: aumentan los problemas de salud mental más frecuentes en AP](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0kyMHMyb0lydWZlV2sxOEFBN2ZxWFVjMjFpVkktTXBaazhTdW81UC1JcThEYV9YZ0x5WklxTEFnd1QyZmdtTHhZZnloMzRVR2lyTmNtaU9FZVVIRmNaYzV4WnpLNlRfY3hiVjFaVFQ1bmZvSmlUNmk2MUZrT1RlWUtOUmVKRlVmajZ5dnNUZDU1RExFYXJTSS1FZVpSbF80S1RSdlkwZ1YtQ1hRU09oNW9vOGlpcHNUelRSSWdReHg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [www.infocop.es](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0kyMHMyb0lydWZlV2sxOEFBN2ZxWFVjMjFpVkktTXBaazhTdW81UC1JcThEYV9YZ0x5WklxTEFnd1QyZmdtTHhZZnloMzRVR2lyTmNtaU9FZVVIRmNaYzV4WnpLNlRfY3hiVjFaVFQ1bmZvSmlUNmk2MUZrT1RlWUtOUmVKRlVmajZ5dnNUZDU1RExFYXJTSS1FZVpSbF80S1RSdlkwZ1YtQ1hRU09oNW9vOGlpcHNUelRSSWdReHg?oc=5)
-
----
+## Noticias relacionadas (38)
 
 ### [Autoestima y ansiedad: Luis Gratch explica por qué todos tenemos una cuota de narcisismo y cómo reducirla puede cambiar la vida](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
 
@@ -53,6 +43,16 @@ Fuente: [www.infocop.es](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
+
+---
+
+### [La ansiedad por la inteligencia artificial pasa del temor por el empleo al existencial](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo3eTU4aW1XR2ZaWW5ibHdmSUIwU3hsM09xMHZQeVktcnZicFM1QXo5SGdiaXBHbGN6c3F0ZHBJa3hpUHltUnR6bUF0U1BiQzc3MXV4RnVveU94MHExNU1DSlZSWlQ4Y3NVMl9JQkI4LXZyNTJKU3J3dk0yVzFIOEFhQ2dCZFFPTG1PVWFYMHc?oc=5)
 
 ---
 
@@ -126,6 +126,16 @@ Fuente: [El Nacional - El diario de los lectores influyentes](https://news.googl
 
 ---
 
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+---
+
 ### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
@@ -136,6 +146,16 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDS
 
 ---
 
+### [Los jóvenes toleran cada vez peor la incertidumbre: un factor clave en el aumento de la ansiedad](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzA1aVVBa3lCQWlPOTRQT0NfdGpjajIyb3pUQ21wWWxpb1J0aHBJYXE2WHpqZnBaalNqQVNid3dIU0UzZFdQZFEzdzBuMG9mUlpNWHhZTmg3ckJqMEYxRjB2eXNCSldzRTM1V19EeUZ0ZF82NVVkc1hUN1FOWEVINFRjTzEwTlVhMDdTUW9yZEM2MmpucGRzanNvQm5Jd1JnMnlRV05JbE82VnRXaDJsV0xISTF4TFhTcS1OYVNBT0dMMTMyaFM5VnctcHJLYXM?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzA1aVVBa3lCQWlPOTRQT0NfdGpjajIyb3pUQ21wWWxpb1J0aHBJYXE2WHpqZnBaalNqQVNid3dIU0UzZFdQZFEzdzBuMG9mUlpNWHhZTmg3ckJqMEYxRjB2eXNCSldzRTM1V19EeUZ0ZF82NVVkc1hUN1FOWEVINFRjTzEwTlVhMDdTUW9yZEM2MmpucGRzanNvQm5Jd1JnMnlRV05JbE82VnRXaDJsV0xISTF4TFhTcS1OYVNBT0dMMTMyaFM5VnctcHJLYXM?oc=5)
+
+---
+
 ### [Rumiación mental: los 8 pensamientos repetitivos que pueden aumentar la ansiedad](https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1Y0V1hyeHdLeVlWOGRXaDhFZmd3azAwOTFVZ18zdko1aERXRkZfeUVWLVBtX1J2dkRmNll5OU5Mbk1ZNEgyQzNPUEZsakJ4d1RnUnZfaFFPS0YxV3VHX2luck9CUHQtN19VUkNQT3Y1ZmE5bFpYN0hZMzlaVFRXOHplcG1UZ29ra1pCZERkZ0hGRm0xX3JSSzhIOFpJMS1PeGhaZTdscW1mVXhJa1UwYU5MZzFEUHR2NG1SY1hn0gHYAUFVX3lxTE8wajBENFJ4UmRLWGVFNFphZEt3Yk1MNzYxN3Y0b29QSi03RjdaXzd5WEVxZGxIbkNiNUViaEZLdTQ1T1NuWURid3JCUUlzakxUdHNWeE5zZnNCMmhQLUlEU2s4enBfRnhST0VKbS11Ym1fTnZaX0dvYmo0LXJsTExTNDl5dElZZnVCY1NyQ2NabXhtYkx1VWJsc3BQTFlFYTFKVmJfRHkxXzBnVFY1QzVVVXlNazIyZEFfNFp4aHBWd0ZnR09nNGFCWXNkcFpnUjBUSmNqb25SQg?oc=5)
 
 2026-12-13 <span class="news-indication-tag">ansiedad</span>
@@ -143,6 +163,16 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDS
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1Y0V1hyeHdLeVlWOGRXaDhFZmd3azAwOTFVZ18zdko1aERXRkZfeUVWLVBtX1J2dkRmNll5OU5Mbk1ZNEgyQzNPUEZsakJ4d1RnUnZfaFFPS0YxV3VHX2luck9CUHQtN19VUkNQT3Y1ZmE5bFpYN0hZMzlaVFRXOHplcG1UZ29ra1pCZERkZ0hGRm0xX3JSSzhIOFpJMS1PeGhaZTdscW1mVXhJa1UwYU5MZzFEUHR2NG1SY1hn0gHYAUFVX3lxTE8wajBENFJ4UmRLWGVFNFphZEt3Yk1MNzYxN3Y0b29QSi03RjdaXzd5WEVxZGxIbkNiNUViaEZLdTQ1T1NuWURid3JCUUlzakxUdHNWeE5zZnNCMmhQLUlEU2s4enBfRnhST0VKbS11Ym1fTnZaX0dvYmo0LXJsTExTNDl5dElZZnVCY1NyQ2NabXhtYkx1VWJsc3BQTFlFYTFKVmJfRHkxXzBnVFY1QzVVVXlNazIyZEFfNFp4aHBWd0ZnR09nNGFCWXNkcFpnUjBUSmNqb25SQg?oc=5)
+
+---
+
+### [Crisis de salud mental en Colombia: atenciones por ansiedad se triplicaron y faltan psiquiatras en cuatro departamentos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPREQydUpaVEVQQi05a1QxbDFvU2dRNWFIYkpHTEFhdUtCZ1pnd2hyLUhnOUdQLXY5SEEtbzlVQWFjODl5ZG1FRWQteThSVktrWE05LWw1NnJxOU1DMGhsQ2V6UV9vOGRPcGJCZjctTUJkbHRTV0dPNGZ1dHU0Xzk4cF9CUlktamZYeEk5Q1hhWndQUDJBTUVLWFVLbVNUTXM0ZGxRdnJVZmhNNklDbVA0T244SHRteFdIYms4VlNNWmVXb2JJUmxxR0haNDR3MEE0dVBRd2M3SW44eTB3WUJiRjkybElFbXpvUTI1UDJHRjhXZ0VGalHSAZACQVVfeXFMUG9iZFZ6UTBReHFfSGFsRW4tNVE4bnlBLXBid1RZM01sMzFLYXZSV1pJdXNFWU1XeG1JQVBqaC0tdEZvckl4LV9xV3VQaWQtZTdVeGhFZjBuQlBJd3dMa0F6b3lTc1NOTUdMQ2ctUWRuTl9XUHJmejRIYjJMM0hoZDNrNG9uX1F3MjVKNEp5YmhjMUxPSnlPMXdBRFlsUVBQeVVfMmc1VzhMTHlvNjh2UkFKbmNrMWs2UkI4RDNMcG5odEw1ZzVndUtKY195bUVVZ2VPV3JsZVRKRlZzVlRuZFoteWUxcTJKMTcxU0tQRUtwb0VrQzhWWTdXMjNYem1RVlZZbnBHcmdHWFdkOEFhNWk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPREQydUpaVEVQQi05a1QxbDFvU2dRNWFIYkpHTEFhdUtCZ1pnd2hyLUhnOUdQLXY5SEEtbzlVQWFjODl5ZG1FRWQteThSVktrWE05LWw1NnJxOU1DMGhsQ2V6UV9vOGRPcGJCZjctTUJkbHRTV0dPNGZ1dHU0Xzk4cF9CUlktamZYeEk5Q1hhWndQUDJBTUVLWFVLbVNUTXM0ZGxRdnJVZmhNNklDbVA0T244SHRteFdIYms4VlNNWmVXb2JJUmxxR0haNDR3MEE0dVBRd2M3SW44eTB3WUJiRjkybElFbXpvUTI1UDJHRjhXZ0VGalHSAZACQVVfeXFMUG9iZFZ6UTBReHFfSGFsRW4tNVE4bnlBLXBid1RZM01sMzFLYXZSV1pJdXNFWU1XeG1JQVBqaC0tdEZvckl4LV9xV3VQaWQtZTdVeGhFZjBuQlBJd3dMa0F6b3lTc1NOTUdMQ2ctUWRuTl9XUHJmejRIYjJMM0hoZDNrNG9uX1F3MjVKNEp5YmhjMUxPSnlPMXdBRFlsUVBQeVVfMmc1VzhMTHlvNjh2UkFKbmNrMWs2UkI4RDNMcG5odEw1ZzVndUtKY195bUVVZ2VPV3JsZVRKRlZzVlRuZFoteWUxcTJKMTcxU0tQRUtwb0VrQzhWWTdXMjNYem1RVlZZbnBHcmdHWFdkOEFhNWk?oc=5)
 
 ---
 

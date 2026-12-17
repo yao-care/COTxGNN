@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexketoprofen?">
-<strong>Dexketoprofen</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexketoprofen</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -27,7 +27,7 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <ul>
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (10)</strong>:<ul>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinopatía</span></li>
 <li class="indication-matched">fibromyalgia<span class="indication-tag">📰 fibromialgia</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
+
+### [Termografía y tendinopatía rotuliana: investigación del CEU - Actualidad CEU](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUtsbWhmaEpzbWstSktnZjRrdkRaeDFQRFloYm01VE4wZDFRNlllLUxrQldRVkxsaTZRY2h6TkNSd0ViNnc4MEVLeXl2Y2xfRlFLMk1uTG0wUXdlaFFVeUxJVWlPa1FiaFJuVjlJWk9LaUp4SGYwSW5kY0h5ajFadzBKZ2QwTW54NkZiRF9qSi1qaGZ4Y0lCRg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tendinopatía</span>
+
+<span class="news-basis">Relación: “tendinopatía” → indicación predicha «tendinitis» (L5)</span>
+
+Fuente: [Actualidad CEU](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUtsbWhmaEpzbWstSktnZjRrdkRaeDFQRFloYm01VE4wZDFRNlllLUxrQldRVkxsaTZRY2h6TkNSd0ViNnc4MEVLeXl2Y2xfRlFLMk1uTG0wUXdlaFFVeUxJVWlPa1FiaFJuVjlJWk9LaUp4SGYwSW5kY0h5ajFadzBKZ2QwTW54NkZiRF9qSi1qaGZ4Y0lCRg?oc=5)
+
+---
 
 ### [Dolor de cabeza en verano: cuándo hay que consultar con urgencia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clopidogrel. 7 indicaciones predichas."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clopidogrel?">
-<strong>Clopidogrel</strong> tiene actualmente <strong>11 noticias</strong> y 7 indicaciones predichas.
+<strong>Clopidogrel</strong> tiene actualmente <strong>12 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página combina las indicaciones predichas por IA para Clopidogrel con las 
 <li>migraña con aura del tronco encefálico (migraine with brainstem aura)</li>
 <li>migraña (migraine disorder)</li>
 <li>Osteoartritis (osteoarthritis)</li>
-<li>tendinitis</li>
+<li class="indication-matched">tendinitis<span class="indication-tag">📰 tendinopatía</span></li>
 <li>myositis fibrosa</li>
 <li>idiopathic granulomatous myositis</li>
 <li>Artritis reumatoide (rheumatoid arthritis)</li>
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Clopidogrel con las 
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Termografía y tendinopatía rotuliana: investigación del CEU - Actualidad CEU](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUtsbWhmaEpzbWstSktnZjRrdkRaeDFQRFloYm01VE4wZDFRNlllLUxrQldRVkxsaTZRY2h6TkNSd0ViNnc4MEVLeXl2Y2xfRlFLMk1uTG0wUXdlaFFVeUxJVWlPa1FiaFJuVjlJWk9LaUp4SGYwSW5kY0h5ajFadzBKZ2QwTW54NkZiRF9qSi1qaGZ4Y0lCRg?oc=5)
+
+2026-12-10 <span class="news-indication-tag">tendinopatía</span>
+
+<span class="news-basis">Relación: “tendinopatía” → indicación predicha «tendinitis» (L5)</span>
+
+Fuente: [Actualidad CEU](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUUtsbWhmaEpzbWstSktnZjRrdkRaeDFQRFloYm01VE4wZDFRNlllLUxrQldRVkxsaTZRY2h6TkNSd0ViNnc4MEVLeXl2Y2xfRlFLMk1uTG0wUXdlaFFVeUxJVWlPa1FiaFJuVjlJWk9LaUp4SGYwSW5kY0h5ajFadzBKZ2QwTW54NkZiRF9qSi1qaGZ4Y0lCRg?oc=5)
+
+---
 
 ### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 
