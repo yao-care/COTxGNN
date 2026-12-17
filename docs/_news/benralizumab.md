@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Benralizumab. 5 indicaciones predichas."
 permalink: /news/benralizumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Benralizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Benralizumab?">
-<strong>Benralizumab</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
+<strong>Benralizumab</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Benralizumab con las
 <p><a href="{{ '/drugs/benralizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [Los datos de la fase 1b de budoprutug reducen el riesgo comercial para Climb Bio en trombocitopenia inmunitaria, según Oppenheimer - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2d6UWpRU2w3YUR5T0t0aVlfSUg4ZDRnNFRZSlZUZzQ0TWpCcXBuaEZfaTI2M1B1SGRqeFpsZG90NkNqTlRZRVV0bngzZTN3S1pXVm5xbm9qLTBsTzF4Rno1amQwVGJKVnNEMXhPQlYzWXVXTnRRT1Nva3dWUkJKRDRVbWlLaUxHTHNfM19BNkN1WE8zdmxiWnRhc3hOMzdSUkFBU1dhUTFKRlkwTWVNcTZ6YnFHNEsyVm9uRVRwWDAybGEyRjZ3NDEzYlNzeDV2b3g0OVEyNlVoOHZOcVg4bkxHWW5vSDNza2M4?oc=5)
 
@@ -46,6 +46,16 @@ Esta página combina las indicaciones predichas por IA para Benralizumab con las
 <span class="news-basis">Relación: “trombocitopenia inmunitaria” → indicación predicha «Trombocitopenia por destrucción inmune (thrombocytopenia due to immune destruction)» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2d6UWpRU2w3YUR5T0t0aVlfSUg4ZDRnNFRZSlZUZzQ0TWpCcXBuaEZfaTI2M1B1SGRqeFpsZG90NkNqTlRZRVV0bngzZTN3S1pXVm5xbm9qLTBsTzF4Rno1amQwVGJKVnNEMXhPQlYzWXVXTnRRT1Nva3dWUkJKRDRVbWlLaUxHTHNfM19BNkN1WE8zdmxiWnRhc3hOMzdSUkFBU1dhUTFKRlkwTWVNcTZ6YnFHNEsyVm9uRVRwWDAybGEyRjZ3NDEzYlNzeDV2b3g0OVEyNlVoOHZOcVg4bkxHWW5vSDNza2M4?oc=5)
+
+---
+
+### [Todo sobre Dermatitis Atópica: ¿Cómo frenar la picazón constante? - Fundación Valle del Lili](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWh3ek0zVUN2MkVqZDNkSmI4TFlnc1E2dGh0V1NMckxaR0l1eWp4NXpidWVLWU1leHh3cG5wbE1WZGp5OHhQdDc3UmJFR2FPX0hqQU9hd2x3NWN1VGlTZHBPb0k3Mk5ySk5qOWEwclAtUFp2RU5VY2MyQnEzaHB1b3BhSmw2TEFMQVgxRGFvOWNUa2VBSXBpak9veEZJSm8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
+
+Fuente: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWh3ek0zVUN2MkVqZDNkSmI4TFlnc1E2dGh0V1NMckxaR0l1eWp4NXpidWVLWU1leHh3cG5wbE1WZGp5OHhQdDc3UmJFR2FPX0hqQU9hd2x3NWN1VGlTZHBPb0k3Mk5ySk5qOWEwclAtUFp2RU5VY2MyQnEzaHB1b3BhSmw2TEFMQVgxRGFvOWNUa2VBSXBpak9veEZJSm8?oc=5)
 
 ---
 

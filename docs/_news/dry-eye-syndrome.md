@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 4 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre ojo seco (dry eye syndrome). 6 noticias, 5 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre ojo seco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>4 noticias</strong> y 5 medicamentos relacionados.
+<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Ojo seco en vacaciones: cómo cuidar la vista en ruta, playa y pileta en Buenos Aires y el verano](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
+
+2026-12-17
+
+Fuente: [www.elbonaerense.news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
+
+---
+
+### [Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
+
+2026-12-17
+
+Fuente: [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
+
+---
 
 ### [La epidemia ambiental del ojo seco y su abordaje clínico](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JjZFRzNzZhU2RDb0NTQ0V1MWhQSjFSUHlkMTlmTDFhM0wyQnhJNmVsYWkxN205aUZmcEdmUkoxZnMxVUhCc0lTSU1PNXZoTFBwcmZZNmhpcFJ3ZS1VeFRvTzBEd0RGdFAtMHVQUks0TUxPcWd5a0ZNVjlKV1JUbzM2c1FxbmI4V3BUN3JWdS1PMEppU0tmNUNiVm9iWlZMZENpTlA0eDEwLTFOR0R5NEFJSQ?oc=5)
 

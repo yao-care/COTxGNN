@@ -37,12 +37,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/agomelatine/": [
@@ -100,12 +100,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 31
+      "count": 43
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 30
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 42
     },
     {
       "url": "/news/typhoid-fever/",
@@ -175,7 +175,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "Noticias sobre Ampicillin",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
+      "count": 2
     },
     {
       "url": "/news/conjunctivitis/",
@@ -361,16 +366,16 @@
     {
       "url": "/news/benralizumab/",
       "title": "Noticias sobre Benralizumab",
+      "count": 3
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Noticias sobre dermatitis",
       "count": 2
     },
     {
       "url": "/news/thrombocytopenia-due-to-immune-destruction/",
       "title": "Noticias sobre trombocitopenia inmunitaria (thrombocytopenia due to immune destruction)",
-      "count": 1
-    },
-    {
-      "url": "/news/dermatitis/",
-      "title": "Noticias sobre dermatitis",
       "count": 1
     }
   ],
@@ -696,12 +701,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Noticias sobre Cilastatin",
-      "count": 38
+      "count": 50
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 30
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 42
     },
     {
       "url": "/news/bronchitis/",
@@ -711,6 +716,11 @@
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 2
     },
     {
@@ -892,11 +902,16 @@
     {
       "url": "/news/colistin/",
       "title": "Noticias sobre Colistin",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 2
     }
   ],
@@ -928,12 +943,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Noticias sobre Cysteine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/cytarabine/": [
@@ -1005,12 +1020,12 @@
     {
       "url": "/news/denosumab/",
       "title": "Noticias sobre Denosumab",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/desogestrel/": [
@@ -1646,12 +1661,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "Noticias sobre Guselkumab",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/hydromorphone/": [
@@ -1670,16 +1685,21 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 33
+      "count": 47
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 30
+      "title": "Noticias sobre salmonelosis (salmonellosis)",
+      "count": 42
     },
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
+      "count": 3
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 2
     },
     {
@@ -1796,12 +1816,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 39
+      "count": 40
     }
   ],
   "/drugs/ioversol/": [
@@ -2479,7 +2499,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Noticias sobre Omalizumab",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/bronchitis/",
@@ -2489,7 +2509,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -2624,24 +2644,24 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "Noticias sobre Pegfilgrastim",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "Noticias sobre retinopatía diabética (diabetic retinopathy)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/phenol/": [
     {
       "url": "/news/phenol/",
       "title": "Noticias sobre Phenol",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/piperacillin/": [
@@ -2942,12 +2962,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Noticias sobre Risankizumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/risdiplam/": [
@@ -3389,12 +3409,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Noticias sobre Ustekinumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/velpatasvir/": [
