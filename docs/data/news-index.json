@@ -1,7 +1,2712 @@
 {
-  "generated": "2026-12-17T15:53:37.220201+00:00",
-  "count": 799,
+  "generated": "2026-12-17T20:38:19.748401+00:00",
+  "count": 844,
   "news": [
+    {
+      "id": "b28615eac3e8",
+      "title": "El plan de Nicolás Cruz para que Colombia Tech conecte todo el año al ecosistema de Latinoamérica - Forbes Colombia",
+      "published": "2026-12-17T20:28:11+00:00",
+      "sources": [
+        {
+          "name": "Forbes Colombia",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHNHMXZMYm45V3E0bUlvdG9Hd2hvM1VGN2JLOGRzYVhzNVFzUlBseUVIVkhRSUgtVTA0ZXV2YVZMemQwTHhOYUh2VmI0M0o1YVZOR25UV3R0a0pGTmRDYU1TU0k0bW8wUGVTamtrUkxWU3NnZm5ybTZKNmNJZnZHZVk4NUxKbUQ0MFZXdncwc2ViaFlhZ3h1d2l1YlZ5cmY3RFF6a2hYSHlhOXE5d1psTjYxY2h2OVdoNzNScnlmXzh4WDJIN2twamVyX3FaZWpnV052cA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "301b2a2a8579",
+      "title": "Fiscalía de Jalisco alerta por préstamos gota a gota en mercados tapatíos",
+      "published": "2026-12-17T20:15:00+00:00",
+      "sources": [
+        {
+          "name": "Notisistema",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVZJVlcxWTNOQXgySWV5Y2U4RGlndnplMTJPMWNtTS1FQzVKRThocE9UaEhTeTVETlF2enJFeWtuOGVTRXd5MjIxN3hGaE5qZHhOa3pLM0lWTlY0anFtdnlxT1RLdnZ5QUMtdDhTV3FDd0lUd3FPSUNjaXVINEN6SFJVTTM5OWxwRm5UMkF1ZzVZY09vQ3ZyOFlOX25JQTI4SGhTS1g3LWJPdjRWekVZRA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61d8dd00e4b4",
+      "title": "Los bancos se unen contra los ‘gota a gota’: así es el plan que acaban de lanzar",
+      "published": "2026-12-17T20:15:00+00:00",
+      "sources": [
+        {
+          "name": "Eluniversal.com.co",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlZBWWdOdkNsN0Z4VVZyWTdaYUtVeFJMTUoxSmtjMDdXQTMta1VPZXJfSTE2NU9Ja1p2d09Lc0pTMkVwcHRkOGR1ZXg3VXd2b1ppUjdSN3huYU9CUngzNWlYNU5qNXB2WFNqaUhHVzZvY0IwYmY5NXVRczQ1VGxWbzJjZk9XMU5ERlZTZWxmbXU2b3EzMFhqZzFrUkVDeWhjaVpnNm5ZM0ZxVDdkTGFKOThMNm0zTTEtMS15bnY2NU1SMHFfRTZkMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "189154285484",
+      "title": "Reportados en Datacrédito podrían volver a tener crédito: así es el plan de los bancos contra el gota a gota - Bloomberg Línea",
+      "published": "2026-12-17T20:05:42+00:00",
+      "sources": [
+        {
+          "name": "Bloomberg Línea",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQlJlN01KVDlZS3JqaURMRnZPMnhDR2EyeV8xYVZ0OC0xSmNNMjN2bVA0eExUdWpIdjJGNm45OEZpRHJwTjNoRWpWTW40X2pvNHJJUnlMZUdVbDVFWFNzMmxjc21BV293ZW1MYzBxWDk3ZDFTYnYyQWFZWmhUVV8tV25KMWRWY1pCaGxvNXE0UnFCWldsZ1lkVUhXTWF2UnJPM09pQVJSd1otV19GX21TVEh0c1dYREp2WWY5ZXF3VjMzRnN5SGpvcHVkOHY1dEVxWFFlRHFVUmlmLVhDRXhVQWc1emtUb2tqVUwxdmlzOVdVVGYt0gGIAkFVX3lxTFBDQnVocVlHa2xtQUZMSlJBSElZeHQ0UGl2QV9yTjJaUkU2VlZrajZGMTVLcE02WjQzXzlYWlZEbXhHX0RhMTBNRGtxVnZRZjVrYk9wZFlHazdEV0M4aFQyR2JBRThISUZnamZsb21vcXV4bkFQVHpQUGtsbzJMT01jcWtKdEVaOFktRXkyTWNZZGE1R3VvS1RtN204UnM2cmhiZDJqTWF0dkNLMUZDTm9hWXAwdXNqZURqNXg2ejBwNjJlZjBEOTd4cXNudGd0WllPaUNxZWN1QnZSRHo3Um44X0lqZkR1Y1pTUU9UQWJJTlZmQVhCTFBNT21La2UzTkJTOGxXWkI3bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c49a44c1669c",
+      "title": "Lukashenko: Plan de EEUU sobre cereales ucranianos requiere aprobación de Putin",
+      "published": "2026-12-17T20:02:30+00:00",
+      "sources": [
+        {
+          "name": "سانا",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OUGpxcXluOE1RQWp1LUtfNUQzUjlucFNVNXl5RmliT003YVBZOWRmU1d4TVlEQVhRdm8zUTNsRHB4RmliZmJDRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "705da3d90b13",
+      "title": "Alertan por extorsiones \"gota a gota\" en San Juan de Dios y Abastos - El Informador",
+      "published": "2026-12-17T19:30:45+00:00",
+      "sources": [
+        {
+          "name": "El Informador",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcVFfMXBXZVBsYkZzc2d4dVpNeFl4QVhuWWtrMV96WmZUZkRuUnFkRDViMmZRWTQ4SVFWT01fSExib05rWW4wQm9pdmVrOHA2emJhVkZnTmpPRGg0aDZFeE5seWdnWTU3SmExVlUtUFJrRUplY2k5N3Z2eS14TWdjQnJKMVJVaHBEd3U0SHVfMnlQRHdIaEg0YjdSem5xQXd2NTFfVmxZazR4dWxhQVQ3XzItZzNMNmdnb0JvdS12a0lBb0FZajk2SWxQRzFHcFFNeWJFTlJyR3lHYUd2NTZ1eGlTMGVEb05XOVVrZXNyTWtqbzR2ckJB0gH8AUFVX3lxTE1FSTZqZ0dPbllNNGcyd0RXeWZfVXVJSDNqQXZoWmJlQmpKV204dU9LdUIzdU03TDhMTEY2Z25qaVVnS3VlbC1Lel9GeUdWM19HaFJJWjhfNWZJckxBWXhUQUU1YzJ5eEl0Ynp4NXVCVlN6b3RJZ2Vra294ZmlEOFR4TjEwbkNVNkJ0cC1HaGtNTzFkRzFYY0hEdTU4eTJOd3RQOW81Nkk3S0pYRlQzRnF1TFBsbjRGcFh1ZXMtQXRyRjdUX0l6N1VnVkcyOVpXVC1EcFlFb3BEUGNGZ2c4Y2FoUVBxc0ZiY1IzeHd6WlBkS0wxdlhsMm5PYnlicQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50a245889966",
+      "title": "No cayó bien en la \"lepra\" mendocina tener al Tigre y La Paz como rivales en la Copa - Visión 360",
+      "published": "2026-12-17T19:25:25+00:00",
+      "sources": [
+        {
+          "name": "Visión 360",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONzBwU1p1UVNGdF9jeHZmdjZzRDc4d1BvaGxSSThRWHd0RWJrU0xTNHNreDNnWXh4YWpyaXFsU29SRVM4ZTl5MFdKeFEyOUNTWUQ2dHpqV1ZEWTNUczc3aV81TXQtTXZRMlcyME1OZDVZZWFGZGhwZ0dQc052TU81bFctVGlweG5VMnMtdHZjVFVVaW54elJrS0hEZzdQUVVKb1BKSndOeU5haXpJNEZSTE5mZ09pZWg1UlprVkxxb3pJam42R1hsbERJT2Vudw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ca21b6a4beb",
+      "title": "Bancos lanzan estrategía para combatir a los ‘gota a gota’ - hoy diario del magdalena",
+      "published": "2026-12-17T19:21:00+00:00",
+      "sources": [
+        {
+          "name": "hoy diario del magdalena",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2hEX29CWVlKcUZETkpJNWRMSGRSQU0za2tsRVcwT3d2ODVJTEJzcTBBYU01ekJxWHhzYVJncDNQV1RiMnB2VWJlZ0FoT0g4eE9va0dULUt0Q1lSRzFYbUE2XzlxWU96RmZjZC1tN1FfQ05PeXlTWmE1MWdTOWRhR2FjTmF1VmVld3BNajhJSlFjVlAzMVR5WUxXbmMtRkw3cmdwazZ4emJCa2pJaVVPXw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "423b67e55f55",
+      "title": "The Strongest, rival de la Lepra en la fase previa de la Copa: localía a 3600 mtrs de altura y un 2026 irregular - Diario UNO",
+      "published": "2026-12-17T19:11:39+00:00",
+      "sources": [
+        {
+          "name": "Diario UNO",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcW45dVNTQ1JSZE50cllfdUlSR3dKbkw3UXJEcE4xcnFGSk5sNVUzbElHbERhSVhlZmZlb0VBOUdqbHVSODU0R0JIOThUYThoeWY0X0tJc2FJOHU5UWtXLUYtQVZWaFJ2bmFpV0hRdTZDRkxyUUl2SHFFMWhmbVdQMWRQSGdVSnNEMFh4TmswTXY5Qk95NWRKLUY3cVhZamFzMEo0TmdmY2ZXU20yTGJaQzFCWHFJYjFfWTFsamNRZlpTNVVmNWtlT1BtUmhZWmZ2WmxHdTVCdWN5YWMxc3NIbzZvdGVrZGx6ZFFheNIB8gFBVV95cUxPcHQySUdUNmtkTklIbmFwbFNHNnAxRklOYm52SEtlUTVFX3V6dkxNeFZvQzBfZEJST2hXSk1USEJtMjAtN00yYjR6bldUM2RYLVB4VC1leDdoOEkzb1hFdE1MdE44Z3ZCSWxVb2tVa1ZkLTRFQTdpd29OTjQ1SnJxZlpLbE8tWVg1WHNHR1VlbjZyUjBzZmJLX1habl9JVTRmX0Z5UXV1M0w3WUxZZTBpTC1WN2FFQkRDU0hVNEFkckVTNlM4N3BkWUcyWmE0TjNuelVPeFJsUnRqQ1IxeTYwUkwxQTZJdkNyVHRidjJzT1Zodw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45f8dc082f25",
+      "title": "Si tomas enalapril para la hipertensión, Sanidad alerta de un desabastecimiento de seis meses",
+      "published": "2026-12-17T19:06:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX0hpNjVEN21PU1N5V0NIaXR0UUtkTzJTWldhSHBKUUFpaUYyb2Q5dzFTUnVBYUpDdlU1UHp4enk4eVFodkJieXl3OWFxLXNGWlRWRHVVZlhpcW5TV1Q3WEZMSTU4VEZoRWNERWxGeHZtQ1hTQ1B0QktZUWdGTHJ3NlhBQktLZFdrVlFub3FvWVNsZXY5UkwtM1o1Z1NoNF9wSnRBTUstMktOdUxDNmhyeWoxb3ZfMHh2TnMxZ21oNUU0R0wzRTNZRjQycnJfeTNE0gHrAUFVX3lxTFBRN255T2lXMG5PWEZCR25yNDhBNWdWTk14SEMtOFdqR0dIWEFFQ1RpUmtQRG1FejZSN3ZZVng5TGxOTzZFM1VsSEpLcWJETm9HcWFCWFlUd2gyQzZud3dKSGNxVGVsUVZVblh6djB6dW4tZzlPQ1ZTNXUtZlJBQjU1VWtqQk4wQzVQRThOOVREMEVCbVk4Mk9fRTNjNDhjclJsX0JBWDJyMXFJajJsbTczV0lEdVhhMmpjYk51RE0zUjZRUnlMNk9ZSGl3YnQ4TTFHMlg5OXIwMG45WDhYUWNIQXZadHFtVU02VXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "40d5ad0870fd",
+      "title": "Plan de inversiones de Ecopetrol en Colombia: la USO pide ahorro sin despidos - Latam Gremial",
+      "published": "2026-12-17T19:04:32+00:00",
+      "sources": [
+        {
+          "name": "Latam Gremial",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1FPUE5JLXIwaHFIWUUyMlhvLXZGeFY0YXlNU2QzUVlVQnNoU3Q1SS01Y0ZPWklIc1pTRmVWZDBuVnhOWGhmUVNzNndKcDY4UGdONEh5dU9NVW9MeUZ0Ry11WUQzWG5KRUxad0REdTB4cEdxNXBMbS1lOU9YUGVhdWpUcUlqT1VKTk1hOWRRLURhVE9OVTY5RE90ay1VNUF3WXU3Tg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9fab272fcf45",
+      "title": "La Lepra, el Lobo y el Tomba frente al desafío de representar a Mendoza en Primera División - Diario UNO",
+      "published": "2026-12-17T18:58:00+00:00",
+      "sources": [
+        {
+          "name": "Diario UNO",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMDhjblhpaU9tcGFPYjhGMmYzTW1FYlowT1hER0REM3ZudDR1Y1ozOW5HZGdjMTZ3SmdCMDBDR2JNNlBMSGZuaFR5WVFDVGNYN1lpdUZZcTFjeFRJemNrUkhESHdtQWxSWWkydV9KYThvLUh6QzZDVjNEUm9RRXBjNjBGa2lpaTZKV2l1ZVhJOEY5RXhRMk8wWE9GUE9EZDg1bUlVeW40T3ZDcEdUSkxTLVk3UWpqVHpZU2FqLUthUVM5b0hUdlFGMldkbnVwanZj0gHWAUFVX3lxTE5HeV9TRXEwWjBzSFFtNUVpRkJUVkhJOUwxTG4wakJxOEVFcE5hQnpiLXE5LU9BNEprN2ktbFJqSEt5S0tleWNEdmRvTzhKLXRWX05lR1Z0cjU3T19tbkZfWkhRTldFeW9BVGRjT21GcXNYMDdOMllKMXZhWjBLdERLYjdQdFJ5WDR4RDZ2cXlIc0NYMlhYUWJRWHdUMnlwaWZ0MnpTb1MyMWtnZHFjWXF2amVLSDhjNnBxWGhyLW14UFBoNXlNbGJHWDNoZ0daSW5HZTFJWWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "017a133dc6cb",
+      "title": "Atención, Lepra: la Conmebol publicó el nuevo reglamento de la Libertadores y sumó variantes en la tecnología, - Mendoza Today",
+      "published": "2026-12-17T18:49:29+00:00",
+      "sources": [
+        {
+          "name": "Mendoza Today",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdXN4YjJibEZrSzBGeVpxbW9lMHdzQ1dvMm9iMzU1cFh5emhKbHA3Z1VWVlVtZFRPdGhMR0dmNmlNdTRwSmxTV2taNEZIMUlWdWtMcFlsdVJfX1NCb1BRdTRBazJfd2Z4a3V4SzZTbFRGTGFQN0dBMzVkUGgwRXpETmlsX1g3Wllma0hnQWtDbktEeld0bGlKVzNWaWNDVHkyWHhtaFVqMG5TMFRld2lJR0EtWWNZVFVPNVpzcVlJaC1JTGtJMnRNeFJCWTRGZlFqMHhBN0Q0QU9UQ29NMzlrQkp3NGptVDJEZGN0ZVZQdzdUSXfSAewBQVVfeXFMT3hicDlvT1hyUnJzNUdlMmtqZ2dTdUdFMGZiMEVaY2hsdGVZR3pwUHhHTXp3akE4UUVJWWJyRU1LaUs4dEV4Z011N3N5NFA2Y3RrYUtRZTU0ejNQRU8tOEpydnFpemhZMUM4VlZXUDhQYkZ2VXgwa0RmQUcxQmRFYnRfd1Y0NUo3SUw2aFRDck40TUtiOUFmd1FIWmpFNG05Q3NZcFpidDFQUFhFY1NVbWV3Rkg1WEd4MFRSZE9RbHZCS0NWQ0tMUnFMd042c1ZRWDdmNzd4aTVGbzNPSjZSNTd2dmh3ZURTMExVdGY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e85c9494afc",
+      "title": "Ecopetrol aprueba su Plan de Inversiones 2027 por hasta USD 7,400 millones enfocado en eficiencia y rentabilidad - El Norte",
+      "published": "2026-12-17T18:43:43+00:00",
+      "sources": [
+        {
+          "name": "El Norte",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNTZaU210bnZMR1BTRTFZUEdxMnZrbklfeHFhV2pfcG42VE9CckNta3ZHUkstaFBzd2lCWU5YZkkyTFdkaG9MR1pQSjBHcWFrdl9sM2tIbi1rWjEwOGdhUzhKSHpYNUp0b0k1eVB6U2dPazFBQTRoSmpxbU9OT05NSlR1cmJkMXpKaTRDT0dDb0VSdzFWYkxLRG1OSjAyNGMwRUZaVkpjSDVwUzJJRkY1Y19JYUplOGRfNnBCWV96cFNTaWxpN3RIUVRDQmZHWmZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "678295e8e413",
+      "title": "Fiestas sin alcohol: el pedido de un exjugador de la Lepra para ayudar a una persona en recuperación - 617 News",
+      "published": "2026-12-17T18:42:54+00:00",
+      "sources": [
+        {
+          "name": "617 News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXpwUnpMV0ZmT3RkYTJDRzZmN01LQk5BUjFmR195S3dvd0tDZjU2VC0tOE1LVjk5R093elQ4OHhUQjVDMmJRdkVLVUg0RWtkQjcycEpDVkduR3dlbWJHcm56MGtOU01fZ3owcDYteWQtdE5QT2wxTVpSVXBwc2hkSUhXVmhiV080T1ZLcWNWYURMSDJ3bXl4bzhHNk1uWG1HMVFCMVQyRllIOW5SWjBuQjZBREpuSHBU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "98a2073eef52",
+      "title": "Agua de Puebla llama a la solidaridad ciudadana para cuidar el agua. “hoy más que nunca, cada gota cuenta”",
+      "published": "2026-12-17T17:28:03+00:00",
+      "sources": [
+        {
+          "name": "Mediatik",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRkVSUFNjcXBxSjJGdW9lcHUxZFJrUjZ4OC1lUjZ1YUkwQkFyM2tnMHMxRVBEbjFJbG1XeG1yQU9wT3o5UTM1VUVTX081bUZSSFdJOGk4anFENWZzVVI0QzFVVlU2aTFoVHVJem43a2MyWUp4ZWtTVzcwMkxHYWNXNHRpTVE1M2t0MlRVeHRCcENydl9hdVlnT0ZWUTNyQ0RBd0hoakl2cUhaWUdPRnliSEU4YkxXU21Rb3dJdGZGVEpuV2NIbmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ca4036a6a99",
+      "title": "La Lepra ya tiene rival confirmado para la Fase 2 de la Copa Libertadores - Diario Mendoza",
+      "published": "2026-12-17T17:09:00+00:00",
+      "sources": [
+        {
+          "name": "Diario Mendoza",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW9kQTZtQWJLZVpoRGkyZE0zRk9xajZuRF8tMlJTSGEtMUxBRjZZR0gwak1aNkZGREQwYWNMZnhDb21nYTdNX2ktT0xMbHd0bmViZEt2VEZwZ1hLQnE3YjZBc3FQQ3IzREpUZnh2Mm9RT3dCZzRGTFJLT0FjcWIwM3RCSXo0QVRId0RZVy1ZNW9acmU3NWpFR3ozdVBYV3oxSV9DNENKTFZBY2NYa1HSAbMBQVVfeXFMUGFWbllnWENzUWY0NmI1alNjYzlWQ3R2ZjhVdTBfMVlOSTNHbkVDZWJKSjFsZ0pLYWZHSlloREh0YnNKN3I2UzhzNzV6QzFETk1DejBIVm1kaWVvdzcyZ05YeFlxc0Z3NXFDUTY3cldkckdhYzN2OFF1cXZrTHFIUHlvWWtRUEVtbXFrTDJCbjlFeDlHaGcxdFREQldoMUdVRVNCcGpEeGxwQktucGFuS0VQd00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "Lepra",
+          "related_drugs": [
+            {
+              "slug": "aprepitant",
+              "name": "Aprepitant",
+              "url": "/drugs/aprepitant/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "rifabutin",
+              "name": "Rifabutin",
+              "url": "/drugs/rifabutin/"
+            },
+            {
+              "slug": "rifapentine",
+              "name": "Rifapentine",
+              "url": "/drugs/rifapentine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3519bf3c367",
+      "title": "Aprobado el Plan Especial de Salvaguardia del Baile del Sanjuanero Huilense - La Última – La Ultima Noticias",
+      "published": "2026-12-17T17:07:30+00:00",
+      "sources": [
+        {
+          "name": "La Última – La Ultima Noticias",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXZITXFKY0w2SXEyOTV1bVpWWUdEaE1OaHBiOXRZZ3B5cl91d2Y2X1Q5LVEyWldrajlUM1ZYdVFqd01EaVZ5ZjBOdnFKSjI0QjVsemZ2SE02M3lVS1c0Ykk3THEzcHNSbjZjemFvUDEwMllwZFlJMEk5OWFIUExqcjlLT0JTamh4NFhScWE4Yk5zRXlkdXMxNVJVWEtPallmQlVlSGZkMW54bnA0WmVwcg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a83347111ddc",
+      "title": "Alcaldía de Cali da continuidad a la recuperación de las vías del centro de la mano del Plan Cristo Rey - Alcaldía de Santiago de Cali",
+      "published": "2026-12-17T16:46:00+00:00",
+      "sources": [
+        {
+          "name": "Alcaldía de Santiago de Cali",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZTZGQXVlYmJsWURVYWl4MFh6MGdDMU9qNm93RnhIMm1pTVpEMzRkSU5Ed082MTFTWlRtbS11a0JZelhOZURoYVdfb25acGNYWGRqVlZwMjM3Rjd5SnNrRVZEbnp2aF9waGVDekdNM19wOXBPQW5pcU1wQzFpY1ExTFhqNS11ZkljWk1IaU5KXzZoTUNmTWJOOHU0ZWtNTTBnQlJySHVmVTBjamRnWG5OSUNPc2M5UGlfZ2RHZHV6UTk1c3o4dXlLS3o1U0NDUmJTWnhWOGJSbkk5SFFWS21DZEdqNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "799e911fe2fc",
+      "title": "Flaco necesita ayuda para continuar su tratamiento contra la miasis en Atlántico - El Espectador",
+      "published": "2026-12-17T16:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Espectador",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzNtWU5NR1pmaTd0V3BsTG94UEZWc1QxRG40TWc2UFhodHVkc0Z1bXlmMTlVdHZmclZwTWhnY014MGhkNXZLQWZqVW1weHZDTDBVWkhLVnJhX2ptblFtM1F2RkxyOWJHWGE3NHUwc3pqVVNWbGZMM1FmWm00NXo3TDk2NVQxUjJIbHpmNkJQX3dzZURqVHJ5TXNKM0U2cm1LRjByaDJuNlFSRWZmNjNBd1o5RFNqLWpKRmZmMGZfdi1yc0lGYXJ0VV84MTfSAeABQVVfeXFMUFp3QlFodkNmUG5wSXNIY2tYbFZUZE9WQU90amgxZkZ3MXowSjNuWnZ1SXUyWDc0dkMzSk54SHBaa2NJV2FydkRzWllleWRlOFNSTmJiQ05VTHBUNGxqQ2pMLU9Cc2hPanFIWWp2MkhDcnhCSDk0eTMwbXBSUTdzQ3B1RnItd1piOW1heHlMUmRUeVFUckRYNGZTY05kYXY4LXpwR1JLZnpCVElhdlBLSVN5MENYb0Z3TkpDT0E1bWxIYllHa29DUFVBTFo4UF9CZ3g1SUVuUGhQa1JYT21YS3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "Miasis",
+          "related_drugs": [
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bc36c9373fe",
+      "title": "🚨 SMP: matan a balazos a mujer dirigente de comedor popular frente a su casa y sospechan del ‘gota a gota’",
+      "published": "2026-12-17T16:05:11+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN0pTVWNWc0IxNWxLMWdQRmhVT0ltV3RzcXo2Q21LNGF5UFNuSjhVSlNwRTRUVUJHREJJdzRydVBGNld5TURrOVdIU2VuRjVOdzdJWE1zdkZtTC15di16VE5nYlg1WnFQY29yeUdTUGdRZm9PVXY2ellhQUZQSExQVEZfc0MtU2Y1OU1KSlZjYTlLYkhIUFJyX0Znakx4Q0lHTjRUTUh0emYwVTdha2h3b3l2RVZQZ2p1dnhfTEExamNGc2lsUGgyUmR2R2NfRWxfOV96WHFjOExwUVNM?oc=5"
+        },
+        {
+          "name": "Expreso",
+          "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOYVNJc2dMTzRRWDFNelZOY2V5Vk1NTC1oR0QwWXdNTFdObVQ5aDdpQ0dZdl80Y2liNXNjYzhFdVVSclRCUTNZWVR5c0l4VWpobHN3RUl1QkFSWGRMZDIyd2d2dFhrTU9jdG9ObTN4VTB5Z21kUFEtNk5abk5CZ3dROGtHS1R1MUZYcHFTVHlELTNDRXhIRE9oTnVjalNYNXY3dEkwTkFzZHllTTJrLWNFSVd5alg1LTRYT1Z5R3lqTGNkUk01anR5ZWxfNGIxTFlrR0gwMjBPRXV5QWVYanM1Yk1DSkFicTRFa1AxeDZ3cDUzZzFBTUpBVFBHdHNjS2QzTlp4U29YR1FpWkJwUFpMQjJvV1dPdUFwWXN5THhhcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1984d82e5e5e",
+      "title": "Grandes bancos proponen ruta para que 1,5 millones de deudores vuelvan al crédito y se alejen del gota a gota",
+      "published": "2026-12-17T16:13:08+00:00",
+      "sources": [
+        {
+          "name": "Portafolio.co",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSGwwZjdNZDJad0g4TDVOZ3ZvOWk2XzN6bjgtVzYwS25PcjdITjF3dDNUU29PbXU4MjRSSE1zaDFWQlgwMWwzN0JWSXdzUVByZWhiZVRqampfSjRLRE5kUkxWcmdYcmdlREFxZU02cTRhdWcyNjRJZzhOUlVIZHlIdm5iTHE2NExvMVBEVzhBU201Q2hJaDRrZUVFX0N5b3BvSjhMcFRFdjVvRl9nZ1hDbWZwQVNPRWFtWmxpRms5SWJHRDJ1WHZ1cXFiUFJBLWV1YmUyUUtfNldKLWd5M3B5SU9VR0w3SXM1c1RVRmJPbkJOQdIB9wFBVV95cUxNUkV5Q2MyMmNDU2xQdk1zbVZvaS1ReFA1WkhnQjl4LVl0Mm5ZZzBuNWRxZ0lBbW43aFFDa0VKeGZ3WWpPS0tkTHpZTjJBVzkwdktyVnFNZGN5MmN1bmE3LVNBbS1mSFlJSF8ycl9HazdnYmcxaTk5Snl4cTVLTUphdF9KaDl5bW9LMk5SbDBCU2xNSy1QYjRMd0hON3JWZkFwaEFYZjdtZmstTkxDcG1FcS1lNEMyZ2Jma1VneHBFcVQyWTZlRlRPTlU2LWJsR1hYM0NCV3FZcnZtNktBTWE4VVlkUENvZVlJdC1xMDN3d3hSa0ljNVc4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "Gota",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaina",
+              "name": "Articaina",
+              "url": "/drugs/articaina/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea0421de4233",
+      "title": "El primer ministro británico Burnham anuncia plan para reemplazar la centenaria Cámara de los Lores por un Senado electo - CNN en Español",
+      "published": "2026-12-17T15:35:00+00:00",
+      "sources": [
+        {
+          "name": "CNN en Español",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWlEcGpSM0p1b2JaakMzdm1Zd2F0cXhaVFc5bnFTczM0OHFhMXcxTTN5MndnWTZ2TFItRUFNcVdBRzFiVC1yRHVmZDVwdlhXcGlweHAzeWVBODZFNTlJWHNjX2RPNHFmMXBIVDlRVS1adi1HdmpKd0hRbzVidXJBWloxVXQ5X3FLM1l5Z0VSTDc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7eb805866a3",
+      "title": "Ejército frustra plan de atentados en Casanare con dos capturas y desactivación de tres explosivos - El Expreso",
+      "published": "2026-12-17T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Expreso",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXFCY0V2UGw1Ukk1SFFBUnJ1WWxXWEdkajVjVDc3THo2RTJ6eEgzNDg5MkxINEFPeEhmbUk4aTR1Z2paeF93V2YxZE9SREotNVVSQ0FkbGlveHQxWkFRclkzSWV4RldBZzZXQnV6cTk3ZWRnOGN0dC1ucUUwSF9VZzh5ZGtWLWRKQ0VZa2ZXR2FzVWVuVXJDZkl1ZnBGNlYtWVlwTGxaZVRnZGh2VllmekZtejhoZkNiME5LSVdKd2NiZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "998cf600ef03",
+      "title": "Burnham planea abolir Cámara de los Lores dentro de plan de reformas a 10 años para el Reino Unido - AP News",
+      "published": "2026-12-17T15:15:00+00:00",
+      "sources": [
+        {
+          "name": "AP News",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUk3SXRKNFE2anh5MnFIVndnWmpvV2J1YkNLOU9FZE1IbE1iaTZEak9mY21Ya0g0a2hkWElkY1U0SG5Gcm1YMDhyY0lKeWk4VU1TdDN4clE1YUdycUpIVTNhaDF4V0w2ZzFMQnZ5NU9qZXhYNHg4SWhUa09xX1ktZ3pTb0QzeDFhYUNubVpOeUxkMzlRc0FLQkZKd0xTQk9KblZfRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d5c9c3ff5aee",
+      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
+      "published": "2026-12-17T13:56:47+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9efca091dbd",
+      "title": "La combinación de pelabresib y ruxolitinib mantiene beneficios clínicos en mielofibrosis a casi tres años - IM Médico",
+      "published": "2026-12-17T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0hobWdHbGIzYTFWd19HdzhCdHM3LTZVTy03WHhGdVc0WDJNbkNyN2E4OHd5RjBUVV9QY0thZEZ5QzZ5ZWJORGdXX1pSYTE4LWJnX2FoWkhxY0NIMjVsZ0pubEhMeFdKOVZIRzJrb2lOLUZMOFRGM004Z1F1V1hYTnZIWUt5Vk1rbWRrbUtMaG0xREozd0xORGowVzNIZElsZ3E4bEdwb1gtRTJ2dHpkU24yUGIwX0d4V1pURld4MkXSAbsBQVVfeXFMTVFQaE96eUR5X1ZHVGZ5UnhfRnI0a1NzeU1EekswU0hIY2Iya09uVi0wTVB4MGF3VXBsR29hWWtSYkN4LXoyZVlSN2QzbVg3WXY4MWMwb0VNT2VIaDV1LWNiOE1yTmZ3SVZtZ0JxWUM0WEVZLXVDWDFnc2stTWRuaEYxVFN6a3FKOVlsa0hycHZvNVg1NW1IVmpkaWVUV21maFFVRmlsUjI5VlE3NWQ5MGJpRG9RV1U4LVI3Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "ruxolitinib",
+          "name": "Ruxolitinib",
+          "slug": "ruxolitinib",
+          "url": "/drugs/ruxolitinib/"
+        }
+      ]
+    },
+    {
+      "id": "d7cbd1778f51",
+      "title": "Ronquera persistente: Un signo de alerta de cáncer de laringe.",
+      "published": "2026-12-17T09:56:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "71a4b074d9f4",
+      "title": "Sanidad anuncia casi seis meses de desabastecimiento para uno de los fármacos más usados en la hipertensión",
+      "published": "2026-12-17T07:06:00+00:00",
+      "sources": [
+        {
+          "name": "Xataka",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0NUWDdIcGJyZFB1MTBXalNQQl94QzZHSU1kVmJ6eUpYaUlVMnVHSlBTdFB2NW51bTVmOGRQQm5aV0N1RHJvSG91QWhuODgzcUZpZWV5VDQwR2ZGU3FFVHR4eGR3QzBnYlN2X1ZQaXYzQzZBZ2ZkLXVlNjF1bVFMemRBdm5GeWJtZFpGOC1TbTFGbjQtWHhJQW1YOTh2TTdVaURZWGJtQ3k3U3VzTG1OUmFLQVNjSEtHdG1JMDV6Z2NMWWZsbnfSAcsBQVVfeXFMTVRDa2JjdEtIWE41LVNwWU1hbExuQzhpVWZnX2I3VmdnWU1QbVpPLVVZNno4ZGtsbW51c2tSY3VUZEphaHIwVG9zY0NYbVdLZnpETmhmcmROWHJlY3JoWjA1MkRIUFhWNDNreWNBMEk1Y2JKVGd1NzdFNXZZOTF3ZHR1d0dPVHZqOTFuTEd3S0FvdEhvQ1cydTVCc19oNGhrdUR1cWs2amQzRjJPMmt1Q2pQRlN6MVkxWm1Fc0s4UTkxZmRvWGgwb1ltV1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "hipertensión",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b27bc379781d",
+      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
+      "published": "2026-12-17T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "20 Minutos",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "minoxidil",
+          "name": "Minoxidil",
+          "slug": "minoxidil",
+          "url": "/drugs/minoxidil/"
+        }
+      ]
+    },
+    {
+      "id": "fd8cf2346fce",
+      "title": "Casos de miasis en humanos por gusano barrenador superan los registrados en 2025",
+      "published": "2026-12-16T20:41:00+00:00",
+      "sources": [
+        {
+          "name": "ElHeraldo.hn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGZMQUVBQmFZdVhVWVpOeTJNc1o1UWI2X0x6SUhMVFptWndtRkxiWjA4Y05LRlBnanBHREV0c0pxVTNtaExhRDFjSE5fd1NXcGVqMlVjV082Y256azRBd1VORUJKVmhXNkZoTFJvZm1KZDZpUzJ2OWRjRU9Jd3dMUktPZEMxTE8xckg0a1dKY0V5bVVzdjRpMDdhRmRyV1VpWUdWMlRlbzAxLXc2dzJaTXdGTk5CYUNRN2ZNQTlHallnTjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "Miasis",
+          "related_drugs": [
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4959a6f38a3",
+      "title": "Zanubrutinib y rituximab reducen un 43% el riesgo de progresión o muerte en linfoma de células del manto - IM Médico",
+      "published": "2026-12-16T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenFjZUlBTHRGakRUa0R3dGwwWEZxbEt1MXRuUmhpRUx2MmthUmltVTNFejVQdVAxVDlyS2swdjNxR1ZjZWgxVnhpRnpSTE9RbVNkZmZvd3RCQXZUbGxzY2lDSVlZTi1UMkhCUVV0LVVyNGFKV2ZaZ1B6dDJqNW9mQXNxSHowZTk3WXVxQzNBTmVmU3EwU0ZaeHBjTWJfVURETnFEVUJqNEJsTkNjNVFmeW01NzA1NDhWaFpSTm9nQTDSAbsBQVVfeXFMUEMwSU9pQVpqTW1xRjloWGQxaWJXTl9uSTk0NWg4d2tLeDB5aUJDTGpicFRsQ0ZfLUJFemFFQnVRaDh0N3c2LTgwMUJ4Q29LMHhPbXNYUTYzZG4xWlBJVjdyNXZLLV93ZTR0bnhJUnRwLTFtZFBBcks3UnlzZzZpNHFka1hFODJUWFp3MWw1ZUlHVXY5cnBTbTBpOUxlV2laSEdydWplR2p6MXhSUWpoT3d0cHlvUGJqeTJpVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "zanubrutinib",
+          "name": "Zanubrutinib",
+          "slug": "zanubrutinib",
+          "url": "/drugs/zanubrutinib/"
+        },
+        {
+          "type": "indication",
+          "name": "mantle cell lymphoma",
+          "keyword": "Linfoma de células del manto",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b60b45ad3ea",
+      "title": "Bleximenib muestra elevadas tasas de remisión en pacientes con leucemia mieloide aguda en recaída o refractaria - Gaceta Médica",
+      "published": "2026-12-16T10:30:14+00:00",
+      "sources": [
+        {
+          "name": "Gaceta Médica",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV2ZFYXpoTTA3Rm1UZEdlQmNqSVJxMDZjb3pKQXNGbUlqb0dudmJ2THBpdG0xTFBHUWE1OHpacVJzeFBSRTROUGh6S2ZSa09RQnFDaGRkYUZqUEEyMDN3M3Fkb21UWU5mRURDY2ZDcVJtaUh6aDVIYlNDc2tpdFpldzgwYm15M1dvT190SFBQRWhTVm5UWHFCeVdCWTRVbFlSSklBTXBpWDZnRW9XakZ4a0Z1cGdQSy13a0IyeUEzLU96UC1hSHdF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "Leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a8187af74a49",
+      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad",
+      "published": "2026-12-16T06:03:00+00:00",
+      "sources": [
+        {
+          "name": "Telemundo",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "peptic ulcer disease",
+          "keyword": "úlcera péptica",
+          "related_drugs": [
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "mepivacaine",
+              "name": "Mepivacaine",
+              "url": "/drugs/mepivacaine/"
+            },
+            {
+              "slug": "oxybutynin",
+              "name": "Oxybutynin",
+              "url": "/drugs/oxybutynin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a431a35c21e4",
+      "title": "Cáncer medular de tiroides: Si se diagnostica a una persona, es necesaria una evaluación de riesgos para toda la familia.",
+      "published": "2026-12-16T00:16:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2FOMnQ1WkFJTXdtWUNZbWJ1ZXlmMzEyQU5YVWRPOEhoSWtheTZidFhRWnluOVk4SjJhZ1FVVVcxSmpOYU9Gay1WMjZjTllDVkpEQ0NROWM3dzFscWZSc2F0MTAyRVN3VHE5Y1drZERua0hJSUVCWGZLZVMtMXlMZTVvY2dZNERDRzhCRnZwLWEyN2RQZlpuTmp5VUltaV9ZSFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e7d9ff97c68e",
+      "title": "Primera prueba de sangre para detectar diferentes tipos de cáncer es aprobada en Estados Unidos",
+      "published": "2026-12-15T23:42:17+00:00",
+      "sources": [
+        {
+          "name": "UnoTV",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUZYd2J6REtBUklORTkyZDY4bkxhcVNfak1LSE9kYXExUVQwOU45X2g1Z2Z5R0dKQTRkN2FBM0JlMFo2S0JJZEV3Z2thTy1HeVJSc3pyZWpxUm1KX3BiTjhiY2FLNm5wVTBaSmJaZUdkMld2SjgyNm9HYVRmeGtVZmd5N0MzbUM3T0ZZU3hwa1Y1UndWc2J6RlJMV1VhMVMtaHVaNHlwM0ZORWM4SHJ1cFMxOG5RWFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ad551fcf3b81",
+      "title": "Cáncer de mama y leucemia: los retos que persisten - PR Noticias",
+      "published": "2026-12-15T23:01:00+00:00",
+      "sources": [
+        {
+          "name": "PR Noticias",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGR2cjh0VDFfZktwRXJJc0lkbWNBbVQyUk51dksycFphNEl0OEhNTzkweXVNZVphMUhEVTRkbjBrdGEtZlV2SmJiOW5rZ0Q3b1VTcHBJVFBRbGhMWDNVQktnd0Y5c0JvaGFISks5VmFmU3dLOHN3Q0JOMUdHYThXYVNTS193VnJIcEJGcNIBjAFBVV95cUxQbGR2cjh0VDFfZktwRXJJc0lkbWNBbVQyUk51dksycFphNEl0OEhNTzkweXVNZVphMUhEVTRkbjBrdGEtZlV2SmJiOW5rZ0Q3b1VTcHBJVFBRbGhMWDNVQktnd0Y5c0JvaGFISks5VmFmU3dLOHN3Q0JOMUdHYThXYVNTS193VnJIcEJGcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15e995a8caf8",
+      "title": "Natera presenta datos de MRD en cáncer de sangre en la reunión ASH 2026 - Investing.com España",
+      "published": "2026-12-15T21:13:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbFkwOHh3QTdXNzMzbk56Nl9vNkl1Y1lUakhoTHdGeG5QVnRjY3VCT194alJOZzRBblNocHRRcHBJaGFHUW1XcTlfVXpleDRoSE9DU240bFY1OEx1M3FtNWNrYXhmTnlxTEFSSWdzTnNfb09rX2Myc3l2Sjg5aEI2VXFrZUJlb2ItZ0tJbkxIVjIwdlFFMUhNbmZQMGlVRWtZeGQ3MGdlSWZYZWR0YnNtb0k0eDNvam1zRTJlWjFwcTlROGRjWlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc3c53697679",
+      "title": "Ciudad del Maíz registró más miasis en caninos",
+      "published": "2026-12-15T20:31:00+00:00",
+      "sources": [
+        {
+          "name": "emsavalles.com",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXVISzlXMlhaTE81OXdFS2FKUkRnNXRob2RHSkxXTjk5TThHRXRieFJTYy1FYTVmUGxERi1fOEpjRHhqM0RnMms5SVhGamJSX1ktV25jM21SZmQ2NS1SZ192UFpNVS0wNW5teFdoYjJ0clRnQmIyM2VLdDQ0SGNJQ1A4dkp4ZGRnMnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "Miasis",
+          "related_drugs": [
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60f6c35d5193",
+      "title": "Leucemia mieloide aguda: por qué es tan importante reconocer las señales a tiempo - Prensa Mercosur",
+      "published": "2026-12-15T18:47:57+00:00",
+      "sources": [
+        {
+          "name": "Prensa Mercosur",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUd0eHFleHJ3cU5Uamp6M2ZFWUVId2txX3Zoal9qSnBiS19NclRjNXFSRUhaVkY0Tm5raHVsdkpsb3FJc2Z1SzVjSnd0OUpPWTdxMUI5NTRRUTB3amo5YmY2UmZzTDRIV2EwRVp5WFZtUE1ZV1A5cUtPdnBtS19TZU92Sk1fR3otUnRWNEgzZ3VuMWg4Z2d6MG5mY2ppOTZlTDdadDc3OVJEbnRLOWdDSDh3cVFKS09pbl93?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "Leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c83eeebbab54",
+      "title": "Descubren cómo las células CAR-T eliminan células tumorales ocultas y ayudan a prevenir recaídas en el cáncer",
+      "published": "2026-12-15T17:30:04+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZEdsejVNTlNNVzhSenNZWWtiS0s5NGk4bUtLS184REJFR0hONkoyN1hzTV9va2Z6M0oxNV9yRTlTdHAtWTFEbjBCUS1MRkx2M09rYUhrTkdzeVpDM29iQWlNSmVaaVpFRk9YQjNycS1BTzhJa3VVRmdCNUJsaGluMG9SY0FBQVYxcGoxdVRHRTNqR0RQSTkyNTZJUHVyTVdaRHJURjVuNGstcFR0dHcxTGd6MTNNc3BWMUV3ZjZYbVRzNmhPakVPMElRUXEtRGxqT1NyRkR1N1VTX21HcFdIWWg2MGg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a21f3d64689f",
+      "title": "Leucemia mieloide aguda: gilteritinib reduce las recaídas",
+      "published": "2026-12-15T16:04:18+00:00",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG1XSkNjZDkyRVo3YW43c0Vfc0NOYlh2d3lwMzJWTkZIM2dKM1VxT2phTzVaMG1qS1BSeV9EMEtTN0pyVndLV1ZwZC1mMjJEanlYZVh3VV9iLXpTU3plaVQtdFRPVGhrUHFaM1Z6eU1CbDFqNjU4UUwtcU9zSkFkOEx5a3ppWTI5RDFDemFiWmQ5UFhIWVotLXBTNkRvMnNMSnVjLUF3MmEtX1ZBVkhmSHg0RnFlaXl6eUlmeWNqNDhxRGFmVEVUeDhB0gHPAUFVX3lxTE9RZ0hzMW5wTS1TemJkbEpEUVNuVDlwNlZNWk8tUHpZMFNyQ2ljN2lnUF9FTkR0TUgybVctZE9zQ201bmpLUHlBS3hNWjBVajFLRHJ3ejJHUWxQcEtSSmhhTWJjZVBOSExHc3BBcE9mWk9CVF9QdDNuTFVkS3RNYk1qQ2E2ZkNPRHo1Wk1jZ25KbkMxZ3ZPTXVkOEpTT1J6YVNtamZtVlR3MzJDdmJzM0I5TjFhWGw1ZFppenRRVmdvTmFoNFdOcVE1U0FXWGQ2NA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "gilteritinib",
+          "name": "Gilteritinib",
+          "slug": "gilteritinib",
+          "url": "/drugs/gilteritinib/"
+        },
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "Leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f13a4db015a4",
+      "title": "Cansancio, fiebre y sangrados son señales de alerta de leucemia mieloide aguda - La Nación",
+      "published": "2026-12-15T10:56:28+00:00",
+      "sources": [
+        {
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnF1aC1hSFZZUkJieVJMdjlTbEZkVFMtQk9tZzFOUTh6WmtXLXlOaGY3VUVVVTN3YlN3Uzl1SnhRRUpmUTZNR2Q3d3E1Z3AzUU00ZEo0RlFiR2k3YjJpUE9HSVBHMDNEYzNTb0ota0xPaFNMNEx1d2lnQ2hyVkVvY05tT3lRSUYyN0lSQjRINjhTZlgzb1Q5NkRXUDVkMWJJQ3FFOWFXbl95VlpqQ1JlNy1EaEpCZkEzTF9wSWpYNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "Leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "672e8d613d7a",
+      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
+      "published": "2026-12-15T10:13:27+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d39316e0c930",
+      "title": "Un estudio logró reconstruir cómo la leucemia mieloide aguda se desarrolla durante décadas",
+      "published": "2026-12-15T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeW8zWF83aDFLNUp3WHdIenYwQVppUllqQVRUUEF6a2NLRmhSSGtqcWNvWmV5Zml0WUd2UDlXUnk2N2oyV1g1cFNDd3hGdzVCSjdEaFVfZXF1NC1oa2NxUlJoZ2FHVGUzbExSLTBkb29kRDVhMEMyRGZUOC1FVGhPSWQ3QW5hcktlTFhacEdqZ2Q0TlRSSTRjOEZ5OXY2WmlBZXAwY2tWa0ZOTC1JQk01akZBQ2FyOWM5RGxiekhmQjRtWEpnS3BocTdza1ctRlQ2c1JYRXFia9IB8gFBVV95cUxQVEhiYVNLRlZQRnljb1VMVk02SG5SOEVFeGY0RTViRGoyT2VhR2FWSUszX2pFSzRrZkpfSERjR2RPT0hXX2VkdndVN1dwTTQ3UkZ0UE1PVWctbVRyd283Tl9pYnRuazZpVFdUZ1VGZXRVOE5EUkZGUlFSaDU5bDVtRUNPNUo1QUUteDJoMWtYaG9DcU9XLUpaZVFIZkV3b19uUDF4YkV4UnBYX3dLV1lsX2Zad2VZVTQ0dElyM1kwVzlIc1NzMVJUajQtcDdENVp0RXNxcUhDTGVzSUFpdE54OG1RNVgwNGhhbE5RLTgwMUxhdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "Leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0cea105e50b6",
+      "title": "Cummins sets new $3B share buyback plan",
+      "published": "2026-12-14T21:31:10+00:00",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2w2UHV0YUxKc3VQY2IxSWYwX3hqdHA5a1R4bUpERmg0NnM1RkE0cGFtemk2WVZjN3VrMDB0QWJua0Rxc0JGYXVMT2pYMm90VmZQRVFRWk1XczJfa1N0MmhuUjJucW1SN2p5UUpTUzg2RTRkNDQ0cWRFa2k2ZU82R2wzVVo4eUlFOFZGaEdBeDR2SXdlOVYwcjJsbDh2X3poWmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c02ba2576f26",
+      "title": "Oryzon se dispara casi un 5% en Bolsa tras anunciar datos positivos de su fármaco para la leucemia mieloide - El Periódico",
+      "published": "2026-12-14T19:36:41+00:00",
+      "sources": [
+        {
+          "name": "El Periódico",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUhYU3UtVkZNYzB2ZlVHLWx2QzlxTVhucW1GeDRVZ2oyWkhRUnk1LUw2aVNOUFkwWG1fYmFMc1UyTHduNVVnT1Z1bXRhZmlhM1pKTW91Q2ZWOHZieU5iX29oZ05RRkZyYUpZcEdrRFByY00zR3dXNURTR2FBWG5Nb0FpY1JZeFBKTDNXYWlBanA0bkhGSGfSAZYBQVVfeXFMTTFyWVNkRjBmLS1tMVUxYS1JYk1abzFGQU5NTGI2LWVtdElPRU1Bbi1taGhKVlBpYlVUTUlzMUE5WU9FX3BaTnNFRGVNYkc4MlZZRHdMM1hyaTVYQnRFZzN6R19hdFdhcHlFckdEb0s4a2pIVU92MWlDNHR4MUhETW5vTVQzbkMxbmZRQUVVR0JILWtMcWFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "Leucemia mieloide",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6160209e6e59",
+      "title": "Acumula Veracruz 133 casos de miasis humana y dos defunciones - Hora Cero | Noticias de Veracruz",
+      "published": "2026-12-14T06:23:56+00:00",
+      "sources": [
+        {
+          "name": "Hora Cero | Noticias de Veracruz",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOelkyeHdaYWFTc3F1V2N6N2owLTgxZm50bXZFdk5iaU82V0xtMWZaN3h0ckM4djNsYi1hbUNiTnJFQnlmdFU2S2dWOGVnV3JoSWRKN1RZXzNzX0g2WjFmdXVBbjgtQ2xmalNxb3VDLURRRl9qdS1tZGJzeFJaNEhkZ0lfWW1JdGg3eUpfSVdlRWg2WVhSNmZGdQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myiasis",
+          "keyword": "Miasis",
+          "related_drugs": [
+            {
+              "slug": "metronidazole",
+              "name": "Metronidazole",
+              "url": "/drugs/metronidazole/"
+            },
+            {
+              "slug": "primaquine",
+              "name": "Primaquine",
+              "url": "/drugs/primaquine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3af2a4a600b6",
+      "title": "La OMS advirtió que la lucha contra la malaria se estanca: 287 millones de casos en el mundo, aunque Colombia y Brasil reducen sus contagios - IFM Noticias",
+      "published": "2026-12-13T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "IFM Noticias",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4NmVhSHBheTlzR0F2dkVJaUt1U2MxTHJGWGstcEtZcVpYUHI2b05DN2NXSlJyb0RPRHA4VDBZLVprVWpjZHNCZVhXY1dhcXZza1A5a2hxRHRqVXdyeG5XZVlZWl9oUDBNd284czZ0RXFMeTJFQ3V1VFNaM2RvRGpYWWJYUW1ZX3F2VDgxdXp3dmdud3d3QTZoUExNWmVENW9YdTZZWHRMVHpfZnhseQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "malaria",
+          "keyword": "malaria",
+          "related_drugs": [
+            {
+              "slug": "clofazimine",
+              "name": "Clofazimine",
+              "url": "/drugs/clofazimine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7283b56ce8f",
+      "title": "Novedoso método para calcular la dosis justa en el tratamiento del hipertiroidismo",
+      "published": "2026-12-13T05:50:45+00:00",
+      "sources": [
+        {
+          "name": "Telégrafo",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hyperthyroidism",
+          "keyword": "Hipertiroidismo",
+          "related_drugs": [
+            {
+              "slug": "aminofilina",
+              "name": "Aminofilina",
+              "url": "/drugs/aminofilina/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "fluorescein",
+              "name": "Fluorescein",
+              "url": "/drugs/fluorescein/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a63da3660f49",
+      "title": "Supersalud amplía la vigilancia del Plan de Choque en Salud ante las barreras de acceso a medicamentos y tratamientos",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "consultorsalud",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybHlMdk44VVliVzAtTDRvUzlScENaem00WXRjYU9UY2xRRWRnRFBuZnBCWGhoWDFhUGxTR3ZmbUN2ZGZLbXhhaWoxRDk2RFNVTnlabl9zb29XOWlEcVpSTGJhT1hyRTU5VEo4LW5wRzRILUQzVHYzMWJoSVlldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "3dac2dadd7d6",
       "title": "Ojo seco en vacaciones: cómo cuidar la vista en ruta, playa y pileta en Buenos Aires y el verano",
@@ -102,31 +2807,6 @@
               "slug": "imipenem",
               "name": "Imipenem",
               "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d5c9c3ff5aee",
-      "title": "Cuba se queda sin medicinas mientras crecen la ansiedad y el estrés en la población: “No pudimos producirlas”",
-      "published": "2026-12-17T13:54:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWEVVY043blB5UjI3Y2R6VUpaN0ROT0Nsb1EtUllOSUJmT0UyTm9ZUUl6YVNHa1lNdlpDUmxHdnpGSFpqTXlJZnJJT2VmZHhJOFlvc3lyT1VzUXNqcGZkVUtwVXp3RHgzZEtRa2tsZVQyWFVhblZTaEFuTWpKelpZYkJKNnhrQmh5eXFWNzk2cE50UVMwTUdJTG1ZZ0oyRFNyWFdRWW9zMVVSb2tCaXBFd0x5MXROV3lRbEZicHlydUdNSEFDRlQyZ0lMdHFRQmhoSTNuNGc4VlppcWN2TGxzRdIB-wFBVV95cUxQc09HXzRzaHJhNWpqVXBuRldWbjJJX1A0NXpnNlNXVjMtQm0tNVVocnFsQm1JTHZleHQ3Nkd1TmhYWkkycmZtd09qaEo2eTRMeVZXSUJzNDZsNXRtLWRHWWU3OGhIQy1yS2M5SUt2b05WNHhId1cybTR3cEdnanFCcjU5ekVPM0llTm8yNUhaaVgxZExmWmEwUmZhOV9wclZXdkNPUXFUV0dhR1pCdnVtUnJqUnlOT2JlVzZfTWFGcFl0ZVNSMW9JT3VDeDZKUGVyYTVfcC00YWhEb0UwWVVqTUxoakUzYXNIS2szMk5Ha25tLS1CM0NmdlJjNA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -413,45 +3093,6 @@
       ]
     },
     {
-      "id": "71a4b074d9f4",
-      "title": "Sanidad anuncia casi seis meses de desabastecimiento para uno de los fármacos más usados en la hipertensión",
-      "published": "2026-12-17T07:06:00+00:00",
-      "sources": [
-        {
-          "name": "Xataka",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM0NUWDdIcGJyZFB1MTBXalNQQl94QzZHSU1kVmJ6eUpYaUlVMnVHSlBTdFB2NW51bTVmOGRQQm5aV0N1RHJvSG91QWhuODgzcUZpZWV5VDQwR2ZGU3FFVHR4eGR3QzBnYlN2X1ZQaXYzQzZBZ2ZkLXVlNjF1bVFMemRBdm5GeWJtZFpGOC1TbTFGbjQtWHhJQW1YOTh2TTdVaURZWGJtQ3k3U3VzTG1OUmFLQVNjSEtHdG1JMDV6Z2NMWWZsbnfSAcsBQVVfeXFMTVRDa2JjdEtIWE41LVNwWU1hbExuQzhpVWZnX2I3VmdnWU1QbVpPLVVZNno4ZGtsbW51c2tSY3VUZEphaHIwVG9zY0NYbVdLZnpETmhmcmROWHJlY3JoWjA1MkRIUFhWNDNreWNBMEk1Y2JKVGd1NzdFNXZZOTF3ZHR1d0dPVHZqOTFuTEd3S0FvdEhvQ1cydTVCc19oNGhrdUR1cWs2amQzRjJPMmt1Q2pQRlN6MVkxWm1Fc0s4UTkxZmRvWGgwb1ltV1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "hipertensión",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "b27bc379781d",
-      "title": "De Ozempic a minoxidil: los medicamentos que se utilizan para algo distinto de su objetivo clínico inicial - 20 Minutos",
-      "published": "2026-12-17T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "20 Minutos",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODkxSS1wbGV6Mzh1bWhlZnFIclRmRl9UdXA0Q3FLbWNhTXFLLTZZcHd2enV6YkdBSE5Kd0k2b3BfSkU0VktvcGhfOGpJYlhSaEJhaEMxWXN2X2ZfNVhyMzlMOFpadTA5cWR5MXVlemtCMFFSZFRpTTh2Zng1NHBKelF5UkIxSVExWnJOS01mX0ZScjhCd2lwdjkySTNEajhhVVl6cVVCRVJHRnAxYnRTU1lVOFM5RFo1aFdJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "minoxidil",
-          "name": "Minoxidil",
-          "slug": "minoxidil",
-          "url": "/drugs/minoxidil/"
-        }
-      ]
-    },
-    {
       "id": "cd5edd81cb70",
       "title": "¿El alcohol del rompope casero mata la salmonela del huevo crudo? Ben Chapman, experto en inocuidad alimentaria de la Universidad Estatal de Carolina del Norte, explica por qué no basta",
       "published": "2026-12-17T00:00:00+00:00",
@@ -619,41 +3260,6 @@
       ]
     },
     {
-      "id": "a8187af74a49",
-      "title": "Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad",
-      "published": "2026-12-16T06:03:00+00:00",
-      "sources": [
-        {
-          "name": "Telemundo",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "peptic ulcer disease",
-          "keyword": "úlcera péptica",
-          "related_drugs": [
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "mepivacaine",
-              "name": "Mepivacaine",
-              "url": "/drugs/mepivacaine/"
-            },
-            {
-              "slug": "oxybutynin",
-              "name": "Oxybutynin",
-              "url": "/drugs/oxybutynin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c790c1ec92a2",
       "title": "Los huevos lideran los brotes de salmonela con hospitalizaciones",
       "published": "2026-12-16T05:12:43+00:00",
@@ -683,96 +3289,6 @@
               "slug": "imipenem",
               "name": "Imipenem",
               "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "672e8d613d7a",
-      "title": "Reservas, cadena de frío y dispensación: el plan de Sanidad para garantizar el suministro de medicamentos ante un apagón - El Globalfarma",
-      "published": "2026-12-15T10:13:27+00:00",
-      "sources": [
-        {
-          "name": "El Globalfarma",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGNIeVBxQWJlWnJCTmVZckdlbnl0ajhKM3JBM2ZQbmN2eUJhWklNblllazZxdlBCeGliZTdKWi1qb2E4eXhvTGdpZkpyQUh5Tmd2TERMQWlWdzdlY245Y0J3Z1BhSHZtMnFtZXJDQVVCdVh4aTFZT0M2bXJ0WDUxREJXV1d1S1hkV3JPVzVUeklBRkRBMGNtclQ2WHZmaWZSRzVvZFd3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
             }
           ]
         }
@@ -853,51 +3369,6 @@
               "slug": "ustekinumab",
               "name": "Ustekinumab",
               "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a63da3660f49",
-      "title": "Supersalud amplía la vigilancia del Plan de Choque en Salud ante las barreras de acceso a medicamentos y tratamientos",
-      "published": "2026-11-27T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "consultorsalud",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybHlMdk44VVliVzAtTDRvUzlScENaem00WXRjYU9UY2xRRWRnRFBuZnBCWGhoWDFhUGxTR3ZmbUN2ZGZLbXhhaWoxRDk2RFNVTnlabl9zb29XOWlEcVpSTGJhT1hyRTU5VEo4LW5wRzRILUQzVHYzMWJoSVlldw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
             }
           ]
         }

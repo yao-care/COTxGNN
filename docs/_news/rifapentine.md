@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifapentine. 10 indicaciones predichas."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Rifapentine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifapentine?">
-<strong>Rifapentine</strong> tiene actualmente <strong>13 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifapentine</strong> tiene actualmente <strong>19 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Esta página combina las indicaciones predichas por IA para Rifapentine con las 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (19)
+
+### [No cayó bien en la "lepra" mendocina tener al Tigre y La Paz como rivales en la Copa - Visión 360](https://news.google.com/rss/articles/CBMizgFBVV95cUxONzBwU1p1UVNGdF9jeHZmdjZzRDc4d1BvaGxSSThRWHd0RWJrU0xTNHNreDNnWXh4YWpyaXFsU29SRVM4ZTl5MFdKeFEyOUNTWUQ2dHpqV1ZEWTNUczc3aV81TXQtTXZRMlcyME1OZDVZZWFGZGhwZ0dQc052TU81bFctVGlweG5VMnMtdHZjVFVVaW54elJrS0hEZzdQUVVKb1BKSndOeU5haXpJNEZSTE5mZ09pZWg1UlprVkxxb3pJam42R1hsbERJT2Vudw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Visión 360](https://news.google.com/rss/articles/CBMizgFBVV95cUxONzBwU1p1UVNGdF9jeHZmdjZzRDc4d1BvaGxSSThRWHd0RWJrU0xTNHNreDNnWXh4YWpyaXFsU29SRVM4ZTl5MFdKeFEyOUNTWUQ2dHpqV1ZEWTNUczc3aV81TXQtTXZRMlcyME1OZDVZZWFGZGhwZ0dQc052TU81bFctVGlweG5VMnMtdHZjVFVVaW54elJrS0hEZzdQUVVKb1BKSndOeU5haXpJNEZSTE5mZ09pZWg1UlprVkxxb3pJam42R1hsbERJT2Vudw?oc=5)
+
+---
+
+### [The Strongest, rival de la Lepra en la fase previa de la Copa: localía a 3600 mtrs de altura y un 2026 irregular - Diario UNO](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcW45dVNTQ1JSZE50cllfdUlSR3dKbkw3UXJEcE4xcnFGSk5sNVUzbElHbERhSVhlZmZlb0VBOUdqbHVSODU0R0JIOThUYThoeWY0X0tJc2FJOHU5UWtXLUYtQVZWaFJ2bmFpV0hRdTZDRkxyUUl2SHFFMWhmbVdQMWRQSGdVSnNEMFh4TmswTXY5Qk95NWRKLUY3cVhZamFzMEo0TmdmY2ZXU20yTGJaQzFCWHFJYjFfWTFsamNRZlpTNVVmNWtlT1BtUmhZWmZ2WmxHdTVCdWN5YWMxc3NIbzZvdGVrZGx6ZFFheNIB8gFBVV95cUxPcHQySUdUNmtkTklIbmFwbFNHNnAxRklOYm52SEtlUTVFX3V6dkxNeFZvQzBfZEJST2hXSk1USEJtMjAtN00yYjR6bldUM2RYLVB4VC1leDdoOEkzb1hFdE1MdE44Z3ZCSWxVb2tVa1ZkLTRFQTdpd29OTjQ1SnJxZlpLbE8tWVg1WHNHR1VlbjZyUjBzZmJLX1habl9JVTRmX0Z5UXV1M0w3WUxZZTBpTC1WN2FFQkRDU0hVNEFkckVTNlM4N3BkWUcyWmE0TjNuelVPeFJsUnRqQ1IxeTYwUkwxQTZJdkNyVHRidjJzT1Zodw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcW45dVNTQ1JSZE50cllfdUlSR3dKbkw3UXJEcE4xcnFGSk5sNVUzbElHbERhSVhlZmZlb0VBOUdqbHVSODU0R0JIOThUYThoeWY0X0tJc2FJOHU5UWtXLUYtQVZWaFJ2bmFpV0hRdTZDRkxyUUl2SHFFMWhmbVdQMWRQSGdVSnNEMFh4TmswTXY5Qk95NWRKLUY3cVhZamFzMEo0TmdmY2ZXU20yTGJaQzFCWHFJYjFfWTFsamNRZlpTNVVmNWtlT1BtUmhZWmZ2WmxHdTVCdWN5YWMxc3NIbzZvdGVrZGx6ZFFheNIB8gFBVV95cUxPcHQySUdUNmtkTklIbmFwbFNHNnAxRklOYm52SEtlUTVFX3V6dkxNeFZvQzBfZEJST2hXSk1USEJtMjAtN00yYjR6bldUM2RYLVB4VC1leDdoOEkzb1hFdE1MdE44Z3ZCSWxVb2tVa1ZkLTRFQTdpd29OTjQ1SnJxZlpLbE8tWVg1WHNHR1VlbjZyUjBzZmJLX1habl9JVTRmX0Z5UXV1M0w3WUxZZTBpTC1WN2FFQkRDU0hVNEFkckVTNlM4N3BkWUcyWmE0TjNuelVPeFJsUnRqQ1IxeTYwUkwxQTZJdkNyVHRidjJzT1Zodw?oc=5)
+
+---
+
+### [La Lepra, el Lobo y el Tomba frente al desafío de representar a Mendoza en Primera División - Diario UNO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMDhjblhpaU9tcGFPYjhGMmYzTW1FYlowT1hER0REM3ZudDR1Y1ozOW5HZGdjMTZ3SmdCMDBDR2JNNlBMSGZuaFR5WVFDVGNYN1lpdUZZcTFjeFRJemNrUkhESHdtQWxSWWkydV9KYThvLUh6QzZDVjNEUm9RRXBjNjBGa2lpaTZKV2l1ZVhJOEY5RXhRMk8wWE9GUE9EZDg1bUlVeW40T3ZDcEdUSkxTLVk3UWpqVHpZU2FqLUthUVM5b0hUdlFGMldkbnVwanZj0gHWAUFVX3lxTE5HeV9TRXEwWjBzSFFtNUVpRkJUVkhJOUwxTG4wakJxOEVFcE5hQnpiLXE5LU9BNEprN2ktbFJqSEt5S0tleWNEdmRvTzhKLXRWX05lR1Z0cjU3T19tbkZfWkhRTldFeW9BVGRjT21GcXNYMDdOMllKMXZhWjBLdERLYjdQdFJ5WDR4RDZ2cXlIc0NYMlhYUWJRWHdUMnlwaWZ0MnpTb1MyMWtnZHFjWXF2amVLSDhjNnBxWGhyLW14UFBoNXlNbGJHWDNoZ0daSW5HZTFJWWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMDhjblhpaU9tcGFPYjhGMmYzTW1FYlowT1hER0REM3ZudDR1Y1ozOW5HZGdjMTZ3SmdCMDBDR2JNNlBMSGZuaFR5WVFDVGNYN1lpdUZZcTFjeFRJemNrUkhESHdtQWxSWWkydV9KYThvLUh6QzZDVjNEUm9RRXBjNjBGa2lpaTZKV2l1ZVhJOEY5RXhRMk8wWE9GUE9EZDg1bUlVeW40T3ZDcEdUSkxTLVk3UWpqVHpZU2FqLUthUVM5b0hUdlFGMldkbnVwanZj0gHWAUFVX3lxTE5HeV9TRXEwWjBzSFFtNUVpRkJUVkhJOUwxTG4wakJxOEVFcE5hQnpiLXE5LU9BNEprN2ktbFJqSEt5S0tleWNEdmRvTzhKLXRWX05lR1Z0cjU3T19tbkZfWkhRTldFeW9BVGRjT21GcXNYMDdOMllKMXZhWjBLdERLYjdQdFJ5WDR4RDZ2cXlIc0NYMlhYUWJRWHdUMnlwaWZ0MnpTb1MyMWtnZHFjWXF2amVLSDhjNnBxWGhyLW14UFBoNXlNbGJHWDNoZ0daSW5HZTFJWWc?oc=5)
+
+---
+
+### [Atención, Lepra: la Conmebol publicó el nuevo reglamento de la Libertadores y sumó variantes en la tecnología, - Mendoza Today](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdXN4YjJibEZrSzBGeVpxbW9lMHdzQ1dvMm9iMzU1cFh5emhKbHA3Z1VWVlVtZFRPdGhMR0dmNmlNdTRwSmxTV2taNEZIMUlWdWtMcFlsdVJfX1NCb1BRdTRBazJfd2Z4a3V4SzZTbFRGTGFQN0dBMzVkUGgwRXpETmlsX1g3Wllma0hnQWtDbktEeld0bGlKVzNWaWNDVHkyWHhtaFVqMG5TMFRld2lJR0EtWWNZVFVPNVpzcVlJaC1JTGtJMnRNeFJCWTRGZlFqMHhBN0Q0QU9UQ29NMzlrQkp3NGptVDJEZGN0ZVZQdzdUSXfSAewBQVVfeXFMT3hicDlvT1hyUnJzNUdlMmtqZ2dTdUdFMGZiMEVaY2hsdGVZR3pwUHhHTXp3akE4UUVJWWJyRU1LaUs4dEV4Z011N3N5NFA2Y3RrYUtRZTU0ejNQRU8tOEpydnFpemhZMUM4VlZXUDhQYkZ2VXgwa0RmQUcxQmRFYnRfd1Y0NUo3SUw2aFRDck40TUtiOUFmd1FIWmpFNG05Q3NZcFpidDFQUFhFY1NVbWV3Rkg1WEd4MFRSZE9RbHZCS0NWQ0tMUnFMd042c1ZRWDdmNzd4aTVGbzNPSjZSNTd2dmh3ZURTMExVdGY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdXN4YjJibEZrSzBGeVpxbW9lMHdzQ1dvMm9iMzU1cFh5emhKbHA3Z1VWVlVtZFRPdGhMR0dmNmlNdTRwSmxTV2taNEZIMUlWdWtMcFlsdVJfX1NCb1BRdTRBazJfd2Z4a3V4SzZTbFRGTGFQN0dBMzVkUGgwRXpETmlsX1g3Wllma0hnQWtDbktEeld0bGlKVzNWaWNDVHkyWHhtaFVqMG5TMFRld2lJR0EtWWNZVFVPNVpzcVlJaC1JTGtJMnRNeFJCWTRGZlFqMHhBN0Q0QU9UQ29NMzlrQkp3NGptVDJEZGN0ZVZQdzdUSXfSAewBQVVfeXFMT3hicDlvT1hyUnJzNUdlMmtqZ2dTdUdFMGZiMEVaY2hsdGVZR3pwUHhHTXp3akE4UUVJWWJyRU1LaUs4dEV4Z011N3N5NFA2Y3RrYUtRZTU0ejNQRU8tOEpydnFpemhZMUM4VlZXUDhQYkZ2VXgwa0RmQUcxQmRFYnRfd1Y0NUo3SUw2aFRDck40TUtiOUFmd1FIWmpFNG05Q3NZcFpidDFQUFhFY1NVbWV3Rkg1WEd4MFRSZE9RbHZCS0NWQ0tMUnFMd042c1ZRWDdmNzd4aTVGbzNPSjZSNTd2dmh3ZURTMExVdGY?oc=5)
+
+---
+
+### [Fiestas sin alcohol: el pedido de un exjugador de la Lepra para ayudar a una persona en recuperación - 617 News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXpwUnpMV0ZmT3RkYTJDRzZmN01LQk5BUjFmR195S3dvd0tDZjU2VC0tOE1LVjk5R093elQ4OHhUQjVDMmJRdkVLVUg0RWtkQjcycEpDVkduR3dlbWJHcm56MGtOU01fZ3owcDYteWQtdE5QT2wxTVpSVXBwc2hkSUhXVmhiV080T1ZLcWNWYURMSDJ3bXl4bzhHNk1uWG1HMVFCMVQyRllIOW5SWjBuQjZBREpuSHBU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [617 News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXpwUnpMV0ZmT3RkYTJDRzZmN01LQk5BUjFmR195S3dvd0tDZjU2VC0tOE1LVjk5R093elQ4OHhUQjVDMmJRdkVLVUg0RWtkQjcycEpDVkduR3dlbWJHcm56MGtOU01fZ3owcDYteWQtdE5QT2wxTVpSVXBwc2hkSUhXVmhiV080T1ZLcWNWYURMSDJ3bXl4bzhHNk1uWG1HMVFCMVQyRllIOW5SWjBuQjZBREpuSHBU?oc=5)
+
+---
+
+### [La Lepra ya tiene rival confirmado para la Fase 2 de la Copa Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW9kQTZtQWJLZVpoRGkyZE0zRk9xajZuRF8tMlJTSGEtMUxBRjZZR0gwak1aNkZGREQwYWNMZnhDb21nYTdNX2ktT0xMbHd0bmViZEt2VEZwZ1hLQnE3YjZBc3FQQ3IzREpUZnh2Mm9RT3dCZzRGTFJLT0FjcWIwM3RCSXo0QVRId0RZVy1ZNW9acmU3NWpFR3ozdVBYV3oxSV9DNENKTFZBY2NYa1HSAbMBQVVfeXFMUGFWbllnWENzUWY0NmI1alNjYzlWQ3R2ZjhVdTBfMVlOSTNHbkVDZWJKSjFsZ0pLYWZHSlloREh0YnNKN3I2UzhzNzV6QzFETk1DejBIVm1kaWVvdzcyZ05YeFlxc0Z3NXFDUTY3cldkckdhYzN2OFF1cXZrTHFIUHlvWWtRUEVtbXFrTDJCbjlFeDlHaGcxdFREQldoMUdVRVNCcGpEeGxwQktucGFuS0VQd00?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Diario Mendoza](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW9kQTZtQWJLZVpoRGkyZE0zRk9xajZuRF8tMlJTSGEtMUxBRjZZR0gwak1aNkZGREQwYWNMZnhDb21nYTdNX2ktT0xMbHd0bmViZEt2VEZwZ1hLQnE3YjZBc3FQQ3IzREpUZnh2Mm9RT3dCZzRGTFJLT0FjcWIwM3RCSXo0QVRId0RZVy1ZNW9acmU3NWpFR3ozdVBYV3oxSV9DNENKTFZBY2NYa1HSAbMBQVVfeXFMUGFWbllnWENzUWY0NmI1alNjYzlWQ3R2ZjhVdTBfMVlOSTNHbkVDZWJKSjFsZ0pLYWZHSlloREh0YnNKN3I2UzhzNzV6QzFETk1DejBIVm1kaWVvdzcyZ05YeFlxc0Z3NXFDUTY3cldkckdhYzN2OFF1cXZrTHFIUHlvWWtRUEVtbXFrTDJCbjlFeDlHaGcxdFREQldoMUdVRVNCcGpEeGxwQktucGFuS0VQd00?oc=5)
+
+---
 
 ### [Gimnasia goleó a la Lepra, se quedó con el clásico y va por la corona del fútbol femenino - Los Andes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0luOFB0WE5Md1hOTVpPLWtZcmhBQkZSdVVSRGFPWFJWMlhhdndfblljaUtIVmM5SUxLX3NXS0tIT29iaTYzUDZQaWJXUzhXY1MwVVhfNkd1TG1lcnNoWXJlanJqOEQwLXJ5VjFTRGNyQWVaVWpRd3AtakNNdmxHR3pmbGdXRWZORUFWTjVUd0lMaXl3eldfaEJXQ085Y04wcnZ4cFlWNF9IdWlEYlp2bEhNQU5nMmpCbWZYc2YwdE0xUQ?oc=5)
 

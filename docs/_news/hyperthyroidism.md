@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertiroidismo (hyperthyroidism)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertiroidismo (hyperthyroidism). 1 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertiroidismo (hyperthyroidism). 2 noticias, 7 medicamentos relacionados."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Hipertiroidismo (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertiroidismo (hyperthyroidism)?">
-<strong>Hipertiroidismo (hyperthyroidism)</strong> tiene actualmente <strong>1 noticias</strong> y 7 medicamentos relacionados.
+<strong>Hipertiroidismo (hyperthyroidism)</strong> tiene actualmente <strong>2 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne las últimas noticias de salud sobre «Hipertiroidismo» y e
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Novedoso método para calcular la dosis justa en el tratamiento del hipertiroidismo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5)
+
+2026-12-13
+
+Fuente: [Telégrafo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5)
+
+---
 
 ### [Tras muchos años de hipertiroidismo, el bocio se extendió profundamente en la cavidad torácica.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0xvR3g3ZGlReHl3M0phY2tzRWdRSVpRTjJyNDdOTmFQb09Pb2IzUk5UdFhmdGNnYzN2VVRmdGdYVlF4ZlA2dnF4cE1Ha0V0MVhjNmRLOVVfWFlJN05DVE1oM3pGbnpScFlZWEZRdXZTT1VYbjUxd0pPUkN6cjA2Vy03Q0Nyek9VWHdQQg?oc=5)
 

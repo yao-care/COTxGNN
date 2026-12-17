@@ -88,12 +88,12 @@
     {
       "url": "/news/amantadine/",
       "title": "Noticias sobre Amantadine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 42
+      "count": 50
     }
   ],
   "/drugs/amikacin/": [
@@ -117,7 +117,7 @@
     {
       "url": "/news/aminofilina/",
       "title": "Noticias sobre Aminofilina",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/migraine-disorder/",
@@ -132,19 +132,19 @@
     {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amiodarone/": [
     {
       "url": "/news/amiodarone/",
       "title": "Noticias sobre Amiodarone",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/amlodipine/": [
@@ -228,12 +228,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
-      "count": 18
+      "count": 24
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -262,12 +262,12 @@
     {
       "url": "/news/articaina/",
       "title": "Noticias sobre Articaina",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/allergic-asthma/",
@@ -357,6 +357,11 @@
       "count": 5
     },
     {
+      "url": "/news/mantle-cell-lymphoma/",
+      "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
+      "count": 1
+    },
+    {
       "url": "/news/hodgkins-lymphoma/",
       "title": "Noticias sobre Linfoma de Hodgkin (hodgkins lymphoma)",
       "count": 1
@@ -429,7 +434,7 @@
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -446,12 +451,12 @@
     {
       "url": "/news/bosentan/",
       "title": "Noticias sobre Bosentan",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/bromazepam/": [
@@ -506,12 +511,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "Noticias sobre Cabazitaxel",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cabergoline/": [
@@ -796,19 +801,19 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     }
   ],
   "/drugs/clofazimine/": [
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre malaria",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/clomipramine/": [
@@ -1308,12 +1313,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Noticias sobre Entacapone",
-      "count": 43
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -1354,12 +1359,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     }
   ],
   "/drugs/ethambutol/": [
@@ -1548,7 +1553,7 @@
     {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1567,12 +1572,12 @@
     {
       "url": "/news/fluorescein/",
       "title": "Noticias sobre Fluorescein",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fluorouracil/": [
@@ -1621,6 +1626,13 @@
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
       "count": 2
+    }
+  ],
+  "/drugs/gilteritinib/": [
+    {
+      "url": "/news/gilteritinib/",
+      "title": "Noticias sobre Gilteritinib",
+      "count": 1
     }
   ],
   "/drugs/glucagon/": [
@@ -1975,7 +1987,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2153,7 +2165,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2170,7 +2182,7 @@
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2204,12 +2216,12 @@
     {
       "url": "/news/metronidazole/",
       "title": "Noticias sobre Metronidazole",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre Miasis (myiasis)",
-      "count": 4
+      "count": 8
     }
   ],
   "/drugs/miconazole/": [
@@ -2569,12 +2581,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "Noticias sobre Palbociclib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/palonosetron/": [
@@ -2692,12 +2704,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/bronchitis/",
@@ -2721,12 +2733,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
-      "count": 30
+      "count": 36
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2787,12 +2799,12 @@
     {
       "url": "/news/primaquine/",
       "title": "Noticias sobre Primaquine",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre Miasis (myiasis)",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/wound-myiasis/",
@@ -2804,7 +2816,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2817,13 +2829,13 @@
       "count": 7
     },
     {
-      "url": "/news/tendinitis/",
-      "title": "Noticias sobre tendinopatía (tendinitis)",
-      "count": 1
-    },
-    {
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 2
+    },
+    {
+      "url": "/news/tendinitis/",
+      "title": "Noticias sobre tendinopatía (tendinitis)",
       "count": 1
     },
     {
@@ -2865,12 +2877,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Noticias sobre Rasagiline",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 42
+      "count": 50
     }
   ],
   "/drugs/regorafenib/": [
@@ -2899,7 +2911,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -2911,12 +2923,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 16
+      "count": 22
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/sclerosing-cholangitis/",
@@ -2950,12 +2962,12 @@
     {
       "url": "/news/rifapentine/",
       "title": "Noticias sobre Rifapentine",
-      "count": 13
+      "count": 19
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 13
+      "count": 19
     }
   ],
   "/drugs/risankizumab/": [
@@ -2981,12 +2993,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "Noticias sobre Rivaroxaban",
-      "count": 47
+      "count": 50
     },
     {
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
-      "count": 47
+      "count": 50
     }
   ],
   "/drugs/rivastigmine/": [
@@ -3018,16 +3030,23 @@
       "count": 7
     }
   ],
+  "/drugs/ruxolitinib/": [
+    {
+      "url": "/news/ruxolitinib/",
+      "title": "Noticias sobre Ruxolitinib",
+      "count": 1
+    }
+  ],
   "/drugs/safinamide/": [
     {
       "url": "/news/safinamide/",
       "title": "Noticias sobre Safinamide",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
-      "count": 42
+      "count": 50
     }
   ],
   "/drugs/salbutamol/": [
@@ -3155,12 +3174,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 30
+      "count": 31
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -3494,12 +3513,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 11
+      "count": 18
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 11
+      "count": 17
     }
   ],
   "/drugs/ziprasidone/": [
