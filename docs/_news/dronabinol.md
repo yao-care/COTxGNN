@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronabinol. 9 indicaciones predichas."
 permalink: /news/dronabinol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Dronabinol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronabinol?">
-<strong>Dronabinol</strong> tiene actualmente <strong>22 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronabinol</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 <p><a href="{{ '/drugs/dronabinol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (28)
+
+### [Hipermetropía: el defecto visual invisible que se esconde tras la fatiga y el dolor de cabeza](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdIR0xRanJ5SW1GNmZrY0ZXa2NsZHFVc2x1WlRFNXZoN21tMkFKTHhHMndHZUowUmJVYXRQQVN5eEtKMWpQTGRIMkVQb0VRMHE0eVlsMzFrOGdpcXdHcHJ4ck8xd0c4czQ0cTZRd2pLbmRpekdmbHVTbnBHaVdKLVhaOVdzZkhzV3FrVmZWdkdZU3hBX0k3OElWcmRaSnZ5V2NPclNIWm9id9IBrwFBVV95cUxQUWtPODY4ZWRMMU1uSGhiZnU3RTdHRG1ISVVleGNhT3ZldmMwVl9IdjdUS1dFUGkwUElXS01nUWd6eW8yNk4tby11Q0pHU2FzeHRCUjJ4OE9uaW1hQ2REaW9QNzlCR0dDMWRqU0p6WUdYZnBQb1I5cDJBN3Zjc1FzcWNoSUpPSF9JQ0UwQ1JUbTRaQ1hLVUdES2tkYmdMV1pDeEx0ZzJfV3gydzUzeGx3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdIR0xRanJ5SW1GNmZrY0ZXa2NsZHFVc2x1WlRFNXZoN21tMkFKTHhHMndHZUowUmJVYXRQQVN5eEtKMWpQTGRIMkVQb0VRMHE0eVlsMzFrOGdpcXdHcHJ4ck8xd0c4czQ0cTZRd2pLbmRpekdmbHVTbnBHaVdKLVhaOVdzZkhzV3FrVmZWdkdZU3hBX0k3OElWcmRaSnZ5V2NPclNIWm9id9IBrwFBVV95cUxQUWtPODY4ZWRMMU1uSGhiZnU3RTdHRG1ISVVleGNhT3ZldmMwVl9IdjdUS1dFUGkwUElXS01nUWd6eW8yNk4tby11Q0pHU2FzeHRCUjJ4OE9uaW1hQ2REaW9QNzlCR0dDMWRqU0p6WUdYZnBQb1I5cDJBN3Zjc1FzcWNoSUpPSF9JQ0UwQ1JUbTRaQ1hLVUdES2tkYmdMV1pDeEx0ZzJfV3gydzUzeGx3?oc=5)
+
+---
+
+### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5); “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
+### [Dean Huijsen, un nuevo dolor de cabeza para José Mourinho en Real Madrid](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Bc2d0aThxdll3ckR4S3hfRFhlcTduUTB2ZVotak1LdEpOeElGM2k4VFdYU045SnU0ZkhZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Bc2d0aThxdll3ckR4S3hfRFhlcTduUTB2ZVotak1LdEpOeElGM2k4VFdYU045SnU0ZkhZ?oc=5)
+
+---
+
+### [¿Experimenta dolor de cabeza y mareos? Cuidado, puede ser intoxicación con monóxido - Norte de Ciudad Juárez](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFkwb2VqN2syTlFheTQzc0Jncl9ldDJ4MGJ5dG1yUGlseEQ1V0o1ZXhSdE1LTV9yRHQxdlRieF9VVDBPUW4wMVp6VktYOUJDcGpnVUo4bDk2M0dkdXg2dnlrU0xlc3ZjUlB6bDBaVS11NmtYcmJxNlFNTUs3TlhtcV9LTG9hX0JMUkhQU0otTWs0a2Z5NFJoY21SUVBaRWsycG13R2doWUU?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Norte de Ciudad Juárez](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFkwb2VqN2syTlFheTQzc0Jncl9ldDJ4MGJ5dG1yUGlseEQ1V0o1ZXhSdE1LTV9yRHQxdlRieF9VVDBPUW4wMVp6VktYOUJDcGpnVUo4bDk2M0dkdXg2dnlrU0xlc3ZjUlB6bDBaVS11NmtYcmJxNlFNTUs3TlhtcV9LTG9hX0JMUkhQU0otTWs0a2Z5NFJoY21SUVBaRWsycG13R2doWUU?oc=5)
+
+---
+
+### [Cuándo un dolor de cabeza es señal de emergencia médica grave - El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ2JxS3RSRkZpOGVlYno3ejFYcVBDd0ltZzdiS0kyaE1ydkVBSS1QbW1kNk5IRDdhMkVzZkxXVmhJQlRMRWpLNHpyT2N2NGJURm1Za3E3NEVKemlyYjVuRnRSelVUN2N4V1d5a01IOHZXUWZvWWZ2X21lcnhDUElwRThoT3dTWWtncmdLSmZSVnpMdUZPWEhpN0NZVnlUZGw3SEZzTTBEZ3gzejhWa2pSS1hv?oc=5)
+
+2026-12-15 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ2JxS3RSRkZpOGVlYno3ejFYcVBDd0ltZzdiS0kyaE1ydkVBSS1QbW1kNk5IRDdhMkVzZkxXVmhJQlRMRWpLNHpyT2N2NGJURm1Za3E3NEVKemlyYjVuRnRSelVUN2N4V1d5a01IOHZXUWZvWWZ2X21lcnhDUElwRThoT3dTWWtncmdLSmZSVnpMdUZPWEhpN0NZVnlUZGw3SEZzTTBEZ3gzejhWa2pSS1hv?oc=5)
+
+---
+
+### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
+
+---
 
 ### [Infosalus.- La Fundación contra la Hipertensión Pulmonar concede nuevas aportaciones para impulsar los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
 

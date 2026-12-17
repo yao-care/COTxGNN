@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/hematopoietic-and-lymphoid-system-neoplasm/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)?">
-<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer hematológico (hematopoietic and lymphoid system neoplasm)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,29 @@ Esta página reúne las últimas noticias de salud sobre «cáncer hematológico
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Tres familias usaron el piso para cáncer hematológico en Vigo](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkh1aE52bnhaajRLc0J6MVNOZEN1aVlYNHpzMUxHMWhMLTRxcHNoTVlSX19kbkdMWWdTa3h4WFJSSDhxU29Na19xQkpVdVhHNWFpeTlUaGRxV2xDRnQwRWtQVjdncE1PSXVyemtVV2NvdW9OU2prQ3QxWXA0Y19tRDRNUWd2WE9LQXp2M2ZBcm8?oc=5)
+
+2026-12-16
+
+Fuente: [Atlántico](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkh1aE52bnhaajRLc0J6MVNOZEN1aVlYNHpzMUxHMWhMLTRxcHNoTVlSX19kbkdMWWdTa3h4WFJSSDhxU29Na19xQkpVdVhHNWFpeTlUaGRxV2xDRnQwRWtQVjdncE1PSXVyemtVV2NvdW9OU2prQ3QxWXA0Y19tRDRNUWd2WE9LQXp2M2ZBcm8?oc=5)
+
+---
 
 ### [AbbVie presenta nuevos datos de investigación en cinco tipos de cáncer hematológico en ASH 2026 - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
 
 2026-12-14
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
+
+---
+
+### [La vida después de un cáncer hematológico: "La atención a los supervivientes no se está haciendo bien"](https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1dCUTFXSURLWXpkeXJSNkdGRWVEbEpRMnRObHVIRUZHdGMwWl9Gajd2UjgxUFl1TkN4S1BrbVRtV3RZNVZpc1BMQ3ZYOWZBTlpncE1FR3ZicUNqVW8yUERZZEtYX1UwVVZ4a2UtT1dKaFVEUDRMRzRraGpja29UNkxqb0hzNjlxa254QlJzb29tdktuOHdRMEhlT19WLWZkMW5JZ0VQQW1veVFLeWsyYmJVVFFVVjFtZjdXV1RsTGpWc3BtT1pn?oc=5)
+
+2026-12-10
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1dCUTFXSURLWXpkeXJSNkdGRWVEbEpRMnRObHVIRUZHdGMwWl9Gajd2UjgxUFl1TkN4S1BrbVRtV3RZNVZpc1BMQ3ZYOWZBTlpncE1FR3ZicUNqVW8yUERZZEtYX1UwVVZ4a2UtT1dKaFVEUDRMRzRraGpja29UNkxqb0hzNjlxa254QlJzb29tdktuOHdRMEhlT19WLWZkMW5JZ0VQQW1veVFLeWsyYmJVVFFVVjFtZjdXV1RsTGpWc3BtT1pn?oc=5)
 
 ---
 

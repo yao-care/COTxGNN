@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre ansiedad (anxiety)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ansiedad (anxiety). 38 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ansiedad (anxiety). 39 noticias, 1 medicamentos relacionados."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-17
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ansiedad (anxiety)?">
-<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>38 noticias</strong> y 1 medicamentos relacionados.
+<strong>ansiedad (anxiety)</strong> tiene actualmente <strong>39 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
 
 ### [Autoestima y ansiedad: Luis Gratch explica por qué todos tenemos una cuota de narcisismo y cómo reducirla puede cambiar la vida](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
 
@@ -117,6 +117,14 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3N
 2026-12-15
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
+
+### [José Abellán, cardiólogo, alerta sobre el infarto en las mujeres: "Merece mucho más la pena tragarse una crisis de ansiedad en urgencias que un infarto en casa"](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcW0zTWFncDJDV280UzZ4cWtTeHBJbk5qUUlsSmdIMUFxbFo1Q3Y4MGwxM2dsY2pzZUFmZk5OZ0RuSFhzTHFzbFVZaWlJYnZULXU0bFdRUmV3Zzk0VlJnRzM4WG5zdHZDcHhxa0hCdlMtVjFabFhIV1JCLXRDZ1ZhUGozbzFjZUt1d0xNVHpPdE1wc1FRZDJKcWFuMHpCd3lTeUVEb0hfX0FjdzNvdmRkbmRxb0dPNDhCWXBaR0tvaC14eTdTYU16eFNiZ0NZWVA4UEFROGlrWTlMYXV6SnJ2QkdaMEsycnFGVFI4VGU4YmMyR0ZuSENMdg?oc=5)
+
+2026-12-14
+
+Fuente: [HOLA](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcW0zTWFncDJDV280UzZ4cWtTeHBJbk5qUUlsSmdIMUFxbFo1Q3Y4MGwxM2dsY2pzZUFmZk5OZ0RuSFhzTHFzbFVZaWlJYnZULXU0bFdRUmV3Zzk0VlJnRzM4WG5zdHZDcHhxa0hCdlMtVjFabFhIV1JCLXRDZ1ZhUGozbzFjZUt1d0xNVHpPdE1wc1FRZDJKcWFuMHpCd3lTeUVEb0hfX0FjdzNvdmRkbmRxb0dPNDhCWXBaR0tvaC14eTdTYU16eFNiZ0NZWVA4UEFROGlrWTlMYXV6SnJ2QkdaMEsycnFGVFI4VGU4YmMyR0ZuSENMdg?oc=5)
 
 ---
 

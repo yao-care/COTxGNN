@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entacapone?">
-<strong>Entacapone</strong> tiene actualmente <strong>42 noticias</strong> y 10 indicaciones predichas.
+<strong>Entacapone</strong> tiene actualmente <strong>43 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Entacapone con las �
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (43)
 
 ### [Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
 
@@ -141,6 +141,16 @@ Fuente: [YouTube](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5INVZKcWtGV
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [La FM](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZdk9WdU1qUGhTc21SVlNwODAwRFBtY3piWGh6eDkxR1JiUVVpNThEbWEwRjRPdEk2NHdEbzNmQUxJbWFJMy1sVkhubnEwZEJpaEVEcmF2Tjh3cFhES201WXZ1ejl6UGJvM2tPdmZhSnRFRXg2aWo5MElKLVVQR2tHdGV3Q2FHaE1NSGVMSmV4Zm1PTVNYYWJsckIzakgySVFjRmppYWhiOVVMZGloX3JFWWNpcFd3RjR6MW1zY2U5VTRyNkHSAcYBQVVfeXFMTTZtQlBhRHRfX2pUY1dNbndQWkphdTgza1U0VW5vMFppbFZvbG1OUTFXRDhoaTRMQVE4bVd1T2FvYWxSVVBYWlgzbmxkQTByMGg0NEdBUXNyUDU1Uk56Nkk3WjJtY0g2VEdIVXh6TjZlV081SEIzQnRuSHVoMFNRMXB6Y0k1czBPanE4NTJYNmZUdW9iRkw1dUpIcGVueHJOTmRNd25JbTlCUndLWmNVc0lyY093eW1lU1BwaktkbjBUd3FZOER3?oc=5)
+
+---
+
+### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">demencia con cuerpos de Lewy</span>
+
+<span class="news-basis">Relación: “demencia con cuerpos de Lewy” → indicación predicha «Lewy body dementia» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
 
 ---
 

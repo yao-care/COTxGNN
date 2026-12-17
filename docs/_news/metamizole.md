@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 
 ## Noticias relacionadas (50)
 
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+---
+
+### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
 ### [Golpe a la extorsión: enviaron a la cárcel a integrantes de La Oficina que amenazaban a deudores de “gota a gota” en el Eje Cafetero y el Valle](https://news.google.com/rss/articles/CBMikwJBVV95cUxNM1dSRG02ODJheXdxVV8zSTNCeGF2bUZCRUlOWTU4TXZuQnE2aVRwVGE0cVFiQWJFTU4tMHB0cjJFenR3VzQta3F5M001bThlaUxCYlU0NEJ6LUdKM2diZ0c4SDBqbFhFMVVjTHhEWFRENnNjQjlLYXZVbjFrdlRxbjVHa2VKeWVUbU9CdjR6cktVSXJ4aW9uNzJPMHprd1h2aDZGRTM0amRuSzJTRTRmMW5WbVItajh5cEFMZ3ZBekFOVUZnSHl2N1JIdU5rMEZuQjZJcWMxOFRIVTFiMGM5dTJjX3h0cUpJeEVEYmtVeVN3dXd4TFhycnZlSTdLcTU1U1ljb0JfMXNHZVBDdVJ0bTQ1Z9IBrgJBVV95cUxQcktUSng5MnktMHlXWjZhSXpJcXVJWjM1U3JRWDlDVml5eVM5LVhoZWN5QzBqU18tWUZfcXZNajZOSWxfZFJZSmc0T3hKaXhFVDhTUEtEcDRuZW1jWGRVVnkzWVVSMVREUU92TGx1X1NDOVVZMy1fcFczaDAxRU5ISVVTVkQxUFZfcVFURlhRd1l3SG90b2lESXFST0RNZWhzY0J1eDUwS2JtQkFZWmR4ci00Tzc3bmxpZDVBWTdVVTlmT0N3T0NUM0ZlMWU0Z2V0ODZpaTRyT2t0VmYxU0NYT3E4MzU1aXFFNDlfZlgzYUFtUjVRQnlxVHV3dU5IcG1hN1B1V0tMc19ITjNfTE5IVDJDU0JWeXNPdW9hbm1hQWZkc2NUSG54Y3lCVDEzUQ?oc=5)
 
 2026-12-12 <span class="news-indication-tag">Gota</span>
@@ -520,26 +540,6 @@ Fuente: [Radio RSD](https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0hwMkN
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [El País](https://news.google.com/rss/articles/CBMigAJBVV95cUxNWkRtSUh6OVFtWlJvbjViSm1tbzJwRzFPZDVLbEQ5bTZoSTdaeXJjNWlNaW9oSWNwMER2aGdUX0FId3hYemI5YmVjRmhRVklxLU10R2ZqWE5XTjFsRkdESzFMTTRmY0ZaNDV0OTFLQ010eWgyeXB4aDBVNEk5N1BKQzB3RU1uRi1haXMzM1RWYUpXbHVVUTBEYWUwT1NBWDN5ZEpaMzRzQV9HTUc1OFpmcU1GdTlpdC1tcUdxNXdDTjBjYUQxb1VOUTVOMWtPX2o4bFZGNDlxQndOTFZISEE4b0swN2RNUlI2bHJ1SXNDTFNaT3NUWUtnU2ZlQi03bk8z0gGGAkFVX3lxTFBZVWZGZmlkdTZtZHQ3b0s4MHpDRzN2RXpOVnRPVlF6SmZjbkdIMGIyWU84REVOeEU1ZkF1eHl4Mmp4d3BZcHJJVlhnNElQOURjdGFndnJub2s1WkhjRjM3R29qV3JNbi12MHB4d2NyM2lqZUdXU3hIYS1jQVFWNzBhTXBGSHNRQjFibWwxOEVpSjBlTXpzVGxZM2xNN1h2SlZMSjF4UHFqTE93ZmNVdGxiOTByU0ttRUhmMWtJU25QMWhJNkFZVGlxOXZubjhsbmEzSHowOGoxanRtdE53M1E5MVJtRTVnb2p3X01mQzVlaXhRNXk5eXFEcEwxYllJZjFmWDBzYnc?oc=5)
-
----
-
-### [Despliegan operativo contra extorsiones y préstamos gota a gota en la Huasteca potosina - Reporte Noreste](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzdKU1dVZmlDNTJpWVc2Y19HcUdCZjJNLUJWdllkVFJqb2xQTzBBN3ctU3J2LTBKcEEwT3F3cEFqaklFOHVMaFY3U2owZFlWSVBIY2RXZjVpdURycTQ5cGlmWGJTWC1oUkFOSDBPWG9pQWc5dUVsYmhrS2FHWVVoNDc2emkxVUF1cGd0S2tlUmtWLWNOWUVuVjBKUXo5R3EwakdURkhyRDFKNURrUHVKWk1WOGFjRERBZVIxaEc4RzRjbURu0gHEAUFVX3lxTE03N0pTV1VmaUM1MmlZVzZjX0dxR0JmMk0tQlZ2WWRUUmpvbFBPMEE3dy1TcnYtMEpwQTBPcXdwQWpqSUU4dUxoVjdTajBkWVZJUEhjZFdmNWl1RHJxNDlwaWZYYlNYLWhSQU5IME9Yb2lBZzl1RWxiaGtLYUdZVWg0NzZ6aTFVQXVwZ3RLa2VSa1YtY05ZRW5WMEpRejlHcTBqR1RGSHJEMUo1RGtQdUpaTVY4YWNEREFlUjFoRzhHNGNtRG4?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Reporte Noreste](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzdKU1dVZmlDNTJpWVc2Y19HcUdCZjJNLUJWdllkVFJqb2xQTzBBN3ctU3J2LTBKcEEwT3F3cEFqaklFOHVMaFY3U2owZFlWSVBIY2RXZjVpdURycTQ5cGlmWGJTWC1oUkFOSDBPWG9pQWc5dUVsYmhrS2FHWVVoNDc2emkxVUF1cGd0S2tlUmtWLWNOWUVuVjBKUXo5R3EwakdURkhyRDFKNURrUHVKWk1WOGFjRERBZVIxaEc4RzRjbURu0gHEAUFVX3lxTE03N0pTV1VmaUM1MmlZVzZjX0dxR0JmMk0tQlZ2WWRUUmpvbFBPMEE3dy1TcnYtMEpwQTBPcXdwQWpqSUU4dUxoVjdTajBkWVZJUEhjZFdmNWl1RHJxNDlwaWZYYlNYLWhSQU5IME9Yb2lBZzl1RWxiaGtLYUdZVWg0NzZ6aTFVQXVwZ3RLa2VSa1YtY05ZRW5WMEpRejlHcTBqR1RGSHJEMUo1RGtQdUpaTVY4YWNEREFlUjFoRzhHNGNtRG4?oc=5)
-
----
-
-### [«Gota a gota» bajo la lupa en Juchitán: detienen a dos con registros de cobros - El Imparcial de Oaxaca](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzBJdUtlQ3ZvNDBoLURjWThTZDRPQWtkLXpYUVA2eW9VbWYxRURROVRWOTFzRUYweFVOa3JsaWhlcWFuSG8zQVFORU5HN2RkOG5Nak1xaTB2SUVYQ3o2bUp4dEdoWUFiYV9iYjBOT1ptMUNLcXJZZld2dFJIdzZoU1MxeEg0a0dBQjFpUTctOGU0b1ZMWDdVVGtsYXZjYThCampyU0VoaXhEWkpiMTJ1STNqRQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [El Imparcial de Oaxaca](https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzBJdUtlQ3ZvNDBoLURjWThTZDRPQWtkLXpYUVA2eW9VbWYxRURROVRWOTFzRUYweFVOa3JsaWhlcWFuSG8zQVFORU5HN2RkOG5Nak1xaTB2SUVYQ3o2bUp4dEdoWUFiYV9iYjBOT1ptMUNLcXJZZld2dFJIdzZoU1MxeEg0a0dBQjFpUTctOGU0b1ZMWDdVVGtsYXZjYThCampyU0VoaXhEWkpiMTJ1STNqRQ?oc=5)
 
 ---
 

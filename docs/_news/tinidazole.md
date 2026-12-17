@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazole. 10 indicaciones predichas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <li><strong>Indicaciones predichas (10)</strong>:<ul>
 <li>Vaginitis atrófica posmenopáusica (postmenopausal atrophic vaginitis)</li>
 <li>ulceration of vulva</li>
-<li>vulvar neoplasm</li>
+<li class="indication-matched">vulvar neoplasm<span class="indication-tag">📰 cáncer de vulva</span></li>
 <li>Enfermedad fibroquística de la mama (breast fibrocystic disease)</li>
 <li>AIDS</li>
 <li>apocrine adenosis of breast</li>
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
+
+### [Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vulva</span>
+
+<span class="news-basis">Relación: “cáncer de vulva” → indicación predicha «vulvar neoplasm» (L5)</span>
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
+
+---
 
 ### [Apple celebra 20 años de alianza con (RED) y lanza cinco productos para combatir el sida](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWRrRHFDYU1uY01fUXZnWEFhUERjVk0xSzVpdmdtM09ScE1rR285ckdIaUdjQkJKM3lNRWY2eDFXUFUwM1JzRlhvc21YNGNHOVdobVlOcENnVlBib2FGb19xVlRGckdrMVVyeEM5TnN3ZnBoSjVpb0d4Z2R0eDllbkloeFlrcUR1QWtLcnAyRU5nRWRVSUc3WA?oc=5)
 

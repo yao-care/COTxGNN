@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Articaina. 4 indicaciones predichas."
 permalink: /news/articaina/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Articaina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Articaina?">
-<strong>Articaina</strong> tiene actualmente <strong>48 noticias</strong> y 4 indicaciones predichas.
+<strong>Articaina</strong> tiene actualmente <strong>49 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Articaina con las ú
 <p><a href="{{ '/drugs/articaina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
+
+### [Los pacientes con gota desarrollan deformidades articulares e insuficiencia suprarrenal debido al uso de medicamentos no regulados.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXhsVVBYaXc3M1JCNVFIVk51c1VNV21xV29YckxYS3VtYld5TWRkdkcyeGFMOG9BRmIxRzdoOVFDRVhWam15T19ZdXp5VzJBN2pxelp2Vkk2RTJ5c1FfbmM4cTJWZXRNMnNJUDNuR3JERHRiVjVHTVNXOUtmYVVTRkdMTnlfMG1USjRKSGZ3Q2x3bE0?oc=5)
+
+---
 
 ### [Golpe a la extorsión: enviaron a la cárcel a integrantes de La Oficina que amenazaban a deudores de “gota a gota” en el Eje Cafetero y el Valle](https://news.google.com/rss/articles/CBMikwJBVV95cUxNM1dSRG02ODJheXdxVV8zSTNCeGF2bUZCRUlOWTU4TXZuQnE2aVRwVGE0cVFiQWJFTU4tMHB0cjJFenR3VzQta3F5M001bThlaUxCYlU0NEJ6LUdKM2diZ0c4SDBqbFhFMVVjTHhEWFRENnNjQjlLYXZVbjFrdlRxbjVHa2VKeWVUbU9CdjR6cktVSXJ4aW9uNzJPMHprd1h2aDZGRTM0amRuSzJTRTRmMW5WbVItajh5cEFMZ3ZBekFOVUZnSHl2N1JIdU5rMEZuQjZJcWMxOFRIVTFiMGM5dTJjX3h0cUpJeEVEYmtVeVN3dXd4TFhycnZlSTdLcTU1U1ljb0JfMXNHZVBDdVJ0bTQ1Z9IBrgJBVV95cUxQcktUSng5MnktMHlXWjZhSXpJcXVJWjM1U3JRWDlDVml5eVM5LVhoZWN5QzBqU18tWUZfcXZNajZOSWxfZFJZSmc0T3hKaXhFVDhTUEtEcDRuZW1jWGRVVnkzWVVSMVREUU92TGx1X1NDOVVZMy1fcFczaDAxRU5ISVVTVkQxUFZfcVFURlhRd1l3SG90b2lESXFST0RNZWhzY0J1eDUwS2JtQkFZWmR4ci00Tzc3bmxpZDVBWTdVVTlmT0N3T0NUM0ZlMWU0Z2V0ODZpaTRyT2t0VmYxU0NYT3E4MzU1aXFFNDlfZlgzYUFtUjVRQnlxVHV3dU5IcG1hN1B1V0tMc19ITjNfTE5IVDJDU0JWeXNPdW9hbm1hQWZkc2NUSG54Y3lCVDEzUQ?oc=5)
 

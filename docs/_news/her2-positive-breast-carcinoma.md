@@ -1,0 +1,48 @@
+---
+layout: default
+title: "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma). 1 noticias, 4 medicamentos relacionados."
+permalink: /news/her2-positive-breast-carcinoma/
+last_modified_at: 2026-12-17
+---
+
+# Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)?">
+<strong>cáncer de mama HER2 positivo (her2 positive breast carcinoma)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «cáncer de mama HER2 positivo» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/larotrectinib/' | relative_url }}">Larotrectinib</a></li>
+<li><a href="{{ '/drugs/maraviroc/' | relative_url }}">Maraviroc</a></li>
+<li><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">Ocrelizumab</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (1)
+
+### [El Clínic-IDIBAPS inicia un ensayo clínico con una terapia CAR-T académica para el cáncer de mama HER2 positivo avanzado - Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+2026-12-16
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

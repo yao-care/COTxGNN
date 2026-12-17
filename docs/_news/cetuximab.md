@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cetuximab. 10 indicaciones predichas."
 permalink: /news/cetuximab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Cetuximab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cetuximab?">
-<strong>Cetuximab</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Cetuximab</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Cetuximab con las ú
 <p><a href="{{ '/drugs/cetuximab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGd0LU54Sk5CM2VJblFKQ0hHUDBoTlZodzlwRmc4WTRrRnBfX05MaXZ1MTgyd2pLc3RzdTRsYmpIUkcyV05UZFg2YmFPX2hrbGZTTkNRakdkSXppSXdxdFBwamlGVmt2Tk5HbllvMXhLcWZFYjlQd2V5TFFrcXZLMDVyV1BPTzdFaTdESVkyYTIxYnY5SGF0Rm9aRVJtNDdYaHlCT2dPcW5ES3JFM0NtMDNuaTQ0MHZCRThoaVVn0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">lesiones precancerosas</span>
+
+<span class="news-basis">Relación: “lesiones precancerosas” → indicación predicha «Neoplasia premaligna (pre-malignant neoplasm)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGd0LU54Sk5CM2VJblFKQ0hHUDBoTlZodzlwRmc4WTRrRnBfX05MaXZ1MTgyd2pLc3RzdTRsYmpIUkcyV05UZFg2YmFPX2hrbGZTTkNRakdkSXppSXdxdFBwamlGVmt2Tk5HbllvMXhLcWZFYjlQd2V5TFFrcXZLMDVyV1BPTzdFaTdESVkyYTIxYnY5SGF0Rm9aRVJtNDdYaHlCT2dPcW5ES3JFM0NtMDNuaTQ0MHZCRThoaVVn0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
+
+---
 
 ### [Estudian biomarcadores para identificar lesiones precancerosas - Plano Informativo](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEphZ1VPcUVYNzl3LUlSSm9TWHNYazRHNnZJRF81QUVzUm53U3hGbFh4QWFtdG9rUm8yRFJWX2FBQUFyRFpqWGtpXzg3TGxURzhTaTV5SU1DUjlUdms2U0V2Tlk5YUpwSEUzX1NSd0xmbmFndmM5TUd5ekFXMzdoV0R2ajZQNWZKTTJBNHdsR0NuT3hXWFhUZnJnaXNYUlUw?oc=5)
 

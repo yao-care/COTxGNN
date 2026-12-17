@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>20 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (27)
+
+### [Advertencia sobre el riesgo de accidente cerebrovascular en personas mayores durante el clima frío.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
+
+2026-12-16 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
+
+---
+
+### [Susan Boyle recupera su voz tras sufrir un derrame cerebral](https://news.google.com/rss/articles/CBMickFVX3lxTE8tTFdVeDRoRno3TGhJSVlxUFdPWHlOVUpmdEExZ0RWeElNX3FfcjI5Y0hWV1I0Z0MwMW9tTkJDbUQ4WWdWenJpU2JvYXphTHBLWkJVR3VycUt1eG5Bd2xYXzlKeUNuNXREaE9YQUR5NnJXUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMickFVX3lxTE8tTFdVeDRoRno3TGhJSVlxUFdPWHlOVUpmdEExZ0RWeElNX3FfcjI5Y0hWV1I0Z0MwMW9tTkJDbUQ4WWdWenJpU2JvYXphTHBLWkJVR3VycUt1eG5Bd2xYXzlKeUNuNXREaE9YQUR5NnJXUQ?oc=5)
+
+---
+
+### [“Todos por Damián Noble”: abren campaña solidaria para ayudar al necochense que sufrió un derrame cerebral - TSN Necochea](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWXlWS1BfVzBBejYtUklaSnVHb0Naamc0SWstT05PTllPcmlUVXVfdllxMnVLRGcyQUVocGdkMUd1UTBfbWh3TEJnZTdvdEczQktVMkgycUVKenp1QU1XSlJlVEtwZnFEeFdEZEZBR1FhcjNpMFFqdlpoVkVUTlFuZXk0T1hvelhNY0g3YXppZm9xT1VoTkJobjFwVkwtU0dJZ3p2UW4zVlBDOVJ1a0l1NmFxMVpCV0QyODV0MmxTdWd2NEEyWnZOTVZZUjVyVl9fei1zS1FUUEoyRFJCbGJjYVN3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [TSN Necochea](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWXlWS1BfVzBBejYtUklaSnVHb0Naamc0SWstT05PTllPcmlUVXVfdllxMnVLRGcyQUVocGdkMUd1UTBfbWh3TEJnZTdvdEczQktVMkgycUVKenp1QU1XSlJlVEtwZnFEeFdEZEZBR1FhcjNpMFFqdlpoVkVUTlFuZXk0T1hvelhNY0g3YXppZm9xT1VoTkJobjFwVkwtU0dJZ3p2UW4zVlBDOVJ1a0l1NmFxMVpCV0QyODV0MmxTdWd2NEEyWnZOTVZZUjVyVl9fei1zS1FUUEoyRFJCbGJjYVN3?oc=5)
+
+---
+
+### [Campaña solidaria por un necochense internado en Mar del Plata tras un derrame cerebral - Diario Necochea](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXpVUDRXd0I4VGo0S0N6cjYwQThHMkJwM1NpNjdaUG54RS1KTWloOTNPbnY4N3hqbHU3cEpFeHl0Z0lHbE1yNERGQUhQNGFVV1dZc2pvNVB4ekQ5T3BnRkJxeVVqb2FhWmk3cEtFaGtDclBudDJpbFM4WnlkVlFOTzAxb25yZ3FoNmRDc0pyZDJEWVFVR3NxQy12bHdDMUFfbG1VNnJXQVBJcVhVUEpwNU8zeEh5Q2d1SnZsVnA2dldGMEh0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Diario Necochea](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXpVUDRXd0I4VGo0S0N6cjYwQThHMkJwM1NpNjdaUG54RS1KTWloOTNPbnY4N3hqbHU3cEpFeHl0Z0lHbE1yNERGQUhQNGFVV1dZc2pvNVB4ekQ5T3BnRkJxeVVqb2FhWmk3cEtFaGtDclBudDJpbFM4WnlkVlFOTzAxb25yZ3FoNmRDc0pyZDJEWVFVR3NxQy12bHdDMUFfbG1VNnJXQVBJcVhVUEpwNU8zeEh5Q2d1SnZsVnA2dldGMEh0?oc=5)
+
+---
+
+### [Le hallan al príncipe Masahito un ictus en consulta - Diario de Yucatán](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx3RXlkcjVlY1FKWFZBZUxfd0JBcUJuZ3hmLWRpdlpGM1RrT2tqa0wtT0pqU0M1YTdaYURTOWtLVDItcWtYWHo4Z0tqZEk0N05aZFlORlp0ZzRDRVhyS3NIU2RfV2RKX1JMTy1jRzJRRTg1WWJMaXdxN0Z4YVc2VnhaLXY1WlhlRGxNcHJ1T21JOWFnVnJYc0JfUUVOVHktMThr?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx3RXlkcjVlY1FKWFZBZUxfd0JBcUJuZ3hmLWRpdlpGM1RrT2tqa0wtT0pqU0M1YTdaYURTOWtLVDItcWtYWHo4Z0tqZEk0N05aZFlORlp0ZzRDRVhyS3NIU2RfV2RKX1JMTy1jRzJRRTg1WWJMaXdxN0Z4YVc2VnhaLXY1WlhlRGxNcHJ1T21JOWFnVnJYc0JfUUVOVHktMThr?oc=5)
+
+---
+
+### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
+
+2026-12-15 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
+
+---
 
 ### [Los nuevos medicamentos genéricos para prevenir el ictus pueden ahorrar 200 millones anuales al sistema sanitario - El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
 
@@ -60,6 +120,16 @@ Fuente: [El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUx
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+---
+
+### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">demencia con cuerpos de Lewy</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
 
 ---
 

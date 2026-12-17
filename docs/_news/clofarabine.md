@@ -42,6 +42,106 @@ Esta página combina las indicaciones predichas por IA para Clofarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [Predicción del horóscopo para Cáncer hoy, jueves 17 de diciembre de 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
+
+---
+
+### [Qué puede detectar (y qué no) el test de sangre del cáncer que avala Estados Unidos - EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
+
+---
+
+### [Los oncólogos no recomiendan el test para detectar el cáncer en la sangre que EE.UU. ha aprobado - La Vanguardia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckE2bHBWOWdfemU5RmY0Vy1wSmtSSHFZbFRjRTdYdFZoNzZSNzBMaVZhRzUxY05Zd2t4ZGtoQ3ZvelNPWHB2YUxhbUJOUnBiR0hTb0ktVmFPM19iakFDLUpUS1dFMHZkQkV3WVpPZExBWE13ZWl3TkhuNTJYS05CUTUzaHBENHd3cTRnNXg5QmVsa1lzcGtvQjdTZ2U0SGtZc2IzcHhhUEh2Zy0zRnI1cG4xbjhsNktkc01namVzS0VhQdIBxwFBVV95cUxQMHRmaVkyeTRoalNVZ2FQZXFtQUVPaVZ2TllSb3I3ZUVpV0JlUzRPVUExVi1xVjI2Vkx2T3E4VzdmQ09uTU55b2pjcHEtb29JZnZHVmtKN0RSRGJmNXA0VHpKX29FNm5UOWxCNDA2X0FmcldxdnJteENkQ1NicW9sMWl4MU4xeXR1YnpIOUw2a1NOSVduLVFpd1ByNjNMaXB1RE52NElvUkVJTVRJbW9qemVqd01EUmJpWm5YWG5meGd1eVd1U01N?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckE2bHBWOWdfemU5RmY0Vy1wSmtSSHFZbFRjRTdYdFZoNzZSNzBMaVZhRzUxY05Zd2t4ZGtoQ3ZvelNPWHB2YUxhbUJOUnBiR0hTb0ktVmFPM19iakFDLUpUS1dFMHZkQkV3WVpPZExBWE13ZWl3TkhuNTJYS05CUTUzaHBENHd3cTRnNXg5QmVsa1lzcGtvQjdTZ2U0SGtZc2IzcHhhUEh2Zy0zRnI1cG4xbjhsNktkc01namVzS0VhQdIBxwFBVV95cUxQMHRmaVkyeTRoalNVZ2FQZXFtQUVPaVZ2TllSb3I3ZUVpV0JlUzRPVUExVi1xVjI2Vkx2T3E4VzdmQ09uTU55b2pjcHEtb29JZnZHVmtKN0RSRGJmNXA0VHpKX29FNm5UOWxCNDA2X0FmcldxdnJteENkQ1NicW9sMWl4MU4xeXR1YnpIOUw2a1NOSVduLVFpd1ByNjNMaXB1RE52NElvUkVJTVRJbW9qemVqd01EUmJpWm5YWG5meGd1eVd1U01N?oc=5)
+
+---
+
+### [Cáncer, horóscopo del jueves 17 de diciembre de 2026: escucha antes de buscar soluciones](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG1HMm11WUhkMkhzamtpdFN0c0drY1NVUlAycl9QWmNyRzd4Sm1renNXVzIxM2JYQ0FRdUZxVTA3VzdZQWYxTUh1TDZyZWxYZEh5cWpDVElZd1hxd3piSDUtell1cWZfWEFxQmJRZkVyQ0FuWXQ3S0p0SkJHWkRHNGJWU1lSdDBtcC1OZnVadTJmUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG1HMm11WUhkMkhzamtpdFN0c0drY1NVUlAycl9QWmNyRzd4Sm1renNXVzIxM2JYQ0FRdUZxVTA3VzdZQWYxTUh1TDZyZWxYZEh5cWpDVElZd1hxd3piSDUtell1cWZfWEFxQmJRZkVyQ0FuWXQ3S0p0SkJHWkRHNGJWU1lSdDBtcC1OZnVadTJmUQ?oc=5)
+
+---
+
+### [Horóscopo 17 de diciembre de 2026 de Cáncer](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXBQd3h2T09YMFZPSENsMzNwSWtWTWxYcjhtRVpkT2lKY0Y2bWVQSlNhLS1vdThhaHRtcDQ0a3lGMUNMSmJSWWlhdkdUV094S0FxcHZ6YUc1MzJRUUlMX0hOcElPTFhXeXhFNVN0S1ZWVVlFQzRXdUp6NmRnOGp2cy1YYWZkWk5RcTVRRGxXa0I1VDVqRDI0YkR3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXBQd3h2T09YMFZPSENsMzNwSWtWTWxYcjhtRVpkT2lKY0Y2bWVQSlNhLS1vdThhaHRtcDQ0a3lGMUNMSmJSWWlhdkdUV094S0FxcHZ6YUc1MzJRUUlMX0hOcElPTFhXeXhFNVN0S1ZWVVlFQzRXdUp6NmRnOGp2cy1YYWZkWk5RcTVRRGxXa0I1VDVqRDI0YkR3?oc=5)
+
+---
+
+### [Un solo análisis de sangre para rastrear cien tipos de cáncer. ¿Está España preparada? - Artículo 14](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlZ6VlBPYW9vSHl1LTBESVUyREp2YTBIYkF4MTk0aUtQaGl6YVFtS2lFOVkxaG5qbEVISmRjcFlQMmNWajUyMmVNMkVMT3FPWGpEV2d6Q1VqdUl2WXQ5VllKclBOQU5tMFBxeTZ4MlhYMkNta0FiNXZIS0JhQkxXcWM5eElVMHJoSGZVNzVnMHBUQ0RsSTQtLWRDdGZDZDJYT1FMbGhrOE5GSUI4TktFTGhxdlV1bG9kSGxTV293RXVwbGZvMU9EeQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlZ6VlBPYW9vSHl1LTBESVUyREp2YTBIYkF4MTk0aUtQaGl6YVFtS2lFOVkxaG5qbEVISmRjcFlQMmNWajUyMmVNMkVMT3FPWGpEV2d6Q1VqdUl2WXQ5VllKclBOQU5tMFBxeTZ4MlhYMkNta0FiNXZIS0JhQkxXcWM5eElVMHJoSGZVNzVnMHBUQ0RsSTQtLWRDdGZDZDJYT1FMbGhrOE5GSUI4TktFTGhxdlV1bG9kSGxTV293RXVwbGZvMU9EeQ?oc=5)
+
+---
+
+### [Horóscopo de hoy para Cáncer: 17 de diciembre de 2026 - El Litoral](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVfOElzVnRrYTRBY0l5MnQ5bV9iXzJGREhsZER5YTV6aXBaZFF0NE5IYkN4Rm1JODdQM0plTU91U3pVX1FSWFVxNGJ2aGFyT2Z6WElvaUFuaWpnVlRvV0dMZml1eVVieE8teUQ4OTVieG9nWWVFajRrdEdnVmtlcXJVWXRrZ2IyZkh1WTl6bjRLRVh3Tk1xLWRyaEo4b2sxZUhXRw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [El Litoral](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVfOElzVnRrYTRBY0l5MnQ5bV9iXzJGREhsZER5YTV6aXBaZFF0NE5IYkN4Rm1JODdQM0plTU91U3pVX1FSWFVxNGJ2aGFyT2Z6WElvaUFuaWpnVlRvV0dMZml1eVVieE8teUQ4OTVieG9nWWVFajRrdEdnVmtlcXJVWXRrZ2IyZkh1WTl6bjRLRVh3Tk1xLWRyaEo4b2sxZUhXRw?oc=5)
+
+---
+
+### [Un nuevo camino contra el cáncer, ¿nos acompañas? - Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMibEFVX3lxTE05MDBYcURrV294Wk53MzdWS0w5T0U4TldnRmt5NDFLcmZZaDVFQWlQRmZzd3B5akpWdkZqMXBucG5IUUxfUzk0UWk3OWxMcnliQk1zZENjTTVZc3dLT2R1R090c0VydnRScDZTdA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMibEFVX3lxTE05MDBYcURrV294Wk53MzdWS0w5T0U4TldnRmt5NDFLcmZZaDVFQWlQRmZzd3B5akpWdkZqMXBucG5IUUxfUzk0UWk3OWxMcnliQk1zZENjTTVZc3dLT2R1R090c0VydnRScDZTdA?oc=5)
+
+---
+
+### [Un análisis de sangre que revoluciona la detección del cáncer - Reporte Asia](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkdvRmpPQXJnSDk4Wm5kdnVURkFVeEY3RlJkVlpqQ0ZhbjZlX3JpcGY0ZzVQazlKdVJjcXhrVElOTFhaTEN2cDJTcE9wS1U0bEpkX0JSX0Y3c1BIOTJfTkNFajRDM1pFdk1QdG1VRVZ2ZTVpRF96TlZyZ2JNRXBnY2tNVmRpWXJ6OTE0R3hfVlo2aXlvWnUwUGNQRQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Reporte Asia](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkdvRmpPQXJnSDk4Wm5kdnVURkFVeEY3RlJkVlpqQ0ZhbjZlX3JpcGY0ZzVQazlKdVJjcXhrVElOTFhaTEN2cDJTcE9wS1U0bEpkX0JSX0Y3c1BIOTJfTkNFajRDM1pFdk1QdG1VRVZ2ZTVpRF96TlZyZ2JNRXBnY2tNVmRpWXJ6OTE0R3hfVlo2aXlvWnUwUGNQRQ?oc=5)
+
+---
+
+### [Horóscopo Cáncer de hoy, 17 de diciembre de 2026: las predicciones para la salud, el amor y el dinero](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDFqRzBtbkM5VDdKVDdJN1ZjOUNua0pDQjNWUWFZVkZob1VlZUU4OVRXWVBmeHpKUGszeFZWRENJVl8zcTZPdzVaWmExV0hlYWlyUElVNE9CVGx2emRHVjZtZ1JJVDFPWUdINkxIT2RkUktvN1QyT3ZlZTN1dEp0Q29XLXhWRFB3NlJyMl9xUEVSdkpfaThXYWw0Zm1oTTVQd2c5azRGOGFxZXVvWW1GTTNzMTZldzYtTmlxRkVn0gHDAUFVX3lxTE8tT2trenphNnIwTGJsLWtVbmRVekNlcG1CUzFUN0IzR0RObWdIcS1UV3J5V2swbmJsZkZySmVnODIyellyX1p0WHdSVTVIb0ctVDhjd1NfdExYLWJGajlkeEpjcDExZU1kcXFzdC1tQW40NGQzYkpEWXJTZ0xLdXRzUVdpTkFhXzdYUWxPbko5b0Z4MUR6RklxdkROZm81N0I2Z1RCQXlZN2xHd2NEYzF4WnhCTTFFb0NnUVlLa2FVdzBYSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDFqRzBtbkM5VDdKVDdJN1ZjOUNua0pDQjNWUWFZVkZob1VlZUU4OVRXWVBmeHpKUGszeFZWRENJVl8zcTZPdzVaWmExV0hlYWlyUElVNE9CVGx2emRHVjZtZ1JJVDFPWUdINkxIT2RkUktvN1QyT3ZlZTN1dEp0Q29XLXhWRFB3NlJyMl9xUEVSdkpfaThXYWw0Zm1oTTVQd2c5azRGOGFxZXVvWW1GTTNzMTZldzYtTmlxRkVn0gHDAUFVX3lxTE8tT2trenphNnIwTGJsLWtVbmRVekNlcG1CUzFUN0IzR0RObWdIcS1UV3J5V2swbmJsZkZySmVnODIyellyX1p0WHdSVTVIb0ctVDhjd1NfdExYLWJGajlkeEpjcDExZU1kcXFzdC1tQW40NGQzYkpEWXJTZ0xLdXRzUVdpTkFhXzdYUWxPbko5b0Z4MUR6RklxdkROZm81N0I2Z1RCQXlZN2xHd2NEYzF4WnhCTTFFb0NnUVlLa2FVdzBYSQ?oc=5)
+
+---
+
 ### [Yahir reveló que le extirparon un peligroso TUMOR que pudo afectar sus cuerdas vocales y hacer que pierda la voz - TV Azteca](https://news.google.com/rss/articles/CBMivgFBVV95cUxOam0yejVZYlJSRWNwREd5WE1qWkNIUjVZcDREaGYxdUdQWnJITmJPV3FCNko1czY1SVc2b0RNb3dWVlpTZ1llN2hpd0Zpa3htVXRnUFI1dkZ3bHp6ZGw5czNBd1gxMXE5MkVzU1hrdVFqUU9ZOWkxZzhZcmZwRDNrZWVEV3JGVlgtNTBlMFA5Z2JOR3ZlSk50MUYyRVNOR1pSaVNzdHVxaGd3YjM2amNkaEhTbFBiVkR5OENmUUdn?oc=5)
 
 2026-12-17 <span class="news-indication-tag">tumor</span>
@@ -49,6 +149,36 @@ Esta página combina las indicaciones predichas por IA para Clofarabine con las 
 <span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMivgFBVV95cUxOam0yejVZYlJSRWNwREd5WE1qWkNIUjVZcDREaGYxdUdQWnJITmJPV3FCNko1czY1SVc2b0RNb3dWVlpTZ1llN2hpd0Zpa3htVXRnUFI1dkZ3bHp6ZGw5czNBd1gxMXE5MkVzU1hrdVFqUU9ZOWkxZzhZcmZwRDNrZWVEV3JGVlgtNTBlMFA5Z2JOR3ZlSk50MUYyRVNOR1pSaVNzdHVxaGd3YjM2amNkaEhTbFBiVkR5OENmUUdn?oc=5)
+
+---
+
+### [Cada vez más diagnósticos : Hospital San Felipe reporta incremento de nuevos pacientes con cáncer - Noticias 24/7](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0FvN1pDN2xsR0Zvb3U4aWhjQVo4RFhnRnRyQ3hLR3pMQlg1UmNLQ01zRVBzSlBsSHV6U3plalpnaHN6c0RvZGpYZW5GbTlSUFA1YXFOaW93U1JqMjJGaHRnNzRnYjhIUzI1bGhwSE5BSVhnRVhDcnJrM3hQV2prcVZ1R211ZlNyZFRTSHB4bEpKSkRtYTNRNDVQRFFuU24zR2FQdVM0ajl3XzBMVUVPbzVRSkNKYmJpQkptbHJJYU4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Noticias 24/7](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY0FvN1pDN2xsR0Zvb3U4aWhjQVo4RFhnRnRyQ3hLR3pMQlg1UmNLQ01zRVBzSlBsSHV6U3plalpnaHN6c0RvZGpYZW5GbTlSUFA1YXFOaW93U1JqMjJGaHRnNzRnYjhIUzI1bGhwSE5BSVhnRVhDcnJrM3hQV2prcVZ1R211ZlNyZFRTSHB4bEpKSkRtYTNRNDVQRFFuU24zR2FQdVM0ajl3XzBMVUVPbzVRSkNKYmJpQkptbHJJYU4?oc=5)
+
+---
+
+### [Modelo RUTH: Tolima busca mejorar la atención del cáncer de mama y cuello uterino - Don Tamalio](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hV2NIdXdkendPS0otZ3RPb2p0WDFPNmdibGNPZ2tuSGR0QVVBSUhjV05WcDg4TVJZaTAwbTlMdk5WWkphUlFDSjBpaHZKYUdsTi0ycnJOVmVKYWMzSXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Don Tamalio](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hV2NIdXdkendPS0otZ3RPb2p0WDFPNmdibGNPZ2tuSGR0QVVBSUhjV05WcDg4TVJZaTAwbTlMdk5WWkphUlFDSjBpaHZKYUdsTi0ycnJOVmVKYWMzSXc?oc=5)
+
+---
+
+### [El Tolima consolida el Modelo RUTH para mejorar la atención integral y humanizada de mujeres con cáncer de mama y cuello uterino - Gobernación del Tolima](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbzNGQms0LTdLT2QyQ1JmLTlSTzNodkdyVE12eVN1V3B5YklMM3B2U2FnLWdpTWx1U01zTGNNQ20yWlBmcXdmd2h4YTMxZmF4WFA2Yk0xemRrN25pemlGQnhzNDY2Wm1ITVlRbFV2NngyYUYxOURyTmhMenBTaXZVWDdkVGhMSzBDaUw2cnMycVlUZ3piSjFzdUhlRUE1dUQ2TTdMRXlRZEFJc0RiWXRWdERsUERCZ3dmNzg2c1puU3RSV3Iydkw1MVNaYUtocU9xR0hMNGVOaGZlOXVfYWE1MHNjaERYelFvdjlKaktMbEdIOHFUdVZUaQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Gobernación del Tolima](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbzNGQms0LTdLT2QyQ1JmLTlSTzNodkdyVE12eVN1V3B5YklMM3B2U2FnLWdpTWx1U01zTGNNQ20yWlBmcXdmd2h4YTMxZmF4WFA2Yk0xemRrN25pemlGQnhzNDY2Wm1ITVlRbFV2NngyYUYxOURyTmhMenBTaXZVWDdkVGhMSzBDaUw2cnMycVlUZ3piSjFzdUhlRUE1dUQ2TTdMRXlRZEFJc0RiWXRWdERsUERCZ3dmNzg2c1puU3RSV3Iydkw1MVNaYUtocU9xR0hMNGVOaGZlOXVfYWE1MHNjaERYelFvdjlKaktMbEdIOHFUdVZUaQ?oc=5)
 
 ---
 
@@ -72,6 +202,36 @@ Fuente: [TVNotas](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMF92RVBCT
 
 ---
 
+### [Reportan aumento de hasta 15 % en nuevos pacientes con cáncer en el Hospital San Felipe - Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1hVTndsT1VjUm1xdzBFVzlsQWMxYkZIRGxxOHBPMkFMMTRtYkM1MTRfN2FJYkFySXhEeC05T19PSF8tRlZFSDBuejhVeURaenhmRkFsZldYbUZNaTJoQ2JyQTJwQzhjVVhlZTFkQkZkTlpXMTZDUElnOTVBcUR1SnZUaHluMUd0MVpaVEoxWXNSRmw1VEROdk5QM2VtcUVRTE52ck53UU1Gdw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1hVTndsT1VjUm1xdzBFVzlsQWMxYkZIRGxxOHBPMkFMMTRtYkM1MTRfN2FJYkFySXhEeC05T19PSF8tRlZFSDBuejhVeURaenhmRkFsZldYbUZNaTJoQ2JyQTJwQzhjVVhlZTFkQkZkTlpXMTZDUElnOTVBcUR1SnZUaHluMUd0MVpaVEoxWXNSRmw1VEROdk5QM2VtcUVRTE52ck53UU1Gdw?oc=5)
+
+---
+
+### [Carlota Serrano, residente de Cirugía General del hospital gijonés de Cabueñes, obtiene una beca para su proyecto sobre cáncer de mama luminal - La Nueva España](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkhXTEc4a2syZEV3T3h6LWYxSUlHZXZGRmlweWpZVXg3NGFZZk5fd2hBUHcwdnJfMmdWak4yZ3BiZE9lMGstQUo2aUxHazdYTlBQWndsN2M2WWtWVGJyeU1CSW93VE1femZITVh4TmtlU1hiVWlXNk9YcEFtTm9tV0JoekhKVzdzdkpVNDM3akFoMHcyRWdz0gGcAUFVX3lxTE5tQkZiQ2cxdjVjZjZUNFRUMXlIRjhEVEpIMFhhZG1kR0JOckg2aDVPNWM3eUtBeE1ER1JsdVdaN1BHb1JST0VKc3VFVzIwRW8yWmQ3R1lxQVFVa2VoY002MUF3Vl9CTkwzY2M5ZURiRFhId3NkQTVQbjA1dGQ5OTEtazQtdUZMcVUwZk5PamZkUHBlSk1SUDNuUkFzcw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama luminal</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkhXTEc4a2syZEV3T3h6LWYxSUlHZXZGRmlweWpZVXg3NGFZZk5fd2hBUHcwdnJfMmdWak4yZ3BiZE9lMGstQUo2aUxHazdYTlBQWndsN2M2WWtWVGJyeU1CSW93VE1femZITVh4TmtlU1hiVWlXNk9YcEFtTm9tV0JoekhKVzdzdkpVNDM3akFoMHcyRWdz0gGcAUFVX3lxTE5tQkZiQ2cxdjVjZjZUNFRUMXlIRjhEVEpIMFhhZG1kR0JOckg2aDVPNWM3eUtBeE1ER1JsdVdaN1BHb1JST0VKc3VFVzIwRW8yWmQ3R1lxQVFVa2VoY002MUF3Vl9CTkwzY2M5ZURiRFhId3NkQTVQbjA1dGQ5OTEtazQtdUZMcVUwZk5PamZkUHBlSk1SUDNuUkFzcw?oc=5)
+
+---
+
+### [Tiene 30 años, un cáncer terminal y eligió que su cuerpo se transforme en tierra mediante compostaje - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2U5aVZnOS1Vd1hIR3NCUUpWS3V2VmlJTTh2RHotdzhIcUVJOTZxV0tzZzdxMVdYdnZvaF9iREp3Yld1V1JNNkxlQ0t1RVY5b3lld2RGdmwzREc3T2ZGR1NzYVN5ZlNDR3hzbmhSc1dwZ3NkUlAwN1llY0NBTVFmcVBGbkk3TFRqa05mQ0x0QVdyeXlCVVEyYzhQMFhnWTlTdkszbUREQ3Jxb2ZUcjNCYzVNdXY4UGkwdEhXUTE4NnBxb1FoaGdVeTN2Zw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2U5aVZnOS1Vd1hIR3NCUUpWS3V2VmlJTTh2RHotdzhIcUVJOTZxV0tzZzdxMVdYdnZvaF9iREp3Yld1V1JNNkxlQ0t1RVY5b3lld2RGdmwzREc3T2ZGR1NzYVN5ZlNDR3hzbmhSc1dwZ3NkUlAwN1llY0NBTVFmcVBGbkk3TFRqa05mQ0x0QVdyeXlCVVEyYzhQMFhnWTlTdkszbUREQ3Jxb2ZUcjNCYzVNdXY4UGkwdEhXUTE4NnBxb1FoaGdVeTN2Zw?oc=5)
+
+---
+
 ### [Vacuna rusa contra el cáncer logró eliminar la metástasis en su primer paciente tratado: investigadores planean aplicarla a más personas - El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZleVF4eGlneGVEVG9JNWVaSGJmYmo3bkRPNkdaZjRoa3g4dTl6Y2JLNmYybG1HQ2Q2bzNnQjNQY1FsbUstbk9pbTRQaThyTEhsaUxpSEVnb0JaQ0QzMnV3Z25BS1l1dEhFZndkZGlHR1R1T2daYkx1em9FRGxCMmVGaHdsODZvRldPTVRxQ0VKZWxOX25zaEo0R243SlZmRTdJal93Y2NQbVlUMWpoVi1yZjIxeU1yS011czEtUGJadTYteWVibk9DTTMzRWhGNjVXUjhvNEc0Wko0ZVdCZndjcUxzR2dvdHJrd1BfSXVvMS0yaDhEbHBYaUxzX2EwUFVCd2hia0FZV1pV0gGUAkFVX3lxTE5jQ0gycDdtWk04dERHXzZ6dW5GQkhhQmFBazFlV3otcjBKZjdvRHMwRW04UENDQ05yV0U1Y1FyRV82QTkyX0tWV04xSEloVUllWWFSWlJHNGc0VGFKZWNmZm5kQzJ2TXhhb3VTVmdJa3k4Y2Z3bWJMYnVaSnFTdjlTLS03a0RnNkVucEpfQWNZMjBTRndpQkVMWEQySkRmTE03Y1pCcjM4QjR2dXA4Rk9wY254TEU0RC0tM245M0hYOEY1NDdwT01OaHU2ZVZfZlhQX0tsTmU0WWFlT2xsZmRpbWp5N1d0N1pwVVVLb01JdlR3UEV1WTRfNHNCYjMyRkxUbk1qV0pYTDRTZ2ZxeFJLUGtPRQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
@@ -82,6 +242,16 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZ
 
 ---
 
+### [Hospital San Felipe reporta incremento de hasta 15 % en nuevos pacientes con cáncer durante 2026 - Proceso Digital](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ24tLXVOOHhoZDZHY0t4dEI4MjcyWEt4dEtrZHFZbThpYjZNemJfNU9zRW4tankyVjRsYzBTYXdOaFZWeGpYd29GWU90SW5UbFllNXlNcUtTRVJiVGxPcnVXdG1uM09rQWgtYVdySkNjaHBldXdoeTlzdzl2QUhJbkhXcFdVOUNEVFcwRWZSNDc2YlppWjdGeDhlLVUydERvdF9BMlJtYnZHUmRmczJhV1Q2Szg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Proceso Digital](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ24tLXVOOHhoZDZHY0t4dEI4MjcyWEt4dEtrZHFZbThpYjZNemJfNU9zRW4tankyVjRsYzBTYXdOaFZWeGpYd29GWU90SW5UbFllNXlNcUtTRVJiVGxPcnVXdG1uM09rQWgtYVdySkNjaHBldXdoeTlzdzl2QUhJbkhXcFdVOUNEVFcwRWZSNDc2YlppWjdGeDhlLVUydERvdF9BMlJtYnZHUmRmczJhV1Q2Szg?oc=5)
+
+---
+
 ### [Galleri: el nuevo test de sangre aprobado por la FDA que busca señales de decenas de tipos de cáncer con una sola muestra - Gaceta Médica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSi0yR3lCaWRZN21obmtySXVZXzl5dEpDbGpPdWtBTkkxY2lid1VhY1VVYzdwZnRCOXRfcEVMTDZ2bTFnbnhPd0YyQmJBZDFOa0pPMHhrdWJCN2NmX28xWFNYQ1IyUHJPcjFfVzJpTmo1YS1QZVR6Y2JjWldoQzlZd1M0Wm5zQnFrOXpoZnFoVHNKajRHUEZnYnRYMDFnRTdaaFBaVDRnNm1wV2s?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cáncer</span>
@@ -89,6 +259,18 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZ
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSi0yR3lCaWRZN21obmtySXVZXzl5dEpDbGpPdWtBTkkxY2lid1VhY1VVYzdwZnRCOXRfcEVMTDZ2bTFnbnhPd0YyQmJBZDFOa0pPMHhrdWJCN2NmX28xWFNYQ1IyUHJPcjFfVzJpTmo1YS1QZVR6Y2JjWldoQzlZd1M0Wm5zQnFrOXpoZnFoVHNKajRHUEZnYnRYMDFnRTdaaFBaVDRnNm1wV2s?oc=5)
+
+---
+
+### [MILENIO. . 🩺 Síntomas de cáncer de ovario pueden aparecer entre 6 y 9 meses antes del diagnóstico y suelen confundirse con temas relacionados a la edad, destaca el ginecólogo Pedro T. Ramírez
+
+📺 La información con Tania Díaz](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa1VXdFJLUVBMQU1TdkVyTm5MOGVhWFN4QzVweUtNamVJMXdpRWRuZ0xwV21Yc3FnTWlCZGNqWUlodmtwT2V4bkcxQ1hONUlkNG56TUlRMC15Q0VpN2NqYVdGSzBkVXYwd3YzYUJKZVNYbHRrQTFjNzhqcFZDQ2EtSnRzWVQ1YmkzVE5rb3Rab0oxZmQ3Sk9IdmNMRGdBOVZFSHl1WXVOYndlbFZpSXhGMzh2akxEeVZ0UGV6akUybkxMcXRWaDVTdTN0dU5FTU1SbXRJYmxfb2I3SXpaeWpGM2xvRXp6cXFCV0ZKTHJuWkM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa1VXdFJLUVBMQU1TdkVyTm5MOGVhWFN4QzVweUtNamVJMXdpRWRuZ0xwV21Yc3FnTWlCZGNqWUlodmtwT2V4bkcxQ1hONUlkNG56TUlRMC15Q0VpN2NqYVdGSzBkVXYwd3YzYUJKZVNYbHRrQTFjNzhqcFZDQ2EtSnRzWVQ1YmkzVE5rb3Rab0oxZmQ3Sk9IdmNMRGdBOVZFSHl1WXVOYndlbFZpSXhGMzh2akxEeVZ0UGV6akUybkxMcXRWaDVTdTN0dU5FTU1SbXRJYmxfb2I3SXpaeWpGM2xvRXp6cXFCV0ZKTHJuWkM?oc=5)
 
 ---
 
@@ -122,6 +304,56 @@ Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi6gFBVV95cUxP
 
 ---
 
+### [Cáncer de mama HER2 positivo: estudio sugiere que algunas mujeres podrían evitar la cirugía tras tratamiento - Columna Digital](https://news.google.com/rss/articles/CBMimAFBVV95cUxORXBpSlE0T1F4TURVa2RLc0tJVmM3N2hfbnRCRGlPcEtZX0k2d1dNODA5bnBIdWp5T3JYRk0wdUhBaWZsQ1RTaWY3T2lidHFwQy1XckVUY2NBZzEwNUgwRDZUX3RBejdXdHBrTWl3NmJjTDNvMmplZ2pqR3dOVXVfcFFOX2hCRGRmS0VOSHlZOUxzVEw3eDRvUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Columna Digital](https://news.google.com/rss/articles/CBMimAFBVV95cUxORXBpSlE0T1F4TURVa2RLc0tJVmM3N2hfbnRCRGlPcEtZX0k2d1dNODA5bnBIdWp5T3JYRk0wdUhBaWZsQ1RTaWY3T2lidHFwQy1XckVUY2NBZzEwNUgwRDZUX3RBejdXdHBrTWl3NmJjTDNvMmplZ2pqR3dOVXVfcFFOX2hCRGRmS0VOSHlZOUxzVEw3eDRvUQ?oc=5)
+
+---
+
+### [Algunas mujeres con cáncer de mama en fase inicial podrían evitar la cirugía, según un ensayo clínico - Diario de Yucatán](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY3dSaFlpUFN2SnVVdVVlTGl3bmdVQmxjMm5feFZZWWZtSG1KWGJEUVhsbC1yOWtzYXhkTWNJTFhqQmhTb1M4cEpIeFpfc3ZGLTBZVkx0bHdUZDd4dHZLUTY4MmVoS2owRW56dHFXSk1NdkJtUENJdTFOR2J6dUVqQkJMNnlhUzJMdVBWS2ZJWktoU0FEQ2QwcndUd3BZT1pRMXZjVkZfbjhUYWVHV2psOXlDR05PbExyc3Z4Tmd0NEl5akp1dFRENnRQanJDUjUzeUU5ZnBrYUtqYkRwdmlITkc3cw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY3dSaFlpUFN2SnVVdVVlTGl3bmdVQmxjMm5feFZZWWZtSG1KWGJEUVhsbC1yOWtzYXhkTWNJTFhqQmhTb1M4cEpIeFpfc3ZGLTBZVkx0bHdUZDd4dHZLUTY4MmVoS2owRW56dHFXSk1NdkJtUENJdTFOR2J6dUVqQkJMNnlhUzJMdVBWS2ZJWktoU0FEQ2QwcndUd3BZT1pRMXZjVkZfbjhUYWVHV2psOXlDR05PbExyc3Z4Tmd0NEl5akp1dFRENnRQanJDUjUzeUU5ZnBrYUtqYkRwdmlITkc3cw?oc=5) · [Infobae](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdEVNZUtidTBTREluaWhuN3FhX3ctRW5ZU1N0ejROU2RTcUV4Tmk5ZS01NHBITVR4YmkwX3FHeHN0bWY1MDFfOGZOeXo3UEFIblM3cEJITDJiV0phT0R0bGZfbm5ZWjhtcFdYdGduU3BENVJOMlRtRkdqVDh3am9DV3I1U0hUcGtNU1JiRU5HUGJhOC1ybE9TLWk3WFRzS1FycXN0YXlEdzBJM2t3QTF3d2ZiQzh0UjJiMUp5bDQwV1hKWUtuZDRiZE5MQ3hWSXZZMmZlVU9lX0pnUdIB9AFBVV95cUxQaWtwWTJTTzYtSVVMaTk4VnF2XzY1SUxNWFNrOV9EX0dZbWVUaHJTQU1vdVUyNHh6aDUtOVNiWEdLbzBGRC1KemJzakRaeHFWeUM2OWZKRmozVEloQ2tmdDlXMEV3eDNicTFoTDJhYndqQV9mYmY1QnplWXdPRGRwWW9vLWx2WUJtZnBKSm5IOHlkcnc3bkhJRVlIYXQ4X3c1d0laVloxOWtjOFlEWGw1UktWQV9CaHZqTjRyOUNUdXp2NG5WQmdjS0Y0LUJnSnVXbnFBNERhZHkxRmFDSXhqTDE1eVZMX1pjaUJZNU1KeUZ0Rkdu?oc=5)
+
+---
+
+### [Kim Yong-pil, padre fallecido por cáncer de vejiga hace un año… Confiesa su nostalgia por la madre: «No lo sabía cuando estaba a mi lado» [Perfect Life]](https://news.google.com/rss/articles/CBMid0FVX3lxTE0xbTQwYUNuYjA3a3RYTV9QX2xTXzg0dGJVSnI5bThMNTFLN3VHNHdEX2hkTE5ieFdYV0pieXRSNWlhUjJJWEZoWG1MUXd3YkY1Z0FHa05UNFdNci13cTRENzlYb2pPVG9VTktCVWVMTkFBM3JObFc4?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE0xbTQwYUNuYjA3a3RYTV9QX2xTXzg0dGJVSnI5bThMNTFLN3VHNHdEX2hkTE5ieFdYV0pieXRSNWlhUjJJWEZoWG1MUXd3YkY1Z0FHa05UNFdNci13cTRENzlYb2pPVG9VTktCVWVMTkFBM3JObFc4?oc=5)
+
+---
+
+### [La FDA aprueba Galleri, un análisis de sangre para detectar varios tipos de cáncer - Antena 3 Noticias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0lCdEZTX2pVOWZKeWItN3JnUWlvemdoYlRad0JCcEpQVnlqZGJIblhsdFJXN1VublU4WEpZMURyYV8wa3V4LUNJeXhGSFpKaG5Oa0xZeWp4TWxKYjVBMlNSNkY1V3h0X042bU1RS1RlelhTNEtOdDU1b25PYmExMlhpbkdVQXBHaWwxZnFyNk9qOEQwUG16M0hEVWI4ZWlyV2dpZE9PTmlQUFFtVE1rRThHallzMUpOUHVpZ1R3NDBXWW1IZFlhTTN0a1dHcnI3dnpWcjNPQ2rSAdgBQVVfeXFMTUFZa0ZxMmlEYnFrUFc0eEl4M0NJTFFadmJHWGVHUjBxV3hTd0FIcjhhYUxfN0ZqLVlhS0o2NkdKSUpTMkRndmRvc3ZURUlNNEZsdDZHdVNKQnJFcWJ3RG1pdDhfVHJBbVJKTVRDaklVOFdyU2o0NF9TcmtSV3JTU1ZITS1KU3lNVWZJN0txekF4MmhMRzdXRTRPSGJ4QWpyOG9xUC1rdnBDdEpYYkVTRVpFdjVta2hmN3dJNE1nVU9pT2wxY0ZYQ0VDWlFHdWpqTHIwV3BIdHBu?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Antena 3 Noticias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0lCdEZTX2pVOWZKeWItN3JnUWlvemdoYlRad0JCcEpQVnlqZGJIblhsdFJXN1VublU4WEpZMURyYV8wa3V4LUNJeXhGSFpKaG5Oa0xZeWp4TWxKYjVBMlNSNkY1V3h0X042bU1RS1RlelhTNEtOdDU1b25PYmExMlhpbkdVQXBHaWwxZnFyNk9qOEQwUG16M0hEVWI4ZWlyV2dpZE9PTmlQUFFtVE1rRThHallzMUpOUHVpZ1R3NDBXWW1IZFlhTTN0a1dHcnI3dnpWcjNPQ2rSAdgBQVVfeXFMTUFZa0ZxMmlEYnFrUFc0eEl4M0NJTFFadmJHWGVHUjBxV3hTd0FIcjhhYUxfN0ZqLVlhS0o2NkdKSUpTMkRndmRvc3ZURUlNNEZsdDZHdVNKQnJFcWJ3RG1pdDhfVHJBbVJKTVRDaklVOFdyU2o0NF9TcmtSV3JTU1ZITS1KU3lNVWZJN0txekF4MmhMRzdXRTRPSGJ4QWpyOG9xUC1rdnBDdEpYYkVTRVpFdjVta2hmN3dJNE1nVU9pT2wxY0ZYQ0VDWlFHdWpqTHIwV3BIdHBu?oc=5)
+
+---
+
+### [El Clínic-IDIBAPS inicia un ensayo clínico con una terapia CAR-T académica para el cáncer de mama HER2 positivo avanzado - Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWVvSU5CdE40TGpWV1BQc2NObUFCOGxIUEJIX3VRREFGNVVVTHlZdDhQdDlRNWpsUVVrNHhRbGRoZU9rTW9lSHVBM3N6czhsWjY0VHZlNHJZYnFEbGY4YnllNE9yQnhxRXRlZ3dpLVJXa3lEbUJyWmhmOGZadXJSdXl2VFN1aGVzU0hqYWYzX1hCOWxfX1VVVEpYZW5RYnJnVVotTkkzanhBQ1NiNFFqUElEajlIZjBPeVhITg?oc=5)
+
+---
+
 ### [EE UU aprueba el primer test de sangre para la detección de distintos tipos de cáncer - EL PAÍS](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT1FLMjEyYVdIbEl1dlZLNXg2RXNvWkZSdFIwT3JEVWRNeHlkRGVCYVRoWFlLcnBTc1l1OWVVU1Q0cHY3TXB2T2xOZVlvME11RHZRWmxKNU9ibVdGSUNMaWJlbFg1bFI2elozRE1kOTk0MVBaRDViendKZTlhWjBrTk14SUhGeERGbEZBOWFkZ25JMzVDeENicWttZ1FvRWhzSnBSVzVtVFF6YmQ2ZE1kQ1pQdjFxbWw2S1Q0ZkZwb3QwWlFuc2RKcdIB3AFBVV95cUxPOGhrMEVYbHhQOG80Sm5uRnpfalBSWDlQZW53TV9jNF91UU1HZ2xZaWIybE84LThsc2YxQ2JqOXZyQTVZUVhNN0dDbEFjSzJSMkNDRWRpeHRRR1V0THRHaTVjRWdCckVCTGR6Y0pESUZRU1MzMVo0QXNjejFLeXJjMFhoaEZDWDMzSEhvYl9sTlMyMFl3c05udHFMOXo0SndEVTB6bF9IRF91ekh0dVEzbkFnOWVySmVSNlF0aG5MY3FKVmF4ajdVY1dZTXI4MXpIelBhd3YzZnRGQkhH?oc=5)
 
 2026-12-16 <span class="news-indication-tag">cáncer</span>
@@ -152,6 +384,26 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWV6Ti
 
 ---
 
+### [Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vulva</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
+
+---
+
+### [Tres familias usaron el piso para cáncer hematológico en Vigo](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkh1aE52bnhaajRLc0J6MVNOZEN1aVlYNHpzMUxHMWhMLTRxcHNoTVlSX19kbkdMWWdTa3h4WFJSSDhxU29Na19xQkpVdVhHNWFpeTlUaGRxV2xDRnQwRWtQVjdncE1PSXVyemtVV2NvdW9OU2prQ3QxWXA0Y19tRDRNUWd2WE9LQXp2M2ZBcm8?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Atlántico](https://news.google.com/rss/articles/CBMikAFBVV95cUxObkh1aE52bnhaajRLc0J6MVNOZEN1aVlYNHpzMUxHMWhMLTRxcHNoTVlSX19kbkdMWWdTa3h4WFJSSDhxU29Na19xQkpVdVhHNWFpeTlUaGRxV2xDRnQwRWtQVjdncE1PSXVyemtVV2NvdW9OU2prQ3QxWXA0Y19tRDRNUWd2WE9LQXp2M2ZBcm8?oc=5)
+
+---
+
 ### [Apenas 120.000€ de indemnización por la muerte de un joven al que la sanidad pública no detectó un tumor cerebral](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZG5tMG5US2tHWFRvQlQ5TUt1SzNYbXlpV0RZblZfd3BCWUZVWDVhWkphWFFQZ3o3LWl0TF82REg3SmNYa1N6WWZjNWItRlM4WTN0bW5tWkdxeVl0S2hoQll4WE5xY2EwaG5WeDhRT21yRUUyNkdVTHBNbjY3VzJkS0E4WEMzMXFjS0lHamxfUlNvbF9rUE9vc2d4ZmJnM0VVVGRGV19FdTVYRFBSRTZESW9kM1EybmJRZkxoNDJlbUJNa2pjaDR0MTZkdWZmZG16MjZHM0NCR0dBcExIZnRJ0gHkAUFVX3lxTE5oOW5nbDdZVWVrS3Atd1lrQ0c2NmpDNEJ6VW0tNDVfOEE2b0RueDEwckhzLVFWR2hHUnowWTljc0k5U0s1ZTJ4MzRjcm5GUmJHRlFaZUQ5eGNVTURuNmFPdUlGd2xXTEFaOF9HY1RtVVE1WF9JUVNseFFFUlR3OVRiZUZsYjJPNlF4aERlRjhzc2ZfaVdpU2tsYnVhQzVxcXVyTU5FSTlaWWctNTBVaEpKc3NaczJWak9SREpNSmJXV2IxbnV0dU1GbnF5MktyaGpvREFQcTRRQkc1X1JpWUo2dTR4TA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">tumor</span>
@@ -162,6 +414,56 @@ Fuente: [Confilegal](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZG5tMG
 
 ---
 
+### [UChicago Medicine investiga cómo aprovechar las células inmunitarias contra el cáncer - Mi Punto de Vista](https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3k4dmVoOWFiVGl1UkwyOGN1RFpSVmhQdmVSQ2xwZjMtakoxUzhzN3ZYRS1jMFFRNTVPSXdCN2k1Z2hZSEdOLWx0NmJ3MmtPbXl0c2tKcW93SzNFamNKLWZ5eF80TTlQY0dwVW5zSVkwaHg1elVsSGxWWkQ4TUxHQl8wNlgtWjJwY0ZELWxRRWx3VFcwNTZ4bXpSUjNLMzJTMzdWajJTUUt3ZC1LMkZ5NS1VOHVLMVpXbUsyMQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3k4dmVoOWFiVGl1UkwyOGN1RFpSVmhQdmVSQ2xwZjMtakoxUzhzN3ZYRS1jMFFRNTVPSXdCN2k1Z2hZSEdOLWx0NmJ3MmtPbXl0c2tKcW93SzNFamNKLWZ5eF80TTlQY0dwVW5zSVkwaHg1elVsSGxWWkQ4TUxHQl8wNlgtWjJwY0ZELWxRRWx3VFcwNTZ4bXpSUjNLMzJTMzdWajJTUUt3ZC1LMkZ5NS1VOHVLMVpXbUsyMQ?oc=5)
+
+---
+
+### [Hallazgos respaldan cribado del cáncer de próstata basado en el riesgo en sistemas sanitarios europeos - LabMedica International](https://news.google.com/rss/articles/CBMihAJBVV95cUxQVWlvMUJfUWxGWkhuZTNIc2p4d2FsUjYzc0RMOVlCOGthMUhMUEUwX3BBX1hDYUVFYjdTMHdYTThaTGMxaHRXUHRSOXhkLWw5NnNQWmlrT0dPaEV3N0dVUlVPV3d0OGxzQy1JSlRwOFB6em84Nm0xRjFkZk9WTUNMY1QxeXEzZHJiMDJKUERJUWJqdDJZNU1Za2hGM3JzTzhUR2NDaWFIQXFiZTZJa3Z3enFUc0Q1ZkJqVms3ZDhoeHMtdDhNUW5zZW5EWk5RNVowalhvd3kwektGZnlrUEg4NUVvMjZQaFZLSFJrS0YyRFd0cnZYMFRQdUJNTGxpcVdRVVdZTNIBhAJBVV95cUxQVWlvMUJfUWxGWkhuZTNIc2p4d2FsUjYzc0RMOVlCOGthMUhMUEUwX3BBX1hDYUVFYjdTMHdYTThaTGMxaHRXUHRSOXhkLWw5NnNQWmlrT0dPaEV3N0dVUlVPV3d0OGxzQy1JSlRwOFB6em84Nm0xRjFkZk9WTUNMY1QxeXEzZHJiMDJKUERJUWJqdDJZNU1Za2hGM3JzTzhUR2NDaWFIQXFiZTZJa3Z3enFUc0Q1ZkJqVms3ZDhoeHMtdDhNUW5zZW5EWk5RNVowalhvd3kwektGZnlrUEg4NUVvMjZQaFZLSFJrS0YyRFd0cnZYMFRQdUJNTGxpcVdRVVdZTA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [LabMedica International](https://news.google.com/rss/articles/CBMihAJBVV95cUxQVWlvMUJfUWxGWkhuZTNIc2p4d2FsUjYzc0RMOVlCOGthMUhMUEUwX3BBX1hDYUVFYjdTMHdYTThaTGMxaHRXUHRSOXhkLWw5NnNQWmlrT0dPaEV3N0dVUlVPV3d0OGxzQy1JSlRwOFB6em84Nm0xRjFkZk9WTUNMY1QxeXEzZHJiMDJKUERJUWJqdDJZNU1Za2hGM3JzTzhUR2NDaWFIQXFiZTZJa3Z3enFUc0Q1ZkJqVms3ZDhoeHMtdDhNUW5zZW5EWk5RNVowalhvd3kwektGZnlrUEg4NUVvMjZQaFZLSFJrS0YyRFd0cnZYMFRQdUJNTGxpcVdRVVdZTNIBhAJBVV95cUxQVWlvMUJfUWxGWkhuZTNIc2p4d2FsUjYzc0RMOVlCOGthMUhMUEUwX3BBX1hDYUVFYjdTMHdYTThaTGMxaHRXUHRSOXhkLWw5NnNQWmlrT0dPaEV3N0dVUlVPV3d0OGxzQy1JSlRwOFB6em84Nm0xRjFkZk9WTUNMY1QxeXEzZHJiMDJKUERJUWJqdDJZNU1Za2hGM3JzTzhUR2NDaWFIQXFiZTZJa3Z3enFUc0Q1ZkJqVms3ZDhoeHMtdDhNUW5zZW5EWk5RNVowalhvd3kwektGZnlrUEg4NUVvMjZQaFZLSFJrS0YyRFd0cnZYMFRQdUJNTGxpcVdRVVdZTA?oc=5)
+
+---
+
+### [Javier Cortés Castán mejor médico de Oncología Médica en España - El Mundo](https://news.google.com/rss/articles/CBMiekFVX3lxTE94YlMxbUY0blJaWjVUZlNmX04tWks5akZnNnFBbmRfd2hDajR2T1A3a2Uxb2I2S0J2UVloeXBCTFpneUFORFRYRktXN3cwVUNyeUZBdExBNERIMExMZ1ZwSHJkc0cteTk3VXBUZFQ3WGRSZ18yV0poeHhR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [El Mundo](https://news.google.com/rss/articles/CBMiekFVX3lxTE94YlMxbUY0blJaWjVUZlNmX04tWks5akZnNnFBbmRfd2hDajR2T1A3a2Uxb2I2S0J2UVloeXBCTFpneUFORFRYRktXN3cwVUNyeUZBdExBNERIMExMZ1ZwSHJkc0cteTk3VXBUZFQ3WGRSZ18yV0poeHhR?oc=5)
+
+---
+
+### [Antonio González Martín mejor médico de Oncología Médica en España - El Mundo](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVUY3Q0tmZDVkUUFUWFNQUm9BR2tnbzdQaWthM24wLWktLTdvZjNpcEhDdVVIdXpYcU8yRk5xZ0RFSXVDV3B2U1N3RDFSQWJmSnQtWFQzQ0Jvc253dF9ZVWNjRWlER1B5cWNldm5QbVZrSERUQ01EX1p4ZU9WZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [El Mundo](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVUY3Q0tmZDVkUUFUWFNQUm9BR2tnbzdQaWthM24wLWktLTdvZjNpcEhDdVVIdXpYcU8yRk5xZ0RFSXVDV3B2U1N3RDFSQWJmSnQtWFQzQ0Jvc253dF9ZVWNjRWlER1B5cWNldm5QbVZrSERUQ01EX1p4ZU9WZw?oc=5)
+
+---
+
+### [Este tipo de cáncer puede progresar hasta la fase terminal en tan solo 6 meses.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSThqcjJicnBGenJFQ19tTEcwVHBOMTUyc0JPVXVLNUhJMWcyaE9vUmI0QUx2eG1oMk5MMFQ1Y0JMWVI2NUYzUElLckNEb1ozV3BNM1hpTHpZUUZSd1FjU29FMWhQN3lveWRkXzRkdlkydEpIM3BBb3FaeVM2ZkFxMDZlblhPSFVwX2E5aHBZWktlOGJR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSThqcjJicnBGenJFQ19tTEcwVHBOMTUyc0JPVXVLNUhJMWcyaE9vUmI0QUx2eG1oMk5MMFQ1Y0JMWVI2NUYzUElLckNEb1ozV3BNM1hpTHpZUUZSd1FjU29FMWhQN3lveWRkXzRkdlkydEpIM3BBb3FaeVM2ZkFxMDZlblhPSFVwX2E5aHBZWktlOGJR?oc=5)
+
+---
+
 ### [Una IA detecta en biopsias una mutación clave del cáncer de endometrio y reduciría 77% los análisis de ADN](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVUt4Nmp4a0lsMTFnYnVHRlNkNkdKMFAtRUVkVE9jN2pZaUsxQXlHUHQyMWdSOGxLNDhrU1lEVjFENlRhenNheS1oWjBqLS1EcThjWFBSOTMwUHpRM0ZtRE5mRGF2dlJ5U2hielZmYnp2V2lGZUE5b09ucHY0ajRYY2VGWi1wd2ZBbDlGd3Vzck9LeDFzbXd5aGNObDE1T1B1N29zbmhkcFNPUXMtcjAxTEtWcXdrbEF5YWppVU5DWDVPZG9XWkZ1UmdQMl9SN0RvMTdWUlVnSlUtSk9rcnkzUtIB-wFBVV95cUxNUXJPWG1sZTV1WXM3cnBIdG9XTHJzSzdudk9vTFV0R1pSYk8tb2IxbFRNTlJCUmRFcmtKYWNDS0d4eFk1V3hNVlJJYlVSelFtSmpGOGt4bElwN0t6cVgyZU1FQlJ1em8zb2tkSl9nMVRkdTNOcEZLeFJUY3dIRUk4d3B2a3ZVRERacWVWT28wUEdDRzFYUHp6WVB6bHRtY1NZVnZuX1dja1E5UjhkdEZWWWFvbnBFdFp0dGJ4ZTlYWTg2ZUs2bnozRjhkWUlyczQ1VWhqSzhFVUk0Tjd3bFN0UWpjbjZaUENESDBreEZqR0lxZ0M4ZGNaUWhLSQ?oc=5)
 
 2026-12-15 <span class="news-indication-tag">cáncer</span>
@@ -169,6 +471,16 @@ Fuente: [Confilegal](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZG5tMG
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVUt4Nmp4a0lsMTFnYnVHRlNkNkdKMFAtRUVkVE9jN2pZaUsxQXlHUHQyMWdSOGxLNDhrU1lEVjFENlRhenNheS1oWjBqLS1EcThjWFBSOTMwUHpRM0ZtRE5mRGF2dlJ5U2hielZmYnp2V2lGZUE5b09ucHY0ajRYY2VGWi1wd2ZBbDlGd3Vzck9LeDFzbXd5aGNObDE1T1B1N29zbmhkcFNPUXMtcjAxTEtWcXdrbEF5YWppVU5DWDVPZG9XWkZ1UmdQMl9SN0RvMTdWUlVnSlUtSk9rcnkzUtIB-wFBVV95cUxNUXJPWG1sZTV1WXM3cnBIdG9XTHJzSzdudk9vTFV0R1pSYk8tb2IxbFRNTlJCUmRFcmtKYWNDS0d4eFk1V3hNVlJJYlVSelFtSmpGOGt4bElwN0t6cVgyZU1FQlJ1em8zb2tkSl9nMVRkdTNOcEZLeFJUY3dIRUk4d3B2a3ZVRERacWVWT28wUEdDRzFYUHp6WVB6bHRtY1NZVnZuX1dja1E5UjhkdEZWWWFvbnBFdFp0dGJ4ZTlYWTg2ZUs2bnozRjhkWUlyczQ1VWhqSzhFVUk0Tjd3bFN0UWpjbjZaUENESDBreEZqR0lxZ0M4ZGNaUWhLSQ?oc=5)
+
+---
+
+### [Síntomas tempranos del cáncer de ovario](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdE1mSDl5MjJxQml4SzFuRV9GSWxlNzhHRFFseE5HOHMwMmJCUFZRVV9rUEFaeGdaVVZ2a3NRcGk1TWhXblNRX2dON21fcm9RdFJ2Ql9LUGpOMTg1QmdJNEFEdGpJQURZUWNlb1FBbU9sWmJET1pVTmVUakY4LWVPYWpHTnVBNGRHRmQ0bndXYjA5OXVFS2thR9IBmAFBVV95cUxOcWlCTGtHVmNqdnZMRDRWcFAyLXg2TDljOWV4MGpBY2h4STByX3VsZGRHc2hBVmtDbUQ2V2hOTlJ0bDdpYVJRVzdkaksyckhPMUdkSHB0b0FCSWVYLTd4bmNVdEtaQ2lVVlM3Ni1QQmdNOWtWSnpqWVdLNE90TDRXaTAwakswZWU5MVNmZFJFU0Ewb1g1OU1XUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdE1mSDl5MjJxQml4SzFuRV9GSWxlNzhHRFFseE5HOHMwMmJCUFZRVV9rUEFaeGdaVVZ2a3NRcGk1TWhXblNRX2dON21fcm9RdFJ2Ql9LUGpOMTg1QmdJNEFEdGpJQURZUWNlb1FBbU9sWmJET1pVTmVUakY4LWVPYWpHTnVBNGRHRmQ0bndXYjA5OXVFS2thR9IBmAFBVV95cUxOcWlCTGtHVmNqdnZMRDRWcFAyLXg2TDljOWV4MGpBY2h4STByX3VsZGRHc2hBVmtDbUQ2V2hOTlJ0bDdpYVJRVzdkaksyckhPMUdkSHB0b0FCSWVYLTd4bmNVdEtaQ2lVVlM3Ni1QQmdNOWtWSnpqWVdLNE90TDRXaTAwakswZWU5MVNmZFJFU0Ewb1g1OU1XUQ?oc=5)
 
 ---
 
@@ -213,6 +525,16 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSmRDMV
 
 ---
 
+### [Mayor supervivencia en cáncer de mama con niveles elevados de moléculas HLA circulantes - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLS13N2pSZEpWTm9YRW4xaTJlcWZJQVY5elZ5N3Y3dUc4WDA1eVRtVUk2UUhnM2dsOWRMS0NSMmVUbXk5TFpuN05ZV0xMeEtjOFA3NXZBeER3MDh0emhrVGZMbzY3QUFfUlRudEdFU2NOdGxHYTEwTG43cEFOVnhUSnZmZ3EwQUl3eXNaT0JEVzBkaHNZUUJtT0NMNTN1aUFJNFpyYXp3TEhaQWZseVpBNy1heHc1UGdEZ1ZQb1ltUDXSAbsBQVVfeXFMTnd6cEJfcnhkTGNiM2hKX0ZVV0g3Wmg4Q0pRX2gyZTBsekJDblY5UG5JOWRmLTlEYmg4bjNDUWhldDNGaXF1aG9kQTJFUW9xRDNyUEFLb3JBWVJDV2VOanEzekZXQlQyejExNVdnbzMwVnllUF9Sb2VqSnR1NVNyQU1TWHJRX2xmT2hPTEF2NmVVaW5LN25JZDBIb3NDQVZDZHhnZmpaUURvdGp2bDA3cnBuMEhqblVlTUlDdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLS13N2pSZEpWTm9YRW4xaTJlcWZJQVY5elZ5N3Y3dUc4WDA1eVRtVUk2UUhnM2dsOWRMS0NSMmVUbXk5TFpuN05ZV0xMeEtjOFA3NXZBeER3MDh0emhrVGZMbzY3QUFfUlRudEdFU2NOdGxHYTEwTG43cEFOVnhUSnZmZ3EwQUl3eXNaT0JEVzBkaHNZUUJtT0NMNTN1aUFJNFpyYXp3TEhaQWZseVpBNy1heHc1UGdEZ1ZQb1ltUDXSAbsBQVVfeXFMTnd6cEJfcnhkTGNiM2hKX0ZVV0g3Wmg4Q0pRX2gyZTBsekJDblY5UG5JOWRmLTlEYmg4bjNDUWhldDNGaXF1aG9kQTJFUW9xRDNyUEFLb3JBWVJDV2VOanEzekZXQlQyejExNVdnbzMwVnllUF9Sb2VqSnR1NVNyQU1TWHJRX2xmT2hPTEF2NmVVaW5LN25JZDBIb3NDQVZDZHhnZmpaUURvdGp2bDA3cnBuMEhqblVlTUlDdw?oc=5)
+
+---
+
 ### [La oncología radioterápica busca dar un salto cualitativo en
 investigación - IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFNDakh3aGZKWVphVTZxZVRBUlZyS0pGdjd3UTlWQVdUV1JCekU4Z2gzNmxGblVXUENucmlrdGVaUDQwanA3clB4U2N2NFpETnRZU2ZRcHZOM0ZvdUlZQXJveHFGXzk2Y1BmUjd4NE5MalhLY0RMVm91NTFabW16VXlTZzVqR3ZHbzQ0ekxOM3RGSlI0VGQ2UnpjUUl2Y1ZUaVBBaGxyd1dWV0JHN3N4VXpKN3RuTVQ5Q2JVTmR30gG4AUFVX3lxTE1fdHloVlFEWGdGYUZIdkVLQW44SFpsTVpLenplX0hiSnhxcjd2MTkzU1hSRENBRVdveWVyb0xJNEZSYVZsTGFZejJ1by1vbVhGanhuNFptdkhFNHUwRTczNVRHVmVaMUltREhwQUVybzdDaXZ0aXdBR3ZBajlJUEllc3JrSHlPRHRteHN2NFk2aERFX0JZOWlEdVlKMW5LMEVzckt4a29yZW9EblZwU1NTc2l1TUt0OWg?oc=5)
 
@@ -221,331 +543,6 @@ investigación - IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cU
 <span class="news-basis">Relación: “oncología” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFNDakh3aGZKWVphVTZxZVRBUlZyS0pGdjd3UTlWQVdUV1JCekU4Z2gzNmxGblVXUENucmlrdGVaUDQwanA3clB4U2N2NFpETnRZU2ZRcHZOM0ZvdUlZQXJveHFGXzk2Y1BmUjd4NE5MalhLY0RMVm91NTFabW16VXlTZzVqR3ZHbzQ0ekxOM3RGSlI0VGQ2UnpjUUl2Y1ZUaVBBaGxyd1dWV0JHN3N4VXpKN3RuTVQ5Q2JVTmR30gG4AUFVX3lxTE1fdHloVlFEWGdGYUZIdkVLQW44SFpsTVpLenplX0hiSnhxcjd2MTkzU1hSRENBRVdveWVyb0xJNEZSYVZsTGFZejJ1by1vbVhGanhuNFptdkhFNHUwRTczNVRHVmVaMUltREhwQUVybzdDaXZ0aXdBR3ZBajlJUEllc3JrSHlPRHRteHN2NFk2aERFX0JZOWlEdVlKMW5LMEVzckt4a29yZW9EblZwU1NTc2l1TUt0OWg?oc=5)
-
----
-
-### [Avances en el tratamiento del cáncer](https://news.google.com/rss/articles/CBMiakFVX3lxTE96TEw3OG9Fcm02SXh3Sl92SkhEenNHRkQ4Q0ZmVk45dEZnZWItQnVKMzVMMjllb2RvRHE5dHV6c0FBRE1yaDNBYk9SdFJOeFlCdHdDTTFBQ0djblNza2xLM2RYcjhZM2Rha0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiakFVX3lxTE96TEw3OG9Fcm02SXh3Sl92SkhEenNHRkQ4Q0ZmVk45dEZnZWItQnVKMzVMMjllb2RvRHE5dHV6c0FBRE1yaDNBYk9SdFJOeFlCdHdDTTFBQ0djblNza2xLM2RYcjhZM2Rha0E?oc=5)
-
----
-
-### [Cáncer de cuello uterino por VPH en Costa Rica: 98 % de casos - Diario Extra](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yV0Z0QXpmRDFjd25Vb1k4RVZYTlpDbVN3cHN1WjljWWhKRy1FMlNDYzNyZ3JUbU1vVmQyQUU3c2ZCN2FyMHdla0JoUmI1RFd3QkFHT2JkR2N3OThUUkI4VVZqTkxuRFJOWFZud0VEenV1Mmh5MEkwN19OUFI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yV0Z0QXpmRDFjd25Vb1k4RVZYTlpDbVN3cHN1WjljWWhKRy1FMlNDYzNyZ3JUbU1vVmQyQUU3c2ZCN2FyMHdla0JoUmI1RFd3QkFHT2JkR2N3OThUUkI4VVZqTkxuRFJOWFZud0VEenV1Mmh5MEkwN19OUFI?oc=5)
-
----
-
-### [Toda una odisea vive un paciente con cáncer en Armenia por la falta de entrega de medicamentos - Caracol Radio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnJFSnMzQkFmNElGZUN5d3hPQXNVeFNmUXVfMlQwLUpZYXBNRHItY2MzNWloQmFZamlYMzdPNVR5RjViYmFkXzB4N3BzeFNsck12QXBFTGJxdEVzNEtiR08tWXREOXpRcjQ0b2dGMDFSZHBvYVlpc1l2dFE1ZFZxV2x3aXp0SnFsT2I4UlVpdVJKYnBkUjVQQ09UVlRwelBoeUpieFV4WUxJTmhQUGhta0Y5VFBJbDMwS0hna2lrS3dzdWJsZ2xvV9IB3AFBVV95cUxQQVkxbGNRU3NKWVNvTGJ4YkNsSFNEQS1RZ3NBdjVvcF94eGJzaWtobXlMTksyeVF6RXJoYzFHOUtPMHZCanpDcVpjbTF2M252bWxBNnhfbGNQclYwYlQ0c0FHa0pyZlh0MzNweVkyN082c3UyYzBZS0k5VjdGZi1lYnd6VVd1ZDdscExDZHBSbnlxX0RCTVE5eGRzNlFybHdtcTZJQTBnMjdoWm1VSjZkaGRNeFBUTXpNNENtYzB1R2VrdG9leTE4aFRZQXVMZHlzWXdrbWdlR0puLXl4?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnJFSnMzQkFmNElGZUN5d3hPQXNVeFNmUXVfMlQwLUpZYXBNRHItY2MzNWloQmFZamlYMzdPNVR5RjViYmFkXzB4N3BzeFNsck12QXBFTGJxdEVzNEtiR08tWXREOXpRcjQ0b2dGMDFSZHBvYVlpc1l2dFE1ZFZxV2x3aXp0SnFsT2I4UlVpdVJKYnBkUjVQQ09UVlRwelBoeUpieFV4WUxJTmhQUGhta0Y5VFBJbDMwS0hna2lrS3dzdWJsZ2xvV9IB3AFBVV95cUxQQVkxbGNRU3NKWVNvTGJ4YkNsSFNEQS1RZ3NBdjVvcF94eGJzaWtobXlMTksyeVF6RXJoYzFHOUtPMHZCanpDcVpjbTF2M252bWxBNnhfbGNQclYwYlQ0c0FHa0pyZlh0MzNweVkyN082c3UyYzBZS0k5VjdGZi1lYnd6VVd1ZDdscExDZHBSbnlxX0RCTVE5eGRzNlFybHdtcTZJQTBnMjdoWm1VSjZkaGRNeFBUTXpNNENtYzB1R2VrdG9leTE4aFRZQXVMZHlzWXdrbWdlR0puLXl4?oc=5)
-
----
-
-### [El estadio del cáncer colorrectal influye sobre el riesgo de tromboembolismo venoso postoperatorio - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQzcEhHYUh0b251OG5IaktnaUpld3FLWm1oRUpZSHdHREZHZjNYdnNXZHFVQzVFNTB5b2cwQ2U4cmVLbG1vX3RaVDRubUpyVGNock9EanlVbm1DSHVaRWRkRXpSTlhqYUQzOEZuclowZjBNazgzVXFWM1ZaV1d0RG9ib1pheEdLb2Y5bUpXQ0I5NF9fWnpweTNvaF9BZkttdTBZTXdjb3BKQjVrV3FBN2pUVmlZa0M2Wmgtb3k5ZDJmUdIBvAFBVV95cUxQVG5hbUlrWnNRN3pMelNXVGE0V1BJRFdiNHZ2QW5fQVRtUHd0QUx4cWQtNzFtOWdyUDBCZEpSbHFucFZvQkFXN0ZVTmFpWnEtN0JZYUt2Sk9NVXB1d1loR0RORDhqRGx6M0tiR1Qwcm5ocENhUnJKei1vQm1IUnRKd3BMWU1Vd0tnNml5eUlkbzIyNXROZFZDMWhJRFcxOEhtc0hJNzNjeDluNl9xVlVLd3hwYnlxYmliMkpZbA?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">tromboembolismo venoso</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQzcEhHYUh0b251OG5IaktnaUpld3FLWm1oRUpZSHdHREZHZjNYdnNXZHFVQzVFNTB5b2cwQ2U4cmVLbG1vX3RaVDRubUpyVGNock9EanlVbm1DSHVaRWRkRXpSTlhqYUQzOEZuclowZjBNazgzVXFWM1ZaV1d0RG9ib1pheEdLb2Y5bUpXQ0I5NF9fWnpweTNvaF9BZkttdTBZTXdjb3BKQjVrV3FBN2pUVmlZa0M2Wmgtb3k5ZDJmUdIBvAFBVV95cUxQVG5hbUlrWnNRN3pMelNXVGE0V1BJRFdiNHZ2QW5fQVRtUHd0QUx4cWQtNzFtOWdyUDBCZEpSbHFucFZvQkFXN0ZVTmFpWnEtN0JZYUt2Sk9NVXB1d1loR0RORDhqRGx6M0tiR1Qwcm5ocENhUnJKei1vQm1IUnRKd3BMWU1Vd0tnNml5eUlkbzIyNXROZFZDMWhJRFcxOEhtc0hJNzNjeDluNl9xVlVLd3hwYnlxYmliMkpZbA?oc=5)
-
----
-
-### [AbbVie presenta nuevos datos de investigación en cinco tipos de cáncer hematológico en ASH 2026 - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzA3V2lvZWFFcEExdWRvMS13UVNkT3h5SklyRV9jTURDUlhyMFdkT3FqOEUtNF9IMl9ZLWdPU1BTaWFHTXdud3hDMUNfcTBuYmFsNmp1T1EyZ08tb1k0dTN5RWFia3ZtSzFTWWg3d3BrcjJRN3VHSHRFQ0JEbDlwMHI0S204OEQ1bVhvZklnS1NKNmxXUFRMdnNCOFR2VmZ6STBmNjcyYzVKNHlkcktLckRmZTNMYUJGZ2EtYzFtUTXSAbsBQVVfeXFMTm9hOV9BdC1FWGJIT2hON0hhY0xaODhqQTUxRUpnTDM1YnVrREJFbGpHMWZmNU81MU9Udk1zWmtwWHlFbTNmTVo2d002U1V0RXJOcjlReGVzNEpXRGthbm55NUxhZ3lGdk5Haml0T3RkSkk1WjVqdnJTVE5jWS1yVlFSWDZmTmd4dXd4Zng3UG1BQ2t3dUtSdDZMNlA2ejlsMndpM2JNU243WTBBNFlZb1B4V0k0a2pYVjV2SQ?oc=5)
-
----
-
-### [Un fármaco contra la leucemia recupera en ratones la eficacia de la quimioterapia frente a un cáncer de hueso infantil](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclo1UGdaM1Itemh5S196VU5uOUxSa2hPZFhJSUs5MHBjOVR1REJGSHpTdndWVzRiRmlHc211STd1Vkp5WHQ1ZnFqLUswWGd3OUJ3RUt0LWpOQ3VBY29FbFBxQU5lWXpLMWhKS1J6NFMxWnM2cF90TjVNcVBJWE9fMFNla2IwYjJwTm9QaHo5WFJGZHdwUTFfalZHc0FuZnczd2huTGRBcUNWM3RlOWw2UW5WeUJybXdJT1R6b2owemxOSUs4cS03VEtLc2Z3Rl8zMUVyZzMtSklzMm9qNGRsOFVIajFoQW9mSEJMVVpKc0nSAfYBQVVfeXFMUFFwdG01ckVFWmx1Qm9XUFl2WE55MWpfMGRHa2UwclFuVGtndGVydldUNWpPdTVkM3pFalVTamF5bGdPdFlObUQ0d05IQ0ZwbGdXNUNhcUttX2x6X0VnSW1xVmtTd2RkTHU1RU9raEx5RUdhcUFOZUl0R01lREdjQWRhQ1NBeDVSWE5pV0F1SHl6TjQtajZseHhJdHZpMjNub253T2lyUjVjZFA1OW5BZkxIRXVUYmNvTm5kMXROWElLallOb1N3cmY0M2FOVjhFbW9WRWhvczZRVjhMa1FOMGdQcENyRGEzeEpjYmxVZFBwVlZ4djl3?oc=5)
-
-2026-12-14 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPclo1UGdaM1Itemh5S196VU5uOUxSa2hPZFhJSUs5MHBjOVR1REJGSHpTdndWVzRiRmlHc211STd1Vkp5WHQ1ZnFqLUswWGd3OUJ3RUt0LWpOQ3VBY29FbFBxQU5lWXpLMWhKS1J6NFMxWnM2cF90TjVNcVBJWE9fMFNla2IwYjJwTm9QaHo5WFJGZHdwUTFfalZHc0FuZnczd2huTGRBcUNWM3RlOWw2UW5WeUJybXdJT1R6b2owemxOSUs4cS03VEtLc2Z3Rl8zMUVyZzMtSklzMm9qNGRsOFVIajFoQW9mSEJMVVpKc0nSAfYBQVVfeXFMUFFwdG01ckVFWmx1Qm9XUFl2WE55MWpfMGRHa2UwclFuVGtndGVydldUNWpPdTVkM3pFalVTamF5bGdPdFlObUQ0d05IQ0ZwbGdXNUNhcUttX2x6X0VnSW1xVmtTd2RkTHU1RU9raEx5RUdhcUFOZUl0R01lREdjQWRhQ1NBeDVSWE5pV0F1SHl6TjQtajZseHhJdHZpMjNub253T2lyUjVjZFA1OW5BZkxIRXVUYmNvTm5kMXROWElLallOb1N3cmY0M2FOVjhFbW9WRWhvczZRVjhMa1FOMGdQcENyRGEzeEpjYmxVZFBwVlZ4djl3?oc=5)
-
----
-
-### [Marcelo Chorny, paciente de cáncer de laringe: “Empecé con ronquera varios años antes. Al principio no le di i - Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
-
-2026-12-13 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNm1OTWJuMEI0dUQyUUtrUmJhaV82akwwLTBlbWRRNXgycmtpWEZ5bTVsOUQwWVZ5WlNfeDhZanZNM193MG5KMnBKWUJhYnVHZ1VkeXMzaFJfU0YwbDc3SDZqdTZjdkRnZVQzTU8xcklFV3VDMFVobjBGWk5pMldmNEZPMFhFWnR4QW9DTXBQSGdBdzVfTjhlTC13d1J0QVF1M192VXpTN2hmODBLZEhTemI2eTZCY0F4R043RUJZWE42SVAtSWJRQlA5SmtpZ3BleUw4QmdmVFh0eGNocE1MOThuQU5ldk9NVWVsS2FKVdIBgwJBVV95cUxQczJQdTRObm1yQVREVFdESEJjMENFd2k3bkNaMTY4eFgwOEktZzR4YW5vYUp4U25yMGJBYVdPX1lRbUhfcjRXaTRiU1V5NVBqc1VYS2hIcFJrRXU0bWNUQ1pxdVN5OVM3ZGhDeGVoRm9GSFFaaGcxRVJnNUNXVENjNlZEYlNEbHFRSXMtU0FwY1BMV3VhY2M0Q2Q3TTRqVG9sNTdNdEVFYmtuZHNVUW0yVE02V0dkdElRdW53NFNDMXNfSHBrQmVJYi1lQmlURllrd2laUXVSMWc2cWFrbEtFdk1SOTZ5M0NrZjdoZldkcGFvUmIwY25KOFVPTGE3RlhSVzFj?oc=5)
-
----
-
-### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NwbW15bjVPdjk4Z2k1MDFtc1lxU0MxWHpjZzNFUW1CbDhfUHB5ZDF4N3NzY0V5aGZNNWw1VHV3RXhHbkhDNWxvaTkwNDdmRURDSHJacmZlTUt4RWthWDg3MXNKcFNxM3lmb1pVdnliRWpnd21qX2RoaXB2NmY3b3ZlOEhXSnlmTU1LOV9LRWRvVDF2Q2VNWHlpdkhUMVlSNEQtRUx4b0tsd9IBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
-
----
-
-### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQdIBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMingFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQdIBngFBVV95cUxPNWRSaHNvUU1Qb2tLdzBnU2xDZzkzS1pNdDNsU1dWZm5valU2QmNxWkV0UGl6RzNNaERURkhObE5DenZjTzktb2R6QjdvVUhjN1MyWTRJb25VREhBR2x5TUE2T0VDOEZGWEJUS2dvb3BySk1HLTVHWFRZTVpLRktldEhuRGhQczNDUS1BRFh4Y1JRSGduM2xPMTZncmdOQQ?oc=5)
-
----
-
-### [Un hombre descubre un tumor en la vejiga tras orinar sangre sin sentir dolor.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTF5ZnBES3EtM0hCczJIRkRxTmc4ZXkwLWMyYzZZWHdfMzVzMU5kMlhLTURxcDg2SDcteXJEaVB1NEdkejV3UzFLS2lGZnh2Y2FiUDh3MHd6RG1NR0xVLXNIaEFDYkxFYUwzR0hWcVFlYXZtR0ptdFNDc0RCWWZTSzdobk1YUGhqcDhjNThhb1pTVGJkeEpR?oc=5)
-
-2026-12-12 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTF5ZnBES3EtM0hCczJIRkRxTmc4ZXkwLWMyYzZZWHdfMzVzMU5kMlhLTURxcDg2SDcteXJEaVB1NEdkejV3UzFLS2lGZnh2Y2FiUDh3MHd6RG1NR0xVLXNIaEFDYkxFYUwzR0hWcVFlYXZtR0ptdFNDc0RCWWZTSzdobk1YUGhqcDhjNThhb1pTVGJkeEpR?oc=5)
-
----
-
-### [Los 59 ganadores de las Becas Leonardo BBVA abarcan desde la predicción de los incendios forestales más destructivos hasta el tratamiento del cáncer con electrodos](https://news.google.com/rss/articles/CBMilgJBVV95cUxNeFV2Q2ZFTFFHckpLbjNYcWNYZV9uZ2U4ZVlhcmtUVVBKVHNBZlo2ZTBiNG1QQmI3Wm5DeFRpRTl6dnk2QlU2b2M2cktxbzFJLW1rT3Q0Tm03VS1zSVl6SVJuMmFyRXlIazd4MHhWd0pjLVl2YU1jTEdBSGI3REJUOTVKWnZGVVJPZGhQUFZkU0lIT3VUTG9VcGJaSWtmZ2t3RTFsZFRfR21XVVhNRkJQRkhLX3VkRDI1RGVoNUJEX3dZZnpBZmhmdHpLOTNvWEFTS08zclNycVlUb0FEYTUtUGFtOVpxM3l1SXQ1MnFGNFJIRzdFaUdHbmxwQWFSWjRuVjNEZ2hZNnNNbnVkQmdUSHJGbUFGZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMilgJBVV95cUxNeFV2Q2ZFTFFHckpLbjNYcWNYZV9uZ2U4ZVlhcmtUVVBKVHNBZlo2ZTBiNG1QQmI3Wm5DeFRpRTl6dnk2QlU2b2M2cktxbzFJLW1rT3Q0Tm03VS1zSVl6SVJuMmFyRXlIazd4MHhWd0pjLVl2YU1jTEdBSGI3REJUOTVKWnZGVVJPZGhQUFZkU0lIT3VUTG9VcGJaSWtmZ2t3RTFsZFRfR21XVVhNRkJQRkhLX3VkRDI1RGVoNUJEX3dZZnpBZmhmdHpLOTNvWEFTS08zclNycVlUb0FEYTUtUGFtOVpxM3l1SXQ1MnFGNFJIRzdFaUdHbmxwQWFSWjRuVjNEZ2hZNnNNbnVkQmdUSHJGbUFGZw?oc=5)
-
----
-
-### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Farmacias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1iQVZndVZuVHJJNlVBT1pSV0NMY0pOUVVtc2RYdC1BTTRfZmxpdk5IQUU0RzV3ajZjMHIyUmxteHFGbGtfM19WaWZONjRMbm9oaTI1TnZRb1lIRWVfZDFFc1BGZGRpWXczSHNYZGdmWHJ1UTB2Mzd1M2tuZXNIVjFFOWtYY1NQZ29JVFZfS2dhb18yVGNEZ1pJV1M5Z2d2a2ZZZ1liNVN4cE4yWDhB0gGvAUFVX3lxTE5pbWJBVmd1Vm5Uckk2VUFPWlJXQ0xjSk5RVW1zZFh0LUFNNF9mbGl2TkhBRTRHNXdqNmMwcjJSbG14cUZsa18zX1ZpZk42NExub2hpMjVOdlFvWUhFZV9kMUVzUEZkZGlZdzNIc1hkZ2ZYcnVRMHYzN3Uza25lc0hWMUU5a1hjU1Bnb0lUVl9LZ2FvXzJUY0RnWklXUzlnZ3ZrZllnWWI1U3hwTjJYOEE?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">tabaquismo</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [IM Farmacias](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1iQVZndVZuVHJJNlVBT1pSV0NMY0pOUVVtc2RYdC1BTTRfZmxpdk5IQUU0RzV3ajZjMHIyUmxteHFGbGtfM19WaWZONjRMbm9oaTI1TnZRb1lIRWVfZDFFc1BGZGRpWXczSHNYZGdmWHJ1UTB2Mzd1M2tuZXNIVjFFOWtYY1NQZ29JVFZfS2dhb18yVGNEZ1pJV1M5Z2d2a2ZZZ1liNVN4cE4yWDhB0gGvAUFVX3lxTE5pbWJBVmd1Vm5Uckk2VUFPWlJXQ0xjSk5RVW1zZFh0LUFNNF9mbGl2TkhBRTRHNXdqNmMwcjJSbG14cUZsa18zX1ZpZk42NExub2hpMjVOdlFvWUhFZV9kMUVzUEZkZGlZdzNIc1hkZ2ZYcnVRMHYzN3Uza25lc0hWMUU5a1hjU1Bnb0lUVl9LZ2FvXzJUY0RnWklXUzlnZ3ZrZllnWWI1U3hwTjJYOEE?oc=5)
-
----
-
-### [Un fármaco ya aprobado restablece en ratones el efecto de la quimioterapia frente a un cáncer de hueso infantil - Consejo Superior de Investigaciones Científicas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBjYzZaQVM4SlpCMnI4R2JaQkpvU05Xd3RSSDhlMHFnY0V1Y2l6VHE4WWhUcWlhLXd0SElDcmpvZnFtcUJadWlpZ1hRMU9ORDdSbFUyTTV3ekNkczBOMXluSWd2bFVudy1DNlpLSnNtbUxZc0JFRDFTYXhIU1NpcEptQkpxUVRuTFFxdFh1aWFmNktwMS14RXFvaXN1QXVoWVhaYmpLV0I2TVBxeGszdVdvWjROaldiVTdGSEgwRHBzaDBsRC1mV2JMNWozOFBJaHJ3TEN3Vl9LRHotUEM5Yi11VG5MeG8?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Consejo Superior de Investigaciones Científicas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNDBjYzZaQVM4SlpCMnI4R2JaQkpvU05Xd3RSSDhlMHFnY0V1Y2l6VHE4WWhUcWlhLXd0SElDcmpvZnFtcUJadWlpZ1hRMU9ORDdSbFUyTTV3ekNkczBOMXluSWd2bFVudy1DNlpLSnNtbUxZc0JFRDFTYXhIU1NpcEptQkpxUVRuTFFxdFh1aWFmNktwMS14RXFvaXN1QXVoWVhaYmpLV0I2TVBxeGszdVdvWjROaldiVTdGSEgwRHBzaDBsRC1mV2JMNWozOFBJaHJ3TEN3Vl9LRHotUEM5Yi11VG5MeG8?oc=5)
-
----
-
-### [Fumar y beber alcohol, los dos hábitos que más elevan el riesgo de cáncer después de los 60](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaEZ4WEdBWEhhdkNfRkhCckRmam5qVFl2SnhXZVZLdE1Na3pkMlliQWN0RTRFaGtNNmVBN3hJZ1haUkZKSmF4ejJvRi1PT2lkaC1ZZVdSYUIza2R3bXhBMXJNWEE5b1ktRnhEUzExRjNiOWtSb0NaemkyR2JLZ0dxVElsZFhXVUc0YlhNd0ZJdUFNbWg4X2laZVdqVTdsMlpOS1E3SEFpQ3RDanA1V1FuZHRGODhMVUNtYllJMlRBbjhjTms0ZXRwd0l6SEd1U0x5aUNWZ3IyYUEzRkpS0gH3AUFVX3lxTE93THhkMEUxMnZ1YjFKb09oQkQtNUdOZzBpWUJNc3AzQ0VzRnhSWEc4OElPTjVZVkhqWnI5VzRFUGxYTTl5NEJVZTNGZ0t3dU1NR2NybjJwOUl5TkpoQTZ2UzhGQXhrWGNGV3o3b2pZbVlNVENDWmV3V2ZMNU4yeDFpMWp2YWx6bkpXbTV5S3NSdDd6SGUtX1NmMWZ2d3RualROWmlCZTJoZG9ZaGpVSGhFcVR0S1pMcUMxR2VDckRZREJUTFBqTktqbVdyNnNqamdMNnJtVmRlSHJPT3ZCWFlucTBBRFFuRXpJZUc5ajdjUWliVjM5Tk0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaEZ4WEdBWEhhdkNfRkhCckRmam5qVFl2SnhXZVZLdE1Na3pkMlliQWN0RTRFaGtNNmVBN3hJZ1haUkZKSmF4ejJvRi1PT2lkaC1ZZVdSYUIza2R3bXhBMXJNWEE5b1ktRnhEUzExRjNiOWtSb0NaemkyR2JLZ0dxVElsZFhXVUc0YlhNd0ZJdUFNbWg4X2laZVdqVTdsMlpOS1E3SEFpQ3RDanA1V1FuZHRGODhMVUNtYllJMlRBbjhjTms0ZXRwd0l6SEd1U0x5aUNWZ3IyYUEzRkpS0gH3AUFVX3lxTE93THhkMEUxMnZ1YjFKb09oQkQtNUdOZzBpWUJNc3AzQ0VzRnhSWEc4OElPTjVZVkhqWnI5VzRFUGxYTTl5NEJVZTNGZ0t3dU1NR2NybjJwOUl5TkpoQTZ2UzhGQXhrWGNGV3o3b2pZbVlNVENDWmV3V2ZMNU4yeDFpMWp2YWx6bkpXbTV5S3NSdDd6SGUtX1NmMWZ2d3RualROWmlCZTJoZG9ZaGpVSGhFcVR0S1pMcUMxR2VDckRZREJUTFBqTktqbVdyNnNqamdMNnJtVmRlSHJPT3ZCWFlucTBBRFFuRXpJZUc5ajdjUWliVjM5Tk0?oc=5)
-
----
-
-### [México busca ampliar la detección temprana del cáncer de pulmón](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
-
-2026-12-11 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmRaR1pRU3JGems1NnkySmk2eEpEakxMV2VNek1aQ3NDbV93dmM5aGM3MkxCWmZ2ckptM0FOdXhpYUJuWDhVcHR5bENkZHRqUmplZEM0RVpVNGoyVTFGT1oxUkNRbnlLZ1BzUXFjOXAyUnA4UnAyM2hPTmxRUlFVQUlVRUJaenA2WlFiSDQwYU0yZ3pBamlrUHdrUXVONUJaWVNWN21iY9IBmwFBVV95cUxOR3RIbGtzMlhpVldQTmRmb3FGVGFMc2NnMmdUOW9jU0FjTENTTF94RlZzYzkxYTdFMHJNN1Fvb3hxek1OQmVlOXBFckJnVVZhQnJXS2tpYXBqbGZjQnlSUkhtMTRRSUstT3NkU3dYX2xWOWRqVm52MXlPYUNMRVZRSGl2NEUyWm1TQkR1cnk0VXJqdlJYMWNOSHdJaw?oc=5)
-
----
-
-### [Se confirma el vínculo del tabaquismo y de la obesidad con el cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">tabaquismo</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFVpM2dkUEp1Sk83VU44OEsxQ1RQWUVIUkJuS05IQnBTT1RDbFJmVjJZaGxSaE9uZThrY2dmYnptV1JpYWhiX1YtNFEzTVFaQTFlUWJFNkE4Y0h4cm4zOTExNFFvWlNzTXpaQl9INC1zdUNGSDVlN19LNThNS2g1aXkzTTZ1aHk5TU5YeE1pMG9vamZjUkVwSnhtZzRPdDByaWczUnZDbVp0Y1hYc0tlWk0wcXRrVndab0tOd3lTUHfSAbsBQVVfeXFMT1pMcmtiRS1jZ2x1cG5TY3VtS08wanJ3WjFTLTgxMUxNclB1Q0RNemFfaUVQQUxzSDk1OHBoeTJ2TDhKdGd5Wk8xYkN5VzJ2MW5sUHJsQzQ3MWhSSDVKM1o5elFZWkhuSll3MkV4djI5OHItSllreWE1c2dzV3RnOUR5b0dob25WX2JnV1pVOTc4NXhKeS1IUHRDVE9ETVlrdXppb1FOSEtDc0FvcWllclN5U1NxaW1mQXNKMA?oc=5)
-
----
-
-### [Documental sobre cáncer de cabeza y cuello - Somos Pacientes](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVElJYmJrdUZvdUV6QjJpVkZUWTg3OUFUWjR4dWNwd1BVWE9hb196ODVXam9rY0V5VTExSVpwOGUycmFab2M3Y1o0UFQ0VkpVX0s3SGtCNzFKeVdTcnZ3dlZiSzlEaGstV3AxY1VFMU9mWkoyY0dQQkwtTVdlUkV5cDBvc2cydkJacFZKOC1MblVYRkZWUDVkMEQ0OThRUU5ycUtsN09WOGNxUkVIUllBX1F1UWtIU3lxNlJ2YXZWM1dRX1p1X0dGaGF1OTVpNlczNlVSd21WMlpDcGV4N3ZSMXlsRHJPQnp5LXY5ZTlReW5KN285MlhHb2hXTEp0ZHNVS3NSaU1Ebw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVElJYmJrdUZvdUV6QjJpVkZUWTg3OUFUWjR4dWNwd1BVWE9hb196ODVXam9rY0V5VTExSVpwOGUycmFab2M3Y1o0UFQ0VkpVX0s3SGtCNzFKeVdTcnZ3dlZiSzlEaGstV3AxY1VFMU9mWkoyY0dQQkwtTVdlUkV5cDBvc2cydkJacFZKOC1MblVYRkZWUDVkMEQ0OThRUU5ycUtsN09WOGNxUkVIUllBX1F1UWtIU3lxNlJ2YXZWM1dRX1p1X0dGaGF1OTVpNlczNlVSd21WMlpDcGV4N3ZSMXlsRHJPQnp5LXY5ZTlReW5KN285MlhHb2hXTEp0ZHNVS3NSaU1Ebw?oc=5)
-
----
-
-### [Europa abre la puerta a dos terapias chinas que amenazan el dominio de las grandes 'farma' en oncología - El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [El Economista](https://news.google.com/rss/articles/CBMihAJBVV95cUxOejl2OElEcWFHZTFhSzFEbnNwSndBUnA3b3c3bUpacmRCM0Vmd2dJa3VMRDQxMXViaDFxdXYyREVDNmtzVXByelJsUUxPU0RERkVnY1lJanJ3T0Zlc3NJdHhxUUxDdHVHS1FBU0d4b09icnZJXzhTY2QzcVozRUp3WFFROC1vMkxxb0dfblRfRFljeVpMLXpJUXNCaTQ5UmlFTk0yQmV4WHN0QnJCSUpqVGJYQ2oxNnVVRWMzYkc1UWt4NVpQbHFXRlFzdFhkVkxZRVk2Nk82cWFuVm92T1g2eDVyNXVaQmhkZjloakRnR29sX1IyaEEwcTFOZlZkNXQ1SFhyM9IB7wFBVV95cUxQVEtEZnZwRjIzdUE0LVk2RlpibFA3V3dORV9ZdmZFV083T2w5WEdoZGpmYmR1OGVYZUhzckgzczRqd3BLVEU1UjFPLTJtdl9BTzh1UnNyaklFWnc2Yl9uaVA2N3UzbU9Kb3BhcUp5LTNrWlhyOUVELWpHLVpldWFIZUVlUGVjOFliWjNjSzhTR3o2YmZLdUJGYjdkNXQ5WE10OGZVZWZFVXlTcWY5bE8wODZTLThfS0xxNDcwR3VnNnNPeWRpLWFFNC1QLUFuZTZHT1JRQ1hSaHpyRGYxM21kUTd5QXZwaVBLVWt1ME1RTQ?oc=5)
-
----
-
-### [La entereza de David Serrato, marido de Irene Villa, contra el cáncer causa verdadera admiración - La Razón](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjg0TzlMTkhPTmE5SkRXaTNxVXU5NWRSclhiazMyRTBrbXdtUGdLdWVZZGJYMWFzUzNSVkdZeTEwWXFqMHJXcEduempLZ25XQU5yMDMyc3hJNG1qaUgyVU9LTEhIRzB5Rng4V2hGNFRydHNFb00tb0thanFFSEZmalREWV8zb3lBSjdEaHA2S0ltOU1fOHd0NWZKek1jMUlLQWZwNlhfc0dya0YwSlNBX2NTZlFrczZidUVrTkZtYlBPNk82VGRBSHo4S2RBVmVQUWo0OUdHZ0lETWs3YnM4cVdIMzVHTGpUSTVZUkEtc1Z2NHdMYXlrTdIB-AFBVV95cUxPZjg0TzlMTkhPTmE5SkRXaTNxVXU5NWRSclhiazMyRTBrbXdtUGdLdWVZZGJYMWFzUzNSVkdZeTEwWXFqMHJXcEduempLZ25XQU5yMDMyc3hJNG1qaUgyVU9LTEhIRzB5Rng4V2hGNFRydHNFb00tb0thanFFSEZmalREWV8zb3lBSjdEaHA2S0ltOU1fOHd0NWZKek1jMUlLQWZwNlhfc0dya0YwSlNBX2NTZlFrczZidUVrTkZtYlBPNk82VGRBSHo4S2RBVmVQUWo0OUdHZ0lETWs3YnM4cVdIMzVHTGpUSTVZUkEtc1Z2NHdMYXlrTQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjg0TzlMTkhPTmE5SkRXaTNxVXU5NWRSclhiazMyRTBrbXdtUGdLdWVZZGJYMWFzUzNSVkdZeTEwWXFqMHJXcEduempLZ25XQU5yMDMyc3hJNG1qaUgyVU9LTEhIRzB5Rng4V2hGNFRydHNFb00tb0thanFFSEZmalREWV8zb3lBSjdEaHA2S0ltOU1fOHd0NWZKek1jMUlLQWZwNlhfc0dya0YwSlNBX2NTZlFrczZidUVrTkZtYlBPNk82VGRBSHo4S2RBVmVQUWo0OUdHZ0lETWs3YnM4cVdIMzVHTGpUSTVZUkEtc1Z2NHdMYXlrTdIB-AFBVV95cUxPZjg0TzlMTkhPTmE5SkRXaTNxVXU5NWRSclhiazMyRTBrbXdtUGdLdWVZZGJYMWFzUzNSVkdZeTEwWXFqMHJXcEduempLZ25XQU5yMDMyc3hJNG1qaUgyVU9LTEhIRzB5Rng4V2hGNFRydHNFb00tb0thanFFSEZmalREWV8zb3lBSjdEaHA2S0ltOU1fOHd0NWZKek1jMUlLQWZwNlhfc0dya0YwSlNBX2NTZlFrczZidUVrTkZtYlBPNk82VGRBSHo4S2RBVmVQUWo0OUdHZ0lETWs3YnM4cVdIMzVHTGpUSTVZUkEtc1Z2NHdMYXlrTQ?oc=5)
-
----
-
-### [Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: "Tengo una vida normal mejor que la que tenía" - El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0ONIBgAJBVV95cUxORk9iMnVYRURrS2k5eFFBSjhxalFubTU1Z0JpakNlSWxzaW5jYUllTWlERGVud1hnMWJQTE9hQUE2b181SGdmc2RjMUYwWjhIU0dCZkJDQi1jMjZjMTk4dU5DTFFmZjRlWDMxN1BTWDhTSFNrNk9TdUdrekpKUzZ0Y19lR2dlOFZqcW1aekRrZ28tX2NiX1BYdzdmdXNqc1pyNDlRc2tpLU9NZ2ZUYk82Q3pTUnVMeXVnUUNuamx1dXRGMjNpTlRNX0U1T1RURVJyY0g0dGhvNTBTbXlCQkYyM0Zjd3dfTDNwV0xOdE54T0gxb0ZNXzF3cWN5d2Q2VXZZ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0ONIBgAJBVV95cUxORk9iMnVYRURrS2k5eFFBSjhxalFubTU1Z0JpakNlSWxzaW5jYUllTWlERGVud1hnMWJQTE9hQUE2b181SGdmc2RjMUYwWjhIU0dCZkJDQi1jMjZjMTk4dU5DTFFmZjRlWDMxN1BTWDhTSFNrNk9TdUdrekpKUzZ0Y19lR2dlOFZqcW1aekRrZ28tX2NiX1BYdzdmdXNqc1pyNDlRc2tpLU9NZ2ZUYk82Q3pTUnVMeXVnUUNuamx1dXRGMjNpTlRNX0U1T1RURVJyY0g0dGhvNTBTbXlCQkYyM0Zjd3dfTDNwV0xOdE54T0gxb0ZNXzF3cWN5d2Q2VXZZ?oc=5)
-
----
-
-### [Marcelo Chorny, el entrenador de rugby que rompió el silencio tras perder el habla por un cáncer de laringe: 'Tengo una vida normal mejor que la que tenía' - El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0OA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [El HuffPost](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc00wVGNXUU0wVm1QVFJ5enJ0ak8xRk1uaEVMM1FEM0RVaFQ2SU92RW5GTnNoWFYxMGRaa1NGdmhyTmhTZHB3ZlpSdzQ2OHhuSW5VYXpHcnVWOGFKelozSnVLUVZDc0xFTmpqWThISXl5eWpJWDZ6eHJMTnc3SDN3RkhLMHFsTlNGZkFVckNtZjVYLTkyN2RPLXdxbVo5R0hJdTVodUFib0h2c1pPcmFqYW83R1J3TWNVbHZoU0kyNF85ODVhblVReFl4RGRITklnUFIwaTYyU05saTVWOW1leFdDNWpham5FSkV0OA?oc=5)
-
----
-
-### [Un sevillano demanda al SAS tras ser operado de un tumor de páncreas que no tenía - Diario de Sevilla](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1pKX2M5X3lNVVFhX183OHV2bkQ2U3M1cEdVVDFBVE5seHIwYnpTUXM0Z0l0NUtCb1VtSVFuTndXcUwxRHFWWUtYMkhTMDkzalNUdkhHSEZTV2RyeVo0VmFQT1dXcE9nUy1WUU10c3BZSklhbDhIQV9rOUNfdUFFVmZ6S0VYNHZTbkhId19zU0NmSFJCUkVKLVZQbmtzRDNlX2xhMktiVUpLR25jMnJyWnloMG9hdXphdDY2R2NGSW1rX0sz0gHKAUFVX3lxTE5sOEV6NWJqUkwwQTVuV3J1NG1VM1J1YmlMMllxTFRxTnFXY3owRTdBMmhNMTBIdmdwRW1ZYVhZYlVJQ0syTElYeGFGSFNYVTBoWlFDUFctbW13UGk3YjhaZ29XckxzVFlBLTFzODV4NU5TTTkwU1lCQjhjLWd1WlJ3ejdmZVh0Z1pxbWszMWV0VmZ2QnVMcm12b1I4amZRUXJ4VThyQ3pxb1gwNi1OcEM0UEhfSy1nZDdDRTJPRk40SWc5cnVuQ2lVN1E?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Diario de Sevilla](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1pKX2M5X3lNVVFhX183OHV2bkQ2U3M1cEdVVDFBVE5seHIwYnpTUXM0Z0l0NUtCb1VtSVFuTndXcUwxRHFWWUtYMkhTMDkzalNUdkhHSEZTV2RyeVo0VmFQT1dXcE9nUy1WUU10c3BZSklhbDhIQV9rOUNfdUFFVmZ6S0VYNHZTbkhId19zU0NmSFJCUkVKLVZQbmtzRDNlX2xhMktiVUpLR25jMnJyWnloMG9hdXphdDY2R2NGSW1rX0sz0gHKAUFVX3lxTE5sOEV6NWJqUkwwQTVuV3J1NG1VM1J1YmlMMllxTFRxTnFXY3owRTdBMmhNMTBIdmdwRW1ZYVhZYlVJQ0syTElYeGFGSFNYVTBoWlFDUFctbW13UGk3YjhaZ29XckxzVFlBLTFzODV4NU5TTTkwU1lCQjhjLWd1WlJ3ejdmZVh0Z1pxbWszMWV0VmZ2QnVMcm12b1I4amZRUXJ4VThyQ3pxb1gwNi1OcEM0UEhfSy1nZDdDRTJPRk40SWc5cnVuQ2lVN1E?oc=5)
-
----
-
-### [Las bacterias que dejan huella en el ADN podrían anticipar el cáncer colorrectal](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVU0c3NuODlnTS1YZlhzbk96NWVYWUs3N09jTi1ZTGZha1ltMkxNRlprSWxlWi1yZW96X2xwVmNraDBZLUlGM1pKdlpoUzk2VkE1UkV4c2pUZk51VDdtTERKTDJlVnVLQm0zY2dkbXhGRnUwdWFEdVVSekhUeHpBelVkaWxnQkRaUThxcg?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOVU0c3NuODlnTS1YZlhzbk96NWVYWUs3N09jTi1ZTGZha1ltMkxNRlprSWxlWi1yZW96X2xwVmNraDBZLUlGM1pKdlpoUzk2VkE1UkV4c2pUZk51VDdtTERKTDJlVnVLQm0zY2dkbXhGRnUwdWFEdVVSekhUeHpBelVkaWxnQkRaUThxcg?oc=5)
-
----
-
-### [El viaje de las bacterias en nuestro ADN: la huella que dejan en la microbiota puede favorecer la aparición del cáncer de colon](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanJFaWU0ZUE1WXdPOG9xT01fOXh2YWVXV0JtN1dyUl9MNmpiRk4xR3JSb2Z3elVBaThrTmxOXzcyYWhIZ1N2NFVZTzhSMHNUTWc1ZC14SmdWaWJDSTdjSEpzWWxvVlY2SDduQmx2QVJrSGdPeUpUdjhCTTc4eHQ2VTg3THA3dW1HWU9CSmpYR3hhbDlOY1N3bW96Q0FndmpWQnZTQzllSkRDV21USVVHNWdTSXJBM0I0UlpQcXdMUXltMWNzWi1yb3dpVE55UFptTDRtajlueE8zM1VVckZmdHBsaHJIaFFnc3RuQ1Z3c2NhanJsbnAxcWdUV2Z2Z9IBmAJBVV95cUxOdW56V3BIMkd1MVE1WmFFRlJFSDk2ckFyTkY5LW5uZWZ0Y1NCZGNYNnVsR2w4SWktdVMxNC1oZDNFbXhNb0g2U3dyUUVqZXJzVmRESjU5c29KaTJSbEFLaDQ5a0ZWeEJxVEJwZk5JYXBUYmI3bFUzd2RZYmdZbUR0bVJWVktwT1hDYmdKb2JobEFfbmFBNzlUY1BFY2tCN2R1Vk5jY1ZuUnZkbW9jWFBvMnJ0bkNqdHBwR0ZacmxqTWxUVzI4LVViNTkxQTFpUVp3eXhiYzRZOHJSMGJkLWdHOFEyQmRsdzhfbDBnSzcyTTF4b3h6b2VKd1dOVTI1cjZEaWtRSC0wN095Rm8zb2YzMTNLdzRSZUM3?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPanJFaWU0ZUE1WXdPOG9xT01fOXh2YWVXV0JtN1dyUl9MNmpiRk4xR3JSb2Z3elVBaThrTmxOXzcyYWhIZ1N2NFVZTzhSMHNUTWc1ZC14SmdWaWJDSTdjSEpzWWxvVlY2SDduQmx2QVJrSGdPeUpUdjhCTTc4eHQ2VTg3THA3dW1HWU9CSmpYR3hhbDlOY1N3bW96Q0FndmpWQnZTQzllSkRDV21USVVHNWdTSXJBM0I0UlpQcXdMUXltMWNzWi1yb3dpVE55UFptTDRtajlueE8zM1VVckZmdHBsaHJIaFFnc3RuQ1Z3c2NhanJsbnAxcWdUV2Z2Z9IBmAJBVV95cUxOdW56V3BIMkd1MVE1WmFFRlJFSDk2ckFyTkY5LW5uZWZ0Y1NCZGNYNnVsR2w4SWktdVMxNC1oZDNFbXhNb0g2U3dyUUVqZXJzVmRESjU5c29KaTJSbEFLaDQ5a0ZWeEJxVEJwZk5JYXBUYmI3bFUzd2RZYmdZbUR0bVJWVktwT1hDYmdKb2JobEFfbmFBNzlUY1BFY2tCN2R1Vk5jY1ZuUnZkbW9jWFBvMnJ0bkNqdHBwR0ZacmxqTWxUVzI4LVViNTkxQTFpUVp3eXhiYzRZOHJSMGJkLWdHOFEyQmRsdzhfbDBnSzcyTTF4b3h6b2VKd1dOVTI1cjZEaWtRSC0wN095Rm8zb2YzMTNLdzRSZUM3?oc=5)
-
----
-
-### [Dos factores genéticos se alían para mejorar el pronóstico del cáncer de páncreas: "Esta interacción no se había descrito antes" - Redacción Médica](https://news.google.com/rss/articles/CBMiogJBVV95cUxPd0EwYTVIa0dFaDRRYUVxdU1CLWlFeHdlX2tZd2k1cFg4RDl1TTNnMG12MEdmbk41UE9YVkp6TVZ0a2R1MmV4eGZiNllWOVlzMlp3blhFMGNkX1RWR2IyZHY2RnZJT2EyTGpXdFhHNnNzZFlnTWVjVVg5bHVvcHJaNDFXV0taRjc2cEdtdlE2bDJLaktxbnJNSkF1VGtRbXlubXl4OGZXWGhhUDJhRDE3MUxTdU1xTXRROG41ZDQxTTRlcHZnQ0dUSmYxSTF5X1h6SmNrcjlPcVg0ei02dnhfXzdnNnlSVWJCam5nNTViQnZoRkFCUXJHdldlX2l4WTB0TnNtTlpUcnBRX3ZaamF0SXF3N3RZdmNTODlYQzlwMjBXQdIBpwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiogJBVV95cUxPd0EwYTVIa0dFaDRRYUVxdU1CLWlFeHdlX2tZd2k1cFg4RDl1TTNnMG12MEdmbk41UE9YVkp6TVZ0a2R1MmV4eGZiNllWOVlzMlp3blhFMGNkX1RWR2IyZHY2RnZJT2EyTGpXdFhHNnNzZFlnTWVjVVg5bHVvcHJaNDFXV0taRjc2cEdtdlE2bDJLaktxbnJNSkF1VGtRbXlubXl4OGZXWGhhUDJhRDE3MUxTdU1xTXRROG41ZDQxTTRlcHZnQ0dUSmYxSTF5X1h6SmNrcjlPcVg0ei02dnhfXzdnNnlSVWJCam5nNTViQnZoRkFCUXJHdldlX2l4WTB0TnNtTlpUcnBRX3ZaamF0SXF3N3RZdmNTODlYQzlwMjBXQdIBpwJBVV95cUxORjNWZlJfcXRoN2ptNEdYcHpHaXVwZVVvNUFBOVk4UERRZVlmeHAwY0c0cWQ1YjFiUmp3VXlHd2g5MDNrcmFRcHNSZEQ0NkpCVmdpUTJic1gtX0ZxLUpFMlRJOVpfNkRfYmdYVHlfYUs5VG5SQW1abkN1cTQ3dXMwbDRLVGxSZ3lyNElkZjdOVTlIbTZqSFdVQmhHRFVRR2hueGlzT2tPZ29PS2NRUlZIT1ZtRC1aYUVfRS1qdkd3elhyV3lLVEpjR0JISDd0cHN0T2t0Zllacy02VkRodGFQNHYySXVsR0V1cFZ0em5RYnYycnFyMncxREVlQnRLbDRockRYUnlMekJpcmZBSjZDWEVjX0oxWmo4Z3JPX24taGs5cnFsMG8w?oc=5)
-
----
-
-### [Extirpan tumor maligno y evitan extracción total del pulmón de joven de 35 años - Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5)
-
-2026-12-10 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Agencia Andina](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTB1bDRTR3I0NVl2YVJKLUl6UkFIX1kwMmhEek1hUVZlWkw0V0QyZGJ5eWR5Sy1naFNqcDhXYzV5T1ZtU21QbkhHenNRS3dsVDh0VU5ZTUpLVXBtQ2RNNG5lX2lKMFNLaXppR3BWYXFUVHVRc0RfWGJpZDZVZEJ6UTNPd1RlOFlWSGc5NGhibzVRamF2OU9fQWE4MW40NXVqdmdnOElfd1E2aDNabkdITVc3dUptclJReWhxdA?oc=5) · [altavoz.pe](https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGNPV0ZFaWFBOFJKcTZDaWxuZUk1aE5hVG80azB4MUMwSmZob1RzLWR1MkxuMGt4eGN6RllBN1Fpbkx1eXI3ZjZrUHZMT3N6RXJBbUJGZ0VKNUpNZjhoak5GYmR3ZWozSktoOEV0QzZHYkU2LUEwLVZmeEhuM3RJbW93X1Z1MjFzRFVQYVlXT0hHZ2xrM1BVZVBIaEtkY2dEb3Q4UWVQUEdyTlpZdEctS2VFNGJPNEk?oc=5)
-
----
-
-### [Marcelo Chorny, el entrenador de rugby que tuvo cáncer de laringe: «Pensé que no volvería a hablar y he recuperado hasta el acento argentino»](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2JWTlJOLVFIdzB3MVVyQ2RSalFvMV81YktITnN1NFBaU1lKWm8wT2hmREl0dW9TUW9YcDN2X1FJMlM1TVVqb0NaVHJmcTJBOWJ0NjJ0Y2dOa3lTUVhJQWhhTm9QVG5mTmZSUXByeEkwREwxM25RZWVIUDZ2N3pFRWtCU0oxVmZIcHZwRlE2TzdWUVZyV2Q1VDlfdnJFcXkwZ2M4T2pCRFlqVUpWVWRuR0ZEONIBuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF?oc=5)
-
----
-
-### [Marcelo Chorny, el entrenador de rugby que tuvo cáncer de laringe: «Pensé que no volvería a hablar y he recuperado hasta el acento argentino»](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF0gG4AUFVX3lxTE82bWVqTWxZZFdGUXQ0cG5RRjlMLVB5MzM1Rlo1ajNQaEVHMXF6b1dPNGNUR2JZYXZpbnk3RG9mUVpXZm0zUWRkU3Bzc3lHcmZVNndjR2RQb2dITWYyMzhWVjVHQmFWZ1B3bVd1Q1pTUXB4THo1cVVDSWM5SUZtMXRfbVNyUmhZWjJfbENUS1l6U1VXQXFGWnpkNWdCTXMzdldJNl9mWnF6clI0d182SWVyNWJ4TXMzakU?oc=5)
-
-2026-12-10 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNm1lak1sWWRXRlF0NHBuUUY5TC1QeTMzNUZaNWozUGhFRzFxem9XTzRjVEdiWWF2aW55N0RvZlFaV2ZtM1FkZFNwc3N5R3JmVTZ3Y0dkUG9nSE1mMjM4VlY1R0JhVmdQd21XdUNaU1FweEx6NXFVQ0ljOUlGbTF0X21TclJoWVoyX2xDVEtZelNVV0FxRlp6ZDVnQk1zM3ZXSTZfZlpxenJSNHdfNkllcjVieE1zM2pF0gG4AUFVX3lxTE82bWVqTWxZZFdGUXQ0cG5RRjlMLVB5MzM1Rlo1ajNQaEVHMXF6b1dPNGNUR2JZYXZpbnk3RG9mUVpXZm0zUWRkU3Bzc3lHcmZVNndjR2RQb2dITWYyMzhWVjVHQmFWZ1B3bVd1Q1pTUXB4THo1cVVDSWM5SUZtMXRfbVNyUmhZWjJfbENUS1l6U1VXQXFGWnpkNWdCTXMzdldJNl9mWnF6clI0d182SWVyNWJ4TXMzakU?oc=5)
-
----
-
-### [¿Qué enfermedad padecía Éder Pacheco? Pensaron que tenía un tumor cerebral, pero los médicos encontraron algo distinto - Guillermo Ortega - Tu sitio de noticias](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC0wUHB5eW4tbDNSZU9nRzJueU9uR1ZUOWVValpqMjhvT2lLQjNoaEJqSGpieWR2bk5Sb01TMXBObXV3bDhtS1B4QXZhUFoyOExSbUFiV0o0RFNkcnJ3bFMwb1h1UkMwajl5MDhwQUtYWldWbTRRSXRXZk15dUJXWjVIWVJybl8xRW5vZllR?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Guillermo Ortega - Tu sitio de noticias](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUC0wUHB5eW4tbDNSZU9nRzJueU9uR1ZUOWVValpqMjhvT2lLQjNoaEJqSGpieWR2bk5Sb01TMXBObXV3bDhtS1B4QXZhUFoyOExSbUFiV0o0RFNkcnJ3bFMwb1h1UkMwajl5MDhwQUtYWldWbTRRSXRXZk15dUJXWjVIWVJybl8xRW5vZllR?oc=5)
-
----
-
-### [¡Volver a vivir! EsSalud extirpa tumor maligno y evita extracción del pulmón a joven abogado - El Peruano](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWRFcWRaekE2OFdvMnFVNDh1LU56WHlSNEJlTGxFS2pLWXBTZWdWSXZkTjgzLV9fQVh6Y3ZRV2hYYk5teWFBWk1WdkhTVHlYVUExaFA4enp3ODdEZHBsQm4wN1pfdGhMX2dsMkw1UlhRZl9GN3FKOHR5Y3JaNGhXWjRWR2ljOEQ2elJvWldQbTJmV0FOYnRScmUxbzM5RGZuVF9RQ05UUTExdjJvWWhHY1kyZUxKV3JEdHlxc1pveVBKRFdt?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [El Peruano](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaWRFcWRaekE2OFdvMnFVNDh1LU56WHlSNEJlTGxFS2pLWXBTZWdWSXZkTjgzLV9fQVh6Y3ZRV2hYYk5teWFBWk1WdkhTVHlYVUExaFA4enp3ODdEZHBsQm4wN1pfdGhMX2dsMkw1UlhRZl9GN3FKOHR5Y3JaNGhXWjRWR2ljOEQ2elJvWldQbTJmV0FOYnRScmUxbzM5RGZuVF9RQ05UUTExdjJvWWhHY1kyZUxKV3JEdHlxc1pveVBKRFdt?oc=5)
-
----
-
-### [¡Una nueva oportunidad de vida! Médicos extirpan tumor maligno y evitan retirar todo el pulmón de joven de 35 años - La República](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3VOaEhpY2prZWlCblpVOHpSOEU4T01hdFZHMk5oMGNpdy04WXZySzJZenpVMWRUaWxCT3UyRHVUdHhEd05Cb1c0Wk5xbGRMX1BETUdkVHJBSGhiR1o2OWRpQkRIZUdHYUxYQWdJZnZsM2JySVE2WWptX1N1MzhUUEc0MHRZY0FjcTB3WFJwc0Q5WG9zWVY1RXItNHpvSzUxZHJKUVRQUF9tRmtDT3FKMXU2dHU1NC02UThIZzdFMGdPcThpTUg4ek43N3dJSVM0LU11b3lNNFNvd1ZzTjh3M2VXRHBscVcxMG9sVm1oNF9SSWZq0gH6AUFVX3lxTE83SzlQc2FPb0NjczVLRDZ3ZjExQmN3VXJwZjRvd1E1VGJBMEFib3h4VmNiNmJjZUtwR05QV19xajRCLW14QTl6N2ZGMF9VaGJLak1HR1hfOWJsZ2Z0bWJDdzZzcTlTcVpySjBoclZhUHA3b2FGMGtRelhKd0VVVDA4Vlg2YmhJTm83SGg5dGZzMVV0ZWxNd1JjWW1SRXRLajJqa0lqaEJhemh1R21LTXdjT2Z2ejhYenZ6bUdzMi1IYmFGeVdIQU42dGwxcVNubkZFOTJXbWo5ZE9MNmI3MTI5ZEVsUGhlbzNkOXUxTS1Nd1U5Q1NEczY4aGc?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [La República](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3VOaEhpY2prZWlCblpVOHpSOEU4T01hdFZHMk5oMGNpdy04WXZySzJZenpVMWRUaWxCT3UyRHVUdHhEd05Cb1c0Wk5xbGRMX1BETUdkVHJBSGhiR1o2OWRpQkRIZUdHYUxYQWdJZnZsM2JySVE2WWptX1N1MzhUUEc0MHRZY0FjcTB3WFJwc0Q5WG9zWVY1RXItNHpvSzUxZHJKUVRQUF9tRmtDT3FKMXU2dHU1NC02UThIZzdFMGdPcThpTUg4ek43N3dJSVM0LU11b3lNNFNvd1ZzTjh3M2VXRHBscVcxMG9sVm1oNF9SSWZq0gH6AUFVX3lxTE83SzlQc2FPb0NjczVLRDZ3ZjExQmN3VXJwZjRvd1E1VGJBMEFib3h4VmNiNmJjZUtwR05QV19xajRCLW14QTl6N2ZGMF9VaGJLak1HR1hfOWJsZ2Z0bWJDdzZzcTlTcVpySjBoclZhUHA3b2FGMGtRelhKd0VVVDA4Vlg2YmhJTm83SGg5dGZzMVV0ZWxNd1JjWW1SRXRLajJqa0lqaEJhemh1R21LTXdjT2Z2ejhYenZ6bUdzMi1IYmFGeVdIQU42dGwxcVNubkZFOTJXbWo5ZE9MNmI3MTI5ZEVsUGhlbzNkOXUxTS1Nd1U5Q1NEczY4aGc?oc=5)
-
----
-
-### [🔴🔵 #ExitosaTeEscucha 🎤 | Una joven madre ha pedido al Instituto Nacional de Enfermedades Neoplásicas (INEN) que atienda a su pequeño de 6 años que tiene un tumor en el tronco encefálico. Según señaló desde hace una semana no recibe alguna respuesta por parte de la entidad y enfatizó que no es la primera vez.
-
-📻 95.5 FM
-📡 6.1 señal digital abierta
-📺 Movistar: 34 SD - 734 HD
-🌐 http://exitosanoticias.pe](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVp1LVl5QkFaMUJ1X2F0OENFMlo4VldBems3N2wyT2lfUUdOTmhYTVRkQi1pZnpsZ1VSZE1kVVNfNXJMTW9ybnNpZ2NFQTFJajF0c3ZmWWtVSXQ0VWd3SWJzdUF2ajBfSDM4Q0VEY0J5c1FVRmt6dGE0V0J6TWdkckpXT1l6dU55UVplRWcxZURuSl9iZER3NXQtNmxpbFRFcm9idU1VN056cXZHOHIzcVdHS0M2MjBHcjI3UXluSXN4YU1xc19XS1RKU25jaWNXLXNkeVNhS1pYb3ByNVE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUVp1LVl5QkFaMUJ1X2F0OENFMlo4VldBems3N2wyT2lfUUdOTmhYTVRkQi1pZnpsZ1VSZE1kVVNfNXJMTW9ybnNpZ2NFQTFJajF0c3ZmWWtVSXQ0VWd3SWJzdUF2ajBfSDM4Q0VEY0J5c1FVRmt6dGE0V0J6TWdkckpXT1l6dU55UVplRWcxZURuSl9iZER3NXQtNmxpbFRFcm9idU1VN056cXZHOHIzcVdHS0M2MjBHcjI3UXluSXN4YU1xc19XS1RKU25jaWNXLXNkeVNhS1pYb3ByNVE?oc=5) · [Facebook](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOem5rUkF0N29tQXhaeFVQMVpQb2lXR1F3VmJ6NGRaVExiZHNUMmdocnAxWUJWOVA3bEVjV2ttZzM0b1hHaWlOWWtvVjkwNlVDRFFNMjlldEFaWW5sSnpZb2tuU0NlejJ3bGpDX0ZKYVY1b0YtVUg2T2lhb2xseUJsWXZnSHJKNTlWd2I1WTFrNVlYQWNCaWY0TTd4cExwMDZWNVlCcjM4Y1UzWU8wRkhGZEQ5YTE5elgtQy1sQXdXNHFNXzQySExXT2wxQlhKUEFNdTVjRE9lN2I5djZkV0E?oc=5)
 
 ---
 

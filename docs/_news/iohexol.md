@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iohexol?">
-<strong>Iohexol</strong> tiene actualmente <strong>38 noticias</strong> y 2 indicaciones predichas.
+<strong>Iohexol</strong> tiene actualmente <strong>39 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
 
 ### [Autoestima y ansiedad: Luis Gratch explica por qué todos tenemos una cuota de narcisismo y cómo reducirla puede cambiar la vida](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU0hsWjdWM2JLNEIwRXNVbFNta3hQZ1Vad3hVNzBWSDJnTkx6VnlEdGFMRWpxZDFZWGNuQmYtc3p2el9HM0wwZllEMUN0dnJzQzZYYk02WDdUdGh1S0FCdEtWT3dNVnNGQ3ZJUjlpaUxhWDlzcWhTclB6QndJeTNBLXRPMXpGakZzSFVUTzlXdUlWWFpNNFIxWFpIeHdaSEIyOUF6V0FMaU9mQS1GY3RKNmxtNE5LTWdFUll3cHVnRTdRRVpaOHB3SE1MUFFZXzVmNmo0TG1CUzBEYzhza0RKMjd6UFRhS0ZVb0NuNVVsSDRvMHRZUjJxdFBqdUpDRHBEb0VR0gGeAkFVX3lxTE51RU81VEc0d2c1VHlSdFNWVF9ZWGlVMWt4U3M2bXljWEFJc21uRV9TQzFZSkF5S2tPTkJPLUw2bVhXelhPcDFJMF90UHFZOHI5Ujg1ekdaRldQb0h1dUI2QTdlQnR4cGlQVU0tSGZDdl9JYWtha3BJMDk1eTE3RmgzWmRwNFJrdE9IWkRheU5iMFZSUk5JR3dtZ21WUTh6V0JkYXg5dVRtaW1JN0gxd0JXQjlOdnBrMENkMWJrdkxjeDgwUGJSNXpHcm8tVkk1MWdXRHFvMUk0cF9MX2JCRjUxYWxlaTJoT0hCa1VyUXh5T3NHUVlyV2Jhdm13dEpxcEVTM3R1emxMVU9ZTUdGeU5rTGliLVpWVWotWDlMeFE?oc=5)
 
@@ -143,6 +143,16 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3N
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
+
+### [José Abellán, cardiólogo, alerta sobre el infarto en las mujeres: "Merece mucho más la pena tragarse una crisis de ansiedad en urgencias que un infarto en casa"](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcW0zTWFncDJDV280UzZ4cWtTeHBJbk5qUUlsSmdIMUFxbFo1Q3Y4MGwxM2dsY2pzZUFmZk5OZ0RuSFhzTHFzbFVZaWlJYnZULXU0bFdRUmV3Zzk0VlJnRzM4WG5zdHZDcHhxa0hCdlMtVjFabFhIV1JCLXRDZ1ZhUGozbzFjZUt1d0xNVHpPdE1wc1FRZDJKcWFuMHpCd3lTeUVEb0hfX0FjdzNvdmRkbmRxb0dPNDhCWXBaR0tvaC14eTdTYU16eFNiZ0NZWVA4UEFROGlrWTlMYXV6SnJ2QkdaMEsycnFGVFI4VGU4YmMyR0ZuSENMdg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [HOLA](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcW0zTWFncDJDV280UzZ4cWtTeHBJbk5qUUlsSmdIMUFxbFo1Q3Y4MGwxM2dsY2pzZUFmZk5OZ0RuSFhzTHFzbFVZaWlJYnZULXU0bFdRUmV3Zzk0VlJnRzM4WG5zdHZDcHhxa0hCdlMtVjFabFhIV1JCLXRDZ1ZhUGozbzFjZUt1d0xNVHpPdE1wc1FRZDJKcWFuMHpCd3lTeUVEb0hfX0FjdzNvdmRkbmRxb0dPNDhCWXBaR0tvaC14eTdTYU16eFNiZ0NZWVA4UEFROGlrWTlMYXV6SnJ2QkdaMEsycnFGVFI4VGU4YmMyR0ZuSENMdg?oc=5)
 
 ---
 
