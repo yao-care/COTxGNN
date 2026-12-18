@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre POTS (postural orthostatic tachycardia syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «POTS» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Copa del Rey draw today: schedule, pots and possible rivals for Madrid and Barça](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE5DNTcybGRId3JMQUxEazVaSVpKQ19URmkxa0twZFFST19aMS1qTk1RcGYzVTdMQXFyTVgzclRqWVI5QkE1RVVWbTd0UFZuNHROenk0dGs1Xy0zNExxYnNzamROcGpjazBwb3N2YXNmYzFVZUxzaXRUY0diV242Sk1GU000alI3NVh5X1ZyZmdXejlzUWxDNS14b1dpa0VOeXRmMlM5T3FXY0hGR3pVYXNpdVjSAboBQVVfeXFMUFktWUZJSU1yOVE1d1NfTW9UMXFCZ2NPV2Q2cTFKZFdDeXhYOWxZU3AxQ2VySXVheHJVTllseFd0dWNFLXZIdkRGTkNGdVpkZGhPWW5DOVcySjBJOEt1M1ZWOFBvLUs3VkVjX2tMcW84aEZyTUt5Um5zNkpIcktoLW9MbWlxcFVQby1zMWowSlJjTzFJandvVkQwS09YdDQ1am95THlYdzF5aS1wRmNReVpLeHBXaGdTcXVB?oc=5)
+
+2026-12-18
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE5DNTcybGRId3JMQUxEazVaSVpKQ19URmkxa0twZFFST19aMS1qTk1RcGYzVTdMQXFyTVgzclRqWVI5QkE1RVVWbTd0UFZuNHROenk0dGs1Xy0zNExxYnNzamROcGpjazBwb3N2YXNmYzFVZUxzaXRUY0diV242Sk1GU000alI3NVh5X1ZyZmdXejlzUWxDNS14b1dpa0VOeXRmMlM5T3FXY0hGR3pVYXNpdVjSAboBQVVfeXFMUFktWUZJSU1yOVE1d1NfTW9UMXFCZ2NPV2Q2cTFKZFdDeXhYOWxZU3AxQ2VySXVheHJVTllseFd0dWNFLXZIdkRGTkNGdVpkZGhPWW5DOVcySjBJOEt1M1ZWOFBvLUs3VkVjX2tMcW84aEZyTUt5Um5zNkpIcktoLW9MbWlxcFVQby1zMWowSlJjTzFJandvVkQwS09YdDQ1am95THlYdzF5aS1wRmNReVpLeHBXaGdTcXVB?oc=5)
+
+---
 
 ### [Una cobertura cerámica. «Cool-ing Pots» por Haitam Daoudi y cruz.atelier](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1pZZEtpWDFDZHBfdm0tcU9rcmF1YnQyWW9NU0RJa2QyeG51QWpYNENkTUZSaTFnYW5kY0F4dEpJRXo1T25nRWRPS2d6c0NnM0FfTUFRNFBzWW1rZlJTZnplcURDU0xKSXJnNENrMWNnNW5FaU1CYnF5bFZtME1ZTnBjTkpFTFo0cHhpRnVraGtnV3pHN1Y3bHhOQlB6ZWNyWDVQN0w0ZWI?oc=5)
 

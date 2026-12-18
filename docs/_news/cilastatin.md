@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatin. 9 indicaciones predichas."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Cilastatin
@@ -173,6 +173,16 @@ Fuente: [agrodigital.info](https://news.google.com/rss/articles/CBMijgFBVV95cUxQ
 
 ---
 
+### [El propóleo de las abejas protege a los alimentos frente a bacterias como como Escherichia coli, Salmonella y Staphylococcus aureus](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUl8yblg0T1RidmY2ck81eThpVU9QQm5wU0xINUdlRjQtYUtMYlJKakdkSWV2TVMtdTgtelpxREVva2VHUnNJRU01V0Iyb3k0UzZKWHVmMlJnT2dWN3hyeDlBWEZPR3NybWFwNjRvVGxmOTBFUHE5YkdBeWNKX0ZUdHNGUVJhdnF6SlZ0eUZWaUx4VGNlT2V5RTRwektCVzRRd3FPYUlRTGtJVWN5Z2ZZdTJ1QlFNaVlfRV9Za2NqZ0tnd09UQzZHVzJ2YkpadlZ6a3VkLWh6QkhuNll0eWZUMl9saExmNUR0blE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">Staphylococcus aureus</span>
+
+<span class="news-basis">Relación: “Staphylococcus aureus” → indicación predicha «Infección por Staphylococcus aureus (staphylococcus aureus infection)» (L3)</span>
+
+Fuente: [Novaciencia](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUl8yblg0T1RidmY2ck81eThpVU9QQm5wU0xINUdlRjQtYUtMYlJKakdkSWV2TVMtdTgtelpxREVva2VHUnNJRU01V0Iyb3k0UzZKWHVmMlJnT2dWN3hyeDlBWEZPR3NybWFwNjRvVGxmOTBFUHE5YkdBeWNKX0ZUdHNGUVJhdnF6SlZ0eUZWaUx4VGNlT2V5RTRwektCVzRRd3FPYUlRTGtJVWN5Z2ZZdTJ1QlFNaVlfRV9Za2NqZ0tnd09UQzZHVzJ2YkpadlZ6a3VkLWh6QkhuNll0eWZUMl9saExmNUR0blE?oc=5)
+
+---
+
 ### [Experto destaca que la innovación terapéutica en asma y rinosinusitis crónica busca avanzar hacia una mayor eficiencia](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVUliZnpVeFNmVHRQd1A2RVJ5M2F0MS1WZEZTWWtpYUU5NG0xZE42cVdUWUVNbHJEbjNFQzA0S1QtTmEtallLc1dCb0U1eDZqMEc0dUp1UTNiMjZ6R2RaZWRMTjcyN1Rqc2VWZ0ZSSmN1UV9KZnpWOGREck5pUFZyaVdiSm9tbUdnV3A5TEVJOFEtcWJkeWZwTWlqaUdLNWVacnB3ZENSeWE1dVF6MHhtcDh5VElUekZwRk9pOWFPU21Ic2RnVTBYQmNlbmlCQ0ZoYmVSQVNvSElNRVRVdFllOGR4aWFMNl91QjZWbHRVRGd3akJkOFh6RjNn?oc=5)
 
 2026-12-14 <span class="news-indication-tag">rinosinusitis crónica</span>
@@ -190,6 +200,16 @@ Fuente: [Notimérica](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVUliZ
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [TV Azteca Morelos](https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0hzUFUzWloyQVVZLXZSaFlkV19Ock93X2JzbExHaVNoVmhoNUp0T0luTVZnbXRkZGE0SWEzczhTYXZLdTI3ZWNtTHNtRFAtV001ZXgybEtXbmRGUHVyYkI0Zml4cTNsdjh6TzY3OThIN0ZPcHN4Tzh0YmRhcUp6ajdhZ0pqaTFzbkdsSnNPcXZRVDN1MDN6SWNIX2d6a3NFTFNVT2N3a2JqSVBKUnlwYUxoQ0pYUQ?oc=5)
+
+---
+
+### [Gimnasia Concepción vs Sarm. Resistencia compositions - Torneo Federal 2025/26 - BeSoccer Livescore](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUUtNTNFeE1xQmRYaXl3TkhOdDRDMXV6WnV4QVJESTZwMFE0LVBHNjI4VTNGQ21CeEZMd0NuX1JxaHBnU0tJeGl4UWpTRlkzLVNvZk5LMElTN2E5cWJoTjRBeXMwM3I4RThLSGpHOU1iT1hNMGZRelBoTzFXdkVfRmZwTkw1RUltUlhMRUNVNlpGZHowRk04?oc=5)
+
+2026-12-12 <span class="news-indication-tag">SARM</span>
+
+<span class="news-basis">Relación: “SARM” → indicación predicha «Infección por Staphylococcus aureus (staphylococcus aureus infection)» (L3)</span>
+
+Fuente: [BeSoccer Livescore](https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUUtNTNFeE1xQmRYaXl3TkhOdDRDMXV6WnV4QVJESTZwMFE0LVBHNjI4VTNGQ21CeEZMd0NuX1JxaHBnU0tJeGl4UWpTRlkzLVNvZk5LMElTN2E5cWJoTjRBeXMwM3I4RThLSGpHOU1iT1hNMGZRelBoTzFXdkVfRmZwTkw1RUltUlhMRUNVNlpGZHowRk04?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUh
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
-
----
-
-### [Autoridades costarricenses detectan salmonela en el 60% de las unidades de un lote de pollo congelado](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1FQSVlKX1VLTFd6dC1nRlBDdjIwODlYNEY4SE9QWGVOYy1mcDRBblRGcmF3OVh1dzdicFZzOERfYjU5OUdEalJpaEJ1aE9WWmZaS2lvSUI1WW9YR1ptRGJhX2hNQTE5NDRnTU9EVlZWS192V0w0anROSVU5Vy1HeFh4X3F0WHdSNjZ6Vkdkek84OTl1TEx1MF8yTHhmeFpJekNjckduSzRraDlGOHBpSlNEMjVUdjNFZzBURE5EeURBM3ZRMjhKZnFDbVROS1ZTYWlaQXFEa01fTjhpaE9TSNIB-wFBVV95cUxQTmUtVXA1bVZhekFTUHFmaFNuZW9GZlJzdTRwNTJtcXhaaWNBd1BUZHJjX2UtMjlGM0EyeGJSLWFfczhZOUpPdDRzZkVkSTV0dks3UThLZ0VJODRtaEppNGg2VHdNeUlXVGdPSjdQN0NaUGdCN0Zuek50bTZESVl2Ri1EX2RwdWNzQkNjSGp6NTA1UFBUZ0xIcV9IdGRTcWhiTnd6UjFLV1VYTVRPOHNBRzdTNUxsbzROcWlMSDk2T0Q1LUprMFE4Ujd0bnFFWDB1WHp3aGZ0bXIxSkYyaDhVdEltLTNQZkN6bi03VThhRGliaW1lUFZiTkN3UQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1FQSVlKX1VLTFd6dC1nRlBDdjIwODlYNEY4SE9QWGVOYy1mcDRBblRGcmF3OVh1dzdicFZzOERfYjU5OUdEalJpaEJ1aE9WWmZaS2lvSUI1WW9YR1ptRGJhX2hNQTE5NDRnTU9EVlZWS192V0w0anROSVU5Vy1HeFh4X3F0WHdSNjZ6Vkdkek84OTl1TEx1MF8yTHhmeFpJekNjckduSzRraDlGOHBpSlNEMjVUdjNFZzBURE5EeURBM3ZRMjhKZnFDbVROS1ZTYWlaQXFEa01fTjhpaE9TSNIB-wFBVV95cUxQTmUtVXA1bVZhekFTUHFmaFNuZW9GZlJzdTRwNTJtcXhaaWNBd1BUZHJjX2UtMjlGM0EyeGJSLWFfczhZOUpPdDRzZkVkSTV0dks3UThLZ0VJODRtaEppNGg2VHdNeUlXVGdPSjdQN0NaUGdCN0Zuek50bTZESVl2Ri1EX2RwdWNzQkNjSGp6NTA1UFBUZ0xIcV9IdGRTcWhiTnd6UjFLV1VYTVRPOHNBRzdTNUxsbzROcWlMSDk2T0Q1LUprMFE4Ujd0bnFFWDB1WHp3aGZ0bXIxSkYyaDhVdEltLTNQZkN6bi03VThhRGliaW1lUFZiTkN3UQ?oc=5)
-
----
-
-### [Investigan si existe salmonela en melones](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFRNSksxVjdtLXpiWXNQUXVDS3lHa25wX2JFcXh2MlRNd3NndV9iclh5TDdILVJRWEFZdmV1VnhaRzRxcGxhU04yTndCU0hFZFlQLXh2RWd1UEpob29Gc0hKcE8wS0g2ZTd6WTVIUkF3dmJ4WkprSGh0LXFuM1FuYmpLRzVoREpCZWxCbGp3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFRNSksxVjdtLXpiWXNQUXVDS3lHa25wX2JFcXh2MlRNd3NndV9iclh5TDdILVJRWEFZdmV1VnhaRzRxcGxhU04yTndCU0hFZFlQLXh2RWd1UEpob29Gc0hKcE8wS0g2ZTd6WTVIUkF3dmJ4WkprSGh0LXFuM1FuYmpLRzVoREpCZWxCbGp3?oc=5)
 
 ---
 

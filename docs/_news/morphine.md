@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Morphine. 10 indicaciones predichas."
 permalink: /news/morphine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Morphine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Morphine?">
-<strong>Morphine</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
+<strong>Morphine</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <p><a href="{{ '/drugs/morphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (18)
 
 ### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
 
@@ -51,6 +51,36 @@ Esta página combina las indicaciones predichas por IA para Morphine con las úl
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
+### [La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5) · [Universidad de Granada](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTFlTT0hhZG10bmMwMDRyMWRwdElYYVJqTDJ6LUxVQzV0TEsxaUJDLVAxWFNpVHctREVWNXNSc0NfMi1XTzB4d09ndzM2NUliSzRGejlzRWxWb1BJZWFQckQzc1BhY2xWc0JCZVg3cnFjLXJUZGdlMFFIajVoQ1NGdjZINmRKNC1mTlE?oc=5)
+
+---
+
+### [La UGR presenta el proyecto REGISPI para mejorar la investigación y la atención del síndrome de piernas inquietas - Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Granada es Noticia](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSlNQam5vd3AzOVhVQ1Rkb2FuaUZzQnNsNDNBUmYxQ0oyeU9aMGpxUkc5a01xVzN5SDFYQmVscENpeXQ0OF96ZElBRUpUbnd4eXpCZTFzSGRfdF92MlZaczdnekJDelgweU9oRUF2R3RNNTNqZ0pSSTNuNF9iejZvZVkxakpwQlk2ZERSMXNWclptU0xKRDVUWTNNd0R2RGZRRmdOc0VVeU5ZLWZSdkRFb2w1MU4wU1pMeFpMd3g2Y0ZMZFoxU01VVk15V0hUcEdUa3RZczN6bHpnTG5ydmN6NlJBX2JGX2xGanhOa2wyUQ?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 
 ---
 

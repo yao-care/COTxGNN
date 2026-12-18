@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iohexol?">
-<strong>Iohexol</strong> tiene actualmente <strong>41 noticias</strong> y 2 indicaciones predichas.
+<strong>Iohexol</strong> tiene actualmente <strong>42 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (42)
 
 ### [Ansiedad en mujeres: síntomas frecuentes y cuándo pedir ayuda, según Mayo Clinic y el NIMH - Soy Carmín](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWGNpLWpDcDd5eUs4UFZVNFBrREhkMWxZWE52Q0NNV2RaSC13SElweFZqcUxteUtpd0trNnBtd0wwa3RwdVhJS1JqZjMxMDBwUlJVTzV0cjQwUzhmeEVnaFZrYTVnSjJQRjBTTWZQYnFZMlJTdzlYeW4wN2pGOG9OLUpxVlRMTnFVeVVsdnBYOTNsQmY3czlIeG1wb0Fnd1I2LXFzd3FBNi14VWo0MzNvcjRjT1BxaWlUaEtSZ0hEQ3hJUEt4aEFhcFEtWnkzbzllaHZFb0JB?oc=5)
 
@@ -213,6 +213,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxPREQydUpaV
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMiogJBVV95cUxQemRFSE1hdnRMZkM1LVlrTDlRalZYcTZvSFJJVWUyWW9LdnhLakZCVzNWZUFXYlNWdFBqQWRzLU5qUnJQVlBhek1uM2swUlBzYkRCcDVxNTFKcjFDcXMtRlRRQTB6LTRtbVMtTjd1U0poUk96MWJLbjI4OEwxaWJ6R0lyRzRTd2hyUFR6eWpIWkQ1Rl9COVI4YTh4RGk3SmFLdi1DQVR1M0RFZEdPYmZ3bGxSbGI0Q2hkQzY0cWVvQ0xWWkozOUpIcTVZU2VfR21rWFJfMjVqVzVTRmVOMUxucHNSNmZJRlNQNGpFTUxZeGJiaWVsdU9ETk43bktNRnBxR2xST0NiMzdYMGUtMTZOMVJZeV9IVHZmSklkaTVuOUJFQQ?oc=5)
+
+---
+
+### [Síndrome de piernas inquietas: el problema de sueño que se confunde con ansiedad - Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Síndrome de piernas inquietas</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGxLbklIcHdtamxMUnZCakFPb2FaWG1UTEtZX2ZQWlk0MWlwdTJESzhYRk13ZlYwc1c4Q21BRE5ualBRcWdfb0VQOGRxa2RxbUFoem0tMmpCbmpIWF9UUVN5N2pteFpvZGtNdF9LUXZhdjdaSnZ5b1Y3am5GNFpLMDZ6QVV3aXpxYkdaY0x0RXhZcDc4NnB4enVJQ09xbVd0c1lyOUtzb0h2M3o5cHNyTHFRdFQtZVUz0gG4AUFVX3lxTFBEbEtuSUhwd21qbExSdkJqQU9vYVpYbVRMS1lfZlBaWTQxaXB1MkRLOFhGTXdmVjBzVzhDbUFETm5qUFFxZ19vRVA4ZHFrZHFtQWh6bS0yakJuakhYX1RRU3k3am14Wm9ka010X0tRdmF2N1pKdnlvVjdqbkY0WkswNnpBVXdpenFiR1pjTHRFeFlwNzg2cHh6dUlDT3FtV3RzWXI5S3NvSHYzejlwc3JMcVF0VC1lVTM?oc=5)
 
 ---
 

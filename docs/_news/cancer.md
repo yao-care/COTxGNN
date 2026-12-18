@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre oncología (cancer)"
+title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre oncología (cancer). 50 noticias, 22 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 22 medicamentos relacionados."
 permalink: /news/cancer/
 last_modified_at: 2026-12-18
 ---
 
-# Noticias sobre oncología (cancer)
+# Noticias sobre cáncer (cancer)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre oncología (cancer)?">
-<strong>oncología (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 22 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 22 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «oncología» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -51,6 +51,14 @@ Esta página reúne las últimas noticias de salud sobre «oncología» y enumer
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
 
 ### [La oncología concentra casi una cuarta parte de los ingresos de la innovación farmacéutica en tres décadas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeFpNSURwVlc3Y1ROZW03U0V3YVYzN0F0Tm45MFNLZHBWUldmcmtRMFV1R2MtZWI4RFFocnlxQ2dpLXlZUUx4T1ZVRjRsdThtd2w1cmVfMXd3bUxKV0QtdGtWYk5oTk01ZEFDcDg0WkV5YWkyM25oMDlxUVhDNEJOUDBwLXZVZFJIVVhyMUFBNzdtblhtLV8xbWJsVGQwYjhaQnNxeXdhcWVMRW03Q0F2dnNoNjRMM0hGOVpqbXJWd0ZNVXc2cWs2YkVFcHNkSjlSeWxPd2J0YWQ1VE53TXJlRUItc21tVEk?oc=5)
 
@@ -113,6 +121,14 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaWp
 2026-12-17
 
 Fuente: [El Planeta](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTN3VFM2NEQzSUlEbGZBeFNqN2dqcVNoU2FELXVLTHY3OTZ5Yi11bzVPb1h3MTlOZTlGYjlhUEdJbDNQYkpjaGtmMmdILUtuT3RxUTh1Qk5oempoaUhtX2k3eXc1cEVMeE9Oek01eFppRDdPV3ZnTV90bUFrbXJTLXJ2VVc0SHh3UVgwUDhWcWo1TGk5M0l3?oc=5)
+
+---
+
+### [Autoridades sanitarias estatales identifican un conglomerado de cáncer en Ladera Ranch - Telemundo 52](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG96dTdNQmIzWEl2Skt3MGJJU3VqQm5Qblo4MFFsaWNoWXpJLWM3OWlOekVIZkZjcmlKdDgtME96LUxMMFMxVG9uSE1JeUdsanBwTTM0U3FyeUJxVUxLcXZ6UFkzRTF0NUhTdkJqdzhiajA2UERlUUs1aENYZ0ZadUJDV0dYbncxMDlNeXQzbWx3OWZPQkJGdVhzdkxsb0lyMEdROEhpZnJFV0dWRFpwWWJGMS1CUTNCOU0zb1NKS19GYmVnX09HLXJxLUlzdVZPemNtaNIB3AFBVV95cUxQX1ZwRm9RajR0dTVGQm1reGs3dlNydGVuUW9VSk1uVDlfRkp0OHF4Z3Y3cGJJVERBTjlTdVhEWnJsYnVHai1weXpuUlFvQUhTWVd1WkpuY0NPMUpkVVNZVUFFckI4Ni1HUHYtOUhkekRzSDFVQkJpQ0JtbTNNeV9fRUg5RV93MktFMks0NDdIR0xrcm1nUUxPSDl2Z3JSRHdkcVNZNjZjSEhudXJBY281dWFYT3hlLTExUlE0c0xKcUhRLVNRbEVSaEFiZXpDQXVjVkVza0VwRlN1Mkhi?oc=5)
+
+2026-12-17
+
+Fuente: [Telemundo 52](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG96dTdNQmIzWEl2Skt3MGJJU3VqQm5Qblo4MFFsaWNoWXpJLWM3OWlOekVIZkZjcmlKdDgtME96LUxMMFMxVG9uSE1JeUdsanBwTTM0U3FyeUJxVUxLcXZ6UFkzRTF0NUhTdkJqdzhiajA2UERlUUs1aENYZ0ZadUJDV0dYbncxMDlNeXQzbWx3OWZPQkJGdVhzdkxsb0lyMEdROEhpZnJFV0dWRFpwWWJGMS1CUTNCOU0zb1NKS19GYmVnX09HLXJxLUlzdVZPemNtaNIB3AFBVV95cUxQX1ZwRm9RajR0dTVGQm1reGs3dlNydGVuUW9VSk1uVDlfRkp0OHF4Z3Y3cGJJVERBTjlTdVhEWnJsYnVHai1weXpuUlFvQUhTWVd1WkpuY0NPMUpkVVNZVUFFckI4Ni1HUHYtOUhkekRzSDFVQkJpQ0JtbTNNeV9fRUg5RV93MktFMks0NDdIR0xrcm1nUUxPSDl2Z3JSRHdkcVNZNjZjSEhudXJBY281dWFYT3hlLTExUlE0c0xKcUhRLVNRbEVSaEFiZXpDQXVjVkVza0VwRlN1Mkhi?oc=5)
 
 ---
 
@@ -433,22 +449,6 @@ Fuente: [TVNotas](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMF92RVBCT
 2026-12-16
 
 Fuente: [Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1hVTndsT1VjUm1xdzBFVzlsQWMxYkZIRGxxOHBPMkFMMTRtYkM1MTRfN2FJYkFySXhEeC05T19PSF8tRlZFSDBuejhVeURaenhmRkFsZldYbUZNaTJoQ2JyQTJwQzhjVVhlZTFkQkZkTlpXMTZDUElnOTVBcUR1SnZUaHluMUd0MVpaVEoxWXNSRmw1VEROdk5QM2VtcUVRTE52ck53UU1Gdw?oc=5)
-
----
-
-### [Carlota Serrano, residente de Cirugía General del hospital gijonés de Cabueñes, obtiene una beca para su proyecto sobre cáncer de mama luminal - La Nueva España](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkhXTEc4a2syZEV3T3h6LWYxSUlHZXZGRmlweWpZVXg3NGFZZk5fd2hBUHcwdnJfMmdWak4yZ3BiZE9lMGstQUo2aUxHazdYTlBQWndsN2M2WWtWVGJyeU1CSW93VE1femZITVh4TmtlU1hiVWlXNk9YcEFtTm9tV0JoekhKVzdzdkpVNDM3akFoMHcyRWdz0gGcAUFVX3lxTE5tQkZiQ2cxdjVjZjZUNFRUMXlIRjhEVEpIMFhhZG1kR0JOckg2aDVPNWM3eUtBeE1ER1JsdVdaN1BHb1JST0VKc3VFVzIwRW8yWmQ3R1lxQVFVa2VoY002MUF3Vl9CTkwzY2M5ZURiRFhId3NkQTVQbjA1dGQ5OTEtazQtdUZMcVUwZk5PamZkUHBlSk1SUDNuUkFzcw?oc=5)
-
-2026-12-16
-
-Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkhXTEc4a2syZEV3T3h6LWYxSUlHZXZGRmlweWpZVXg3NGFZZk5fd2hBUHcwdnJfMmdWak4yZ3BiZE9lMGstQUo2aUxHazdYTlBQWndsN2M2WWtWVGJyeU1CSW93VE1femZITVh4TmtlU1hiVWlXNk9YcEFtTm9tV0JoekhKVzdzdkpVNDM3akFoMHcyRWdz0gGcAUFVX3lxTE5tQkZiQ2cxdjVjZjZUNFRUMXlIRjhEVEpIMFhhZG1kR0JOckg2aDVPNWM3eUtBeE1ER1JsdVdaN1BHb1JST0VKc3VFVzIwRW8yWmQ3R1lxQVFVa2VoY002MUF3Vl9CTkwzY2M5ZURiRFhId3NkQTVQbjA1dGQ5OTEtazQtdUZMcVUwZk5PamZkUHBlSk1SUDNuUkFzcw?oc=5)
-
----
-
-### [Tiene 30 años, un cáncer terminal y eligió que su cuerpo se transforme en tierra mediante compostaje - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2U5aVZnOS1Vd1hIR3NCUUpWS3V2VmlJTTh2RHotdzhIcUVJOTZxV0tzZzdxMVdYdnZvaF9iREp3Yld1V1JNNkxlQ0t1RVY5b3lld2RGdmwzREc3T2ZGR1NzYVN5ZlNDR3hzbmhSc1dwZ3NkUlAwN1llY0NBTVFmcVBGbkk3TFRqa05mQ0x0QVdyeXlCVVEyYzhQMFhnWTlTdkszbUREQ3Jxb2ZUcjNCYzVNdXY4UGkwdEhXUTE4NnBxb1FoaGdVeTN2Zw?oc=5)
-
-2026-12-16
-
-Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2U5aVZnOS1Vd1hIR3NCUUpWS3V2VmlJTTh2RHotdzhIcUVJOTZxV0tzZzdxMVdYdnZvaF9iREp3Yld1V1JNNkxlQ0t1RVY5b3lld2RGdmwzREc3T2ZGR1NzYVN5ZlNDR3hzbmhSc1dwZ3NkUlAwN1llY0NBTVFmcVBGbkk3TFRqa05mQ0x0QVdyeXlCVVEyYzhQMFhnWTlTdkszbUREQ3Jxb2ZUcjNCYzVNdXY4UGkwdEhXUTE4NnBxb1FoaGdVeTN2Zw?oc=5)
 
 ---
 

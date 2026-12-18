@@ -82,16 +82,6 @@ Fuente: [Columna Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxOR
 
 ---
 
-### [Ojo seco en vacaciones: cómo cuidar la vista en ruta, playa y pileta en Buenos Aires y el verano](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
-
-2026-12-17 <span class="news-indication-tag">ojo seco</span>
-
-<span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
-
-Fuente: [www.elbonaerense.news](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
-
----
-
 ### [Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEpuV0ozVy1wOEk0Y2VvZXdiX21XLVFFVG5hSlAzbklPdWlzZzVWUzE0T0NabHB1OVdaN2pndV9iS3YxcjdWYU1FWFYxZDdZckkzUnVkOC1kdEY0TmN4eGhRa1FNandUTXBRcGRVWDRwUkctT0hSLTlPaUltTkI5anJrVjNtYlRCcktOS1JrdW5XemdxU0VkZ09EdVFlMUZPYkFRcnplSjhqRHIxNGd4ZG9ORzF0bWhjZFpiSQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ojo seco</span>
@@ -99,6 +89,16 @@ Fuente: [www.elbonaerense.news](https://news.google.com/rss/articles/CBMi0gFBVV9
 <span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
 
 Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEpuV0ozVy1wOEk0Y2VvZXdiX21XLVFFVG5hSlAzbklPdWlzZzVWUzE0T0NabHB1OVdaN2pndV9iS3YxcjdWYU1FWFYxZDdZckkzUnVkOC1kdEY0TmN4eGhRa1FNandUTXBRcGRVWDRwUkctT0hSLTlPaUltTkI5anJrVjNtYlRCcktOS1JrdW5XemdxU0VkZ09EdVFlMUZPYkFRcnplSjhqRHIxNGd4ZG9ORzF0bWhjZFpiSQ?oc=5) · [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
+
+---
+
+### [Ojo seco en vacaciones: cómo cuidar la vista en ruta, playa y pileta en Buenos Aires y el verano - El Bonaerense](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [El Bonaerense](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
 
 ---
 

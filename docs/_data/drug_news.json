@@ -317,7 +317,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -349,12 +349,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Noticias sobre Baclofen",
-      "count": 27
+      "count": 34
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -370,7 +370,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -461,7 +461,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -521,12 +521,24 @@
     {
       "url": "/news/bupropion/",
       "title": "Noticias sobre Bupropion",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
+    }
+  ],
+  "/drugs/busulfan/": [
+    {
+      "url": "/news/busulfan/",
+      "title": "Noticias sobre Busulfan",
+      "count": 1
+    },
+    {
+      "url": "/news/myelodysplastic-syndrome/",
+      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
+      "count": 1
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -648,7 +660,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -741,6 +753,11 @@
       "count": 5
     },
     {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
+      "count": 3
+    },
+    {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
       "count": 3
@@ -749,11 +766,6 @@
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 2
-    },
-    {
-      "url": "/news/staphylococcus-aureus-infection/",
-      "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
-      "count": 1
     }
   ],
   "/drugs/ciprofloxacin/": [
@@ -796,7 +808,7 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
@@ -806,7 +818,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/clofarabine/": [
@@ -817,7 +829,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -842,12 +854,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 31
+      "count": 38
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -864,12 +876,12 @@
     {
       "url": "/news/clonazepam/",
       "title": "Noticias sobre Clonazepam",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/clonidine/": [
@@ -986,7 +998,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1022,7 +1034,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1034,7 +1046,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1132,12 +1144,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Noticias sobre Diazepam",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     }
   ],
   "/drugs/diazoxide/": [
@@ -1218,7 +1230,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1264,7 +1276,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1470,7 +1482,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1490,12 +1502,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Noticias sobre Fenoterol",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/fentanyl/": [
@@ -1526,12 +1538,12 @@
     {
       "url": "/news/flavoxate/",
       "title": "Noticias sobre Flavoxate",
-      "count": 32
+      "count": 39
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1564,7 +1576,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1576,6 +1588,11 @@
       "url": "/news/hyperthyroidism/",
       "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
       "count": 2
+    },
+    {
+      "url": "/news/myelodysplastic-syndrome/",
+      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
+      "count": 1
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1746,12 +1763,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Noticias sobre Imipramine",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     }
   ],
   "/drugs/imiquimod/": [
@@ -1787,7 +1804,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/headache-disorder/",
@@ -1796,8 +1813,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 8
     }
   ],
   "/drugs/indomethacin/": [
@@ -1833,12 +1850,12 @@
     {
       "url": "/news/iobenguane/",
       "title": "Noticias sobre Iobenguane",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -1850,12 +1867,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 41
+      "count": 42
     }
   ],
   "/drugs/ioversol/": [
@@ -1967,7 +1984,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2003,7 +2020,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -2020,7 +2037,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2181,7 +2198,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -2262,12 +2279,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 25
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -2337,7 +2354,7 @@
     {
       "url": "/news/morphine/",
       "title": "Noticias sobre Morphine",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2347,7 +2364,7 @@
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -2481,7 +2498,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -2554,7 +2571,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2562,29 +2579,29 @@
     {
       "url": "/news/oxcarbazepine/",
       "title": "Noticias sobre Oxcarbazepine",
-      "count": 2
+      "count": 5
     },
     {
       "url": "/news/restless-legs-syndrome/",
       "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/oxybutynin/": [
     {
       "url": "/news/oxybutynin/",
       "title": "Noticias sobre Oxybutynin",
-      "count": 6
+      "count": 9
+    },
+    {
+      "url": "/news/restless-legs-syndrome/",
+      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
+      "count": 5
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
       "count": 4
-    },
-    {
-      "url": "/news/restless-legs-syndrome/",
-      "title": "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)",
-      "count": 2
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -2838,7 +2855,7 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/fibromyalgia/",
@@ -2847,8 +2864,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 8
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -2915,7 +2932,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2927,7 +2944,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -3039,12 +3056,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 30
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/schizophrenia/",
@@ -3075,12 +3092,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 7
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 8
     },
     {
       "url": "/news/common-cold/",
@@ -3147,7 +3164,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -3196,12 +3213,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -3522,7 +3539,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre oncología (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
