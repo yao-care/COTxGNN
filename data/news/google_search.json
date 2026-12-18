@@ -1,69 +1,1253 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T18:56:33.962405+00:00",
-  "count": 0,
+  "fetched_at": "2026-12-18T22:48:00.007084+00:00",
+  "count": 91,
   "queries": [
-    "edema de Quincke",
-    "efluvio telógeno",
-    "embarazo abdominal",
-    "embarazo ectópico abdominal",
-    "embolia fibrocartilaginosa",
-    "encefalitis de Rasmussen",
-    "encondroma",
-    "endocarditis bacteriana",
-    "endocarditis infecciosa",
-    "endotropía",
-    "enfermedad arterial periférica",
-    "enfermedad cardíaca",
-    "enfermedad de Dupuytren",
-    "enfermedad de Hansen",
-    "enfermedad de Hirayama",
-    "enfermedad de Krabbe",
-    "enfermedad de Kümmell",
-    "enfermedad de Ledderhose",
-    "enfermedad de Lyme",
-    "enfermedad de Ofuji",
-    "enfermedad de Paget de la mama",
-    "enfermedad de Paget del hueso",
-    "enfermedad de Paget del pezón",
-    "enfermedad de Paget ósea",
-    "enfermedad de Pompe",
-    "enfermedad de Pompe de inicio tardío",
-    "enfermedad de Raynaud",
-    "enfermedad de Tay-Sachs",
-    "enfermedad de Von Gierke",
-    "enfermedad de Willis-Ekbom",
-    "enfermedad de depósito de glucógeno",
-    "enfermedad de inclusión de microvellosidades",
-    "enfermedad de la cavidad nasal",
-    "enfermedad de la región orbitaria",
-    "enfermedad del bosque de Kyasanur",
-    "enfermedad del corazón",
-    "enfermedad del nódulo sinusal",
-    "enfermedad fibroquística de la mama",
-    "enfermedad hemolítica del recién nacido",
-    "enfermedad hemorrágica del recién nacido",
-    "enfermedad meningocócica",
-    "enfermedad pseudo-von Willebrand",
-    "enfermedad pulmonar obstructiva crónica",
-    "enfermedad renal diabética",
-    "enfermedad trofoblástica gestacional",
-    "enfermedad tromboembólica",
-    "enfermedad tromboembólica venosa",
-    "enfermedad varicosa",
-    "enfermedad vascular periférica",
-    "enfermedad venooclusiva hepática",
-    "enfermedades del esófago",
-    "enfermedades oculares",
-    "epidermólisis bullosa juntural",
-    "epilepsia occipital benigna",
-    "equinococosis quística",
-    "eritroblastosis fetal",
-    "esclerodermia difusa",
-    "esclerosis de Mönckeberg",
-    "esclerosis hepatoportal",
-    "esclerosis múltiple recurrente remitente"
+    "mesotelioma linfohistiocitoide",
+    "mesotelioma peritoneal",
+    "mesotelioma pleural bifásico",
+    "mesotelioma pleural epitelioide",
+    "mesotelioma sarcomatoide",
+    "metástasis",
+    "miasis cutánea",
+    "miasis forunculoide",
+    "micosis fungoide",
+    "microdeleción 16p11.2",
+    "mielitis",
+    "mielodisplasia",
+    "mieloma indolente",
+    "mieloma latente",
+    "mieloma múltiple",
+    "mieloma múltiple indolente",
+    "mieloma múltiple latente",
+    "migraña",
+    "migraña basilar",
+    "migraña con aura del tronco encefálico",
+    "miocardiopatía",
+    "miocardiopatía arritmogénica",
+    "miocardiopatía arritmogénica del ventrículo derecho",
+    "miocardiopatía chagásica",
+    "miocardiopatía cirrótica",
+    "miocardiopatía hipertrófica",
+    "miopatía necrotizante inmunomediada",
+    "miositis",
+    "miositis eosinofílica",
+    "miositis granulomatosa",
+    "miositis por cuerpos de inclusión",
+    "mucinosis folicular",
+    "muguet",
+    "necrosis grasa de mama",
+    "nefroesclerosis maligna",
+    "nefrolitiasis",
+    "nefropatía aguda por ácido úrico",
+    "nefropatía diabética",
+    "neoplasia",
+    "neoplasia de células B",
+    "neoplasia de vejiga",
+    "neoplasia hematológica",
+    "neoplasia linfoide",
+    "neoplasia trofoblástica gestacional",
+    "neumonía por Pneumocystis",
+    "neuralgia del trigémino",
+    "neuralgia trigeminal",
+    "neuritis braquial",
+    "neuritis del plexo braquial",
+    "neuritis vestibular",
+    "neuronitis vestibular",
+    "neuropatía dolorosa",
+    "neurorretinitis",
+    "neurosis",
+    "neutropenia congénita grave",
+    "neutropenia cíclica",
+    "nevus de Ito",
+    "niños de la luna",
+    "nuche",
+    "nódulos reumatoides"
   ],
-  "failed": 60,
-  "news": []
+  "failed": 0,
+  "news": [
+    {
+      "id": "a7d825db34f4",
+      "title": "“¿Y?”: Scarleth Cárdenas reveló que tiene cáncer a un trabajador y su respuesta la hizo llorar - El Observatodo",
+      "published": "2026-12-18T21:56:15+00:00",
+      "summary": "“¿Y?”: Scarleth Cárdenas reveló que tiene cáncer a un trabajador y su respuesta la hizo llorar&nbsp;&nbsp;El Observatodo",
+      "sources": [
+        {
+          "name": "El Observatodo",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUkhyVkJzdTBJRTRtR3IzYm96WG5jMW1yQXNjUThBek5pX0ZFX2w0YWRXLUYwRW0yb0tLeF9hVzRNVjRIbUxKS1c1MFhQX0pDVFF5dGs0eFJsdDhOQ1pKNkVpaHhMQlJPbDJFZUlYbUFsejFIZFBfR00xMEpIVk9FOGhnZUxEeTZaZldacWRHSWYtT3hzajRJZ194S3F6cGJpV2twazZOdWZNVV9kVkRteFJUYnBPelNuV0QtSmVlTlJDcFozUFNtNA?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "9e6bb1ba3dc6",
+      "title": "“¿Quiere empatía? Vaya a sentarse ahí”: la indignante respuesta que recibió periodista con cáncer - ADN Radio",
+      "published": "2026-12-18T20:26:50+00:00",
+      "summary": "“¿Quiere empatía? Vaya a sentarse ahí”: la indignante respuesta que recibió periodista con cáncer&nbsp;&nbsp;ADN Radio",
+      "sources": [
+        {
+          "name": "ADN Radio",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaU5sakkteVptLTc3alNxdW9OS0RyTEZ2OGF5S2duU0wtcWxfZzdfUHVJWk5PYXBkeWRtVEstZWJ3SHE5MXVta2NHTzI4cUpodWI0cGdablA1aVN2dmduLWZ3eVVabjlCeEROS2NsUXJudzZCa2JVaDVlNEFGbE1pdXRDSlFYQzdnRGNiX3BUSlU4SFFZZURVbUtHWFhzN25vemowRzlELWNTelJURDJYOHZpa2RfWURsZ1ppc1otOU9ueDZ4ZTdr0gHbAUFVX3lxTE5yVHBFS0E2WWhiWWstWmRnd3FmLXFQU000UnhhaXlpdzFnTkFlTzF0cV9Td0F6MVBiZWVsNE9BdENEMlByUEltd1JaWGREalRnNmFkWXdJM0w5SXNfZUQ4eWxjZVZBdXRlN0l2MWNXdVRTQXhkVkZ3aGlGaUlfZnFDdnh6SWtRajFYZjRvdGxWNkZYRXp2a1pnTkZHZjNXblREblB4VHZSV0RCS3pwS2RFUUhRME1Rc1Qwb3o4N2hkMHlfTVpmV0hjT1lUTWJCRXRGSTdWSDBSbUloRQ?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "21d3fdf9631d",
+      "title": "Reforma al COIP, incluye reducción de penas, indultos y nuevos delitos - El Mercurio",
+      "published": "2026-12-18T10:25:51+00:00",
+      "summary": "Reforma al COIP, incluye reducción de penas, indultos y nuevos delitos&nbsp;&nbsp;El Mercurio",
+      "sources": [
+        {
+          "name": "El Mercurio",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzctcENmLXFqc1Q2Z0VBcFltRTJvemJqTnBzSUNHMTNXWnZycmptb2FiYmlRNEN2T1JKMnpjYlR2TFdYeVBUVDE3N3A0V2EzdlNvcXRQRnE5QlNaQWdpcFhFcXlpNTFYOE9LYjlWRXJYYUdEZ0pCZGF6QnhkaldFblB0ZXpFSTVKOV9rUFZ5NmQ0N2xCZE91VHV1UjBZXzlYV21rYjNUSjVFUGczUk1YZmdXaXlzdDRK?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "4645452cbed5",
+      "title": "Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía - eltiempomx.com",
+      "published": "2026-12-18T02:34:23+00:00",
+      "summary": "Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía&nbsp;&nbsp;eltiempomx.com",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "ffe3d6064240",
+      "title": "Christian Thorsen reveló que tiene cáncer de próstata - www.oigo.com",
+      "published": "2026-12-17T19:34:05+00:00",
+      "summary": "Christian Thorsen reveló que tiene cáncer de próstata&nbsp;&nbsp;www.oigo.com",
+      "sources": [
+        {
+          "name": "www.oigo.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazNlaTl3MG1SdzhWRWRVNzNCVUVZMkhTUFhWQVlpeEdCYnpwVkwwRm1jSkxUZlBsTHl4N2Nsdi1SRFBnbEt5ZTY2X3pkMlliUnZRUldORFpETjJRSlVwS2xpaWpkc1RtTUpBakNUZjNIWXBPU3FCOTlJWk5WZ3lNeGN3R051WjY1VGFTSk5IZk1QT3ZOS3NfeWcwbnR5UFFDSHROUTRuNHhoTGx0dXl5SWw5bGt4UUxoOU5oSGNSVE82UHp5ZEpGcw?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "ba75dc433652",
+      "title": "Identifican una interacción celular clave que favorece la metástasis hepática en modelos preclínicos - Las Provincias",
+      "published": "2026-12-17T11:01:14+00:00",
+      "summary": "Identifican una interacción celular clave que favorece la metástasis hepática en modelos preclínicos&nbsp;&nbsp;Las Provincias",
+      "sources": [
+        {
+          "name": "Las Provincias",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "e1a2b9993528",
+      "title": "Vacuna rusa contra el cáncer logró eliminar la metástasis en su primer paciente tratado: investigadores planean aplicarla a más personas - El Tiempo",
+      "published": "2026-12-16T17:41:14+00:00",
+      "summary": "Vacuna rusa contra el cáncer logró eliminar la metástasis en su primer paciente tratado: investigadores planean aplicarla a más personas&nbsp;&nbsp;El Tiempo",
+      "sources": [
+        {
+          "name": "El Tiempo",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZleVF4eGlneGVEVG9JNWVaSGJmYmo3bkRPNkdaZjRoa3g4dTl6Y2JLNmYybG1HQ2Q2bzNnQjNQY1FsbUstbk9pbTRQaThyTEhsaUxpSEVnb0JaQ0QzMnV3Z25BS1l1dEhFZndkZGlHR1R1T2daYkx1em9FRGxCMmVGaHdsODZvRldPTVRxQ0VKZWxOX25zaEo0R243SlZmRTdJal93Y2NQbVlUMWpoVi1yZjIxeU1yS011czEtUGJadTYteWVibk9DTTMzRWhGNjVXUjhvNEc0Wko0ZVdCZndjcUxzR2dvdHJrd1BfSXVvMS0yaDhEbHBYaUxzX2EwUFVCd2hia0FZV1pV0gGUAkFVX3lxTE5jQ0gycDdtWk04dERHXzZ6dW5GQkhhQmFBazFlV3otcjBKZjdvRHMwRW04UENDQ05yV0U1Y1FyRV82QTkyX0tWV04xSEloVUllWWFSWlJHNGc0VGFKZWNmZm5kQzJ2TXhhb3VTVmdJa3k4Y2Z3bWJMYnVaSnFTdjlTLS03a0RnNkVucEpfQWNZMjBTRndpQkVMWEQySkRmTE03Y1pCcjM4QjR2dXA4Rk9wY254TEU0RC0tM245M0hYOEY1NDdwT01OaHU2ZVZfZlhQX0tsTmU0WWFlT2xsZmRpbWp5N1d0N1pwVVVLb01JdlR3UEV1WTRfNHNCYjMyRkxUbk1qV0pYTDRTZ2ZxeFJLUGtPRQ?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "96c61fa7de95",
+      "title": "Castración química en el cáncer de próstata: cómo funciona y qué efectos tiene en el organismo - Medicina y Salud Pública",
+      "published": "2026-12-16T17:00:00+00:00",
+      "summary": "Castración química en el cáncer de próstata: cómo funciona y qué efectos tiene en el organismo&nbsp;&nbsp;Medicina y Salud Pública",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbjE4WE5kSWJHb1oxOEowNnJGV0dmSGo0Zl9zRmlHend5Tl94WHBBTjNuWGhXZFp6dDZ4M21GZjNkOGNiaWpHMklIbkYyUEdfSHJKalg5dnc5c0tLRmc0TDlWczlVUVhibzFGVVVNQ2FsSnVEN0tVUU1nM0lpSHZvRnA3UDZ6a1Eyc2ZYaEUyZFhIMVBWQmtVWGlDV25PX2hkbmxJcHEtQ0cxamUzWEtqaXJ3SFE4S3ZReEx5andvRnlEWWR3OXhtYlRuQzY4SGswTy1pNUcwVnNiQkFwVnNMTTd3dTV5SmvSAewBQVVfeXFMUDZ3YVVCY3o5MlBnQkFENElwbjdWUWx0TUVUOVhoYktIQjFBOFdmY0drVXRwbWVhcXk4bFFDT0R4azdRVU5KUjAzdWxzWHV6YU1JT3puclg2N0hSa3pNcFV4OXhIOElhNVZleHVvQWhqR2xzWC1mMXV3Y2h4aWtlWHBUeXN4MC1iVWt0Nk4zRHJGc1V1QkF4SFRUbDd5VG9ub0JXM2t4eHpvQUVxNXczTnVmc0ZhanVnMDkyNkNncDhodnFId1NRdUFPeGlxazhfRHBHTXJHOXFYVW1aSmN4N2VfRlp4WjNITGVoNFQ?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "09f1d075d329",
+      "title": "Paciente en Rusia supera metástasis con nueva vacuna - El Clarinete",
+      "published": "2026-12-16T14:07:36+00:00",
+      "summary": "Paciente en Rusia supera metástasis con nueva vacuna&nbsp;&nbsp;El Clarinete",
+      "sources": [
+        {
+          "name": "El Clarinete",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxvaVk0NnZDQ0p4NmwtSUcxTDdRYXlHS3BxRjA1WEVObHQtVUQxVEIwYldiams4RDBWb3RORXJibVpQaW5rLXpLOWNKY0hsRnFlSHJjaUJLQlhSRGp1dWstZGFvNHFaRG13N3IyMjhOdFR0Y05mUm9YVjhMWG5pLUdySEtyb0E?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "aad37791e8ac",
+      "title": "Las pacientes también deciden: premiada una investigación del CNIO frente a las metástasis cerebrales del cáncer de mama - Centro Nacional de Investigaciones Oncológicas - CNIO",
+      "published": "2026-12-16T13:57:31+00:00",
+      "summary": "Las pacientes también deciden: premiada una investigación del CNIO frente a las metástasis cerebrales del cáncer de mama&nbsp;&nbsp;Centro Nacional de Investigaciones Oncológicas - CNIO",
+      "sources": [
+        {
+          "name": "Centro Nacional de Investigaciones Oncológicas - CNIO",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR3lZYmlMcTF4Tl9zZ0ZncmphNjJUSEJiVGJDWDlFRnhGSEYyd0tzNnJsN0RmRkNzdzBabk5jMWFKSXM0WjFlbHJHWlo1dy00aFcwRXlvVWFyd1Y5eFA4aEpkY2VhU2hvd0M4WW9Vek1ZZzZ4dHFCY3BtRWRDTGxfUVhBVnp2aVp6SGJyeEU5UkU5TWx0VndHWFNLOXF2T2xsNjl2OXBMcTQxazFSbmhfRU5rbmJWRS1GMWdKeVBuYXVJM0xZTFVqUnhGMzlya2FDOGZfRmVDYS1GN195cWtaajFvNA?oc=5"
+        }
+      ],
+      "query": "metástasis"
+    },
+    {
+      "id": "91fa7e356032",
+      "title": "Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad - Libertad Digital",
+      "published": "2026-12-17T03:00:12+00:00",
+      "summary": "Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad&nbsp;&nbsp;Libertad Digital",
+      "sources": [
+        {
+          "name": "Libertad Digital",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUl4U2k4Y3dLTUg3LW1IbUkzTkE1QWduMmhrdFBKYlRfRVktQVRYYkNVSW9mb3FEZ1JwUmVUdTJkWkNzVDM0dVlsN1VjUVR1Ql9QNkQ2YW5Fb240dlpNRmJjT1VBTkRfNmdHNDFZNG5qS08wSmc4cXo2V3RPeHF3bG9XQkpnZXZkQkZIS1NJZ0pGS2oyN054RFU1ZmFESjJvamVRWWUyTHdXVmNkTW5MS3h5QnN1QXZJZXhqN0Y5aWVGaEtpQ1dlb2psbVpTTFN4b1p4NEZtZzJnNXBHelFtVkNwUlBXTzBwTFhFdXlDN1ZIRUZqUS1FelFKbTdGd9IBiAJBVV95cUxPb0VxVFhoRmVhN2xyMzV6TUpMSW5MZEtuMXVZVTBmam1GZXlXd2VkUG5BT01MMjl5OEVHdG56QjdtZ0N1RGFMTEN3T0t3eUNkQVM4QVVFbER3ejhHeHBiZWhkYy04MXNDQ0xFOWZUTkJOVEtfRGR6SWkzYmR4b3dQVnJWTl9ZSE9SMGp4MG1FbklRempaYzI2NmxKVDZLTlRpQ3o5Mm5RSE5PU1BYbzlXN3gya3pzcmVEdFd4Q3VhVkxUeEtiQTFleU5NYVZsSE4xSi1Cb245YkVoeHNuVndhZmJsMjBvRFRLeVNobTlYVHVNcXNMSE5WX0MxVkkzUGItQkhnYXVxZTY?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "0243241f3636",
+      "title": "El punto débil de la E. coli que solo aparece en la orina - MUNDIARIO",
+      "published": "2026-12-16T18:42:58+00:00",
+      "summary": "El punto débil de la E. coli que solo aparece en la orina&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU3BSMHpudE03MHF6Wk8yZjYyTXNzTGx5Mm1pZmJjYzJ4SU1rb29QYUxBTjc3UkhfTlptVGh4V003MHN0c201UTVYREdtampvd3o3WjRIR09tUGZoanVxN1BUYjdpNVVITjFHU0dwOTBqS3VlbEVlMGw3NkpBa2phVmhaQkM1dWNueHdwSDRQZll3ejEyS0dZZHhhMnZYVTI0OXZBb3RoTzE2cFlvaFhhdzdKRVhYV1FEVTNBWWxiQdIBxAFBVV95cUxQUEw3VkVQRVl6TEZEdWVMTERCS19KZzNsT0VoMVlPcVc5cHFfV3R3QjRjSEhNWTJlZllSb2NycjhxaHZ1LW5sMjJJNkM1SE1GTzd4VFVlV3FQQzlTTnRIOEp3STV2R3o3WXhpX2l5ZnlxcFg2RTYwZWdOMGUzU0xHaEozeTRsVWN5N1NSNVFHSWxVYmk4SnpMVXlFQTJGalJCU2VDZHduU3RrR0VmLXdYcTNUdTJVdDE0LXMycko0UmV2dTIy?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "91f4d28a078f",
+      "title": "Neumonía, demencia y párkinson: causa de muerte más común - MUNDIARIO",
+      "published": "2026-12-16T18:29:40+00:00",
+      "summary": "Neumonía, demencia y párkinson: causa de muerte más común&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVdWdDJLeEJrSVlHaFozSnNNamU3Q1VISXpiWFZwZzhUM2Q0NGhzOG1zdTBIZS02VFBNMTE4b3JEZDlBcURrNS1xSTZBY0d1YlVRc3JpSThBN1JEUEhRNGJ5ZmhRNXFjTGZnaFNObVh1QWNsamNvMnFNb0RPb3JQMWVUdHZnM3pjMWdvS2d3a0xGb21Ud0Z3bms1X3pacC1Pb3p4RWxpQVVmb0hTOHBGTEdvUThzQW0yUm1SWHJWd19vZ9IBxwFBVV95cUxOLWZNb1EwUU55RVcxZENJaG1ZbHlFQjVDVEl2RjREeUg2VGVhWWNtU3FDcVFZN2ZxbWp2a0JJYzNTdkV2dEFEZl9qUnBFUm13ZklXNE9STVU3dGZ2R3M4bzdFQ2NTd1E3N1JYaG45ZE5wM2FoZWMyd0d0M1habWtVdUFvWm9DbVNTVzBidjJKdHZ1cEJtcDNJeXR1WF9WMnRlTW1RWnJwcmtRVXlwZ1ZCdmZvci1hSGFwN1lObi0wVnZDSDdkTGhJ?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "f6a70c657be8",
+      "title": "El futuro del mieloma latente pasa por la medicina personalizada: no todos los pacientes necesitarían el mismo tratamiento - El Economista",
+      "published": "2026-12-15T20:41:06+00:00",
+      "summary": "El futuro del mieloma latente pasa por la medicina personalizada: no todos los pacientes necesitarían el mismo tratamiento&nbsp;&nbsp;El Economista",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPRHRDVTdIZXVKS09FX3FTZDRqX09YTXNXT0U0c1hsT3BGNG9VSmFpRUNRbU1RYmY4U1lqc05sQnZwU3NJWUtNYU10LTRaek9xV0ItdE5YQ0tFWVRScXJhLWlTYk53R0t0YTRtMUlyUVF4NFR5Z1JhVzhCeHluM2JLR3dDbk5mRXBOaXZrSHVPeWZzUTd6UUxVbG02aVVmbWtGTXBGMVpXMDFhWVEyQkhsV3N1TnJTOGFjMUoyaERyWTlVaFdMU1p6Wi1qYjZqSVNRMzBiLXM0Y3FCb3ZlRURIUzkwLU5rRTd6Q2ZlUjZrWjV1V2xHQVZaWVU3d0xoZHF5Nmgxc2tidThWajJwSllablpPLTVYaGRrWjhuSHFWVGlCRzFYX0JkMkpOOW8xYXR4?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "7a738862307f",
+      "title": "Mieloma múltiple: la terapia CAR-T sin ingreso programado - MUNDIARIO",
+      "published": "2026-12-15T17:11:46+00:00",
+      "summary": "Mieloma múltiple: la terapia CAR-T sin ingreso programado&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0dwdGl5MkpSZHBybXp3cm1hUXkxQlJYOHNYNDd6eE9TUDJ5dVdZRnRwMDU0Z0xnQ3p4ZmswcUd3NXlwV1IzSnljU0UzdEYyVG1xTGFpUzhzSEVxQmgwa004emc3bVl4UUVGSUlSS0FzYXpkeTY3NFpNMEJmaDNJbzNrcEZUVm5MRVMtX183SFU5Yjl3SlBDaVNlQS1VMDEwUkM4aFZQMjRsZmRkTVR6TGQzdWFCT3BZblQtVWVVVHVMbmRvOVHSAcsBQVVfeXFMTTRvdEpkM3hldjlNRW1VSVVsNzIxRHBPSHFRMWtnTFlGZTdkdTlWSnJ3ekxpZ0hsQm55WFlkS2tHRlNHcWg4NEtTeHVUM0NJMXBIT2lCUm51Y2FMT3hFUmtXbzhFbUJoUWpwNGNUakxwX2xvRlE2cUtCN1FwclNOUkZVaEpJVHBDdUJSZll3WW9oQ3N3eEFFNFJERjlYaHRvN3hlN0ZuQVN1al9qZ0x6NFZ3NnNxMGE3TFZGU1Uxa1JTeHNHT3dxTEo2Z2s?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "32db28476bfd",
+      "title": "Autismo y fobias: diferencias cerebrales desde los 3 años - MUNDIARIO",
+      "published": "2026-12-15T16:58:33+00:00",
+      "summary": "Autismo y fobias: diferencias cerebrales desde los 3 años&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORDJ4OG5fTkV3dFp0Wi1hZDZ1MEJCNGxYM0NLTE1TeTcxU3Jrdnp3YkQtaWtfMzJ3Wm5jVWZKSE90eXY4enJRV0J6eDJkbXJ4ekx2ZnVKNmhMYzdYTmg5ODlaY0l0T2lzUGhvRWVQSE16SUF2WnMwbVhleU54S0JIczJjWVJHZ3NvbGh4a09ZaE9kUjV6QU9rcVRJTVd6VHRUOXM3MmowNDBuSTFBaTItLVYtbExfVHJBZ3VSR2U1dm7SAcYBQVVfeXFMUDNpVE9EUFZYNWtfN2JveFJxZmJ1TmJiU1B2V2t0eHM5aHhrLUozUy1hb2xURkxOVGU1c25qOEwwd3NWRkY0aWJ2TzF0Ym5CTFpCUzM0OEdKZm0tX202U0lDVzdLTkFjdnRUM3hBemdCVTF2OEVLeXAzM1ZGOWpvazJiWUFnY1NHYl9kbjhDcDcwOWxFall6TWRldmFWZUkzYngtd1o4aEdrVmRKMTBvYnJCZXpzM2tJMXIzMS1CYzduQXdHbTln?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "5ba1cbbed6e2",
+      "title": "Mieloma latente: cuándo conviene tratarlo y a quién ayuda - MUNDIARIO",
+      "published": "2026-12-15T16:45:16+00:00",
+      "summary": "Mieloma latente: cuándo conviene tratarlo y a quién ayuda&nbsp;&nbsp;MUNDIARIO",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktJY1ZsazdXQlIzWHBGb0dDTzFxM3RQaWRTckZidnRFajhZSm1oWXV3U0ZjRzRoM3hxVTFlV1ZxYzZuLXVheVhieF9iRS05ejdLdGZUajJ2anNTenJMM0VXR1VkRDBaZW1FR2RxdGhsR1B3V2NIOWdOM1FxN1FZX1pDYXpVdVQ0ckhkWWZ1NGxYM2RwMG5ZNWRwYlVUUThRNnEzbVQxU3dvSlZETVJQeVR3Y252MFowVFQzT3IzbWFaaGF6dXk0LdIBzgFBVV95cUxPdVdHcGN4dlhUNWVxanJhZExyZXNGVnltUUtGT1k5RlR2UnVpSFFtOHVRR2NzQkk5dHpNaFo2QTFPNjFIRjl2Z0VrYWtHZEZPY29JZ19nVFMzZ3NWTS1Xc1MtSWRVZTZTTl9Jbnd4OEpBSDB0Z3dXaUZJVlY0NUJDcFZMYno2NFQ1R2NSZHBOQ2Fpbm5ycjFmTm1JbE1UdmdIam56QlRMY3JLRkxsY3BKMFQ5RlR0QXh3NTJ1TFBCOW1zWG9TS3d5WWZlb09NZw?oc=5"
+        }
+      ],
+      "query": "mieloma latente"
+    },
+    {
+      "id": "1d829305c2fe",
+      "title": "Senado exige atención temprana y abasto de medicamentos contra el mieloma múltiple - Capital México",
+      "published": "2026-12-18T18:42:59+00:00",
+      "summary": "Senado exige atención temprana y abasto de medicamentos contra el mieloma múltiple&nbsp;&nbsp;Capital México",
+      "sources": [
+        {
+          "name": "Capital México",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFNTM000dUI4dUtWLU9MZFVQWk1mNF95U3hEYzhhYkhuQ1JYUDY0UUlzOGxzOUZjRXA2RFRTZFp3Q095TG1MUkpmUjI1ZmVLdU5qTElZbjcwNGhCaFFmT2dHTHJsQmRNMVNOeXJySGdLbTZDbFF2d0Y5akg5ZGx4YWktazdXc3dMRkdRSUNhZjREOGlZaWxTZUhURHFnY25MQVc1MzZ2LUpZTjMwdXZJYVEtUENydTI0QV9pTENwNmYzbU3SAcMBQVVfeXFMTkhTUzNNNHVCOHVLVi1PTGRVUFpNZjRfeVN4RGM4YWJIbkNSWFA2NFFJczhsczlGY0VwNkRUU2Rad0NPeUxtTFJKZlIyNWZlS3VOakxJWW43MDRoQmhRZk9nR0xybEJkTTFTTnlyckhnS202Q2xRdndGOWpIOWRseGFpLWs3V3N3TEZHUUlDYWY0RDhpWWlsU2VIVERxZ2NuTEFXNTM2di1KWU4zMHV2SWFRLVBDcnUyNEFfaUxDcDZmM21N?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "f4c29c00cc8d",
+      "title": "Elranatamab retrasa la progresión del mieloma múltiple en un ensayo de fase 3 - https://fomoera.com/",
+      "published": "2026-12-18T15:40:00+00:00",
+      "summary": "Elranatamab retrasa la progresión del mieloma múltiple en un ensayo de fase 3&nbsp;&nbsp;https://fomoera.com/",
+      "sources": [
+        {
+          "name": "https://fomoera.com/",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XTTlBY3o4UnB3Wk9mUjdJdVBGd05yYzMySFVzQkY0cldnRy1lV2lyc3JjQWp4T0lsSzQ5ajI1NldDZmh1ZmsxazR5S2p5SkZKVnJTNzh1SnRFcnZmdlE3ZnprSTY?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "f085fd18aca3",
+      "title": "Las células CAR-T más \"energéticas\" se asocian a respuestas más duraderas en mieloma múltiple - Hospital Clínic Barcelona",
+      "published": "2026-12-18T14:07:10+00:00",
+      "summary": "Las células CAR-T más \"energéticas\" se asocian a respuestas más duraderas en mieloma múltiple&nbsp;&nbsp;Hospital Clínic Barcelona",
+      "sources": [
+        {
+          "name": "Hospital Clínic Barcelona",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWnZBX1FES2F1V045R2E4MC1JTm80YVNrYVJVaG9DRm56a0U2LTBvci1wOTNkUGllbzFvbzd2SlFVY2ZrTXJhUVc3TjByRzRWc1RRc3BPb3FvbHdPX0YzdVA1VWZrUEVaVFlBZkJ2amM4bTJOTWtHcHV6bHY2R1E0MkxiaXpuNS15eVc0NHNoT3Y0ZWtXaXllTWtuYUNUVG1iVnkzMG5wZnp1cWIxY1lXQm50UXVkazhNaWpqQTdSRTdaZTdSb1pQYjBTYzg?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "115588db541c",
+      "title": "Paciente con mieloma múltiple denuncia falta de material para cirugías en hospital regional de Veracruz - xeu.mx",
+      "published": "2026-12-17T21:08:00+00:00",
+      "summary": "Paciente con mieloma múltiple denuncia falta de material para cirugías en hospital regional de Veracruz&nbsp;&nbsp;xeu.mx",
+      "sources": [
+        {
+          "name": "xeu.mx",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLUx6UVBOMXduaUh0b1dsRTZKdWhqU2EtMkI0bWlBTlliX3VYTzhPeHpQSERYZWtxLXRNSnNZZEJlenFqX1ZleU1Nc3BjMER4Vjd2ekJPY0dVOW9XVmN6eWpMU2Z4LXZCSUV3MzlQSElheHY0QjZLZUs3TkUwS0NtVGpaUnBIY0VVd205VXl5bENWWkRUXy13YUx0MXJhVExLTldSRGpxSW1xYU15Y09STWRqYVhrbkEwd3pCb3NzTmpmLVJobWVnTUxtSkJsM3c0?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "5a14b2e87b88",
+      "title": "Aprueban en la Argentina una nueva alternativa de tratamiento para el mieloma múltiple - Confirmado.com.ar",
+      "published": "2026-12-17T18:21:38+00:00",
+      "summary": "Aprueban en la Argentina una nueva alternativa de tratamiento para el mieloma múltiple&nbsp;&nbsp;Confirmado.com.ar",
+      "sources": [
+        {
+          "name": "Confirmado.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YNHkwMTBXeXkyY1d2RFNMUk5VQUgtVUtDOTkzX2tya3dZNmdSblVPd2RxMDVKLUV1cHE4a05fU1o0bGxlZ2Z5WDdraENiby1IR2llVFlxWEY0VzMwOWhUTDFWamRES01tUVE?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "50c7d3cd1b44",
+      "title": "Terapia CAR-T: la esperanza vital de 119 canarios con cáncer sin opciones - Diario de Avisos",
+      "published": "2026-12-17T18:12:33+00:00",
+      "summary": "Terapia CAR-T: la esperanza vital de 119 canarios con cáncer sin opciones&nbsp;&nbsp;Diario de Avisos",
+      "sources": [
+        {
+          "name": "Diario de Avisos",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iVkYtcW5JSnRHVUEwV0FLeWd0Sk5ZUVplei04cElSM1BUbnpTZWFhaHN3bUxxekIxRDhaSExHYU5kTmoyMm8tc3VjNmdEMGh4dnFHQ1cteXdWQW52d0d6empLbWdSRDc2Nk80b20tS1R4YktHVlQ2WmFtRW5wMlk?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "9f83939a09c4",
+      "title": "Daratumumab reduce un 65% el riesgo de progresión del mieloma múltiple a casi siete años de seguimiento - IM Médico",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "Daratumumab reduce un 65% el riesgo de progresión del mieloma múltiple a casi siete años de seguimiento&nbsp;&nbsp;IM Médico",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RmQ1BjT1VRSTBpWFVxb3dMWG5sQm8zeTJma1F6d0d2bzVmNU5yV3Z5T0VrTUdKdWZ2WG14dTEzUTJ5VUg5R1IyMWRqOEc3SmFvWkxzSDR4VHlhdkkzQU1VU0VqdjBFbnZfRWMySFYtUmpPZU1OTG5xbll2TDNXVUxKbjRzNVdOeDhCUXpDZW9mRUJGSnpqdUFsVmprMkdIOW9XeDhGNm81bGVOamNqX2lZU19KUGlheXg2YVRGUdIBugFBVV95cUxQbFljU1QyTklWOXJzb0U3TmhiTmNKN1RyYUhTMlNtREJVbTg0c2VyUzlVa0s3UUoxOFRlRFkybEEzbnQwZThZTk9RaHMtUWdFYXJhSF9tRWdpbENmMzkzVlhzQUlmdVNMelN1MVNKanlPRG5RUDd1cXE0SGlnbEctN0xHcXN4N2pIT0dzSkxxbkZfdFNhaGVkZTZnTnV4QUt4RVg3clU2UXZNUlQtdjBhazhIcG5hNjNJSFE?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "a0de30727410",
+      "title": "Nuevos protocolos de inmunoterapia logran frenar recaídas en mieloma múltiple a través de diferentes terapias inmunológicas - Noticias24hrs.com.ve",
+      "published": "2026-12-16T22:38:36+00:00",
+      "summary": "Nuevos protocolos de inmunoterapia logran frenar recaídas en mieloma múltiple a través de diferentes terapias inmunológicas&nbsp;&nbsp;Noticias24hrs.com.ve",
+      "sources": [
+        {
+          "name": "Noticias24hrs.com.ve",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTlIdkNYTWcxVkp0eDVTRy1KLVBfUUY5VXM4elR2WDIyWS1LYUoydzJ0V3FabGN5U3NjcTI1R01UU2k5SXI2dUs2TElzMkowQzBxRldzZnB3eVJCc1pFLVlyTk9ET0hNNzJGckFNdDRqT2puZ1Bqel8yQTEydEVOcGNRelI5Z3Y4VTU0b011QkFWSnNfTlJMZndZSEJVZE9JWV8tZTUyWmxhUXVlTHBheUU2bXJMVjlkN1phRGN3MEt2dnpCdHBfbEZXRUp3amN5aU05YlExV1NDT2VWenI1dFNTVXhQWDk4RDhKMUdB?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "26a4ac1ab224",
+      "title": "Células inmunitarias contra el cáncer: la apuesta de UChicago Medicine - My Press",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "Células inmunitarias contra el cáncer: la apuesta de UChicago Medicine&nbsp;&nbsp;My Press",
+      "sources": [
+        {
+          "name": "My Press",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmFQU2RSNDF6d1ZaWXVHN25CTzEtdmhNN1NXeHZKQ3k2eTRJSW81YWlmUDZsMjAtdXdJejJ3T3NrSmQtSDRQTFFNbzM2ZHZtdkVGOHZkemVUSDV0U1RHb1ZmSkZaSTMxOFRGYWRJVEFpV3ZQUWJaR09fMUpIRlpRUnZJcVBKYUNhQXl2b01UZw?oc=5"
+        }
+      ],
+      "query": "mieloma múltiple"
+    },
+    {
+      "id": "c63ab2bab6a2",
+      "title": "«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia",
+      "published": "2026-12-18T04:00:58+00:00",
+      "summary": "«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía&nbsp;&nbsp;La Voz de Galicia",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "a9227909bf54",
+      "title": "Descubren que una molécula puede rejuvenecer las células humanas y es la misma que dispara los dolores de cabeza - Clarin.com",
+      "published": "2026-12-17T19:36:14+00:00",
+      "summary": "Descubren que una molécula puede rejuvenecer las células humanas y es la misma que dispara los dolores de cabeza&nbsp;&nbsp;Clarin.com",
+      "sources": [
+        {
+          "name": "Clarin.com",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3JFVUFXTjhzOGxVbzEtSml2bGRzT1FqZDB4YWRyMWk1U09KRmFmWXFTbWZYWE1icmdEZWdydXZsQWRzTkZFUVZTWDgwNEF1ZGh2Rkg2Q3R2bHdlN0RYWW9lczZKQVBfazRhV2ZuY2d3ZDBNdlBYMHY0aUlCUHFWOHJXczBDdG9pbFBxVWtVb3dNeVRfY3k3RHZWQmtzX3JVV1ZiRmJna0MtZlRPbnoyUEphMkg1VkRZM2VNUjFIR3I1R2MtVU5vVU1uT3ZjVFJLbU90dA?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "3d101f40ba50",
+      "title": "Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata",
+      "published": "2026-12-17T16:55:09+00:00",
+      "summary": "Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata&nbsp;&nbsp;Diario La Capital de Mar del Plata",
+      "sources": [
+        {
+          "name": "Diario La Capital de Mar del Plata",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "8482c2046846",
+      "title": "La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña - Univadis",
+      "published": "2026-12-17T12:53:46+00:00",
+      "summary": "La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña&nbsp;&nbsp;Univadis",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "0e0ca1862a46",
+      "title": "¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo",
+      "published": "2026-12-16T21:21:00+00:00",
+      "summary": "¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña&nbsp;&nbsp;FM Mundo",
+      "sources": [
+        {
+          "name": "FM Mundo",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "fcce4ed8011b",
+      "title": "En Argentina, 4,3 millones de personas viven con migraña - El Sureño",
+      "published": "2026-12-16T19:49:59+00:00",
+      "summary": "En Argentina, 4,3 millones de personas viven con migraña&nbsp;&nbsp;El Sureño",
+      "sources": [
+        {
+          "name": "El Sureño",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "27cd9d612dbc",
+      "title": "Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular - El Heraldo de San Luis Potosí.",
+      "published": "2026-12-16T05:10:41+00:00",
+      "summary": "Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular&nbsp;&nbsp;El Heraldo de San Luis Potosí.",
+      "sources": [
+        {
+          "name": "El Heraldo de San Luis Potosí.",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "63be01f547b9",
+      "title": "Patricia Pozo Rosich mejor médico de Neurología en España - El Mundo",
+      "published": "2026-12-16T01:20:44+00:00",
+      "summary": "Patricia Pozo Rosich mejor médico de Neurología en España&nbsp;&nbsp;El Mundo",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRdFJvSGhUSXg2VnBQYnMyWS1Dejk3VHN3clNIcTdfeU1TZzdKRkJ6UzFPR3EtU3Q4aFF1MzZRMU84dXJiQ0RnNkJpRnZmNHRxb0J3Um1ZOURLME1idkRkVHNLYWVWZHpmakVqeElyS3ZqTlh3bWstNlVR?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "92e54ee7adcf",
+      "title": "Migraña: el neurólogo Schubaroff explicó los síntomas, los alimentos desencadenantes y los tratamientos - Elonce.com",
+      "published": "2026-12-15T21:55:00+00:00",
+      "summary": "Migraña: el neurólogo Schubaroff explicó los síntomas, los alimentos desencadenantes y los tratamientos&nbsp;&nbsp;Elonce.com",
+      "sources": [
+        {
+          "name": "Elonce.com",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "3bfe1ce97503",
+      "title": "Migraña: el rol de los pacientes en los avances de la ciencia - El Destape",
+      "published": "2026-12-15T21:05:42+00:00",
+      "summary": "Migraña: el rol de los pacientes en los avances de la ciencia&nbsp;&nbsp;El Destape",
+      "sources": [
+        {
+          "name": "El Destape",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5"
+        }
+      ],
+      "query": "migraña"
+    },
+    {
+      "id": "fa09cc24cda5",
+      "title": "Un niño superó una miocardiopatía con un corazón artificial y hoy juega al fútbol - Cadena 3 Argentina",
+      "published": "2026-12-18T12:31:59+00:00",
+      "summary": "Un niño superó una miocardiopatía con un corazón artificial y hoy juega al fútbol&nbsp;&nbsp;Cadena 3 Argentina",
+      "sources": [
+        {
+          "name": "Cadena 3 Argentina",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxVUx2LXNIUzRqU1B0b3U4c2xJeVpEeHlBeXNDTU5hTHQ3eFoyTVRnMV9SNWw0NURDU2lzXzB6ZEhOVkd5cE9KTGpXaGtHN0ROZG5NclEwUmNIQWVCSDJvcFF3NjJUM1RJRG9hQTZHTWl2a0VIaEpfTVJEdENqWnE2ank3cWVaVEIxbTNGOWFhNy1BcUU0REFwOTFaOTJWRHhvWW55Nll1WVJwMl9taUtfWnZhZTV4ekpGRFhwaG5xU3dOWmFSUtIBzgFBVV95cUxNblVzcGFMcm1tdG5ZY2NxZng2cWJOTmFrSzY4VnhXdzhLdEZPMF9fSVh1eF9Za19EZnBOLS16YVY1enZJaVo5Y2pYRHdLX3ZNbXNqdmoxNjhtczlyamVoSlZqQ1g1R292U1p6UzBOZ1pGWUZiOHg0UXd5eDdySXRlZjhsUk9wNnJ3aU1iZW5jOF9JU1dwVlNBWkoxTmx6eHpwOEpzTFp6S3pydnpWc213R0hoZkNPS2JkbGtZM2t0X0E5a0pzTHlDTXhSUXFHZw?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "4c91cd24e007",
+      "title": "Muere la canguro Paquita por los cuetes del Día de la Virgen en Querétaro; su cría está en riesgo - TVyNovelas",
+      "published": "2026-12-18T01:21:05+00:00",
+      "summary": "Muere la canguro Paquita por los cuetes del Día de la Virgen en Querétaro; su cría está en riesgo&nbsp;&nbsp;TVyNovelas",
+      "sources": [
+        {
+          "name": "TVyNovelas",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdDhZYlpnczFGeDFERGEwQXMxSkpxNnNwY0o5dzRnMlN2Z0l3NHFhekRqZnhuRktSMmJXT2pCZ2huNkVGXzF3R003Y3liaXdHREgxNWRadjdIV3F5Mkk4eEt0YUJJM0EyeFA0LTFmUU1HcWZkN0VBb3U3ZFFlSWREanFsX2p0eElqUVJzRE1mdHd4aFhHVldhaC1oMnY3MkpRWERKMkl1aUlYUXdmb29McFRuUlpSSTVhRkxIZ2tXWXk5Zmt5UjhZQtIB1gFBVV95cUxPd2xmcTZlMmg2Z3lKdG5rbzB1aVBNWld3WDhBNFZ1bTJhdkJ4M2NDcUdKS0VSejRNVnRXMmNjYnZKaGEyd21VdGNNQVFVTEZWeldhMy0xVnlJVHpPUEVKMVhEU0lRWnFsZ2F5MHNxZERPSTU2MzFNRXhZeWhfNXFlY1c2ODJmVU9aTVJ6NGJoeU5OeEdBeFJIbjEyVjNmRWVrTnBFUDIyYWtMNXFnTGc0ekFKZ0c3RmFFUmFUUWlDN2s1RTZVV2VMWWpMSy05MkFwOGkzZWpB?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "25b769c37224",
+      "title": "Corazón artificial en Buenos Aires: la historia de un niño que volvió a jugar al fútbol - HolaSalta Noticias",
+      "published": "2026-12-17T23:31:23+00:00",
+      "summary": "Corazón artificial en Buenos Aires: la historia de un niño que volvió a jugar al fútbol&nbsp;&nbsp;HolaSalta Noticias",
+      "sources": [
+        {
+          "name": "HolaSalta Noticias",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeXhQNFBBSVo2YUJJNmxYSXQtNzlncWZBQW1iSWlhd3hTQkdreTBnd3h5Y3ZLdngzTDBuTV9IRks1QjBjSk5RUDQxRC1UcUpfZDNPektfcEc2YXVRbERPdEI3d0drazlqRlpOV2Nyal9RbGdacldfYjhORUxzVEZxWnJ6U2E5S2k1TGR6R1BZWTVFa3JsRWFHVi1YNU1Mem4xdkNRc2cwMjdzLWphTzJQVDZYT3o?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "83e3fbec409e",
+      "title": "Un niño vivió seis meses con un corazón artificial y hoy juega al fútbol: la emotiva historia detrás de su trasplante - Infobae",
+      "published": "2026-12-17T22:38:00+00:00",
+      "summary": "Un niño vivió seis meses con un corazón artificial y hoy juega al fútbol: la emotiva historia detrás de su trasplante&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc1kxTjNCLVctUV9mLTZwdlp4SUtYdzdTREJjeDNScVEzbHZkRlpTR2dzMDhnQjAwWUV6QXRUZ1lIcGlRX1N1ajN6RmJocm5aYjlyWEZjc3A0SVN2MkhrTHNHNHZuSjRUYVUxUy0tTkdVb3VmTGxOc0xsR0VjbmJVSmNiNUVRdHNfbzNwRk1DNzgza0NBeko2WV9zbEFoNEdfYjBhR2twb1Njc0NFTGhJYzdTWjc0RHcxaXBWYnBzMkZXWEdZX3BmU2VTa3Q4dHRDeV9nOERoRU90QVczYnZXZDFBTzZOazNCVm5jdUc5TTBvanl0Z2tDQmpB0gGUAkFVX3lxTE9lQ2dlNFdwZlFHckhJV05kYjdmYUhXTFZmeTRwQ2FsemJKak1qUEx3dnFjQ0xHTlFiRGZQek9hZ3ppWDF6MlVqS3ZmTGh0OGR3TENiRjR5cTlRbXp6TjR0bnNOYzhRRjFPLUdObUtBOHJFOGw3ZXliZHlicGJPdFhMNkNoWHZiWEpBRWRIVHhEbkQwZzdoVllkMzRuc2dmT21hYV9DS1M0LUpIeURYd1pUVUVDdEFWaWlRcjhheFBBRTdOUGlHOV9JZnBzRDF0VThTdzJSQWRabHh2alF6TlpxbDhRU3g1SENoU2RibkVYN0QxS3FNR1Z5elhLOHFPX1VsYXdJbENRWU4xNWp4ZlBTaWZKOQ?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "88f74ed843c6",
+      "title": "Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada - Univadis",
+      "published": "2026-12-14T23:01:00+00:00",
+      "summary": "Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada&nbsp;&nbsp;Univadis",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "48afb9922d07",
+      "title": "“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica” - El Globalfarma",
+      "published": "2026-12-14T08:46:57+00:00",
+      "summary": "“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica”&nbsp;&nbsp;El Globalfarma",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "acda24d30c8b",
+      "title": "Las cardiopatías familiares, una por una: dónde está cada una en CardioTeca - CardioTeca",
+      "published": "2026-12-14T02:34:59+00:00",
+      "summary": "Las cardiopatías familiares, una por una: dónde está cada una en CardioTeca&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW8xUWIycmdLTVE4anpYUkZMWW8zTzhIM1BEcTVOOHhhUE56bXV6OXBYSktzUGtJXzBQdkp1V0lVNWNjNDlWQkREOG93b0tRV2NZS2tKTk9vTk1OcFhDS2t2cGJNVkpXUVJqdmtQZ2hpV3J6VGJPZ2hxVE01Y2QtWjRHdGxUWjdWSTlLSHE3SDhZVlZNc3c0MVRKbHhOSFFlQjlOMDBCMkctWk5NZUJ6ZVA0MWNLSmFVSTNLSUk2aWh1T0RmSmRRQmZhWmhsQjhQ?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "a485fbf10dbd",
+      "title": "Los fármacos de las miocardiopatías - CardioTeca",
+      "published": "2026-12-13T03:32:21+00:00",
+      "summary": "Los fármacos de las miocardiopatías&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjNjNzYwQWpwSHpWYklCdkNFVlpqNTJublJTYUdkV0VSSnJZN0t3eGdEclVqZ0xIdFhiMmhlelV4dlljOHFlRXNvXzEzM21oZHh3eFd2ajdTLUxNZ1EtNUZuQ2JWSWhVOWY5Q1lPeWxqOFJDQW4wYTd4RlBSMlBiT3o3S0VsbFlLcHI1eTBlZm9Bc2dHLVRsQXVna1lPMG1wUTMyTWV5NllxTmlqTGZqZFRObVQyZVE?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "085e82d4cd87",
+      "title": "Dosis de los fármacos de la miocardiopatía hipertrófica - CardioTeca",
+      "published": "2026-12-13T03:04:22+00:00",
+      "summary": "Dosis de los fármacos de la miocardiopatía hipertrófica&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmlCNkVldmd3S2xDMkh2RUtNamYya1U4WWFuVEVGR29UTFNuLUNLcG8tTHhIZ3JzOXQwTEJaeUJWQk90YVlUbzRHcU5zbUZJdC01UklBeEltbl9kdnJaMWJfVFJZcWhhUUZDNzhyNnJyOFBzeUhzQmFjMzNJOUptUjJDRDluU2dlMm0tMkhJQ05XT2VBRXJRdm9abHBXc3NnVm1iSUVUemFpRGpFVG1qN0tzRkFGa1ViaW9hVXp2WGc?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "6d9ed9550448",
+      "title": "Las miocardiopatías en España, en cifras - CardioTeca",
+      "published": "2026-12-13T01:57:57+00:00",
+      "summary": "Las miocardiopatías en España, en cifras&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMll0Z2ZZRWg4aTNaaEp2bVRaZWwxSG5oQjBITnZkUUNGemFjcnp5RnJLeWZiNFR6Ul9vcnZpb1B1NEFWNTI4Rm9RVlZrNTZVTVBKcWhla1lzR09HSGVYc0U4cVJfLWlNMjFNcHpMZm5mazhPVUJ0U1VNNnZwbjNtNk5XdjdzQ1g1VFBXcHF5OTJIQkg4MVB0MU05MFBfbGNTQzRMaFpXdnE1X00?oc=5"
+        }
+      ],
+      "query": "miocardiopatía"
+    },
+    {
+      "id": "6cbd10e6313d",
+      "title": "Tenaya Therapeutics centra la atención en TN-301 y busca socios para terapia génica - Investing.com España",
+      "published": "2026-12-17T13:13:00+00:00",
+      "summary": "Tenaya Therapeutics centra la atención en TN-301 y busca socios para terapia génica&nbsp;&nbsp;Investing.com España",
+      "sources": [
+        {
+          "name": "Investing.com España",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmliMWM4MUhFbHdxM1YzSEZ4Nnpwc3lEOW5aMWM1Q045SFc5bXhYM0g5ZVJ3Zzh6RjIxYjNEZXJKSlBhclpSXzlRemlWWC1Ra21nRXAwS3N3M2x6aUtmbmJLSUFSWnlLUzBCazNJbWdkTFlxYWlmTUVKUVo2Y2lKb25DUkxpNml1eThZRjlHTTRoQWY1QXBUTU1ORVZGSGtLV0pFMXBDSWlhLVNMYUd5eUVtQ1FUZzY0TEJabHoxdHNsUXZYUjV2QVl4OFh1V1Q3N0FPcw?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "e9882d123cdf",
+      "title": "Las cardiopatías familiares, una por una: dónde está cada una en CardioTeca - CardioTeca",
+      "published": "2026-12-14T05:31:04+00:00",
+      "summary": "Las cardiopatías familiares, una por una: dónde está cada una en CardioTeca&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3RnZi16bEhsc1Jjd0pnb19nLUJWWXpEdG9pNkNBUGF4WWQxeTNoZHNNdTB5S01PYWNfSndxdy1tRWdKLXV1bXBWNEFxalFpckFaeGxZVVpydDZVc2pSY0NGMDFzWUttREhYNDVhM2tZaVdpWkJaM3NhWXVuVjJuWWdhMVVoTGdkY3Jkc2s3WXYzTUIwYVdBN0ZYQVNjR1JaWWs0SnRuVHAxempSWDhULWpVWmdrc3Z1Sk9sQldhYjVUNkdlVEdhQnZsbEx3Z0lH?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "31963d5b63bd",
+      "title": "El embarazo y los hijos en las cardiopatías familiares - CardioTeca",
+      "published": "2026-12-14T02:15:34+00:00",
+      "summary": "El embarazo y los hijos en las cardiopatías familiares&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYkpWR0dXYlJMaEx6dTlzNWZaRlRaakR2bE80T3E3c1J3T3lTeGR0aHZsemRRYko5UmJJMnVBTnNpLVd2a0ZMMEpHejUzVDBfZnFZRF9hNXpJVXlFVDJsRjBva3BrRERiMk9ZbGlNTWxmQWoxbl9mNHRlQ1J6a0hLOHlXX01XM3MtQkR5dWY1WDlxRFhmY1dQUHJ2aTJWRGZsZUZtOFBZQjNGWlI4ZFZNZl9RR09HUERsNGVXTkdjcXRJRXZuNHliQlFB?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "b76a94eaadbf",
+      "title": "Selección bibliográfica del mes - CardioTeca",
+      "published": "2026-12-13T01:42:53+00:00",
+      "summary": "Selección bibliográfica del mes&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEZJWW9RXzBXTERlZWYya2xFaWF2Q04xdi1YLXZiY0VhRW9fNzJpQ0FQSXhPWVVDMGlLSzVEdHJXa2ZuRU10X3d6WktDQlpkM21LTVZMdWIxOHJWRFl3dVhOaFkweW9FV0NhcktaaHhQOFJIZUNqWk1VMm1OQTBlelpZUDQ1ODRWRFhsX3Z5OEg0VlFlQm9aNg?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "d2b10bb6febb",
+      "title": "Miocardiopatía dilatada y no dilatada del ventrículo izquierdo - CardioTeca",
+      "published": "2026-12-13T00:16:45+00:00",
+      "summary": "Miocardiopatía dilatada y no dilatada del ventrículo izquierdo&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTQ5a25pQ3o5MGhhS29lN1ZMaTI0bzhCX2ZmOGU2UTMyeDBVdnZDZnBLeTEtZkdIb0hGc25HTk04Vk1mdVB4UTJnMnpkMGVraUE0UUZoNE9FSU1RVnZ1Y1V3VXZHWEw1X0dxdmdBekEteVV0SXFqak80Y21MWWpGOGdOQjByWTU3Z1VhbzFqcHY4X0RiWjNJc1pRNFNaQUs5?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "ab63a2282892",
+      "title": "Las miocardiopatías: cómo se clasifican y cómo se estudian - CardioTeca",
+      "published": "2026-12-12T22:41:54+00:00",
+      "summary": "Las miocardiopatías: cómo se clasifican y cómo se estudian&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2pYSGVQbDJMc284d3N1aG5BYURGa2FSbktFT3RvUjllRFp4MHhEWHR0Y01sTWt1dmFwRTlrTXhjVUJPUXEyaWh6blRwZVoycG5mTUdVZTJoNVp1UDlmTmF4ZUNwNkEwbWlHWHlvcUl4QW5LX3I3bTBicGJwMFFYUzExc2EzaHY0bmJBZ2F4emY1Y2lSRmJTbFotWEg3V280c1dpbXFFZ2E0aWRONHRqM3lDcEcxTWtXbDlRSjV1bnFaaDg?oc=5"
+        }
+      ],
+      "query": "miocardiopatía arritmogénica"
+    },
+    {
+      "id": "6c25d5aafc0b",
+      "title": "Cuándo derivar y señales de alarma en la miocardiopatía hipertrófica - CardioTeca",
+      "published": "2026-12-13T00:50:01+00:00",
+      "summary": "Cuándo derivar y señales de alarma en la miocardiopatía hipertrófica&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR28xSy1LQWsyY0s0ZFBqMXNKTnBmODljWnVoU0prOWVTWGVUMEdDUTRzMGZwbGk5OWU4OHhjN1M3N2txWDZlQVhmR2V4aVAxN2NDcHpKdmlKTVNEWHc0Y3hKV0lIU2xuaUNTOUVvdVo2eWl4a1RYakNoMERFSjdJSERRZC1fbmZzdEQyencyaHpEZ1haMGltNUlVYnEzOVVJajY5SnVkVEpySVdhbjZYTFRCZ1llcTEtZ3F1cnQyRTg?oc=5"
+        }
+      ],
+      "query": "miocardiopatía hipertrófica"
+    },
+    {
+      "id": "08bac5d6e230",
+      "title": "Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI - CardioTeca",
+      "published": "2026-12-12T21:25:00+00:00",
+      "summary": "Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5"
+        }
+      ],
+      "query": "miocardiopatía hipertrófica"
+    },
+    {
+      "id": "41003b17e1a1",
+      "title": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica - CardioTeca",
+      "published": "2026-12-12T21:25:00+00:00",
+      "summary": "Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica&nbsp;&nbsp;CardioTeca",
+      "sources": [
+        {
+          "name": "CardioTeca",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5"
+        }
+      ],
+      "query": "miocardiopatía hipertrófica"
+    },
+    {
+      "id": "87c3bdad4faf",
+      "title": "El Molina Orosa logra detectar antes la enfermedad renal y frenar la diálisis: el modelo que rige en todo el Servicio Canario de Salud - El Faro de La Palma",
+      "published": "2026-12-18T10:58:30+00:00",
+      "summary": "El Molina Orosa logra detectar antes la enfermedad renal y frenar la diálisis: el modelo que rige en todo el Servicio Canario de Salud&nbsp;&nbsp;El Faro de La Palma",
+      "sources": [
+        {
+          "name": "El Faro de La Palma",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVHVtVUVVdElJVmlISUZoQ3plXzJIR2JzcDRrVUtzT3N1ZDYwTXRtT1loQXJMQUQtOW5VSDIzQ3paRDJSeER0QkREZHlPTWVRTHRPLTRBdmVQMWV1S0wyWGF3Q2stODJZNXpOUUwyaUZ3MHVORTU1VGZienFhTm1NMWI3SDV0NzRXckVyUEV1Z3B3Zw?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "5fdee426956d",
+      "title": "Nefrología del Molina Orosa incrementa su actividad asistencial y refuerza la atención integral a los pacientes renales - diariodelanzarote.com",
+      "published": "2026-12-18T10:25:35+00:00",
+      "summary": "Nefrología del Molina Orosa incrementa su actividad asistencial y refuerza la atención integral a los pacientes renales&nbsp;&nbsp;diariodelanzarote.com",
+      "sources": [
+        {
+          "name": "diariodelanzarote.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN1h2bTlJSHlXWlcxVzFpZ2ZGdFNDeDFJYlBnS253VzNtQ2djSTZQWWxhSlpBOVlFMmN2N0Y3UUo4YzZXMkdSZGZFV3hZYWc3dmRvc3VGZ1IwV3lVWHVVUlhZMVdYcUJoN3hJTzFSa3RBYWtSeGNFMzB1SkRBWmVhdEtTaFpFOEhLTWMxc2w5T2dBVllCaERXRXpCOHhpX1ZRQklMdlpPOElKd25QOVhYSnNoSTJFUjBvTlBXdnNMX1NJUF9IcTUtdDB0ektSOVU?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "f1081af9495f",
+      "title": "¿Tienes diabetes en Panamá? Estos son los cuidados que debes tener durante las fiestas de fin de año - La Estrella de Panamá",
+      "published": "2026-12-17T20:16:00+00:00",
+      "summary": "¿Tienes diabetes en Panamá? Estos son los cuidados que debes tener durante las fiestas de fin de año&nbsp;&nbsp;La Estrella de Panamá",
+      "sources": [
+        {
+          "name": "La Estrella de Panamá",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdGVrWGM2YlFoUjZkS19DaWRLek1QTUQyMjN6eXZlcE9wcHoxZVpwUEk3Y1puVjQwRkQ4cDNHRjdvVGk0bmR1enIyZFkxZ3pPbllDRmUtRk1YWHo4OWl3MjNDcXQwaDNwa1hwT3NfS0NDWnZ1bmo4THZDaFlrSVRPeW90eS1RQm5qSHNNa19UTEpVU2Y1V0VhbEUxSlplNnVCOWdOVkQ4Rlo3ZHF2eHBISXRjdGJjakJlaWo2b0UySC14SjlPU24yMEFtdWtzVmJ0UTFkWkRoRFVrTHM3dmlzU0NLMWhyV2ROazFYb1dPLWh0UdIB9wFBVV95cUxOYV9najJmZ1ptNHFlMDFETGNJN2lONFRBZHhUTVFoWlduS1FPVjJxQ0ltNE1MRWU3NjVIVGUyRTBBRy0wNkIxWTlJQjdYZTRiWkhGOVljeExnTVdCUjRUYWZJUGZIdVp1MWtBVDBqNWlUM2pZWmV6SnpXRngwdTNUTFBUZVJQT1pxeXpDQVBLYWhCVHJwajhTVGdOUXFpWVZxa0hkbC05bDUwUUFGQnVVTFNGZ2JwYWtjME1jc0RyNEZvT0VGR09YNEpEMWc1YXB5WWVrZkwzTVNmMXhwVE5yb096TGRocUZKMmtXUEM5SU1takh0T044?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "fcf6e7727b3a",
+      "title": "Las fiestas de fin de año representan un reto para las personas con diabetes: casi 4 de cada 10 casos en Panamá no están diagnosticados - Panama 24 Horas",
+      "published": "2026-12-16T06:20:08+00:00",
+      "summary": "Las fiestas de fin de año representan un reto para las personas con diabetes: casi 4 de cada 10 casos en Panamá no están diagnosticados&nbsp;&nbsp;Panama 24 Horas",
+      "sources": [
+        {
+          "name": "Panama 24 Horas",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRjN3SFdTbkJNTHBlODMtSV9SejlETV92ZzVpMGZDajl1a3h6TUE4RGJ2bWJWZHJlMjdNbmJVOUdfejdzTjRkdmowMjN4WnV4TjhmNnVIVjRMSENaY2dPcUZ5aE5LSDdBT0tJZjl4VEI0bHAtc19UMHNoWlFvU2xucWZZS1g3eFFla0FfM2NKT0dKZGJYcXBmYWM0SGV4QVNvTlNfbXo2elBoXzZhajdCM2wxR0FTNWNieS1aODRlOFlMXy1HNlFCeTVHLS1DcVJnQWp4MzA4UzBadVQyd2E1UmVBYWIwbUctYVU1aWl2aEtQMU1obXN5MjVVOEt2YmZtd19OVEJlX085SnUyenlwaXl6SVpDcGNzc2VYVENVLUZ4czJ1c3hKcFFlZk9CcVRzWHN2bnZueDV5eE00eGlnSlVn?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "6ac154ce16f4",
+      "title": "Javier Escalada San Martín mejor médico de Endocrinología en España - El Mundo",
+      "published": "2026-12-16T01:20:45+00:00",
+      "summary": "Javier Escalada San Martín mejor médico de Endocrinología en España&nbsp;&nbsp;El Mundo",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTlpJbU5yMEFBWThXc0lJSTFlYldPczNFZzdrUkRvX29BZEltRmZIdkdNX0UtSUhiR0JQaXJSV2owMkRpWWpqVk0ya2lDOHBYRF92RVpBSjM3OGhZYk1hdjI2RzJYcW9weVlpdlhCS1BVZlZTNEZmZldyZVNCU2FSRnp3?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "0739f3134288",
+      "title": "José Luis Górriz Teruel mejor médico de Nefrología en España - El Mundo",
+      "published": "2026-12-16T01:18:50+00:00",
+      "summary": "José Luis Górriz Teruel mejor médico de Nefrología en España&nbsp;&nbsp;El Mundo",
+      "sources": [
+        {
+          "name": "El Mundo",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPc1NET1B3aDRFbU9uMzlRV0hncGZWTW5uQ3NHX19QejlNcUtndDZVUkRobWJlOVUzczVrRzBUblp2VVB2UXlMM0Z6dXliei1aWWxWOUE4MlJTRXdGX3h2UlZKdUloZXBya2J6b2RxZlBLaERPa0ZuS2VTbjE3UQ?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "08f4224ef7fc",
+      "title": "Enemigo silencioso: 5 órganos que sufren por la glucosa alta sin causar dolor - Debate",
+      "published": "2026-12-13T15:01:34+00:00",
+      "summary": "Enemigo silencioso: 5 órganos que sufren por la glucosa alta sin causar dolor&nbsp;&nbsp;Debate",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0FkQzlWTmR2SkVTbWNjOGViS1NxVDVCVkZTcWpURDFqZGptSTJxMW11RFUtOXY0dG9BeXRTTjhnUGRrOFBNQlJSTHlVZ2Y3Q01uQ1ZCOGJYSEoyeUFhb20wZEJxeWQ2QnZFT3A2Uk9oal81X0Mxb2V1bW8yS1EzX1BpeUZ1bjE0YjBUWHdsQjhIY1l3SDVWN1RjYjN2WWxJcFAzampwcmxFR3o3eTdGbUd0NXhYOUw3d1UxVUpB?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "7a81ccabb096",
+      "title": "8 daños silenciosos de la glucosa alta sostenida en el organismo - Debate",
+      "published": "2026-12-12T21:23:03+00:00",
+      "summary": "8 daños silenciosos de la glucosa alta sostenida en el organismo&nbsp;&nbsp;Debate",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzc0amktMGFCSWo1Ym0xb3oxcDZHcFN4bUpJVUpyQ182TVFwNl9MemM0M0pob1AxQURMQnVMNE9DdTlzM01QV0lFVThfcEhwS0tIaDl2SnVZbFo1YjRGMEdJRkxUNnlnWjFWTmR2akI4Y2xMQ3RQWVZ2cy1LdllTT2xlc0JUNGtqck5YT3JDRGZ4eDlSU0tLcHg4Y3Z0aTFEMEZZYVlabXRFQXdsX3c?oc=5"
+        }
+      ],
+      "query": "nefropatía diabética"
+    },
+    {
+      "id": "b21023066560",
+      "title": "Médicos de EsSalud realizan autotrasplante óseo y salvan brazo a niño de 7 años - tvperu.gob.pe",
+      "published": "2026-12-18T20:35:00+00:00",
+      "summary": "Médicos de EsSalud realizan autotrasplante óseo y salvan brazo a niño de 7 años&nbsp;&nbsp;tvperu.gob.pe",
+      "sources": [
+        {
+          "name": "tvperu.gob.pe",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeC02SXc4VkpPQlY0aHgyXzBmLVc5NzVuZ1JFZ1oya09kdHJXYUxKVElFNV9ZNmpMeFJNXzZmSW5Ba3JkSktXYnFsblZYaFFVTUw2TEtFNjhHUXE3S09QYzZ2TGJiOWFqRFN1N3BrWE9EdFB6cFJCODRiOFZmU3kwbDhTM3ZxSXAwMTExd0FyaWlHYVIwZW1LSmIzdWlHaWpNMTF2U1pidTc3QjFuMVpFSHA3aTVUM1hUeUh3aA?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "8005bf2dc702",
+      "title": "El sistema de estadificación GTN de la FIGO de 2026: novedades clave e implicaciones clínicas - figo.org",
+      "published": "2026-12-18T20:25:08+00:00",
+      "summary": "El sistema de estadificación GTN de la FIGO de 2026: novedades clave e implicaciones clínicas&nbsp;&nbsp;figo.org",
+      "sources": [
+        {
+          "name": "figo.org",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObzlieWJ3ZVJJZFpBOFFocGtyZ0dhc1JLaTU1cEU3YXlKZUxxdnBCTjU2d3Y1Nkh0eW9IbTZodXQ2c1l0NGdZaXRSalFWcm1kV0ZFUVNMckh6VjZuTUpJblV6YWxMYk94ckhrMnMzWGNRR05hSGZuamlPVTRCbnFqaTFXUkR3VGRnRU5vUEhxb3EtanNGRVh1TWlLRXptZ09sRWFKVnByV1ZuTEgtUmRlTlRVU0FTZ2JYR3FSajBHSQ?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "f6778ff2c34b",
+      "title": "Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía - Antena 3 Noticias",
+      "published": "2026-12-18T18:57:54+00:00",
+      "summary": "Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía&nbsp;&nbsp;Antena 3 Noticias",
+      "sources": [
+        {
+          "name": "Antena 3 Noticias",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOTBkUmdzYkYyMHdHNlNENVl6ZlV0b1ZGLWViczRjLUxBZG1XOW1FVUdobFJBZVllampad1NQbFhzVlpzQ1pISGtYZWFZd0NUQS0waHdLUHVFbTZ3UXJsMERvVVhUeDl6MjN6bnhJd1BJalVwbEdnd2NlLVlub2ZmX1ZvWE9yek1DdHpNTWF1dWVuNXZBUkhySm1yM1cwbkx0eTdwcTExdW11eU03LTgzVEtDcGdscVM4OTBfS29SdnRBVmdiX1dfeWJkalBNLXFSSjh3d1FjTVNYNjFUeUQ3enBKY0t2Y3dVdFNNS9IB7AFBVV95cUxPMmVOR1dYSVBHeTNDY01pSlhpSGNtei1ybEZ2SzBpckRMRkVOVnUzaHBmMjc4ZGwyU2swSXNqeWdXemIxMEx4YTdWSDZSR2NxMGtGSW5jdV8wb3Mwb09Gc2NGSzlGV2NvRS1ncmR5QmVlTVpYZXRlYVczaHRuMnFHYVFWYVY1dkFIdFV1d1NISFp4blJWcTdwbHhlM1pDTFRpZHdMUG1QalhTclRQcGRZdk5QMkVzUkJKdXZqVkEzZU9EZXhkQkR3VzM1SnowdExsenhfQ282dzh4TlhmWDRONXQ2NGMwUXZ5bV9yXw?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "38938abe4f70",
+      "title": "Unión Europea registró 40 mil casos de cáncer ocupacional - Prensa Latina",
+      "published": "2026-12-18T07:16:00+00:00",
+      "summary": "Unión Europea registró 40 mil casos de cáncer ocupacional&nbsp;&nbsp;Prensa Latina",
+      "sources": [
+        {
+          "name": "Prensa Latina",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2U5UzV6VHExb3JmSm1feFd4RkNULWc3aXNFclNuT21kYTgzZDBqU3VHQ1Y4TUpaVHduaUVtWnJCZHlnaEZYYVltRjl1b3R0bUstOHlyWHJNaEJGU2EyeHpYeXQ3cFdMVU0xdVdtbHRxbm00aG9qNEFTSFdySlNHbU9LekhicGlpWnFud2ZOTW1aTGdjMGxxNzl2T3ExQ0E?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "26b7cd95d987",
+      "title": "Datos histológicos abiertos permiten predecir mediante IA el estado de receptores en cáncer de mama - LabMedica.es",
+      "published": "2026-12-17T01:39:16+00:00",
+      "summary": "Datos histológicos abiertos permiten predecir mediante IA el estado de receptores en cáncer de mama&nbsp;&nbsp;LabMedica.es",
+      "sources": [
+        {
+          "name": "LabMedica.es",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQNDI5TjVqZV9FdDQxWm1VWlhmNTNvZWQzcTNodFFMNGMyZkVkbC1rNWZTYzdDUlZCU1BvVTBIZUQxZVg0RW9vblNWTzNpOFRjb2x4LXFjN255VGt5eFJIR1QwT216bjdENlZjcnBvaW81YmpPOXdCb3hTLUJ0dWc2WGNqZHZ2ck9uM0ZzMExkTlltNmlBaDJ4ZjhCM2gwODRNUjN5ZEpkSjlHbi1HWlNaNVdLTU5vandMMElFOE9EeTB2cy1sV1c3Yjd2eEN2NGdHbkxNSTdmMmFoT3lIMXJDbElCQzVZM3NPUUo3YVA2aXBoUGhnQklxWU1jZFhtN2RyMk1pc3p6LXBBbXJ2VU43S2RkdkV1TXdzem5rNlY5Yk04V3FrVWdtdFBmb2VJYlpkb01nMW5JWVV6S3dqb21fREtKeUNKaTdsMEFMTE8wbkZROEZxQ0pBM0Vya1BLOGRGYzFjY1l1WQ?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "2546bd847f95",
+      "title": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español",
+      "published": "2026-12-16T06:13:56+00:00",
+      "summary": "Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva&nbsp;&nbsp;Lab Medica en Español",
+      "sources": [
+        {
+          "name": "Lab Medica en Español",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "ccf993b9d828",
+      "title": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos? - INFOMED",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos?&nbsp;&nbsp;INFOMED",
+      "sources": [
+        {
+          "name": "INFOMED",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObkpVTmVET3pyRmpXS2ZqNzBab2loN18wZS1QMHFLak1WLWIzak55NDJTQ1pHcFNhLUY0TEJwQVhmM21ZRmw4alpPbHd6bmJ5dDRjbjlRVHE3TUVybVBmZE5DSHpvUkkwLWptc2dSVXNqb3hSSUdORndzalZTQnd0MldJc0NDS3VLTjgzMTViNm1kTXRUcTBhMTJ1Uk1kWUViYW4tQTBzSG9Yb1RkWFd2aEhuS3oyckxWLVpoZHZDb3lOMGhtNGVJQlBCUE1aU2h4Snc?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "2515b38cc9b2",
+      "title": "INEN exhorta a protegerse de la radiación UV durante todo el año - - Perú Informa",
+      "published": "2026-12-13T16:52:54+00:00",
+      "summary": "INEN exhorta a protegerse de la radiación UV durante todo el año -&nbsp;&nbsp;Perú Informa",
+      "sources": [
+        {
+          "name": "Perú Informa",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFQ5cnVCb2ZmZU9VMEVwSVBJVk84WkNPemloSW9tdGc0ak5WaGdUNjAtanNQWDA5UWdtbkpDdTdrN25BUHZuTm5Nd3pXMnpzZ1FZQzZMelY0Q2JFNDVDTkI4cGNNdFAxRmx1ejVjd3FrbzJMNGVuOUJ4Tl9iYmRoSk1tSkllWFJhQ2lLZXBOMHh4RUVRTnpaQQ?oc=5"
+        }
+      ],
+      "query": "neoplasia"
+    },
+    {
+      "id": "90fc1a75c63f",
+      "title": "Cáncer de sangre: Reconocer las anomalías y prevenirlo a través del estilo de vida. - Vietnam.vn",
+      "published": "2026-12-18T06:35:28+00:00",
+      "summary": "Cáncer de sangre: Reconocer las anomalías y prevenirlo a través del estilo de vida.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMThXeG5fcW56UDVzYThkNDJLSnBodEZ4aWhwaVpkeHl4SEhfaFNTeUhweFhtTXZhZDQtdkh3QzZJRjVOX0lKRUtucXZmd1ZRZ1F0ZUZ0Y2tiZk5HbE9FcGlwWWRBYW45Yzhad0gzNm92T0thQjRwTlVCVmFyajJUeThsSWNYZElsN2ZWUERjWHFMc2c?oc=5"
+        }
+      ],
+      "query": "neoplasia hematológica"
+    },
+    {
+      "id": "90707d8006c3",
+      "title": "Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras - Diario La Tribuna",
+      "published": "2026-12-18T17:15:28+00:00",
+      "summary": "Centro de Cáncer Emma Romero de Callejas inaugura tecnología de vanguardia para fortalecer la atención del Cáncer en Honduras&nbsp;&nbsp;Diario La Tribuna",
+      "sources": [
+        {
+          "name": "Diario La Tribuna",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZWNCV2QyLU5DY3F2RS1XZDhjTG4xSHhjUGVkMTJFWWoyZlQ2VVR4MmFJQWVoYWg1SWdxRDRHamE5Z25DV3RtalUwZm9FODNRbUpmOEpZUUJIOHpjS1R3VjlsbGhDQ0F4ZTI3WGRhaWxLcFZsd1E3bEplaWczTHMyMFo0b2FiLWtpNUw2TnpRLW9XbzNvWkItbENVczBLX21yZ3RfNkNHaHZTbjdNS2lucmVja0lnM080Z0tScWpXNjdBamZPQnBrUDA3TkFSaWFfNVV3UkFvcjdNYURLdWc4dmo4LTVPYnRxSHctbnRrczF1U2pV?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "83bafa7ee471",
+      "title": "Dolor crónico en esclerosis múltiple: Mecanismos, características clínicas y estrategias de tratamiento - INFOMED",
+      "published": "2026-12-16T10:01:24+00:00",
+      "summary": "Dolor crónico en esclerosis múltiple: Mecanismos, características clínicas y estrategias de tratamiento&nbsp;&nbsp;INFOMED",
+      "sources": [
+        {
+          "name": "INFOMED",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUm93eV9hUG9CY2pvLW43NTdzSy1qVWNuR25EUGhqZmRKa3hTWGctXzVseGRQR3N5NEJjT19qaGxHV0tvNWUwbUtfUGxPblFZdkxFMklwU0M4SmF0WDU1emdobUpzQzRtTG5TRU5aRUMteTNtSTdySjRMR2R2XzZnSVdTT01KblRzc0tEaDN2S2piQU92WGhwRkpkN2J5UVVBeGRUZ0RJa3NaT3NVOE1WZWNDdDZuRGxxNGpzczRBVmc2NkU?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "b82675b765e3",
+      "title": "El Salvador invertirá $9.2 millones para ampliar el acceso a radioterapia en el oriente del país - Infobae",
+      "published": "2026-12-15T12:01:00+00:00",
+      "summary": "El Salvador invertirá $9.2 millones para ampliar el acceso a radioterapia en el oriente del país&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc2EyY09oTlJNd3d4aXM0RTBfbXNrRHRtakk4aUYwbEVwS0o3dk5qTm1IRWcwU1FMeFZMWG0tYkZDaWJnWWhsdW5uaVRrY0JxLVc1aFRUQkllc01QdFRlZk9sVk1mWHhQakU0Mkhsb3VMbGZibWxTUTd0enVZRXd5Z1V1X0FaYl92LTVRVVBRc2JMTXYtWXRyUU5RWm92bFYtLUZoYS1ERElsc3JrTGxzbno3bUwzVUFwSjZYNVd6UG9pVzJqdjZVMWxielBvTHdlbGVoTVI1a0JUd9IB9AFBVV95cUxNdzFoQTBCb1pqZ1hNTU5MY3dJOFRNdkhhbzdMNHM4VmY4cE9Nd2M0QV9wUHM2SnVEcUFVQVRtb3VGeU5mSGZnWktjYTZBOTdPOXBIUldXT19TbWJQeXExekpWeEp4VDBKMFpVM3gtd2JzZ3JfSUhjRFBjdEVSQlhacVlDbl9uS2dXMEMwX3pXUmNDQWZUREhRckNWVDFUeUtSSlBCRDlVQUp1dEtyak1MQlBHQzJ2a3BnTnZ4V1pKTnRKWl9BU1ZUNnhXNlZvRTVIRE0yelg0aERjMG1xMk1naVN4eGFXendSdUVvX01tUm05VDhz?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "ec571a3a7e48",
+      "title": "Yolanda Andrade: Las enfermedades y secuelas que enfrenta - El Informador",
+      "published": "2026-12-15T02:48:21+00:00",
+      "summary": "Yolanda Andrade: Las enfermedades y secuelas que enfrenta&nbsp;&nbsp;El Informador",
+      "sources": [
+        {
+          "name": "El Informador",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFZET1d6dG9vbzUwUV9xQTBNZ2ttSUZzQnBDV191OTlUN1JoWmlQTk9hOTFvTFpJZHB0elJLb2pnTVVGU0FhREZ2VmEyM093WGVVRUl4bTVVc2FBUHBSQkxkNnVST2JBUGlQbHNodUJGQVJncmV5ak9Qd2tZaDl2dFpQaFVpNjhYLXBVT1pKQ1RhcGpCWDF5cnhpWThqbWlMb2Q1V3FkME9SaFhRNkFrOUlDWjNxcUlt0gG-AUFVX3lxTFBDUmM5MV9rck95V1dKdWRGSmk3MHpyeHZXTUh3YWNnQ055d05sRXJBRzRmc1g5TEpaYWFwSHc3YTE0OVl3ZUtkSWhJTThCZkhXNDA3V0d3RWUwc0tGSnR0b0JScm1kbDVNQmMyc3VaZ25wZ2tKck45dkV3SGtESGVqTGRMMDBENTlpV2VpLU9YWEF0MUlTS0lfUzJCNVB2aEthNC1lQmxyZFQwZHcyQW9hMHc3b2gxVWxYWnFLYkE?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "e5c2dae8fb28",
+      "title": "El Salvador ampliará acceso a la radioterapia con una inversión de 9,2 millones de dólares - HolaNews",
+      "published": "2026-12-14T17:44:07+00:00",
+      "summary": "El Salvador ampliará acceso a la radioterapia con una inversión de 9,2 millones de dólares&nbsp;&nbsp;HolaNews",
+      "sources": [
+        {
+          "name": "HolaNews",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0tYZ215bGc1OGM3aFQxdVNoU2JIdU90Rm03UHpBUEFLSTV2SUZsYU5iMm9aSS1OTHZYWlJyd19IYzhfSWI3anJ5amdJcDFvYXM1RzMyQ3Z1bkxkTngybGh4YlE1LXdMUzVZWW5majhoV21mYU5uWTNFLUZoeWJIXzBjS1ltN2wwYi1TQVZrVEJ1Si1KX3pqUm93SW1SQXBRY2NnbnNaYWlzSU5EbEhDNQ?oc=5"
+        }
+      ],
+      "query": "neuralgia del trigémino"
+    },
+    {
+      "id": "1b170b2d9059",
+      "title": "¿El vértigo viene del oído o del cerebelo? – #Dr.VideoOpinión del Dr. Víctor Martínez Silva - Rompeviento",
+      "published": "2026-12-14T13:42:34+00:00",
+      "summary": "¿El vértigo viene del oído o del cerebelo? – #Dr.VideoOpinión del Dr. Víctor Martínez Silva&nbsp;&nbsp;Rompeviento",
+      "sources": [
+        {
+          "name": "Rompeviento",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjNWajdScmJyaTJQR2U5U2xOUTZOVUFNczZtTmx5Z2R3NkdIUWZBQm1uUUJuZnJxQnhwUDV0VnRkUl95dU1qNVBvc2tHajhZS3Fxa0N1VGZRMVZfc3JFVGFzVE1hX1hwLWViNDQydzBtMXJaMHpEN3NnWjVHaHhRd2xxbnZVNnlsYVp1SVdNZUdPOHZ3VDJFN2xhaUhqa2o5SDRKQkVMYzV6eFV0SU0wZVN1a9IBuAFBVV95cUxPMjJ3eTd4dUs4Q3IyTENkemIyNENHSGhlNTJjUWtHVV9vS21sbVlQcHQtX1RCZHk0b1VPRGRyUEszZUlOVkdmUTJSRWppSHAtTTVqRzE4M0VIZGxZTmFmbVFmcVpRaWl1SWctR3dJblozSUhMUGhvQWxmRE01MWpHS1V5RzBlRTJPYTdEUnB2ZlJmdGZzYjFvR3YxUi1kTVRsSENNcS11R1RFRnlUSmhORjFPd3BhVDVC?oc=5"
+        }
+      ],
+      "query": "neuritis vestibular"
+    },
+    {
+      "id": "bc7c31f5a7e9",
+      "title": "Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal",
+      "published": "2026-12-18T22:05:29+00:00",
+      "summary": "Neurosis anuncia su inminente regreso al estudio con material inédito&nbsp;&nbsp;El Cuartel del Metal",
+      "sources": [
+        {
+          "name": "El Cuartel del Metal",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "f9fd1007307d",
+      "title": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy - IMDb",
+      "published": "2026-12-18T18:50:35+00:00",
+      "summary": "How Neurosis Made the Year’s Heaviest Album and Reclaimed Their Legacy&nbsp;&nbsp;IMDb",
+      "sources": [
+        {
+          "name": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "a684c1b038a8",
+      "title": "Las soluciones al quiz de ¡HOLA! por el especial 70 años de TVE - HOLA",
+      "published": "2026-12-18T08:48:44+00:00",
+      "summary": "Las soluciones al quiz de ¡HOLA! por el especial 70 años de TVE&nbsp;&nbsp;HOLA",
+      "sources": [
+        {
+          "name": "HOLA",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSTdYSmJKZmM3bmg5aEdWUkpfU040eG94NU9vV0ZMUXdtSGNFRmRCYXJoTko4WmNRZXp2TUc1Z3ZEZmFpYlNPSVJubHhLVDZPeEdoUHpPeUpXcVRKMmh1RUxPMVF4azJSWjMtOUVqZmFrSkVFa2EtR1hyQlhLdGxQRDBhTFVIdnlzdGJUeVhkUDJLd1Z3S0RwNA?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "3ce8cab5ae23",
+      "title": "Diálogos en el infierno: ¿quién escucha el dolor de la pobreza frente al cambio climático? - El Economista",
+      "published": "2026-12-16T15:20:06+00:00",
+      "summary": "Diálogos en el infierno: ¿quién escucha el dolor de la pobreza frente al cambio climático?&nbsp;&nbsp;El Economista",
+      "sources": [
+        {
+          "name": "El Economista",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFRwU3M2a3JleDhpNUZHVXhKUFQzQTJ6VVZQV2k1XzczZkVFWVFpSHdUTjgzdWFkeWp3cUtrd1dEUkdHcVdEUnNsYkdpUE92MTd5Ry01LU44VkUtX2Zlc2ljbjA3bmRhWkhteWhVLXRZUFhVUG9mMHg3MHdncE1tSXM5Q09OLXRYa1FEdTdLVkJrLUJQQmJ0c2RsQTZtamhoYjZzX3NJUDRpTV8tcWJQemZGam9lejd3UF85UlZqWWZQQdIBxwFBVV95cUxPVnRrV191WnFJbjhkQXduNUNldTlkazE1dDV3NlB1YlRKbENNYUVvZ3V6NlJ5bGtUdmJRazVSSF9XbDZ4UWtZNEk1OWhocklaZkF0T3l1NmFrdFM0b1VvUHBzakMxYkRkMk05bURDWTg2aXFIZGtrTFFwaXRuWVR2U01pNDlMMzZ1V0wtNWFFemdvemVHS2JwRy1va0Y0Rlh0UTJxMVNLaXJaMVI1X2ZoMUhoTEVLMG9PT0dOMHN5eS0wV2ZubGVj?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "88aed384ba7e",
+      "title": "Los mejores discos del 2026 por el staff de Freim TV - Freim TV",
+      "published": "2026-12-15T02:30:08+00:00",
+      "summary": "Los mejores discos del 2026 por el staff de Freim TV&nbsp;&nbsp;Freim TV",
+      "sources": [
+        {
+          "name": "Freim TV",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NckpRbHlhNXdmTElTdUd3cy1UM3BralZaQ01DR0hhZm5pekM4NkVVMThXcnBrVy1iWmtueDBEaVdHTFNDanN6cWtsa3lkQzhaMU4zZVk0WDVCRzJUa1dyUG5rN2lxeENJelZXak8zc0hibmVQUTJHbWtB?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "10c759b850de",
+      "title": "Escritores, editores y críticos eligieron sus libros del año: ‘Koljós’, de Emmanuel Carrère, el más votado - Infobae",
+      "published": "2026-12-14T21:32:00+00:00",
+      "summary": "Escritores, editores y críticos eligieron sus libros del año: ‘Koljós’, de Emmanuel Carrère, el más votado&nbsp;&nbsp;Infobae",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmtYVWZJSUVlWUc2NFNETVItTVppcXM4TEptNldkOXduZnVGM241ck1VOTVhUXpqamlrSEtaYURvb3MyeEZKRUFSTl93ZGN4RUF5OU5JV003X3pkakFkc3ZyVmNoazN2alQtUS1vOVBpVWVVRGkzNUJET1FXUGNrY0lkMzJhZWJGbzl3aVNkYjdjTXBmZEdEMUVSNXlSbGtYYWdWaGZ6RnBRam1xNkdHRGJHWng3cW04ZWFHSkdrcnZDZDVVUlluN0toeW1pMkdUXzF6NVlyRzHSAfMBQVVfeXFMUHlrc2FWQ0prNjROcVZtb3dsSHNQRkp1WXBlb0I0bjlDMnBvc2tWX1hfald4N29tcnpTX2lUeUZSYXdSTjNSQ2tWYVBwTE4tR0txUi1kUHY2NTI2ek5fY0dDLUMyOVI3NjhCN1NVZFRWN1NGV3ZaVXJ3NVQwdHVRWGRjMUtuQ29tc0FIUXRSSTFqX0ZJekJ6aF9LZkFPRWJSTzFlWFZxR081am5IakxPNnZ3M2UyZTI1dlo0cWw3RUNCbm1QXzVGckpPMjYwbHllQ09MSndQUDJzaThFcnM2SjRuYzlCOUk3SzRFNmJsTndUWFpz?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "386b813ff7d8",
+      "title": "Perfil B presenta Ecos: La vigilia - Matucana 100",
+      "published": "2026-12-14T18:57:56+00:00",
+      "summary": "Perfil B presenta Ecos: La vigilia&nbsp;&nbsp;Matucana 100",
+      "sources": [
+        {
+          "name": "Matucana 100",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2laRVhxTENiUWZMeVM4SktJOU1LUlVOTkNlY0w0UWJFWjhzM1BWZ0EzdWRudkRZelNBc25mZFNyQWJsTTJURjZ0UWhYSl9yYlM0ck1uRFM5VnFRTC1uWi10RGJ5dTdiOVZ3aTVXS0dDaFVRTlJoWFJGVWlmSjBUS2RwbEVMcy10UjJtN01YSQ?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "6d4e48426e60",
+      "title": "Los mejores discos internacionales de 2026 (V y final) - Hipersónica",
+      "published": "2026-12-14T05:01:19+00:00",
+      "summary": "Los mejores discos internacionales de 2026 (V y final)&nbsp;&nbsp;Hipersónica",
+      "sources": [
+        {
+          "name": "Hipersónica",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pNGF4Y3F4Vjc2aHROT0F5al9sREttVDJ5NGxOVmU0dTRiejdQajZ6N0dETTZVbVV1LVBTNkY3VWQxMmRTSEFOOUVEQTlSWEdRcDFBTEdOa3IzdkMxaUhaU3VKM2VDd29WNzNJQ0tJMnkzcGxuNTF3?oc=5"
+        }
+      ],
+      "query": "neurosis"
+    },
+    {
+      "id": "02e81a0fc2ca",
+      "title": "Órdenes secretas del Palacio de Hielo en Genshin Impact: Cómo completar la reputación de la 2.ª y 3.ª Reina - Wotpack.ru",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "Órdenes secretas del Palacio de Hielo en Genshin Impact: Cómo completar la reputación de la 2.ª y 3.ª Reina&nbsp;&nbsp;Wotpack.ru",
+      "sources": [
+        {
+          "name": "Wotpack.ru",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYUViaU1DTjJLYURBdlo1RUFFRWZKSVFkbEttZlZZRGJzRC1mNmVrRTlMOXZIVmt2MWlQdjBOOG5zOTNwMG96dGRIRjZHRUcxMWg2aDFHazg4azJuU1UyaVNPOWFGdjJha3VnTlh3RmZpUzBDWlJKWUtaWTZlN2xGbXFKSGh1MG9Ld1hGYmloVGNzeVYtRjBvc2hhUldmLVI3T0VDWmNfSEs1dVo0dk0wMmxITDRtdw?oc=5"
+        }
+      ],
+      "query": "niños de la luna"
+    },
+    {
+      "id": "b97d26e094d2",
+      "title": "Un error infantil rompe el sueño copero del Cádiz CF (2-4) - Diario de Cádiz",
+      "published": "2026-12-17T20:36:08+00:00",
+      "summary": "Un error infantil rompe el sueño copero del Cádiz CF (2-4)&nbsp;&nbsp;Diario de Cádiz",
+      "sources": [
+        {
+          "name": "Diario de Cádiz",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjNXWHJ3bGVYeG10MEE5ajFuUEhVa2NnaXVTS054TVNaNmdHMFBHanQ3aTVVLVJoZnRVZ2cxQUJQbnQ5T1Vfa1ZTclF6bHNRRjRVVXNFYWZCTmMzRndEYzdSaUlSNW5yVEdKLTAwbk5YT21qRkNSYTJDbGs3cTJ1ZDFrdkVfQVZTSVBCNzJneldQQQ?oc=5"
+        }
+      ],
+      "query": "nuche"
+    },
+    {
+      "id": "2d15a90db961",
+      "title": "Condena para Mario Marín por tortura envía mensaje de impunidad: vocero de Causa en Común - El Sol de México",
+      "published": "2026-12-17T12:50:48+00:00",
+      "summary": "Condena para Mario Marín por tortura envía mensaje de impunidad: vocero de Causa en Común&nbsp;&nbsp;El Sol de México",
+      "sources": [
+        {
+          "name": "El Sol de México",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTU2NlFCWDhNNXRhc25zd2FGV044THcxU0pXNXVINVBJLWIyOHdKRktZdmJZdllaLVdWeWlCbG5zU3M2eVpScXBoM2FveWZITHU5NUNmb3hUNnBKOGhrR0F3UmZUSXZTbnNLZkFIaXZQWVl3SmdqWWpfNGxpUXBibzJZc1FKTDFvOVRJSWNJWXR1SzNrTUJnRHh4QUY5RW5YNHJhcXJUdzAtZ0JERE9YdlFUcGxPM3RzdC1Ya2NEQnV2WVFKeEhYM0Q0RWhpVmhOYlE?oc=5"
+        }
+      ],
+      "query": "nuche"
+    },
+    {
+      "id": "c547ef62a077",
+      "title": "La ASF pide a la UIF congelar las cuentas de Samuel y Rubén Rocha; García responde a la Auditoría - Debate",
+      "published": "2026-12-13T16:08:11+00:00",
+      "summary": "La ASF pide a la UIF congelar las cuentas de Samuel y Rubén Rocha; García responde a la Auditoría&nbsp;&nbsp;Debate",
+      "sources": [
+        {
+          "name": "Debate",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbGttOUozMElmeW1iR2hCeEFSY1FzazFPSUY2bFVlSXZqV180d1JvS2xTdEctOFd3ZkpzMkNueXBqRERhajJxZnNwdnRPcmxZZHFtS2phSXFYWWJ3Z3BJRnBJR3B5TU5qR29ucEh6V0tlelFzQmNtNWhJeVNlMlJPVmplT1BIQlhJeFpRRzJsS1o5blZTQVB0bHRiQl9xLVFJT0w3U0JFdGxSaFRxQW44ZTBYQjV1OFp2WnZlVktEbFBPSnc2VjRrVlpzTjdoY0FUdXY0RXlLZEVRVGVBeWxYVkxsQ2U?oc=5"
+        }
+      ],
+      "query": "nuche"
+    },
+    {
+      "id": "9b3fa05d040c",
+      "title": "El Cádiz CF regala dos puntos y se le pone cara de descenso (2-2) - Diario de Cádiz",
+      "published": "2026-12-12T17:14:44+00:00",
+      "summary": "El Cádiz CF regala dos puntos y se le pone cara de descenso (2-2)&nbsp;&nbsp;Diario de Cádiz",
+      "sources": [
+        {
+          "name": "Diario de Cádiz",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWlRcWJvODhRZ2RuVVRvXzJEclg0VVpkMExJRUs5RTJzUndZbmNXQ1doaHY4cFpKS0hCRzMtYjJOSHhVbG9UajV0b1ZnV0dma3g2TGl2Z0ZSRGR1Q2ZXcXlpVFBwNGFZSlN5QTJMOENvU1Fxa2xTV3cwd2xBYnNZREdNZGs1ZHhKMHlzcG54SGhuYnN5MkFNUEhid213aEttYXdpUmpsY2xBUQ?oc=5"
+        }
+      ],
+      "query": "nuche"
+    }
+  ]
 }

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 28 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 29 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
 last_modified_at: 2026-12-18
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>28 noticias</strong> y 1 medicamentos relacionados.
+<strong>ictus (stroke)</strong> tiene actualmente <strong>29 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (29)
 
 ### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
 
@@ -45,6 +45,14 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3
 2026-12-16
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
+
+---
+
+### [Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
+
+2026-12-16
+
+Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
 
 ---
 

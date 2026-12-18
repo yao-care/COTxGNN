@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 
 ## Noticias relacionadas (50)
 
+### [Nueva EPS entrega más de 15,5 millones de medicamentos con el 'Plan de Choque' nacional - La FM](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUtLdE1aaWtjY1ZDMmMwQnZ4Zk9vRVJQdnhEV3ZhTmI0OVgtMW5KdklzbnFPenA2bUVHTHh6NFphMzBCUzFfUkQ2NVRHNjlGbWNCcmZpZFdaamtzc1hVeU9OLTNCZ2ZuWXFUMkFWemZBYmNTbzh1MFRkeTZPT0E4MDJKSEtqcVdnSkJncU5BX3p2cFNCUktSWUZqeEhNOHpL0gGgAUFVX3lxTE9hdFUtT29oV05fRm5mdXVrT19mbHQzRUx5WGJoekp0Snpud0RTcFlsV3lVM3dwSmZzeGFxd0RpWm9VSHIzd0ZmV09jU1A4WHh5YTJocDZwUlh0ZWhlcklSR2JNcThPMkZhTkRjODFVYnVXUGZQWEl1SWZfVTNpYnpVSEdST0MtMFBTTm1sYWR0QUtYT1d5TlpvdGdMMzh5YkM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [La FM](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUtLdE1aaWtjY1ZDMmMwQnZ4Zk9vRVJQdnhEV3ZhTmI0OVgtMW5KdklzbnFPenA2bUVHTHh6NFphMzBCUzFfUkQ2NVRHNjlGbWNCcmZpZFdaamtzc1hVeU9OLTNCZ2ZuWXFUMkFWemZBYmNTbzh1MFRkeTZPT0E4MDJKSEtqcVdnSkJncU5BX3p2cFNCUktSWUZqeEhNOHpL0gGgAUFVX3lxTE9hdFUtT29oV05fRm5mdXVrT19mbHQzRUx5WGJoekp0Snpud0RTcFlsV3lVM3dwSmZzeGFxd0RpWm9VSHIzd0ZmV09jU1A4WHh5YTJocDZwUlh0ZWhlcklSR2JNcThPMkZhTkRjODFVYnVXUGZQWEl1SWZfVTNpYnpVSEdST0MtMFBTTm1sYWR0QUtYT1d5TlpvdGdMMzh5YkM?oc=5)
+
+---
+
+### [Nueva EPS reporta más de 15,5 millones de unidades de medicamentos entregadas mediante el Plan de Choque nacional](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd3pXb0swZ1FicUtEdTFLc1hoT2F1cjQ3NlR6UDVySldQNmNwRl9qaDBhdlpIcUk2alo3aFB3UXZHSmgtMUtoQm5PNmxmU2RDOUY1b3k4UHVzWkwtTHE2dEQzZFRlMjFTbi05RnFyX05UMjhBaWthSml4U1ZNbjF1eVBDcy0yU2pzSEFHeTIxR052ZGdMWENHRFFfVHRFcThobTl2eTF3a21zWk90eTl3bnY5aF83WFFsam5DUTZBcDJCbEdNOXVLNFNMQzkzU1M4TnhkVDdLM0pvVjNRem50ZXFTNlFWQmtaNW5nelZrVmduUHJxbU440gH8AUFVX3lxTE5SYjRpQldLREFfN1YtUm1menpQUmdYVGtid05PdGR2ajUwVlNlRnNpbXZidkZkQV9HUU1Vd0xNQWlzU2hMVjczalpMU1doVndZcE1SeHFXVFg4TEE4dTZTZGZiZlRtOHpKd2JIc2tYcnFMZDR6WUZveEdoamF1WEFNdV90UnVZczZISnlaZGtaVEtjNTQ1RUREbzR3TklxMFM0dHdWQU5KM1FtNEtldjZyNHY5VW1aNVplNXN4azJUOFJFampuaEdPbldfRWQwQUtIYnpMQ3FCWWwzcmtJbTFxbW9hWFRSaGRsMDV3N1c5OU4tTE40dTlpbnNaRg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Portafolio.co](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPd3pXb0swZ1FicUtEdTFLc1hoT2F1cjQ3NlR6UDVySldQNmNwRl9qaDBhdlpIcUk2alo3aFB3UXZHSmgtMUtoQm5PNmxmU2RDOUY1b3k4UHVzWkwtTHE2dEQzZFRlMjFTbi05RnFyX05UMjhBaWthSml4U1ZNbjF1eVBDcy0yU2pzSEFHeTIxR052ZGdMWENHRFFfVHRFcThobTl2eTF3a21zWk90eTl3bnY5aF83WFFsam5DUTZBcDJCbEdNOXVLNFNMQzkzU1M4TnhkVDdLM0pvVjNRem50ZXFTNlFWQmtaNW5nelZrVmduUHJxbU440gH8AUFVX3lxTE5SYjRpQldLREFfN1YtUm1menpQUmdYVGtid05PdGR2ajUwVlNlRnNpbXZidkZkQV9HUU1Vd0xNQWlzU2hMVjczalpMU1doVndZcE1SeHFXVFg4TEE4dTZTZGZiZlRtOHpKd2JIc2tYcnFMZDR6WUZveEdoamF1WEFNdV90UnVZczZISnlaZGtaVEtjNTQ1RUREbzR3TklxMFM0dHdWQU5KM1FtNEtldjZyNHY5VW1aNVplNXN4azJUOFJFampuaEdPbldfRWQwQUtIYnpMQ3FCWWwzcmtJbTFxbW9hWFRSaGRsMDV3N1c5OU4tTE40dTlpbnNaRg?oc=5)
+
+---
+
 ### [La Universidad de Granada aprueba su Plan de Relevo Generacional para el personal técnico, de gestión y de administración y servicios - Canal UGR](https://news.google.com/rss/articles/CBMickFVX3lxTFBoQUJyRjNzVkZPTndhWTI5c3BGaU4tdmVxZWZKLXVzZHhPVHdQX0Vta0drMVl3YXdJam5pSUJ3QlczMWxIaW5nRlY4MVJ6T2ZyWVBpeG9IcHhBcGRXR0J0TG1wT3NtTHZ0bHlBX3FrTmFFQQ?oc=5)
 
 2026-12-18 <span class="news-indication-tag">PLAN</span>
@@ -532,26 +552,6 @@ Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [3tres3.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkVjZ1N0SGRZUW5zUEk5NG9zQWxob3ZxMnJiZzg5YlZ5U0ZhMzVlMWtoRWlXeWpYX2Jick4yVzRzRlRLNDQ1NGs5cloyeTZYVnJRMjRPVmFKRFNoNng5MDBHeFQtX0ttY25HZWxtS1MzdXVSTzloTVRDSF83LWlKdl84VFF3MzQ3WXZucmtZYUJwWVl2M3pJQ19WRWZXZFoxSVMyTUFxNEw?oc=5)
-
----
-
-### [Reino Unido presenta plan de ciberdefensa ante amenazas de IA e Irán](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTzBpeTBMdm9PVHJpMW1IUUItVVhLc1JBSVV4emlrWTBaWEItVkxqbE9OVTJPdlNxSG9EeFFCSkt0RUNYQmVFZEp3RnNrWWdkMVBldXN3TVFDeFBjWUpHZ0dtYmxoN2c3YmthdzBrWmtUUHBFTEthQ0hXVm1yZmM2VTVTOVZGeTUtb0wtaVlJOWJqaVRrN3N2U1VGa2oycmUwV3VOOHVn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Euronews.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQTzBpeTBMdm9PVHJpMW1IUUItVVhLc1JBSVV4emlrWTBaWEItVkxqbE9OVTJPdlNxSG9EeFFCSkt0RUNYQmVFZEp3RnNrWWdkMVBldXN3TVFDeFBjWUpHZ0dtYmxoN2c3YmthdzBrWmtUUHBFTEthQ0hXVm1yZmM2VTVTOVZGeTUtb0wtaVlJOWJqaVRrN3N2U1VGa2oycmUwV3VOOHVn?oc=5)
-
----
-
-### [Más de 2.000 campesinos desplazados en Sonsón culminaron su plan de retorno - Hora 13 Noticias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fdDlmTlRBZThzNDRXX0E4S1NXNkFaMDdtRkRSNzdYay03UFJlZGNVT2hWTWJEdUlYOEZaQlA1VXpqaHpuX2VTR2YwTTdMelNpN05NS0hyTFlKbUx1S1F4a3pLUQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Hora 13 Noticias](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fdDlmTlRBZThzNDRXX0E4S1NXNkFaMDdtRkRSNzdYay03UFJlZGNVT2hWTWJEdUlYOEZaQlA1VXpqaHpuX2VTR2YwTTdMelNpN05NS0hyTFlKbUx1S1F4a3pLUQ?oc=5)
 
 ---
 

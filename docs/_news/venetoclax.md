@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>20 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>23 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (23)
+
+### [Identifican una interacción celular clave que favorece la metástasis hepática en modelos preclínicos - Las Provincias](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5)
+
+2026-12-17 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Las Provincias](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5)
+
+---
 
 ### [Vacuna rusa contra el cáncer logró eliminar la metástasis en su primer paciente tratado: investigadores planean aplicarla a más personas - El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZleVF4eGlneGVEVG9JNWVaSGJmYmo3bkRPNkdaZjRoa3g4dTl6Y2JLNmYybG1HQ2Q2bzNnQjNQY1FsbUstbk9pbTRQaThyTEhsaUxpSEVnb0JaQ0QzMnV3Z25BS1l1dEhFZndkZGlHR1R1T2daYkx1em9FRGxCMmVGaHdsODZvRldPTVRxQ0VKZWxOX25zaEo0R243SlZmRTdJal93Y2NQbVlUMWpoVi1yZjIxeU1yS011czEtUGJadTYteWVibk9DTTMzRWhGNjVXUjhvNEc0Wko0ZVdCZndjcUxzR2dvdHJrd1BfSXVvMS0yaDhEbHBYaUxzX2EwUFVCd2hia0FZV1pV0gGUAkFVX3lxTE5jQ0gycDdtWk04dERHXzZ6dW5GQkhhQmFBazFlV3otcjBKZjdvRHMwRW04UENDQ05yV0U1Y1FyRV82QTkyX0tWV04xSEloVUllWWFSWlJHNGc0VGFKZWNmZm5kQzJ2TXhhb3VTVmdJa3k4Y2Z3bWJMYnVaSnFTdjlTLS03a0RnNkVucEpfQWNZMjBTRndpQkVMWEQySkRmTE03Y1pCcjM4QjR2dXA4Rk9wY254TEU0RC0tM245M0hYOEY1NDdwT01OaHU2ZVZfZlhQX0tsTmU0WWFlT2xsZmRpbWp5N1d0N1pwVVVLb01JdlR3UEV1WTRfNHNCYjMyRkxUbk1qV0pYTDRTZ2ZxeFJLUGtPRQ?oc=5)
 
@@ -47,6 +57,26 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
 
 Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHVIWlZleVF4eGlneGVEVG9JNWVaSGJmYmo3bkRPNkdaZjRoa3g4dTl6Y2JLNmYybG1HQ2Q2bzNnQjNQY1FsbUstbk9pbTRQaThyTEhsaUxpSEVnb0JaQ0QzMnV3Z25BS1l1dEhFZndkZGlHR1R1T2daYkx1em9FRGxCMmVGaHdsODZvRldPTVRxQ0VKZWxOX25zaEo0R243SlZmRTdJal93Y2NQbVlUMWpoVi1yZjIxeU1yS011czEtUGJadTYteWVibk9DTTMzRWhGNjVXUjhvNEc0Wko0ZVdCZndjcUxzR2dvdHJrd1BfSXVvMS0yaDhEbHBYaUxzX2EwUFVCd2hia0FZV1pV0gGUAkFVX3lxTE5jQ0gycDdtWk04dERHXzZ6dW5GQkhhQmFBazFlV3otcjBKZjdvRHMwRW04UENDQ05yV0U1Y1FyRV82QTkyX0tWV04xSEloVUllWWFSWlJHNGc0VGFKZWNmZm5kQzJ2TXhhb3VTVmdJa3k4Y2Z3bWJMYnVaSnFTdjlTLS03a0RnNkVucEpfQWNZMjBTRndpQkVMWEQySkRmTE03Y1pCcjM4QjR2dXA4Rk9wY254TEU0RC0tM245M0hYOEY1NDdwT01OaHU2ZVZfZlhQX0tsTmU0WWFlT2xsZmRpbWp5N1d0N1pwVVVLb01JdlR3UEV1WTRfNHNCYjMyRkxUbk1qV0pYTDRTZ2ZxeFJLUGtPRQ?oc=5)
+
+---
+
+### [Paciente en Rusia supera metástasis con nueva vacuna - El Clarinete](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxvaVk0NnZDQ0p4NmwtSUcxTDdRYXlHS3BxRjA1WEVObHQtVUQxVEIwYldiams4RDBWb3RORXJibVpQaW5rLXpLOWNKY0hsRnFlSHJjaUJLQlhSRGp1dWstZGFvNHFaRG13N3IyMjhOdFR0Y05mUm9YVjhMWG5pLUdySEtyb0E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Clarinete](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxvaVk0NnZDQ0p4NmwtSUcxTDdRYXlHS3BxRjA1WEVObHQtVUQxVEIwYldiams4RDBWb3RORXJibVpQaW5rLXpLOWNKY0hsRnFlSHJjaUJLQlhSRGp1dWstZGFvNHFaRG13N3IyMjhOdFR0Y05mUm9YVjhMWG5pLUdySEtyb0E?oc=5)
+
+---
+
+### [Las pacientes también deciden: premiada una investigación del CNIO frente a las metástasis cerebrales del cáncer de mama - Centro Nacional de Investigaciones Oncológicas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR3lZYmlMcTF4Tl9zZ0ZncmphNjJUSEJiVGJDWDlFRnhGSEYyd0tzNnJsN0RmRkNzdzBabk5jMWFKSXM0WjFlbHJHWlo1dy00aFcwRXlvVWFyd1Y5eFA4aEpkY2VhU2hvd0M4WW9Vek1ZZzZ4dHFCY3BtRWRDTGxfUVhBVnp2aVp6SGJyeEU5UkU5TWx0VndHWFNLOXF2T2xsNjl2OXBMcTQxazFSbmhfRU5rbmJWRS1GMWdKeVBuYXVJM0xZTFVqUnhGMzlya2FDOGZfRmVDYS1GN195cWtaajFvNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Centro Nacional de Investigaciones Oncológicas - CNIO](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR3lZYmlMcTF4Tl9zZ0ZncmphNjJUSEJiVGJDWDlFRnhGSEYyd0tzNnJsN0RmRkNzdzBabk5jMWFKSXM0WjFlbHJHWlo1dy00aFcwRXlvVWFyd1Y5eFA4aEpkY2VhU2hvd0M4WW9Vek1ZZzZ4dHFCY3BtRWRDTGxfUVhBVnp2aVp6SGJyeEU5UkU5TWx0VndHWFNLOXF2T2xsNjl2OXBMcTQxazFSbmhfRU5rbmJWRS1GMWdKeVBuYXVJM0xZTFVqUnhGMzlya2FDOGZfRmVDYS1GN195cWtaajFvNA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ocrelizumab. 5 indicaciones predichas."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Ocrelizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ocrelizumab?">
-<strong>Ocrelizumab</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
+<strong>Ocrelizumab</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Ocrelizumab con las 
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
+
+<span class="news-basis">Relación: “cáncer de mama HER2 positivo” → indicación predicha «Carcinoma de mama HER2 positivo (HER2 positive breast carcinoma)» (L5)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
+
+---
 
 ### [Carlota Serrano, residente de Cirugía General del hospital gijonés de Cabueñes, obtiene una beca para su proyecto sobre cáncer de mama luminal - La Nueva España](https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkhXTEc4a2syZEV3T3h6LWYxSUlHZXZGRmlweWpZVXg3NGFZZk5fd2hBUHcwdnJfMmdWak4yZ3BiZE9lMGstQUo2aUxHazdYTlBQWndsN2M2WWtWVGJyeU1CSW93VE1femZITVh4TmtlU1hiVWlXNk9YcEFtTm9tV0JoekhKVzdzdkpVNDM3akFoMHcyRWdz0gGcAUFVX3lxTE5tQkZiQ2cxdjVjZjZUNFRUMXlIRjhEVEpIMFhhZG1kR0JOckg2aDVPNWM3eUtBeE1ER1JsdVdaN1BHb1JST0VKc3VFVzIwRW8yWmQ3R1lxQVFVa2VoY002MUF3Vl9CTkwzY2M5ZURiRFhId3NkQTVQbjA1dGQ5OTEtazQtdUZMcVUwZk5PamZkUHBlSk1SUDNuUkFzcw?oc=5)
 
