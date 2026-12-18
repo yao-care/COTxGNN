@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flavoxate. 8 indicaciones predichas."
 permalink: /news/flavoxate/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Flavoxate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flavoxate?">
-<strong>Flavoxate</strong> tiene actualmente <strong>30 noticias</strong> y 8 indicaciones predichas.
+<strong>Flavoxate</strong> tiene actualmente <strong>32 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Flavoxate con las ú
 <p><a href="{{ '/drugs/flavoxate/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (32)
 
 ### [Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5)
 
@@ -52,6 +52,16 @@ Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR05
 
 ---
 
+### [Colon irritable y microbiota: la advertencia de una especialista sobre cómo comemos y el estrés diario - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+---
+
 ### [Kenny Avilés no tenía apendicitis: la operaron durante siete horas por una úlcera péptica perforada y pide más apoyo económico - Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
 
 2026-12-13 <span class="news-indication-tag">úlcera péptica</span> <span class="news-indication-tag">apendicitis</span>
@@ -59,6 +69,16 @@ Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR05
 <span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
 
 Fuente: [Ella e Online](https://news.google.com/rss/articles/CBMilAJBVV95cUxPZktEemlZd1hfZkpzX2pSN0dJazRHaU1pN3lyWGM1NFhCSHdhQ1lPdG9BX052TzFaLWZCaHh2eXIwYXFsVi10M3ZvZTdVU0hjeUtsQ21iOEozUldqWkpldUFlZ211S2JYQTEtUE1NYU10bXNDbGRvbW1lUmgyZW1nVEgteU1JWEdMbV9aWlhMREx6VEV6eWxMbVVaVEtpSXNhYzNfLVBIazdKMFNhdTBuM2JBVHpXMWluV2d1SU0xRXVGd0ZrQ05oT0I0UVhoLVJwQWJwLTdYenJXVlNpNTNZQkNXcVhTUzVMSjNDUW9KSWwzZm5vOUItTDM1UVlCZko1aG42UHdnOFNQR3BKdlg3b1pqNzU?oc=5)
+
+---
+
+### [Dieta baja en FODMAP: el error de convertir en permanente una solución temporal para el colon irritable](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
 
 ---
 

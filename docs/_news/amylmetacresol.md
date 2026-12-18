@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amylmetacresol. 10 indicaciones predichas."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Amylmetacresol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amylmetacresol?">
-<strong>Amylmetacresol</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Amylmetacresol</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Amylmetacresol con l
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Colon irritable y microbiota: la advertencia de una especialista sobre cómo comemos y el estrés diario - EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFIza0VCZnU1QmxBRlZWcy1BblA5MHV2S0RKc0tjM0t0OEZxUllxMThXY0o3UU90SERvRktuZXdGTEJhaEMtX3dhOGVJTVFaVEJKOF9PbDlMWldDOVkxT1dzdXVmSTU4Ni0ybWhPMHFkOFpBMVlwQUZUUUNEem5YNS1YTmEtU0ctVnM2c2NoNkJQVEM4UXZaQ2NpTGV3eVNBTndfYXpkR29oTXgwejBub0h3T1pkQW8yYnRvWkJJVmRBcE5tVTRQaEMtcXAxODdrUk9IbGZjd2hRVDJLYjR5Zw?oc=5)
+
+---
+
+### [Dieta baja en FODMAP: el error de convertir en permanente una solución temporal para el colon irritable](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+2026-12-13 <span class="news-indication-tag">colon irritable</span>
+
+<span class="news-basis">Relación: “colon irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlp4RWJRMkVRUFZ2bE9VZHNoclZBTTg5UzFmMUNGdnhISkl3aDBJWlJDTkNOZVdPX3FIR3ZDbUtDNUNDY0t3VC1qek5XYVo2SUFqanJGa3RfYnZvWk1pNWUxdTZUcHBldHpGdGdPQkRIM0xSZ3NUZnZVQmlnTXZ1YnBHeEZHa2J2dGk5bXdxUkpCTEZNZU5DeEJWc2FoTUI5Skdya0gtWUxZR2FYMThSNVltVk3SAboBQVVfeXFMTWRBcXJndktaN3VaanhsQUxqNFlib25TOEZhV1gwX1lFU0hYUTczekQ1U2hIUFhGb1B5OU5FR3MyOU1wRDlweWNuN0ZhalpFWjltbW92R1Z6X042LTJYc2Jqb3VVTnRzS2xCbUplMks1a19pVHZpNExqa0Y4Nnk4TEdBWlE5b1NIOTJZS2NPUTc2MDdZQm5fNDF6WklDYkJQY1diRXZWejVnenRFWVFtQXJmYXhkdk5tMkJR?oc=5)
+
+---
 
 ### [Fani García, especialista en digestión: "Cuando hay un colon irritable, normalmente hay un desajuste en la microbiota" - El Confidencial](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakpyT0l2eWNuV3VFek5OSU5DU3N2b1JrQXUxeWgxUWhWaXVQa2RRNFFEb3F5V2pfdjhfcmFfNWFUOGljTlFzQWlCOGszU2sxNng3TlBWSnY4Nnl0YlBJS2doVkFac0M1S2wyWEg0MnZtT01qNHE3RG1hTVU1NDdxaWVkWnlwdEN6Z3lNYlIzVG4ySW5zX25kLXVBVGUzY241QWlFR0VpVVNUd19JOHkxajZrbHJObHpJcTlVRFUwTHpHbzg?oc=5)
 

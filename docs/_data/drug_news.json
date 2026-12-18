@@ -45,6 +45,18 @@
       "count": 6
     }
   ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "Noticias sobre Acyclovir",
+      "count": 8
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "Noticias sobre covid persistente (sequela of covid-19)",
+      "count": 8
+    }
+  ],
   "/drugs/agomelatine/": [
     {
       "url": "/news/agomelatine/",
@@ -192,12 +204,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Noticias sobre Amylmetacresol",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/apixaban/": [
@@ -924,12 +936,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Noticias sobre Cyclopentolate",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/cyclosporine/": [
@@ -1504,7 +1516,7 @@
     {
       "url": "/news/flavoxate/",
       "title": "Noticias sobre Flavoxate",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1512,26 +1524,26 @@
       "count": 24
     },
     {
-      "url": "/news/peptic-ulcer-disease/",
-      "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
       "count": 4
     },
     {
-      "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
+      "count": 4
     }
   ],
   "/drugs/flubendazole/": [
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 7
+      "count": 14
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 7
+      "count": 14
     }
   ],
   "/drugs/fludarabine/": [
@@ -1639,19 +1651,19 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
-      "count": 29
+      "count": 31
     },
     {
       "url": "/news/alopecia/",
@@ -1666,7 +1678,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/guselkumab/": [
@@ -1828,12 +1840,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/ioversol/": [
@@ -2337,12 +2349,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Noticias sobre Moxifloxacin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/monoclonal-gammopathy/",
@@ -3242,7 +3254,7 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -3252,7 +3264,7 @@
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/thimerosal/": [
@@ -3276,12 +3288,12 @@
     {
       "url": "/news/thiocolchicoside/",
       "title": "Noticias sobre Thiocolchicoside",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/alcohol-withdrawal-delirium/",
       "title": "Noticias sobre delirium tremens (alcohol withdrawal delirium)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/thiopental/": [
@@ -3409,12 +3421,12 @@
     {
       "url": "/news/tropicamide/",
       "title": "Noticias sobre Tropicamide",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/upadacitinib/": [

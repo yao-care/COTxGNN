@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 14 noticias, 1 medicamentos relacionados."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre cáncer de vejiga (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de vejiga (urinary bladder carcinoma)?">
-<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,63 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de vejiga» y
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (14)
+
+### [La vacuna de Moderna y Merck contra el cáncer de vejiga cumple una meta preliminar](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbVhiaVNKZGNPZmdoSkxnOUFjOTRzb0pfOXg0azV3Z1hIY2lTZHVMd1J3dTE1ZHNBSjBIOXZjcW5DZjFvSEhfOWcydHVRTjJZcEw4M2Zhd0VKS2pNUFJkcmFn?oc=5)
+
+2026-12-17
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbVhiaVNKZGNPZmdoSkxnOUFjOTRzb0pfOXg0azV3Z1hIY2lTZHVMd1J3dTE1ZHNBSjBIOXZjcW5DZjFvSEhfOWcydHVRTjJZcEw4M2Zhd0VKS2pNUFJkcmFn?oc=5)
+
+---
+
+### [Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVjTGxfZUFXNFF6VW1ELTZkMy1fWXhwQkV0em9uZHhGRWlHaUs2a0lWNi1fMjRBeGhQSU1ObXc4SkZ6Q1N3bmdKY1lvYm8tRXZEYkRSZTBsUnJoQnNHSEtOeWJtYmVTRmNmUVduV1JOQTZjdUw2ZnhRaTF4RWtJRVVBOGJuZUJVZjVKYy1Lc1NUMUd6Y0ZVWkJOU3NiWURfUTc3X2EzNVAxVnc2WmNYWmZwYzYxbnlGV1I00gHAAUFVX3lxTE1mYTlMSWRMUWpSdkJ4MnFFWVlBU3lZOUtsS1FXd3ZNZ0h3N3ZEZXRUNW5mMmVaV1c2SHhCdDFwcXV0bEtGb1BibE11bUxsaFcwdDZ4a1I0V3RUelo3NTBSSUpOTTJPVDh5MWRHQU1mdFZ0eTdBWFRXaml2QnpaSzZHdDBhTVZNVkI1N0NxcXdVbTlsblBOMkViZzBEUlBhY1hYZ3lYWUJpY2x4RzUxVVNMRlRVTFUxZjNzVW5rcU95eg?oc=5)
+
+2026-12-17
+
+Fuente: [Xataka](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVjTGxfZUFXNFF6VW1ELTZkMy1fWXhwQkV0em9uZHhGRWlHaUs2a0lWNi1fMjRBeGhQSU1ObXc4SkZ6Q1N3bmdKY1lvYm8tRXZEYkRSZTBsUnJoQnNHSEtOeWJtYmVTRmNmUVduV1JOQTZjdUw2ZnhRaTF4RWtJRVVBOGJuZUJVZjVKYy1Lc1NUMUd6Y0ZVWkJOU3NiWURfUTc3X2EzNVAxVnc2WmNYWmZwYzYxbnlGV1I00gHAAUFVX3lxTE1mYTlMSWRMUWpSdkJ4MnFFWVlBU3lZOUtsS1FXd3ZNZ0h3N3ZEZXRUNW5mMmVaV1c2SHhCdDFwcXV0bEtGb1BibE11bUxsaFcwdDZ4a1I0V3RUelo3NTBSSUpOTTJPVDh5MWRHQU1mdFZ0eTdBWFRXaml2QnpaSzZHdDBhTVZNVkI1N0NxcXdVbTlsblBOMkViZzBEUlBhY1hYZ3lYWUJpY2x4RzUxVVNMRlRVTFUxZjNzVW5rcU95eg?oc=5)
+
+---
+
+### [Las acciones de Moderna se disparan un 27% tras avances positivos en el ensayo de fase 2 de su vacuna contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFR2ektZNVlrTmxWZ3Z5QlRRa013bTE1RGlYUUtOMU9VbVZ3T3JVVnIySnJnMHdhbENBcDFWYlB3VmNIcmYycVhRMERmWGNNOFYyVTlzV293LW8tWlA0Vjh6TU1DN19YWGd2R1pRZ0tVVjllRnM0WXE1MVpqeDdrbnNCanUyOGNqOGhDTExxWG5ZcWpFd01fUk54R1psMGhjRzlFaEdCRHRZR1VVeDNrY2JZVE9tZng1Wnl0UUtn?oc=5)
+
+2026-12-17
+
+Fuente: [TradingKey](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFR2ektZNVlrTmxWZ3Z5QlRRa013bTE1RGlYUUtOMU9VbVZ3T3JVVnIySnJnMHdhbENBcDFWYlB3VmNIcmYycVhRMERmWGNNOFYyVTlzV293LW8tWlA0Vjh6TU1DN19YWGd2R1pRZ0tVVjllRnM0WXE1MVpqeDdrbnNCanUyOGNqOGhDTExxWG5ZcWpFd01fUk54R1psMGhjRzlFaEdCRHRZR1VVeDNrY2JZVE9tZng1Wnl0UUtn?oc=5)
+
+---
+
+### [Moderna y Merck avanzan en Wall Street tras avances de su vacuna contra el cáncer de vejiga - Alto Nivel](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUVjYUxCODNmVGU2YXBuN0pRbDYwZjFHaWt1V1hkTFB5MTZ5UHIydktfZGRLOUlYN0dtMmNDNWZJeGRVMXVSdy1GeHg5bGJybnhNQzBBbXNVb2F6bmxncE1GcVg5VElVQVR4ekd3WXVwdnNzbnZjcXNBMW1oejFzRmZR?oc=5)
+
+2026-12-17
+
+Fuente: [Alto Nivel](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUVjYUxCODNmVGU2YXBuN0pRbDYwZjFHaWt1V1hkTFB5MTZ5UHIydktfZGRLOUlYN0dtMmNDNWZJeGRVMXVSdy1GeHg5bGJybnhNQzBBbXNVb2F6bmxncE1GcVg5VElVQVR4ekd3WXVwdnNzbnZjcXNBMW1oejFzRmZR?oc=5)
+
+---
+
+### [Moderna llega a subir un 13% tras el avance de su vacuna contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
+
+2026-12-17
+
+Fuente: [Bolsamania](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
+
+---
+
+### [Moderna y Merck anuncian resultados alentadores de vacuna de ARNm contra el cáncer de vejiga en ensayo clínico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
+
+2026-12-17
+
+Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
+
+---
+
+### [Ensayo de Merck y Moderna en cáncer de vejiga supera umbral de expansión - Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
+
+2026-12-17
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
+
+---
 
 ### [Kim Yong-pil, padre fallecido por cáncer de vejiga hace un año… Confiesa su nostalgia por la madre: «No lo sabía cuando estaba a mi lado» [Perfect Life]](https://news.google.com/rss/articles/CBMid0FVX3lxTE0xbTQwYUNuYjA3a3RYTV9QX2xTXzg0dGJVSnI5bThMNTFLN3VHNHdEX2hkTE5ieFdYV0pieXRSNWlhUjJJWEZoWG1MUXd3YkY1Z0FHa05UNFdNci13cTRENzlYb2pPVG9VTktCVWVMTkFBM3JObFc4?oc=5)
 
