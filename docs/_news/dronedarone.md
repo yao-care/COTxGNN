@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>28 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+---
 
 ### [Advertencia sobre el riesgo de accidente cerebrovascular en personas mayores durante el clima frío.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
 

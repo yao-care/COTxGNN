@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetylcysteine. 10 indicaciones predichas."
 permalink: /news/acetylcysteine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Acetylcysteine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetylcysteine?">
-<strong>Acetylcysteine</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetylcysteine</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Acetylcysteine con l
 <p><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (10)
+
+### [Eficacia del ácido hialurónico sin conservantes en el síndrome de ojo seco](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3RTWk9hMGtTbVB0MWdYbDF2amRUOFZFeTR6R3NsOGxGRmxxc2N1bmhRVXJaa1NwV0NLbkxhVlRhd1lYejl0eS15THF4bVRaS2tCRElXSldZZlhCU2NodDlpd3NiT0h0QkZFZXg1dDVrOV96NFRjRENWX0M0V3MwOFJFV2lydFNDaDhmcUpXQ2FCZjVMb256UDI2TEhELTR1YXdkTElGVXlkM2NsMldLWGdUQkx3R1ZNNU1uOHJmTzNneVRWM3BaaG9HNA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Síndrome de ojo seco</span>
+
+<span class="news-basis">Relación: “Síndrome de ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [SAVALnet](https://news.google.com/rss/articles/CBMiywFBVV95cUxNa3RTWk9hMGtTbVB0MWdYbDF2amRUOFZFeTR6R3NsOGxGRmxxc2N1bmhRVXJaa1NwV0NLbkxhVlRhd1lYejl0eS15THF4bVRaS2tCRElXSldZZlhCU2NodDlpd3NiT0h0QkZFZXg1dDVrOV96NFRjRENWX0M0V3MwOFJFV2lydFNDaDhmcUpXQ2FCZjVMb256UDI2TEhELTR1YXdkTElGVXlkM2NsMldLWGdUQkx3R1ZNNU1uOHJmTzNneVRWM3BaaG9HNA?oc=5)
+
+---
+
+### [ATROP3LL4N a un adulto mayor a la altura de Ojo Seco y lo dejan abandonado en la carretera - Azteca Bajío](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmROa1B6RS02UTUxZFc5WXBQV3U5TDZ1dmk0RzVLZmJvZ3ZoZXc5VkJjb1hxQlduUzlWRHJfZHg0ZTRBSnUzbjBrMld6c1FVYjJiMkNqaW9samkzTGJWVHk5ck01N013WG5yX3VmOVhGMjFMM1J2NTFrUmdLWF82SEg0ZEV3UHgxU1laUWNVR0Z1V2VpOHNaVlA1Y1ptc3V2b0k3VVF5U3RVV3dqWm9DNDNXYmRhQkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [Azteca Bajío](https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmROa1B6RS02UTUxZFc5WXBQV3U5TDZ1dmk0RzVLZmJvZ3ZoZXc5VkJjb1hxQlduUzlWRHJfZHg0ZTRBSnUzbjBrMld6c1FVYjJiMkNqaW9samkzTGJWVHk5ck01N013WG5yX3VmOVhGMjFMM1J2NTFrUmdLWF82SEg0ZEV3UHgxU1laUWNVR0Z1V2VpOHNaVlA1Y1ptc3V2b0k3VVF5U3RVV3dqWm9DNDNXYmRhQkE?oc=5)
+
+---
+
+### [Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Síndrome de ojo seco</span>
+
+<span class="news-basis">Relación: “Síndrome de ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [Radio Rafaela](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5)
+
+---
+
+### [Ojo seco en verano: especialistas alertan por síntomas, riesgos del cloro y consejos para proteger la vista - Columna Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [Columna Digital](https://news.google.com/rss/articles/CBMingFBVV95cUxORWRMQWFXbWQ1d3hqN1hSVzlpQUtPMHI4azhUV1ZLYjgxaEtyT2xHbDdVbjdPblNhVGZWcmVWOGcwRFFnZU5jRlIyVEhGbzdfSDJGLXRmR1FselR2RVJ2ZmFaR05nOTVSN0ZWU0hkSENxbnJjbjc5THZPbWIxeHMzb1VSZWllVUFzb25td04waGlrZHJCbEcxMGp2SUo1QQ?oc=5)
+
+---
 
 ### [Ojo seco en vacaciones: cómo cuidar la vista en ruta, playa y pileta en Buenos Aires y el verano](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMVFiSlJHZHk3UHdwd05MdkkzUXhJd3I1cnZCVDJwZkhocVNySEY1UXhoV0RzQkJFVlIwMlVJRHNydUkyR3dxdWRZQmk0bU1kbFdoQjBKQjRVeXQzVmNkZUdQbjRUWGlGbVZwWUx6U0pDSG52MkhGeENqS19FVjNIRVplT24yd1ByalhaWGlvNlAyQzU1cV9zbnZDbUxOWTJDZVp5NW9zZWIwV2RHTC1FX0o2cUpQSi0zVWRaeDRIOVZTT2R0VzRfdi0xbEpjcDU2N3c?oc=5)
 
@@ -54,13 +94,13 @@ Fuente: [www.elbonaerense.news](https://news.google.com/rss/articles/CBMi0gFBVV9
 
 ---
 
-### [Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
+### [Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEpuV0ozVy1wOEk0Y2VvZXdiX21XLVFFVG5hSlAzbklPdWlzZzVWUzE0T0NabHB1OVdaN2pndV9iS3YxcjdWYU1FWFYxZDdZckkzUnVkOC1kdEY0TmN4eGhRa1FNandUTXBRcGRVWDRwUkctT0hSLTlPaUltTkI5anJrVjNtYlRCcktOS1JrdW5XemdxU0VkZ09EdVFlMUZPYkFRcnplSjhqRHIxNGd4ZG9ORzF0bWhjZFpiSQ?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ojo seco</span>
 
 <span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
 
-Fuente: [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMivAFBVV95cUxPZEpuV0ozVy1wOEk0Y2VvZXdiX21XLVFFVG5hSlAzbklPdWlzZzVWUzE0T0NabHB1OVdaN2pndV9iS3YxcjdWYU1FWFYxZDdZckkzUnVkOC1kdEY0TmN4eGhRa1FNandUTXBRcGRVWDRwUkctT0hSLTlPaUltTkI5anJrVjNtYlRCcktOS1JrdW5XemdxU0VkZ09EdVFlMUZPYkFRcnplSjhqRHIxNGd4ZG9ORzF0bWhjZFpiSQ?oc=5) · [Diario El Día de La Plata](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5)
 
 ---
 

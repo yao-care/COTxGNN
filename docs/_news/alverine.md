@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Noticias sobre Alverine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>26 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
 
 ### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
 
@@ -80,6 +80,16 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDS
 <span class="news-basis">Relación: “agorafobia” → indicación predicha «agoraphobia» (L5)</span>
 
 Fuente: [Los Andes](https://news.google.com/rss/articles/CBMimwFBVV95cUxQRy1QSzA5cXlDSjNtM0d0NWg0LUpUMS1icy05S1k3VDl1Wk9DVVBya25SLTM4LTFGWk5CaUtJSW00NzZ3RXp3UEJodnlnODJ3Wk9oWkU4M0ltU2hINHYxMF8tOTZNRUF1QmIyaEZzWl94NFFGQmpsU045d2YxMzYtN3poQUx3bU5HcExCclZCSHVqSGdhcjMxbzRISQ?oc=5)
+
+---
+
+### [Neurosis en Chile: Venta de entradas](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
+
+Fuente: [iRock.CL](https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xRE9fQ1EtNFhmblliYzNRU0JLOE1fTndub0JfWmVhMUJjRjBuTGduQk93UWU2MFZxMVBZUWVfZVFaMmlIVVoydmRRelh4ZHBLcl8wTjdaWkd6WERhVUJQLWpUZl9Xcks20gFuQVVfeXFMTUk5dDl2bmxnb3hGcC1oZHVXdTU4S2Z5QWRqN29LZnh5YjdWdlZHY1pVQUdHX1dpdmhlWkNQcm9NejlMR2RfYjVxYk8tc0ZaYXF1UnA3dXFlemR6QjhUUGc0NjlPMDlnOTdsUEJtdHc?oc=5)
 
 ---
 

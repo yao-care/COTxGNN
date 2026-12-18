@@ -20,29 +20,29 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Noticias sobre Acetazolamide",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)",
-      "count": 2
+      "count": 5
     }
   ],
   "/drugs/acetylcysteine/": [
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 6
+      "title": "Noticias sobre Síndrome de ojo seco (dry eye syndrome)",
+      "count": 10
     }
   ],
   "/drugs/acyclovir/": [
@@ -61,6 +61,11 @@
     {
       "url": "/news/agomelatine/",
       "title": "Noticias sobre Agomelatine",
+      "count": 2
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Noticias sobre neurosis (neurotic disorder)",
       "count": 1
     },
     {
@@ -73,7 +78,7 @@
     {
       "url": "/news/alverine/",
       "title": "Noticias sobre Alverine",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/migraine-disorder/",
@@ -89,6 +94,11 @@
       "url": "/news/anxiety-disorder/",
       "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
       "count": 6
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Noticias sobre neurosis (neurotic disorder)",
+      "count": 1
     },
     {
       "url": "/news/agoraphobia/",
@@ -307,7 +317,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -360,7 +370,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -638,7 +648,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -807,7 +817,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -820,12 +830,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 3
+      "count": 13
     },
     {
       "url": "/news/malaria/",
-      "title": "Noticias sobre malaria",
-      "count": 3
+      "title": "Noticias sobre paludismo (malaria)",
+      "count": 13
     }
   ],
   "/drugs/clomipramine/": [
@@ -960,12 +970,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Noticias sobre Cysteine",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 6
+      "title": "Noticias sobre Síndrome de ojo seco (dry eye syndrome)",
+      "count": 10
     }
   ],
   "/drugs/cytarabine/": [
@@ -976,7 +986,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -1012,7 +1022,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -1024,7 +1034,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1208,7 +1218,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1254,7 +1264,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1289,12 +1299,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre accidente cerebrovascular (stroke)",
-      "count": 27
+      "title": "Noticias sobre ictus (stroke)",
+      "count": 28
     }
   ],
   "/drugs/duloxetine/": [
@@ -1460,7 +1470,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1554,7 +1564,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -1957,7 +1967,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -1993,7 +2003,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -2010,7 +2020,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -2171,7 +2181,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -2471,7 +2481,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -2544,7 +2554,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -2680,12 +2690,12 @@
     {
       "url": "/news/phenol/",
       "title": "Noticias sobre Phenol",
-      "count": 6
+      "count": 10
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 6
+      "title": "Noticias sobre Síndrome de ojo seco (dry eye syndrome)",
+      "count": 10
     }
   ],
   "/drugs/piperacillin/": [
@@ -2905,7 +2915,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -2917,7 +2927,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
@@ -3137,7 +3147,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     }
   ],
@@ -3512,13 +3522,25 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre cáncer (cancer)",
+      "title": "Noticias sobre oncología (cancer)",
       "count": 50
     },
     {
       "url": "/news/rhabdomyosarcoma/",
       "title": "Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)",
       "count": 2
+    }
+  ],
+  "/drugs/vortioxetine/": [
+    {
+      "url": "/news/vortioxetine/",
+      "title": "Noticias sobre Vortioxetine",
+      "count": 1
+    },
+    {
+      "url": "/news/neurotic-disorder/",
+      "title": "Noticias sobre neurosis (neurotic disorder)",
+      "count": 1
     }
   ],
   "/drugs/zanubrutinib/": [
