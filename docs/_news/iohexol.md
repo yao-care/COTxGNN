@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iohexol?">
-<strong>Iohexol</strong> tiene actualmente <strong>48 noticias</strong> y 2 indicaciones predichas.
+<strong>Iohexol</strong> tiene actualmente <strong>49 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
 
 ### [Ansiedad afecta a 25% de la población en México, pero pólizas no incluyen la salud mental: psiquiatra](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FOUg1Uk96MjJyaTZTSXI0MFM4WFhVakRua0w2XzhYcThBODZxZFE3dXFDLUxRZ1Z1YmY3YlExRlpfOHhjX3E0RTBGMDE3aUlWNzUwLUZvTHUxMmJpNlhIVDBoU3Q1eUthc0RDZDVrMWhPQkRiWUUzLUlrOG1sQVpqbS1XT2FUNkJkRzhLNHfSAZMBQVVfeXFMT2hMNWFnM3ZGNVFoQVc3RU9HR2puazR6T2ZhaDhPUUFNNmQ2VTBUMDgtUTA3cDBsby1aeVlFUHNQR2dBU1ZQd0xXbjFka3M2UGI5SHkwVUstcVJJZTd1Qkt5Wmg3aTcyVy02YXp5QkFJVF82bDJ2N2dKMTZHcU1iQjJPOVhkWWhlc1h3d01MemtWeGtv?oc=5)
 
@@ -136,6 +136,16 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHhMOGs2eXo
 
 ---
 
+### [Ni meditación ni ejercicios de respiración: tocar el césped podría ayudarnos a reducir la ansiedad, según un estudio - La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxOdTBEVGZtcTFuV0NkRWhoYWdWZ3Y0X2xVQldhOWdMdjdnSUw1a1BPaFN6cU9IRVJRblZSMEh6ZkJnYmFFVUZ2R2JESUJEV09sRFFwSjg3eEVFbmZyQU1CeDd5bVZ6endCckZXOUc0VmxwVnJpX2pQT0FtQ3l2NmE5UmNsNm9tMW9xZU5nSVd3OUh3alFoQUcza2ZzVGNVMXR0QW1tbnNXUnpSOVEwbTNIOXN3aU00cUpPSm9ucmhvYThkeHg0d3Bkd2J1X2JBeDJpUG45bVREMkR3b0QyTm1ka2J2ekZVTUhja2VrN00wTGIxdk1tcjBiTmFEWmxqaWhKNHhmWU5Ucw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMihwJBVV95cUxOdTBEVGZtcTFuV0NkRWhoYWdWZ3Y0X2xVQldhOWdMdjdnSUw1a1BPaFN6cU9IRVJRblZSMEh6ZkJnYmFFVUZ2R2JESUJEV09sRFFwSjg3eEVFbmZyQU1CeDd5bVZ6endCckZXOUc0VmxwVnJpX2pQT0FtQ3l2NmE5UmNsNm9tMW9xZU5nSVd3OUh3alFoQUcza2ZzVGNVMXR0QW1tbnNXUnpSOVEwbTNIOXN3aU00cUpPSm9ucmhvYThkeHg0d3Bkd2J1X2JBeDJpUG45bVREMkR3b0QyTm1ka2J2ekZVTUhja2VrN00wTGIxdk1tcjBiTmFEWmxqaWhKNHhmWU5Ucw?oc=5)
+
+---
+
 ### [¿Por qué genera ansiedad dejar de usar el teléfono celular? - El Sol de México](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU285XzNCSE9IV2dUcUFpT1J5b3Bzc3RTUVpHSktBUnNzZXJ5aDQxU0M4MU5Wcnhtal9DdWNDNU41b2tiTnZfM3VsS1puMHZfWTN1U0tPN1gyNlQtTVRaNW4ydzVRbnYtdGk1OTJMRTZneVg3VU9iN1lMVExBR3lHQWJ2NU1SQm92ekVDaGRWZ0RiOU9NcDBwV0w0cVg5Z0prT0ZqYU5td2Q?oc=5)
 
 2026-12-15 <span class="news-indication-tag">ansiedad</span>
@@ -206,16 +216,6 @@ Fuente: [El Nacional - El diario de los lectores influyentes](https://news.googl
 
 ---
 
-### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
-
----
-
 ### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
 
 2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
@@ -223,6 +223,16 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3N
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0NDSVpMX0RuelpIUnVXRHUyakgteGlSRlJweFJadnhad05xUm5YSFI5djhrQmNtcEpiQmk4Nm94cTQtR0lybFRRSWp1N3FhS3ZwWEtZcmVPZTFuUHhxVzZpTFZORlI5ZDQ4?oc=5)
+
+---
+
+### [Gedeon Richter inicia un estudio clínico de un nuevo candidato a tratar el trastorno de ansiedad social](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Yahoo](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTh1VmpDc3NnVVEyZHU4MHdoanVheGVWb2hYcHRISVZjSEdkQ0NJZjRmN1o4WWNEZnRXN01DNmw4SFBsOWk5UUhDZ3dnLWJ3UU00ektaM0pNVko5NE9KZXdCVW1ISFRZWjl5ZUg1RFBrb0V3WE40Z0RXSUY2ZndydGl1emVoZndlZy1meHFZM3NFN0l3QVRqZmRHRQ?oc=5)
 
 ---
 

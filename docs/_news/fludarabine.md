@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [California identifica casos inusuales de cáncer infantil en Ladera Ranch - Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
+
+---
+
 ### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
-
----
-
-### [Ensayo de Merck y Moderna en cáncer de vejiga supera umbral de expansión - Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
 
 ---
 

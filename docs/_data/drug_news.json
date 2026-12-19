@@ -37,12 +37,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Noticias sobre Síndrome de ojo seco (dry eye syndrome)",
-      "count": 10
+      "title": "Noticias sobre ojo seco (dry eye syndrome)",
+      "count": 12
     }
   ],
   "/drugs/acyclovir/": [
@@ -214,12 +214,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "Noticias sobre Amylmetacresol",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 4
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     }
   ],
   "/drugs/apixaban/": [
@@ -349,12 +349,12 @@
     {
       "url": "/news/baclofen/",
       "title": "Noticias sobre Baclofen",
-      "count": 37
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -461,7 +461,7 @@
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/lewy-body-dementia/",
@@ -521,12 +521,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Noticias sobre Bupropion",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     }
   ],
   "/drugs/busulfan/": [
@@ -854,12 +854,12 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 39
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -958,12 +958,12 @@
     {
       "url": "/news/cyclopentolate/",
       "title": "Noticias sobre Cyclopentolate",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 4
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     }
   ],
   "/drugs/cyclosporine/": [
@@ -982,12 +982,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Noticias sobre Cysteine",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Noticias sobre Síndrome de ojo seco (dry eye syndrome)",
-      "count": 10
+      "title": "Noticias sobre ojo seco (dry eye syndrome)",
+      "count": 12
     }
   ],
   "/drugs/cytarabine/": [
@@ -1144,12 +1144,12 @@
     {
       "url": "/news/diazepam/",
       "title": "Noticias sobre Diazepam",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     }
   ],
   "/drugs/diazoxide/": [
@@ -1502,12 +1502,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Noticias sobre Fenoterol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/fentanyl/": [
@@ -1543,21 +1543,21 @@
     {
       "url": "/news/flavoxate/",
       "title": "Noticias sobre Flavoxate",
-      "count": 39
+      "count": 46
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     },
     {
       "url": "/news/peptic-ulcer-disease/",
       "title": "Noticias sobre úlcera péptica (peptic ulcer disease)",
-      "count": 4
-    },
-    {
-      "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
       "count": 4
     }
   ],
@@ -1688,19 +1688,19 @@
     {
       "url": "/news/glucagon/",
       "title": "Noticias sobre Glucagon",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 4
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     }
   ],
   "/drugs/glycerin/": [
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
-      "count": 41
+      "count": 43
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1714,8 +1714,8 @@
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 4
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     }
   ],
   "/drugs/guselkumab/": [
@@ -1773,12 +1773,12 @@
     {
       "url": "/news/imipramine/",
       "title": "Noticias sobre Imipramine",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     }
   ],
   "/drugs/imiquimod/": [
@@ -1860,12 +1860,12 @@
     {
       "url": "/news/iobenguane/",
       "title": "Noticias sobre Iobenguane",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -1877,12 +1877,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 48
+      "count": 49
     }
   ],
   "/drugs/ioversol/": [
@@ -2301,12 +2301,12 @@
     {
       "url": "/news/midodrine/",
       "title": "Noticias sobre Midodrine",
-      "count": 32
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -2729,12 +2729,12 @@
     {
       "url": "/news/phenol/",
       "title": "Noticias sobre Phenol",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/dry-eye-syndrome/",
-      "title": "Noticias sobre Síndrome de ojo seco (dry eye syndrome)",
-      "count": 10
+      "title": "Noticias sobre ojo seco (dry eye syndrome)",
+      "count": 12
     }
   ],
   "/drugs/piperacillin/": [
@@ -3078,12 +3078,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 37
+      "count": 42
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
-      "count": 31
+      "count": 36
     },
     {
       "url": "/news/schizophrenia/",
@@ -3308,17 +3308,17 @@
     {
       "url": "/news/tetracaine/",
       "title": "Noticias sobre Tetracaine",
-      "count": 9
+      "count": 11
+    },
+    {
+      "url": "/news/irritable-bowel-syndrome/",
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     },
     {
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
       "count": 5
-    },
-    {
-      "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 4
     }
   ],
   "/drugs/thimerosal/": [
@@ -3475,12 +3475,12 @@
     {
       "url": "/news/tropicamide/",
       "title": "Noticias sobre Tropicamide",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
-      "title": "Noticias sobre colon irritable (irritable bowel syndrome)",
-      "count": 4
+      "title": "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)",
+      "count": 6
     }
   ],
   "/drugs/upadacitinib/": [

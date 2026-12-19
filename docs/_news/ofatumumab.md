@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 
 ## Noticias relacionadas (50)
 
+### [California identifica casos inusuales de cáncer infantil en Ladera Ranch - Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
+
+---
+
 ### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi9gFBVV95cUx
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
-
----
-
-### [Qué puede detectar (y qué no) el test de sangre del cáncer que avala Estados Unidos - EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
 
 ---
 

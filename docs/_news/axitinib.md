@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Axitinib con las úl
 
 ## Noticias relacionadas (50)
 
+### [California identifica casos inusuales de cáncer infantil en Ladera Ranch - Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L4)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
+
+---
+
 ### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBI
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L4)</span>
 
 Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
-
----
-
-### [Los oncólogos no recomiendan el test para detectar el cáncer en la sangre que EE.UU. ha aprobado - La Vanguardia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckE2bHBWOWdfemU5RmY0Vy1wSmtSSHFZbFRjRTdYdFZoNzZSNzBMaVZhRzUxY05Zd2t4ZGtoQ3ZvelNPWHB2YUxhbUJOUnBiR0hTb0ktVmFPM19iakFDLUpUS1dFMHZkQkV3WVpPZExBWE13ZWl3TkhuNTJYS05CUTUzaHBENHd3cTRnNXg5QmVsa1lzcGtvQjdTZ2U0SGtZc2IzcHhhUEh2Zy0zRnI1cG4xbjhsNktkc01namVzS0VhQdIBxwFBVV95cUxQMHRmaVkyeTRoalNVZ2FQZXFtQUVPaVZ2TllSb3I3ZUVpV0JlUzRPVUExVi1xVjI2Vkx2T3E4VzdmQ09uTU55b2pjcHEtb29JZnZHVmtKN0RSRGJmNXA0VHpKX29FNm5UOWxCNDA2X0FmcldxdnJteENkQ1NicW9sMWl4MU4xeXR1YnpIOUw2a1NOSVduLVFpd1ByNjNMaXB1RE52NElvUkVJTVRJbW9qemVqd01EUmJpWm5YWG5meGd1eVd1U01N?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L4)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckE2bHBWOWdfemU5RmY0Vy1wSmtSSHFZbFRjRTdYdFZoNzZSNzBMaVZhRzUxY05Zd2t4ZGtoQ3ZvelNPWHB2YUxhbUJOUnBiR0hTb0ktVmFPM19iakFDLUpUS1dFMHZkQkV3WVpPZExBWE13ZWl3TkhuNTJYS05CUTUzaHBENHd3cTRnNXg5QmVsa1lzcGtvQjdTZ2U0SGtZc2IzcHhhUEh2Zy0zRnI1cG4xbjhsNktkc01namVzS0VhQdIBxwFBVV95cUxQMHRmaVkyeTRoalNVZ2FQZXFtQUVPaVZ2TllSb3I3ZUVpV0JlUzRPVUExVi1xVjI2Vkx2T3E4VzdmQ09uTU55b2pjcHEtb29JZnZHVmtKN0RSRGJmNXA0VHpKX29FNm5UOWxCNDA2X0FmcldxdnJteENkQ1NicW9sMWl4MU4xeXR1YnpIOUw2a1NOSVduLVFpd1ByNjNMaXB1RE52NElvUkVJTVRJbW9qemVqd01EUmJpWm5YWG5meGd1eVd1U01N?oc=5)
 
 ---
 
