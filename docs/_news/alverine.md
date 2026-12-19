@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>39 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (39)
+
+### [Carmen Lomana, sobre las ausencias en Navidad: "No te puedes quedar colgado de la melancolía. Tengo familia, hay niños pequeños e intentaremos ser felices"](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [Semana](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
+
+---
+
+### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+---
+
+### [Melancolía digital](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmZQUUVnaFFvbnpuWkxXbUxfNXRsWXpHZ0R5S19YUFZVSVFYM1pndVJGU0h3a2FDNEZtSTlBbFM3RFpUM1AtcXF1UVduZXl6Qm9xTnREbmNwRlhZaDZRY1AwYUt5RlFHUDc5UUF1d2tJRzRoN3RsVEF1TGZFTWRIczVnMFJ6elQ20gGOAUFVX3lxTE5ERE92SWlsbVZZTEIyWXBkYkx3c3FYMGV6THc2ZXpkd2RUbGl6djFRLU0xdjJpclA5VG54Vk5Hc0NBdHJhdks0cDk5a1pyaDFNTTNzeHl1Y3RyT0pLb201dWJEcGpVQXNZNnRsMnRudndSUktKeUVpUHJtS21ncUxlLThjT1BjQzBTUl9icHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [Levante-EMV](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmZQUUVnaFFvbnpuWkxXbUxfNXRsWXpHZ0R5S19YUFZVSVFYM1pndVJGU0h3a2FDNEZtSTlBbFM3RFpUM1AtcXF1UVduZXl6Qm9xTnREbmNwRlhZaDZRY1AwYUt5RlFHUDc5UUF1d2tJRzRoN3RsVEF1TGZFTWRIczVnMFJ6elQ20gGOAUFVX3lxTE5ERE92SWlsbVZZTEIyWXBkYkx3c3FYMGV6THc2ZXpkd2RUbGl6djFRLU0xdjJpclA5VG54Vk5Hc0NBdHJhdks0cDk5a1pyaDFNTTNzeHl1Y3RyT0pLb201dWJEcGpVQXNZNnRsMnRudndSUktKeUVpUHJtS21ncUxlLThjT1BjQzBTUl9icHc?oc=5)
+
+---
 
 ### [Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
 

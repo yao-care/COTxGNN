@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
+
+---
+
+### ["Me puse a llorar... me puse a vomitar": Basurean a Scarleth Cárdenas en un negocio y no les importó que tuviera cáncer - La Hora](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDg5b0JhdWxiLTYxQUk5VmNnRVdFT09mQkF3bXZtY2dHUDE2Q3V5LUYzdWtVd2x5aGRweE5zTjk4NEh4b29lY1U4OUpBZ09tc1lMQmVFVENjemZDN0Y5aG0tR2NEb0hTR1RUWE1BY0RscFpfd3g0Q0Uxa0pvYmljTnJfV2ZLZUJYdjZGZ1kwSDZwOVhwX0NqTW1YWlRXalIweHhnLVdVWnduRUxRdXAtZU5sd1hkbm1sLWlxTjdjUVJpM3VKSm92QWxwZnBYcjNrTW85SnBzSXpUc3k3WWpoQXBXX1NaMnphcTZVVw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [La Hora](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDg5b0JhdWxiLTYxQUk5VmNnRVdFT09mQkF3bXZtY2dHUDE2Q3V5LUYzdWtVd2x5aGRweE5zTjk4NEh4b29lY1U4OUpBZ09tc1lMQmVFVENjemZDN0Y5aG0tR2NEb0hTR1RUWE1BY0RscFpfd3g0Q0Uxa0pvYmljTnJfV2ZLZUJYdjZGZ1kwSDZwOVhwX0NqTW1YWlRXalIweHhnLVdVWnduRUxRdXAtZU5sd1hkbm1sLWlxTjdjUVJpM3VKSm92QWxwZnBYcjNrTW85SnBzSXpUc3k3WWpoQXBXX1NaMnphcTZVVw?oc=5)
+
+---
+
 ### [Alertan que hay más de 12.000 trámites represados en el Invima de medicamentos para tratar el cáncer y otras enfermedades - Revista Semana](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMndzZS1WcUhjV2pNeWtQd1J3ZUNrV2VXaWhTWE5uRmJTOHp4TlZqSTRGWEhwRUNTZjJOaG1YNVY1UVIxbHVGT2k0T1pkS0x2SzVDTHQtREdnRGxYb2pqdkVwbXU4aC14U0hsd3pHWjhmVXNyaXhjUkt6aGNLVjhXMmFfTFV5a2tNQ2lOa2hYb0R4ZHo0Z3pELWcyYkY1T2lsOUt1YmRzbGN3bTRXdW5MdjlEMGNqUklObVR3NUY2Y3pTM1BIcG9qcVdqT084SGRoZk42NkxkTTFUdzBBU2NjN3dDVm8tWm5YaHhqeFBaQ0VmOURrcUwyWkhJaVh3Z9IBgwJBVV95cUxNMnNkR0ZZQmM5WVlYRXgyS3hVbElFZ3o4RTBTcWplX3RCTzNlc1F5SVF0VUhLNE5ER1FUd0VpbHJjWENFQ0ExWWRSOW85N013a0FTTmN4TlprdjZ5eUlZaVZMLWhhSElELWs0MUFmbTRWbEw1Tk1rWS1iRHNTQTJUYmZZOFRyeXFoRzhtQmNPSXRfZ1hBVUFablNzU2stOTB1a2NabDNQNmFwTUtzbGpTRUkxSUxfcldJM3Z4a0lsY3FNWFZOamtQMlhuaHpPQVFHaFRTZGRYR1M2a0RJU3hRamlQQU1Kel9WWVlkdG9VWGgwN3lteldwSHM5dU81aERkR0xr?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -521,26 +541,6 @@ Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSS
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
-
----
-
-### [Daratumumab reduce un 65% el riesgo de progresión del mieloma múltiple a casi siete años de seguimiento - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RmQ1BjT1VRSTBpWFVxb3dMWG5sQm8zeTJma1F6d0d2bzVmNU5yV3Z5T0VrTUdKdWZ2WG14dTEzUTJ5VUg5R1IyMWRqOEc3SmFvWkxzSDR4VHlhdkkzQU1VU0VqdjBFbnZfRWMySFYtUmpPZU1OTG5xbll2TDNXVUxKbjRzNVdOeDhCUXpDZW9mRUJGSnpqdUFsVmprMkdIOW9XeDhGNm81bGVOamNqX2lZU19KUGlheXg2YVRGUdIBugFBVV95cUxQbFljU1QyTklWOXJzb0U3TmhiTmNKN1RyYUhTMlNtREJVbTg0c2VyUzlVa0s3UUoxOFRlRFkybEEzbnQwZThZTk9RaHMtUWdFYXJhSF9tRWdpbENmMzkzVlhzQUlmdVNMelN1MVNKanlPRG5RUDd1cXE0SGlnbEctN0xHcXN4N2pIT0dzSkxxbkZfdFNhaGVkZTZnTnV4QUt4RVg3clU2UXZNUlQtdjBhazhIcG5hNjNJSFE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RmQ1BjT1VRSTBpWFVxb3dMWG5sQm8zeTJma1F6d0d2bzVmNU5yV3Z5T0VrTUdKdWZ2WG14dTEzUTJ5VUg5R1IyMWRqOEc3SmFvWkxzSDR4VHlhdkkzQU1VU0VqdjBFbnZfRWMySFYtUmpPZU1OTG5xbll2TDNXVUxKbjRzNVdOeDhCUXpDZW9mRUJGSnpqdUFsVmprMkdIOW9XeDhGNm81bGVOamNqX2lZU19KUGlheXg2YVRGUdIBugFBVV95cUxQbFljU1QyTklWOXJzb0U3TmhiTmNKN1RyYUhTMlNtREJVbTg0c2VyUzlVa0s3UUoxOFRlRFkybEEzbnQwZThZTk9RaHMtUWdFYXJhSF9tRWdpbENmMzkzVlhzQUlmdVNMelN1MVNKanlPRG5RUDd1cXE0SGlnbEctN0xHcXN4N2pIT0dzSkxxbkZfdFNhaGVkZTZnTnV4QUt4RVg3clU2UXZNUlQtdjBhazhIcG5hNjNJSFE?oc=5)
-
----
-
-### [Ronquera persistente: Un signo de alerta de cáncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 18 noticias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (18)
 
 ### [Senado exige atención temprana y abasto de medicamentos contra el mieloma múltiple - Capital México](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFNTM000dUI4dUtWLU9MZFVQWk1mNF95U3hEYzhhYkhuQ1JYUDY0UUlzOGxzOUZjRXA2RFRTZFp3Q095TG1MUkpmUjI1ZmVLdU5qTElZbjcwNGhCaFFmT2dHTHJsQmRNMVNOeXJySGdLbTZDbFF2d0Y5akg5ZGx4YWktazdXc3dMRkdRSUNhZjREOGlZaWxTZUhURHFnY25MQVc1MzZ2LUpZTjMwdXZJYVEtUENydTI0QV9pTENwNmYzbU3SAcMBQVVfeXFMTkhTUzNNNHVCOHVLVi1PTGRVUFpNZjRfeVN4RGM4YWJIbkNSWFA2NFFJczhsczlGY0VwNkRUU2Rad0NPeUxtTFJKZlIyNWZlS3VOakxJWW43MDRoQmhRZk9nR0xybEJkTTFTTnlyckhnS202Q2xRdndGOWpIOWRseGFpLWs3V3N3TEZHUUlDYWY0RDhpWWlsU2VIVERxZ2NuTEFXNTM2di1KWU4zMHV2SWFRLVBDcnUyNEFfaUxDcDZmM21N?oc=5)
 
@@ -85,6 +85,22 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RmQ1
 2026-12-16
 
 Fuente: [Noticias24hrs.com.ve](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQTlIdkNYTWcxVkp0eDVTRy1KLVBfUUY5VXM4elR2WDIyWS1LYUoydzJ0V3FabGN5U3NjcTI1R01UU2k5SXI2dUs2TElzMkowQzBxRldzZnB3eVJCc1pFLVlyTk9ET0hNNzJGckFNdDRqT2puZ1Bqel8yQTEydEVOcGNRelI5Z3Y4VTU0b011QkFWSnNfTlJMZndZSEJVZE9JWV8tZTUyWmxhUXVlTHBheUU2bXJMVjlkN1phRGN3MEt2dnpCdHBfbEZXRUp3amN5aU05YlExV1NDT2VWenI1dFNTVXhQWDk4RDhKMUdB?oc=5)
+
+---
+
+### [Johnson & Johnson presenta datos a casi siete años que avalan la durabilidad de daratumumab en mieloma múltiple de nuevo diagnóstico - Gaceta Médica](https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0dCaWRIYVVBZHRDaFl5bFZ4OWpENzBFb2t5S0pIeU12Ny1MbU9pRk03R1lfZDdRWXNlY2x6S0ptQUYxd2xMVTIyRkt1THA2el9hMk1iT3lqSENocXZNWGFfNW9OcFNybDVCVHY4OUJ4YlpZYURsOGlWWHY5UUxfdmIxTktVc1BRNXdadkZybGFZdGJjQWFIaU5paE1QaXdBNGc4X09naE9pOEpwSDFxODhERko?oc=5)
+
+2026-12-16
+
+Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0dCaWRIYVVBZHRDaFl5bFZ4OWpENzBFb2t5S0pIeU12Ny1MbU9pRk03R1lfZDdRWXNlY2x6S0ptQUYxd2xMVTIyRkt1THA2el9hMk1iT3lqSENocXZNWGFfNW9OcFNybDVCVHY4OUJ4YlpZYURsOGlWWHY5UUxfdmIxTktVc1BRNXdadkZybGFZdGJjQWFIaU5paE1QaXdBNGc4X09naE9pOEpwSDFxODhERko?oc=5)
+
+---
+
+### [FDA amplía las opciones de tratamiento para pacientes con mieloma múltiple en recaída - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ0ZKWWlhT0hENlZ4eExhY2d4U2xmbkRuZ0t6YUotbzA3OWdvdFJNQ0FveVRxX2RkTWxNTnJhQml0c1B0czlTRnZkOUNTeHRZenBYLWppM0RCU29DM1JvMUZ5aE5NRlR5S3Z4bXpfVDZZZVVUZWN4akwzWlBaelp3WVJ6LVg1R2M2SHU2UnBTSmotekNEb1ZqSGJxOU1wMzN0U0xObGo1OHBMS3RFaWdSZXhOanJua0dZejR0Q25CODZ2cFFnc3JYMHZtZXBMU0pwTDJCOThCVGM3NFU4T2RZOURya0RrYnh1UUtUX9IB8gFBVV95cUxQN0lidXgtczFQN3dnTFhHVlItZ1gtbkNxMWtQR1k3ZndQWXFYRHZObGlPVEh2b1NydUhBZF91ZVgwTzk5WDlSTDhjWjhYMG84VnpJTTBITzctNF9SODlDSTN5aGFPcjB3cy1RTEJtNFY5LTZyNnRqRS1vMVZ4RzJ4enpzeWhDdkN5Sk1hZnhWdF9Eemxoa044T0tqczdKUW5WdHYxZElVUDNHZ3dRMklNZVpTZmNSNGxORE5kVmtqZ0JpLWdQd1gtMW5BQmx6WkpjN2ZoajVYX2NFX2RVenhyRFd3aWV0anJHamNaRGEzUklxdw?oc=5)
+
+2026-12-16
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQ0ZKWWlhT0hENlZ4eExhY2d4U2xmbkRuZ0t6YUotbzA3OWdvdFJNQ0FveVRxX2RkTWxNTnJhQml0c1B0czlTRnZkOUNTeHRZenBYLWppM0RCU29DM1JvMUZ5aE5NRlR5S3Z4bXpfVDZZZVVUZWN4akwzWlBaelp3WVJ6LVg1R2M2SHU2UnBTSmotekNEb1ZqSGJxOU1wMzN0U0xObGo1OHBMS3RFaWdSZXhOanJua0dZejR0Q25CODZ2cFFnc3JYMHZtZXBMU0pwTDJCOThCVGM3NFU4T2RZOURya0RrYnh1UUtUX9IB8gFBVV95cUxQN0lidXgtczFQN3dnTFhHVlItZ1gtbkNxMWtQR1k3ZndQWXFYRHZObGlPVEh2b1NydUhBZF91ZVgwTzk5WDlSTDhjWjhYMG84VnpJTTBITzctNF9SODlDSTN5aGFPcjB3cy1RTEJtNFY5LTZyNnRqRS1vMVZ4RzJ4enpzeWhDdkN5Sk1hZnhWdF9Eemxoa044T0tqczdKUW5WdHYxZElVUDNHZ3dRMklNZVpTZmNSNGxORE5kVmtqZ0JpLWdQd1gtMW5BQmx6WkpjN2ZoajVYX2NFX2RVenhyRFd3aWV0anJHamNaRGEzUklxdw?oc=5)
 
 ---
 

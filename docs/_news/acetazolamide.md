@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetazolamide. 10 indicaciones predichas."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamide?">
-<strong>Acetazolamide</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetazolamide</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Acetazolamide con la
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
 
 ### [Un niño superó una miocardiopatía con un corazón artificial y hoy juega al fútbol - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxVUx2LXNIUzRqU1B0b3U4c2xJeVpEeHlBeXNDTU5hTHQ3eFoyTVRnMV9SNWw0NURDU2lzXzB6ZEhOVkd5cE9KTGpXaGtHN0ROZG5NclEwUmNIQWVCSDJvcFF3NjJUM1RJRG9hQTZHTWl2a0VIaEpfTVJEdENqWnE2ank3cWVaVEIxbTNGOWFhNy1BcUU0REFwOTFaOTJWRHhvWW55Nll1WVJwMl9taUtfWnZhZTV4ekpGRFhwaG5xU3dOWmFSUtIBzgFBVV95cUxNblVzcGFMcm1tdG5ZY2NxZng2cWJOTmFrSzY4VnhXdzhLdEZPMF9fSVh1eF9Za19EZnBOLS16YVY1enZJaVo5Y2pYRHdLX3ZNbXNqdmoxNjhtczlyamVoSlZqQ1g1R292U1p6UzBOZ1pGWUZiOHg0UXd5eDdySXRlZjhsUk9wNnJ3aU1iZW5jOF9JU1dwVlNBWkoxTmx6eHpwOEpzTFp6S3pydnpWc213R0hoZkNPS2JkbGtZM2t0X0E5a0pzTHlDTXhSUXFHZw?oc=5)
 
@@ -91,6 +91,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmlCNk
 <span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5)
+
+---
+
+### [La miocardiopatía hipertrófica en una imagen: del sarcómero a la obstrucción](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUVmYVdLenYtc2JJZVZPeDQxUDQycHJJMjVmZVotUk04WDdOcjVlSk9pbGlyRm1wYTNnQjBlbVprXzhWMGllR3hpVUVRR1FROUtIbzE4YWgxREUwYTA3Q0N0c0tLX3oxcDhra3VqamJYaUsyRHJsYjE1NEVYb1J5aUE5TERDNHhLU2V2U0tjNXk5N0JTdVMyMC16N2JycE13QWFaTnY1SjVDZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUVmYVdLenYtc2JJZVZPeDQxUDQycHJJMjVmZVotUk04WDdOcjVlSk9pbGlyRm1wYTNnQjBlbVprXzhWMGllR3hpVUVRR1FROUtIbzE4YWgxREUwYTA3Q0N0c0tLX3oxcDhra3VqamJYaUsyRHJsYjE1NEVYb1J5aUE5TERDNHhLU2V2U0tjNXk5N0JTdVMyMC16N2JycE13QWFaTnY1SjVDZw?oc=5)
 
 ---
 

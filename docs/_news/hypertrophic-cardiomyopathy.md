@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)?">
-<strong>miocardiopatía hipertrófica (hypertrophic cardiomyopathy)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>miocardiopatía hipertrófica (hypertrophic cardiomyopathy)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía hiper
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica” - El Globalfarma](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5)
 
@@ -53,6 +53,14 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmlCNk
 2026-12-13
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5)
+
+---
+
+### [La miocardiopatía hipertrófica en una imagen: del sarcómero a la obstrucción](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUVmYVdLenYtc2JJZVZPeDQxUDQycHJJMjVmZVotUk04WDdOcjVlSk9pbGlyRm1wYTNnQjBlbVprXzhWMGllR3hpVUVRR1FROUtIbzE4YWgxREUwYTA3Q0N0c0tLX3oxcDhra3VqamJYaUsyRHJsYjE1NEVYb1J5aUE5TERDNHhLU2V2U0tjNXk5N0JTdVMyMC16N2JycE13QWFaTnY1SjVDZw?oc=5)
+
+2026-12-13
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUVmYVdLenYtc2JJZVZPeDQxUDQycHJJMjVmZVotUk04WDdOcjVlSk9pbGlyRm1wYTNnQjBlbVprXzhWMGllR3hpVUVRR1FROUtIbzE4YWgxREUwYTA3Q0N0c0tLX3oxcDhra3VqamJYaUsyRHJsYjE1NEVYb1J5aUE5TERDNHhLU2V2U0tjNXk5N0JTdVMyMC16N2JycE13QWFaTnY1SjVDZw?oc=5)
 
 ---
 

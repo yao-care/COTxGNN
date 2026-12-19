@@ -42,6 +42,26 @@ Esta página combina las indicaciones predichas por IA para Regorafenib con las 
 
 ## Noticias relacionadas (50)
 
+### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
+
+---
+
+### ["Me puse a llorar... me puse a vomitar": Basurean a Scarleth Cárdenas en un negocio y no les importó que tuviera cáncer - La Hora](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDg5b0JhdWxiLTYxQUk5VmNnRVdFT09mQkF3bXZtY2dHUDE2Q3V5LUYzdWtVd2x5aGRweE5zTjk4NEh4b29lY1U4OUpBZ09tc1lMQmVFVENjemZDN0Y5aG0tR2NEb0hTR1RUWE1BY0RscFpfd3g0Q0Uxa0pvYmljTnJfV2ZLZUJYdjZGZ1kwSDZwOVhwX0NqTW1YWlRXalIweHhnLVdVWnduRUxRdXAtZU5sd1hkbm1sLWlxTjdjUVJpM3VKSm92QWxwZnBYcjNrTW85SnBzSXpUc3k3WWpoQXBXX1NaMnphcTZVVw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Hora](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaDg5b0JhdWxiLTYxQUk5VmNnRVdFT09mQkF3bXZtY2dHUDE2Q3V5LUYzdWtVd2x5aGRweE5zTjk4NEh4b29lY1U4OUpBZ09tc1lMQmVFVENjemZDN0Y5aG0tR2NEb0hTR1RUWE1BY0RscFpfd3g0Q0Uxa0pvYmljTnJfV2ZLZUJYdjZGZ1kwSDZwOVhwX0NqTW1YWlRXalIweHhnLVdVWnduRUxRdXAtZU5sd1hkbm1sLWlxTjdjUVJpM3VKSm92QWxwZnBYcjNrTW85SnBzSXpUc3k3WWpoQXBXX1NaMnphcTZVVw?oc=5)
+
+---
+
 ### [Alertan que hay más de 12.000 trámites represados en el Invima de medicamentos para tratar el cáncer y otras enfermedades - Revista Semana](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMndzZS1WcUhjV2pNeWtQd1J3ZUNrV2VXaWhTWE5uRmJTOHp4TlZqSTRGWEhwRUNTZjJOaG1YNVY1UVIxbHVGT2k0T1pkS0x2SzVDTHQtREdnRGxYb2pqdkVwbXU4aC14U0hsd3pHWjhmVXNyaXhjUkt6aGNLVjhXMmFfTFV5a2tNQ2lOa2hYb0R4ZHo0Z3pELWcyYkY1T2lsOUt1YmRzbGN3bTRXdW5MdjlEMGNqUklObVR3NUY2Y3pTM1BIcG9qcVdqT084SGRoZk42NkxkTTFUdzBBU2NjN3dDVm8tWm5YaHhqeFBaQ0VmOURrcUwyWkhJaVh3Z9IBgwJBVV95cUxNMnNkR0ZZQmM5WVlYRXgyS3hVbElFZ3o4RTBTcWplX3RCTzNlc1F5SVF0VUhLNE5ER1FUd0VpbHJjWENFQ0ExWWRSOW85N013a0FTTmN4TlprdjZ5eUlZaVZMLWhhSElELWs0MUFmbTRWbEw1Tk1rWS1iRHNTQTJUYmZZOFRyeXFoRzhtQmNPSXRfZ1hBVUFablNzU2stOTB1a2NabDNQNmFwTUtzbGpTRUkxSUxfcldJM3Z4a0lsY3FNWFZOamtQMlhuaHpPQVFHaFRTZGRYR1M2a0RJU3hRamlQQU1Kel9WWVlkdG9VWGgwN3lteldwSHM5dU81aERkR0xr?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -519,26 +539,6 @@ Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckE2bHBWOWdfemU5RmY0Vy1wSmtSSHFZbFRjRTdYdFZoNzZSNzBMaVZhRzUxY05Zd2t4ZGtoQ3ZvelNPWHB2YUxhbUJOUnBiR0hTb0ktVmFPM19iakFDLUpUS1dFMHZkQkV3WVpPZExBWE13ZWl3TkhuNTJYS05CUTUzaHBENHd3cTRnNXg5QmVsa1lzcGtvQjdTZ2U0SGtZc2IzcHhhUEh2Zy0zRnI1cG4xbjhsNktkc01namVzS0VhQdIBxwFBVV95cUxQMHRmaVkyeTRoalNVZ2FQZXFtQUVPaVZ2TllSb3I3ZUVpV0JlUzRPVUExVi1xVjI2Vkx2T3E4VzdmQ09uTU55b2pjcHEtb29JZnZHVmtKN0RSRGJmNXA0VHpKX29FNm5UOWxCNDA2X0FmcldxdnJteENkQ1NicW9sMWl4MU4xeXR1YnpIOUw2a1NOSVduLVFpd1ByNjNMaXB1RE52NElvUkVJTVRJbW9qemVqd01EUmJpWm5YWG5meGd1eVd1U01N?oc=5)
-
----
-
-### [Cáncer, horóscopo del jueves 17 de diciembre de 2026: escucha antes de buscar soluciones](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG1HMm11WUhkMkhzamtpdFN0c0drY1NVUlAycl9QWmNyRzd4Sm1renNXVzIxM2JYQ0FRdUZxVTA3VzdZQWYxTUh1TDZyZWxYZEh5cWpDVElZd1hxd3piSDUtell1cWZfWEFxQmJRZkVyQ0FuWXQ3S0p0SkJHWkRHNGJWU1lSdDBtcC1OZnVadTJmUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Univision](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG1HMm11WUhkMkhzamtpdFN0c0drY1NVUlAycl9QWmNyRzd4Sm1renNXVzIxM2JYQ0FRdUZxVTA3VzdZQWYxTUh1TDZyZWxYZEh5cWpDVElZd1hxd3piSDUtell1cWZfWEFxQmJRZkVyQ0FuWXQ3S0p0SkJHWkRHNGJWU1lSdDBtcC1OZnVadTJmUQ?oc=5)
-
----
-
-### [Horóscopo 17 de diciembre de 2026 de Cáncer](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXBQd3h2T09YMFZPSENsMzNwSWtWTWxYcjhtRVpkT2lKY0Y2bWVQSlNhLS1vdThhaHRtcDQ0a3lGMUNMSmJSWWlhdkdUV094S0FxcHZ6YUc1MzJRUUlMX0hOcElPTFhXeXhFNVN0S1ZWVVlFQzRXdUp6NmRnOGp2cy1YYWZkWk5RcTVRRGxXa0I1VDVqRDI0YkR3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXBQd3h2T09YMFZPSENsMzNwSWtWTWxYcjhtRVpkT2lKY0Y2bWVQSlNhLS1vdThhaHRtcDQ0a3lGMUNMSmJSWWlhdkdUV094S0FxcHZ6YUc1MzJRUUlMX0hOcElPTFhXeXhFNVN0S1ZWVVlFQzRXdUp6NmRnOGp2cy1YYWZkWk5RcTVRRGxXa0I1VDVqRDI0YkR3?oc=5)
 
 ---
 
