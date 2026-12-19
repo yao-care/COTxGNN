@@ -92,6 +92,16 @@ Fuente: [Diario La Tribuna](https://news.google.com/rss/articles/CBMi9AFBVV95cUx
 
 ---
 
+### [Lindsey Vonn se somete a la extirpación de células cancerosas del párpado: «Se acabó el cáncer para mí - Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+---
+
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">anafilaxia</span>
@@ -422,6 +432,16 @@ Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG84MXhq
 
 ---
 
+### [MRNA Stock Rally On Track To Push Moderna’s Market Cap Above $100B After Merck Expands Bladder Cancer Vaccine Program](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Relación: “cancer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
+
+---
+
 ### [Un índice clínico muestra potencial para predecir el fracaso terapéutico en cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
@@ -519,26 +539,6 @@ Fuente: [Univision](https://news.google.com/rss/articles/CBMikgFBVV95cUxPMG1HMm1
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQXBQd3h2T09YMFZPSENsMzNwSWtWTWxYcjhtRVpkT2lKY0Y2bWVQSlNhLS1vdThhaHRtcDQ0a3lGMUNMSmJSWWlhdkdUV094S0FxcHZ6YUc1MzJRUUlMX0hOcElPTFhXeXhFNVN0S1ZWVVlFQzRXdUp6NmRnOGp2cy1YYWZkWk5RcTVRRGxXa0I1VDVqRDI0YkR3?oc=5)
-
----
-
-### [Un solo análisis de sangre para rastrear cien tipos de cáncer. ¿Está España preparada? - Artículo 14](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlZ6VlBPYW9vSHl1LTBESVUyREp2YTBIYkF4MTk0aUtQaGl6YVFtS2lFOVkxaG5qbEVISmRjcFlQMmNWajUyMmVNMkVMT3FPWGpEV2d6Q1VqdUl2WXQ5VllKclBOQU5tMFBxeTZ4MlhYMkNta0FiNXZIS0JhQkxXcWM5eElVMHJoSGZVNzVnMHBUQ0RsSTQtLWRDdGZDZDJYT1FMbGhrOE5GSUI4TktFTGhxdlV1bG9kSGxTV293RXVwbGZvMU9EeQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlZ6VlBPYW9vSHl1LTBESVUyREp2YTBIYkF4MTk0aUtQaGl6YVFtS2lFOVkxaG5qbEVISmRjcFlQMmNWajUyMmVNMkVMT3FPWGpEV2d6Q1VqdUl2WXQ5VllKclBOQU5tMFBxeTZ4MlhYMkNta0FiNXZIS0JhQkxXcWM5eElVMHJoSGZVNzVnMHBUQ0RsSTQtLWRDdGZDZDJYT1FMbGhrOE5GSUI4TktFTGhxdlV1bG9kSGxTV293RXVwbGZvMU9EeQ?oc=5)
-
----
-
-### [Horóscopo de hoy para Cáncer: 17 de diciembre de 2026 - El Litoral](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVfOElzVnRrYTRBY0l5MnQ5bV9iXzJGREhsZER5YTV6aXBaZFF0NE5IYkN4Rm1JODdQM0plTU91U3pVX1FSWFVxNGJ2aGFyT2Z6WElvaUFuaWpnVlRvV0dMZml1eVVieE8teUQ4OTVieG9nWWVFajRrdEdnVmtlcXJVWXRrZ2IyZkh1WTl6bjRLRVh3Tk1xLWRyaEo4b2sxZUhXRw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [El Litoral](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVfOElzVnRrYTRBY0l5MnQ5bV9iXzJGREhsZER5YTV6aXBaZFF0NE5IYkN4Rm1JODdQM0plTU91U3pVX1FSWFVxNGJ2aGFyT2Z6WElvaUFuaWpnVlRvV0dMZml1eVVieE8teUQ4OTVieG9nWWVFajRrdEdnVmtlcXJVWXRrZ2IyZkh1WTl6bjRLRVh3Tk1xLWRyaEo4b2sxZUhXRw?oc=5)
 
 ---
 

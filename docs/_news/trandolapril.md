@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>10 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [El examen que ayuda a detectar una enfermedad cardíaca silenciosa y peligrosa - Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">enfermedad cardíaca</span>
+
+<span class="news-basis">Relación: “enfermedad cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
+
+---
 
 ### [Marta Cobo, cardióloga: “La hinchazón de los tobillos puede ser una señal de insuficiencia cardíaca si va acompañada de falta de aire o de dificultad para respirar al acostarse” - La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL?oc=5)
 

@@ -124,6 +124,16 @@ Fuente: [Hospital Clínic Barcelona](https://news.google.com/rss/articles/CBMizA
 
 ---
 
+### [Lindsey Vonn se somete a la extirpación de células cancerosas del párpado: «Se acabó el cáncer para mí - Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+---
+
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">anafilaxia</span>
@@ -474,6 +484,16 @@ Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG84MXhq
 
 ---
 
+### [MRNA Stock Rally On Track To Push Moderna’s Market Cap Above $100B After Merck Expands Bladder Cancer Vaccine Program](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Relación: “cancer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
+
+---
+
 ### [Un índice clínico muestra potencial para predecir el fracaso terapéutico en cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
@@ -521,26 +541,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxQM2RmQ1
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
-
----
-
-### [Los trasplantados de médula reparten postales solidarias en el Chuac entre los pacientes de cáncer - La Voz de Galicia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmxJYTNyUmw0TnhZLWZIdTFtSFZwdTNqeGozYVB3ZWJ0YjcyZFNJZ3hHTmJPVXZOZkM0TDZnOGZfUG5DdENyWm9hOXd5bUhPbFhzVVJ1Ynhxd3NneHdzQy1vWFE4VXRJSmlDNUJaZEVmOFZaX3poUjBsVnBPU3NLaVNQZ0RrNmFxSVZLcXJiemhveUc3OXFDWTZxUlpySHRhNkk4MzJPTl9BaFlXM0pLTTluNUtxTDBMX05ETERSc08wODgxREQ5WlZNZkM4OXFxeFBHOGlRTmxHRDVMRlpnLWVWU3JEcndTcGpMcVkyNHdFQTNldmfSAZICQVVfeXFMUGRmN1JNalVtcmJUUTludGVUREJZZDZGXzNtUTBiSEEyMjNIY2VVWXZHNWJYZXRhWUtoa2pkYWVzWjJaS05QSjUzbXhJaUlsVUtJS01RVGVXblZBSWV5b0NwNFlncHQybDgyN2tKVlQ3b0hYZmpxUjJLYjBZaHJCVE93bTJjWEZ0dU5hZzgxaU8wVVBBWFBtOVp5eDZsWTI0Qk9PaHlzcHJxVkxLZ3hNRUpPZjU4TldfUy1zUkc0akpkTVBmYzRPeV9EZlJXVlZwTS1KV0g0WUtlbnVuNEd3eE5VNkhpWEJMbFNWcEF0ZXlJSmpENzNyckowdGlSNVFsb1JJSXROS1NQWXZMSkM4N2RzUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmxJYTNyUmw0TnhZLWZIdTFtSFZwdTNqeGozYVB3ZWJ0YjcyZFNJZ3hHTmJPVXZOZkM0TDZnOGZfUG5DdENyWm9hOXd5bUhPbFhzVVJ1Ynhxd3NneHdzQy1vWFE4VXRJSmlDNUJaZEVmOFZaX3poUjBsVnBPU3NLaVNQZ0RrNmFxSVZLcXJiemhveUc3OXFDWTZxUlpySHRhNkk4MzJPTl9BaFlXM0pLTTluNUtxTDBMX05ETERSc08wODgxREQ5WlZNZkM4OXFxeFBHOGlRTmxHRDVMRlpnLWVWU3JEcndTcGpMcVkyNHdFQTNldmfSAZICQVVfeXFMUGRmN1JNalVtcmJUUTludGVUREJZZDZGXzNtUTBiSEEyMjNIY2VVWXZHNWJYZXRhWUtoa2pkYWVzWjJaS05QSjUzbXhJaUlsVUtJS01RVGVXblZBSWV5b0NwNFlncHQybDgyN2tKVlQ3b0hYZmpxUjJLYjBZaHJCVE93bTJjWEZ0dU5hZzgxaU8wVVBBWFBtOVp5eDZsWTI0Qk9PaHlzcHJxVkxLZ3hNRUpPZjU4TldfUy1zUkc0akpkTVBmYzRPeV9EZlJXVlZwTS1KV0g0WUtlbnVuNEd3eE5VNkhpWEJMbFNWcEF0ZXlJSmpENzNyckowdGlSNVFsb1JJSXROS1NQWXZMSkM4N2RzUQ?oc=5)
-
----
-
-### [Faron comunica avances positivos tras su reunión de tipo D con la FDA sobre bexmarilimab en síndromes mielodisplásicos en recaída o refractarios - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">síndromes mielodisplásicos</span>
-
-<span class="news-basis">Relación: “síndromes mielodisplásicos” → indicación predicha «Síndrome mielodisplásico (myelodysplastic syndrome)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
 
 ---
 

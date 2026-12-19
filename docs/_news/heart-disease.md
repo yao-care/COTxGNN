@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre insuficiencia cardíaca (heart disease)"
+title: "Noticias sobre enfermedad cardíaca (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad cardíaca (heart disease). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
-# Noticias sobre insuficiencia cardíaca (heart disease)
+# Noticias sobre enfermedad cardíaca (heart disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia cardíaca (heart disease)?">
-<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad cardíaca (heart disease)?">
+<strong>enfermedad cardíaca (heart disease)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «insuficiencia cardíaca» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «enfermedad cardíaca» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia cardía
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
+
+### [El examen que ayuda a detectar una enfermedad cardíaca silenciosa y peligrosa - Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
+
+2026-12-14
+
+Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
+
+---
 
 ### [Marta Cobo, cardióloga: “La hinchazón de los tobillos puede ser una señal de insuficiencia cardíaca si va acompañada de falta de aire o de dificultad para respirar al acostarse” - La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL?oc=5)
 
