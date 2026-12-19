@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 21 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 22 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>22 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
 
 ### [Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
 
 2026-12-18
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
+
+---
+
+### [Baleares lidera el ránking nacional en tasa de mortalidad por hipertensión - Ultima Hora](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFR1cXFpZTdfLU5FYlg1S19sX0Q2aW51YW9LSHk4TjlZa2ZyaHl2SWhIRkxaZ1JOZ2hNeEtKODhfTmdkRjItNm9rUEVPdE0xaVJFaFZHY214a1BhcS1zUU5IcXItakpPTTNMVzkxYUVXMzYzWkZDVUJCZ3BUdzJieVI5VWlGTFRHTDBMZW0tckpzamlXTlptRkp0bzRiTWJHY2pFRWwzbHJpc3VTUzltdDk5RDk2TDNTOVZTY0g2SmNfV2ZxbXFWWHpR?oc=5)
+
+2026-12-18
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFR1cXFpZTdfLU5FYlg1S19sX0Q2aW51YW9LSHk4TjlZa2ZyaHl2SWhIRkxaZ1JOZ2hNeEtKODhfTmdkRjItNm9rUEVPdE0xaVJFaFZHY214a1BhcS1zUU5IcXItakpPTTNMVzkxYUVXMzYzWkZDVUJCZ3BUdzJieVI5VWlGTFRHTDBMZW0tckpzamlXTlptRkp0bzRiTWJHY2pFRWwzbHJpc3VTUzltdDk5RDk2TDNTOVZTY0g2SmNfV2ZxbXFWWHpR?oc=5)
 
 ---
 

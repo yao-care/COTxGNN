@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabine. 10 indicaciones predichas."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Fludarabine
@@ -474,6 +474,16 @@ Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG84MXhq
 
 ---
 
+### [Un índice clínico muestra potencial para predecir el fracaso terapéutico en cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
+
+---
+
 ### [Moderna y Merck anuncian resultados alentadores de vacuna de ARNm contra el cáncer de vejiga en ensayo clínico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
@@ -524,23 +534,13 @@ Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi9gFBVV95cUx
 
 ---
 
-### [Predicción del horóscopo para Cáncer hoy, jueves 17 de diciembre de 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
+### [Faron comunica avances positivos tras su reunión de tipo D con la FDA sobre bexmarilimab en síndromes mielodisplásicos en recaída o refractarios - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
 
-2026-12-17 <span class="news-indication-tag">cáncer</span>
+2026-12-17 <span class="news-indication-tag">síndromes mielodisplásicos</span>
 
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+<span class="news-basis">Relación: “síndromes mielodisplásicos” → indicación predicha «Síndrome mielodisplásico (myelodysplastic syndrome)» (L5)</span>
 
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
-
----
-
-### [Qué puede detectar (y qué no) el test de sangre del cáncer que avala Estados Unidos - EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clomipramine. 8 indicaciones predichas."
 permalink: /news/clomipramine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Clomipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clomipramine?">
-<strong>Clomipramine</strong> tiene actualmente <strong>38 noticias</strong> y 8 indicaciones predichas.
+<strong>Clomipramine</strong> tiene actualmente <strong>39 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Clomipramine con las
 <p><a href="{{ '/drugs/clomipramine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
 
 ### [CREDENCIAL DE ATENCIÓN PRIORITARIA PARA PERSONAS CON TEA, TDAH Y TOD](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEpoeVVxQkZIeGZjeFhpWGJ0OFZ3MmlRalotZHVtOUNtVy12ZlgxRG5ZM25ld3RlQ3QwR1RDYVRnbkE5SlhPczJCN2VpV0RaZ3had2lCQnQzMnJmLXhxY21JZlNLanNMVFM0TmV2M1JFQzBJTjZyN2xFV3I4SGxXSm9pdjNrcHNsdndtMzVvckJkNzdHb3pHSGhvQQ?oc=5)
 
@@ -109,6 +109,16 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkc
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
+
+---
+
+### [Advertencia moderna sobre salud mental - Parte 2: Trastornos de ansiedad causados ​​por imperfecciones personales y la autoinfligencia de emociones.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFsUzJlamNnMVJycjltSzZDZXpzQnJVN2U5cDl6WlZUX0dDRXJkeDdrS3c4LVZ1ZXYyamtLeW9abm9CNUxVZWVETXpfX2lCX0VMZXpaeXk2RE1SM1lRYzFnd1N3TElQZ25mbWdUd1RMTXRaUG5JMS0tUFhHWTNrelNYV3R5ODhRUnBuSzlLUktPMGFkNXQ2ZUFsYkNUSEhqTktxcTBHWGRxT0tQa3p4RVFQUnVIQmJzU01GOThlU0JJblJKYXpQbnJtcTR2dk5BQ2tfYy12cm5kN1JJTmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">trastornos de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSWFsUzJlamNnMVJycjltSzZDZXpzQnJVN2U5cDl6WlZUX0dDRXJkeDdrS3c4LVZ1ZXYyamtLeW9abm9CNUxVZWVETXpfX2lCX0VMZXpaeXk2RE1SM1lRYzFnd1N3TElQZ25mbWdUd1RMTXRaUG5JMS0tUFhHWTNrelNYV3R5ODhRUnBuSzlLUktPMGFkNXQ2ZUFsYkNUSEhqTktxcTBHWGRxT0tQa3p4RVFQUnVIQmJzU01GOThlU0JJblJKYXpQbnJtcTR2dk5BQ2tfYy12cm5kN1JJTmc?oc=5)
 
 ---
 

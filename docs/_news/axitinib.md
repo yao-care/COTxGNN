@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Axitinib. 4 indicaciones predichas."
 permalink: /news/axitinib/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Axitinib
@@ -418,6 +418,16 @@ Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG84MXhq
 
 ---
 
+### [Un índice clínico muestra potencial para predecir el fracaso terapéutico en cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
+
+2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L4)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
+
+---
+
 ### [Moderna y Merck anuncian resultados alentadores de vacuna de ARNm contra el cáncer de vejiga en ensayo clínico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
@@ -525,16 +535,6 @@ Fuente: [Artículo 14](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTlZ6
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L4)</span>
 
 Fuente: [El Litoral](https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVfOElzVnRrYTRBY0l5MnQ5bV9iXzJGREhsZER5YTV6aXBaZFF0NE5IYkN4Rm1JODdQM0plTU91U3pVX1FSWFVxNGJ2aGFyT2Z6WElvaUFuaWpnVlRvV0dMZml1eVVieE8teUQ4OTVieG9nWWVFajRrdEdnVmtlcXJVWXRrZ2IyZkh1WTl6bjRLRVh3Tk1xLWRyaEo4b2sxZUhXRw?oc=5)
-
----
-
-### [Un nuevo camino contra el cáncer, ¿nos acompañas? - Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMibEFVX3lxTE05MDBYcURrV294Wk53MzdWS0w5T0U4TldnRmt5NDFLcmZZaDVFQWlQRmZzd3B5akpWdkZqMXBucG5IUUxfUzk0UWk3OWxMcnliQk1zZENjTTVZc3dLT2R1R090c0VydnRScDZTdA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L4)</span>
-
-Fuente: [Asociación Española Contra el Cáncer](https://news.google.com/rss/articles/CBMibEFVX3lxTE05MDBYcURrV294Wk53MzdWS0w5T0U4TldnRmt5NDFLcmZZaDVFQWlQRmZzd3B5akpWdkZqMXBucG5IUUxfUzk0UWk3OWxMcnliQk1zZENjTTVZc3dLT2R1R090c0VydnRScDZTdA?oc=5)
 
 ---
 

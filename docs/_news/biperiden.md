@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Biperiden
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
+### [Nueva EPS reporta entrega de 15,5 millones de medicamentos con plan de choque](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMklXcUF3VUtjVExpMUM4Y25GTzdCQzEwZlJRMmhRelYzUmpwaEVWelZmZTVyX0tHcHVpdUJhNF9xeU5ZMVhkZmJPYnQ5Q2ZQUzlQOU1pUHJ1UUJ0eHI1aWJrekY3RXhoVW11WmtISGdlWWE1ZzFjaHpjaEQ2c0xENlhDZUJyZTg3NWZIWUl1UUlTVlU2akpzWnhGZHAxaXJxOWsyV2Yzcm80OW5WeDlNZUl3SG16MkV6dkZLSDJ30gG-AUFVX3lxTFBvbTVmSWdCOC15RlZCTXc5V1Z6SUo0Qzl4YXNVajRsV1pKVl9pZlAwV2FzVXpBWVd5NzNtN3B2aGR6T0lKR2lHbGtzLWRQVmhRMFB3QXU0cHFaQi1YNngtWFdwX0FvVXI1R1JnUk8zanNlTWJKV1lzQjJOeVh0TjdYdU9fbHMtcFo1OUlXX2wwZk9RUHhockhSSUdfWGNHbDVpdGdpUkJBVW9HMHNIZnpTM1h5RHJPRXZyRnBUNEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [LaRepublica.co](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMklXcUF3VUtjVExpMUM4Y25GTzdCQzEwZlJRMmhRelYzUmpwaEVWelZmZTVyX0tHcHVpdUJhNF9xeU5ZMVhkZmJPYnQ5Q2ZQUzlQOU1pUHJ1UUJ0eHI1aWJrekY3RXhoVW11WmtISGdlWWE1ZzFjaHpjaEQ2c0xENlhDZUJyZTg3NWZIWUl1UUlTVlU2akpzWnhGZHAxaXJxOWsyV2Yzcm80OW5WeDlNZUl3SG16MkV6dkZLSDJ30gG-AUFVX3lxTFBvbTVmSWdCOC15RlZCTXc5V1Z6SUo0Qzl4YXNVajRsV1pKVl9pZlAwV2FzVXpBWVd5NzNtN3B2aGR6T0lKR2lHbGtzLWRQVmhRMFB3QXU0cHFaQi1YNngtWFdwX0FvVXI1R1JnUk8zanNlTWJKV1lzQjJOeVh0TjdYdU9fbHMtcFo1OUlXX2wwZk9RUHhockhSSUdfWGNHbDVpdGdpUkJBVW9HMHNIZnpTM1h5RHJPRXZyRnBUNEE?oc=5)
+
+---
 
 ### [Nueva EPS entrega más de 15,5 millones de medicamentos con el 'Plan de Choque' nacional - La FM](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUtLdE1aaWtjY1ZDMmMwQnZ4Zk9vRVJQdnhEV3ZhTmI0OVgtMW5KdklzbnFPenA2bUVHTHh6NFphMzBCUzFfUkQ2NVRHNjlGbWNCcmZpZFdaamtzc1hVeU9OLTNCZ2ZuWXFUMkFWemZBYmNTbzh1MFRkeTZPT0E4MDJKSEtqcVdnSkJncU5BX3p2cFNCUktSWUZqeEhNOHpL0gGgAUFVX3lxTE9hdFUtT29oV05fRm5mdXVrT19mbHQzRUx5WGJoekp0Snpud0RTcFlsV3lVM3dwSmZzeGFxd0RpWm9VSHIzd0ZmV09jU1A4WHh5YTJocDZwUlh0ZWhlcklSR2JNcThPMkZhTkRjODFVYnVXUGZQWEl1SWZfVTNpYnpVSEdST0MtMFBTTm1sYWR0QUtYT1d5TlpvdGdMMzh5YkM?oc=5)
 
@@ -532,26 +552,6 @@ Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMisgFBVV95cUxNb2dw
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Publimotos](https://news.google.com/rss/articles/CBMijAFBVV95cUxNdDZMYnpydTRWTXNHTjduYk1fdFJ1Sll3bmZObm0wRnlaOHF2TjV2WE0xbnlDYWM4aWQyeXB3UmlsZDVvVGgzTDZJd2x4ZTlJbDBHTXVfS1UwMmJGQnR5Q0IyaEEzdkhNTTA0Q0FWcGxJTC1WRklmZHhDdVBMSXRPakQ0bU5mMklXQWNPRw?oc=5)
-
----
-
-### [Salud Hernández-Mora advierte el plan que tendría Petro para volver a ser presidente en 2034: “Enloqueció” - Revista Semana](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3d6QUZiU3E1cERiZ1gyQkJMbXQ1ay1KbFdabU00Y3RhVDBmc05seVJMQ2l1UGFaeFUtZXZYVHVZTF9YdWxSNEp6ekJuSU5NdUt6ZDN3aVNhb3lieDVUel8tdE93OVcwOFM3cFE2MUdaOUdqQkl1QnpQQTdLNDktbzBYNDBKSDRFV0JLaTJJR0VDajFvNzBzMnl5cEtDQUpGSk5pLVdWMHFpQ1VLY2lFR2xDWU42djBVMlN6R0h5anBoSjBwMHFBUEU2SS1mN1NZMVZNMEhBUm8ycFBmdkJTWmZqak0zUlJ5X3dwUWdMRlVMT1NacVBmdE4tS09NUdIBgwJBVV95cUxPSlA5a0p6X2VhWFpta2hmalJVb1lrWWlaVzd2a0wzb3UxNVdRVXVZUDlBUXdJWmJZR28wcjVDMVo4VWhRQ0lleHZwYWNpQjlJQ2FFeXFqRGlkSkotSV9iUzBCdFJIbmUyY0ZrdktWQkplcWdxS3JsWm5YN09yR2lULWhSVEw5ZGs4NmdXTUNWb19zSGtWM2hDSzhDZjNDQzNUSko3aTJTM0k2Slk1QnpuVkVPN3MtajhxZ2hLdlVOSlZCU0s3S2dXXzBsWld5cUN1ZE0wSFdfRU9RRzZXUk1PeFFzYWNZS1ZzOWlJU3hXZVlCdzd2Ty11ME44clZfaktFMXUw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPb3d6QUZiU3E1cERiZ1gyQkJMbXQ1ay1KbFdabU00Y3RhVDBmc05seVJMQ2l1UGFaeFUtZXZYVHVZTF9YdWxSNEp6ekJuSU5NdUt6ZDN3aVNhb3lieDVUel8tdE93OVcwOFM3cFE2MUdaOUdqQkl1QnpQQTdLNDktbzBYNDBKSDRFV0JLaTJJR0VDajFvNzBzMnl5cEtDQUpGSk5pLVdWMHFpQ1VLY2lFR2xDWU42djBVMlN6R0h5anBoSjBwMHFBUEU2SS1mN1NZMVZNMEhBUm8ycFBmdkJTWmZqak0zUlJ5X3dwUWdMRlVMT1NacVBmdE4tS09NUdIBgwJBVV95cUxPSlA5a0p6X2VhWFpta2hmalJVb1lrWWlaVzd2a0wzb3UxNVdRVXVZUDlBUXdJWmJZR28wcjVDMVo4VWhRQ0lleHZwYWNpQjlJQ2FFeXFqRGlkSkotSV9iUzBCdFJIbmUyY0ZrdktWQkplcWdxS3JsWm5YN09yR2lULWhSVEw5ZGs4NmdXTUNWb19zSGtWM2hDSzhDZjNDQzNUSko3aTJTM0k2Slk1QnpuVkVPN3MtajhxZ2hLdlVOSlZCU0s3S2dXXzBsWld5cUN1ZE0wSFdfRU9RRzZXUk1PeFFzYWNZS1ZzOWlJU3hXZVlCdzd2Ty11ME44clZfaktFMXUw?oc=5)
-
----
-
-### [Costa Rica: IICA presenta su plan de cooperación 2026-2030 - Noticias](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkVjZ1N0SGRZUW5zUEk5NG9zQWxob3ZxMnJiZzg5YlZ5U0ZhMzVlMWtoRWlXeWpYX2Jick4yVzRzRlRLNDQ1NGs5cloyeTZYVnJRMjRPVmFKRFNoNng5MDBHeFQtX0ttY25HZWxtS1MzdXVSTzloTVRDSF83LWlKdl84VFF3MzQ3WXZucmtZYUJwWVl2M3pJQ19WRWZXZFoxSVMyTUFxNEw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [3tres3.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkVjZ1N0SGRZUW5zUEk5NG9zQWxob3ZxMnJiZzg5YlZ5U0ZhMzVlMWtoRWlXeWpYX2Jick4yVzRzRlRLNDQ1NGs5cloyeTZYVnJRMjRPVmFKRFNoNng5MDBHeFQtX0ttY25HZWxtS1MzdXVSTzloTVRDSF83LWlKdl84VFF3MzQ3WXZucmtZYUJwWVl2M3pJQ19WRWZXZFoxSVMyTUFxNEw?oc=5)
 
 ---
 

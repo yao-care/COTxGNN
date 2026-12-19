@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entacapone. 10 indicaciones predichas."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Entacapone
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Entacapone con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
+### [Nueva EPS reporta entrega de 15,5 millones de medicamentos con plan de choque](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMklXcUF3VUtjVExpMUM4Y25GTzdCQzEwZlJRMmhRelYzUmpwaEVWelZmZTVyX0tHcHVpdUJhNF9xeU5ZMVhkZmJPYnQ5Q2ZQUzlQOU1pUHJ1UUJ0eHI1aWJrekY3RXhoVW11WmtISGdlWWE1ZzFjaHpjaEQ2c0xENlhDZUJyZTg3NWZIWUl1UUlTVlU2akpzWnhGZHAxaXJxOWsyV2Yzcm80OW5WeDlNZUl3SG16MkV6dkZLSDJ30gG-AUFVX3lxTFBvbTVmSWdCOC15RlZCTXc5V1Z6SUo0Qzl4YXNVajRsV1pKVl9pZlAwV2FzVXpBWVd5NzNtN3B2aGR6T0lKR2lHbGtzLWRQVmhRMFB3QXU0cHFaQi1YNngtWFdwX0FvVXI1R1JnUk8zanNlTWJKV1lzQjJOeVh0TjdYdU9fbHMtcFo1OUlXX2wwZk9RUHhockhSSUdfWGNHbDVpdGdpUkJBVW9HMHNIZnpTM1h5RHJPRXZyRnBUNEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [LaRepublica.co](https://news.google.com/rss/articles/CBMivgFBVV95cUxNMklXcUF3VUtjVExpMUM4Y25GTzdCQzEwZlJRMmhRelYzUmpwaEVWelZmZTVyX0tHcHVpdUJhNF9xeU5ZMVhkZmJPYnQ5Q2ZQUzlQOU1pUHJ1UUJ0eHI1aWJrekY3RXhoVW11WmtISGdlWWE1ZzFjaHpjaEQ2c0xENlhDZUJyZTg3NWZIWUl1UUlTVlU2akpzWnhGZHAxaXJxOWsyV2Yzcm80OW5WeDlNZUl3SG16MkV6dkZLSDJ30gG-AUFVX3lxTFBvbTVmSWdCOC15RlZCTXc5V1Z6SUo0Qzl4YXNVajRsV1pKVl9pZlAwV2FzVXpBWVd5NzNtN3B2aGR6T0lKR2lHbGtzLWRQVmhRMFB3QXU0cHFaQi1YNngtWFdwX0FvVXI1R1JnUk8zanNlTWJKV1lzQjJOeVh0TjdYdU9fbHMtcFo1OUlXX2wwZk9RUHhockhSSUdfWGNHbDVpdGdpUkJBVW9HMHNIZnpTM1h5RHJPRXZyRnBUNEE?oc=5)
+
+---
 
 ### [Nueva EPS entrega más de 15,5 millones de medicamentos con el 'Plan de Choque' nacional - La FM](https://news.google.com/rss/articles/CBMioAFBVV95cUxNRUtLdE1aaWtjY1ZDMmMwQnZ4Zk9vRVJQdnhEV3ZhTmI0OVgtMW5KdklzbnFPenA2bUVHTHh6NFphMzBCUzFfUkQ2NVRHNjlGbWNCcmZpZFdaamtzc1hVeU9OLTNCZ2ZuWXFUMkFWemZBYmNTbzh1MFRkeTZPT0E4MDJKSEtqcVdnSkJncU5BX3p2cFNCUktSWUZqeEhNOHpL0gGgAUFVX3lxTE9hdFUtT29oV05fRm5mdXVrT19mbHQzRUx5WGJoekp0Snpud0RTcFlsV3lVM3dwSmZzeGFxd0RpWm9VSHIzd0ZmV09jU1A4WHh5YTJocDZwUlh0ZWhlcklSR2JNcThPMkZhTkRjODFVYnVXUGZQWEl1SWZfVTNpYnpVSEdST0MtMFBTTm1sYWR0QUtYT1d5TlpvdGdMMzh5YkM?oc=5)
 
@@ -532,26 +552,6 @@ Fuente: [RFI](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTDFMRXJhSWVCZ
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMirwFBVV95cUxNa0tKcXNZcDVOcnA3RHBTOHJJS2x5ZmxWcWIwOVFaMVJpTE4xcXpQRlR1bTF3dTYtaHZqMWJ3VnNSdTRiYUVDVjFuQnJhUGJaOEFxbnNhQ2NQb1NwWUZ4Qmg4VHc4Q3dJSWN6cWtTRDRXNTR4OVFCQ19rQnJieXpDVXBPMG5aYmFsVXZ2OHdnMEFsMWRNdEdXcDdWdlVzcnYycl9SZ2ZSdEQ2RG5CTDhN?oc=5)
-
----
-
-### [Plan de salud de 120 días alcanza avances en contratación, mantenimiento y abasto de medicamentos](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5)
-
-2026-12-08 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [gamavisión](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWHJRc2Zjcm01MHdoUDU4bWRxZjJkYlVoSkhFZlI0Y20zcE9WZXMtVG1iYnhyR1BLUUsybmx0QXNnbjNtZng2SFBCY0xXeFlfUFVETjJubUgwdklhNDNDS2ZiQjg3QURzc195MXA3RGt1UUVITUVRc1dCODFnWTdMLWhUaDhtRk4wYUhaZU5zSDItZy04RC1mRWhkVkV3LWI0WGlTdmdnU0U3RUlqNnFVb3E1TFFLRVpwR2oxZ3h0Snl3X21tMnhF?oc=5)
-
----
-
-### [Plan Navidad 2026 refuerza seguridad en Nariño - Diario del Cauca](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX193NXoyVmJoeUR6VE95MDl5Yl9OVno1bkVfaUtZMWhGLTM3V2hoWVB6NVNtZW5La1RFV0lXb21YMW9iWWczTEIzOUxnMXF6RjFXOFB4TnJJUHFydS1KZnd1enFfc25GY2VZbXBSUHJaN3Z2T3RoQ29IekIzeTR0dzB4dlozOXRxaWpyQWJFRkdjaFU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Diario del Cauca](https://news.google.com/rss/articles/CBMikwFBVV95cUxNX193NXoyVmJoeUR6VE95MDl5Yl9OVno1bkVfaUtZMWhGLTM3V2hoWVB6NVNtZW5La1RFV0lXb21YMW9iWWczTEIzOUxnMXF6RjFXOFB4TnJJUHFydS1KZnd1enFfc25GY2VZbXBSUHJaN3Z2T3RoQ29IekIzeTR0dzB4dlozOXRxaWpyQWJFRkdjaFU?oc=5)
 
 ---
 

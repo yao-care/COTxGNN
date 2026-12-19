@@ -78,7 +78,7 @@
     {
       "url": "/news/alverine/",
       "title": "Noticias sobre Alverine",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/migraine-disorder/",
@@ -86,14 +86,14 @@
       "count": 18
     },
     {
-      "url": "/news/melancholia/",
-      "title": "Noticias sobre melancolía (melancholia)",
+      "url": "/news/anxiety-disorder/",
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
       "count": 7
     },
     {
-      "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
-      "count": 6
+      "url": "/news/melancholia/",
+      "title": "Noticias sobre melancolía (melancholia)",
+      "count": 7
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -349,7 +349,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Noticias sobre Baclofen",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -359,7 +359,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 3
+      "count": 5
     }
   ],
   "/drugs/bendamustine/": [
@@ -533,12 +533,12 @@
     {
       "url": "/news/busulfan/",
       "title": "Noticias sobre Busulfan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
-      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
-      "count": 1
+      "title": "Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)",
+      "count": 2
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -854,7 +854,7 @@
     {
       "url": "/news/clomipramine/",
       "title": "Noticias sobre Clomipramine",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -863,8 +863,8 @@
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
-      "count": 6
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
@@ -1560,12 +1560,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/fludarabine/": [
@@ -1590,14 +1590,14 @@
       "count": 3
     },
     {
-      "url": "/news/hyperthyroidism/",
-      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "url": "/news/myelodysplastic-syndrome/",
+      "title": "Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)",
       "count": 2
     },
     {
-      "url": "/news/myelodysplastic-syndrome/",
-      "title": "Noticias sobre Síndrome mielodisplásico (myelodysplastic syndrome)",
-      "count": 1
+      "url": "/news/hyperthyroidism/",
+      "title": "Noticias sobre Hipertiroidismo (hyperthyroidism)",
+      "count": 2
     }
   ],
   "/drugs/fludrocortisone/": [
@@ -1640,12 +1640,12 @@
     {
       "url": "/news/fluvoxamine/",
       "title": "Noticias sobre Fluvoxamine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/anxiety-disorder/",
-      "title": "Noticias sobre Trastorno de ansiedad (anxiety disorder)",
-      "count": 6
+      "title": "Noticias sobre trastornos de ansiedad (anxiety disorder)",
+      "count": 7
     },
     {
       "url": "/news/agoraphobia/",
@@ -1872,12 +1872,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 42
+      "count": 47
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 42
+      "count": 47
     }
   ],
   "/drugs/ioversol/": [
@@ -3218,12 +3218,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/intracerebral-hemorrhage/",

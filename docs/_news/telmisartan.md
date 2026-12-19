@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>32 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>33 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
 
 ### [Sanidad alerta de desabastecimiento de uno de los medicamentos más utilizados contra la hipertensión - 20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMizwFBVV95cUxQX2gwWmt5U2lrdVdrSURKV2xtdGJJTDdGNnR4R3ZoeE01eVgzc1A2Z1VoWHFNOTB1MlhlZEdKQXladHBJN2Q5MnI1ZFZJUkxEZDZ1dFlhT3M2TnRVMktpZjhiREFsUGFRXzJTLUpmYTNNS203WEQxVlRrRnk3ckFqVmpESU85c3M4LWhrZmtsaFJGbTdLSkc5OTVrT1NxNm5KNTB1V3NiS0xlRVQ4aEV5aWlMMVNSLWR3VUJnekVqZTdmN182ZG01ekxnSko5dWs?oc=5)
+
+---
+
+### [Baleares lidera el ránking nacional en tasa de mortalidad por hipertensión - Ultima Hora](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFR1cXFpZTdfLU5FYlg1S19sX0Q2aW51YW9LSHk4TjlZa2ZyaHl2SWhIRkxaZ1JOZ2hNeEtKODhfTmdkRjItNm9rUEVPdE0xaVJFaFZHY214a1BhcS1zUU5IcXItakpPTTNMVzkxYUVXMzYzWkZDVUJCZ3BUdzJieVI5VWlGTFRHTDBMZW0tckpzamlXTlptRkp0bzRiTWJHY2pFRWwzbHJpc3VTUzltdDk5RDk2TDNTOVZTY0g2SmNfV2ZxbXFWWHpR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [Ultima Hora](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUFR1cXFpZTdfLU5FYlg1S19sX0Q2aW51YW9LSHk4TjlZa2ZyaHl2SWhIRkxaZ1JOZ2hNeEtKODhfTmdkRjItNm9rUEVPdE0xaVJFaFZHY214a1BhcS1zUU5IcXItakpPTTNMVzkxYUVXMzYzWkZDVUJCZ3BUdzJieVI5VWlGTFRHTDBMZW0tckpzamlXTlptRkp0bzRiTWJHY2pFRWwzbHJpc3VTUzltdDk5RDk2TDNTOVZTY0g2SmNfV2ZxbXFWWHpR?oc=5)
 
 ---
 

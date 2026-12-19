@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 5 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (5)
+
+### [Ghazi Zaatari, experto en tabaquismo: “Se está intentando normalizar de nuevo el consumo y asociarlo con una imagen de glamour” - Noticias de Bariloche](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYXF6OE1jME1LbHQxeTdId1QwZk5WeGdKV09KZlp0N1ZlSTVBTFF3bV9XRE1WeGd4N1JVcjB2SGtpOGhXR2JhNklEMVh4NjhLOFFtSnZCTDZzWGNFbThfX3ItbzBpRGg5NkloaDk0OWtQYUdvVEo2V0w1OVlPaks5V0Rqa0tMYTBRdXRaTHFtZFJBZTg1NS1fRkNBTHc4UjhSS0FvX09pQmppUi1zTzRoS29vV3pOUmZqOHNqdzNZeXNxMTJ6UkNqZ0hRVlhwNFBRMzk2OFhkaHE2OVZ5bl83UnpabmgyRjVvV0JNQUhSU3hDUkxhckHSAfsBQVVfeXFMTzRQXzFBVGk0b3A3WXp6YmtDM1pndHBvdjlNR1ZMUkFhNl9vandJWHNDdmZGVFBnVDdtSVpxdnNTQkMtUmptbTd4LVlYNUhmRkFVTmsxdzVHdlZTemk4T1d2VXBIX1dhSWhwMWtOQzU5ZXhOcWE0Rl9FSk5wWVlWUXNNQVYxZEdORkZBYVhSZzVaWndNdmVRM1ROWnU5dTViMFp3eWNxdGliRmEtZVppNkFRTVY1MEVoaWRoVjZ5U1Q5SVZaWVRqV2M5U0lJbGJkWTN2MFFPWW1ISFlfbEc5SGJJVVhvU29BMG1YSDdLOFNENzJuNDRBSkxoMFU?oc=5)
+
+2026-12-17
+
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYXF6OE1jME1LbHQxeTdId1QwZk5WeGdKV09KZlp0N1ZlSTVBTFF3bV9XRE1WeGd4N1JVcjB2SGtpOGhXR2JhNklEMVh4NjhLOFFtSnZCTDZzWGNFbThfX3ItbzBpRGg5NkloaDk0OWtQYUdvVEo2V0w1OVlPaks5V0Rqa0tMYTBRdXRaTHFtZFJBZTg1NS1fRkNBTHc4UjhSS0FvX09pQmppUi1zTzRoS29vV3pOUmZqOHNqdzNZeXNxMTJ6UkNqZ0hRVlhwNFBRMzk2OFhkaHE2OVZ5bl83UnpabmgyRjVvV0JNQUhSU3hDUkxhckHSAfsBQVVfeXFMTzRQXzFBVGk0b3A3WXp6YmtDM1pndHBvdjlNR1ZMUkFhNl9vandJWHNDdmZGVFBnVDdtSVpxdnNTQkMtUmptbTd4LVlYNUhmRkFVTmsxdzVHdlZTemk4T1d2VXBIX1dhSWhwMWtOQzU5ZXhOcWE0Rl9FSk5wWVlWUXNNQVYxZEdORkZBYVhSZzVaWndNdmVRM1ROWnU5dTViMFp3eWNxdGliRmEtZVppNkFRTVY1MEVoaWRoVjZ5U1Q5SVZaWVRqV2M5U0lJbGJkWTN2MFFPWW1ISFlfbEc5SGJJVVhvU29BMG1YSDdLOFNENzJuNDRBSkxoMFU?oc=5)
+
+---
+
+### [Reino Unido financia un estudio de £2.8 millones sobre cómo las restricciones de vapeo podrían afectar el tabaquismo.](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVUpoTFV2QWtjMlJtWXhjZ0ZCUjhZRjZYTE92NjF0bkNhZkxTaTQwY1llSTgwZkJYNHBmTE5OWnR1T1VsR1JlMkZuaGEzTDk2cXB5UzAzZXdCaEpoMWEwUEJsLTFVSndzQllLSUNGRkk4WXo4TVFnSEJIUkw?oc=5)
+
+2026-12-17
+
+Fuente: [Vaping360](https://news.google.com/rss/articles/CBMifEFVX3lxTE8wVUpoTFV2QWtjMlJtWXhjZ0ZCUjhZRjZYTE92NjF0bkNhZkxTaTQwY1llSTgwZkJYNHBmTE5OWnR1T1VsR1JlMkZuaGEzTDk2cXB5UzAzZXdCaEpoMWEwUEJsLTFVSndzQllLSUNGRkk4WXo4TVFnSEJIUkw?oc=5)
+
+---
 
 ### [El CACOF reivindica el papel de la farmacia comunitaria en la prevención del tabaquismo - El Globalfarma](https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1JZZjF3eF9WYkpSZzlUcm1pQmNjT1JSS3NFMlo3UVRPaEpXRVROR2pydWJOYVc1aUlQWG9ORnVtWkhvdjdDamZQQ1FpR19JZEZZUGJnRHFWV0lIZjFkdkZybk5Ib2FYV1RZbnlUaE5sOG9HdHVtcEk0eC1aa3c5cG1FV0RMUFAtZkN5Rg?oc=5)
 
