@@ -349,7 +349,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Noticias sobre Baclofen",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -359,7 +359,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/bendamustine/": [
@@ -1526,12 +1526,17 @@
     {
       "url": "/news/fenticonazole/",
       "title": "Noticias sobre Fenticonazole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
       "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
       "count": 2
+    },
+    {
+      "url": "/news/herpetic-vulvovaginitis/",
+      "title": "Noticias sobre herpes genital (herpetic vulvovaginitis)",
+      "count": 1
     }
   ],
   "/drugs/flavoxate/": [
@@ -1872,12 +1877,12 @@
     {
       "url": "/news/iohexol/",
       "title": "Noticias sobre Iohexol",
-      "count": 47
+      "count": 48
     },
     {
       "url": "/news/anxiety/",
       "title": "Noticias sobre ansiedad (anxiety)",
-      "count": 47
+      "count": 48
     }
   ],
   "/drugs/ioversol/": [
@@ -2068,6 +2073,18 @@
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 12
+    }
+  ],
+  "/drugs/lidocaine/": [
+    {
+      "url": "/news/lidocaine/",
+      "title": "Noticias sobre Lidocaine",
+      "count": 2
+    },
+    {
+      "url": "/news/nephrotic-syndrome/",
+      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
+      "count": 2
     }
   ],
   "/drugs/lomitapide/": [
@@ -3269,12 +3286,17 @@
     {
       "url": "/news/terconazole/",
       "title": "Noticias sobre Terconazole",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/trichomonal-vulvovaginitis/",
       "title": "Noticias sobre tricomoniasis (trichomonal vulvovaginitis)",
       "count": 2
+    },
+    {
+      "url": "/news/herpetic-vulvovaginitis/",
+      "title": "Noticias sobre herpes genital (herpetic vulvovaginitis)",
+      "count": 1
     },
     {
       "url": "/news/vulvar-neoplasm/",

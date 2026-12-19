@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Baclofen?">
-<strong>Baclofen</strong> tiene actualmente <strong>36 noticias</strong> y 2 indicaciones predichas.
+<strong>Baclofen</strong> tiene actualmente <strong>37 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Baclofen con las úl
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
 
 ### [CREDENCIAL DE ATENCIÓN PRIORITARIA PARA PERSONAS CON TEA, TDAH Y TOD](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEpoeVVxQkZIeGZjeFhpWGJ0OFZ3MmlRalotZHVtOUNtVy12ZlgxRG5ZM25ld3RlQ3QwR1RDYVRnbkE5SlhPczJCN2VpV0RaZ3had2lCQnQzMnJmLXhxY21JZlNLanNMVFM0TmV2M1JFQzBJTjZyN2xFV3I4SGxXSm9pdjNrcHNsdndtMzVvckJkNzdHb3pHSGhvQQ?oc=5)
 
@@ -53,6 +53,16 @@ Fuente: [DataTrenque](https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEpoe
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMipwFBVV95cUxOM25IQzY3WFZ5aHBSTm1sdmM2U2oxdF9qd3dNMkhXS3dLOU5LLXFtRTlNU0t3N2NfaG92YTlpOEhtbktNb2Z6bmp3dUxudTY0bXJDaEtWcWF0R28xUENrWmQyZFRnMnQ0Zm16WVNYMEJfcWdpM1V5LVNSbm96NGtjdmpIbmlzZXdqa2hyTXc4MEEzbTJlWE1Zd3NyT3VFQkFtY3Q2ZVMxZ9IBpwFBVV95cUxOM25IQzY3WFZ5aHBSTm1sdmM2U2oxdF9qd3dNMkhXS3dLOU5LLXFtRTlNU0t3N2NfaG92YTlpOEhtbktNb2Z6bmp3dUxudTY0bXJDaEtWcWF0R28xUENrWmQyZFRnMnQ0Zm16WVNYMEJfcWdpM1V5LVNSbm96NGtjdmpIbmlzZXdqa2hyTXc4MEEzbTJlWE1Zd3NyT3VFQkFtY3Q2ZVMxZw?oc=5)
+
+---
+
+### [Ghazi Zaatari, experto en tabaquismo: “Se está intentando normalizar de nuevo el consumo y asociarlo con una imagen de glamour” - Radio Latina 107.1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUxXdjVpSkRnak1sdEtnTnp1MHA2MzFVa3VHMnkyMTZNMkJ4aUUzLW1hbGlaaVZ5dnN4UVpGSFVKbVVjRjhTa0tGVnMweEx5elFob1N0VTZWTXZMT2Y5VnFFTWxZQ1pFQlRRcmFpQjJtcGhBM0JaX0ptZlQ4RURyeUJUdjhCUlBtZW5velRIYS1UUnFOYmtpMzc1RjRpMlNETVpNQ0xCYzM4cEl5VklyVTQwdDNOOTE2d0NORHpDb2psMzdZeUItZXZ5U19nMjJBSjJCcXVmV25ILW8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUxXdjVpSkRnak1sdEtnTnp1MHA2MzFVa3VHMnkyMTZNMkJ4aUUzLW1hbGlaaVZ5dnN4UVpGSFVKbVVjRjhTa0tGVnMweEx5elFob1N0VTZWTXZMT2Y5VnFFTWxZQ1pFQlRRcmFpQjJtcGhBM0JaX0ptZlQ4RURyeUJUdjhCUlBtZW5velRIYS1UUnFOYmtpMzc1RjRpMlNETVpNQ0xCYzM4cEl5VklyVTQwdDNOOTE2d0NORHpDb2psMzdZeUItZXZ5U19nMjJBSjJCcXVmV25ILW8?oc=5)
 
 ---
 

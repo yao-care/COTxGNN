@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fenticonazole. 4 indicaciones predichas."
 permalink: /news/fenticonazole/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Fenticonazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fenticonazole?">
-<strong>Fenticonazole</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Fenticonazole</strong> tiene actualmente <strong>3 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,23 @@ Esta página combina las indicaciones predichas por IA para Fenticonazole con la
 <li>Vulvovaginitis tricomonásica (trichomonal vulvovaginitis)</li>
 <li>Vaginitis atrófica posmenopáusica (postmenopausal atrophic vaginitis)</li>
 <li>vulvitis</li>
-<li>herpetic vulvovaginitis</li>
+<li class="indication-matched">herpetic vulvovaginitis<span class="indication-tag">📰 herpes genital</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/fenticonazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Herpes genital: por qué es más común de lo que creés y cómo hablarlo con una nueva pareja - Sexualidad - ABC Color](https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">herpes genital</span>
+
+<span class="news-basis">Relación: “herpes genital” → indicación predicha «herpetic vulvovaginitis» (L5)</span>
+
+Fuente: [ABC Color](https://news.google.com/rss/articles/CBMizwFBVV95cUxNazV2U1VIRlBla2t4MkRrOUJpY3BvZ2ZQcFBRUHZEM0thTkVyWmtmMjlDbmxRc0JncWlacnBPQ1lYUk1XUmRFUXBtZ0gydjBOSXNoX3F4Qm1CTFVCRWFKYWtYdTQ1eWp0c19RaU1aa1laQ2phMm5CWEVtZFFxWjB5VERLTVQySUFrYnR5LXhaOWZicWtGbHNmRXg3OFF1Qk8xOGxIclNoZmZ0ZTVJY2JPZ1B1UDkwY1dzUVppWFoxUW9TOTEtQXM2X29ORVVzQjg?oc=5)
+
+---
 
 ### [Detectan a menor con tricomoniasis, enfermedad vinculada a la transmisión sexual - El Siglo de Torreón](https://news.google.com/rss/articles/CBMicEFVX3lxTFBiMFhDYjd2NjlWaVc1ZGh3MVMzU0ZpVG9GNVdvbFJsZjJQS19mRUhpVkxjNjJqMWpHYzJPUFlWZ1pwclN1YVBqSkwwVzExMmlFSWI0cTBFN2l1VG9YMVNwY0RWYlh4RFJ0Q2NyMjNKUlI?oc=5)
 
