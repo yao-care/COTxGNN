@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre metástasis (metastatic neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre metástasis (metastatic neoplasm). 15 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre metástasis (metastatic neoplasm). 16 noticias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre metástasis (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre metástasis (metastatic neoplasm)?">
-<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
+<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «metástasis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Antonio Morano esperó casi ocho meses antes del diagnóstico de cáncer con metástasis: "Esto está pasando más de lo que creemos" - Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
+
+2026-12-20
+
+Fuente: [Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
+
+---
 
 ### [Identifican una interacción celular clave que favorece la metástasis hepática en modelos preclínicos - Las Provincias](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5)
 

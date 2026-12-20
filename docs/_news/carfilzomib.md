@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carfilzomib?">
-<strong>Carfilzomib</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Carfilzomib</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Carfilzomib con las 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### ["Melanoma" de Jacqueline Goldberg: la visión más poética de este cáncer de piel - El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
+
+---
 
 ### [Datos clave: Moderna alcanza el umbral en cáncer de vejiga; Scotiabank ve potencial; éxito en melanoma en agosto](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
 

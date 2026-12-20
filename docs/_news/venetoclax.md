@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>23 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>24 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
+
+### [Antonio Morano esperó casi ocho meses antes del diagnóstico de cáncer con metástasis: "Esto está pasando más de lo que creemos" - Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
+
+---
 
 ### [Identifican una interacción celular clave que favorece la metástasis hepática en modelos preclínicos - Las Provincias](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUlM5OE4ycHVIc2NnbUFfN2Jqb3RuVndHeTkwVEdJZFRwc0xrREdGSEp2WV94Sk1aN0Q5bzdBNTVhUEsyb0pWZC1zTk1HVnJEUVFZMkx0akNaQ2ZQbGp3Z1d1U1RoOUNBSlZEV3FzRzVXV0lmUlVCbEZkZDV4WEIyd21DUVdIekprVnFXMlZtWmZ3TWUwcFN3ZG1IR1FFd3l1LXNLOWt5ZVkyQdIBrwFBVV95cUxNMldpSWxSXzBtUi1OZXcxaVhlNHhwNEVrTVh1bUxOVW9weU5jYlVQdy04OTliMjE2QWNOVmF6SVpHZExldnppQW83dGZvVDBGS3FHTkpVbzRoNHUtN1hBdV9uSkhZYS1Hb1B3ZFpJRlhtZnd6TzY1UVdJSExmNmJOOXRSMGRYajBmaGltUnctODNBODNQLU5vNXpTcHFrY0UxUHdmRXg3RFBjZ3l0MnZv?oc=5)
 

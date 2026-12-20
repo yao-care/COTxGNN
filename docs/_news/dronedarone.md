@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>29 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>30 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
+
+### [Las mujeres siguen teniendo mayor riesgo de morir por infarto e ictus que los hombres, incluso con un sistema sanitario universal - Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
+
+---
 
 ### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
 

@@ -44,6 +44,26 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [Cuál es el horóscopo de hoy 20 de diciembre de 2026 para los Cáncer](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEZNR1RSMlFkYWZYa0dJNDdYM3AwdkptMlNQbGNCMzVta18teVVGSGg0dmMzTW42TkRlcUIzQjVVM0VQVVRnNmJDYm9yY1pTSzhGSkFxWGxJWFFEc0ZFWVVFYXlhV2E0ZElFYUxXVzNJOXpwOFBqYkhRZHZpR2tnZU9Ec0JGVWFUQl9TdzMyRGg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEZNR1RSMlFkYWZYa0dJNDdYM3AwdkptMlNQbGNCMzVta18teVVGSGg0dmMzTW42TkRlcUIzQjVVM0VQVVRnNmJDYm9yY1pTSzhGSkFxWGxJWFFEc0ZFWVVFYXlhV2E0ZElFYUxXVzNJOXpwOFBqYkhRZHZpR2tnZU9Ec0JGVWFUQl9TdzMyRGg?oc=5)
+
+---
+
+### [Antonio Morano esperó casi ocho meses antes del diagnóstico de cáncer con metástasis: "Esto está pasando más de lo que creemos" - Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
+
+---
+
 ### [Invima aprobó nuevo tratamiento para pacientes con mieloma múltiple que no pueden recibir un trasplante - Noticias RCN](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOERvMFBBNFNzNExrcU43dUNDXzBidzhsZ3AtYUJsa21hQUM1aXUyQ0RMb2RaeDZKdzdJcm5iODhkamREdzZWTHdrY0hsVHhjMTIzX1ZJYWZ2ZFVTVTdtVWRpRnJ6MFlidGkxLXBQdGFkd1QtUDRvOWY5WDVNNTFtS1Jpajd5VW5QeTdXaG5pelJsMUg1RVh4VXRpQTc0aWtoVDNodkJDakJSV2lvYjI3M2dlZ3ozM1gxT01TSzUwNU5UbVNCSmtEUG9ENDYyai04MXpUMmJRTUxWbVBCUFRpQm1UV1ZnMGU2emNLTk1R0gHuAUFVX3lxTFBmMktDN093WDRCQzJtRlJFeVN1NTVwdXhtYXdFbC1KU2lzUEpLVmJIQWlOMGhReVUxSUtvNVBuMjE0dXJZck5xZldFMnhCeHFHdVJidldrbFJGeTVQYmYxNlNGQnctR015a0w4ZTlMYUZHNWhMSGRRWnExZWlNWG5jaEF4RDRSVzhRanU1SE1wTW80Vmo5dFVvTUlJS0JLUnhWR3BhXzdUb1dtZm0wNXlPdUprNlZpTHFEREk0dzlReEZ1VHFsU0djWDdnMG5nbEdJVFdJM2dUM3diT1JUdklsSGtlckNpd1ZFUHVyekE?oc=5)
 
 2026-12-20 <span class="news-indication-tag">mieloma múltiple</span>
@@ -124,6 +144,16 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGpEeV
 
 ---
 
+### ["Melanoma" de Jacqueline Goldberg: la visión más poética de este cáncer de piel - El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
+
+---
+
 ### [California identifica casos inusuales de cáncer infantil en Ladera Ranch - Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -191,6 +221,16 @@ Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d
 <span class="news-basis">Relación: “cancer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFNaaUZkd2xIdnRVNTFieTdEMzJGaTRRSld1VEkwSDBmLUZ0N3VYUTlEOF9ETjIyZEFkNzZweGlUdkdfd0d5ck5GSno3ZXhJMjYtaG1IbVJzVTVHS0FHZXBxQ1Z1VU02dVhhSzlkZzRCRWlhTl9aR2pGSXZvWEM5Q2xzVEw2OVdHTl9Lb3liamhwa3p3eUZxYzhsZE91dHZpV09UVEdBakdSSGI1VlpRckRjaFdiRzBsR0E?oc=5)
+
+---
+
+### [“¿Y?”: Scarleth Cárdenas reveló que tiene cáncer a un trabajador y su respuesta la hizo llorar](https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3ZpLVZrX1BNUTBnUmRrZGhjLW5OUWVVQ1VEVlNmYlV2S0x6VnFuMUxWdldTTlpXNnM0ZHJFYTR4akVHR0lzMVEzb0MyNjFYX1otTUltYlFxRnozSnM1NUJDVzNVdlE1OXNUV1B1cld0VlU0Y3BydEMtSGRxTS04ZG53TXFIa1VaaENqSVJIeklZQ0ZXXzlKbmc0ek9SbVhUMEFxMjNPRXRhVUl5Y2FGWlFpdG4tZ2czTlBMZ01fVTlPelRZWGVZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [www.elrancahuaso.cl](https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3ZpLVZrX1BNUTBnUmRrZGhjLW5OUWVVQ1VEVlNmYlV2S0x6VnFuMUxWdldTTlpXNnM0ZHJFYTR4akVHR0lzMVEzb0MyNjFYX1otTUltYlFxRnozSnM1NUJDVzNVdlE1OXNUV1B1cld0VlU0Y3BydEMtSGRxTS04ZG53TXFIa1VaaENqSVJIeklZQ0ZXXzlKbmc0ek9SbVhUMEFxMjNPRXRhVUl5Y2FGWlFpdG4tZ2czTlBMZ01fVTlPelRZWGVZ?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbVhiaVNKZGNPZmdoSkxnOUFjOTRzb0pfOXg0azV3Z1hIY2lTZHVMd1J3dTE1ZHNBSjBIOXZjcW5DZjFvSEhfOWcydHVRTjJZcEw4M2Zhd0VKS2pNUFJkcmFn?oc=5)
-
----
-
-### [Horóscopo de Cáncer hoy, viernes 18 de diciembre de 2026 - La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaWprVm4zczZCSnhyQm5UZVM4SEZtYjNtVTgtR1kwdHdKS05GZmpDOURKT2RUQU8zdW5rTVE1VWx0YVVrTlVrQzJ6Wkc1WVBEYXFCeDBfMUJON3RlZy1qcGFYd0Rxd28?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zaWprVm4zczZCSnhyQm5UZVM4SEZtYjNtVTgtR1kwdHdKS05GZmpDOURKT2RUQU8zdW5rTVE1VWx0YVVrTlVrQzJ6Wkc1WVBEYXFCeDBfMUJON3RlZy1qcGFYd0Rxd28?oc=5)
-
----
-
-### [Cáncer de colon antes de los 50: síntomas que no debes ignorar - El Planeta](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTN3VFM2NEQzSUlEbGZBeFNqN2dqcVNoU2FELXVLTHY3OTZ5Yi11bzVPb1h3MTlOZTlGYjlhUEdJbDNQYkpjaGtmMmdILUtuT3RxUTh1Qk5oempoaUhtX2k3eXc1cEVMeE9Oek01eFppRDdPV3ZnTV90bUFrbXJTLXJ2VVc0SHh3UVgwUDhWcWo1TGk5M0l3?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [El Planeta](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTN3VFM2NEQzSUlEbGZBeFNqN2dqcVNoU2FELXVLTHY3OTZ5Yi11bzVPb1h3MTlOZTlGYjlhUEdJbDNQYkpjaGtmMmdILUtuT3RxUTh1Qk5oempoaUhtX2k3eXc1cEVMeE9Oek01eFppRDdPV3ZnTV90bUFrbXJTLXJ2VVc0SHh3UVgwUDhWcWo1TGk5M0l3?oc=5)
-
----
-
-### [Autoridades sanitarias estatales identifican un conglomerado de cáncer en Ladera Ranch - Telemundo 52](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG96dTdNQmIzWEl2Skt3MGJJU3VqQm5Qblo4MFFsaWNoWXpJLWM3OWlOekVIZkZjcmlKdDgtME96LUxMMFMxVG9uSE1JeUdsanBwTTM0U3FyeUJxVUxLcXZ6UFkzRTF0NUhTdkJqdzhiajA2UERlUUs1aENYZ0ZadUJDV0dYbncxMDlNeXQzbWx3OWZPQkJGdVhzdkxsb0lyMEdROEhpZnJFV0dWRFpwWWJGMS1CUTNCOU0zb1NKS19GYmVnX09HLXJxLUlzdVZPemNtaNIB3AFBVV95cUxQX1ZwRm9RajR0dTVGQm1reGs3dlNydGVuUW9VSk1uVDlfRkp0OHF4Z3Y3cGJJVERBTjlTdVhEWnJsYnVHai1weXpuUlFvQUhTWVd1WkpuY0NPMUpkVVNZVUFFckI4Ni1HUHYtOUhkekRzSDFVQkJpQ0JtbTNNeV9fRUg5RV93MktFMks0NDdIR0xrcm1nUUxPSDl2Z3JSRHdkcVNZNjZjSEhudXJBY281dWFYT3hlLTExUlE0c0xKcUhRLVNRbEVSaEFiZXpDQXVjVkVza0VwRlN1Mkhi?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Telemundo 52](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRG96dTdNQmIzWEl2Skt3MGJJU3VqQm5Qblo4MFFsaWNoWXpJLWM3OWlOekVIZkZjcmlKdDgtME96LUxMMFMxVG9uSE1JeUdsanBwTTM0U3FyeUJxVUxLcXZ6UFkzRTF0NUhTdkJqdzhiajA2UERlUUs1aENYZ0ZadUJDV0dYbncxMDlNeXQzbWx3OWZPQkJGdVhzdkxsb0lyMEdROEhpZnJFV0dWRFpwWWJGMS1CUTNCOU0zb1NKS19GYmVnX09HLXJxLUlzdVZPemNtaNIB3AFBVV95cUxQX1ZwRm9RajR0dTVGQm1reGs3dlNydGVuUW9VSk1uVDlfRkp0OHF4Z3Y3cGJJVERBTjlTdVhEWnJsYnVHai1weXpuUlFvQUhTWVd1WkpuY0NPMUpkVVNZVUFFckI4Ni1HUHYtOUhkekRzSDFVQkJpQ0JtbTNNeV9fRUg5RV93MktFMks0NDdIR0xrcm1nUUxPSDl2Z3JSRHdkcVNZNjZjSEhudXJBY281dWFYT3hlLTExUlE0c0xKcUhRLVNRbEVSaEFiZXpDQXVjVkVza0VwRlN1Mkhi?oc=5)
-
----
-
-### [Liga Contra el Cáncer aliada fundamental del Tolima para fortalecer el Modelo RUTH - Tolima Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXFFQzFvLUxHamdwTXVSVHJBc3ZhYmwyZkxPMVV4OXlVNG9RcEdNVFpHeUd2TnNGcmN0Q1g0a3FQMzgzTDBWWVN6WGRsWVRyVGRRbVdzM2lFY3QxUlh6VnFtTlN5MUhhSWtsSEJpM3pYbXVtdFpydVh2U3hoanFxQk5XUXc1bGlSbVA2djRkeTFkdnkydWpDdnBYemhmVS1NR1VVejVQcy1McnpL?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Tolima Online](https://news.google.com/rss/articles/CBMirAFBVV95cUxQUXFFQzFvLUxHamdwTXVSVHJBc3ZhYmwyZkxPMVV4OXlVNG9RcEdNVFpHeUd2TnNGcmN0Q1g0a3FQMzgzTDBWWVN6WGRsWVRyVGRRbVdzM2lFY3QxUlh6VnFtTlN5MUhhSWtsSEJpM3pYbXVtdFpydVh2U3hoanFxQk5XUXc1bGlSbVA2djRkeTFkdnkydWpDdnBYemhmVS1NR1VVejVQcy1McnpL?oc=5)
 
 ---
 

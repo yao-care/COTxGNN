@@ -675,12 +675,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Noticias sobre Carfilzomib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/melanoma/",
       "title": "Noticias sobre melanoma",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cefalotin/": [
@@ -1330,12 +1330,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 29
+      "count": 30
     }
   ],
   "/drugs/duloxetine/": [
@@ -2333,6 +2333,18 @@
       "count": 1
     }
   ],
+  "/drugs/miglustat/": [
+    {
+      "url": "/news/miglustat/",
+      "title": "Noticias sobre Miglustat",
+      "count": 2
+    },
+    {
+      "url": "/news/metachromatic-leukodystrophy/",
+      "title": "Noticias sobre leucodistrofia metacromática (metachromatic leukodystrophy)",
+      "count": 2
+    }
+  ],
   "/drugs/milrinone/": [
     {
       "url": "/news/milrinone/",
@@ -2545,7 +2557,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -3542,12 +3554,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Noticias sobre metástasis (metastatic neoplasm)",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
