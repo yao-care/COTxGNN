@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cyclosporine. 7 indicaciones predichas."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cyclosporine?">
-<strong>Cyclosporine</strong> tiene actualmente <strong>6 noticias</strong> y 7 indicaciones predichas.
+<strong>Cyclosporine</strong> tiene actualmente <strong>7 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Cyclosporine con las
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+---
 
 ### [Penélope Cruz revela que temió morir durante el rodaje de ‘La bola negra’ por posible aneurisma cerebral - El Universo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMXpkU0cwMFFDaVFQa2hGR2JvTkV6NFR5U1pfaTZycFdtOXNfd1lKRFd4RXlBbEM4WkFLTU4tT0FOZi1RQU1OMHRwRnQ4QW1mcmtvdlIyNlBLWjh0QkJBVGZzVXV2UWNURHBxUERLeHd1cm5CVEQ5UlBsWTM1SE4wRTdtalVpdE02eXZyeGlCYnJRcUUydGZmc2FHSldLRTgxb0EyYkJ5NUoxX1RfazV6aHkyNHA1ckJNeFB1cnYzQ21mb3dBY2pDeHdMOUhTLUN0VkxVQTJNMV9kZlBrUFNuNy1fRXdmSGRCNkJCNldB0gGCAkFVX3lxTFBOVnk4bWoxVTNackVsUzVkNE5oUmhkLTRhU2NxTVQ0TEJuaUhsQ0kzaW1Ncm5zdUI2NktQV0U4NjZ1Wll3NGRlVzh6eU00QW9BSWFHc1B6YVZ3cVNJd3duLUtiUGlPYlgxNjNKajluZDhXVWFzblMwbUJjb2ZlRlBadVRkRFN4cGU2OF9YSE83VmlrYmFLVUFJSGZLalZjYThOSlpZSWNJYmNsZjNEQVFrSWI2MkEtMFpjUVJzbkE4eG1JZjRVYnZFMnBRTy0yNHkxc3d4QTJIR2RrQkFGRWF5UEVoVjJ2Wm9RMHJzZWF6MUJIM2tRMWRvWG5wNjZKWnN0UQ?oc=5)
 

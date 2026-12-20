@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre aneurisma cerebral (brain aneurysm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre aneurisma cerebral (brain aneurysm). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre aneurisma cerebral (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre aneurisma cerebral (brain aneurysm)?">
-<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>aneurisma cerebral (brain aneurysm)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «aneurisma cerebral» 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+2026-12-17
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+---
 
 ### [Penélope Cruz revela que temió morir durante el rodaje de ‘La bola negra’ por posible aneurisma cerebral - El Universo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMXpkU0cwMFFDaVFQa2hGR2JvTkV6NFR5U1pfaTZycFdtOXNfd1lKRFd4RXlBbEM4WkFLTU4tT0FOZi1RQU1OMHRwRnQ4QW1mcmtvdlIyNlBLWjh0QkJBVGZzVXV2UWNURHBxUERLeHd1cm5CVEQ5UlBsWTM1SE4wRTdtalVpdE02eXZyeGlCYnJRcUUydGZmc2FHSldLRTgxb0EyYkJ5NUoxX1RfazV6aHkyNHA1ckJNeFB1cnYzQ21mb3dBY2pDeHdMOUhTLUN0VkxVQTJNMV9kZlBrUFNuNy1fRXdmSGRCNkJCNldB0gGCAkFVX3lxTFBOVnk4bWoxVTNackVsUzVkNE5oUmhkLTRhU2NxTVQ0TEJuaUhsQ0kzaW1Ncm5zdUI2NktQV0U4NjZ1Wll3NGRlVzh6eU00QW9BSWFHc1B6YVZ3cVNJd3duLUtiUGlPYlgxNjNKajluZDhXVWFzblMwbUJjb2ZlRlBadVRkRFN4cGU2OF9YSE83VmlrYmFLVUFJSGZLalZjYThOSlpZSWNJYmNsZjNEQVFrSWI2MkEtMFpjUVJzbkE4eG1JZjRVYnZFMnBRTy0yNHkxc3d4QTJIR2RrQkFGRWF5UEVoVjJ2Wm9RMHJzZWF6MUJIM2tRMWRvWG5wNjZKWnN0UQ?oc=5)
 

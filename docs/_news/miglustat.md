@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Miglustat?">
-<strong>Miglustat</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Miglustat</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Miglustat con las ú
 <p><a href="{{ '/drugs/miglustat/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [Los farmacéuticos reconocen una terapia génica para tratar la leucodistrofia metacromática como el medicamento más innovador de 2026](https://news.google.com/rss/articles/CBMiigJBVV95cUxNWFZubjF5YWRUVlkyNVFtMWRzM1hmU0Z4TmRqMnNRbWJaMTBhOW1ROHl2M0JybmEyRjRjUUZTTWF5M1RubXhBN3NEWmNLQnVFZUlVS1RmZHloN0RTSnlpdEczbFNGZGRBS1hRb0djR3UySE9ta1BEbFhpd3dRZlFOUENfZDBHV0pIY3lrWHNxMDBuUkcwMnB6SXJLYld1TVBrclpJME45cG9aT2pfQU5oRHBxc0FaZURkWHV5SXYtUjRESkVqQl9fS2NzQmEwcS1GVURXSTdodGVhX0ttNmNTa3REYWJ2MFVfNTZfeFF2UnJfVDlTeUxwMFlzeDk3ZDV6NkxhWUcxLUdSUQ?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Miglustat con las ú
 <span class="news-basis">Relación: “leucodistrofia metacromática” → indicación predicha «metachromatic leukodystrophy» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMiigJBVV95cUxNWFZubjF5YWRUVlkyNVFtMWRzM1hmU0Z4TmRqMnNRbWJaMTBhOW1ROHl2M0JybmEyRjRjUUZTTWF5M1RubXhBN3NEWmNLQnVFZUlVS1RmZHloN0RTSnlpdEczbFNGZGRBS1hRb0djR3UySE9ta1BEbFhpd3dRZlFOUENfZDBHV0pIY3lrWHNxMDBuUkcwMnB6SXJLYld1TVBrclpJME45cG9aT2pfQU5oRHBxc0FaZURkWHV5SXYtUjRESkVqQl9fS2NzQmEwcS1GVURXSTdodGVhX0ttNmNTa3REYWJ2MFVfNTZfeFF2UnJfVDlTeUxwMFlzeDk3ZDV6NkxhWUcxLUdSUQ?oc=5)
+
+---
+
+### [Una terapia génica para tratar la leucodistrofia metacromática, considerado por los farmacéuticos el medicamento más innovador de 2026](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUVTb1RpMGpYVTlYc21WSDFqekRvZW80ZkZwVlBNYlVXWWxsSXpPbE02Nzl2UHpoWjB6SzRQNkd3bHpEQ2VFUFZsd3JLaGZBa25hZ0ZxUElnZmpjVktyWExHNjAwRmJhWTRkU05kNWkwcy1ra2FzMXBwOTAtVXliV19BcVl4bzVVTmdvaUd3MGpBb29rOTdJOU1Lc2k4T0RtNlVzel9Va2hLa2NPTFlvdEtEVmxzeXdVa3FTd1JhTlhSTnNaQ05Jeg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">leucodistrofia metacromática</span>
+
+<span class="news-basis">Relación: “leucodistrofia metacromática” → indicación predicha «metachromatic leukodystrophy» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUVTb1RpMGpYVTlYc21WSDFqekRvZW80ZkZwVlBNYlVXWWxsSXpPbE02Nzl2UHpoWjB6SzRQNkd3bHpEQ2VFUFZsd3JLaGZBa25hZ0ZxUElnZmpjVktyWExHNjAwRmJhWTRkU05kNWkwcy1ra2FzMXBwOTAtVXliV19BcVl4bzVVTmdvaUd3MGpBb29rOTdJOU1Lc2k4T0RtNlVzel9Va2hLa2NPTFlvdEtEVmxzeXdVa3FTd1JhTlhSTnNaQ05Jeg?oc=5)
 
 ---
 

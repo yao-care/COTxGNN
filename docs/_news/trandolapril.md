@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>14 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (14)
+
+### [Insuficiencia cardíaca: cuáles son los síntomas y cómo la inteligencia artificial ayuda a detectarla antes - El Litoral](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMTZNb1pHTnl5d1ptRkswNmhZYklSbXZxNTg1dndidmtpV3hGZUN2N29VaG1YQjM1NnJ2a1p3aXJiZTVILTg4VldzbHg2Ti1XcFZHSkgzbnF3cHMtdDBrZm8tdHVqMU1rNGVycTR1SVFZbUNlLUJBUW5lM2FDNVNGRXhtaG5pUGVGZHI3ZXMtbWlISUdLLXdtNFJMX28wWDNKZmlFejZfOG1nV3VSTWFoalFoTVhPNndxMkhJek9nMXdxNTg0QnZYNjFvOU95UkdNNi1iQUx6aXVsa0V1d29FUTZPQm1CQUwtRTFVcTMtMjJZVjh0VUVTUWZfRzNIcmFjaHV6M1hIS2F2VDZETnlqLUd5ZGNIdzYtYk0wQXdEMzh1Sm53bjBXQTZtbw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [El Litoral](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMTZNb1pHTnl5d1ptRkswNmhZYklSbXZxNTg1dndidmtpV3hGZUN2N29VaG1YQjM1NnJ2a1p3aXJiZTVILTg4VldzbHg2Ti1XcFZHSkgzbnF3cHMtdDBrZm8tdHVqMU1rNGVycTR1SVFZbUNlLUJBUW5lM2FDNVNGRXhtaG5pUGVGZHI3ZXMtbWlISUdLLXdtNFJMX28wWDNKZmlFejZfOG1nV3VSTWFoalFoTVhPNndxMkhJek9nMXdxNTg0QnZYNjFvOU95UkdNNi1iQUx6aXVsa0V1d29FUTZPQm1CQUwtRTFVcTMtMjJZVjh0VUVTUWZfRzNIcmFjaHV6M1hIS2F2VDZETnlqLUd5ZGNIdzYtYk0wQXdEMzh1Sm53bjBXQTZtbw?oc=5)
+
+---
+
+### [Miguel Solla, internista: «El shock cardiogénico es la presentación más grave de toda insuficiencia cardíaca» - La Voz de Galicia](https://news.google.com/rss/articles/CBMinwJBVV95cUxOT3hubDc1bUtrZTF2SkRTWjg4Zmh4cU5FLWhOTVV1OVlLNXNJZ0tYZkZUdE16NUVHTXRXdS13bk9waVlMMGZ4Mk12UlVFSV8zR1dEZzU1bUstbC1jWEhCV3BCMFRGZzZRNHlRazA5S2s3eWJVb3A1aDNZX3drWHkyZ25RSXViWjlxNW5ydHhEWU0tLTM3bnUzUVoxWFczZmV0Vmpkc1JZSnRDSkthMVdPb2V6YkRta1YtUXZYOEY0Zy1tQ3h4U2k1dmtMM0dWVmVYT0Z4YmtON3pzTEN2Wm4yaDJNWkFOaEZmYkh5ZWh5cHZ2MUhXZF9NUEhfdG82Rjc2ZS1obElWTVZicEJpMkUxVUtmY19EdHF2Qk9HUFp5RdIBpAJBVV95cUxQM2gtMlhmVEpDYzhTT0pYaFA2Q2M1VzZ5dnpZOWFfd05lNlc2d1NDM1JYeVpURVY3R3RXSkg4aVRFYlJRZ3F1S19vd0NqUmtCRDJlS0VVaWtVblNrX1gtVFdPcE9IYWlrTVFEU0doNDk1T2tQdGk5c0o5UTZxS29vanBGOF9fa254SThYRG12NWdTLTJFQUpEODdPLVdQaDluRGNJb18wYkdfeWZ1NXUwcEZGOGVzbGp0RVJxcFktY1NleGxtNFdNYzdfMHNDUENQMElOU3RvVVoyS2Z5ek5Oa1l0ZVRQNDhaTl9INEFvbXhxem1yWG9WU3FKT3Z1LW5VSjVUQV9jZHd1eTBDNzcxc0pURXdjN1ZweXVVdnFSZVRDdHZH?oc=5)
+
+2026-12-19 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMinwJBVV95cUxOT3hubDc1bUtrZTF2SkRTWjg4Zmh4cU5FLWhOTVV1OVlLNXNJZ0tYZkZUdE16NUVHTXRXdS13bk9waVlMMGZ4Mk12UlVFSV8zR1dEZzU1bUstbC1jWEhCV3BCMFRGZzZRNHlRazA5S2s3eWJVb3A1aDNZX3drWHkyZ25RSXViWjlxNW5ydHhEWU0tLTM3bnUzUVoxWFczZmV0Vmpkc1JZSnRDSkthMVdPb2V6YkRta1YtUXZYOEY0Zy1tQ3h4U2k1dmtMM0dWVmVYT0Z4YmtON3pzTEN2Wm4yaDJNWkFOaEZmYkh5ZWh5cHZ2MUhXZF9NUEhfdG82Rjc2ZS1obElWTVZicEJpMkUxVUtmY19EdHF2Qk9HUFp5RdIBpAJBVV95cUxQM2gtMlhmVEpDYzhTT0pYaFA2Q2M1VzZ5dnpZOWFfd05lNlc2d1NDM1JYeVpURVY3R3RXSkg4aVRFYlJRZ3F1S19vd0NqUmtCRDJlS0VVaWtVblNrX1gtVFdPcE9IYWlrTVFEU0doNDk1T2tQdGk5c0o5UTZxS29vanBGOF9fa254SThYRG12NWdTLTJFQUpEODdPLVdQaDluRGNJb18wYkdfeWZ1NXUwcEZGOGVzbGp0RVJxcFktY1NleGxtNFdNYzdfMHNDUENQMElOU3RvVVoyS2Z5ek5Oa1l0ZVRQNDhaTl9INEFvbXhxem1yWG9WU3FKT3Z1LW5VSjVUQV9jZHd1eTBDNzcxc0pURXdjN1ZweXVVdnFSZVRDdHZH?oc=5)
+
+---
+
+### [Inteligencia artificial, nuevas terapias y diagnóstico precoz transforman el abordaje de la insuficiencia cardíaca - Panama 24 Horas](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlJIdkJrb1RCajNReUo5N3o1YnZhbzdJTWUtOFl2Unlaa2JrRGR5Mk5ycjByVF85YkRyc3pPMDlsR2h3SUpKdlNUQzVDbnNMUDlKYW96N0g0YW93OEpMRVVoUndHa29SZm9idEVDcDA3Z014SmJhd2dPV21wdFVUc3k2SmdwaF9jeWFjTE8yNm5PMDR2YUxrMF9pTzNHRjRjRGs1eG51Zndhd0c5b3h3c1NrYw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Panama 24 Horas](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlJIdkJrb1RCajNReUo5N3o1YnZhbzdJTWUtOFl2Unlaa2JrRGR5Mk5ycjByVF85YkRyc3pPMDlsR2h3SUpKdlNUQzVDbnNMUDlKYW96N0g0YW93OEpMRVVoUndHa29SZm9idEVDcDA3Z014SmJhd2dPV21wdFVUc3k2SmdwaF9jeWFjTE8yNm5PMDR2YUxrMF9pTzNHRjRjRGs1eG51Zndhd0c5b3h3c1NrYw?oc=5)
+
+---
 
 ### [El examen que ayuda a detectar una enfermedad cardíaca silenciosa y peligrosa - Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
 
