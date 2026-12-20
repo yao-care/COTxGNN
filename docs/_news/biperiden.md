@@ -164,16 +164,6 @@ Fuente: [NTN24](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzF2c2lrSmF
 
 ---
 
-### [Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
-
----
-
 ### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">PLAN</span>
@@ -181,6 +171,16 @@ Fuente: [Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
+
+---
+
+### [Autodiagnóstico del TDAH en redes sociales: riesgos y consecuencias para la salud mental - Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Diario La Hora](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQT1Bja0ZidjFwNTgtUm0zcGxpSE1LOUJzcVl0amNtRVE4bEhUYTNTZnZBVmxVRnNCekxyUUFLM0dqR2IxejdxYWxqNHZpbFdKNTFvSHZ3YmlzOTk4N3Y4cVRsU3VJQkNZRzc2NFBENGswVjNDb2g0TFM0YW1XLWRtSm1BZDFibkFISlg1QVNWdVVuMUxUdlp1Uk1fanJzaHF1dU9LZEp6MlpSakZ5azF1U0ZMM3NEb2JXTThVa0d2UlZiSWwwbGNiUHRPYTdGeHdKbXNhSG0tOFg?oc=5)
 
 ---
 

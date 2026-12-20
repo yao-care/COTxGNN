@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexketoprofen?">
-<strong>Dexketoprofen</strong> tiene actualmente <strong>47 noticias</strong> y 10 indicaciones predichas.
+<strong>Dexketoprofen</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,57 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (50)
+
+### [Los ciclos de tarjetas amarillas, un dolor de cabeza para el Córdoba CF](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
+
+---
+
+### [Rosalinda Galán: "Algunos creen que pasas de Despeñaperros hacia arriba y el acento se te va como un dolor de cabeza"](https://news.google.com/rss/articles/CBMihgJBVV95cUxQa2EtbG5fSll6S1Z4RFVTUzRHUnZZM3VvR3BOUnJSeVFxVG9lemJPTDlObzItOVNzT1dja0RBTzJGcmQtakNWa2ltM2FEZzRQWTBKSjh0NFFpRjRoQTRRQ2UxMHRYUnhSdk5hekQxZEhRbDNjei1Ra2pKN0FQOEFXUDdldkt6R3pBZmcyblcxeDZTQ2xoTjlLdzBVTVYwTzZZNEdobk1EaHEtZFhpTWRvWXhZTEVGM2pMM1NmUGprTFRJODI3VFZ3MnlwUklzWGJNTkJ2cnIyYU4tVVlxTnF5bV9qaUtHOFpDaFFjY29JYWRXTUVQcUU1Yk1pd2pjN0lINWRlZ2NR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMihgJBVV95cUxQa2EtbG5fSll6S1Z4RFVTUzRHUnZZM3VvR3BOUnJSeVFxVG9lemJPTDlObzItOVNzT1dja0RBTzJGcmQtakNWa2ltM2FEZzRQWTBKSjh0NFFpRjRoQTRRQ2UxMHRYUnhSdk5hekQxZEhRbDNjei1Ra2pKN0FQOEFXUDdldkt6R3pBZmcyblcxeDZTQ2xoTjlLdzBVTVYwTzZZNEdobk1EaHEtZFhpTWRvWXhZTEVGM2pMM1NmUGprTFRJODI3VFZ3MnlwUklzWGJNTkJ2cnIyYU4tVVlxTnF5bV9qaUtHOFpDaFFjY29JYWRXTUVQcUU1Yk1pd2pjN0lINWRlZ2NR?oc=5)
+
+---
+
+### [Marchamo digital 2027: revise dónde pagarlo en línea y evite un dolor de cabeza en enero - La Teja](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTg4Z2lNZElYX080RWJ3eTZjSnhLa21DS1U0dEdiRFVVQXRiRmRRMU5IeDlIa2REbWpITmRhSVRtaWptOUx1UkFRWnNJa216QTBjdTV2UmtOM2pVVHdwRG5wRmdoTDdvWFVxTjV1a1dfZUZ2XzRGS2JnUGROTVlwc3JpT0JsOVRGNGtCLVdiVmd6bWFzeHNzYVE5ejlIamxVSzlkWVZ6bmdwZGVkTy1V?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Teja](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTg4Z2lNZElYX080RWJ3eTZjSnhLa21DS1U0dEdiRFVVQXRiRmRRMU5IeDlIa2REbWpITmRhSVRtaWptOUx1UkFRWnNJa216QTBjdTV2UmtOM2pVVHdwRG5wRmdoTDdvWFVxTjV1a1dfZUZ2XzRGS2JnUGROTVlwc3JpT0JsOVRGNGtCLVdiVmd6bWFzeHNzYVE5ejlIamxVSzlkWVZ6bmdwZGVkTy1V?oc=5)
+
+---
+
+### [Crece la tensión en el vestuario del United: llegó el primer dolor de cabeza para Pochettino - FM Alpina](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFIyeWhKUVNXc25XN3c4RTVVT0ZzNjVNWEVSVk5OdjVuSjFPMEhld1JVVnIwWDVreS1paWJIT0J6T3cxRW5SbU5xVnRUY1M2V3hsY2FqZzdkRlhzck5oTjFacHBMSGtIbThJbGNteWFqZld4ZnhsTVVIVkE5S0laODB4UDNwNVhQU0hZazB6R2ItMjlvNU1ET2hKTTVwU3pxNVBBUzVubkFnUWxnN1Nka2FjMXRWNmR2bHduTERKNHpxSFdtSGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [FM Alpina](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFIyeWhKUVNXc25XN3c4RTVVT0ZzNjVNWEVSVk5OdjVuSjFPMEhld1JVVnIwWDVreS1paWJIT0J6T3cxRW5SbU5xVnRUY1M2V3hsY2FqZzdkRlhzck5oTjFacHBMSGtIbThJbGNteWFqZld4ZnhsTVVIVkE5S0laODB4UDNwNVhQU0hZazB6R2ItMjlvNU1ET2hKTTVwU3pxNVBBUzVubkFnUWxnN1Nka2FjMXRWNmR2bHduTERKNHpxSFdtSGc?oc=5)
+
+---
+
+### [¿Cuándo un dolor de cabeza puede ser una señal de alarma? - Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpmQXdBeS1xTV9aUW5IVGxnMUowaWs5T3drNmFuZWxJdjBVZlZvTGNVbmVzb3pBNmlubFZtTDYteWRkcTR0YzlLb3RjUHVRdjh5VW10N2xQak9reU03dHEyTVFoYTRLSGNwS01QemgtZWhBeDFseFhMcHctVko0b0xCQnRpd0w5cS1hQWJPNldtQlNsWThhV0JEZzd3eEVrLXcxWWQ5MllyZG9ENnBsbEZBMmrSAboBQVVfeXFMUERIREVoRElHNktlSDZoZ2xaRnV3aE40VTNaUURtZ3UzaGtRaEthVEdoNVMtTmRvV0dHQ1ktaTJ4dVduZUQzSEtrS291eGU4ZlpQSW5WSW9fUXF6a3BzTkgwa3gwRXJadF9ETlVGcEozYmlCVGw2NkltaVEzOVRhV0EtZUl5d05mY1hPTmg1cU9JNkViTl9JYjBTSGVadWstbFN6cko2a2pzWUNLYTBWMF84OU91b2JUWDNn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpmQXdBeS1xTV9aUW5IVGxnMUowaWs5T3drNmFuZWxJdjBVZlZvTGNVbmVzb3pBNmlubFZtTDYteWRkcTR0YzlLb3RjUHVRdjh5VW10N2xQak9reU03dHEyTVFoYTRLSGNwS01QemgtZWhBeDFseFhMcHctVko0b0xCQnRpd0w5cS1hQWJPNldtQlNsWThhV0JEZzd3eEVrLXcxWWQ5MllyZG9ENnBsbEZBMmrSAboBQVVfeXFMUERIREVoRElHNktlSDZoZ2xaRnV3aE40VTNaUURtZ3UzaGtRaEthVEdoNVMtTmRvV0dHQ1ktaTJ4dVduZUQzSEtrS291eGU4ZlpQSW5WSW9fUXF6a3BzTkgwa3gwRXJadF9ETlVGcEozYmlCVGw2NkltaVEzOVRhV0EtZUl5d05mY1hPTmg1cU9JNkViTl9JYjBTSGVadWstbFN6cko2a2pzWUNLYTBWMF84OU91b2JUWDNn?oc=5)
+
+---
 
 ### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
 
@@ -491,26 +541,6 @@ Fuente: [NewsDigitales](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGY
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Provincia Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkZ1bXlwdk53SlFHZGVwX3U5N3k5Q1FzUnVBZ1ZOajB4UFBhWU9ZMzJFdmVWNDZJUHZFZEN2c2dmdzU4VVl2YVd4NE9rRndKOTVvY3l0RmViN0VnVU5RMS1Gcm1vZU1FLUU1RWs2bUZOZXJfekVYc2g1Sm9TVXNGdUprMmozQVJUanc1c3NTdnE1eTV4M01Za1NieXc1LWNNTHlYUzBCR0hwQjZlWF9Va2NNSGNWZlV0VUh1c3BhX2pOb1ZFaEpsMTFqWnY?oc=5) · [Senado BA](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWppQ1dyYzg0ZjBxRWhDc2ZLZWdJdkdRRE8xa2gwVV9UQjNzSXVVS0VrVHFXaUJKYmt5SUo5R2hZZlR6ZVFGVU00UUU3elUtcllDaWYtbzA1MndPY2d3N3dKZnotUUcwaXJBQWlIbG9UTjFpS09qMjRQSldHVUtBaA?oc=5)
-
----
-
-### [Sancionan el proyecto de ley para garantizar derechos a personas con fibromialgia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGhFZGMteFpTWmRYMXRsTlEwMDRhYkZucUZiWEdJbVAxVmQ0YjNPMmIxWmtNYmJrbGtkendpQ2FrRHJreklxal83ejNSTG05NXpWYTlPME1GcHJETkNGLUNpTFdjMWZUTTJIS2p5WFlKdWl3cVFpQUZ2MmhKa3EwX3YyWWNkbWNXM1plbjRPR0ZhNEhMRVBWdjN0Mkd2ai04cmdZakY5Nl9iRFlCMDB1djJMb1h6T0pwaUhCNHdyUEM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Parlamentario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGhFZGMteFpTWmRYMXRsTlEwMDRhYkZucUZiWEdJbVAxVmQ0YjNPMmIxWmtNYmJrbGtkendpQ2FrRHJreklxal83ejNSTG05NXpWYTlPME1GcHJETkNGLUNpTFdjMWZUTTJIS2p5WFlKdWl3cVFpQUZ2MmhKa3EwX3YyWWNkbWNXM1plbjRPR0ZhNEhMRVBWdjN0Mkd2ai04cmdZakY5Nl9iRFlCMDB1djJMb1h6T0pwaUhCNHdyUEM?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

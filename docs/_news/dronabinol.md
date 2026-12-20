@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronabinol?">
-<strong>Dronabinol</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronabinol</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 <p><a href="{{ '/drugs/dronabinol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (41)
+
+### [Los ciclos de tarjetas amarillas, un dolor de cabeza para el Córdoba CF](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
+
+---
+
+### [Rosalinda Galán: "Algunos creen que pasas de Despeñaperros hacia arriba y el acento se te va como un dolor de cabeza"](https://news.google.com/rss/articles/CBMihgJBVV95cUxQa2EtbG5fSll6S1Z4RFVTUzRHUnZZM3VvR3BOUnJSeVFxVG9lemJPTDlObzItOVNzT1dja0RBTzJGcmQtakNWa2ltM2FEZzRQWTBKSjh0NFFpRjRoQTRRQ2UxMHRYUnhSdk5hekQxZEhRbDNjei1Ra2pKN0FQOEFXUDdldkt6R3pBZmcyblcxeDZTQ2xoTjlLdzBVTVYwTzZZNEdobk1EaHEtZFhpTWRvWXhZTEVGM2pMM1NmUGprTFRJODI3VFZ3MnlwUklzWGJNTkJ2cnIyYU4tVVlxTnF5bV9qaUtHOFpDaFFjY29JYWRXTUVQcUU1Yk1pd2pjN0lINWRlZ2NR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMihgJBVV95cUxQa2EtbG5fSll6S1Z4RFVTUzRHUnZZM3VvR3BOUnJSeVFxVG9lemJPTDlObzItOVNzT1dja0RBTzJGcmQtakNWa2ltM2FEZzRQWTBKSjh0NFFpRjRoQTRRQ2UxMHRYUnhSdk5hekQxZEhRbDNjei1Ra2pKN0FQOEFXUDdldkt6R3pBZmcyblcxeDZTQ2xoTjlLdzBVTVYwTzZZNEdobk1EaHEtZFhpTWRvWXhZTEVGM2pMM1NmUGprTFRJODI3VFZ3MnlwUklzWGJNTkJ2cnIyYU4tVVlxTnF5bV9qaUtHOFpDaFFjY29JYWRXTUVQcUU1Yk1pd2pjN0lINWRlZ2NR?oc=5)
+
+---
+
+### [Marchamo digital 2027: revise dónde pagarlo en línea y evite un dolor de cabeza en enero - La Teja](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTg4Z2lNZElYX080RWJ3eTZjSnhLa21DS1U0dEdiRFVVQXRiRmRRMU5IeDlIa2REbWpITmRhSVRtaWptOUx1UkFRWnNJa216QTBjdTV2UmtOM2pVVHdwRG5wRmdoTDdvWFVxTjV1a1dfZUZ2XzRGS2JnUGROTVlwc3JpT0JsOVRGNGtCLVdiVmd6bWFzeHNzYVE5ejlIamxVSzlkWVZ6bmdwZGVkTy1V?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Teja](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTg4Z2lNZElYX080RWJ3eTZjSnhLa21DS1U0dEdiRFVVQXRiRmRRMU5IeDlIa2REbWpITmRhSVRtaWptOUx1UkFRWnNJa216QTBjdTV2UmtOM2pVVHdwRG5wRmdoTDdvWFVxTjV1a1dfZUZ2XzRGS2JnUGROTVlwc3JpT0JsOVRGNGtCLVdiVmd6bWFzeHNzYVE5ejlIamxVSzlkWVZ6bmdwZGVkTy1V?oc=5)
+
+---
+
+### [Crece la tensión en el vestuario del United: llegó el primer dolor de cabeza para Pochettino - FM Alpina](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFIyeWhKUVNXc25XN3c4RTVVT0ZzNjVNWEVSVk5OdjVuSjFPMEhld1JVVnIwWDVreS1paWJIT0J6T3cxRW5SbU5xVnRUY1M2V3hsY2FqZzdkRlhzck5oTjFacHBMSGtIbThJbGNteWFqZld4ZnhsTVVIVkE5S0laODB4UDNwNVhQU0hZazB6R2ItMjlvNU1ET2hKTTVwU3pxNVBBUzVubkFnUWxnN1Nka2FjMXRWNmR2bHduTERKNHpxSFdtSGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [FM Alpina](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFIyeWhKUVNXc25XN3c4RTVVT0ZzNjVNWEVSVk5OdjVuSjFPMEhld1JVVnIwWDVreS1paWJIT0J6T3cxRW5SbU5xVnRUY1M2V3hsY2FqZzdkRlhzck5oTjFacHBMSGtIbThJbGNteWFqZld4ZnhsTVVIVkE5S0laODB4UDNwNVhQU0hZazB6R2ItMjlvNU1ET2hKTTVwU3pxNVBBUzVubkFnUWxnN1Nka2FjMXRWNmR2bHduTERKNHpxSFdtSGc?oc=5)
+
+---
+
+### [¿Cuándo un dolor de cabeza puede ser una señal de alarma? - Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpmQXdBeS1xTV9aUW5IVGxnMUowaWs5T3drNmFuZWxJdjBVZlZvTGNVbmVzb3pBNmlubFZtTDYteWRkcTR0YzlLb3RjUHVRdjh5VW10N2xQak9reU03dHEyTVFoYTRLSGNwS01QemgtZWhBeDFseFhMcHctVko0b0xCQnRpd0w5cS1hQWJPNldtQlNsWThhV0JEZzd3eEVrLXcxWWQ5MllyZG9ENnBsbEZBMmrSAboBQVVfeXFMUERIREVoRElHNktlSDZoZ2xaRnV3aE40VTNaUURtZ3UzaGtRaEthVEdoNVMtTmRvV0dHQ1ktaTJ4dVduZUQzSEtrS291eGU4ZlpQSW5WSW9fUXF6a3BzTkgwa3gwRXJadF9ETlVGcEozYmlCVGw2NkltaVEzOVRhV0EtZUl5d05mY1hPTmg1cU9JNkViTl9JYjBTSGVadWstbFN6cko2a2pzWUNLYTBWMF84OU91b2JUWDNn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpmQXdBeS1xTV9aUW5IVGxnMUowaWs5T3drNmFuZWxJdjBVZlZvTGNVbmVzb3pBNmlubFZtTDYteWRkcTR0YzlLb3RjUHVRdjh5VW10N2xQak9reU03dHEyTVFoYTRLSGNwS01QemgtZWhBeDFseFhMcHctVko0b0xCQnRpd0w5cS1hQWJPNldtQlNsWThhV0JEZzd3eEVrLXcxWWQ5MllyZG9ENnBsbEZBMmrSAboBQVVfeXFMUERIREVoRElHNktlSDZoZ2xaRnV3aE40VTNaUURtZ3UzaGtRaEthVEdoNVMtTmRvV0dHQ1ktaTJ4dVduZUQzSEtrS291eGU4ZlpQSW5WSW9fUXF6a3BzTkgwa3gwRXJadF9ETlVGcEozYmlCVGw2NkltaVEzOVRhV0EtZUl5d05mY1hPTmg1cU9JNkViTl9JYjBTSGVadWstbFN6cko2a2pzWUNLYTBWMF84OU91b2JUWDNn?oc=5)
+
+---
 
 ### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
 
