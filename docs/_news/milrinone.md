@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Milrinone. 9 indicaciones predichas."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Milrinone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Milrinone?">
-<strong>Milrinone</strong> tiene actualmente <strong>48 noticias</strong> y 9 indicaciones predichas.
+<strong>Milrinone</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 <p><a href="{{ '/drugs/milrinone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (49)
 
 ### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
 
@@ -130,6 +130,16 @@ Fuente: [Norte de Ciudad Juárez](https://news.google.com/rss/articles/CBMiqAFBV
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+---
+
+### [Oftalmólogo identifica dolor de cabeza y fatiga ocular como señales de hipermetropía - Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5)
 
 ---
 

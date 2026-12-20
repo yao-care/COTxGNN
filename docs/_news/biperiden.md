@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Biperiden
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Nueva EPS reporta entrega de 15,5 millones de medicamentos en plan de choque, pero persisten dudas sobre el rezago total - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
+
+---
 
 ### [Navidad, compromisos y agotamiento mental: 5 claves para sobrellevar diciembre si tienes TDAH](https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01GSm9BbXF1cGxpMk92cFpROVJxU0ZIeWRxb3MzTEJiREZBM2hya1JjQ04wUWNqS0dfQTZDMlZLVkxOYUoyS2V5OWxMNWl4NWdnQThHTTlRNDNJZHhKWFIwUlNGdzB3empfVFJYZTI2MkZvQTA2ZEJ4czhwdEZOdzBsaUlXbTJjSmFPaUpCWTJaVll2ZnI2Sm9qYURuZUhvZzB3dEFOUWRSakM5ZE1DOGF1MG9mYmhCOTVuVlNyR0ZWdFJS?oc=5)
 
@@ -542,16 +552,6 @@ Fuente: [MinSalud](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMifkFVX3lxTE54Y1RuZFc4ZENqM05ONUVCNUU5N1FaWk1kcDhPTFROeEh2dmx0RmVwUkw3TXNzLVpHb1RjWnBpNXdzSXlTT0t5NW9UZGJYRjV0MlBBNTljT0pORzEyTWE5eGt2WjE5VGNqUkR3U0I2V1FLZlZEenF2cmZ0d2R6UQ?oc=5)
-
----
-
-### [Sanidad se dota de un plan frente a nuevos apagones - Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Diario Sanitario](https://news.google.com/rss/articles/CBMiX0FVX3lxTE12amFTXzU3SkNGajlrZUF2cF9wdXNDbnpfMVRNRWxCVk56TlFQQzMzTlpraHhCalF0ZHJDVEVxQ1pWNWRTaU44bElScTNVUVp2enFtcC1sU3BTRFoyX1FJ?oc=5)
 
 ---
 

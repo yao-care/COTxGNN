@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entacapone. 10 indicaciones predichas."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Entacapone
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Entacapone con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Nueva EPS reporta entrega de 15,5 millones de medicamentos en plan de choque, pero persisten dudas sobre el rezago total - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
+
+---
 
 ### [El viaje continúa: Plan de abonos 2027-1 - DIM Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QXy1JRHVHWnNwdzVFdzRFNl9PTnR3TGxwZ0E4TksxenVCLUxtMjNJZkNQTEZfeU1OYmU0RjlLOW12QVl5R09xYUs4R2xOZzBtS3hiX1hjY1JkVVJmRGZBZGpWUzV3cnlWblJjM3hnZmg?oc=5)
 
@@ -542,16 +552,6 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFk1QzFH
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FlU2dqX0tnb1h6NVZwWmF6WDR6OEUzYllMb0l3ZEJaWnJZaGRkRkEwcmpWY2xnc1RrYmJMTVJmVnd4TXZsWFVpNTJKWFNPekp3X1NyZGpyWEpEZnJESUtHUVZ3Q01lVGZaOXJPQU9RbmptZURtbmFtMzVjMk1lNTJBWnlQZUtMZ3hBZG81WHBIMW51amVBcVdndmhlZGc?oc=5)
-
----
-
-### [Andalucía aprueba su Plan de Investigación e Innovación en Salud Pública - Gaceta Médica](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXg2SU1EWjdEcF9PUEh5UFE1VlpsT29TbWlmdlpILTJTZVBJQWJaaW1tMWpEdmZUUUdvelpHZTJMaVZmQ2JMNk0tbGZDc0V0a24wNXlQbXBFX2QzcU1xZ2hLbDhnbU1xYk43aGV5V3ItT1RyRlFBUkhydEV2TjI1WlZHa3NmTUdVTzI2Z3c2S2E0Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXg2SU1EWjdEcF9PUEh5UFE1VlpsT29TbWlmdlpILTJTZVBJQWJaaW1tMWpEdmZUUUdvelpHZTJMaVZmQ2JMNk0tbGZDc0V0a24wNXlQbXBFX2QzcU1xZ2hLbDhnbU1xYk43aGV5V3ItT1RyRlFBUkhydEV2TjI1WlZHa3NmTUdVTzI2Z3c2S2E0Zw?oc=5)
 
 ---
 

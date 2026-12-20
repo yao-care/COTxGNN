@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Procaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Procaine?">
-<strong>Procaine</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Procaine</strong> tiene actualmente <strong>28 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 <p><a href="{{ '/drugs/procaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+---
 
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 

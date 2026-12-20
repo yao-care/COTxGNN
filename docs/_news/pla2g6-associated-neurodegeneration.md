@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 50 noticias, 5 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre PLAN (pla2g6-associated neurodegeneration)
@@ -35,6 +35,14 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Nueva EPS reporta entrega de 15,5 millones de medicamentos en plan de choque, pero persisten dudas sobre el rezago total - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
+
+2026-12-19
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
+
+---
 
 ### [El viaje continúa: Plan de abonos 2027-1 - DIM Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QXy1JRHVHWnNwdzVFdzRFNl9PTnR3TGxwZ0E4TksxenVCLUxtMjNJZkNQTEZfeU1OYmU0RjlLOW12QVl5R09xYUs4R2xOZzBtS3hiX1hjY1JkVVJmRGZBZGpWUzV3cnlWblJjM3hnZmg?oc=5)
 
@@ -436,14 +444,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3FlU
 2026-12-09
 
 Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXg2SU1EWjdEcF9PUEh5UFE1VlpsT29TbWlmdlpILTJTZVBJQWJaaW1tMWpEdmZUUUdvelpHZTJMaVZmQ2JMNk0tbGZDc0V0a24wNXlQbXBFX2QzcU1xZ2hLbDhnbU1xYk43aGV5V3ItT1RyRlFBUkhydEV2TjI1WlZHa3NmTUdVTzI2Z3c2S2E0Zw?oc=5)
-
----
-
-### [“Médico en Tu Territorio” supera las 759.000 atenciones: el plan del gobernador de Cundinamarca Jorge Rey - Agencia de Periodismo Investigativo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT25FVGVZVzRtX19CbXYtUEh5Uk1jUzNiMTloc2NkNTFyWURib3VjbVF4NG9DOExBeU9fWkpVeDZYaFl2ZmQxQXNzYWRReXFKWEh6MDRaVlhadi1QTkRaWWUydG81dlBHNXJ4eWxvY3ExV1JCc0Y4NGNKMlpGUURrSEZBTGlXVTJDc0tOcjhXUzd6VEhKTGRXVUdDMHNvQjB1Xy1obDJnbDB1UU02NThBTzlNYTJ5N2lnZDJZTGFZSUh6eWJSUkRLVHRFQjhKN2xqOEIxRW1wcw?oc=5)
-
-2026-12-09
-
-Fuente: [Agencia de Periodismo Investigativo](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT25FVGVZVzRtX19CbXYtUEh5Uk1jUzNiMTloc2NkNTFyWURib3VjbVF4NG9DOExBeU9fWkpVeDZYaFl2ZmQxQXNzYWRReXFKWEh6MDRaVlhadi1QTkRaWWUydG81dlBHNXJ4eWxvY3ExV1JCc0Y4NGNKMlpGUURrSEZBTGlXVTJDc0tOcjhXUzd6VEhKTGRXVUdDMHNvQjB1Xy1obDJnbDB1UU02NThBTzlNYTJ5N2lnZDJZTGFZSUh6eWJSUkRLVHRFQjhKN2xqOEIxRW1wcw?oc=5)
 
 ---
 

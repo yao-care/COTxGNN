@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 18 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Invima aprobó nuevo tratamiento para pacientes con mieloma múltiple que no pueden recibir un trasplante - Noticias RCN](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOERvMFBBNFNzNExrcU43dUNDXzBidzhsZ3AtYUJsa21hQUM1aXUyQ0RMb2RaeDZKdzdJcm5iODhkamREdzZWTHdrY0hsVHhjMTIzX1ZJYWZ2ZFVTVTdtVWRpRnJ6MFlidGkxLXBQdGFkd1QtUDRvOWY5WDVNNTFtS1Jpajd5VW5QeTdXaG5pelJsMUg1RVh4VXRpQTc0aWtoVDNodkJDakJSV2lvYjI3M2dlZ3ozM1gxT01TSzUwNU5UbVNCSmtEUG9ENDYyai04MXpUMmJRTUxWbVBCUFRpQm1UV1ZnMGU2emNLTk1R0gHuAUFVX3lxTFBmMktDN093WDRCQzJtRlJFeVN1NTVwdXhtYXdFbC1KU2lzUEpLVmJIQWlOMGhReVUxSUtvNVBuMjE0dXJZck5xZldFMnhCeHFHdVJidldrbFJGeTVQYmYxNlNGQnctR015a0w4ZTlMYUZHNWhMSGRRWnExZWlNWG5jaEF4RDRSVzhRanU1SE1wTW80Vmo5dFVvTUlJS0JLUnhWR3BhXzdUb1dtZm0wNXlPdUprNlZpTHFEREk0dzlReEZ1VHFsU0djWDdnMG5nbEdJVFdJM2dUM3diT1JUdklsSGtlckNpd1ZFUHVyekE?oc=5)
+
+2026-12-20
+
+Fuente: [Noticias RCN](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOERvMFBBNFNzNExrcU43dUNDXzBidzhsZ3AtYUJsa21hQUM1aXUyQ0RMb2RaeDZKdzdJcm5iODhkamREdzZWTHdrY0hsVHhjMTIzX1ZJYWZ2ZFVTVTdtVWRpRnJ6MFlidGkxLXBQdGFkd1QtUDRvOWY5WDVNNTFtS1Jpajd5VW5QeTdXaG5pelJsMUg1RVh4VXRpQTc0aWtoVDNodkJDakJSV2lvYjI3M2dlZ3ozM1gxT01TSzUwNU5UbVNCSmtEUG9ENDYyai04MXpUMmJRTUxWbVBCUFRpQm1UV1ZnMGU2emNLTk1R0gHuAUFVX3lxTFBmMktDN093WDRCQzJtRlJFeVN1NTVwdXhtYXdFbC1KU2lzUEpLVmJIQWlOMGhReVUxSUtvNVBuMjE0dXJZck5xZldFMnhCeHFHdVJidldrbFJGeTVQYmYxNlNGQnctR015a0w4ZTlMYUZHNWhMSGRRWnExZWlNWG5jaEF4RDRSVzhRanU1SE1wTW80Vmo5dFVvTUlJS0JLUnhWR3BhXzdUb1dtZm0wNXlPdUprNlZpTHFEREk0dzlReEZ1VHFsU0djWDdnMG5nbEdJVFdJM2dUM3diT1JUdklsSGtlckNpd1ZFUHVyekE?oc=5)
+
+---
 
 ### [Senado exige atención temprana y abasto de medicamentos contra el mieloma múltiple - Capital México](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFNTM000dUI4dUtWLU9MZFVQWk1mNF95U3hEYzhhYkhuQ1JYUDY0UUlzOGxzOUZjRXA2RFRTZFp3Q095TG1MUkpmUjI1ZmVLdU5qTElZbjcwNGhCaFFmT2dHTHJsQmRNMVNOeXJySGdLbTZDbFF2d0Y5akg5ZGx4YWktazdXc3dMRkdRSUNhZjREOGlZaWxTZUhURHFnY25MQVc1MzZ2LUpZTjMwdXZJYVEtUENydTI0QV9pTENwNmYzbU3SAcMBQVVfeXFMTkhTUzNNNHVCOHVLVi1PTGRVUFpNZjRfeVN4RGM4YWJIbkNSWFA2NFFJczhsczlGY0VwNkRUU2Rad0NPeUxtTFJKZlIyNWZlS3VOakxJWW43MDRoQmhRZk9nR0xybEJkTTFTTnlyckhnS202Q2xRdndGOWpIOWRseGFpLWs3V3N3TEZHUUlDYWY0RDhpWWlsU2VIVERxZ2NuTEFXNTM2di1KWU4zMHV2SWFRLVBDcnUyNEFfaUxDcDZmM21N?oc=5)
 

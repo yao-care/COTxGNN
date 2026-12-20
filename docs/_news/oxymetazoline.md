@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Oxymetazoline. 2 indicaciones predichas."
 permalink: /news/oxymetazoline/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Oxymetazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Oxymetazoline?">
-<strong>Oxymetazoline</strong> tiene actualmente <strong>12 noticias</strong> y 2 indicaciones predichas.
+<strong>Oxymetazoline</strong> tiene actualmente <strong>13 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Oxymetazoline con la
 <p><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
 
 ### [Hipermetropía: el defecto visual invisible que se esconde tras la fatiga y el dolor de cabeza](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQmdIR0xRanJ5SW1GNmZrY0ZXa2NsZHFVc2x1WlRFNXZoN21tMkFKTHhHMndHZUowUmJVYXRQQVN5eEtKMWpQTGRIMkVQb0VRMHE0eVlsMzFrOGdpcXdHcHJ4ck8xd0c4czQ0cTZRd2pLbmRpekdmbHVTbnBHaVdKLVhaOVdzZkhzV3FrVmZWdkdZU3hBX0k3OElWcmRaSnZ5V2NPclNIWm9id9IBrwFBVV95cUxQUWtPODY4ZWRMMU1uSGhiZnU3RTdHRG1ISVVleGNhT3ZldmMwVl9IdjdUS1dFUGkwUElXS01nUWd6eW8yNk4tby11Q0pHU2FzeHRCUjJ4OE9uaW1hQ2REaW9QNzlCR0dDMWRqU0p6WUdYZnBQb1I5cDJBN3Zjc1FzcWNoSUpPSF9JQ0UwQ1JUbTRaQ1hLVUdES2tkYmdMV1pDeEx0ZzJfV3gydzUzeGx3?oc=5)
 
@@ -73,6 +73,16 @@ Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Bc2d0aTh
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Norte de Ciudad Juárez](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFkwb2VqN2syTlFheTQzc0Jncl9ldDJ4MGJ5dG1yUGlseEQ1V0o1ZXhSdE1LTV9yRHQxdlRieF9VVDBPUW4wMVp6VktYOUJDcGpnVUo4bDk2M0dkdXg2dnlrU0xlc3ZjUlB6bDBaVS11NmtYcmJxNlFNTUs3TlhtcV9LTG9hX0JMUkhQU0otTWs0a2Z5NFJoY21SUVBaRWsycG13R2doWUU?oc=5)
+
+---
+
+### [Oftalmólogo identifica dolor de cabeza y fatiga ocular como señales de hipermetropía - Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5)
+
+2026-12-16 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWdleWtORzFJeVZfMXNuNEJhTmxCUzhXbzlySF8tMHdGSTdXMEhjbmNTTzBFQkxzSzJad3ZiRU1rYkswTnpDQjB6YUZ3NW1yNlE1T0xIaldmU3BlOWNNUk42S1VSREo4by1XbVVyd2FhSXNlMzdtVkFjckwwdUwwWDJuM2RRWENJa1NITlBrVFZvNFBvYVd0WHdHZWxSNTNBQ1FIdmJUWHI2anNVcXFlZlVjanZqcW5MTkR2SGVvVjZ4V251VmhwWG5VNjNodDFmY2NKZTdJOEk4c0hHbHdfcEg3NGNid9IB6wFBVV95cUxNcmJ4LWt2N0Z1emc1NElCVXhFYmQ5Z2NSeHBlam1uNU5HWlNLZGJwdE5ZLWNUX2VxbmZtUTFSTzhlNUhiOHZaSUs1TzRxd3RENlNhVWxTSlN4ZUFlYkdyeE9GWHZETDZvUlJmOFNGNXR3NFlhdXZRcVZPbFhNajJGcE1LLWRMVkFqd3M1QVN4VkctU3JlRmRGQzlkVTY4NUdWbVRxQng2NFdtdnMzaUVIdzE3RjQ1NkJCczlHZlhBbFcwc2g3cWhBeHFfVnJMclZlTnl0c0YwcmZ0eFg0Q0hmZE1zanFmWFVQS0Zj?oc=5)
 
 ---
 

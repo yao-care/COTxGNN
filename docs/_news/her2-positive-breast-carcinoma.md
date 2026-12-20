@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma). 2 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma). 3 noticias, 4 medicamentos relacionados."
 permalink: /news/her2-positive-breast-carcinoma/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de mama HER2 positivo (her2 positive breast carcinoma)?">
-<strong>cáncer de mama HER2 positivo (her2 positive breast carcinoma)</strong> tiene actualmente <strong>2 noticias</strong> y 4 medicamentos relacionados.
+<strong>cáncer de mama HER2 positivo (her2 positive breast carcinoma)</strong> tiene actualmente <strong>3 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de mama HER2 
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [AMSI pide evaluar la cobertura de un tratamiento para el cáncer de mama HER2 positivo - Diario Salud](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktjM0xENUhMUWhCeXV6QVRnNHFabi1IdmFiMm51V282SXZmcXFQdmVvZm9ZYzIwOEUyODBwQlp4dTVWVnhQSTlxRDkyLU1jSjRxWlpaMEdnbFc2WmJHQk5KcnJmZXFhQXhINDdvRjh4VXFiaV95LUx2YVRRZDdKWVB1bw?oc=5)
+
+2026-12-18
+
+Fuente: [Diario Salud](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktjM0xENUhMUWhCeXV6QVRnNHFabi1IdmFiMm51V282SXZmcXFQdmVvZm9ZYzIwOEUyODBwQlp4dTVWVnhQSTlxRDkyLU1jSjRxWlpaMEdnbFc2WmJHQk5KcnJmZXFhQXhINDdvRjh4VXFiaV95LUx2YVRRZDdKWVB1bw?oc=5)
+
+---
 
 ### [Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
 

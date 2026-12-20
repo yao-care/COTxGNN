@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Regorafenib. 8 indicaciones predichas."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Regorafenib
@@ -42,6 +42,76 @@ Esta página combina las indicaciones predichas por IA para Regorafenib con las 
 
 ## Noticias relacionadas (50)
 
+### ["Amo mi vida"; Natalia busca recursos para importar medicamento contra un cáncer raro - Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWC1IdVlkcWRNYlNMa2hMU0pRTnFrZXNHcHk5bkFjQzlQa1lLNUxvanhSU0JBU28ta21EVUt3VnB0STVZWFg0SWZhUVVyMmN6UXJpM1ZKMFhGN2doYk5wQV9PRm9aVHFjai1IaVEyVWpHSVBKajNjMzFKM3lXMVVSdHF1TXlaYi04SmhuRzcyZjhxdlJZS0p3clFQa2Y0WERnVGwyMmFUY1hQQno5TWdRRVhmampjS3lRMllXbUktSzJSQncyckhxajRDcTdQRnZhYlBQWl9R?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWC1IdVlkcWRNYlNMa2hMU0pRTnFrZXNHcHk5bkFjQzlQa1lLNUxvanhSU0JBU28ta21EVUt3VnB0STVZWFg0SWZhUVVyMmN6UXJpM1ZKMFhGN2doYk5wQV9PRm9aVHFjai1IaVEyVWpHSVBKajNjMzFKM3lXMVVSdHF1TXlaYi04SmhuRzcyZjhxdlJZS0p3clFQa2Y0WERnVGwyMmFUY1hQQno5TWdRRVhmampjS3lRMllXbUktSzJSQncyckhxajRDcTdQRnZhYlBQWl9R?oc=5)
+
+---
+
+### [Vacuna rusa contra el cáncer logra un resultado esperanzador en su primer paciente - La Kalle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVFLdS1UU0VhUlZDM1VQcU41N05FbXFiM0w5SS1FQ3JUVFR2SHBvTzdJQUVNT09PZnFMMk5WbG8taURvN0pCbUdKRUZGVkZSS1JDRk5qdjVvaGxCT2R5VjZKV18xb2labHNsWldMYVIydFFacmozRVpnTFdFWVNPcUNSU1Y3ZWR1VjFvS3J3ZEZnM0tWa0tQaThvSE05YWtrNENWY0YzMGRNTmxEeWpvRmp2bjFOU2dBX2RqXzFMbzFWQjRVaU42NWxkeC1VaGZiTGZSeGxR0gHjAUFVX3lxTFBpQnVnclM4QWh2S3IxT1FFU1pWRHlaVDZ3bXg3dFBWbFNaWkNyTXUyamh2SzRiTDhfeGR1Z2ZwQjFJR185TGZTN21RcnE2V0V4eE5KWUJ6UmhYZldUZzNJR2xtc3RQa0RWdkN0MnQzeVpFN0RwT2lnYmg3ekNQVkdQM25uRHhmSWFucDlMZjdxcTVQZGE5N1VlckhURVM0UVpaWmY5WkpfUWZTWE1qZm5EcnJLN3FIQzEtcWZwQ054ZXZiaGxsNUNHblh6RmhEQ1lVRUYwZlZKX3VTQ3hfbzdaWU1N?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Kalle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVFLdS1UU0VhUlZDM1VQcU41N05FbXFiM0w5SS1FQ3JUVFR2SHBvTzdJQUVNT09PZnFMMk5WbG8taURvN0pCbUdKRUZGVkZSS1JDRk5qdjVvaGxCT2R5VjZKV18xb2labHNsWldMYVIydFFacmozRVpnTFdFWVNPcUNSU1Y3ZWR1VjFvS3J3ZEZnM0tWa0tQaThvSE05YWtrNENWY0YzMGRNTmxEeWpvRmp2bjFOU2dBX2RqXzFMbzFWQjRVaU42NWxkeC1VaGZiTGZSeGxR0gHjAUFVX3lxTFBpQnVnclM4QWh2S3IxT1FFU1pWRHlaVDZ3bXg3dFBWbFNaWkNyTXUyamh2SzRiTDhfeGR1Z2ZwQjFJR185TGZTN21RcnE2V0V4eE5KWUJ6UmhYZldUZzNJR2xtc3RQa0RWdkN0MnQzeVpFN0RwT2lnYmg3ekNQVkdQM25uRHhmSWFucDlMZjdxcTVQZGE5N1VlckhURVM0UVpaWmY5WkpfUWZTWE1qZm5EcnJLN3FIQzEtcWZwQ054ZXZiaGxsNUNHblh6RmhEQ1lVRUYwZlZKX3VTQ3hfbzdaWU1N?oc=5)
+
+---
+
+### [Iba a retirarse para cuidar a su madre con cáncer; terminó llevando a México al Mundial y a las Olimpiadas - Los Angeles Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDNqVERWRklhY3NlQWx4N0FqbUxqU2ZtNDVMMmZYeDA3YWYyaENMV1U4WVU1QWdSNDB5X1RyRlA3aWc1Y1dfVWlzWlFfbV9fal9pSGZ3YTFVeHVNUmJGVXptSkdCNzY4cGRSU0lJWUVndmNEc2FXdFUxMWttS0x1eGpkMVBzbk90Q0dRQTh6S1AxZUctbHdhQ3VCSFBFNXNjT2o1bEZQTFZ6Z3dDUlJlMC00d0VwVktpcEFFTmhpemZiR29vSTY0QVd1UnByalVGaGFMSXZPcWg1Q05FRTVXbm55VHY1dFhMenByMkl4NA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Los Angeles Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDNqVERWRklhY3NlQWx4N0FqbUxqU2ZtNDVMMmZYeDA3YWYyaENMV1U4WVU1QWdSNDB5X1RyRlA3aWc1Y1dfVWlzWlFfbV9fal9pSGZ3YTFVeHVNUmJGVXptSkdCNzY4cGRSU0lJWUVndmNEc2FXdFUxMWttS0x1eGpkMVBzbk90Q0dRQTh6S1AxZUctbHdhQ3VCSFBFNXNjT2o1bEZQTFZ6Z3dDUlJlMC00d0VwVktpcEFFTmhpemZiR29vSTY0QVd1UnByalVGaGFMSXZPcWg1Q05FRTVXbm55VHY1dFhMenByMkl4NA?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVZSZGRZMlh3OHRMVVpuelBsYU9aUVFaSkhxemd2RkZmQmV5dTZ5VldTRndQX3kyNURxdkFFeTFiYmNsQ3c5VW5zLWdreGFnckh0R2sxQmUtd1hJRjBvYmhTZTBsc2MyT2hYamVfS2pkTHNPU081MklkRVpOcEd2aEwyVXVETGZ5c3RxY3VLWQ?oc=5)
+
+---
+
+### [Un ingrediente presente en algunos cosméticos genera preocupación entre los oncólogos por su posible vínculo con el cáncer](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZV9aYjJWajI0Qzc0SzZsQUVlX2F6QmQ2MTBrUldoT2dVM29ENjVIbVR3WlRWNVc5YUdYN21zS25sTHlEYzJOTl82QkRZdDZLRTBFYS1lcWxsV3ZGdnVfUDh6TTJQSjVsNDRJdTQ5OC1wOFBLMmhPQ0F0dzg3MXd5TzFCOVFzUHFYX25IN1EzYkJrNkVwOHpRMW9JSXgxZW9yNVFuNFhvSkpROTVxQ2NsRHhfd3VYbmZrSk1vVmx5Qnc5Vy1SbnJJWTZzU2FJMEJKazRxWFJOWVlxeWRWNGJ4bTZVREp1ajd2TWY5ZlVWRmJuSHhQYlpB0gGSAkFVX3lxTE80aHBhMnNxTWdhbEJfNHBDdy1ZZEpNOWVyLUxXbTJVMnhsMC1FNlc0dXYydW5jT21KZlNDNTh6UFpoWE1aNTJSSFRTUkFxMWhLUnpiV0lTdjE3aERQSzQtWm01d3NJdTRFWHBrZ2NISVVDbTJGZ3ByRm1RZ0lzcUZmTlYxbzVIYkRETTBTa0Z5eC1hZzdMMGR2UFhHTXZZNzFxMEJfbzBLRjdGNEVlcnFzbVdQa3QtbXM2TXlGa2F4bTZaZ0V6aERuX1ZXOGlFT1NoUFl1NGJlYWYzeUl4dTJ0Nl9BeFQzd1VrVjFKXzBYZ004X1pjdFlMRllYLWtnd0MwOXEwTEVyNkJUMWZxNUltTEE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZV9aYjJWajI0Qzc0SzZsQUVlX2F6QmQ2MTBrUldoT2dVM29ENjVIbVR3WlRWNVc5YUdYN21zS25sTHlEYzJOTl82QkRZdDZLRTBFYS1lcWxsV3ZGdnVfUDh6TTJQSjVsNDRJdTQ5OC1wOFBLMmhPQ0F0dzg3MXd5TzFCOVFzUHFYX25IN1EzYkJrNkVwOHpRMW9JSXgxZW9yNVFuNFhvSkpROTVxQ2NsRHhfd3VYbmZrSk1vVmx5Qnc5Vy1SbnJJWTZzU2FJMEJKazRxWFJOWVlxeWRWNGJ4bTZVREp1ajd2TWY5ZlVWRmJuSHhQYlpB0gGSAkFVX3lxTE80aHBhMnNxTWdhbEJfNHBDdy1ZZEpNOWVyLUxXbTJVMnhsMC1FNlc0dXYydW5jT21KZlNDNTh6UFpoWE1aNTJSSFRTUkFxMWhLUnpiV0lTdjE3aERQSzQtWm01d3NJdTRFWHBrZ2NISVVDbTJGZ3ByRm1RZ0lzcUZmTlYxbzVIYkRETTBTa0Z5eC1hZzdMMGR2UFhHTXZZNzFxMEJfbzBLRjdGNEVlcnFzbVdQa3QtbXM2TXlGa2F4bTZaZ0V6aERuX1ZXOGlFT1NoUFl1NGJlYWYzeUl4dTJ0Nl9BeFQzd1VrVjFKXzBYZ004X1pjdFlMRllYLWtnd0MwOXEwTEVyNkJUMWZxNUltTEE?oc=5)
+
+---
+
+### [La radioterapia se afianza como herramienta contra el cáncer en Aragón: ha tratado a 4.200 pacientes este año. Un balance que refleja el peso de la innovación y la atención oncológica en la comunidad. #Aragón #Salud #Oncología #Radioterapia](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcXJ1Q25tY05yeGlhVDkyX3dyVlRLNFdKdHZBNlRyeWp6MDUzZkhQY1oyOE41RDBpMUZ5cWM3RUFpX3lLRGRrVjNoeXI1UExtYjNJbGNR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcXJ1Q25tY05yeGlhVDkyX3dyVlRLNFdKdHZBNlRyeWp6MDUzZkhQY1oyOE41RDBpMUZ5cWM3RUFpX3lLRGRrVjNoeXI1UExtYjNJbGNR?oc=5)
+
+---
+
+### [Horóscopo de Cáncer hoy, domingo 20 de diciembre de 2026 - La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15aXRaMmxlb0tpVHhLeG10Zmt2aDdoN3U3dVVvUjlYQ3VhVEMtVVBxaDQ0bmVnY1R2dE9TYVEzWGhyaDdXY0ZLUDJ6ZjRLYVZrTm5SZmpDalQwenN2V3d6MEdyQUItajA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15aXRaMmxlb0tpVHhLeG10Zmt2aDdoN3U3dVVvUjlYQ3VhVEMtVVBxaDQ0bmVnY1R2dE9TYVEzWGhyaDdXY0ZLUDJ6ZjRLYVZrTm5SZmpDalQwenN2V3d6MEdyQUItajA?oc=5)
+
+---
+
+### [Horóscopo de Cáncer sábado 19 de diciembre: saná tu economía - La Nación](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGpEeVBKZ3NCMnFwYWNuSkJSQXc3SUdZUjRDS2tvallYdnNJaktLQnl2cmhsR3lIcTNVaVd5ajluYkRvRU5uZ0YzVzFmOVVlWFN2a29HQVRsTFJXS2N4N2VlNHZLVVo4ZW9IaGVtQldGZ1ZVMmpxRU1qLTJmbklLcnI4LWJ2S3Jqb1VpRjAxNG5NSXpUMDJsc01aNVpidjR2NzBTVnBEaHBlUEhJLWJSR3JYdnJIa1B4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGpEeVBKZ3NCMnFwYWNuSkJSQXc3SUdZUjRDS2tvallYdnNJaktLQnl2cmhsR3lIcTNVaVd5ajluYkRvRU5uZ0YzVzFmOVVlWFN2a29HQVRsTFJXS2N4N2VlNHZLVVo4ZW9IaGVtQldGZ1ZVMmpxRU1qLTJmbklLcnI4LWJ2S3Jqb1VpRjAxNG5NSXpUMDJsc01aNVpidjR2NzBTVnBEaHBlUEhJLWJSR3JYdnJIa1B4?oc=5)
+
+---
+
 ### [California identifica casos inusuales de cáncer infantil en Ladera Ranch - Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -52,6 +122,46 @@ Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmkt
 
 ---
 
+### [Cultivar el tumor de cada paciente, un 'banco de pruebas' para combatir el cáncer cerebral - UDG TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUIxcm50aDYwSnduVW5ia1F4RHNCdXNzVEoteXNKdnlYMEFsRS1SWjFvdm4yUHBJdTN6UFhFS0dJZjJxSzdrbkwzYWdfbUd4VXJsRmFWaXRHR0JhOGUxaUZyV3ZCNHBHZVduN0ZEb3BoZXBkVDlQR3RQUTMtcGFHdGhJZjdKcEU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [UDG TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUIxcm50aDYwSnduVW5ia1F4RHNCdXNzVEoteXNKdnlYMEFsRS1SWjFvdm4yUHBJdTN6UFhFS0dJZjJxSzdrbkwzYWdfbUd4VXJsRmFWaXRHR0JhOGUxaUZyV3ZCNHBHZVduN0ZEb3BoZXBkVDlQR3RQUTMtcGFHdGhJZjdKcEU?oc=5)
+
+---
+
+### [Cáncer de próstata, primera causa de mortalidad oncológica entre hombres en Venezuela - La Web de la Salud](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHJNRVBBZUZjVWVCU2duak5NSUlLaG9BUkVRR0dtQlVjVGlIMV9hd21TcllqbGJha25yeUFBR0c0d0lKS1NrZ1VxMWJvRFpKdkxRekhRTk9Xbk5lN19oVEliUXVUdE9WOEwyZVZJdUgtSV9WVkE0Ni1feWNHRjlIbXhoTHlpdEwwZnh4dFJPNERuMVlmZHRsVndheXBYLUd5c1JOU1ZPbDVoZ2RwTE8xUlpB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHJNRVBBZUZjVWVCU2duak5NSUlLaG9BUkVRR0dtQlVjVGlIMV9hd21TcllqbGJha25yeUFBR0c0d0lKS1NrZ1VxMWJvRFpKdkxRekhRTk9Xbk5lN19oVEliUXVUdE9WOEwyZVZJdUgtSV9WVkE0Ni1feWNHRjlIbXhoTHlpdEwwZnh4dFJPNERuMVlmZHRsVndheXBYLUd5c1JOU1ZPbDVoZ2RwTE8xUlpB?oc=5)
+
+---
+
+### [Ofrecer 2.000 exámenes de detección de cáncer gratuitos a mujeres desfavorecidas.](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZENSSFJmZU5LNWl5S2dPdFVWQ0lvdFVyU1pjWWtjdnR4bkhzWUZudGc1VkMxQThHWXl1ZHdBZkxSRzNSLXlEVU50dGlOdFF1SXhrdng0Qlh4TjRZdVhZcGlnRGVack4zSklxUThpeWNqb1JjLUhITnFGalNucjE4a0JxTkZYLVhQTmdjejJOQkVtcTVXRXUyNE9Xa1VCTGYxc1E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxNZENSSFJmZU5LNWl5S2dPdFVWQ0lvdFVyU1pjWWtjdnR4bkhzWUZudGc1VkMxQThHWXl1ZHdBZkxSRzNSLXlEVU50dGlOdFF1SXhrdng0Qlh4TjRZdVhZcGlnRGVack4zSklxUThpeWNqb1JjLUhITnFGalNucjE4a0JxTkZYLVhQTmdjejJOQkVtcTVXRXUyNE9Xa1VCTGYxc1E?oc=5)
+
+---
+
+### [Datos clave: El programa de Moderna contra el cáncer de vejiga alcanzó el umbral provisional de eficacia en fase 2; la vacuna contra el cáncer redujo un 42% el riesgo de recurrencia o muerte](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODZydlQ3d2dTSVZRQlc1T2JuejJ3bGZrRHhpZ0RldG5UeGxTdnlJaVIwZnYyZ200UWhGZUk4cGNjRFpVU2dtUUJQNmlGOFZlbnBuVzZ2NnlJZnN5YUx2akFjVDVkZXdpUVI5Q0R3?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODZydlQ3d2dTSVZRQlc1T2JuejJ3bGZrRHhpZ0RldG5UeGxTdnlJaVIwZnYyZ200UWhGZUk4cGNjRFpVU2dtUUJQNmlGOFZlbnBuVzZ2NnlJZnN5YUx2akFjVDVkZXdpUVI5Q0R3?oc=5)
+
+---
+
 ### [PAN plantea atención en 30 días por sospecha de cáncer de mama o cervicouterino - de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -59,6 +169,26 @@ Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmkt
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d3UU13YVJDZWZVVkhYRzZyTUtJVEdPMVVmMUsxa3hWVG5aM0FUeVRaemFGQzIyTVViNUptX1JNMnhrdGNCYnV4bnZ5anVJSUhpM3loc1paUW0zaDJzVC1hWXEtYWI5aWtjMzJFa21QMGdtc2daQ2xhN1dJUkd3OTRWZjNGZldXSTNYOU90SDZ3d1lyczZ5LUJ1RXQxbjB4ZTlQdTQ2di1iWGE0TkZ2YXdDbDRFUUp1bW1V0gG7AUFVX3lxTFBvd3dRTXdhUkNlZlVWSFhHNnJNS0lUR08xVWYxSzFreFZUblozQVR5VFp6YUZDMjJNVWI1Sm1fUk0yeGt0Y0JidXhudnlqdUlJSGkzeWhzWlpRbTNoMnNULWFZcS1hYjlpa2MzMkVrbVAwZ21zZ1pDbGE3V0lSR3c5NFZmM0ZmV1dJM1g5T3RINnd3WXJzNnktQnVFdDFuMHhlOVB1NDZ2LWJYYTRORnZhd0NsNEVRSnVtbVU?oc=5)
+
+---
+
+### [Moderna’s Cancer Vaccine Must Be Built Patient by Patient. That’s the Catch Behind Its Rally](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFNaaUZkd2xIdnRVNTFieTdEMzJGaTRRSld1VEkwSDBmLUZ0N3VYUTlEOF9ETjIyZEFkNzZweGlUdkdfd0d5ck5GSno3ZXhJMjYtaG1IbVJzVTVHS0FHZXBxQ1Z1VU02dVhhSzlkZzRCRWlhTl9aR2pGSXZvWEM5Q2xzVEw2OVdHTl9Lb3liamhwa3p3eUZxYzhsZE91dHZpV09UVEdBakdSSGI1VlpRckRjaFdiRzBsR0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cancer</span>
+
+<span class="news-basis">Relación: “cancer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFNaaUZkd2xIdnRVNTFieTdEMzJGaTRRSld1VEkwSDBmLUZ0N3VYUTlEOF9ETjIyZEFkNzZweGlUdkdfd0d5ck5GSno3ZXhJMjYtaG1IbVJzVTVHS0FHZXBxQ1Z1VU02dVhhSzlkZzRCRWlhTl9aR2pGSXZvWEM5Q2xzVEw2OVdHTl9Lb3liamhwa3p3eUZxYzhsZE91dHZpV09UVEdBakdSSGI1VlpRckRjaFdiRzBsR0E?oc=5)
+
+---
+
+### [La importancia de la fragilidad en la decisión sobre el tratamiento del cáncer en pacientes mayores](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXU4dTh0Szc3OXhBR3JxN0tvSERVSm5CUWg3YVd1bVJFRWZzc016a2FGY2sxR1IxMDdlMDItVnptcThaMEZqVFhObGxzYXREeF9hTWszT2UyVGxYdU1zVEVSekVwNjlFRUtSU2VPaEpLSmkyTTIxUFpaUUNqN1g4Nmg3TkhXTWJrQThzYngwN01DbWFZMmF2cnZuSi1KUU1HQ3Jjc091TGV6QUdfQVIydA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMisAFBVV95cUxQMXU4dTh0Szc3OXhBR3JxN0tvSERVSm5CUWg3YVd1bVJFRWZzc016a2FGY2sxR1IxMDdlMDItVnptcThaMEZqVFhObGxzYXREeF9hTWszT2UyVGxYdU1zVEVSekVwNjlFRUtSU2VPaEpLSmkyTTIxUFpaUUNqN1g4Nmg3TkhXTWJrQThzYngwN01DbWFZMmF2cnZuSi1KUU1HQ3Jjc091TGV6QUdfQVIydA?oc=5)
 
 ---
 
@@ -102,6 +232,16 @@ Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaU5sakk
 
 ---
 
+### [Moderna y Merck: vacuna de ARNm contra cáncer de vejiga cumple criterios de expansión y las acciones suben 25%](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObE1rajlrQS1kNWhxcGVrbVNoclJSdll1czYxUVRvYUJHYTBVRnQwa19OT0JkUERyUGI4TkllQzlRX3ZOOXdwb2VjeTZkazN5Z3pxMnUtb2R3WjcybWY1Q3FzYUVEQ2tNWDdIeUV3amowTGpwUnViMVpabk5HVUFWMFpSYzVZSzJlWUdQU0FvQnJQUHV3dUo3VDY2ZFIyM3ZFbU5PT2ZJZ2xQbkZCdzR3bDkzLUVhVnRWMkNSRUxrcG9aVkVwSjFwSUhwV1Zpb045U0E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [CureCompass](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObE1rajlrQS1kNWhxcGVrbVNoclJSdll1czYxUVRvYUJHYTBVRnQwa19OT0JkUERyUGI4TkllQzlRX3ZOOXdwb2VjeTZkazN5Z3pxMnUtb2R3WjcybWY1Q3FzYUVEQ2tNWDdIeUV3amowTGpwUnViMVpabk5HVUFWMFpSYzVZSzJlWUdQU0FvQnJQUHV3dUo3VDY2ZFIyM3ZFbU5PT2ZJZ2xQbkZCdzR3bDkzLUVhVnRWMkNSRUxrcG9aVkVwSjFwSUhwV1Zpb045U0E?oc=5)
+
+---
+
 ### [Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía - Antena 3 Noticias](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOTBkUmdzYkYyMHdHNlNENVl6ZlV0b1ZGLWViczRjLUxBZG1XOW1FVUdobFJBZVllampad1NQbFhzVlpzQ1pISGtYZWFZd0NUQS0waHdLUHVFbTZ3UXJsMERvVVhUeDl6MjN6bnhJd1BJalVwbEdnd2NlLVlub2ZmX1ZvWE9yek1DdHpNTWF1dWVuNXZBUkhySm1yM1cwbkx0eTdwcTExdW11eU03LTgzVEtDcGdscVM4OTBfS29SdnRBVmdiX1dfeWJkalBNLXFSSjh3d1FjTVNYNjFUeUQ3enBKY0t2Y3dVdFNNS9IB7AFBVV95cUxPMmVOR1dYSVBHeTNDY01pSlhpSGNtei1ybEZ2SzBpckRMRkVOVnUzaHBmMjc4ZGwyU2swSXNqeWdXemIxMEx4YTdWSDZSR2NxMGtGSW5jdV8wb3Mwb09Gc2NGSzlGV2NvRS1ncmR5QmVlTVpYZXRlYVczaHRuMnFHYVFWYVY1dkFIdFV1d1NISFp4blJWcTdwbHhlM1pDTFRpZHdMUG1QalhTclRQcGRZdk5QMkVzUkJKdXZqVkEzZU9EZXhkQkR3VzM1SnowdExsenhfQ282dzh4TlhmWDRONXQ2NGMwUXZ5bV9yXw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -122,6 +262,46 @@ Fuente: [Diario La Tribuna](https://news.google.com/rss/articles/CBMi9AFBVV95cUx
 
 ---
 
+### [Una investigación granadina desarrolla nanofármacos magnéticos que abren nuevas posibilidades para el diagnóstico y tratamiento del cáncer de colon - El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjdXc1JkcVB2UVoxdVBJeGdLRlo0SEpxME13UURSNngtWjRQUXM4WU9iSlZON0lmOWZYX05LVnFHV2w2eVBNWnNhaHM2MGNrazJheDN5MnhwYTktRG50aFRsN0ZKYUpOR204NWFILW96MGwtcWFLUXZfeVBKZ2FTbjJZZDFCb2tHVXF1VGMyVnJicUtxdVpVQ1JlMnZ2N2p5M3hldTYyaVJRbzhqS0FRMHp5WkVzeUR0YnhRUmlHUmkwaVZ1MXU2M0FXZUVuNlpRbXNmZg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjdXc1JkcVB2UVoxdVBJeGdLRlo0SEpxME13UURSNngtWjRQUXM4WU9iSlZON0lmOWZYX05LVnFHV2w2eVBNWnNhaHM2MGNrazJheDN5MnhwYTktRG50aFRsN0ZKYUpOR204NWFILW96MGwtcWFLUXZfeVBKZ2FTbjJZZDFCb2tHVXF1VGMyVnJicUtxdVpVQ1JlMnZ2N2p5M3hldTYyaVJRbzhqS0FRMHp5WkVzeUR0YnhRUmlHUmkwaVZ1MXU2M0FXZUVuNlpRbXNmZg?oc=5)
+
+---
+
+### [La acción de Moderna llegó a subir 28 % por su vacuna contra el cáncer de vejiga: qué falta saber - Revista Mercado](https://news.google.com/rss/articles/CBMingFBVV95cUxPdEZZWTBuLVYyeXNJYjV0U2JVNU9wX28yZFhZRWRTLTUzN3R3cFRNazhQMzF4XzVxUFlNVGROSU5PTEJVYnk5a0lXWGhWUk41ZzV0bWhHMjRGZjNyR0JGazRoaFNpNnIxRVIwNEk1Z3FhbUNIVXIxdWJmeEp6Rl9wdnFYQzF1Zm9oYzRhN2VvNEV6Q2FuWWtDVkpyMVFXQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Revista Mercado](https://news.google.com/rss/articles/CBMingFBVV95cUxPdEZZWTBuLVYyeXNJYjV0U2JVNU9wX28yZFhZRWRTLTUzN3R3cFRNazhQMzF4XzVxUFlNVGROSU5PTEJVYnk5a0lXWGhWUk41ZzV0bWhHMjRGZjNyR0JGazRoaFNpNnIxRVIwNEk1Z3FhbUNIVXIxdWJmeEp6Rl9wdnFYQzF1Zm9oYzRhN2VvNEV6Q2FuWWtDVkpyMVFXQQ?oc=5)
+
+---
+
+### [Vacuna de Moderna y Merck muestra resultados prometedores contra el cáncer de vejiga - Sur Noticias](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2c3UzAwX1JnWXhHckR3RmdnVDg5UEhTbXNtRVJHOXFiQkdWNk9nRmN3Nmc4MldISEVDY0t1OGdKLTc0VUxwYWlqUDBBTXkzNEI0Y0wzLW9qRkRFOUR0TEs0UHkxWXNtYS1ZczctX3hrMExyWFVzY0tSclRLenRjb0RsaTZrQjJKSnpPOTNpbGU3NmVWRGFJSVlYYw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2c3UzAwX1JnWXhHckR3RmdnVDg5UEhTbXNtRVJHOXFiQkdWNk9nRmN3Nmc4MldISEVDY0t1OGdKLTc0VUxwYWlqUDBBTXkzNEI0Y0wzLW9qRkRFOUR0TEs0UHkxWXNtYS1ZczctX3hrMExyWFVzY0tSclRLenRjb0RsaTZrQjJKSnpPOTNpbGU3NmVWRGFJSVlYYw?oc=5)
+
+---
+
+### [Japón aprueba la combinación PADCEV para pacientes de cáncer de vejiga - Investing.com España](https://news.google.com/rss/articles/CBMixAFBVV95cUxORDdHQlJHWGNPTWMzQTNEX214VFVpNVQxd2V1TnBmQXIzZ2VPOGhQeUZwakRycWVhZ3FPUU0zbUIzR0Y2ZndTcFJNUGxPMDl0bXhERFNWWFdrVzhDWktNUVY1aVVMbl95b09lOEstVUprdFVyT05PaUwya1ZEemd6dW1lUlN6MWhqcnR0MjdzQzdTb004TGRicDJUVkJQWlI5aEMtWlNYYktNV05IN2ZoTVExbHljd0lhVE1CV2MxUlpLRnlV?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixAFBVV95cUxORDdHQlJHWGNPTWMzQTNEX214VFVpNVQxd2V1TnBmQXIzZ2VPOGhQeUZwakRycWVhZ3FPUU0zbUIzR0Y2ZndTcFJNUGxPMDl0bXhERFNWWFdrVzhDWktNUVY1aVVMbl95b09lOEstVUprdFVyT05PaUwya1ZEemd6dW1lUlN6MWhqcnR0MjdzQzdTb004TGRicDJUVkJQWlI5aEMtWlNYYktNV05IN2ZoTVExbHljd0lhVE1CV2MxUlpLRnlV?oc=5)
+
+---
+
 ### [Lindsey Vonn se somete a la extirpación de células cancerosas del párpado: «Se acabó el cáncer para mí - Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -132,6 +312,36 @@ Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxN
 
 ---
 
+### [Moderna se dispara un 27% en Wall Street tras grandes avances en su vacuna contra el cáncer - Forbes Argentina](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkJOSG1WWktCc0tNZjV3QXZFaWFUdThXc2ZFSnNPWG1iMkU4QThSbWxyRW1xUlBzQzk5ZWdzSzlubWxWSzZFVFJfa0w1MUNJZ3dwODc2a1JnREI1SlhYd0dTQW9JbjdlRUVJamVaalI1WWt4RktvZFpvUnFKSEU5ZFNMWVNaYlpoNHQwX3J5V2dyUUh6cTk1TlJ2UEl0X2RZMDBNZS1Uc1hGV3M5dkl6NFhQUFTSAboBQVVfeXFMUE44UjZ3eGpMSmZtMDdhWUtnN2pvZzZIVDAtNU1STXZkRk5rQ2w1TEh5LTR3bEJENkFYVXZldEhVWDl5RExHNEhrVUo2ZXF6aHF4anlQOURnRThBX3lNbE5SdmFtUUZCZW9qMGdzVXM0VXJCMy1FM0tIWWtDcGZUcmVKUkNkQ2FCM3lHNUxCMDRjcU95MjZxZXJpbVdrdTFYdUZyZXRoTEJqajhKajFIa3J3Ynd0Q3FYVlFR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkJOSG1WWktCc0tNZjV3QXZFaWFUdThXc2ZFSnNPWG1iMkU4QThSbWxyRW1xUlBzQzk5ZWdzSzlubWxWSzZFVFJfa0w1MUNJZ3dwODc2a1JnREI1SlhYd0dTQW9JbjdlRUVJamVaalI1WWt4RktvZFpvUnFKSEU5ZFNMWVNaYlpoNHQwX3J5V2dyUUh6cTk1TlJ2UEl0X2RZMDBNZS1Uc1hGV3M5dkl6NFhQUFTSAboBQVVfeXFMUE44UjZ3eGpMSmZtMDdhWUtnN2pvZzZIVDAtNU1STXZkRk5rQ2w1TEh5LTR3bEJENkFYVXZldEhVWDl5RExHNEhrVUo2ZXF6aHF4anlQOURnRThBX3lNbE5SdmFtUUZCZW9qMGdzVXM0VXJCMy1FM0tIWWtDcGZUcmVKUkNkQ2FCM3lHNUxCMDRjcU95MjZxZXJpbVdrdTFYdUZyZXRoTEJqajhKajFIa3J3Ynd0Q3FYVlFR?oc=5)
+
+---
+
+### [La atorvastatina potencia la citotoxicidad in vitro de la doxorrubicina en cáncer de mama - IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkNMOUROWnY1LUxHbVRRZkdkdWRDdmNLRF9zNFVfVzlxaFRmdkJyaE5qbUw5S19YNy1oamQwU19ZaUNORWdRYXJFT3V5SmZrd0hMWksxMThmM2pYSS1qVGJPdDM4ODFfVHlZVC02M1RrUHp2REc1N2dVbnJQNWtseWExaUdVUEstQ1Z5QThmRmRJaXZRak1SQlhCbC1wcE5zMjh3Y1VNcFhhRDJua3pMazhrTFZHc0hyeVA2eQ?oc=5)
+
+2026-12-18 <span class="news-drug-tag">Atorvastatina</span> <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkNMOUROWnY1LUxHbVRRZkdkdWRDdmNLRF9zNFVfVzlxaFRmdkJyaE5qbUw5S19YNy1oamQwU19ZaUNORWdRYXJFT3V5SmZrd0hMWksxMThmM2pYSS1qVGJPdDM4ODFfVHlZVC02M1RrUHp2REc1N2dVbnJQNWtseWExaUdVUEstQ1Z5QThmRmRJaXZRak1SQlhCbC1wcE5zMjh3Y1VNcFhhRDJua3pMazhrTFZHc0hyeVA2eQ?oc=5)
+
+---
+
+### [El Trueta de Girona se convierte en el primer hospital catalán acreditado en cirugía del cáncer de endometrio - La Ciutat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWkVSV1JYSkM4QmllSnpkN2JoclR6VVRNaTVMMzF3aGptYWhoaTlVbjBTUnFkY1Q2bWViOHpnQUd5bjhUOERYR1M2Z3ZXamZFeWYtSG9GNlg1TWt4R3R6NFFhRzVId0hBXzNXOW8zRjlRNEhOOEFrOFVvS3FBOWtvWjZfNUk5ZGRkb1NqY19NZUJ1Rk05NkZtdWl4Z25VVFl4VDNHNEZXc3cxZFVjUDdnb2g4NFN5Mk96WG5VQmZWRmdnOElOa1hKcUxwdnktbEUtM3BJT1doREZYOHE3eW9tNHB4MzbSAeoBQVVfeXFMTVFmYVRxSUJpbEowUU90WWxEeGoxU2xSdjN3Zk03R3gwekVLOVhsaDI1UTR0Z2lVeXNnXzNxaEtUQ01lX1Z0UTBfUTBoVUFLbUgtSExYY2VqNC1QUDdVNGlqYS1kanJMYVhsSlRLdXB0TWJPZTItcnphTGlzbHpUUGhRUGhkaG9XZ1cwZXpSVEhaSzB5bUs1RFBQdzYyNGM3UVFuMDlZTlFZVjdIeTh4UXd6aFNHNGdybU8zVjFSQXg1M21JSEFnYVl2TmxzdE5ZbFhRTGpvc1Zja3hzdEtXbGZEaFNrT0xlV1p3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWkVSV1JYSkM4QmllSnpkN2JoclR6VVRNaTVMMzF3aGptYWhoaTlVbjBTUnFkY1Q2bWViOHpnQUd5bjhUOERYR1M2Z3ZXamZFeWYtSG9GNlg1TWt4R3R6NFFhRzVId0hBXzNXOW8zRjlRNEhOOEFrOFVvS3FBOWtvWjZfNUk5ZGRkb1NqY19NZUJ1Rk05NkZtdWl4Z25VVFl4VDNHNEZXc3cxZFVjUDdnb2g4NFN5Mk96WG5VQmZWRmdnOElOa1hKcUxwdnktbEUtM3BJT1doREZYOHE3eW9tNHB4MzbSAeoBQVVfeXFMTVFmYVRxSUJpbEowUU90WWxEeGoxU2xSdjN3Zk03R3gwekVLOVhsaDI1UTR0Z2lVeXNnXzNxaEtUQ01lX1Z0UTBfUTBoVUFLbUgtSExYY2VqNC1QUDdVNGlqYS1kanJMYVhsSlRLdXB0TWJPZTItcnphTGlzbHpUUGhRUGhkaG9XZ1cwZXpSVEhaSzB5bUs1RFBQdzYyNGM3UVFuMDlZTlFZVjdIeTh4UXd6aFNHNGdybU8zVjFSQXg1M21JSEFnYVl2TmxzdE5ZbFhRTGpvc1Zja3hzdEtXbGZEaFNrT0xlV1p3?oc=5)
+
+---
+
 ### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">anafilaxia</span>
@@ -139,6 +349,26 @@ Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxN
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [Datos clave: Moderna alcanza el umbral en cáncer de vejiga; Scotiabank ve potencial; éxito en melanoma en agosto](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
+
+---
+
+### [AMSI pide evaluar la cobertura de un tratamiento para el cáncer de mama HER2 positivo - Diario Salud](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktjM0xENUhMUWhCeXV6QVRnNHFabi1IdmFiMm51V282SXZmcXFQdmVvZm9ZYzIwOEUyODBwQlp4dTVWVnhQSTlxRDkyLU1jSjRxWlpaMEdnbFc2WmJHQk5KcnJmZXFhQXhINDdvRjh4VXFiaV95LUx2YVRRZDdKWVB1bw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Diario Salud](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSktjM0xENUhMUWhCeXV6QVRnNHFabi1IdmFiMm51V282SXZmcXFQdmVvZm9ZYzIwOEUyODBwQlp4dTVWVnhQSTlxRDkyLU1jSjRxWlpaMEdnbFc2WmJHQk5KcnJmZXFhQXhINDdvRjh4VXFiaV95LUx2YVRRZDdKWVB1bw?oc=5)
 
 ---
 
@@ -309,236 +539,6 @@ Fuente: [latitud435.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNRT
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [Portafolio.co](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTjBMQzdEN0RUU3ZJZUI0QXU3TDhTYVI3MmtPZXpJQXliay1vZnJVRmtsWmdrdllQYUl3TnYzWGN5N180ajNObllsc2RRYWV2YmxsTU1VcF9QOExPMy13czhsSFhZckE4UXltYzJxU3NzVG03aXdyUmJiTm9nbHdQcnRSeHBqWV9HdDNGclRKb3hPN1hDaXg2NUpocFo4NWZTMHhiMW5SdUFzbDgyZXh2ZFNMdlIydjRic1JEeE0wU0NRVkFib2E0QmFHR0l0YTFyOWd2QktRNldIRTF6Uml0TDhEaUNrVVJwUHhoYk00aVPSAfYBQVVfeXFMT0tZTkJHaElxVnR4MG1oYmVRRjlQdzVCR2RWMU1iUDdXNi1GZHNDZGxraU1JSGo4UzlpanlxMGtHY0tOZWZKelUtV3lCdzFHRmpjdUp3OVF6dE93ZTJldXFFbDFRZE9CWXhpRWVsZ3A5MWZjMlNlT2JLVUxSZHg1WDc5d2NkM1Q0c0FieHhmMkZRc1ZmemstWVVBaHFMaFd6LTBibk1HVmlWa0FzOXdsb1ZTUmNKcG1YdUhZNHZkZ0lmS01oQmxYcWFldExjaDBBYl9ELUJHcXl5Y1VwNzA2RmZ6ZmNNQ1pRSjBkX2QyWGNhc01ITW93?oc=5)
-
----
-
-### [La Fundación contra el Cáncer de Piel ofrece cerca de 2,700 exámenes de detección en 2026. - The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDdVNExLUFpCMTVTVlRITjZwQ250RjVWUWNXY28wYWdrbTlpVVlhdndCQklWYnItcDg0SHBWWnBjQ2Q4UlRyTGE1Q1JITzVhU0dtNWtRVFdXVkRBemFxOVVpdzJuMDMtLW5pVmhkNW01Q09VZ2tqRTc5dTZmdllmbG0yd1pRX3RQelozUU5fUkpRb1NDbDVOOTVzc0lDMlNodUVYbQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Relación: “cancer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [The Skin Cancer Foundation](https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDdVNExLUFpCMTVTVlRITjZwQ250RjVWUWNXY28wYWdrbTlpVVlhdndCQklWYnItcDg0SHBWWnBjQ2Q4UlRyTGE1Q1JITzVhU0dtNWtRVFdXVkRBemFxOVVpdzJuMDMtLW5pVmhkNW01Q09VZ2tqRTc5dTZmdllmbG0yd1pRX3RQelozUU5fUkpRb1NDbDVOOTVzc0lDMlNodUVYbQ?oc=5)
-
----
-
-### [Christian Thorsen reveló que tiene cáncer de próstata](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazNlaTl3MG1SdzhWRWRVNzNCVUVZMkhTUFhWQVlpeEdCYnpwVkwwRm1jSkxUZlBsTHl4N2Nsdi1SRFBnbEt5ZTY2X3pkMlliUnZRUldORFpETjJRSlVwS2xpaWpkc1RtTUpBakNUZjNIWXBPU3FCOTlJWk5WZ3lNeGN3R051WjY1VGFTSk5IZk1QT3ZOS3NfeWcwbnR5UFFDSHROUTRuNHhoTGx0dXl5SWw5bGt4UUxoOU5oSGNSVE82UHp5ZEpGcw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [www.oigo.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazNlaTl3MG1SdzhWRWRVNzNCVUVZMkhTUFhWQVlpeEdCYnpwVkwwRm1jSkxUZlBsTHl4N2Nsdi1SRFBnbEt5ZTY2X3pkMlliUnZRUldORFpETjJRSlVwS2xpaWpkc1RtTUpBakNUZjNIWXBPU3FCOTlJWk5WZ3lNeGN3R051WjY1VGFTSk5IZk1QT3ZOS3NfeWcwbnR5UFFDSHROUTRuNHhoTGx0dXl5SWw5bGt4UUxoOU5oSGNSVE82UHp5ZEpGcw?oc=5)
-
----
-
-### [Mañueco destaca la radioterapia de Soria al reforzar la oncología infantil](https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3ZPLXdEc05NRVRYbHRVcXo5a1Z6WjNIOUlBRUNFM2JuSXRRYW5tcDJicjRTTkFSdjlrRU1ucVN2M0Vrcng5TjVlSmhCUHhlTWhBN2F5bnNVMEoxZmR5eEVIbDlSMUN5VjhlYm5ELU5vUGFwbkRSQkpLcGtOS0dwZF9pM0ZWWW5XRXZhbk9vRGxHbjZsYl9mVlJzTmF0V3p4STlxQkY3Mm5HSkluZGEteF85OWU0RThUR3VsNkRqSmZ4UV82?oc=5)
-
-2026-12-17 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [SoriaNoticias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3ZPLXdEc05NRVRYbHRVcXo5a1Z6WjNIOUlBRUNFM2JuSXRRYW5tcDJicjRTTkFSdjlrRU1ucVN2M0Vrcng5TjVlSmhCUHhlTWhBN2F5bnNVMEoxZmR5eEVIbDlSMUN5VjhlYm5ELU5vUGFwbkRSQkpLcGtOS0dwZF9pM0ZWWW5XRXZhbk9vRGxHbjZsYl9mVlJzTmF0V3p4STlxQkY3Mm5HSkluZGEteF85OWU0RThUR3VsNkRqSmZ4UV82?oc=5)
-
----
-
-### [Terapia CAR-T: la esperanza vital de 119 canarios con cáncer sin opciones - Diario de Avisos](https://news.google.com/rss/articles/CBMif0FVX3lxTE9iVkYtcW5JSnRHVUEwV0FLeWd0Sk5ZUVplei04cElSM1BUbnpTZWFhaHN3bUxxekIxRDhaSExHYU5kTmoyMm8tc3VjNmdEMGh4dnFHQ1cteXdWQW52d0d6empLbWdSRDc2Nk80b20tS1R4YktHVlQ2WmFtRW5wMlk?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Diario de Avisos](https://news.google.com/rss/articles/CBMif0FVX3lxTE9iVkYtcW5JSnRHVUEwV0FLeWd0Sk5ZUVplei04cElSM1BUbnpTZWFhaHN3bUxxekIxRDhaSExHYU5kTmoyMm8tc3VjNmdEMGh4dnFHQ1cteXdWQW52d0d6empLbWdSRDc2Nk80b20tS1R4YktHVlQ2WmFtRW5wMlk?oc=5)
-
----
-
-### [Niños y adolescentes con cáncer crean el videojuego solidario 'Monstruoterapia: destrucción de monstruos'](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVzRrTV9tUzFSdkFmS0hnUFgyOHMzSjAzdnc4czhwaFg0ZXF5RjZGdnpIVU1IQlBjcEhyS00wS1NpZU41WHF5eXJrNDRMV1dWdDJoMzNJZEkzSHEtcjZleTExdHpKUGt5MFJNRmd1eGhHZ3JjZWl3X09ySVZBTXNYOUZRNjdfUVFYc2xrR01BY3RUb1g1Snd4TThEV1NtbE1pX3Jodm5ndTg2TVllYldtUXY4N1JaSnBSUzdna2x4UXl6V2RKZEpuN05KRnJ4VGh6bjVSQzljY1Z6UjdFNVQ1OUI3Y0tyRGlVYXFR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVzRrTV9tUzFSdkFmS0hnUFgyOHMzSjAzdnc4czhwaFg0ZXF5RjZGdnpIVU1IQlBjcEhyS00wS1NpZU41WHF5eXJrNDRMV1dWdDJoMzNJZEkzSHEtcjZleTExdHpKUGt5MFJNRmd1eGhHZ3JjZWl3X09ySVZBTXNYOUZRNjdfUVFYc2xrR01BY3RUb1g1Snd4TThEV1NtbE1pX3Jodm5ndTg2TVllYldtUXY4N1JaSnBSUzdna2x4UXl6V2RKZEpuN05KRnJ4VGh6bjVSQzljY1Z6UjdFNVQ1OUI3Y0tyRGlVYXFR?oc=5)
-
----
-
-### [La asociación gallega Asotrame reparte postales de Navidad a los pacientes con cáncer hematológico ingresados en el Hospital de A Coruña - La Opinión A Coruña](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0RQVXQ2ZGNqU3FRY0RlMkRhZHBYNndIb0lJMm9yMmJUbEJOSE93R1VUZVhmUXlsdmlHMkJ0LXprRXp2blE0R2FyQ3VMak82Ri15TF8wbHVLd0R1OVhsd2U2M0F1eGhjbUVva2FnS0Jxd2lNeGJtRVZqV1pTNWgwbjNCd0VEYkR1SXV0X2ctLUk2NjV2Uk5UQjQ0TVl1OTFPV1ZrSzZjdmVRNXFR0gGyAUFVX3lxTE9xcURwc3hHZUhJUGlqa3g4M2oxaEx5bVBCVWZ5MzVvQ09rZWxlMUNHYW5lUFBRV1A4NWNhNWZHd2pZRVlCSGdXYWwzbERabWF4TkZabFoyRE9USjRCdjlkVFlrYmJYMVZxZ0UzbFA0WVAzRmRYcDZhUkdoWTRqeV9CcUlyQ0l2d0FNZkVYMWszSEJuZmRIc3R3RXhhUzlWN1NQQ0hSLUw4NDhuLVhEVnB6SHc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Opinión A Coruña](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0RQVXQ2ZGNqU3FRY0RlMkRhZHBYNndIb0lJMm9yMmJUbEJOSE93R1VUZVhmUXlsdmlHMkJ0LXprRXp2blE0R2FyQ3VMak82Ri15TF8wbHVLd0R1OVhsd2U2M0F1eGhjbUVva2FnS0Jxd2lNeGJtRVZqV1pTNWgwbjNCd0VEYkR1SXV0X2ctLUk2NjV2Uk5UQjQ0TVl1OTFPV1ZrSzZjdmVRNXFR0gGyAUFVX3lxTE9xcURwc3hHZUhJUGlqa3g4M2oxaEx5bVBCVWZ5MzVvQ09rZWxlMUNHYW5lUFBRV1A4NWNhNWZHd2pZRVlCSGdXYWwzbERabWF4TkZabFoyRE9USjRCdjlkVFlrYmJYMVZxZ0UzbFA0WVAzRmRYcDZhUkdoWTRqeV9CcUlyQ0l2d0FNZkVYMWszSEJuZmRIc3R3RXhhUzlWN1NQQ0hSLUw4NDhuLVhEVnB6SHc?oc=5)
-
----
-
-### [Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVjTGxfZUFXNFF6VW1ELTZkMy1fWXhwQkV0em9uZHhGRWlHaUs2a0lWNi1fMjRBeGhQSU1ObXc4SkZ6Q1N3bmdKY1lvYm8tRXZEYkRSZTBsUnJoQnNHSEtOeWJtYmVTRmNmUVduV1JOQTZjdUw2ZnhRaTF4RWtJRVVBOGJuZUJVZjVKYy1Lc1NUMUd6Y0ZVWkJOU3NiWURfUTc3X2EzNVAxVnc2WmNYWmZwYzYxbnlGV1I00gHAAUFVX3lxTE1mYTlMSWRMUWpSdkJ4MnFFWVlBU3lZOUtsS1FXd3ZNZ0h3N3ZEZXRUNW5mMmVaV1c2SHhCdDFwcXV0bEtGb1BibE11bUxsaFcwdDZ4a1I0V3RUelo3NTBSSUpOTTJPVDh5MWRHQU1mdFZ0eTdBWFRXaml2QnpaSzZHdDBhTVZNVkI1N0NxcXdVbTlsblBOMkViZzBEUlBhY1hYZ3lYWUJpY2x4RzUxVVNMRlRVTFUxZjNzVW5rcU95eg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Xataka](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzVjTGxfZUFXNFF6VW1ELTZkMy1fWXhwQkV0em9uZHhGRWlHaUs2a0lWNi1fMjRBeGhQSU1ObXc4SkZ6Q1N3bmdKY1lvYm8tRXZEYkRSZTBsUnJoQnNHSEtOeWJtYmVTRmNmUVduV1JOQTZjdUw2ZnhRaTF4RWtJRVVBOGJuZUJVZjVKYy1Lc1NUMUd6Y0ZVWkJOU3NiWURfUTc3X2EzNVAxVnc2WmNYWmZwYzYxbnlGV1I00gHAAUFVX3lxTE1mYTlMSWRMUWpSdkJ4MnFFWVlBU3lZOUtsS1FXd3ZNZ0h3N3ZEZXRUNW5mMmVaV1c2SHhCdDFwcXV0bEtGb1BibE11bUxsaFcwdDZ4a1I0V3RUelo3NTBSSUpOTTJPVDh5MWRHQU1mdFZ0eTdBWFRXaml2QnpaSzZHdDBhTVZNVkI1N0NxcXdVbTlsblBOMkViZzBEUlBhY1hYZ3lYWUJpY2x4RzUxVVNMRlRVTFUxZjNzVW5rcU95eg?oc=5)
-
----
-
-### [El Hospital Universitario de Cuenca abre Oncología Radioterápica y su cocina a las asociaciones de pacientes en su primer aniversario](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3c1E2akJsRUpIWVlhXzh4QnczM19zbGNScGhvU2dlZ2tmNktCTk9FWktVTzRfY3FJSDRn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3c1E2akJsRUpIWVlhXzh4QnczM19zbGNScGhvU2dlZ2tmNktCTk9FWktVTzRfY3FJSDRn?oc=5)
-
----
-
-### [Moderna y Merck ven señales alentadoras de su vacuna personalizada contra el cáncer](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMG1vOXhVV2k5RVhfTE90Rk5IWWJ6NU9VT2pRY0Ewd3FqdTVZZERVSHZDa2dQZHdBZ1ZqLWlkWTdIempKTTNnYmxGU1VKbWptMHE3Ym52QlZ6N2ljM2NmNm9GY3dTMEJ4d1dqM20xRTVSMGljQXJvRHJOXzh6MmdZanFsTmtNRmItNmhyV0kxM2VpNmk1TmxxdEw5LUs3eTVYdW0zWk5QaWRmVTFZOFBNaTZDem5OaDRUQUI3ZjBFbDJLRlIxWlVpRTZpOFE2RXU1?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [DiarioBitcoin](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMG1vOXhVV2k5RVhfTE90Rk5IWWJ6NU9VT2pRY0Ewd3FqdTVZZERVSHZDa2dQZHdBZ1ZqLWlkWTdIempKTTNnYmxGU1VKbWptMHE3Ym52QlZ6N2ljM2NmNm9GY3dTMEJ4d1dqM20xRTVSMGljQXJvRHJOXzh6MmdZanFsTmtNRmItNmhyV0kxM2VpNmk1TmxxdEw5LUs3eTVYdW0zWk5QaWRmVTFZOFBNaTZDem5OaDRUQUI3ZjBFbDJLRlIxWlVpRTZpOFE2RXU1?oc=5)
-
----
-
-### [Las acciones de Moderna se disparan un 27% tras avances positivos en el ensayo de fase 2 de su vacuna contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFR2ektZNVlrTmxWZ3Z5QlRRa013bTE1RGlYUUtOMU9VbVZ3T3JVVnIySnJnMHdhbENBcDFWYlB3VmNIcmYycVhRMERmWGNNOFYyVTlzV293LW8tWlA0Vjh6TU1DN19YWGd2R1pRZ0tVVjllRnM0WXE1MVpqeDdrbnNCanUyOGNqOGhDTExxWG5ZcWpFd01fUk54R1psMGhjRzlFaEdCRHRZR1VVeDNrY2JZVE9tZng1Wnl0UUtn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [TradingKey](https://news.google.com/rss/articles/CBMivgFBVV95cUxORFR2ektZNVlrTmxWZ3Z5QlRRa013bTE1RGlYUUtOMU9VbVZ3T3JVVnIySnJnMHdhbENBcDFWYlB3VmNIcmYycVhRMERmWGNNOFYyVTlzV293LW8tWlA0Vjh6TU1DN19YWGd2R1pRZ0tVVjllRnM0WXE1MVpqeDdrbnNCanUyOGNqOGhDTExxWG5ZcWpFd01fUk54R1psMGhjRzlFaEdCRHRZR1VVeDNrY2JZVE9tZng1Wnl0UUtn?oc=5)
-
----
-
-### [Moderna y Merck avanzan en Wall Street tras avances de su vacuna contra el cáncer de vejiga - Alto Nivel](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUVjYUxCODNmVGU2YXBuN0pRbDYwZjFHaWt1V1hkTFB5MTZ5UHIydktfZGRLOUlYN0dtMmNDNWZJeGRVMXVSdy1GeHg5bGJybnhNQzBBbXNVb2F6bmxncE1GcVg5VElVQVR4ekd3WXVwdnNzbnZjcXNBMW1oejFzRmZR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Alto Nivel](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUVjYUxCODNmVGU2YXBuN0pRbDYwZjFHaWt1V1hkTFB5MTZ5UHIydktfZGRLOUlYN0dtMmNDNWZJeGRVMXVSdy1GeHg5bGJybnhNQzBBbXNVb2F6bmxncE1GcVg5VElVQVR4ekd3WXVwdnNzbnZjcXNBMW1oejFzRmZR?oc=5)
-
----
-
-### [El COFT y el ICAT visibilizan las experiencias de mujeres con cáncer a través de la fotografía - El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUdnZ1dLLTVwZVlNQzl2b3ZMZUNFc3JTMFgzT3ZRekxqbjdNT3dyYlRhcTRLOHNteXQ0ZUdWUnhCTUpkUkQybURkaGtQbkRrUllPTU0tWVVQY2M4V0RSYkhRRGI2ZC0yVGFoeTlnaWNuakVWdGZ3UTFhcndDdXczQWxsdUsya2dCWXY4?oc=5)
-
----
-
-### [Moderna llega a subir un 13% tras el avance de su vacuna contra el cáncer de vejiga](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Bolsamania](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWG9fWUwxQWRCbDdQZW5aeXBmZ2oxajhid295SHFCMS03WUd2V0JWV1FnbFY0QXF5OVQwcEJmVU1YNl8wTHZ1YXAzSEYtT0swNGhycHlZWlhXckN1YndsTWxqMTVSTk81WUVLUTJQSU43cEVsUTZFSjhiNUFTTnlGaGN6d1R2Vk5GR3Blc0V2VFFZUi1CX1BheElpYVFfVTBpNkZILV9zVmlvczNSUXg3S3NaTVl0LU9zNHUySmNWMHFwUVVHdFJHZFNHMC1ONXQ1RFJEWGo5OTlCTjR2V3NCbng1SEVhSXFlRmJyc3RiaU1JbEsw0gH6AUFVX3lxTE95OXVvWXhHQlFLV1paUFRGMU1kZTNrOWZOYXFVcEY3TFBzRmpldklRM3F5VmxBbDliQmVKcUV1TWJjYmlCMlI5MUs2bE1mc3dLS0Z5RGdMcjdQYlNSMzdPU1o3czdzV1d2U2tZOWxGdS1ULWFCN0doSDBEMGctNWF1R3FwTldPaTFZNGVnYTU4M0tBUkVIZHJuVW8yVkd0Rk10ZUY3a0pseXFiTHRXeXMwWkRLdUNlc2FaQVJoUXdHWGF0WVIwSVc3RlVtb2tiTkEtVS02SjFKMHdsa3JRUHI3aExQa2I5RUxNZTAzbWVtbFBWLW5adnFBNlE?oc=5)
-
----
-
-### [Merck frente a Moderna: ¿cuál es mejor tras el avance de la vacuna contra el cáncer?](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zMTRobHBJQU82djJzajFxTXdTNlNUbGtaNFViQl9DZ2RURWduUjNlWG1QT2hsaHdEU01VWXRncTlZcG9mQXpJYXo0ZUlTVUVYTE4zRjdaaWxsdHBPUi1LVEFZTG5kZw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zMTRobHBJQU82djJzajFxTXdTNlNUbGtaNFViQl9DZ2RURWduUjNlWG1QT2hsaHdEU01VWXRncTlZcG9mQXpJYXo0ZUlTVUVYTE4zRjdaaWxsdHBPUi1LVEFZTG5kZw?oc=5)
-
----
-
-### [Moderna Soars 14% on Vaccine Data: CEO Hails Promise “For the First Time in Another Tumor Type”](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG84MXhqS21VcFZsM0NiLXktWmdxMjVvaGNWOWxrRE90d204eXV4Ykl5LW1PTXRMVlptUnJmTF93Qk5TMFlGdlpGb25PQjFSQ3pNSG9sS244eXNGdkxpc2IxaGJua2h2NkxVbFBRTlczTXFseWFtTzcxY05sTXFyMDlzMmhnWlo4cHVqekw2Z2FZZXNnTU9ySXdhWFlMd3MzNzFFQWptWTBXMmZVaFpWWlNxb0VpUHpVaUVWOThn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [TIKR.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNSG84MXhqS21VcFZsM0NiLXktWmdxMjVvaGNWOWxrRE90d204eXV4Ykl5LW1PTXRMVlptUnJmTF93Qk5TMFlGdlpGb25PQjFSQ3pNSG9sS244eXNGdkxpc2IxaGJua2h2NkxVbFBRTlczTXFseWFtTzcxY05sTXFyMDlzMmhnWlo4cHVqekw2Z2FZZXNnTU9ySXdhWFlMd3MzNzFFQWptWTBXMmZVaFpWWlNxb0VpUHpVaUVWOThn?oc=5)
-
----
-
-### [MRNA Stock Rally On Track To Push Moderna’s Market Cap Above $100B After Merck Expands Bladder Cancer Vaccine Program](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Relación: “cancer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMihwJBVV95cUxOa2dEZ2ZOYTdhNHFOdF84a1RQcTNhbktNSUxTQ3JneGFCbFBNbXJuNFVnWXNXQ0ZPczluSUIyX1pGQkZyaV80T1dZZzFiWUVCUFoyZllRbTNQTmF3ZTR2UGlCRlBaQ3lNX0w0VVJWZWhfdXpaV19LSFkxMUVNMXRtVjAxQ2daWG14X2FGVDNwazhkcF84c24yVmw4NElMcGFmbjhTd0VYRGJwSWNqcHZKUl90RkN4ckEzTFhYUGZDUHZVc09EWHUwMUVNMTU4dTA0MnhaRHp3SDFHQWFrdkVuc3QyMUFldWZiSEw0ZzlRNzZNNGtZQTlvWDFTZlhtakhRQURZbmNiaw?oc=5)
-
----
-
-### [Un índice clínico muestra potencial para predecir el fracaso terapéutico en cáncer de vejiga - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQWNCd2tjM3o0dE10Qy1Qc2cwamQwTGgyRW4tUC1qdjJWMDhCV3NtdU4xYlJhdVFWQjhJZWM0QTNOY3g3YlFfTVlNTHlaNVhRdTBmWUhRTHJHOURaQzZjR3dfdHVSNDFicXVlX3IzdVg4TzgySHFlTEFOd3VwaFQ4T183R2FyMmE4NHI2d0JTcmRMbUwyNTNmTFMzZFppamRmMUx2ZDNybEZBLUNkdkVDMW8yeGI3TzFVbUpybU1UVdIBugFBVV95cUxNMjV3bDdqVkc5T1dEUC1ENDBKell4RERNcl91TVZHTzZhRjh5ZmMxQmt4QjJuaUsySEhlRVBQNzd5TzQzMDBWYm9zRGVZS0IwQUdja0tWam1ZTFM2MThxck4zWENEQVMzVGtUYWRTdVdPaHp2U1hyZzRYZmZRTFVadkdBTFNvbnhVano5enl6cHRybWJ5V1hlZGd2Z2J6MW5WZUllV1Q5WTZiOUkxZ0R1Qk5BNWhZaVVrT0E?oc=5)
-
----
-
-### [Moderna y Merck anuncian resultados alentadores de vacuna de ARNm contra el cáncer de vejiga en ensayo clínico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHBSSEFFUGVmb0ZzaUd6WFJna2FPUmdVZl9zOGZiRkl2cVBFZW42ZVRKUFJMc2V1OVd1T0lYc2Exb1N2TjctbmsycWQ4VncxaURZUTIzcFpzeExDajJJMkFvTW9RbmZHRl9GUDZQbHlvZVV6aFhyQW05bFh4NVF4MFBUZVFvTWlLQ2J3ZWp3OTRaOXVsZHYzQ2VvYlliTFNRY2Fnbm14N0JLWXhsYlExcXItVXRYU2R6QVRLWlhR?oc=5)
-
----
-
-### [Ensayo de Merck y Moderna en cáncer de vejiga supera umbral de expansión - Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1VMNWg2R2Y5RWduQUxfc1ZvbTdIaURDTzNNV1RxWGFRZ3E2TWpmbUxkQ3VWQ0M0X0VXQ0I2RlJhN0N5dmplVnNPYy15Ul9OWEEzbXpELTVkYnR1cThMX3BLem5jQXdIWEVSNDZQS0JSSnM4V2FkOWxoUEd6SVg5b3c4NUtXN29mQ2tGMzBqdGdjaVl5ckg3M3A1OEtFSzAwQXlTeGFpRUVYeGtscGRRV1dZeEJEbjk3bm9NRDhVdmdLamE3RkQw?oc=5)
-
----
-
-### [Ronquera persistente: Un signo de alerta de cáncer de laringe.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZnNwdjNWcnk0cXJCdi1wTWpfLURMcEVseHU1RjlqQ1dPaWNocHd6ckhhUzhJVUlONUk4cWZxaEg2ZEphOEtnMUNBS2I5cXFuT2t2SG94MmFodTQ0aG0wcDNDM3JoaVZlN0hwbXVybzhjZGVQdm5HRjFTYjk5LVJQTElDa1NxaWl0?oc=5)
-
----
-
-### [Los trasplantados de médula reparten postales solidarias en el Chuac entre los pacientes de cáncer - La Voz de Galicia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmxJYTNyUmw0TnhZLWZIdTFtSFZwdTNqeGozYVB3ZWJ0YjcyZFNJZ3hHTmJPVXZOZkM0TDZnOGZfUG5DdENyWm9hOXd5bUhPbFhzVVJ1Ynhxd3NneHdzQy1vWFE4VXRJSmlDNUJaZEVmOFZaX3poUjBsVnBPU3NLaVNQZ0RrNmFxSVZLcXJiemhveUc3OXFDWTZxUlpySHRhNkk4MzJPTl9BaFlXM0pLTTluNUtxTDBMX05ETERSc08wODgxREQ5WlZNZkM4OXFxeFBHOGlRTmxHRDVMRlpnLWVWU3JEcndTcGpMcVkyNHdFQTNldmfSAZICQVVfeXFMUGRmN1JNalVtcmJUUTludGVUREJZZDZGXzNtUTBiSEEyMjNIY2VVWXZHNWJYZXRhWUtoa2pkYWVzWjJaS05QSjUzbXhJaUlsVUtJS01RVGVXblZBSWV5b0NwNFlncHQybDgyN2tKVlQ3b0hYZmpxUjJLYjBZaHJCVE93bTJjWEZ0dU5hZzgxaU8wVVBBWFBtOVp5eDZsWTI0Qk9PaHlzcHJxVkxLZ3hNRUpPZjU4TldfUy1zUkc0akpkTVBmYzRPeV9EZlJXVlZwTS1KV0g0WUtlbnVuNEd3eE5VNkhpWEJMbFNWcEF0ZXlJSmpENzNyckowdGlSNVFsb1JJSXROS1NQWXZMSkM4N2RzUQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmxJYTNyUmw0TnhZLWZIdTFtSFZwdTNqeGozYVB3ZWJ0YjcyZFNJZ3hHTmJPVXZOZkM0TDZnOGZfUG5DdENyWm9hOXd5bUhPbFhzVVJ1Ynhxd3NneHdzQy1vWFE4VXRJSmlDNUJaZEVmOFZaX3poUjBsVnBPU3NLaVNQZ0RrNmFxSVZLcXJiemhveUc3OXFDWTZxUlpySHRhNkk4MzJPTl9BaFlXM0pLTTluNUtxTDBMX05ETERSc08wODgxREQ5WlZNZkM4OXFxeFBHOGlRTmxHRDVMRlpnLWVWU3JEcndTcGpMcVkyNHdFQTNldmfSAZICQVVfeXFMUGRmN1JNalVtcmJUUTludGVUREJZZDZGXzNtUTBiSEEyMjNIY2VVWXZHNWJYZXRhWUtoa2pkYWVzWjJaS05QSjUzbXhJaUlsVUtJS01RVGVXblZBSWV5b0NwNFlncHQybDgyN2tKVlQ3b0hYZmpxUjJLYjBZaHJCVE93bTJjWEZ0dU5hZzgxaU8wVVBBWFBtOVp5eDZsWTI0Qk9PaHlzcHJxVkxLZ3hNRUpPZjU4TldfUy1zUkc0akpkTVBmYzRPeV9EZlJXVlZwTS1KV0g0WUtlbnVuNEd3eE5VNkhpWEJMbFNWcEF0ZXlJSmpENzNyckowdGlSNVFsb1JJSXROS1NQWXZMSkM4N2RzUQ?oc=5)
-
----
-
-### [Predicción del horóscopo para Cáncer hoy, jueves 17 de diciembre de 2026](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMisAFBVV95cUxQR0x3alBIX0Mwc296bEtyZ2RmS05YZEpRT0tqUXpSdlZRVVlVTXBEamYxWmJIWjNNQmhGeHloOV93UHVNbHV0MTZVeWF2S3ZqdU5TMDJYcEl2ajN6cjNFM0VUamw4WkNFWVlpSXdaek02R2E2bGh4LVZJMHhvWV9rNXhDWHBnZ3VHZjBONnJ5OFFwU1JMV0x4WWMtSVZOR3pvNHJZVzZsWFZQYlpmdDlLQdIBtgFBVV95cUxPTUR6M1I4YVBINm1hTlpQaTNseHdpZkZRd3YyRVJ1UTZvMC1UU1A2NThlYm1IaUxvbWJEb1BBdDYwV183WjRZNWJKZEtVZVNyTEdGUFZwaEFwSUp5RDB3VHNNN3RjcXRzUzdKaTNYMzZnTFhoejQ2SDhxTF9YeG9nZktoaTFIRENoY1h2WHhPdFNPMUk2VlN0VXozdU96WjEtemJBb0pYcThTdTNVaE4zZ1VjZk96Zw?oc=5)
-
----
-
-### [Qué puede detectar (y qué no) el test de sangre del cáncer que avala Estados Unidos - EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1lucEU4MEhhemFfNkl5TjBoM2NrYVJFc1g1akxaWDVGR2N4UjNWWS1CRGEyaWhNaDR3Y1Iwa0wzTTQ1ZzVxZC04TUliTHctUnYyUXRwLTZTdktlbHFreFBoN2dWd1gwUDZvWWVHT1I4WGtsS0ZfSVhTTTBPMDFyanRtcXhkYy1za1JxQjZnMTgtS2FiY19NY3M3cDdIdnRZSGJBcW96NGxSOU5zV25NbFhGMTBQQnJCak9Uc0FkRUJOWHNmUHAw?oc=5)
 
 ---
 

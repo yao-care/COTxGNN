@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 15 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 21 noticias, 1 medicamentos relacionados."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre cáncer de vejiga (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de vejiga (urinary bladder carcinoma)?">
-<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,55 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de vejiga» y
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (21)
+
+### [Datos clave: El programa de Moderna contra el cáncer de vejiga alcanzó el umbral provisional de eficacia en fase 2; la vacuna contra el cáncer redujo un 42% el riesgo de recurrencia o muerte](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODZydlQ3d2dTSVZRQlc1T2JuejJ3bGZrRHhpZ0RldG5UeGxTdnlJaVIwZnYyZ200UWhGZUk4cGNjRFpVU2dtUUJQNmlGOFZlbnBuVzZ2NnlJZnN5YUx2akFjVDVkZXdpUVI5Q0R3?oc=5)
+
+2026-12-19
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODZydlQ3d2dTSVZRQlc1T2JuejJ3bGZrRHhpZ0RldG5UeGxTdnlJaVIwZnYyZ200UWhGZUk4cGNjRFpVU2dtUUJQNmlGOFZlbnBuVzZ2NnlJZnN5YUx2akFjVDVkZXdpUVI5Q0R3?oc=5)
+
+---
+
+### [Moderna y Merck: vacuna de ARNm contra cáncer de vejiga cumple criterios de expansión y las acciones suben 25%](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObE1rajlrQS1kNWhxcGVrbVNoclJSdll1czYxUVRvYUJHYTBVRnQwa19OT0JkUERyUGI4TkllQzlRX3ZOOXdwb2VjeTZkazN5Z3pxMnUtb2R3WjcybWY1Q3FzYUVEQ2tNWDdIeUV3amowTGpwUnViMVpabk5HVUFWMFpSYzVZSzJlWUdQU0FvQnJQUHV3dUo3VDY2ZFIyM3ZFbU5PT2ZJZ2xQbkZCdzR3bDkzLUVhVnRWMkNSRUxrcG9aVkVwSjFwSUhwV1Zpb045U0E?oc=5)
+
+2026-12-18
+
+Fuente: [CureCompass](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObE1rajlrQS1kNWhxcGVrbVNoclJSdll1czYxUVRvYUJHYTBVRnQwa19OT0JkUERyUGI4TkllQzlRX3ZOOXdwb2VjeTZkazN5Z3pxMnUtb2R3WjcybWY1Q3FzYUVEQ2tNWDdIeUV3amowTGpwUnViMVpabk5HVUFWMFpSYzVZSzJlWUdQU0FvQnJQUHV3dUo3VDY2ZFIyM3ZFbU5PT2ZJZ2xQbkZCdzR3bDkzLUVhVnRWMkNSRUxrcG9aVkVwSjFwSUhwV1Zpb045U0E?oc=5)
+
+---
+
+### [La acción de Moderna llegó a subir 28 % por su vacuna contra el cáncer de vejiga: qué falta saber - Revista Mercado](https://news.google.com/rss/articles/CBMingFBVV95cUxPdEZZWTBuLVYyeXNJYjV0U2JVNU9wX28yZFhZRWRTLTUzN3R3cFRNazhQMzF4XzVxUFlNVGROSU5PTEJVYnk5a0lXWGhWUk41ZzV0bWhHMjRGZjNyR0JGazRoaFNpNnIxRVIwNEk1Z3FhbUNIVXIxdWJmeEp6Rl9wdnFYQzF1Zm9oYzRhN2VvNEV6Q2FuWWtDVkpyMVFXQQ?oc=5)
+
+2026-12-18
+
+Fuente: [Revista Mercado](https://news.google.com/rss/articles/CBMingFBVV95cUxPdEZZWTBuLVYyeXNJYjV0U2JVNU9wX28yZFhZRWRTLTUzN3R3cFRNazhQMzF4XzVxUFlNVGROSU5PTEJVYnk5a0lXWGhWUk41ZzV0bWhHMjRGZjNyR0JGazRoaFNpNnIxRVIwNEk1Z3FhbUNIVXIxdWJmeEp6Rl9wdnFYQzF1Zm9oYzRhN2VvNEV6Q2FuWWtDVkpyMVFXQQ?oc=5)
+
+---
+
+### [Vacuna de Moderna y Merck muestra resultados prometedores contra el cáncer de vejiga - Sur Noticias](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2c3UzAwX1JnWXhHckR3RmdnVDg5UEhTbXNtRVJHOXFiQkdWNk9nRmN3Nmc4MldISEVDY0t1OGdKLTc0VUxwYWlqUDBBTXkzNEI0Y0wzLW9qRkRFOUR0TEs0UHkxWXNtYS1ZczctX3hrMExyWFVzY0tSclRLenRjb0RsaTZrQjJKSnpPOTNpbGU3NmVWRGFJSVlYYw?oc=5)
+
+2026-12-18
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2c3UzAwX1JnWXhHckR3RmdnVDg5UEhTbXNtRVJHOXFiQkdWNk9nRmN3Nmc4MldISEVDY0t1OGdKLTc0VUxwYWlqUDBBTXkzNEI0Y0wzLW9qRkRFOUR0TEs0UHkxWXNtYS1ZczctX3hrMExyWFVzY0tSclRLenRjb0RsaTZrQjJKSnpPOTNpbGU3NmVWRGFJSVlYYw?oc=5)
+
+---
+
+### [Japón aprueba la combinación PADCEV para pacientes de cáncer de vejiga - Investing.com España](https://news.google.com/rss/articles/CBMixAFBVV95cUxORDdHQlJHWGNPTWMzQTNEX214VFVpNVQxd2V1TnBmQXIzZ2VPOGhQeUZwakRycWVhZ3FPUU0zbUIzR0Y2ZndTcFJNUGxPMDl0bXhERFNWWFdrVzhDWktNUVY1aVVMbl95b09lOEstVUprdFVyT05PaUwya1ZEemd6dW1lUlN6MWhqcnR0MjdzQzdTb004TGRicDJUVkJQWlI5aEMtWlNYYktNV05IN2ZoTVExbHljd0lhVE1CV2MxUlpLRnlV?oc=5)
+
+2026-12-18
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixAFBVV95cUxORDdHQlJHWGNPTWMzQTNEX214VFVpNVQxd2V1TnBmQXIzZ2VPOGhQeUZwakRycWVhZ3FPUU0zbUIzR0Y2ZndTcFJNUGxPMDl0bXhERFNWWFdrVzhDWktNUVY1aVVMbl95b09lOEstVUprdFVyT05PaUwya1ZEemd6dW1lUlN6MWhqcnR0MjdzQzdTb004TGRicDJUVkJQWlI5aEMtWlNYYktNV05IN2ZoTVExbHljd0lhVE1CV2MxUlpLRnlV?oc=5)
+
+---
+
+### [Datos clave: Moderna alcanza el umbral en cáncer de vejiga; Scotiabank ve potencial; éxito en melanoma en agosto](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
+
+2026-12-18
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
+
+---
 
 ### [La vacuna de Moderna y Merck contra el cáncer de vejiga cumple una meta preliminar](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbVhiaVNKZGNPZmdoSkxnOUFjOTRzb0pfOXg0azV3Z1hIY2lTZHVMd1J3dTE1ZHNBSjBIOXZjcW5DZjFvSEhfOWcydHVRTjJZcEw4M2Zhd0VKS2pNUFJkcmFn?oc=5)
 
