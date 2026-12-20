@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Aprepitant. 10 indicaciones predichas."
 permalink: /news/aprepitant/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Aprepitant
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Aprepitant?">
-<strong>Aprepitant</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
+<strong>Aprepitant</strong> tiene actualmente <strong>31 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Esta página combina las indicaciones predichas por IA para Aprepitant con las �
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (31)
+
+### [Sorokdo y la historia de la lepra](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [www.famtimes.co.kr](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
+
+---
+
+### [River se movió por el goleador de la Libertadores y habló con la Lepra: "Buen puerto" - Soy del Millo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Soy del Millo](https://news.google.com/rss/articles/CBMitAFBVV95cUxPX3h4bXNWZ0lLTzdBSUZTQTZrR0luN0hJRDNCU1lDVVdDTzJSdUc1YTJPNHhpa0t0Y2J4Y1h0YktKbUJKQ0xyMWFfcnBDb0d0UW5pNnltZ2xwSWJobkN5UWoxZl95dDJPQnZWalhfel9SYmRuc2ZWdENzdlNCajNQcjdaLUs4OHJ1N2kyb2EtQ1dHODFDTG1XS2xmWTloX0g1UDk0ZkhyZ3l0ZzBEVENWZkk3X00?oc=5)
+
+---
+
+### [Atención, Lepra: los días y horarios para la serie con The Strongest por la Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmxrU0dob2wyaGpCMG5Mc3lhaGE1WUYwVGhKbzdjT0tTa0VxalhFQjdudFIzcWQyb3JqUWVhbUZGLXNJOThJWF9wN2NQRWFPTXJiREVuUUdiYWo2NThjQThxMDREUFdQZlo0WFNrLXFFLTQ3ajIxaWF1REFPUlU4b3ZQaGQ4RnFkMGdQa0hCUlBxWDVWLWZzQ0pYSHZEWkFsa2lzWTYwZUdDeWhncUhvUNIBtgFBVV95cUxNVGhmMHEzY0xiUkkxMkNaa2t0d1U1Vm9yOUZXZmxNNE9LY3JBLUJ3QkpPSFJQZ0hWb1UwalRRaF9tOHFZNk9HZlk3dzQzczlXM3p5eEFxNWxMal9EY21tUHFtMUlVSEpqaEpfN25OU2t2VWJmNFBMQVR6OVNpckZSYlNPSVNiUjd5OUVfMFZMcDZCU2hjMHQ3X01mR0hwQkZHeWJqRWlxYnU0VzFnTzRacFkwbDVKZw?oc=5)
+
+---
+
+### [Días y horarios para el duelo Lepra-The Strongest por Copa Libertadores - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVY4WGRwTlpONGwzUF94NjMyZTQwd2g3MFZTbU80S3NpVWx4czljd1c0LTA3aDM0VDV5QXBDUFNJYmg3S0JEMWUtUnpZdU1RdllMRVN2WXBmbHB0U3hlQVpkTDdqSlV4ckdmNE83NVJvU0lsclNxa3VaSFZvSGhLU3hVQy1ieFIwT0diZUxadUZSU2dQdGVFN2FvaDJ5XzBTWVFwYVh4bw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVY4WGRwTlpONGwzUF94NjMyZTQwd2g3MFZTbU80S3NpVWx4czljd1c0LTA3aDM0VDV5QXBDUFNJYmg3S0JEMWUtUnpZdU1RdllMRVN2WXBmbHB0U3hlQVpkTDdqSlV4ckdmNE83NVJvU0lsclNxa3VaSFZvSGhLU3hVQy1ieFIwT0diZUxadUZSU2dQdGVFN2FvaDJ5XzBTWVFwYVh4bw?oc=5)
+
+---
+
+### [La altura, el gran aliado de The Strongest: por qué la Lepra se juega tanto en Mendoza - MDZ Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeS1vWWJHYU5aaGtkanhHY09FeXdaS2NFRHRHZ09sVXlzcWlraEZjbEU1NlB5dWJVQ0dwZFZNTk0tV19GQVA1emdxU0RtbVk3UjRGWXRZYmZVYnZNWEtvSW1CbVItRkQtajJCa0pQSzBKY1h5YmpSNVRndUViTE54RTNreTE4c2xXMlhXbTBlZUpSa0JUWEl5OFlBc3RsSzBSZURmVnVyTkZzeDd5X2VRZ2Y0VDVkMkhBekRST3pFb1hvc2tBTTRVTGVvUXFFWWZNOGR4SXhn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeS1vWWJHYU5aaGtkanhHY09FeXdaS2NFRHRHZ09sVXlzcWlraEZjbEU1NlB5dWJVQ0dwZFZNTk0tV19GQVA1emdxU0RtbVk3UjRGWXRZYmZVYnZNWEtvSW1CbVItRkQtajJCa0pQSzBKY1h5YmpSNVRndUViTE54RTNreTE4c2xXMlhXbTBlZUpSa0JUWEl5OFlBc3RsSzBSZURmVnVyTkZzeDd5X2VRZ2Y0VDVkMkhBekRST3pFb1hvc2tBTTRVTGVvUXFFWWZNOGR4SXhn?oc=5)
+
+---
+
+### [Baja en Newell’s: Matías Cóccaro no continuaría en la Lepra - El Ciudadano](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzJFRlk2Z2VDZmVkc09XTVFLVWlNZDUxc2dwZ0J3SkdsSDFVUjV4bkVEdy1nTXU0QmdDUUFramRTbHZnNGozRmJieXlNa2VVOW9ydFMwNjFYdnJMMUhYXzNYdno0VTdpM1BYSjNxUnU1WlZQeUNyUktROFBUVk9heEZ1Rkx1Z1ZXOHNUV2pn0gGTAUFVX3lxTE5kZmJnYUZ3Tm9MWWVlQjJsN2ZtOElpQjlLN2w1TG1iTFc3Z3pxbmhxb3l5c2doRm8wR0FlRzNrcFZpOVI5TVp2SHFabmpybnJFY2pnRlplanVlS3g3Z29MZmd2bmhKbU1CSWEyVVBfMnpYTlJ6N04wRHREd3FwSVdzeDFYak5Qc1lLYVZXbXQxdlJmOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [El Ciudadano](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzJFRlk2Z2VDZmVkc09XTVFLVWlNZDUxc2dwZ0J3SkdsSDFVUjV4bkVEdy1nTXU0QmdDUUFramRTbHZnNGozRmJieXlNa2VVOW9ydFMwNjFYdnJMMUhYXzNYdno0VTdpM1BYSjNxUnU1WlZQeUNyUktROFBUVk9heEZ1Rkx1Z1ZXOHNUV2pn0gGTAUFVX3lxTE5kZmJnYUZ3Tm9MWWVlQjJsN2ZtOElpQjlLN2w1TG1iTFc3Z3pxbmhxb3l5c2doRm8wR0FlRzNrcFZpOVI5TVp2SHFabmpybnJFY2pnRlplanVlS3g3Z29MZmd2bmhKbU1CSWEyVVBfMnpYTlJ6N04wRHREd3FwSVdzeDFYak5Qc1lLYVZXbXQxdlJmOA?oc=5)
+
+---
+
+### [Así está el ranking de clubes de la Conmebol: qué equipos argentinos integran el top 5 y qué puesto ocupa la Lepra - Diario UNO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTF1NVhBa2VEY1IyaE5lWmdQc2JwZnJRaDktYzdBYWNZeVp0YVVsdkZJNkF6VExYX0w2SGJpZnhSY1AxSTdlbldZU3pZUDZqekxCUVVfV2RTY2cwczRYV1NvWHF6bTBfdlpDTzlQb3loSmZfNnFmWDluSFFkeUZMdWY1OXJ1MzRQRmF4VGZFVmZ2SnZOTEpCbWYxTmMyQm5oX1hVWlprQ2h4X1BnekRZR2xycmYtU2Z1VTN6Q0N2dnRrN1dZY3dGVTFXbHRjWEpMNTBEeGJ4QlVUUnhwdmhVNEpmVm9WZlp2R2VvSUt2bEh5d9IB9wFBVV95cUxNNkJKX05idFpfVkNpSWdacVQ0UHpfODl1WURETUlZV2FweFowRDNLQm5jRkNfcTlTWWM5aHVaRFlUa1RVZHhPZVpRSS1FTjNEdzhFVFNwVFRlOUc4TzdldXdLZEtleU80RWlfZGhhY3Rvd1NhU1Q5eFAtR2tRNGdUUGJ4RWRwT2dhU29wVHNPVF9XZ3J6ZFhuV0Itdi0yai1jdmZnR09KR3N6TVdkaG1LYnVpeDVrb0MydlZXQXNrcGRmQnB3UE9US28xMk5zOUFEV0NtdUlVcDJfU3FxNXh0eWtnSUREanN1Mi1nY2VwUjBaTDVtd2Jv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZTF1NVhBa2VEY1IyaE5lWmdQc2JwZnJRaDktYzdBYWNZeVp0YVVsdkZJNkF6VExYX0w2SGJpZnhSY1AxSTdlbldZU3pZUDZqekxCUVVfV2RTY2cwczRYV1NvWHF6bTBfdlpDTzlQb3loSmZfNnFmWDluSFFkeUZMdWY1OXJ1MzRQRmF4VGZFVmZ2SnZOTEpCbWYxTmMyQm5oX1hVWlprQ2h4X1BnekRZR2xycmYtU2Z1VTN6Q0N2dnRrN1dZY3dGVTFXbHRjWEpMNTBEeGJ4QlVUUnhwdmhVNEpmVm9WZlp2R2VvSUt2bEh5d9IB9wFBVV95cUxNNkJKX05idFpfVkNpSWdacVQ0UHpfODl1WURETUlZV2FweFowRDNLQm5jRkNfcTlTWWM5aHVaRFlUa1RVZHhPZVpRSS1FTjNEdzhFVFNwVFRlOUc4TzdldXdLZEtleU80RWlfZGhhY3Rvd1NhU1Q5eFAtR2tRNGdUUGJ4RWRwT2dhU29wVHNPVF9XZ3J6ZFhuV0Itdi0yai1jdmZnR09KR3N6TVdkaG1LYnVpeDVrb0MydlZXQXNrcGRmQnB3UE9US28xMk5zOUFEV0NtdUlVcDJfU3FxNXh0eWtnSUREanN1Mi1nY2VwUjBaTDVtd2Jv?oc=5)
+
+---
 
 ### [No cayó bien en la "lepra" mendocina tener al Tigre y La Paz como rivales en la Copa - Visión 360](https://news.google.com/rss/articles/CBMizgFBVV95cUxONzBwU1p1UVNGdF9jeHZmdjZzRDc4d1BvaGxSSThRWHd0RWJrU0xTNHNreDNnWXh4YWpyaXFsU29SRVM4ZTl5MFdKeFEyOUNTWUQ2dHpqV1ZEWTNUczc3aV81TXQtTXZRMlcyME1OZDVZZWFGZGhwZ0dQc052TU81bFctVGlweG5VMnMtdHZjVFVVaW54elJrS0hEZzdQUVVKb1BKSndOeU5haXpJNEZSTE5mZ09pZWg1UlprVkxxb3pJam42R1hsbERJT2Vudw?oc=5)
 

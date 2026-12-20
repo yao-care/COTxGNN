@@ -234,6 +234,16 @@ Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d
 
 ---
 
+### [El éxito de los 300 bidones solidarios contra el cáncer de María Gómez: "Tu vida se para y entras en un paréntesis"](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
+
+---
+
 ### [Moderna’s Cancer Vaccine Must Be Built Patient by Patient. That’s the Catch Behind Its Rally](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFNaaUZkd2xIdnRVNTFieTdEMzJGaTRRSld1VEkwSDBmLUZ0N3VYUTlEOF9ETjIyZEFkNzZweGlUdkdfd0d5ck5GSno3ZXhJMjYtaG1IbVJzVTVHS0FHZXBxQ1Z1VU02dVhhSzlkZzRCRWlhTl9aR2pGSXZvWEM5Q2xzVEw2OVdHTl9Lb3liamhwa3p3eUZxYzhsZE91dHZpV09UVEdBakdSSGI1VlpRckRjaFdiRzBsR0E?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span>
@@ -484,6 +494,16 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIx
 
 ---
 
+### [Consiguen mejorar la capacidad de un anticuerpo utilizado contra el cáncer para reconocer y destruir células tumorales](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN1FBbTZMVkVWOXVhUVlycEpzcHF3NGV3WkdHUlQxbElhOXhtNldma0M2ZnJVRkZEeXVpZWV0Y1ZERU1qRUxtRTBvV0xRV2VqZHlyZXJ6dFB0ZGJQbjZxVzhMQWotSjRvek9VcUJodDVmLUpGZTZ6TEdtTUlIZV9PUXlweTdFZGo4R1JNcEtCTU80MnVscEljZ3dMc3lOVGJwNzhNRnBQR3lkX2pTeEtjbnlwTFdpQlV0Q0RKSzIxamprLWV1Q2h4bFBmMHZUcjk3bGVxVnl5Z0d6ZWs4a3VkUHdlYVZYRlh2NWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [EHU](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN1FBbTZMVkVWOXVhUVlycEpzcHF3NGV3WkdHUlQxbElhOXhtNldma0M2ZnJVRkZEeXVpZWV0Y1ZERU1qRUxtRTBvV0xRV2VqZHlyZXJ6dFB0ZGJQbjZxVzhMQWotSjRvek9VcUJodDVmLUpGZTZ6TEdtTUlIZV9PUXlweTdFZGo4R1JNcEtCTU80MnVscEljZ3dMc3lOVGJwNzhNRnBQR3lkX2pTeEtjbnlwTFdpQlV0Q0RKSzIxamprLWV1Q2h4bFBmMHZUcjk3bGVxVnl5Z0d6ZWs4a3VkUHdlYVZYRlh2NWc?oc=5)
+
+---
+
 ### [Datos clave: Moderna alcanza el umbral en cáncer de vejiga; Scotiabank ve potencial; éxito en melanoma en agosto](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
@@ -521,26 +541,6 @@ Fuente: [Prensa Latina](https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2U
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNMThXeG5fcW56UDVzYThkNDJLSnBodEZ4aWhwaVpkeHl4SEhfaFNTeUhweFhtTXZhZDQtdkh3QzZJRjVOX0lKRUtucXZmd1ZRZ1F0ZUZ0Y2tiZk5HbE9FcGlwWWRBYW45Yzhad0gzNm92T0thQjRwTlVCVmFyajJUeThsSWNYZElsN2ZWUERjWHFMc2c?oc=5)
-
----
-
-### [La oncología concentra casi una cuarta parte de los ingresos de la innovación farmacéutica en tres décadas](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeFpNSURwVlc3Y1ROZW03U0V3YVYzN0F0Tm45MFNLZHBWUldmcmtRMFV1R2MtZWI4RFFocnlxQ2dpLXlZUUx4T1ZVRjRsdThtd2w1cmVfMXd3bUxKV0QtdGtWYk5oTk01ZEFDcDg0WkV5YWkyM25oMDlxUVhDNEJOUDBwLXZVZFJIVVhyMUFBNzdtblhtLV8xbWJsVGQwYjhaQnNxeXdhcWVMRW03Q0F2dnNoNjRMM0hGOVpqbXJWd0ZNVXc2cWs2YkVFcHNkSjlSeWxPd2J0YWQ1VE53TXJlRUItc21tVEk?oc=5)
-
-2026-12-18 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeFpNSURwVlc3Y1ROZW03U0V3YVYzN0F0Tm45MFNLZHBWUldmcmtRMFV1R2MtZWI4RFFocnlxQ2dpLXlZUUx4T1ZVRjRsdThtd2w1cmVfMXd3bUxKV0QtdGtWYk5oTk01ZEFDcDg0WkV5YWkyM25oMDlxUVhDNEJOUDBwLXZVZFJIVVhyMUFBNzdtblhtLV8xbWJsVGQwYjhaQnNxeXdhcWVMRW03Q0F2dnNoNjRMM0hGOVpqbXJWd0ZNVXc2cWs2YkVFcHNkSjlSeWxPd2J0YWQ1VE53TXJlRUItc21tVEk?oc=5)
-
----
-
-### [Blanca Navarro, la mejor MIR del Hospital Provincial de Castellón: "Soy la primera médica de mi familia y elegir Oncología ha sido la mejor decisión de mi vida" - El Periódico Mediterráneo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkg1Wi1qWXFlMzFuRkc2THZxd3pMYVplZ0RYTVVfSGk5c0lmM2JCaWNRNGxRdkZIUGhhZHE5dkFoaDViTTlka0pCdkN6US12a0JMSnpDWUpZS3JxbzdseVVtVW9hbU5Hc1JKUmg0ck1mUjJfaXVYbHhSdGZzc1UtcW1yQzFXVWxhMklsYkVZc0JDUmhtRDhsMV9lNkNYRzBFOU9tOG5RMUducmV5eTNxb2RaSDNSdmYtSjhuLU9OQkRONGM4RE1JaDBvN1BMNHZLT3k4bVN4RUNlV1JEZW1ZMENoaW8yR19RUEgzadIB8gFBVV95cUxQTjdUMzRCclhhWVVIcmduTFk0dy1nbXU0UG4tYU4wTUkzNXF6WTE3SURsTHdDSDJpdjEzY1A1UVFvcENwWkt5NDNBUVdxb1p0TUlhelptWWEtLTVwTlA2NFdjdzl0RG1iVlNVNjg2dTdzN1hmX1diX093V0U5UVVPU2h2TlhJSDFtM3I5RlpON3JSeWxsR2RPckRpWUE3dlFHSjdMcTdXVExJTDJJRnlUcHFpOEZVMzhVRTJrMU5qR1FfYXJHdWJWUTg1azdZaE9RaVdGWXVWQTdRVy1UekV2Q3hvbTZqbnJuV3NuY3QzQ256Zw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [El Periódico Mediterráneo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkg1Wi1qWXFlMzFuRkc2THZxd3pMYVplZ0RYTVVfSGk5c0lmM2JCaWNRNGxRdkZIUGhhZHE5dkFoaDViTTlka0pCdkN6US12a0JMSnpDWUpZS3JxbzdseVVtVW9hbU5Hc1JKUmg0ck1mUjJfaXVYbHhSdGZzc1UtcW1yQzFXVWxhMklsYkVZc0JDUmhtRDhsMV9lNkNYRzBFOU9tOG5RMUducmV5eTNxb2RaSDNSdmYtSjhuLU9OQkRONGM4RE1JaDBvN1BMNHZLT3k4bVN4RUNlV1JEZW1ZMENoaW8yR19RUEgzadIB8gFBVV95cUxQTjdUMzRCclhhWVVIcmduTFk0dy1nbXU0UG4tYU4wTUkzNXF6WTE3SURsTHdDSDJpdjEzY1A1UVFvcENwWkt5NDNBUVdxb1p0TUlhelptWWEtLTVwTlA2NFdjdzl0RG1iVlNVNjg2dTdzN1hmX1diX093V0U5UVVPU2h2TlhJSDFtM3I5RlpON3JSeWxsR2RPckRpWUE3dlFHSjdMcTdXVExJTDJJRnlUcHFpOEZVMzhVRTJrMU5qR1FfYXJHdWJWUTg1azdZaE9RaVdGWXVWQTdRVy1UekV2Q3hvbTZqbnJuV3NuY3QzQ256Zw?oc=5)
 
 ---
 

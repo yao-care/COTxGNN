@@ -218,6 +218,16 @@ Fuente: [de reporteros](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3d
 
 ---
 
+### [El éxito de los 300 bidones solidarios contra el cáncer de María Gómez: "Tu vida se para y entras en un paréntesis"](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT2xzWUh6aXNGaVdBQlA2blFadjJZbTF0aGp1b3hPRXlONzNneHVFaDBGRjBCbHhybVVQdUFwRFVfTV9tTTFVelJCSlVvaDBTemJCMDNiZTJUZ1RjWC1OeFVwTHRmWC1xdlhJTWhqRmZMZHNoMGZ3OWtnYkE5dm5hTXFaX1B0YnRtUTYzdXNSdlJfS2xVQTQ3Mk5YYk54X0tTcWZFblRfNHhPWnVlMTU5WllDWUdVRFE5VDluSFcwa1VqUmNMRXdhSFV5TE96ZE50?oc=5)
+
+---
+
 ### [Moderna’s Cancer Vaccine Must Be Built Patient by Patient. That’s the Catch Behind Its Rally](https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFNaaUZkd2xIdnRVNTFieTdEMzJGaTRRSld1VEkwSDBmLUZ0N3VYUTlEOF9ETjIyZEFkNzZweGlUdkdfd0d5ck5GSno3ZXhJMjYtaG1IbVJzVTVHS0FHZXBxQ1Z1VU02dVhhSzlkZzRCRWlhTl9aR2pGSXZvWEM5Q2xzVEw2OVdHTl9Lb3liamhwa3p3eUZxYzhsZE91dHZpV09UVEdBakdSSGI1VlpRckRjaFdiRzBsR0E?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cancer</span>
@@ -438,6 +448,16 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIx
 
 ---
 
+### [Consiguen mejorar la capacidad de un anticuerpo utilizado contra el cáncer para reconocer y destruir células tumorales](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN1FBbTZMVkVWOXVhUVlycEpzcHF3NGV3WkdHUlQxbElhOXhtNldma0M2ZnJVRkZEeXVpZWV0Y1ZERU1qRUxtRTBvV0xRV2VqZHlyZXJ6dFB0ZGJQbjZxVzhMQWotSjRvek9VcUJodDVmLUpGZTZ6TEdtTUlIZV9PUXlweTdFZGo4R1JNcEtCTU80MnVscEljZ3dMc3lOVGJwNzhNRnBQR3lkX2pTeEtjbnlwTFdpQlV0Q0RKSzIxamprLWV1Q2h4bFBmMHZUcjk3bGVxVnl5Z0d6ZWs4a3VkUHdlYVZYRlh2NWc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [EHU](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN1FBbTZMVkVWOXVhUVlycEpzcHF3NGV3WkdHUlQxbElhOXhtNldma0M2ZnJVRkZEeXVpZWV0Y1ZERU1qRUxtRTBvV0xRV2VqZHlyZXJ6dFB0ZGJQbjZxVzhMQWotSjRvek9VcUJodDVmLUpGZTZ6TEdtTUlIZV9PUXlweTdFZGo4R1JNcEtCTU80MnVscEljZ3dMc3lOVGJwNzhNRnBQR3lkX2pTeEtjbnlwTFdpQlV0Q0RKSzIxamprLWV1Q2h4bFBmMHZUcjk3bGVxVnl5Z0d6ZWs4a3VkUHdlYVZYRlh2NWc?oc=5)
+
+---
+
 ### [Datos clave: Moderna alcanza el umbral en cáncer de vejiga; Scotiabank ve potencial; éxito en melanoma en agosto](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
@@ -515,26 +535,6 @@ Fuente: [Nexotrans](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1J6UXN
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ3ZFR2I3NHZUdWkxb3U3MEZyM2MzUHFKam51QXNBc0czUlZ0dzVsd0FlQ19icEZLRW9xekdnZDVYYzNzUW9jYkJTQi1KNWNoSHBQZnlzN3g5V3d1TGFQMXl6MS05OFllZzRmeEQtQWdhV0lOM0NiVnZYdHpJaGpBenRkMDljUkl0Qm9leDdJSVdHQjJFamJLREk3NEdqUDNTTkVnbHhuNmFKbmljSVhmc1hXeVkxZ0hfTUVPelVTeTdJR3VRUG0tQ2xsekFhV3FXeXpGTm1FeWVtZHNVTVNkWThvV1NzcXZJTkRNWjZURW1udHYxcDE2YXozc3lFQ3dUU3pYZjB0dXhlemU0RWc?oc=5)
-
----
-
-### [Fundación Mia’s Miracles invirtió $786 millones en la unidad de oncología infantil del Hospital San Vicente Fundación - Hora 13 Noticias](https://news.google.com/rss/articles/CBMifkFVX3lxTE9lWkI3VmgxMzBSclJ5UTZSWkVXeUZ4QzhNUTJsazQxSkY3YmwxcDdhOEctVTVEX01XN0I2T1lBX2dEUlNKMWllSFppZWRWRnFyS215eGtVNnN3Z0VhQWRlMzlDZGUwZzJ1OWp5WEVuUm92bnUtMHNaeVFFMW1oUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Hora 13 Noticias](https://news.google.com/rss/articles/CBMifkFVX3lxTE9lWkI3VmgxMzBSclJ5UTZSWkVXeUZ4QzhNUTJsazQxSkY3YmwxcDdhOEctVTVEX01XN0I2T1lBX2dEUlNKMWllSFppZWRWRnFyS215eGtVNnN3Z0VhQWRlMzlDZGUwZzJ1OWp5WEVuUm92bnUtMHNaeVFFMW1oUQ?oc=5)
-
----
-
-### [Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
 
 ---
 

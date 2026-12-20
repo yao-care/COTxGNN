@@ -250,12 +250,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
-      "count": 24
+      "count": 31
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 19
+      "count": 26
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -400,12 +400,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Noticias sobre Benralizumab",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/thrombocytopenia-due-to-immune-destruction/",
@@ -504,12 +504,12 @@
     {
       "url": "/news/bromfenac/",
       "title": "Noticias sobre Bromfenac",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/eye-disease/",
       "title": "Noticias sobre Enfermedad ocular (eye disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/budesonide/": [
@@ -827,12 +827,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 21
+      "count": 22
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1400,12 +1400,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 15
+      "title": "Noticias sobre EPOC (obstructive lung disease)",
+      "count": 20
     }
   ],
   "/drugs/epirubicin/": [
@@ -1628,12 +1628,12 @@
     {
       "url": "/news/fludrocortisone/",
       "title": "Noticias sobre Fludrocortisone",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/eye-disease/",
       "title": "Noticias sobre Enfermedad ocular (eye disease)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/fluorescein/": [
@@ -2511,12 +2511,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 15
+      "count": 20
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 15
+      "title": "Noticias sobre EPOC (obstructive lung disease)",
+      "count": 20
     }
   ],
   "/drugs/norfloxacin/": [
@@ -2615,7 +2615,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Noticias sobre Omalizumab",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/bronchitis/",
@@ -2625,7 +2625,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -2837,16 +2837,16 @@
     {
       "url": "/news/prasugrel/",
       "title": "Noticias sobre Prasugrel",
-      "count": 43
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 19
+      "count": 50
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
+      "count": 26
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Noticias sobre migraña (migraine disorder)",
       "count": 19
     },
     {
@@ -3039,12 +3039,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 26
+      "count": 33
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 19
+      "count": 26
     },
     {
       "url": "/news/conjunctivitis/",
@@ -3078,24 +3078,24 @@
     {
       "url": "/news/rifapentine/",
       "title": "Noticias sobre Rifapentine",
-      "count": 19
+      "count": 26
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 19
+      "count": 26
     }
   ],
   "/drugs/risankizumab/": [
     {
       "url": "/news/risankizumab/",
       "title": "Noticias sobre Risankizumab",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/risdiplam/": [
@@ -3549,12 +3549,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Noticias sobre Ustekinumab",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/dermatitis/",
       "title": "Noticias sobre dermatitis",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/velpatasvir/": [

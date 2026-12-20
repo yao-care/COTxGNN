@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 17 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE8tWDJ3TU9sLVI4ZkdkUWxrcndfU2hGUzMzU2g4aWt5TGhZRFVXZVF1cmU3UUJLellXamhjNEtXRkJKby1iTnVXbXJvMDR6ZmFhc0YyQUZYRUk0dlhhY0hRekF2akJDd19kWFlmWFI4TGxDRXN5VzJlTG51aDVqSl9WdTh5MUdVSVdrLUlSNXA5YlpKY08tZzhkZlZmYXFiUkE?oc=5)
+
+2026-12-19
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE8tWDJ3TU9sLVI4ZkdkUWxrcndfU2hGUzMzU2g4aWt5TGhZRFVXZVF1cmU3UUJLellXamhjNEtXRkJKby1iTnVXbXJvMDR6ZmFhc0YyQUZYRUk0dlhhY0hRekF2akJDd19kWFlmWFI4TGxDRXN5VzJlTG51aDVqSl9WdTh5MUdVSVdrLUlSNXA5YlpKY08tZzhkZlZmYXFiUkE?oc=5)
+
+---
 
 ### [Michigan coach Jake Dickert fires Kyle Whittingham's assistants and strength staff, AP source says - La Nación](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWWRJVWt0akdjOXBOLTl3VlV2YkwyVFBCR2NnOG5sS25HSzkxLTQ0NEl2WHkzUlRzX2xkZ3pwcXNyXzBLUGpuZlBHek9ZOTd1RFRSdnVHWVZBTXV1WkpQQnlVOVZsZ1JpZFN2bWMyWnEwRlZ1d3ExMVljaFFHSWctcG91ZTloRDRnNnRWZWhpcm1pNDlsSXdUZWowUldfZTN6M0ZMYWhGZnROUlM3ak1WZDBLbnRsOHAwdFo5Sml0bHhjS1dpMnNMWk1QaHpKN1I5V09vV1RuYWE?oc=5)
 

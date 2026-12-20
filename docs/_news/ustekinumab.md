@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ustekinumab. 10 indicaciones predichas."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ustekinumab?">
-<strong>Ustekinumab</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Ustekinumab</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,28 @@ Esta página combina las indicaciones predichas por IA para Ustekinumab con las 
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Los pacientes con un buen control de la dermatitis atópica consumen menos recursos sanitarios - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYW5GUkczaTZRcm9JaWpsWkVhbWE3dFhzZGVaU3VzWUVHTWxXT2VxcWFkbmtMYnJzUXJ0cFpIMGloZ2x2UGRpVzhTc3ZFTHZpQm40WnBkSXNqRW8zYldlTHpYZnRDMHEtTHB1a2dkc0cwTXpadlNJQ2NkenpGb1dQZ0NTUGhseV9YdW81d3d5MmdReVF5N2tFM2dCUDJWNjU2OXYyUWFiYTZ3NUU1aGFZV3gzQ0hIQlFxSVJ5UnNDY0E4QdIBvAFBVV95cUxQNEdmbVdiNk9HWG9NbGl3RGRKRU9vQXlpYkN1VEVBaHlFTGRrdEIwSmFhMGNlckpoSGxEVGotTDJMY0dtU1BoYWJyajZPNEo2cWdrRjhYR2VFNW0zc0pvWlpsS0p6Q2cwTktlNWE1a25GOGRwZXlpZ0w4YXZ4UzFxUm9UR1BwdmhGZWU3WVJPd3RvUnQ3anZPZHl3aDBXREh4a1hyTjIyeXg0OVFoMGEwVXhpaWhDXzIxSnZqcg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L2)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYW5GUkczaTZRcm9JaWpsWkVhbWE3dFhzZGVaU3VzWUVHTWxXT2VxcWFkbmtMYnJzUXJ0cFpIMGloZ2x2UGRpVzhTc3ZFTHZpQm40WnBkSXNqRW8zYldlTHpYZnRDMHEtTHB1a2dkc0cwTXpadlNJQ2NkenpGb1dQZ0NTUGhseV9YdW81d3d5MmdReVF5N2tFM2dCUDJWNjU2OXYyUWFiYTZ3NUU1aGFZV3gzQ0hIQlFxSVJ5UnNDY0E4QdIBvAFBVV95cUxQNEdmbVdiNk9HWG9NbGl3RGRKRU9vQXlpYkN1VEVBaHlFTGRrdEIwSmFhMGNlckpoSGxEVGotTDJMY0dtU1BoYWJyajZPNEo2cWdrRjhYR2VFNW0zc0pvWlpsS0p6Q2cwTktlNWE1a25GOGRwZXlpZ0w4YXZ4UzFxUm9UR1BwdmhGZWU3WVJPd3RvUnQ3anZPZHl3aDBXREh4a1hyTjIyeXg0OVFoMGEwVXhpaWhDXzIxSnZqcg?oc=5)
+
+---
+
+### [Pacientes,
+clínicos y gestores piden al unísono una estrategia nacional en dermatitis atópica - IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGZBV2Ztb3duRjNaQXdGTHFrd2tYYm10dU0xS2F6RGh2elRtc21hZFZJbDllTTNHcklXVUZrUXY1Y2liRExvS3drRG9nRGcwLV9Yb3dCaU9ob3pFLUwzd0l2cC1wNXR6TXZaWWgtTUxGeEVTREhfekhPd1I3bnFoYlFwelQ2VFY0dU9rNUpOd0RRWmVFREEtamU2MlMxbEhWODh4ZF9KZnJyNUNGRVg3dzNUZ0wxOEpRS0VzRNIBtwFBVV95cUxPVEt1MUliWTdnRUc2ekZFN0xFazlqNGR1RFdFYkVjOEFYNE8zRElrRV9ZY2V4cVFWU0Zta2hCSkJnMVZvN2tSMFJhNmRUWV9EeFlQUDVMSFBjc0YzbGZGX191ZHl3bkFrWWJ1ZjdzNUUwQU11VDZ4SGg2LVZhTnpKSlYtLUpfMGVOYXVFVUpxU2VRNkpLams5OGo3QlFEVzRUZlhUbXFXSEJVRmVtU09UbVdhd0dTck0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L2)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGZBV2Ztb3duRjNaQXdGTHFrd2tYYm10dU0xS2F6RGh2elRtc21hZFZJbDllTTNHcklXVUZrUXY1Y2liRExvS3drRG9nRGcwLV9Yb3dCaU9ob3pFLUwzd0l2cC1wNXR6TXZaWWgtTUxGeEVTREhfekhPd1I3bnFoYlFwelQ2VFY0dU9rNUpOd0RRWmVFREEtamU2MlMxbEhWODh4ZF9KZnJyNUNGRVg3dzNUZ0wxOEpRS0VzRNIBtwFBVV95cUxPVEt1MUliWTdnRUc2ekZFN0xFazlqNGR1RFdFYkVjOEFYNE8zRElrRV9ZY2V4cVFWU0Zta2hCSkJnMVZvN2tSMFJhNmRUWV9EeFlQUDVMSFBjc0YzbGZGX191ZHl3bkFrWWJ1ZjdzNUUwQU11VDZ4SGg2LVZhTnpKSlYtLUpfMGVOYXVFVUpxU2VRNkpLams5OGo3QlFEVzRUZlhUbXFXSEJVRmVtU09UbVdhd0dTck0?oc=5)
+
+---
 
 ### [Todo sobre Dermatitis Atópica: ¿Cómo frenar la picazón constante? - Fundación Valle del Lili](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWh3ek0zVUN2MkVqZDNkSmI4TFlnc1E2dGh0V1NMckxaR0l1eWp4NXpidWVLWU1leHh3cG5wbE1WZGp5OHhQdDc3UmJFR2FPX0hqQU9hd2x3NWN1VGlTZHBPb0k3Mk5ySk5qOWEwclAtUFp2RU5VY2MyQnEzaHB1b3BhSmw2TEFMQVgxRGFvOWNUa2VBSXBpak9veEZJSm8?oc=5)
 

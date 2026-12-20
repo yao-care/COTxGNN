@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>22 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
+
+### [Pitchside: Hugo Duro’s brace fires Valencia past Sant Andreu](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE8tWDJ3TU9sLVI4ZkdkUWxrcndfU2hGUzMzU2g4aWt5TGhZRFVXZVF1cmU3UUJLellXamhjNEtXRkJKby1iTnVXbXJvMDR6ZmFhc0YyQUZYRUk0dlhhY0hRekF2akJDd19kWFlmWFI4TGxDRXN5VzJlTG51aDVqSl9WdTh5MUdVSVdrLUlSNXA5YlpKY08tZzhkZlZmYXFiUkE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">FIRES</span>
+
+<span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE8tWDJ3TU9sLVI4ZkdkUWxrcndfU2hGUzMzU2g4aWt5TGhZRFVXZVF1cmU3UUJLellXamhjNEtXRkJKby1iTnVXbXJvMDR6ZmFhc0YyQUZYRUk0dlhhY0hRekF2akJDd19kWFlmWFI4TGxDRXN5VzJlTG51aDVqSl9WdTh5MUdVSVdrLUlSNXA5YlpKY08tZzhkZlZmYXFiUkE?oc=5)
+
+---
 
 ### [La Facultad de Medicina presenta el proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas - Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
 
