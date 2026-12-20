@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre cardiopatía (heart disease)"
+title: "Noticias sobre enfermedad cardíaca (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cardiopatía (heart disease). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad cardíaca (heart disease). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
-# Noticias sobre cardiopatía (heart disease)
+# Noticias sobre enfermedad cardíaca (heart disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre cardiopatía (heart disease)?">
-<strong>cardiopatía (heart disease)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad cardíaca (heart disease)?">
+<strong>enfermedad cardíaca (heart disease)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «cardiopatía» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «enfermedad cardíaca» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «cardiopatía» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (11)
+
+### [El examen que ayuda a detectar una enfermedad cardíaca silenciosa y peligrosa - Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
+
+2026-12-14
+
+Fuente: [Primera Hora](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHJGMWlURkpkSThGcDNFQWNxU2xnME1lMGpEVzM4ZzFscFltRk5jbm50SWRGdnJGd2dPTHZEMXo4aE9HX25Kc2pUU2xITjVoNHpfVF8zYjB1QXlWeE9ZUDJjczdhdnNReGtYMjJGbjBjVHJiRzFOdnJSS1V6eVFYNVdMSXZ2bW9tWmlaa3ItV0t3WnJ5azhuWl9yTHk5eXlCa3Rzc1RBVWVpQkJsSWJmY2lzaWUwYnRRX1Z2TzRIbmJPWHVRM2IyUTFhNjROaWdxSnBmMnY1WVpITTlUUUE?oc=5)
+
+---
+
+### [Marta Cobo, cardióloga: “La hinchazón de los tobillos puede ser una señal de insuficiencia cardíaca si va acompañada de falta de aire o de dificultad para respirar al acostarse” - La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL?oc=5)
+
+2026-12-14
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL?oc=5)
+
+---
+
+### [Tobillos hinchados al final del día, una posible señal de insuficiencia cardíaca: “Nos fijamos en si la hinchazón progresa, si afecta a ambas piernas y si sube hasta las rodillas” - La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL0gGqAkFVX3lxTE9yZHhkUkFIZ2VBdXF6QmNRMVhHU2x5Yy1RMHprWVJHRFpYQWszQTBWaDdSN0JUeWhWRGgyY0pBa3RKNkNtTUJacXB6UFFTRS1YeWlJNFFrNWM0SmZSQlpXM1BTUXpVMk9yUU1xSUVOMmk3SnlMSmpId3BSSnVvd2R2cDI4bm5sODdCSE1oeGJJTndZdFAtNk9VVGUzbGpQU0RKXzFwWVRsMlYyVkRDUWx1Y3hhMmRrZ3ZzdkhITm0tWlM5OUtEOHc1bF9UMFJDWWNnWk5NTGtlVWhsb1BwUEZGaXk1clBZSXVnT2VFTDd0cWlBQV9zclQySE5nTW1qZVBpTF9KN1NPcWpDS0k4WDdwZEdWeWgyaGp2QUlMbWVaMkF3SHRHRXdxRlE?oc=5)
+
+2026-12-14
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMipAJBVV95cUxNb0xHWDJ3MFBLLUktRV9WZjh3eVFXM0ZkUE0wSEZVWnlwTG1VV3BQSXZhMmNJNk1LdEJRRHREbFpRRm9udm5HTy1jUDBBWnZ2eHByMGZkSnpVdmdxMkFQSW5YbnplYi1vMWpxWUdKZGV1RGxpYmRQTXZNaVFpOWVBZkM5ZWlZakdVOVR3V2JrcU1QTVc5R3RLYlcwSWpkMnRCNElOUHVBNFEyaDNIRlh4bnM3ZjNmRDRqb3NSRGt4M043T2hLbTh3N3JXV0FIU3p0VU5ST2d6cU9adVBpR0J3VXpBajRTMkhRa0Z6S0tKTDg1RUp1dnpkLS05WnN3LS1SR3BTeEp0eWNVb3gxaXcyU1l4TEdQWDlPb0NQdkJKUDhrRnhL0gGqAkFVX3lxTE9yZHhkUkFIZ2VBdXF6QmNRMVhHU2x5Yy1RMHprWVJHRFpYQWszQTBWaDdSN0JUeWhWRGgyY0pBa3RKNkNtTUJacXB6UFFTRS1YeWlJNFFrNWM0SmZSQlpXM1BTUXpVMk9yUU1xSUVOMmk3SnlMSmpId3BSSnVvd2R2cDI4bm5sODdCSE1oeGJJTndZdFAtNk9VVGUzbGpQU0RKXzFwWVRsMlYyVkRDUWx1Y3hhMmRrZ3ZzdkhITm0tWlM5OUtEOHc1bF9UMFJDWWNnWk5NTGtlVWhsb1BwUEZGaXk1clBZSXVnT2VFTDd0cWlBQV9zclQySE5nTW1qZVBpTF9KN1NPcWpDS0k4WDdwZEdWeWgyaGp2QUlMbWVaMkF3SHRHRXdxRlE?oc=5)
+
+---
 
 ### [Con tan solo un 1% de probabilidades de supervivencia, la madre con cardiopatía congénita dio a luz a su hijo sin complicaciones.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTV8wQm15c1Rtalg4UHFPTEpYTUI2b1hXdUI2RzAwWExrZHBPRm5DMjc0VHlyU1BFQVRiNzQ2c2Zub2haR3h2MjF0V0tfVmV1WkdVLVFaclZMd0E3d0lhSUZmTkFIdXNzZ1dPSkMtSzlRT2dWcHd5RDdfSTE4YnVXVUhJNF9tV0tUNXNUWVdMNzBpMThkVUZYcWFzcw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>4 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>12 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,67 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (12)
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+---
+
+### [“No es un catarro”: la llamada de atención de esta especialista ante el aumento de la gripe en Euskadi - Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Radio Nervión](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTFl3NVJTd2dacU9RQ1BrVFpaeXlnLXFZbER5Vk9QQk9kSUlJbUVVcFdBS2NINHVmQWhhZHkzaHB2cllHd0psNnNRclp0Z24wczN2SVprclV5OVo4Z3J1ckFGZU1CWkhVdVZvc09WUXY3SndydnhHaGpBVjh6OXdua0thb0dtNVI1ekgyVldfSl9zWTR4SlQ5NHBHMFN2cS14aFIyYlFKSzNIS2JaeE9ERGFYUFdVZ1Y2cWlwMnBnQTFwamExZnVYdG9POHlGUWhaQTlwdHVmUQ?oc=5)
+
+---
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [Felipe Orts, baja de última hora en Mol por culpa de un fuerte catarro](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">catarro</span>
+
+<span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
+
+Fuente: [Zikloland](https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGRBamVmYWNiQzRUd29JamgwTUREOUJjQmQ5b0RWZm9rV3ZqVzFCQ1JNVmllQjdneGNWc2hqUHU3MFk3TWxJZVF5ZjdUQnh0b2VnSl9Ba1E0RkFRMkZkXzY2cGlpNFpPd28wenA3YTFtbndEYklVWDQyODR3WktaMmJXMTdsaUdEQzQ5cV9zeGpvLTl4QkkwV0RPanY?oc=5)
+
+---
+
+### [Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+2026-12-15 <span class="news-indication-tag">shock anafiláctico</span>
+
+<span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: por qué no confundir una anafilaxia con un atracón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Novamas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+---
 
 ### [Cuando el catarro se va... pero la tos se queda - Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
 
@@ -49,6 +109,26 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
 
 Fuente: [Diario de Navarra](https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1NnZDgtUU1uampUYzdnWkxwUllDaUdVVHZDSWlodlFzTUdGZnZFZ29SNHVkUHhEWEl3ZE1hM1pIeldrM0h6SHNHVXlHNlpuUUJRc3pEQkgwcFRNa0tLSXdramp5OGF2MUZQQ20xM3RZZnB4S3RTOHhkLTdZZGlyWTIzMkpWRVRFSEJhMUhzMDJvNUVIYWcxemhpWG82bGJZY0E?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: cómo distinguir una indigestión de una anafilaxia y cómo actuar - El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+---
+
+### [La Municipalidad de Paraná capacitó a su personal para actuar ante casos de anafilaxia - Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iobenguane. 4 indicaciones predichas."
 permalink: /news/iobenguane/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Iobenguane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Iobenguane?">
-<strong>Iobenguane</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Iobenguane</strong> tiene actualmente <strong>4 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina las indicaciones predichas por IA para Iobenguane con las �
 <p><a href="{{ '/drugs/iobenguane/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Cinco de los concursantes más queridos de 'Atrapa'm si pots' en una edición especial - El Món](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [El Món](https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjVQOUFxbV8wWk5fMEtqNE9RZGJRNnJxOUttQi1pRnBMMF9pd2t5cEJjUEpBREt3U3pXYVZtVjFXZGhrUC1mbWFsbmJtc3VzUUFkMkI1WWlKaFItZ0R6YWo0RmFvVmdCZzhJNmJMM0lKRjZyQjhYYU5ZVmV2ak5sblU2a1N6ejYyQ0pjT2xFNG5QVmp4bXZlLWxGTS03cFhFYjNwSDF1RkZnRFNBeGhoLUZBbWZpSzJqSE5CMWVB?oc=5)
+
+---
+
+### [Copa del Rey draw today: schedule, pots and possible rivals for Madrid and Barça](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE5DNTcybGRId3JMQUxEazVaSVpKQ19URmkxa0twZFFST19aMS1qTk1RcGYzVTdMQXFyTVgzclRqWVI5QkE1RVVWbTd0UFZuNHROenk0dGs1Xy0zNExxYnNzamROcGpjazBwb3N2YXNmYzFVZUxzaXRUY0diV242Sk1GU000alI3NVh5X1ZyZmdXejlzUWxDNS14b1dpa0VOeXRmMlM5T3FXY0hGR3pVYXNpdVjSAboBQVVfeXFMUFktWUZJSU1yOVE1d1NfTW9UMXFCZ2NPV2Q2cTFKZFdDeXhYOWxZU3AxQ2VySXVheHJVTllseFd0dWNFLXZIdkRGTkNGdVpkZGhPWW5DOVcySjBJOEt1M1ZWOFBvLUs3VkVjX2tMcW84aEZyTUt5Um5zNkpIcktoLW9MbWlxcFVQby1zMWowSlJjTzFJandvVkQwS09YdDQ1am95THlYdzF5aS1wRmNReVpLeHBXaGdTcXVB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWE5DNTcybGRId3JMQUxEazVaSVpKQ19URmkxa0twZFFST19aMS1qTk1RcGYzVTdMQXFyTVgzclRqWVI5QkE1RVVWbTd0UFZuNHROenk0dGs1Xy0zNExxYnNzamROcGpjazBwb3N2YXNmYzFVZUxzaXRUY0diV242Sk1GU000alI3NVh5X1ZyZmdXejlzUWxDNS14b1dpa0VOeXRmMlM5T3FXY0hGR3pVYXNpdVjSAboBQVVfeXFMUFktWUZJSU1yOVE1d1NfTW9UMXFCZ2NPV2Q2cTFKZFdDeXhYOWxZU3AxQ2VySXVheHJVTllseFd0dWNFLXZIdkRGTkNGdVpkZGhPWW5DOVcySjBJOEt1M1ZWOFBvLUs3VkVjX2tMcW84aEZyTUt5Um5zNkpIcktoLW9MbWlxcFVQby1zMWowSlJjTzFJandvVkQwS09YdDQ1am95THlYdzF5aS1wRmNReVpLeHBXaGdTcXVB?oc=5)
+
+---
 
 ### [Hipotensión ortostática: por qué ocurren los mareos al levantarse - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWxyQjF4WGpkS3JOVElGTnVGWE1aZWxBTnJUY0RlVGg2TXdWQkJMS0o5QWdiUGdJS1Y5dDNJekZEZzZKeXY3R2t5RTdKT3NLUWNTaHVjV01hakc4OWdZdmxmaVdxNkZyZ0NuSEpDQmx2VlVId09MbTB1MlJQUnFlX2dKb21oSDlSQWZNc0tVS3BaSndLMndKVEYzeElsQXg3RUVSOWp1ZnhhR2c?oc=5)
 

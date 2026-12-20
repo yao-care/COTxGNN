@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Natalizumab. 5 indicaciones predichas."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # Noticias sobre Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Natalizumab?">
-<strong>Natalizumab</strong> tiene actualmente <strong>5 noticias</strong> y 5 indicaciones predichas.
+<strong>Natalizumab</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Natalizumab con las 
 <li><strong>Indicaciones predichas (5)</strong>:<ul>
 <li>Bronquitis (bronchitis)</li>
 <li>parapsoriasis</li>
-<li>psoriasis</li>
+<li class="indication-matched">psoriasis<span class="indication-tag">📰 psoriasis</span></li>
 <li>Retinopatía diabética no proliferativa grave (severe nonproliferative diabetic retinopathy)</li>
 <li>acute lichenoid pityriasis</li>
 </ul></li>
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Natalizumab con las 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [El sesgo de género atraviesa (también) la psoriasis: ellas sufren más efectos secundarios con los fármacos biológicos - EL PAÍS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNy1EZjhfMWVhUmlBTlRGWjFUdHF2RGttTDZDTGJwMWFpU245VENIVExwQ3ZfcG9aRDZOR3Y4dEhSZ1BJb3B0dUhrbnFIN1NFWmFhZS1KcC1XVXpGbU5IcU9aX2ZSYXRDT2J4U2YtVk9YUW1fVEhlaDRMS3B4UlE2eEthUlhmT1M0c3ZoNWJTVHpCWGFOdmpJNl9CTUJEalJyem1UamZrdzFHNkZ3RXJ6MFJqN2NrYmF4bkNqVXJaRGN1dzI0c3NLUGxaYmRaM1hzRWcyNE9HWkhnODYxMFM4NkZvczg4QThGLWhFUzh5bG5oRVJKX0NLTzJhb9IBjwJBVV95cUxQTFI1MUswcjJqYzM5bXVudkJjLVlaZ0Q2N2I2UnZCcno4UmJMa3ZZUnE0ckF1bjFWV0QwWVljN2psdndjdTU1cTJ0YzNJWTl4dy1RdVZobk5CZUZRQmU1XzBhRWp0cUhCU3pWRWh2dDF5Q2ZkNHRBSExvUlRGWlZieWhyLWdBM3JYRWhBZ0RaMmxRQW9OaEwyeUJUei1sSkR4U0IyeDZCdjJnYndTRzBFUWxNYjVVUjFRZHlaaUFITFpaeHZNZzJ2WnBQUVhvTHFsdHhkalZZRm1ucmxQVXFmVmpKc1BiRTM3bmN4LVBEczZWSzQ3andjODItbnNHLXZCY2tJbmNiSUlUdDcydy1r?oc=5)
+
+2026-12-15 <span class="news-indication-tag">psoriasis</span>
+
+<span class="news-basis">Relación: “psoriasis” → indicación predicha «psoriasis» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNy1EZjhfMWVhUmlBTlRGWjFUdHF2RGttTDZDTGJwMWFpU245VENIVExwQ3ZfcG9aRDZOR3Y4dEhSZ1BJb3B0dUhrbnFIN1NFWmFhZS1KcC1XVXpGbU5IcU9aX2ZSYXRDT2J4U2YtVk9YUW1fVEhlaDRMS3B4UlE2eEthUlhmT1M0c3ZoNWJTVHpCWGFOdmpJNl9CTUJEalJyem1UamZrdzFHNkZ3RXJ6MFJqN2NrYmF4bkNqVXJaRGN1dzI0c3NLUGxaYmRaM1hzRWcyNE9HWkhnODYxMFM4NkZvczg4QThGLWhFUzh5bG5oRVJKX0NLTzJhb9IBjwJBVV95cUxQTFI1MUswcjJqYzM5bXVudkJjLVlaZ0Q2N2I2UnZCcno4UmJMa3ZZUnE0ckF1bjFWV0QwWVljN2psdndjdTU1cTJ0YzNJWTl4dy1RdVZobk5CZUZRQmU1XzBhRWp0cUhCU3pWRWh2dDF5Q2ZkNHRBSExvUlRGWlZieWhyLWdBM3JYRWhBZ0RaMmxRQW9OaEwyeUJUei1sSkR4U0IyeDZCdjJnYndTRzBFUWxNYjVVUjFRZHlaaUFITFpaeHZNZzJ2WnBQUVhvTHFsdHhkalZZRm1ucmxQVXFmVmpKc1BiRTM3bmN4LVBEczZWSzQ3andjODItbnNHLXZCY2tJbmNiSUlUdDcydy1r?oc=5)
+
+---
 
 ### [Bronquiolitis y bronquitis en menores de cinco años: la tasa sube a 416 casos por 100.000 en España y avanzan la gripe y el VRS - Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
 

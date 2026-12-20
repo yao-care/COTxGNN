@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 19 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 30 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre ictus (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
+<strong>ictus (stroke)</strong> tiene actualmente <strong>30 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,101 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (30)
+
+### [Las mujeres siguen teniendo mayor riesgo de morir por infarto e ictus que los hombres, incluso con un sistema sanitario universal - Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
+
+2026-12-18
+
+Fuente: [Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
+
+---
+
+### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+2026-12-18
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
+
+---
+
+### [Advertencia sobre el riesgo de accidente cerebrovascular en personas mayores durante el clima frío.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
+
+2026-12-16
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
+
+---
+
+### [Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
+
+2026-12-16
+
+Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
+
+---
+
+### [Susan Boyle recupera su voz tras sufrir un derrame cerebral](https://news.google.com/rss/articles/CBMickFVX3lxTE8tTFdVeDRoRno3TGhJSVlxUFdPWHlOVUpmdEExZ0RWeElNX3FfcjI5Y0hWV1I0Z0MwMW9tTkJDbUQ4WWdWenJpU2JvYXphTHBLWkJVR3VycUt1eG5Bd2xYXzlKeUNuNXREaE9YQUR5NnJXUQ?oc=5)
+
+2026-12-15
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMickFVX3lxTE8tTFdVeDRoRno3TGhJSVlxUFdPWHlOVUpmdEExZ0RWeElNX3FfcjI5Y0hWV1I0Z0MwMW9tTkJDbUQ4WWdWenJpU2JvYXphTHBLWkJVR3VycUt1eG5Bd2xYXzlKeUNuNXREaE9YQUR5NnJXUQ?oc=5)
+
+---
+
+### [“Todos por Damián Noble”: abren campaña solidaria para ayudar al necochense que sufrió un derrame cerebral - TSN Necochea](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWXlWS1BfVzBBejYtUklaSnVHb0Naamc0SWstT05PTllPcmlUVXVfdllxMnVLRGcyQUVocGdkMUd1UTBfbWh3TEJnZTdvdEczQktVMkgycUVKenp1QU1XSlJlVEtwZnFEeFdEZEZBR1FhcjNpMFFqdlpoVkVUTlFuZXk0T1hvelhNY0g3YXppZm9xT1VoTkJobjFwVkwtU0dJZ3p2UW4zVlBDOVJ1a0l1NmFxMVpCV0QyODV0MmxTdWd2NEEyWnZOTVZZUjVyVl9fei1zS1FUUEoyRFJCbGJjYVN3?oc=5)
+
+2026-12-15
+
+Fuente: [TSN Necochea](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWXlWS1BfVzBBejYtUklaSnVHb0Naamc0SWstT05PTllPcmlUVXVfdllxMnVLRGcyQUVocGdkMUd1UTBfbWh3TEJnZTdvdEczQktVMkgycUVKenp1QU1XSlJlVEtwZnFEeFdEZEZBR1FhcjNpMFFqdlpoVkVUTlFuZXk0T1hvelhNY0g3YXppZm9xT1VoTkJobjFwVkwtU0dJZ3p2UW4zVlBDOVJ1a0l1NmFxMVpCV0QyODV0MmxTdWd2NEEyWnZOTVZZUjVyVl9fei1zS1FUUEoyRFJCbGJjYVN3?oc=5)
+
+---
+
+### [Campaña solidaria por un necochense internado en Mar del Plata tras un derrame cerebral - Diario Necochea](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXpVUDRXd0I4VGo0S0N6cjYwQThHMkJwM1NpNjdaUG54RS1KTWloOTNPbnY4N3hqbHU3cEpFeHl0Z0lHbE1yNERGQUhQNGFVV1dZc2pvNVB4ekQ5T3BnRkJxeVVqb2FhWmk3cEtFaGtDclBudDJpbFM4WnlkVlFOTzAxb25yZ3FoNmRDc0pyZDJEWVFVR3NxQy12bHdDMUFfbG1VNnJXQVBJcVhVUEpwNU8zeEh5Q2d1SnZsVnA2dldGMEh0?oc=5)
+
+2026-12-15
+
+Fuente: [Diario Necochea](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXpVUDRXd0I4VGo0S0N6cjYwQThHMkJwM1NpNjdaUG54RS1KTWloOTNPbnY4N3hqbHU3cEpFeHl0Z0lHbE1yNERGQUhQNGFVV1dZc2pvNVB4ekQ5T3BnRkJxeVVqb2FhWmk3cEtFaGtDclBudDJpbFM4WnlkVlFOTzAxb25yZ3FoNmRDc0pyZDJEWVFVR3NxQy12bHdDMUFfbG1VNnJXQVBJcVhVUEpwNU8zeEh5Q2d1SnZsVnA2dldGMEh0?oc=5)
+
+---
+
+### [Le hallan al príncipe Masahito un ictus en consulta - Diario de Yucatán](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx3RXlkcjVlY1FKWFZBZUxfd0JBcUJuZ3hmLWRpdlpGM1RrT2tqa0wtT0pqU0M1YTdaYURTOWtLVDItcWtYWHo4Z0tqZEk0N05aZFlORlp0ZzRDRVhyS3NIU2RfV2RKX1JMTy1jRzJRRTg1WWJMaXdxN0Z4YVc2VnhaLXY1WlhlRGxNcHJ1T21JOWFnVnJYc0JfUUVOVHktMThr?oc=5)
+
+2026-12-15
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx3RXlkcjVlY1FKWFZBZUxfd0JBcUJuZ3hmLWRpdlpGM1RrT2tqa0wtT0pqU0M1YTdaYURTOWtLVDItcWtYWHo4Z0tqZEk0N05aZFlORlp0ZzRDRVhyS3NIU2RfV2RKX1JMTy1jRzJRRTg1WWJMaXdxN0Z4YVc2VnhaLXY1WlhlRGxNcHJ1T21JOWFnVnJYc0JfUUVOVHktMThr?oc=5)
+
+---
+
+### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
+
+2026-12-15
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
+
+---
+
+### [Los nuevos medicamentos genéricos para prevenir el ictus pueden ahorrar 200 millones anuales al sistema sanitario - El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
+
+2026-12-14
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
+
+---
 
 ### [El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
 
 2026-12-12
 
 Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
+
+---
+
+### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
+
+2026-12-10
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
 
 ---
 

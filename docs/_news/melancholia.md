@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melancolía (melancholia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melancolía (melancholia). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melancolía (melancholia). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre melancolía (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melancolía (melancholia)?">
-<strong>melancolía (melancholia)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>melancolía (melancholia)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «melancolía» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [Carmen Lomana, sobre las ausencias en Navidad: "No te puedes quedar colgado de la melancolía. Tengo familia, hay niños pequeños e intentaremos ser felices"](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
+
+2026-12-19
+
+Fuente: [Semana](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
+
+---
+
+### [Melancolía digital](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmZQUUVnaFFvbnpuWkxXbUxfNXRsWXpHZ0R5S19YUFZVSVFYM1pndVJGU0h3a2FDNEZtSTlBbFM3RFpUM1AtcXF1UVduZXl6Qm9xTnREbmNwRlhZaDZRY1AwYUt5RlFHUDc5UUF1d2tJRzRoN3RsVEF1TGZFTWRIczVnMFJ6elQ20gGOAUFVX3lxTE5ERE92SWlsbVZZTEIyWXBkYkx3c3FYMGV6THc2ZXpkd2RUbGl6djFRLU0xdjJpclA5VG54Vk5Hc0NBdHJhdks0cDk5a1pyaDFNTTNzeHl1Y3RyT0pLb201dWJEcGpVQXNZNnRsMnRudndSUktKeUVpUHJtS21ncUxlLThjT1BjQzBTUl9icHc?oc=5)
+
+2026-12-19
+
+Fuente: [Levante-EMV](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmZQUUVnaFFvbnpuWkxXbUxfNXRsWXpHZ0R5S19YUFZVSVFYM1pndVJGU0h3a2FDNEZtSTlBbFM3RFpUM1AtcXF1UVduZXl6Qm9xTnREbmNwRlhZaDZRY1AwYUt5RlFHUDc5UUF1d2tJRzRoN3RsVEF1TGZFTWRIczVnMFJ6elQ20gGOAUFVX3lxTE5ERE92SWlsbVZZTEIyWXBkYkx3c3FYMGV6THc2ZXpkd2RUbGl6djFRLU0xdjJpclA5VG54Vk5Hc0NBdHJhdks0cDk5a1pyaDFNTTNzeHl1Y3RyT0pLb201dWJEcGpVQXNZNnRsMnRudndSUktKeUVpUHJtS21ncUxlLThjT1BjQzBTUl9icHc?oc=5)
+
+---
 
 ### [Depresión blanca, cuando la navidad produce tristeza y melancolía: qué la detona - Crónica de Xalapa](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVFlaXo3SE1xVzFobjJyZ0NsaWNnSmpneVA4ZFVWVHJaNXp1TWtFYnZuSGF4Qk82RG94blV3Q1IwOG1xaWx1ZzdVdTFPRm02YzRzMk9uNEg1N01VT05Wajlrb0ctdnVGVUZCZFJCcTlNTWpZVFlnelAzcjMzNWN1bVdGd2tVTkFJOGhhXzBJaXRrRjJPTG40OHN0QlhNTDZKbUZ3Z2k0ZFBWQzdEUTA0?oc=5)
 

@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Noticias sobre mieloma latente (indolent plasma cell myeloma)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre mieloma latente (indolent plasma cell myeloma). 3 noticias, 1 medicamentos relacionados."
+permalink: /news/indolent-plasma-cell-myeloma/
+last_modified_at: 2026-12-18
+---
+
+# Noticias sobre mieloma latente (indolent plasma cell myeloma)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre mieloma latente (indolent plasma cell myeloma)?">
+<strong>mieloma latente (indolent plasma cell myeloma)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «mieloma latente» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/fludarabine/' | relative_url }}">Fludarabine</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (3)
+
+### [Avance contra el cáncer: tratar antes el mieloma latente frena la progresión de la enfermedad - Libertad Digital](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUl4U2k4Y3dLTUg3LW1IbUkzTkE1QWduMmhrdFBKYlRfRVktQVRYYkNVSW9mb3FEZ1JwUmVUdTJkWkNzVDM0dVlsN1VjUVR1Ql9QNkQ2YW5Fb240dlpNRmJjT1VBTkRfNmdHNDFZNG5qS08wSmc4cXo2V3RPeHF3bG9XQkpnZXZkQkZIS1NJZ0pGS2oyN054RFU1ZmFESjJvamVRWWUyTHdXVmNkTW5MS3h5QnN1QXZJZXhqN0Y5aWVGaEtpQ1dlb2psbVpTTFN4b1p4NEZtZzJnNXBHelFtVkNwUlBXTzBwTFhFdXlDN1ZIRUZqUS1FelFKbTdGd9IBiAJBVV95cUxPb0VxVFhoRmVhN2xyMzV6TUpMSW5MZEtuMXVZVTBmam1GZXlXd2VkUG5BT01MMjl5OEVHdG56QjdtZ0N1RGFMTEN3T0t3eUNkQVM4QVVFbER3ejhHeHBiZWhkYy04MXNDQ0xFOWZUTkJOVEtfRGR6SWkzYmR4b3dQVnJWTl9ZSE9SMGp4MG1FbklRempaYzI2NmxKVDZLTlRpQ3o5Mm5RSE5PU1BYbzlXN3gya3pzcmVEdFd4Q3VhVkxUeEtiQTFleU5NYVZsSE4xSi1Cb245YkVoeHNuVndhZmJsMjBvRFRLeVNobTlYVHVNcXNMSE5WX0MxVkkzUGItQkhnYXVxZTY?oc=5)
+
+2026-12-17
+
+Fuente: [Libertad Digital](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUl4U2k4Y3dLTUg3LW1IbUkzTkE1QWduMmhrdFBKYlRfRVktQVRYYkNVSW9mb3FEZ1JwUmVUdTJkWkNzVDM0dVlsN1VjUVR1Ql9QNkQ2YW5Fb240dlpNRmJjT1VBTkRfNmdHNDFZNG5qS08wSmc4cXo2V3RPeHF3bG9XQkpnZXZkQkZIS1NJZ0pGS2oyN054RFU1ZmFESjJvamVRWWUyTHdXVmNkTW5MS3h5QnN1QXZJZXhqN0Y5aWVGaEtpQ1dlb2psbVpTTFN4b1p4NEZtZzJnNXBHelFtVkNwUlBXTzBwTFhFdXlDN1ZIRUZqUS1FelFKbTdGd9IBiAJBVV95cUxPb0VxVFhoRmVhN2xyMzV6TUpMSW5MZEtuMXVZVTBmam1GZXlXd2VkUG5BT01MMjl5OEVHdG56QjdtZ0N1RGFMTEN3T0t3eUNkQVM4QVVFbER3ejhHeHBiZWhkYy04MXNDQ0xFOWZUTkJOVEtfRGR6SWkzYmR4b3dQVnJWTl9ZSE9SMGp4MG1FbklRempaYzI2NmxKVDZLTlRpQ3o5Mm5RSE5PU1BYbzlXN3gya3pzcmVEdFd4Q3VhVkxUeEtiQTFleU5NYVZsSE4xSi1Cb245YkVoeHNuVndhZmJsMjBvRFRLeVNobTlYVHVNcXNMSE5WX0MxVkkzUGItQkhnYXVxZTY?oc=5)
+
+---
+
+### [El futuro del mieloma latente pasa por la medicina personalizada: no todos los pacientes necesitarían el mismo tratamiento - El Economista](https://news.google.com/rss/articles/CBMisAJBVV95cUxPRHRDVTdIZXVKS09FX3FTZDRqX09YTXNXT0U0c1hsT3BGNG9VSmFpRUNRbU1RYmY4U1lqc05sQnZwU3NJWUtNYU10LTRaek9xV0ItdE5YQ0tFWVRScXJhLWlTYk53R0t0YTRtMUlyUVF4NFR5Z1JhVzhCeHluM2JLR3dDbk5mRXBOaXZrSHVPeWZzUTd6UUxVbG02aVVmbWtGTXBGMVpXMDFhWVEyQkhsV3N1TnJTOGFjMUoyaERyWTlVaFdMU1p6Wi1qYjZqSVNRMzBiLXM0Y3FCb3ZlRURIUzkwLU5rRTd6Q2ZlUjZrWjV1V2xHQVZaWVU3d0xoZHF5Nmgxc2tidThWajJwSllablpPLTVYaGRrWjhuSHFWVGlCRzFYX0JkMkpOOW8xYXR4?oc=5)
+
+2026-12-15
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMisAJBVV95cUxPRHRDVTdIZXVKS09FX3FTZDRqX09YTXNXT0U0c1hsT3BGNG9VSmFpRUNRbU1RYmY4U1lqc05sQnZwU3NJWUtNYU10LTRaek9xV0ItdE5YQ0tFWVRScXJhLWlTYk53R0t0YTRtMUlyUVF4NFR5Z1JhVzhCeHluM2JLR3dDbk5mRXBOaXZrSHVPeWZzUTd6UUxVbG02aVVmbWtGTXBGMVpXMDFhWVEyQkhsV3N1TnJTOGFjMUoyaERyWTlVaFdMU1p6Wi1qYjZqSVNRMzBiLXM0Y3FCb3ZlRURIUzkwLU5rRTd6Q2ZlUjZrWjV1V2xHQVZaWVU3d0xoZHF5Nmgxc2tidThWajJwSllablpPLTVYaGRrWjhuSHFWVGlCRzFYX0JkMkpOOW8xYXR4?oc=5)
+
+---
+
+### [Mieloma latente: cuándo conviene tratarlo y a quién ayuda](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktJY1ZsazdXQlIzWHBGb0dDTzFxM3RQaWRTckZidnRFajhZSm1oWXV3U0ZjRzRoM3hxVTFlV1ZxYzZuLXVheVhieF9iRS05ejdLdGZUajJ2anNTenJMM0VXR1VkRDBaZW1FR2RxdGhsR1B3V2NIOWdOM1FxN1FZX1pDYXpVdVQ0ckhkWWZ1NGxYM2RwMG5ZNWRwYlVUUThRNnEzbVQxU3dvSlZETVJQeVR3Y252MFowVFQzT3IzbWFaaGF6dXk0LdIBzgFBVV95cUxPdVdHcGN4dlhUNWVxanJhZExyZXNGVnltUUtGT1k5RlR2UnVpSFFtOHVRR2NzQkk5dHpNaFo2QTFPNjFIRjl2Z0VrYWtHZEZPY29JZ19nVFMzZ3NWTS1Xc1MtSWRVZTZTTl9Jbnd4OEpBSDB0Z3dXaUZJVlY0NUJDcFZMYno2NFQ1R2NSZHBOQ2Fpbm5ycjFmTm1JbE1UdmdIam56QlRMY3JLRkxsY3BKMFQ5RlR0QXh3NTJ1TFBCOW1zWG9TS3d5WWZlb09NZw?oc=5)
+
+2026-12-15
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSktJY1ZsazdXQlIzWHBGb0dDTzFxM3RQaWRTckZidnRFajhZSm1oWXV3U0ZjRzRoM3hxVTFlV1ZxYzZuLXVheVhieF9iRS05ejdLdGZUajJ2anNTenJMM0VXR1VkRDBaZW1FR2RxdGhsR1B3V2NIOWdOM1FxN1FZX1pDYXpVdVQ0ckhkWWZ1NGxYM2RwMG5ZNWRwYlVUUThRNnEzbVQxU3dvSlZETVJQeVR3Y252MFowVFQzT3IzbWFaaGF6dXk0LdIBzgFBVV95cUxPdVdHcGN4dlhUNWVxanJhZExyZXNGVnltUUtGT1k5RlR2UnVpSFFtOHVRR2NzQkk5dHpNaFo2QTFPNjFIRjl2Z0VrYWtHZEZPY29JZ19nVFMzZ3NWTS1Xc1MtSWRVZTZTTl9Jbnd4OEpBSDB0Z3dXaUZJVlY0NUJDcFZMYno2NFQ1R2NSZHBOQ2Fpbm5ycjFmTm1JbE1UdmdIam56QlRMY3JLRkxsY3BKMFQ5RlR0QXh3NTJ1TFBCOW1zWG9TS3d5WWZlb09NZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

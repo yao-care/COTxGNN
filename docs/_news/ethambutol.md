@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>12 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningococo</span>
+
+<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
+
+---
 
 ### [El comunicado sobre Rodrigo Tapari tras ser internado por un cuadro de peritonitis: "Transmitimos tranquilidad...](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclJMLUtHS2RzMWMyQ3RjUUN6WC0yRTB6OUtjMzFEQ2VJR3ZZSUVTX2dzMzJHUlZmSEw2S3N4U21JTTdybVhfOWE5LXhzeTFUYklWamZWWGRYYnNpQzlQQ183WDI4VzBCSW5sYUpUZmdRMndUb01Mc21NU2hKSXZ4OFV5UnF5eEo4NENGMkIxbml5amxMRXMtcnRqenVuMU1icFloajg0dDN5Q2NvRHVKZ3JLLTZBbDNOeFNtZWRQcmNFYTlzOGNiQ2ZvTDgxbDNnVDdFa0pQUUo0ZnZIbFA3TnJR0gHnAUFVX3lxTE1ZLWEtLUVKbTlieWN3TGJqamxWZ01MNGlBUEd4RWM4NDBrcDVXUVR5b3VYeXJTWnhHbWdkSDRtUHUwT2pBakVuQm9xcWxMWU9FZEdWN05Sb0VRQlNyQ2wzZnVoQXJNUUZqWm9qMkQ2Z1NyLURaaDVzanR1MkREcXFFdlpwQ3FfcEVtMTFFSmRoWmI2STZVbFJnOERNak0tZjFwakE4YVBrelc5UkJ4XzgzTGJ6MzI1cldLc3kzWTBJM0FWX2NmeDhKNU1kdk9lMVAtWl9MbnhKUVBEUUVtb2NRb1dOVEFMbw?oc=5)
 

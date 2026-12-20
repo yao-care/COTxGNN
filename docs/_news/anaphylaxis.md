@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre choque anafiláctico (anaphylaxis)"
+title: "Noticias sobre shock anafiláctico (anaphylaxis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre choque anafiláctico (anaphylaxis). 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre shock anafiláctico (anaphylaxis). 9 noticias, 3 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
-# Noticias sobre choque anafiláctico (anaphylaxis)
+# Noticias sobre shock anafiláctico (anaphylaxis)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre choque anafiláctico (anaphylaxis)?">
-<strong>choque anafiláctico (anaphylaxis)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre shock anafiláctico (anaphylaxis)?">
+<strong>shock anafiláctico (anaphylaxis)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «choque anafiláctico» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «shock anafiláctico» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,55 @@ Esta página reúne las últimas noticias de salud sobre «choque anafiláctico�
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (9)
+
+### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+2026-12-18
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
+
+---
+
+### [El primer aerosol para tratar la anafilaxia y un medicamento huérfano para tratar el cáncer anal, se suman al SNS](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+2026-12-18
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+2026-12-15
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: por qué no confundir una anafilaxia con un atracón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+2026-12-13
+
+Fuente: [Novamas](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZXM5VGI0cGZWd2tkVHlkSW1nd2dKSFpyMUNxVFJsX1AyTEs5a0ozcS1DNTQ2aHN6UXc0OEdXVDZ5cGhHTklHaUc1enVCZXpxSU5NcWlCOXp4aktvRHhMUmxaUnZ6MUhUb2hoR3V5QWpuQ0lHZEtBeVpkeGcwUTZQVkRFVVJ4QmFfZTctX0ZaRmJpVnVIUThmQ0hfaW41N2IxaW9RQ1cwU2NMSXg5YzNOY25HVG5EaGl0OURwXy1Hem5LVEVYUWV1OWt2LURZUzhuOVg2QWtR0gHWAUFVX3lxTE93bmlUb2ZpYXg1aFcyRlI2RVVVazBleGM2Wm12RHhlY3VabXRKTi1DR1MwcW45YjVOSHpzTU9KZWFlRUFmZDNhOW5ZNm4tdXctVVRDUExvZmIxcFZITGh4ekNLVEx6b1NyLV9WaFFGY05KWU5UU043V09zVnZYTmpyR1gwUFA4WUFBUTdkeU5JMERPc2lQd2xzaWl3YWdZOE9aQlBLZ3ZGZXAxTVk4MTdaeEd3T2pVd285MjlSX1Vjcnp4UXhhRjlHUUlGWUVPLXFueFFydVE?oc=5)
+
+---
+
+### [Alergias alimentarias en Navidad: cómo distinguir una indigestión de una anafilaxia y cómo actuar - El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+2026-12-10
+
+Fuente: [El Progreso de Lugo](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNXzVleW8ycDlOaTgwMXQ3eVQ1M0taaXZVUUw1eUstWWdJMk1qdTA1b2FlMW9iTml4b1I3dGNEYkk1VFItRmZwXzRhVm9TcUhHeVN4aWpDWHkzY3pXbmlrUHRXWUVVbkJhaGFHaEp4dUNFeWx3NVlnWjFfOHQwRDVBRUVhS0l4dWJsM252THNJYWtTV01Gdzl6Z1g1U2U4OWphWFZxZTAzdnJ1MjJfVnN3STBzNFdMd0hwckd0S2QyUjZpYkZmaFBzWmh3UzN6UHk1RVZBMWFRYmk3dTI5RGViUjRwY0lIUXhCTVByTDVsYTJnSU90SWfSAfsBQVVfeXFMTk0tOERya29YRkUtNWllVzh0a1dTa3h4M1R6RDdFcTJpc0RwbU1WanJLSlFjWU9tM0RZTlBIUnJZaFBLbGxhQUw5ZGNfMUNsQUROTFJsZTRrRnRna2M5S21Wd2JtQ0RWX1VwSDZlX0o0X2xzYi1YUFBhWWQ3YUdYcFoxOG0tTFRpN0RaR1dMY2dPQl9HdW55d2RrS1N0eVdwdWV0MDJJZ3MtcU9uNkxURXFPVExzLUJDZk93NWIzc0taYVo3Ql9HcWFLRmJrQUpMUXNuNUx6S0h2NzhJbjhDc0h0dmRnTVVXMkRwSGRYLVBybURZWURNY3JWeVk?oc=5)
+
+---
+
+### [La Municipalidad de Paraná capacitó a su personal para actuar ante casos de anafilaxia - Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+2026-12-09
+
+Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkt5V2gtczA5WEdJUVFtNjl5OWd6ZEttVkpLaWp0LW9EbFlMal85YTM1aUpvLVFTNnJOMDZfRzF2a0RHaFZMZUlTaEpHYmJOMlhvdnY1V0hmeHJkTXA2V25haW1ORm1DdWZaWW1pZ25yN2FnLVhCNkozZkFUc0VMV25KWFlPS1hRUXVmMFpFV0p0LTJ5WlZLREtxNC1OR0tUXzFFc2RvVjhQZVRjNHdlZXdlRW9MRXJOWkZPNnpoOHc3UWttWkJz0gHMAUFVX3lxTE84SC1HMU9oekEya1hDYnd3NEdKelVVX3BoVjIwNGlQNThnUFpTeW0zZTZfNDA2OGxsX01HMlo1VDktZGNtZXNncUFwS0xfTEJGRUVpd25PY1Vlam51RW8xOG5jVk1HZTBxdlFHQ1EyZ2VoWW5qMkdCUThtNm1rNFJleDktYnB2WlR2X0dUQThqbXV4ZkROVERHbHVsTnMwZ3o5VXBwNlRhUGx0VnZHNmFaUU5ac0MyTFg5WGVLNEc1ZUFyVnFuM0FLcEVudw?oc=5)
+
+---
 
 ### [Muere adulto mayor por choque anafiláctico tras picaduras de un enjambre de abejas - Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
 

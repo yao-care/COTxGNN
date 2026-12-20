@@ -1,16 +1,106 @@
 ---
-layout: id_redirect
-permalink: /news/carfilzomib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Noticias sobre Carfilzomib"
+parent: Noticias de salud
 nav_exclude: true
+description: "Noticias de salud relacionadas con Carfilzomib. 5 indicaciones predichas."
+permalink: /news/carfilzomib/
+last_modified_at: 2026-12-20
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/carfilzomib/">
-<meta http-equiv="refresh" content="0; url=/drugs/carfilzomib/">
-<script>location="/drugs/carfilzomib/"</script>
-<a href="/drugs/carfilzomib/">/drugs/carfilzomib/</a>
-</html>
+
+# Noticias sobre Carfilzomib
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Carfilzomib?">
+<strong>Carfilzomib</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Carfilzomib con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (5)</strong>:<ul>
+<li>CMM7</li>
+<li>pediatric leptomeningeal melanoma</li>
+<li>epithelioid cell uveal melanoma</li>
+<li>vulvar melanoma (disease)</li>
+<li class="indication-matched">melanoma<span class="indication-tag">📰 melanoma</span></li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (2)
+
+### ["Melanoma" de Jacqueline Goldberg: la visión más poética de este cáncer de piel - El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
+
+---
+
+### [Datos clave: Moderna alcanza el umbral en cáncer de vejiga; Scotiabank ve potencial; éxito en melanoma en agosto](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5idnhvamx0Z1R3bkU0X0VYR284TThMVXdRM0tQUUxHaHVnMWFVNTZmZDNNWlhpQnhvZXE1Qy1xa2g4MTZZdHN4dUw3WDVDUjM3bVMxSlM4NTU0Sl83cVZNREQ0NFRJckVCUjRJU0pR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

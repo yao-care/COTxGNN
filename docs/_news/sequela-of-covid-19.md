@@ -1,0 +1,102 @@
+---
+layout: default
+title: "Noticias sobre covid persistente (sequela of covid-19)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre covid persistente (sequela of covid-19). 8 noticias, 1 medicamentos relacionados."
+permalink: /news/sequela-of-covid-19/
+last_modified_at: 2026-12-18
+---
+
+# Noticias sobre covid persistente (sequela of covid-19)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre covid persistente (sequela of covid-19)?">
+<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «covid persistente» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/acyclovir/' | relative_url }}">Acyclovir</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (8)
+
+### [¿Qué es el Covid persistente? Estas son las señales que pueden aparecer meses después de contagiarte](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWFPSGtSN3E3cUlRNkRNa056dG5NX3J1UjAtcEJKeTg2T21mMFEzek5pTmR1MnVNMHdiOUNFQzlpdDMxdzZQZE5vakdtUkZkSHVKWEdoTWhGRGJUNmNwY3JEN2FRengtTUpzV1NpLV9kOXI4cThOLVJVd1NvelJOaU5paFBFTFVLR2duVGVYUDZLN1pIY3VaZEVuZVE1ck9JdHBTcjJGOWxQd9IBqgFBVV95cUxOaFY0M1BmQTAtSmhIaFJ4V3haVmNBRng3eEExUnNmYnFDcnRvS2R0QVdwUWZSUDFnM2NyWS0yUjBFblF0SXUyY0tnNG9lSlJtMWh0TGIzT0NONWRRd29jaU00MnFuVzJ1c0FPRnBrWlh0UWhlQjZ3ZENNMDZmcXdhNmptR0U0LXJIcUVDQTBQT0FfV2NLTWNQLVdHQ2t6M3RCbkNzcUFDSXhiUQ?oc=5)
+
+2026-12-16
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWFPSGtSN3E3cUlRNkRNa056dG5NX3J1UjAtcEJKeTg2T21mMFEzek5pTmR1MnVNMHdiOUNFQzlpdDMxdzZQZE5vakdtUkZkSHVKWEdoTWhGRGJUNmNwY3JEN2FRengtTUpzV1NpLV9kOXI4cThOLVJVd1NvelJOaU5paFBFTFVLR2duVGVYUDZLN1pIY3VaZEVuZVE1ck9JdHBTcjJGOWxQd9IBqgFBVV95cUxOaFY0M1BmQTAtSmhIaFJ4V3haVmNBRng3eEExUnNmYnFDcnRvS2R0QVdwUWZSUDFnM2NyWS0yUjBFblF0SXUyY0tnNG9lSlJtMWh0TGIzT0NONWRRd29jaU00MnFuVzJ1c0FPRnBrWlh0UWhlQjZ3ZENNMDZmcXdhNmptR0U0LXJIcUVDQTBQT0FfV2NLTWNQLVdHQ2t6M3RCbkNzcUFDSXhiUQ?oc=5)
+
+---
+
+### [Premio para un estudio que vincula seis especies intestinales con la COVID persistente - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY19WSlQ4RWhTbVRsbWRNWFd4RXk0bF92cTdxSWFFZ01wb3BEU3g2ZW1ZY1hCMHFYeXVTakptSHlvbmRkR0gxWXRSTjhUcjlSZExnUjROMUhOWF8wYk03SkFWQlZGcmJ2VERDbVNVbXJKd08xYy1tQTlUb20xb3JxdDJvdUI4RzdkVVc1b3g2ZkVFSkotU2Qtb1JydTdkdWpIZEt4eTBqTk5iTHRYSEpCLUtvQXF3ZFoyYlFTSElOOHpPcGPSAb4BQVVfeXFMUEJ3MXc5bUo3VkpMQWt5NkI0d1oweU9mME9lMEFLeS1kYjVZdEFfd3hIalJBUWVEcHlYemlHYjh0X1lQd2FxSTJVLVJ2UkJQWUdCclNiNkdBaHNTcVlXVEtoUURXRHdIdGVzREU3NWJmNVZwSUwyWnN6MG1tQ0lmYUpxeHp3bnZKU3NPeFR1S1hheHBiSWpDRnRkaG05Y1ZCdENmaUU3ZG5SMEVhM2xhWW83eUFMMjc3U2FtT2FlQQ?oc=5)
+
+2026-12-16
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY19WSlQ4RWhTbVRsbWRNWFd4RXk0bF92cTdxSWFFZ01wb3BEU3g2ZW1ZY1hCMHFYeXVTakptSHlvbmRkR0gxWXRSTjhUcjlSZExnUjROMUhOWF8wYk03SkFWQlZGcmJ2VERDbVNVbXJKd08xYy1tQTlUb20xb3JxdDJvdUI4RzdkVVc1b3g2ZkVFSkotU2Qtb1JydTdkdWpIZEt4eTBqTk5iTHRYSEpCLUtvQXF3ZFoyYlFTSElOOHpPcGPSAb4BQVVfeXFMUEJ3MXc5bUo3VkpMQWt5NkI0d1oweU9mME9lMEFLeS1kYjVZdEFfd3hIalJBUWVEcHlYemlHYjh0X1lQd2FxSTJVLVJ2UkJQWUdCclNiNkdBaHNTcVlXVEtoUURXRHdIdGVzREU3NWJmNVZwSUwyWnN6MG1tQ0lmYUpxeHp3bnZKU3NPeFR1S1hheHBiSWpDRnRkaG05Y1ZCdENmaUU3ZG5SMEVhM2xhWW83eUFMMjc3U2FtT2FlQQ?oc=5)
+
+---
+
+### [Covid persistente: anticuerpos de pacientes provocaron dolor en ratones sanos en cuatro estudios independientes](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTWxabDBWbktnNF8xNnBMcnVra21lQ0FXSmNYX1BqUU9lMjd1WkV3SzAtUDQ1Zm56bWJpU0tqamlPQWVLT21OVlBRRjFUNFlHb1drdVYyY1dieGtrU09MdG1Za1o4YUFDaXVlYmpfZEZwR0lZWGdybEcxNm5kMnh3Z1dPZGpXcDFYM19idm02UkFWYkZHYmh3WFNOZ1p3NC1iSzUzMVo3RVpnUmpQUU8tMThBNkVGSDlaSDZGd21sTi1UaTNHNGMwUVJOaXU1WEdhSkszTw?oc=5)
+
+2026-12-15
+
+Fuente: [CureCompass](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTWxabDBWbktnNF8xNnBMcnVra21lQ0FXSmNYX1BqUU9lMjd1WkV3SzAtUDQ1Zm56bWJpU0tqamlPQWVLT21OVlBRRjFUNFlHb1drdVYyY1dieGtrU09MdG1Za1o4YUFDaXVlYmpfZEZwR0lZWGdybEcxNm5kMnh3Z1dPZGpXcDFYM19idm02UkFWYkZHYmh3WFNOZ1p3NC1iSzUzMVo3RVpnUmpQUU8tMThBNkVGSDlaSDZGd21sTi1UaTNHNGMwUVJOaXU1WEdhSkszTw?oc=5)
+
+---
+
+### [Los NIH estudiarán si la semaglutida mejora el COVID persistente](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV1hwLXdkaE5Zb19TVUFlRmNOdlZONmp1OXRqazU1a0NQUEF2emhycVBSa0UzNEViaDRwTWdVaGhJbEZUSVE2WmE3OU5lOEoycnl1RHNNWFA1am51aWswck1mQlRwU1pC?oc=5)
+
+2026-12-15
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV1hwLXdkaE5Zb19TVUFlRmNOdlZONmp1OXRqazU1a0NQUEF2emhycVBSa0UzNEViaDRwTWdVaGhJbEZUSVE2WmE3OU5lOEoycnl1RHNNWFA1am51aWswck1mQlRwU1pC?oc=5)
+
+---
+
+### [Covid persistente: La ciencia empieza a explicar lo que los pacientes decían sentir](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1Y0dnN0OW1aYWJBVmQ1Ynp6X1ZsYTBJOVl3ZVpmLUxzYmZ3RXZXYWhVNUxBc0FKYjFZOWdWMDQ5ZXk0dU1jTjRnXzR4MFRNbXVkdU9SdXRzQkZyU19scWdvU2hQZTBxMGstX3ZOZ1hTdEk4MWtJZTdXX0dEYl9SZ0tXVENhWkVyOEN1c0wxMWhKdVlEUXFYNEtmWXdCd0RlVnJycHF2a2hSaFRZUDBxeVFJeUdIazJNaFdab3lhalZsYlpWVWxiNHlB0gHPAUFVX3lxTFBqa3dIZ0c2RmNKSHY2Qy1pdjIxT3BDMkZOaWFYOENNSTJMSHFrLVlidGZWVl9KQ1RlT2RROUZRVzNEaGdTRHltTElmZ3otZHlEMHZyb3RFV21iaV9VcDBHUVduWmxZelFXV05UQUVDeHNmbWRhVUQzYnotWHdHaE1VTHhBVmRoU1RveUJmUkJpNVNvd1JEY0t0X1JoLWpJOE11T0FXdjZraXV2enEwQVh6SlVmd1pzQXQ4WVVKTWxfYks2YUpTZmstWmtZcE5UVQ?oc=5)
+
+2026-12-15
+
+Fuente: [Cubadebate](https://news.google.com/rss/articles/CBMiygFBVV95cUxNN1Y0dnN0OW1aYWJBVmQ1Ynp6X1ZsYTBJOVl3ZVpmLUxzYmZ3RXZXYWhVNUxBc0FKYjFZOWdWMDQ5ZXk0dU1jTjRnXzR4MFRNbXVkdU9SdXRzQkZyU19scWdvU2hQZTBxMGstX3ZOZ1hTdEk4MWtJZTdXX0dEYl9SZ0tXVENhWkVyOEN1c0wxMWhKdVlEUXFYNEtmWXdCd0RlVnJycHF2a2hSaFRZUDBxeVFJeUdIazJNaFdab3lhalZsYlpWVWxiNHlB0gHPAUFVX3lxTFBqa3dIZ0c2RmNKSHY2Qy1pdjIxT3BDMkZOaWFYOENNSTJMSHFrLVlidGZWVl9KQ1RlT2RROUZRVzNEaGdTRHltTElmZ3otZHlEMHZyb3RFV21iaV9VcDBHUVduWmxZelFXV05UQUVDeHNmbWRhVUQzYnotWHdHaE1VTHhBVmRoU1RveUJmUkJpNVNvd1JEY0t0X1JoLWpJOE11T0FXdjZraXV2enEwQVh6SlVmd1pzQXQ4WVVKTWxfYks2YUpTZmstWmtZcE5UVQ?oc=5)
+
+---
+
+### [Identifican seis microorganismos intestinales que podrían ayudar a detectar el covid persistente - El Periódico](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU01aM2JIWHFKS2YyQlpWX1NWc2pEclVGNzVQbDRfMkFjSDhYUWk0RmF2RXU5TEdlRTlvMkxSQ3BzenNrOEJtMUZGcjBJcjB6UzJ2LWFreFpVeERKM2xrRHBJZTVGdnk0OEU2WFNyVDBlWHNmQTZjb3AxWE1lMmNYQ3NyTmRFN3Z3dzJVZm9lQzk3emIzdkRXbElaQWwyWXhhVXNPWGNsMTZHTF9adDJMUG1HVmFYcFZDZGFiNDQ1TlZKc3ZZS3ZxZVNSUzhZWC1aU3dN0gHTAUFVX3lxTE9hRTRBalFLSE5sTmR2NU8wcG16cEk4NUlFcW5MZEoxazZmUThud1Z0dGJkS3ZWOTRtUVFFVTNvM0Z6R21XV3RLcVo1QU9kZ3p5RlJpbWV4cmM0OWhyTFQxbzB1a0F1QXJTSldaSXloem9IM3l4NkUycDBZdURDdUdLalhOckxWcTJuZVhsZno3aTVjay1qUTBwdUYwSGt5MDVMSWpqN3hkVHNLZHB0Y0QzYlNyNUJXTXZETHVXNkpmQXBsQnhkOEx6ZlVTZkdHaHNrbnc?oc=5)
+
+2026-12-15
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU01aM2JIWHFKS2YyQlpWX1NWc2pEclVGNzVQbDRfMkFjSDhYUWk0RmF2RXU5TEdlRTlvMkxSQ3BzenNrOEJtMUZGcjBJcjB6UzJ2LWFreFpVeERKM2xrRHBJZTVGdnk0OEU2WFNyVDBlWHNmQTZjb3AxWE1lMmNYQ3NyTmRFN3Z3dzJVZm9lQzk3emIzdkRXbElaQWwyWXhhVXNPWGNsMTZHTF9adDJMUG1HVmFYcFZDZGFiNDQ1TlZKc3ZZS3ZxZVNSUzhZWC1aU3dN0gHTAUFVX3lxTE9hRTRBalFLSE5sTmR2NU8wcG16cEk4NUlFcW5MZEoxazZmUThud1Z0dGJkS3ZWOTRtUVFFVTNvM0Z6R21XV3RLcVo1QU9kZ3p5RlJpbWV4cmM0OWhyTFQxbzB1a0F1QXJTSldaSXloem9IM3l4NkUycDBZdURDdUdLalhOckxWcTJuZVhsZno3aTVjay1qUTBwdUYwSGt5MDVMSWpqN3hkVHNLZHB0Y0QzYlNyNUJXTXZETHVXNkpmQXBsQnhkOEx6ZlVTZkdHaHNrbnc?oc=5)
+
+---
+
+### [Juan Francisco Vigueras alerta del aislamiento social de los pacientes con covid persistente - El Espejo Canario](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmpHcjBQMEJYM3JiVkg5aldJOXJnSFNZLW5ZdDlJYVN6LXhwLWJXZnotSVRFOHp6VWFySF9aR25ieWtYd1pyM3c2Z3RpcEdVRGd2UUhTNnctcWtZa0x3TFNBLWcxV0Fpcm5LdlpvbUt2d3piVzRFeFg3c0RaR0xUUWlQODhqOEt0YUY2MEUtOFQyYUlDUXpkYzNoY3I5UFhRb1hzdF94aHJLVktsZ1FlV1NsMTIzdWxwenRhTmZSUjlWWFZVRkpfUHRWTm10dnlwc0E?oc=5)
+
+2026-12-15
+
+Fuente: [El Espejo Canario](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdmpHcjBQMEJYM3JiVkg5aldJOXJnSFNZLW5ZdDlJYVN6LXhwLWJXZnotSVRFOHp6VWFySF9aR25ieWtYd1pyM3c2Z3RpcEdVRGd2UUhTNnctcWtZa0x3TFNBLWcxV0Fpcm5LdlpvbUt2d3piVzRFeFg3c0RaR0xUUWlQODhqOEt0YUY2MEUtOFQyYUlDUXpkYzNoY3I5UFhRb1hzdF94aHJLVktsZ1FlV1NsMTIzdWxwenRhTmZSUjlWWFZVRkpfUHRWTm10dnlwc0E?oc=5)
+
+---
+
+### [Resumen semanal: Riesgos para la patente y el precio de Wegovy y ensayo de los NIH sobre la COVID persistente](https://news.google.com/rss/articles/CBMibkFVX3lxTFA4QzlTdHY3VWxLM09naHlGWnlPc1NlV2VKM2VWSEpGckVjbmkxVVZWLTVlMF92TDZQSnpPWGw1MUwzYlIyRkhteHhxSE4xSVA0TGhjcWxIdDV4MW5XNEhfZjFjNjUycHJNRkxFc3Z3?oc=5)
+
+2026-12-14
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFA4QzlTdHY3VWxLM09naHlGWnlPc1NlV2VKM2VWSEpGckVjbmkxVVZWLTVlMF92TDZQSnpPWGw1MUwzYlIyRkhteHhxSE4xSVA0TGhjcWxIdDV4MW5XNEhfZjFjNjUycHJNRkxFc3Z3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

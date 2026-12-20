@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # Noticias sobre Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prasugrel?">
-<strong>Prasugrel</strong> tiene actualmente <strong>29 noticias</strong> y 9 indicaciones predichas.
+<strong>Prasugrel</strong> tiene actualmente <strong>43 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,147 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (43)
+
+### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
+
+---
+
+### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
+
+---
+
+### [No cayó bien en la "lepra" mendocina tener al Tigre y La Paz como rivales en la Copa - Visión 360](https://news.google.com/rss/articles/CBMizgFBVV95cUxONzBwU1p1UVNGdF9jeHZmdjZzRDc4d1BvaGxSSThRWHd0RWJrU0xTNHNreDNnWXh4YWpyaXFsU29SRVM4ZTl5MFdKeFEyOUNTWUQ2dHpqV1ZEWTNUczc3aV81TXQtTXZRMlcyME1OZDVZZWFGZGhwZ0dQc052TU81bFctVGlweG5VMnMtdHZjVFVVaW54elJrS0hEZzdQUVVKb1BKSndOeU5haXpJNEZSTE5mZ09pZWg1UlprVkxxb3pJam42R1hsbERJT2Vudw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Visión 360](https://news.google.com/rss/articles/CBMizgFBVV95cUxONzBwU1p1UVNGdF9jeHZmdjZzRDc4d1BvaGxSSThRWHd0RWJrU0xTNHNreDNnWXh4YWpyaXFsU29SRVM4ZTl5MFdKeFEyOUNTWUQ2dHpqV1ZEWTNUczc3aV81TXQtTXZRMlcyME1OZDVZZWFGZGhwZ0dQc052TU81bFctVGlweG5VMnMtdHZjVFVVaW54elJrS0hEZzdQUVVKb1BKSndOeU5haXpJNEZSTE5mZ09pZWg1UlprVkxxb3pJam42R1hsbERJT2Vudw?oc=5)
+
+---
+
+### [The Strongest, rival de la Lepra en la fase previa de la Copa: localía a 3600 mtrs de altura y un 2026 irregular - Diario UNO](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcW45dVNTQ1JSZE50cllfdUlSR3dKbkw3UXJEcE4xcnFGSk5sNVUzbElHbERhSVhlZmZlb0VBOUdqbHVSODU0R0JIOThUYThoeWY0X0tJc2FJOHU5UWtXLUYtQVZWaFJ2bmFpV0hRdTZDRkxyUUl2SHFFMWhmbVdQMWRQSGdVSnNEMFh4TmswTXY5Qk95NWRKLUY3cVhZamFzMEo0TmdmY2ZXU20yTGJaQzFCWHFJYjFfWTFsamNRZlpTNVVmNWtlT1BtUmhZWmZ2WmxHdTVCdWN5YWMxc3NIbzZvdGVrZGx6ZFFheNIB8gFBVV95cUxPcHQySUdUNmtkTklIbmFwbFNHNnAxRklOYm52SEtlUTVFX3V6dkxNeFZvQzBfZEJST2hXSk1USEJtMjAtN00yYjR6bldUM2RYLVB4VC1leDdoOEkzb1hFdE1MdE44Z3ZCSWxVb2tVa1ZkLTRFQTdpd29OTjQ1SnJxZlpLbE8tWVg1WHNHR1VlbjZyUjBzZmJLX1habl9JVTRmX0Z5UXV1M0w3WUxZZTBpTC1WN2FFQkRDU0hVNEFkckVTNlM4N3BkWUcyWmE0TjNuelVPeFJsUnRqQ1IxeTYwUkwxQTZJdkNyVHRidjJzT1Zodw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcW45dVNTQ1JSZE50cllfdUlSR3dKbkw3UXJEcE4xcnFGSk5sNVUzbElHbERhSVhlZmZlb0VBOUdqbHVSODU0R0JIOThUYThoeWY0X0tJc2FJOHU5UWtXLUYtQVZWaFJ2bmFpV0hRdTZDRkxyUUl2SHFFMWhmbVdQMWRQSGdVSnNEMFh4TmswTXY5Qk95NWRKLUY3cVhZamFzMEo0TmdmY2ZXU20yTGJaQzFCWHFJYjFfWTFsamNRZlpTNVVmNWtlT1BtUmhZWmZ2WmxHdTVCdWN5YWMxc3NIbzZvdGVrZGx6ZFFheNIB8gFBVV95cUxPcHQySUdUNmtkTklIbmFwbFNHNnAxRklOYm52SEtlUTVFX3V6dkxNeFZvQzBfZEJST2hXSk1USEJtMjAtN00yYjR6bldUM2RYLVB4VC1leDdoOEkzb1hFdE1MdE44Z3ZCSWxVb2tVa1ZkLTRFQTdpd29OTjQ1SnJxZlpLbE8tWVg1WHNHR1VlbjZyUjBzZmJLX1habl9JVTRmX0Z5UXV1M0w3WUxZZTBpTC1WN2FFQkRDU0hVNEFkckVTNlM4N3BkWUcyWmE0TjNuelVPeFJsUnRqQ1IxeTYwUkwxQTZJdkNyVHRidjJzT1Zodw?oc=5)
+
+---
+
+### [La Lepra, el Lobo y el Tomba frente al desafío de representar a Mendoza en Primera División - Diario UNO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMDhjblhpaU9tcGFPYjhGMmYzTW1FYlowT1hER0REM3ZudDR1Y1ozOW5HZGdjMTZ3SmdCMDBDR2JNNlBMSGZuaFR5WVFDVGNYN1lpdUZZcTFjeFRJemNrUkhESHdtQWxSWWkydV9KYThvLUh6QzZDVjNEUm9RRXBjNjBGa2lpaTZKV2l1ZVhJOEY5RXhRMk8wWE9GUE9EZDg1bUlVeW40T3ZDcEdUSkxTLVk3UWpqVHpZU2FqLUthUVM5b0hUdlFGMldkbnVwanZj0gHWAUFVX3lxTE5HeV9TRXEwWjBzSFFtNUVpRkJUVkhJOUwxTG4wakJxOEVFcE5hQnpiLXE5LU9BNEprN2ktbFJqSEt5S0tleWNEdmRvTzhKLXRWX05lR1Z0cjU3T19tbkZfWkhRTldFeW9BVGRjT21GcXNYMDdOMllKMXZhWjBLdERLYjdQdFJ5WDR4RDZ2cXlIc0NYMlhYUWJRWHdUMnlwaWZ0MnpTb1MyMWtnZHFjWXF2amVLSDhjNnBxWGhyLW14UFBoNXlNbGJHWDNoZ0daSW5HZTFJWWc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario UNO](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMDhjblhpaU9tcGFPYjhGMmYzTW1FYlowT1hER0REM3ZudDR1Y1ozOW5HZGdjMTZ3SmdCMDBDR2JNNlBMSGZuaFR5WVFDVGNYN1lpdUZZcTFjeFRJemNrUkhESHdtQWxSWWkydV9KYThvLUh6QzZDVjNEUm9RRXBjNjBGa2lpaTZKV2l1ZVhJOEY5RXhRMk8wWE9GUE9EZDg1bUlVeW40T3ZDcEdUSkxTLVk3UWpqVHpZU2FqLUthUVM5b0hUdlFGMldkbnVwanZj0gHWAUFVX3lxTE5HeV9TRXEwWjBzSFFtNUVpRkJUVkhJOUwxTG4wakJxOEVFcE5hQnpiLXE5LU9BNEprN2ktbFJqSEt5S0tleWNEdmRvTzhKLXRWX05lR1Z0cjU3T19tbkZfWkhRTldFeW9BVGRjT21GcXNYMDdOMllKMXZhWjBLdERLYjdQdFJ5WDR4RDZ2cXlIc0NYMlhYUWJRWHdUMnlwaWZ0MnpTb1MyMWtnZHFjWXF2amVLSDhjNnBxWGhyLW14UFBoNXlNbGJHWDNoZ0daSW5HZTFJWWc?oc=5)
+
+---
+
+### [Atención, Lepra: la Conmebol publicó el nuevo reglamento de la Libertadores y sumó variantes en la tecnología, - Mendoza Today](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdXN4YjJibEZrSzBGeVpxbW9lMHdzQ1dvMm9iMzU1cFh5emhKbHA3Z1VWVlVtZFRPdGhMR0dmNmlNdTRwSmxTV2taNEZIMUlWdWtMcFlsdVJfX1NCb1BRdTRBazJfd2Z4a3V4SzZTbFRGTGFQN0dBMzVkUGgwRXpETmlsX1g3Wllma0hnQWtDbktEeld0bGlKVzNWaWNDVHkyWHhtaFVqMG5TMFRld2lJR0EtWWNZVFVPNVpzcVlJaC1JTGtJMnRNeFJCWTRGZlFqMHhBN0Q0QU9UQ29NMzlrQkp3NGptVDJEZGN0ZVZQdzdUSXfSAewBQVVfeXFMT3hicDlvT1hyUnJzNUdlMmtqZ2dTdUdFMGZiMEVaY2hsdGVZR3pwUHhHTXp3akE4UUVJWWJyRU1LaUs4dEV4Z011N3N5NFA2Y3RrYUtRZTU0ejNQRU8tOEpydnFpemhZMUM4VlZXUDhQYkZ2VXgwa0RmQUcxQmRFYnRfd1Y0NUo3SUw2aFRDck40TUtiOUFmd1FIWmpFNG05Q3NZcFpidDFQUFhFY1NVbWV3Rkg1WEd4MFRSZE9RbHZCS0NWQ0tMUnFMd042c1ZRWDdmNzd4aTVGbzNPSjZSNTd2dmh3ZURTMExVdGY?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdXN4YjJibEZrSzBGeVpxbW9lMHdzQ1dvMm9iMzU1cFh5emhKbHA3Z1VWVlVtZFRPdGhMR0dmNmlNdTRwSmxTV2taNEZIMUlWdWtMcFlsdVJfX1NCb1BRdTRBazJfd2Z4a3V4SzZTbFRGTGFQN0dBMzVkUGgwRXpETmlsX1g3Wllma0hnQWtDbktEeld0bGlKVzNWaWNDVHkyWHhtaFVqMG5TMFRld2lJR0EtWWNZVFVPNVpzcVlJaC1JTGtJMnRNeFJCWTRGZlFqMHhBN0Q0QU9UQ29NMzlrQkp3NGptVDJEZGN0ZVZQdzdUSXfSAewBQVVfeXFMT3hicDlvT1hyUnJzNUdlMmtqZ2dTdUdFMGZiMEVaY2hsdGVZR3pwUHhHTXp3akE4UUVJWWJyRU1LaUs4dEV4Z011N3N5NFA2Y3RrYUtRZTU0ejNQRU8tOEpydnFpemhZMUM4VlZXUDhQYkZ2VXgwa0RmQUcxQmRFYnRfd1Y0NUo3SUw2aFRDck40TUtiOUFmd1FIWmpFNG05Q3NZcFpidDFQUFhFY1NVbWV3Rkg1WEd4MFRSZE9RbHZCS0NWQ0tMUnFMd042c1ZRWDdmNzd4aTVGbzNPSjZSNTd2dmh3ZURTMExVdGY?oc=5)
+
+---
+
+### [Fiestas sin alcohol: el pedido de un exjugador de la Lepra para ayudar a una persona en recuperación - 617 News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXpwUnpMV0ZmT3RkYTJDRzZmN01LQk5BUjFmR195S3dvd0tDZjU2VC0tOE1LVjk5R093elQ4OHhUQjVDMmJRdkVLVUg0RWtkQjcycEpDVkduR3dlbWJHcm56MGtOU01fZ3owcDYteWQtdE5QT2wxTVpSVXBwc2hkSUhXVmhiV080T1ZLcWNWYURMSDJ3bXl4bzhHNk1uWG1HMVFCMVQyRllIOW5SWjBuQjZBREpuSHBU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [617 News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXpwUnpMV0ZmT3RkYTJDRzZmN01LQk5BUjFmR195S3dvd0tDZjU2VC0tOE1LVjk5R093elQ4OHhUQjVDMmJRdkVLVUg0RWtkQjcycEpDVkduR3dlbWJHcm56MGtOU01fZ3owcDYteWQtdE5QT2wxTVpSVXBwc2hkSUhXVmhiV080T1ZLcWNWYURMSDJ3bXl4bzhHNk1uWG1HMVFCMVQyRllIOW5SWjBuQjZBREpuSHBU?oc=5)
+
+---
+
+### [La Lepra ya tiene rival confirmado para la Fase 2 de la Copa Libertadores - Diario Mendoza](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW9kQTZtQWJLZVpoRGkyZE0zRk9xajZuRF8tMlJTSGEtMUxBRjZZR0gwak1aNkZGREQwYWNMZnhDb21nYTdNX2ktT0xMbHd0bmViZEt2VEZwZ1hLQnE3YjZBc3FQQ3IzREpUZnh2Mm9RT3dCZzRGTFJLT0FjcWIwM3RCSXo0QVRId0RZVy1ZNW9acmU3NWpFR3ozdVBYV3oxSV9DNENKTFZBY2NYa1HSAbMBQVVfeXFMUGFWbllnWENzUWY0NmI1alNjYzlWQ3R2ZjhVdTBfMVlOSTNHbkVDZWJKSjFsZ0pLYWZHSlloREh0YnNKN3I2UzhzNzV6QzFETk1DejBIVm1kaWVvdzcyZ05YeFlxc0Z3NXFDUTY3cldkckdhYzN2OFF1cXZrTHFIUHlvWWtRUEVtbXFrTDJCbjlFeDlHaGcxdFREQldoMUdVRVNCcGpEeGxwQktucGFuS0VQd00?oc=5)
+
+2026-12-17 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario Mendoza](https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW9kQTZtQWJLZVpoRGkyZE0zRk9xajZuRF8tMlJTSGEtMUxBRjZZR0gwak1aNkZGREQwYWNMZnhDb21nYTdNX2ktT0xMbHd0bmViZEt2VEZwZ1hLQnE3YjZBc3FQQ3IzREpUZnh2Mm9RT3dCZzRGTFJLT0FjcWIwM3RCSXo0QVRId0RZVy1ZNW9acmU3NWpFR3ozdVBYV3oxSV9DNENKTFZBY2NYa1HSAbMBQVVfeXFMUGFWbllnWENzUWY0NmI1alNjYzlWQ3R2ZjhVdTBfMVlOSTNHbkVDZWJKSjFsZ0pLYWZHSlloREh0YnNKN3I2UzhzNzV6QzFETk1DejBIVm1kaWVvdzcyZ05YeFlxc0Z3NXFDUTY3cldkckdhYzN2OFF1cXZrTHFIUHlvWWtRUEVtbXFrTDJCbjlFeDlHaGcxdFREQldoMUdVRVNCcGpEeGxwQktucGFuS0VQd00?oc=5)
+
+---
+
+### [Presentaron avances en el tratamiento del Parkinson y la migraña durante el 63º Congreso Argentino de Neurología en Mar del Plata - Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
+
+---
+
+### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
+
+---
+
+### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
+
+---
+
+### [En Argentina, 4,3 millones de personas viven con migraña - El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Sureño](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ3lCRmx6R0l1clJwaHFSM1FMZ0xLdlNMRlhUQ2N6TEN2YTYweXhtUWVwYWRGbzlsZnlkcVJOUm9fVlE0eVNIODRuVnFMRHJMdVBKQ0g3UnRuN3hGN0hrNFFQOEdVUmVWeE8wUHl2NW5HWmVZalhseG1pcVVKTnJXandkd1ZxSkxmbEE?oc=5)
+
+---
+
+### [Migraña: el neurólogo Schubaroff explicó los síntomas, los alimentos desencadenantes y los tratamientos](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
+
+---
+
+### [Migraña: el rol de los pacientes en los avances de la ciencia - El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
+
+---
 
 ### [Gimnasia goleó a la Lepra, se quedó con el clásico y va por la corona del fútbol femenino - Los Andes](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0luOFB0WE5Md1hOTVpPLWtZcmhBQkZSdVVSRGFPWFJWMlhhdndfblljaUtIVmM5SUxLX3NXS0tIT29iaTYzUDZQaWJXUzhXY1MwVVhfNkd1TG1lcnNoWXJlanJqOEQwLXJ5VjFTRGNyQWVaVWpRd3AtakNNdmxHR3pmbGdXRWZORUFWTjVUd0lMaXl3eldfaEJXQ085Y04wcnZ4cFlWNF9IdWlEYlp2bEhNQU5nMmpCbWZYc2YwdE0xUQ?oc=5)
 

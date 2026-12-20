@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Teprotumumab. 10 indicaciones predichas."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-16
 ---
 
 # Noticias sobre Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Teprotumumab?">
-<strong>Teprotumumab</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Teprotumumab</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Teprotumumab con las
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [El Hospital Universitari Dexeus incorpora una nueva técnica de ultrasonidos que permite tratar las varices sin heridas, puntos ni catéteres](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXN0ajNXYXFTMW5oLWx1WE90S2liTjZ6TnZOdW1adjBlQXlRbzQ5aDZpT29rMTc0VnJXQ1VlSERfZlRZWFZwZ0RSMk5RU1JkR0JENnZUYXRzMWRPb2FxN3F3aVJ0bE9UX21zUUFNN3hrd1ktV05SUVI1bFlxTVE0Z1M4a1NTZHpXZVBuZ21xZ3ExNnl3OGJWNmxBRm5TeF9LV21HRDhaQ045VFUzbklXWkVwa0I?oc=5)
+
+2026-12-16 <span class="news-indication-tag">varices</span>
+
+<span class="news-basis">Relación: “varices” → indicación predicha «varicose disease» (L5)</span>
+
+Fuente: [Quirónsalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXN0ajNXYXFTMW5oLWx1WE90S2liTjZ6TnZOdW1adjBlQXlRbzQ5aDZpT29rMTc0VnJXQ1VlSERfZlRZWFZwZ0RSMk5RU1JkR0JENnZUYXRzMWRPb2FxN3F3aVJ0bE9UX21zUUFNN3hrd1ktV05SUVI1bFlxTVE0Z1M4a1NTZHpXZVBuZ21xZ3ExNnl3OGJWNmxBRm5TeF9LV21HRDhaQ045VFUzbklXWkVwa0I?oc=5)
+
+---
 
 ### [Varices: un problema de salud que hoy puede tratarse sin cirugía en Alicante - AQUÍ Medios de Comunicación](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVVSTnZKZTIyelNKQ3RZRFRYcEtWalI3NGJGeXhrVU00bHJCM1JiaEx5YXhial8wVGNjOE1RckN3S2NOdHBGMk5tek5oT1V3ekxIY0Q0OGRvLTEwVHJ1ak1jOUdxVUJyckJfTzVvV2VzZ2Y5bERtNlAxQUd4WEp3ejNQLTR4bm5hZmRxTWpiem5mMGI1NFVCeVdPR3M5ZE9VY1YtSmVKSEJxQWRhc09iVTJYenBFX2ZRSVpvZFpDQ1JFUQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omalizumab. 9 indicaciones predichas."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-17
 ---
 
 # Noticias sobre Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omalizumab?">
-<strong>Omalizumab</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Omalizumab</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Todo sobre Dermatitis Atópica: ¿Cómo frenar la picazón constante? - Fundación Valle del Lili](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWh3ek0zVUN2MkVqZDNkSmI4TFlnc1E2dGh0V1NMckxaR0l1eWp4NXpidWVLWU1leHh3cG5wbE1WZGp5OHhQdDc3UmJFR2FPX0hqQU9hd2x3NWN1VGlTZHBPb0k3Mk5ySk5qOWEwclAtUFp2RU5VY2MyQnEzaHB1b3BhSmw2TEFMQVgxRGFvOWNUa2VBSXBpak9veEZJSm8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
+
+Fuente: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWh3ek0zVUN2MkVqZDNkSmI4TFlnc1E2dGh0V1NMckxaR0l1eWp4NXpidWVLWU1leHh3cG5wbE1WZGp5OHhQdDc3UmJFR2FPX0hqQU9hd2x3NWN1VGlTZHBPb0k3Mk5ySk5qOWEwclAtUFp2RU5VY2MyQnEzaHB1b3BhSmw2TEFMQVgxRGFvOWNUa2VBSXBpak9veEZJSm8?oc=5)
+
+---
 
 ### [Bronquiolitis y bronquitis en menores de cinco años: la tasa sube a 416 casos por 100.000 en España y avanzan la gripe y el VRS - Hoy Aragón](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2hseHpZTlBGdTc2eERnS1lFUnJTcXdRSmlMaDI2R2Jmd21iVjZHbXY0c3RKR3lIZzlqZkV3RVFobE5xWHVVcGlzU1U3MFBIYlBiUVI2V3VqbmI0N3V1TmJac0k5aWFiOHlXVmVwd2NWc1k4X25jTXpVLXV5SGFFaHNYOWg1RzFBUXZnSFVYZ3RERmctb092MVpNNmhuekE1bGRnSjZTazdEY3l1XzQteTIwTkZ1RkhCdlQ1RDhaLVRUZ1RDeVhnQm1yTV9UWVJHOHc4S0EzYzB4bl9pMV9KTm5LaFRBMXNH?oc=5)
 
