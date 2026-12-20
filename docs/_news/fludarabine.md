@@ -134,6 +134,16 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15aXR
 
 ---
 
+### [La calculadora genética que mide el riesgo personal de cáncer - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3lEQkdINUYwazJFdHdwby1sc004RnpUN0V3S0dHcGV2WDdEYlA0dFFsMThDdk9SR2xQVVZjSnpKeHlkcmE1dFlQRU91alpOMmMxQWdPV0FiX1lSd0hvam16V0J0Nkp1X3VWS3VwNnlvRXR4N2VkdmxUZXBKT3g2SlRWTUJ3VnFTUEJxWTRJakk3TzlVOEk1ZWJ5a0FkdWpZRGZsOFpZaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3lEQkdINUYwazJFdHdwby1sc004RnpUN0V3S0dHcGV2WDdEYlA0dFFsMThDdk9SR2xQVVZjSnpKeHlkcmE1dFlQRU91alpOMmMxQWdPV0FiX1lSd0hvam16V0J0Nkp1X3VWS3VwNnlvRXR4N2VkdmxUZXBKT3g2SlRWTUJ3VnFTUEJxWTRJakk3TzlVOEk1ZWJ5a0FkdWpZRGZsOFpZaw?oc=5)
+
+---
+
 ### [Horóscopo de Cáncer sábado 19 de diciembre: saná tu economía - La Nación](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGpEeVBKZ3NCMnFwYWNuSkJSQXc3SUdZUjRDS2tvallYdnNJaktLQnl2cmhsR3lIcTNVaVd5ajluYkRvRU5uZ0YzVzFmOVVlWFN2a29HQVRsTFJXS2N4N2VlNHZLVVo4ZW9IaGVtQldGZ1ZVMmpxRU1qLTJmbklLcnI4LWJ2S3Jqb1VpRjAxNG5NSXpUMDJsc01aNVpidjR2NzBTVnBEaHBlUEhJLWJSR3JYdnJIa1B4?oc=5)
 
 2026-12-19 <span class="news-indication-tag">cáncer</span>
@@ -181,6 +191,16 @@ Fuente: [UDG TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUIxcm50aD
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHJNRVBBZUZjVWVCU2duak5NSUlLaG9BUkVRR0dtQlVjVGlIMV9hd21TcllqbGJha25yeUFBR0c0d0lKS1NrZ1VxMWJvRFpKdkxRekhRTk9Xbk5lN19oVEliUXVUdE9WOEwyZVZJdUgtSV9WVkE0Ni1feWNHRjlIbXhoTHlpdEwwZnh4dFJPNERuMVlmZHRsVndheXBYLUd5c1JOU1ZPbDVoZ2RwTE8xUlpB?oc=5)
+
+---
+
+### [El hallazgo en la saliva que podría ayudar a detectar qué pacientes con cáncer tienen más riesgo de recaída - La Razón](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUFHbFBZRDU1M3FpVmtuT01tMGxaelg3Y1JDMEoza3JaZV94WmJtTnFpdGlfWkxHZHRCTV9EekJJYTdUTHV5T1dQUlFwWnR5VHVhc2J4RjF6QlFpdXB4ZnpEUWx0MmZEZmd2SHdsT2hjT1hPODZLb0pHQTdjdzFQWEN2NzA3TmpoOWwwWEFrLVRHTmFwZjc1VTZLZ3dXQ2hpX3BXYWRuZU1iako2RThtRkpqX3RRcktHU0UxQ2Y5WlZpVWVPcHhyMHcwMVlOenRCb0pYLXpUaG9ydWRvbDl2cjN1b202bGdVcWh3ctIBgAJBVV95cUxNNkxiN0pwcTJxeG9MSnZfbDVwcjBfdVRGNFlpXzdUdUtnRVI1dU1EN0pkOVlSSVVPWC0tX1VJOHBrbHM2VlRsdXVmeEwxQkU5dThFRW52eF9UT0dqRnd6UG1XdWhnS2w3a3NUbDJ5OER6VWw3WXVKblNnQlIxcjZlNHU2dDVHSjZVVUZlSGprR0V4ZkxBcXU2Z0dGelVBRk5TS0EtMXpfSXJYd1BKVC1tSGFiX21Ic203TnV1eTVRWkdzay1QS0VtbXhwQVpEWDA1emhVU0RhSHlFdlV5YTRvb0lhSTZuQlV4STUtcXdfSk5oSUV3NFkyQ0JFSzB5Z0lu?oc=5)
+
+2026-12-19 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUFHbFBZRDU1M3FpVmtuT01tMGxaelg3Y1JDMEoza3JaZV94WmJtTnFpdGlfWkxHZHRCTV9EekJJYTdUTHV5T1dQUlFwWnR5VHVhc2J4RjF6QlFpdXB4ZnpEUWx0MmZEZmd2SHdsT2hjT1hPODZLb0pHQTdjdzFQWEN2NzA3TmpoOWwwWEFrLVRHTmFwZjc1VTZLZ3dXQ2hpX3BXYWRuZU1iako2RThtRkpqX3RRcktHU0UxQ2Y5WlZpVWVPcHhyMHcwMVlOenRCb0pYLXpUaG9ydWRvbDl2cjN1b202bGdVcWh3ctIBgAJBVV95cUxNNkxiN0pwcTJxeG9MSnZfbDVwcjBfdVRGNFlpXzdUdUtnRVI1dU1EN0pkOVlSSVVPWC0tX1VJOHBrbHM2VlRsdXVmeEwxQkU5dThFRW52eF9UT0dqRnd6UG1XdWhnS2w3a3NUbDJ5OER6VWw3WXVKblNnQlIxcjZlNHU2dDVHSjZVVUZlSGprR0V4ZkxBcXU2Z0dGelVBRk5TS0EtMXpfSXJYd1BKVC1tSGFiX21Ic203TnV1eTVRWkdzay1QS0VtbXhwQVpEWDA1emhVU0RhSHlFdlV5YTRvb0lhSTZuQlV4STUtcXdfSk5oSUV3NFkyQ0JFSzB5Z0lu?oc=5)
 
 ---
 
@@ -294,6 +314,16 @@ Fuente: [CureCompass](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObE1ra
 
 ---
 
+### [Identifican en Asturias bacterias en la saliva vinculadas al cáncer de cabeza y cuello - Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+---
+
 ### [Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía - Antena 3 Noticias](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOTBkUmdzYkYyMHdHNlNENVl6ZlV0b1ZGLWViczRjLUxBZG1XOW1FVUdobFJBZVllampad1NQbFhzVlpzQ1pISGtYZWFZd0NUQS0waHdLUHVFbTZ3UXJsMERvVVhUeDl6MjN6bnhJd1BJalVwbEdnd2NlLVlub2ZmX1ZvWE9yek1DdHpNTWF1dWVuNXZBUkhySm1yM1cwbkx0eTdwcTExdW11eU03LTgzVEtDcGdscVM4OTBfS29SdnRBVmdiX1dfeWJkalBNLXFSSjh3d1FjTVNYNjFUeUQ3enBKY0t2Y3dVdFNNS9IB7AFBVV95cUxPMmVOR1dYSVBHeTNDY01pSlhpSGNtei1ybEZ2SzBpckRMRkVOVnUzaHBmMjc4ZGwyU2swSXNqeWdXemIxMEx4YTdWSDZSR2NxMGtGSW5jdV8wb3Mwb09Gc2NGSzlGV2NvRS1ncmR5QmVlTVpYZXRlYVczaHRuMnFHYVFWYVY1dkFIdFV1d1NISFp4blJWcTdwbHhlM1pDTFRpZHdMUG1QalhTclRQcGRZdk5QMkVzUkJKdXZqVkEzZU9EZXhkQkR3VzM1SnowdExsenhfQ282dzh4TlhmWDRONXQ2NGMwUXZ5bV9yXw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">cáncer</span>
@@ -311,6 +341,16 @@ Fuente: [Antena 3 Noticias](https://news.google.com/rss/articles/CBMi7AFBVV95cUx
 <span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Capital México](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFNTM000dUI4dUtWLU9MZFVQWk1mNF95U3hEYzhhYkhuQ1JYUDY0UUlzOGxzOUZjRXA2RFRTZFp3Q095TG1MUkpmUjI1ZmVLdU5qTElZbjcwNGhCaFFmT2dHTHJsQmRNMVNOeXJySGdLbTZDbFF2d0Y5akg5ZGx4YWktazdXc3dMRkdRSUNhZjREOGlZaWxTZUhURHFnY25MQVc1MzZ2LUpZTjMwdXZJYVEtUENydTI0QV9pTENwNmYzbU3SAcMBQVVfeXFMTkhTUzNNNHVCOHVLVi1PTGRVUFpNZjRfeVN4RGM4YWJIbkNSWFA2NFFJczhsczlGY0VwNkRUU2Rad0NPeUxtTFJKZlIyNWZlS3VOakxJWW43MDRoQmhRZk9nR0xybEJkTTFTTnlyckhnS202Q2xRdndGOWpIOWRseGFpLWs3V3N3TEZHUUlDYWY0RDhpWWlsU2VIVERxZ2NuTEFXNTM2di1KWU4zMHV2SWFRLVBDcnUyNEFfaUxDcDZmM21N?oc=5)
+
+---
+
+### [La saliva podría anticipar recaídas en cáncer de cabeza y cuello - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXVrSVJVY3FsSjhBdmZzRVdzWkxhWm9LNlBnWEVSRXZiQlJySkdicWtpTVNma3RIbDBvLWtYY1BwNVVwU1ZUam84c2JWdVEtc2RlUzFWRFpaTFJqcmxpRDlXOC1TSklwV24xd0tnc2I2MjJkRWx0NEF6M0tRUnd3dXFkTjVRaU1EMXJrOUFWelJjanRmcUpGRE55NFBnQU50V2tNRVlaQ0FWRkU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXVrSVJVY3FsSjhBdmZzRVdzWkxhWm9LNlBnWEVSRXZiQlJySkdicWtpTVNma3RIbDBvLWtYY1BwNVVwU1ZUam84c2JWdVEtc2RlUzFWRFpaTFJqcmxpRDlXOC1TSklwV24xd0tnc2I2MjJkRWx0NEF6M0tRUnd3dXFkTjVRaU1EMXJrOUFWelJjanRmcUpGRE55NFBnQU50V2tNRVlaQ0FWRkU?oc=5)
 
 ---
 
@@ -391,6 +431,16 @@ Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMixAFBVV9
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Lente Desportiva](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJoQWlQVks3TmdBXzlPOEI0S1BYeVFpZm52aDFGM3hjZDBQc1luZl8ySWpSZ3lCM3FnNWx3WUVSZnJWaFJ3NWxmd3ZwOGFnNWFtWWhrZVprUE1najBWYTFZQzBVclRtZDdodUp0RjYwNVRuaVdDSFZwUzltRVJZQTFsbzVGUlpoMDJxM2hMaloxd19WQWdkZkFQT0pXZ3RwTWlSdURlQlFVbjhQR0pMVG0xcmI5aEdhV1dRcEJseVZScDdaOUQtVDFGZWo?oc=5)
+
+---
+
+### [La saliva puede revelar qué pacientes con cáncer de cabeza y cuello tienen más riesgo de recaída - 20 Minutos](https://news.google.com/rss/articles/CBMiywFBVV95cUxOODR0b0xIMXRMWnNjd0hWSHBvQlF0WTdGakM0RkFBQzJNZDlpblZlWXVUSjJ3Q0ZQMjllZ2FrSVhqMWNlSHRRS2pZa1lHQk9pcDdsVVpHcXladWFPOHMyTHE3UUdnY1hQTHNYOC1mU3IzbUJTQ25XTGFScUhKRUV3M1FoSjB3VzBadENFZVRoaVY3Si1FeGd4UnVoU3VYU3dKLWZWZ3FIV21ucnZnQ3EtbnR2S2lZanpSMTNCTklYVUIzek5WS2dTbG1VOA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMiywFBVV95cUxOODR0b0xIMXRMWnNjd0hWSHBvQlF0WTdGakM0RkFBQzJNZDlpblZlWXVUSjJ3Q0ZQMjllZ2FrSVhqMWNlSHRRS2pZa1lHQk9pcDdsVVpHcXladWFPOHMyTHE3UUdnY1hQTHNYOC1mU3IzbUJTQ25XTGFScUhKRUV3M1FoSjB3VzBadENFZVRoaVY3Si1FeGd4UnVoU3VYU3dKLWZWZ3FIV21ucnZnQ3EtbnR2S2lZanpSMTNCTklYVUIzek5WS2dTbG1VOA?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeFpNSURw
 <span class="news-basis">Relación: “oncología” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [El Periódico Mediterráneo](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQkg1Wi1qWXFlMzFuRkc2THZxd3pMYVplZ0RYTVVfSGk5c0lmM2JCaWNRNGxRdkZIUGhhZHE5dkFoaDViTTlka0pCdkN6US12a0JMSnpDWUpZS3JxbzdseVVtVW9hbU5Hc1JKUmg0ck1mUjJfaXVYbHhSdGZzc1UtcW1yQzFXVWxhMklsYkVZc0JDUmhtRDhsMV9lNkNYRzBFOU9tOG5RMUducmV5eTNxb2RaSDNSdmYtSjhuLU9OQkRONGM4RE1JaDBvN1BMNHZLT3k4bVN4RUNlV1JEZW1ZMENoaW8yR19RUEgzadIB8gFBVV95cUxQTjdUMzRCclhhWVVIcmduTFk0dy1nbXU0UG4tYU4wTUkzNXF6WTE3SURsTHdDSDJpdjEzY1A1UVFvcENwWkt5NDNBUVdxb1p0TUlhelptWWEtLTVwTlA2NFdjdzl0RG1iVlNVNjg2dTdzN1hmX1diX093V0U5UVVPU2h2TlhJSDFtM3I5RlpON3JSeWxsR2RPckRpWUE3dlFHSjdMcTdXVExJTDJJRnlUcHFpOEZVMzhVRTJrMU5qR1FfYXJHdWJWUTg1azdZaE9RaVdGWXVWQTdRVy1UekV2Q3hvbTZqbnJuV3NuY3QzQ256Zw?oc=5)
-
----
-
-### [Avanza colaborará en la creación de la primera Unidad de Cardio-Oncología Pediátrica](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1J6UXNzVEZ6UTEzMjFtUWZ4M2piRlRTNTZLR093YXFlOXF3SjFvNzFKU2NJVVlhd0V5b2JDWDNvUWsxWDJMQ01sUXdZZFdGZG95Sld6T0Y2TTBOYVNyMFJjdDcyVFRmem9EVkRyalNjZUFPVzFQWVA0RmdRYWdSaTRjOFg1QmpXR1ZaUHd4YzNUT0pFdGx1WUZFS0NycG8wLWFCdWZLQnMxdVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Nexotrans](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa1J6UXNzVEZ6UTEzMjFtUWZ4M2piRlRTNTZLR093YXFlOXF3SjFvNzFKU2NJVVlhd0V5b2JDWDNvUWsxWDJMQ01sUXdZZFdGZG95Sld6T0Y2TTBOYVNyMFJjdDcyVFRmem9EVkRyalNjZUFPVzFQWVA0RmdRYWdSaTRjOFg1QmpXR1ZaUHd4YzNUT0pFdGx1WUZFS0NycG8wLWFCdWZLQnMxdVE?oc=5)
-
----
-
-### [El COFT y el ICAT dan visibilidad a las vivencias de mujeres que han pasado por un proceso de cáncer en una nueva edición del 'Mes + Solidario'](https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ3ZFR2I3NHZUdWkxb3U3MEZyM2MzUHFKam51QXNBc0czUlZ0dzVsd0FlQ19icEZLRW9xekdnZDVYYzNzUW9jYkJTQi1KNWNoSHBQZnlzN3g5V3d1TGFQMXl6MS05OFllZzRmeEQtQWdhV0lOM0NiVnZYdHpJaGpBenRkMDljUkl0Qm9leDdJSVdHQjJFamJLREk3NEdqUDNTTkVnbHhuNmFKbmljSVhmc1hXeVkxZ0hfTUVPelVTeTdJR3VRUG0tQ2xsekFhV3FXeXpGTm1FeWVtZHNVTVNkWThvV1NzcXZJTkRNWjZURW1udHYxcDE2YXozc3lFQ3dUU3pYZjB0dXhlemU0RWc?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [PMFarma](https://news.google.com/rss/articles/CBMijgJBVV95cUxPZ3ZFR2I3NHZUdWkxb3U3MEZyM2MzUHFKam51QXNBc0czUlZ0dzVsd0FlQ19icEZLRW9xekdnZDVYYzNzUW9jYkJTQi1KNWNoSHBQZnlzN3g5V3d1TGFQMXl6MS05OFllZzRmeEQtQWdhV0lOM0NiVnZYdHpJaGpBenRkMDljUkl0Qm9leDdJSVdHQjJFamJLREk3NEdqUDNTTkVnbHhuNmFKbmljSVhmc1hXeVkxZ0hfTUVPelVTeTdJR3VRUG0tQ2xsekFhV3FXeXpGTm1FeWVtZHNVTVNkWThvV1NzcXZJTkRNWjZURW1udHYxcDE2YXozc3lFQ3dUU3pYZjB0dXhlemU0RWc?oc=5)
-
----
-
-### [Fundación Mia’s Miracles invirtió $786 millones en la unidad de oncología infantil del Hospital San Vicente Fundación - Hora 13 Noticias](https://news.google.com/rss/articles/CBMifkFVX3lxTE9lWkI3VmgxMzBSclJ5UTZSWkVXeUZ4QzhNUTJsazQxSkY3YmwxcDdhOEctVTVEX01XN0I2T1lBX2dEUlNKMWllSFppZWRWRnFyS215eGtVNnN3Z0VhQWRlMzlDZGUwZzJ1OWp5WEVuUm92bnUtMHNaeVFFMW1oUQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Hora 13 Noticias](https://news.google.com/rss/articles/CBMifkFVX3lxTE9lWkI3VmgxMzBSclJ5UTZSWkVXeUZ4QzhNUTJsazQxSkY3YmwxcDdhOEctVTVEX01XN0I2T1lBX2dEUlNKMWllSFppZWRWRnFyS215eGtVNnN3Z0VhQWRlMzlDZGUwZzJ1OWp5WEVuUm92bnUtMHNaeVFFMW1oUQ?oc=5)
-
----
-
-### [Algunas pacientes con cáncer de mama HER2 positivo podrían evitar la cirugía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
-
-2026-12-18 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de mama HER2 positivo</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOME55bW5rY1dWcHNXQVBBTzNpc0txeWVPVXYxd1FaaWNfYzBUTGJWYVhwLTIyZHM4aENOeFMtS2J1WXRiaGk3VjlkNWNRdW1nSFJaNGFpWEp6SE9xdElRSUJtRjA2RXRkZDY5ZjJGQVJOaE5OOGNIRUdHYU5HN0Z2TXNTeGg5bGkwNUluQUwyQURDTlZjVE5QRW14cXpaQV9YX1JmWjJ4Rl96ZGtGQWgzdjJ4UXVETEFv0gGsAUFVX3lxTE1qdHkwTzkzUE9nNUVIalBxN3Nnc1dJYmFIVnBRRzVQMU5SVDJjbU44UzhfMU1mZl92N0dXZG82ZHNOQlJTNTg1S2JVUWh3dkQ0NTFLNlNybl9wV3cxSGludFVmWEs4YXhUZUpXMlRCX3RqTkxpUzZkdVBTZ2ROUVJRc0hMUzNMNE1yajF1MzZjY1NHaGVoLXNoYW55UDhIZlFSWjI1a0VIWncwWlA?oc=5)
-
----
-
-### [La vacuna de Moderna y Merck contra el cáncer de vejiga cumple una meta preliminar](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbVhiaVNKZGNPZmdoSkxnOUFjOTRzb0pfOXg0azV3Z1hIY2lTZHVMd1J3dTE1ZHNBSjBIOXZjcW5DZjFvSEhfOWcydHVRTjJZcEw4M2Zhd0VKS2pNUFJkcmFn?oc=5)
-
-2026-12-17 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRbVhiaVNKZGNPZmdoSkxnOUFjOTRzb0pfOXg0azV3Z1hIY2lTZHVMd1J3dTE1ZHNBSjBIOXZjcW5DZjFvSEhfOWcydHVRTjJZcEw4M2Zhd0VKS2pNUFJkcmFn?oc=5)
 
 ---
 

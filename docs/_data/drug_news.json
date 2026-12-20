@@ -197,17 +197,17 @@
     {
       "url": "/news/ampicillin/",
       "title": "Noticias sobre Ampicillin",
-      "count": 3
+      "count": 7
+    },
+    {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 5
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 2
-    },
-    {
-      "url": "/news/conjunctivitis/",
-      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 1
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -267,12 +267,12 @@
     {
       "url": "/news/artemether/",
       "title": "Noticias sobre Artemether",
-      "count": 2
+      "count": 6
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/angioedema/",
@@ -941,7 +941,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/cobimetinib/": [
@@ -1025,12 +1025,12 @@
     {
       "url": "/news/dactinomycin/",
       "title": "Noticias sobre Dactinomycin",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/head-and-neck-cancer/",
       "title": "Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/dapoxetine/": [
@@ -1090,7 +1090,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/desogestrel/",
@@ -1514,7 +1514,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/fenoterol/": [
@@ -1681,7 +1681,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -1920,12 +1920,12 @@
     {
       "url": "/news/isoniazid/",
       "title": "Noticias sobre Isoniazid",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/ketamine/": [
@@ -1944,12 +1944,12 @@
     {
       "url": "/news/ketoconazole/",
       "title": "Noticias sobre Ketoconazole",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/ketorolac/": [
@@ -2086,12 +2086,12 @@
     {
       "url": "/news/levonorgestrel/",
       "title": "Noticias sobre Levonorgestrel",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/lidocaine/": [
@@ -2122,12 +2122,12 @@
     {
       "url": "/news/loperamide/",
       "title": "Noticias sobre Loperamide",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/lubiprostone/": [
@@ -2151,7 +2151,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/maraviroc/",
@@ -2168,7 +2168,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/mecasermin/": [
@@ -2292,6 +2292,18 @@
       "count": 1
     }
   ],
+  "/drugs/metoclopramide/": [
+    {
+      "url": "/news/metoclopramide/",
+      "title": "Noticias sobre Metoclopramide",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-perforation/",
+      "title": "Noticias sobre úlcera perforada (peptic ulcer perforation)",
+      "count": 1
+    }
+  ],
   "/drugs/metronidazole/": [
     {
       "url": "/news/metronidazole/",
@@ -2308,12 +2320,12 @@
     {
       "url": "/news/miconazole/",
       "title": "Noticias sobre Miconazole",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/midodrine/": [
@@ -2383,12 +2395,12 @@
     {
       "url": "/news/mitoxantrone/",
       "title": "Noticias sobre Mitoxantrone",
-      "count": 9
+      "count": 12
     },
     {
       "url": "/news/head-and-neck-cancer/",
       "title": "Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)",
-      "count": 9
+      "count": 12
     }
   ],
   "/drugs/montelukast/": [
@@ -2965,6 +2977,18 @@
       "count": 11
     }
   ],
+  "/drugs/ranitidine/": [
+    {
+      "url": "/news/ranitidine/",
+      "title": "Noticias sobre Ranitidine",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-perforation/",
+      "title": "Noticias sobre úlcera perforada (peptic ulcer perforation)",
+      "count": 1
+    }
+  ],
   "/drugs/rasagiline/": [
     {
       "url": "/news/rasagiline/",
@@ -3015,7 +3039,7 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 22
+      "count": 26
     },
     {
       "url": "/news/leprosy/",
@@ -3023,31 +3047,31 @@
       "count": 19
     },
     {
+      "url": "/news/conjunctivitis/",
+      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
+      "count": 5
+    },
+    {
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
       "count": 2
-    },
-    {
-      "url": "/news/conjunctivitis/",
-      "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 1
     }
   ],
   "/drugs/rifampicin/": [
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/rifampicin/",
       "title": "Noticias sobre Rifampicin",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/rifapentine/": [
@@ -3078,7 +3102,7 @@
     {
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
-      "count": 12
+      "count": 14
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -3283,12 +3307,12 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Noticias sobre Teprotumumab",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/varicose-disease/",
       "title": "Noticias sobre varices (varicose disease)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/monosomy-x/",
