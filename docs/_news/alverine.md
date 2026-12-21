@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Alverine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>39 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (40)
 
 ### [Carmen Lomana, sobre las ausencias en Navidad: "No te puedes quedar colgado de la melancolía. Tengo familia, hay niños pequeños e intentaremos ser felices"](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
 
@@ -90,6 +90,16 @@ Fuente: [El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95
 <span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
 
 Fuente: [IMDb](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5)
+
+---
+
+### [Neurosis nuestra de cada día / ¿Estás cansado o estás quemado? - El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">neurosis</span>
+
+<span class="news-basis">Relación: “neurosis” → indicación predicha «Trastorno neurótico (neurotic disorder)» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
 
 ---
 

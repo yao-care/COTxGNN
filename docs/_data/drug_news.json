@@ -37,12 +37,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/acyclovir/": [
@@ -61,12 +61,12 @@
     {
       "url": "/news/agomelatine/",
       "title": "Noticias sobre Agomelatine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/agoraphobia/",
@@ -78,7 +78,7 @@
     {
       "url": "/news/alverine/",
       "title": "Noticias sobre Alverine",
-      "count": 39
+      "count": 40
     },
     {
       "url": "/news/migraine-disorder/",
@@ -98,7 +98,7 @@
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/agoraphobia/",
@@ -866,19 +866,19 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/clofazimine/": [
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 13
+      "count": 20
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 13
+      "count": 20
     }
   ],
   "/drugs/clomipramine/": [
@@ -1013,12 +1013,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Noticias sobre Cysteine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/cytarabine/": [
@@ -1429,12 +1429,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/ethambutol/": [
@@ -2072,7 +2072,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2262,7 +2262,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2552,7 +2552,7 @@
     {
       "url": "/news/obinutuzumab/",
       "title": "Noticias sobre Obinutuzumab",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -2789,12 +2789,12 @@
     {
       "url": "/news/phenol/",
       "title": "Noticias sobre Phenol",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/piperacillin/": [
@@ -2825,12 +2825,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/bronchitis/",
@@ -2982,6 +2982,18 @@
       "count": 1
     }
   ],
+  "/drugs/prucalopride/": [
+    {
+      "url": "/news/prucalopride/",
+      "title": "Noticias sobre Prucalopride",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
+    }
+  ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
@@ -3044,7 +3056,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -3101,6 +3113,18 @@
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
       "count": 26
+    }
+  ],
+  "/drugs/rifaximin/": [
+    {
+      "url": "/news/rifaximin/",
+      "title": "Noticias sobre Rifaximin",
+      "count": 1
+    },
+    {
+      "url": "/news/oral-candidiasis/",
+      "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
     }
   ],
   "/drugs/risankizumab/": [
@@ -3663,24 +3687,24 @@
     {
       "url": "/news/vortioxetine/",
       "title": "Noticias sobre Vortioxetine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/neurotic-disorder/",
       "title": "Noticias sobre neurosis (neurotic disorder)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/zanubrutinib/": [
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 18
+      "count": 19
     }
   ],
   "/drugs/ziprasidone/": [
