@@ -263,6 +263,18 @@
       "count": 5
     }
   ],
+  "/drugs/aripiprazole/": [
+    {
+      "url": "/news/aripiprazole/",
+      "title": "Noticias sobre Aripiprazole",
+      "count": 1
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/artemether/": [
     {
       "url": "/news/artemether/",
@@ -772,13 +784,13 @@
       "count": 5
     },
     {
-      "url": "/news/staphylococcus-aureus-infection/",
-      "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
+      "url": "/news/sinusitis/",
+      "title": "Noticias sobre sinusitis",
       "count": 3
     },
     {
-      "url": "/news/sinusitis/",
-      "title": "Noticias sobre sinusitis",
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 3
     },
     {
@@ -2026,12 +2038,12 @@
     {
       "url": "/news/laronidase/",
       "title": "Noticias sobre Laronidase",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/sanfilippo-syndrome/",
       "title": "Noticias sobre síndrome de Sanfilippo (sanfilippo syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/larotrectinib/": [
@@ -3108,6 +3120,18 @@
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 14
+    }
+  ],
+  "/drugs/risperidone/": [
+    {
+      "url": "/news/risperidone/",
+      "title": "Noticias sobre Risperidone",
+      "count": 1
+    },
+    {
+      "url": "/news/phelan-mcdermid-syndrome/",
+      "title": "Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)",
+      "count": 1
     }
   ],
   "/drugs/rivaroxaban/": [

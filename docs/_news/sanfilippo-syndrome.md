@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre síndrome de Sanfilippo (sanfilippo syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre síndrome de Sanfilippo (sanfilippo syndrome). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre síndrome de Sanfilippo (sanfilippo syndrome). 2 noticias, 1 medicamentos relacionados."
 permalink: /news/sanfilippo-syndrome/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre síndrome de Sanfilippo (sanfilippo syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre síndrome de Sanfilippo (sanfilippo syndrome)?">
-<strong>síndrome de Sanfilippo (sanfilippo syndrome)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>síndrome de Sanfilippo (sanfilippo syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «síndrome de Sanfilip
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Telemundo Atlanta. . Un trastorno genético raro afecta a dos pequeños hermanos: el síndrome de Sanfilippo, también conocido como Alzhéimer infantil. InvestigateTV+ en Español te cuenta de la lucha de una familia por un futuro para sus hijos, y también de un tratamiento que brinda una esperanza a todos quienes están afectados por esta condición.](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdW5iSkYzRks1Y1JsbjNPenFuVHdCUkZiVFE0aHpvLTVmRDNTUzc4eWhxaVc3LThwenBZV2ZnRWhTZkxSS3FPU0dhejA2anV5clV5QkVLQ1Jxc2hfVWRzTloxbWFuZmNtY3YxS0FuNThzbW9rYnJBSV9KdUoxZjh3X1BVa2lkLTA4MHNfa3FsMUJFT3BKb003a2pKdTNSTnBjR3FKb25jRHNoZmhEZlRxckU3d0dYTWc2STNVOGZ3TGxGZVdwSnJpM2V0Y0tNZkxtU0ZkSjkwN0lHb0QxZmNhYWw3VnVZQ3NjUzN0eUxoM25VRDEy?oc=5)
+
+2026-12-15
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdW5iSkYzRks1Y1JsbjNPenFuVHdCUkZiVFE0aHpvLTVmRDNTUzc4eWhxaVc3LThwenBZV2ZnRWhTZkxSS3FPU0dhejA2anV5clV5QkVLQ1Jxc2hfVWRzTloxbWFuZmNtY3YxS0FuNThzbW9rYnJBSV9KdUoxZjh3X1BVa2lkLTA4MHNfa3FsMUJFT3BKb003a2pKdTNSTnBjR3FKb25jRHNoZmhEZlRxckU3d0dYTWc2STNVOGZ3TGxGZVdwSnJpM2V0Y0tNZkxtU0ZkSjkwN0lHb0QxZmNhYWw3VnVZQ3NjUzN0eUxoM25VRDEy?oc=5)
+
+---
 
 ### [Denali Therapeutics comunica resultados positivos del estudio de fase 1/2 de zafinofusp alfa para el síndrome de Sanfilippo tipo A](https://news.google.com/rss/articles/CBMibEFVX3lxTE50aXVTcDNST1NGQlV2ckJwM3BJWndsWVlRTF9UYnpUbjB1d3hGNEFwRE9VQ1JpUzg5elVrTi1HUk8wdG1sbkFULVZKbTEyNXdfbGNnU09uUmRJay13dGd4S25tSXgwYjNzck1PZQ?oc=5)
 
