@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>27 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (32)
 
 ### [Los ciclos de tarjetas amarillas, un dolor de cabeza para el Córdoba CF](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
 
@@ -94,6 +94,16 @@ Fuente: [Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpm
 
 ---
 
+### [Anafilaxia: la grave reacción alérgica que puede provocar la muerte en cuestión de minutos](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLUNXVm5UeXNic0g4RFItbm1UTUV4TThPZDNFdG1iMnZTdEhPR0E0S2NWb1BFd2JiOU43SHZtdDhzT0hnSDFadjNhT0E2VENBZExRWW90dmdUWko4ZGhGWnlSUE5GMXg2UDFHenpPcmdNVnh1TEZCTjVwbmJCWjkybUMtUm9RaElqTm1SQUhFZlRtLWY1R183QjJnQS1jYmxhbnJuMnc0S05xV1JlZ3I3cm94VmxUWXhOeVdvbUhuWU4yX3czUm9JTl9YbGgtMURKUzRyVVlqRTlsT2loZ1QxUWkxZEM5bUNhaTlNVnFVQ0ZKS0d3dzVpendUaw?oc=5)
+
+---
+
 ### [No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5)
 
 2026-12-18 <span class="news-indication-tag">shock anafiláctico</span>
@@ -111,6 +121,36 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMURRdVIxbUFpT1NRdEJNV1NCMWRGSG4weURHRnpuNEx3eUZ1cV9OZ0psSW1qdHFvOHB0aXQ0YXY2cXNXb0JTSUg3VzJkRmVfNjljSW1KQW9NOEhuMHZxMUtYUjZXUk0tYUZQQ0ZhOE5hRGg5T21FSUFIckc4NWVYMGh0eW4zWWoxUHJvLWNuQWM4Zzdsa0pVU3U3QUwtZGFKdGNQc2Q3ek11ZDktdmhFTmpsbGxfcUV2UEpUY05JdDFNNTRqQjFkLTI4eWJJQ0ZpQWhCODhpLVg?oc=5)
+
+---
+
+### [Identifican biomarcador clave para diagnóstico y tratamiento en anafilaxia - Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2dobmJtYUJMMDVRb184RG1fYk5KQVFZTzBjSkR6STFob3NDQ2F0MkFrNUpodEQyUVlvZTZpZUJ6QXhKMVhTSWR1Y3l4V3hQSFp1VlVvQm42Y1F4QTJiM1pOMUdHbVd4aEwzUDhwMDFGdEJKSkltcjl5QnJQZVU4Wm1hYTF0SXdzdlltMk9sSWpZLXk2WUtlSjVnWVkyZWw2azlnN2piMjJOTFpjMWtUeDVnbWptMzd3NU9PRdIBwgFBVV95cUxOUzVxcDZGUk0tWnRGNlVsTk1rb09lRTlDa3Y5LTN0d05kcEl1X2VVZG1tOExBaDVvM2gyNk4wQkFyYzY2cmx3ZlZhWXN4V3h5TDdoUndobXlwT0dwWTlpWUhFTWhsQkhNazhOMGJMdE83Y2ctcmRjOHlSRWMtU056anIyRkl2WkhVd3NUSkJEWFVoMFo5QmdpaVZfb29YY2JNQ1RNN1ZKS29vRFhTQ2Vwd2ZfUGQtb05UbzV5V2VTOVlsZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Córdoba Buenas Noticias](https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2dobmJtYUJMMDVRb184RG1fYk5KQVFZTzBjSkR6STFob3NDQ2F0MkFrNUpodEQyUVlvZTZpZUJ6QXhKMVhTSWR1Y3l4V3hQSFp1VlVvQm42Y1F4QTJiM1pOMUdHbVd4aEwzUDhwMDFGdEJKSkltcjl5QnJQZVU4Wm1hYTF0SXdzdlltMk9sSWpZLXk2WUtlSjVnWVkyZWw2azlnN2piMjJOTFpjMWtUeDVnbWptMzd3NU9PRdIBwgFBVV95cUxOUzVxcDZGUk0tWnRGNlVsTk1rb09lRTlDa3Y5LTN0d05kcEl1X2VVZG1tOExBaDVvM2gyNk4wQkFyYzY2cmx3ZlZhWXN4V3h5TDdoUndobXlwT0dwWTlpWUhFTWhsQkhNazhOMGJMdE83Y2ctcmRjOHlSRWMtU056anIyRkl2WkhVd3NUSkJEWFVoMFo5QmdpaVZfb29YY2JNQ1RNN1ZKS29vRFhTQ2Vwd2ZfUGQtb05UbzV5V2VTOVlsZw?oc=5)
+
+---
+
+### [Infosalus.- Descubren un biomarcador para el diagnóstico y diana terapéutica en la anafilaxia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmhpLW45dDh5OGVRQVFxVy1MMmUzc1laZWlmdG4tQUNLbFVkdEp1VGFmNmV4UHdzQ1hTSWd6alhRVVMtUEU3MmktNnRBM0MxNHdXRTJMQ0RXQm9ONXJRT3BQeGFQcjRBSEdNZndMSlJ6aGNySHNTZkoyX0tWel9ZQ09nTUxzdjlNZUF0bWgtNHF1dzVuUzczUWpERjV4TUNiT1RTREVPcE1hWjVkcWM0cWFjd0ZEZkhrWEFMbU9uMEttS0ZaT2pIQzFkTE8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Notimérica](https://news.google.com/rss/articles/CBMizAFBVV95cUxQWmhpLW45dDh5OGVRQVFxVy1MMmUzc1laZWlmdG4tQUNLbFVkdEp1VGFmNmV4UHdzQ1hTSWd6alhRVVMtUEU3MmktNnRBM0MxNHdXRTJMQ0RXQm9ONXJRT3BQeGFQcjRBSEdNZndMSlJ6aGNySHNTZkoyX0tWel9ZQ09nTUxzdjlNZUF0bWgtNHF1dzVuUzczUWpERjV4TUNiT1RTREVPcE1hWjVkcWM0cWFjd0ZEZkhrWEFMbU9uMEttS0ZaT2pIQzFkTE8?oc=5)
+
+---
+
+### [El daño en la capa protectora de los vasos sanguíneos abre vías frente a la anafilaxia](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzZPcXF4Yl92WnFIdzI1UXUwZnI4akpWamltZU1sS1BvSkdsUXJmNzNwNFBIODB3bXlPdHd1QnNkRmdNZFU2bkUxUnJWZ1pJNGN6M09VWUFtUjRRV2xPVmJPT0R1MHprQWxLQnRCdENBSkVGLU1HUjdqSmZwY280MmN5MDYwRzAwM0NhMWJTbjd0YnhvclNXbTNYNXVQZDZnb0dLaTFHSmw3YlExTlVSX1pRTmtQY3FUMXNJUNIBwgFBVV95cUxPZ1Zoc0MzbEY3UlhWOUdyNXppLXBjTTIwWWNUREJPRXZpR3FYWnQ1MDJyV3liTVRFa1pTaWlmYTVpWDVlbGlwVFNxTmluWEp5QVV3U2RyWk41WlBoYXFCbGxXdzc2eE5mV05kNmg1OUVuVVZ2QWZFWUJKNFowNU1rdXhnT2lHNXRYMUZvRmpsRFZzRlFLWE85ODBDQUpJZG8tTDNKb0lhRGFLdXdXNW9iS1l0M2luV1ctWW42cXNfNmFMUQ?oc=5)
 
 ---
 
@@ -181,6 +221,16 @@ Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ
 <span class="news-basis">Relación: “shock anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5)
+
+---
+
+### [SALUD | Alergias alimentarias y anafilaxia en Navidad: cómo distinguir, prevenir y actuar ante una reacción grave](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2o3ZmFLMHZOYjhkUVNhSGI2ZkZjUkFwLTZwWXE2QUVrcXFRTDlyODFuRDMtY0NXM2VoeF9JNnVMR3BRSC1ZUmw0ZGI2cHdKOHpHVHlpanZ5LUdNTzRveUljbTljYk5VZWJDelBSdDVzbk5xZ2lEaEJsWmxXRXVlMjYyaHlmcmpaVzI1MTJnRngyTFRWanNKeG5ZaTg5cFE3ZVFUMkVRUHFLNmZ3aV9GZGZsYVFJcXdJSm9XUFIzUnNNaHRxdXhGUXlrSEc0ZTl6UUNDV2lLSnhwRlNEQUc3VU03SGs?oc=5)
+
+2026-12-15 <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [www.elblogoferoz.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd2o3ZmFLMHZOYjhkUVNhSGI2ZkZjUkFwLTZwWXE2QUVrcXFRTDlyODFuRDMtY0NXM2VoeF9JNnVMR3BRSC1ZUmw0ZGI2cHdKOHpHVHlpanZ5LUdNTzRveUljbTljYk5VZWJDelBSdDVzbk5xZ2lEaEJsWmxXRXVlMjYyaHlmcmpaVzI1MTJnRngyTFRWanNKeG5ZaTg5cFE3ZVFUMkVRUHFLNmZ3aV9GZGZsYVFJcXdJSm9XUFIzUnNNaHRxdXhGUXlrSEc0ZTl6UUNDV2lLSnhwRlNEQUc3VU03SGs?oc=5)
 
 ---
 

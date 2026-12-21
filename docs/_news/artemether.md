@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Artemether. 8 indicaciones predichas."
 permalink: /news/artemether/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Artemether
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Artemether?">
-<strong>Artemether</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
+<strong>Artemether</strong> tiene actualmente <strong>7 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Artemether con las �
 <p><a href="{{ '/drugs/artemether/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
 
 ### [Escasez de medicamentos para la conjuntivitis en las farmacias: las boticas denuncian problemas de suministro - El Español](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkNMVThZTDFxT3JXZ3RKLTU5NEhtV05fZnQ0VUdfTUpjLWR5UGgwZEJvWmUxWG8wQkxnYld5MUE1Q2R2TmRyWUVEbHgwSDJ0bE14aEFMdWRYT3ZIQkxaaUwtYXBkTGpYUDMtY25pdFZVWTR1ek9uLTJLdTFtNEtRTDdtNzR0OS00ZTZmSld3LWQ4RXdVUUZXY0lJV20zeUJTVnlHSkc0OU1aZDUwWnFmNm5aU2FVSlg0OF9OX3JpVFhQdmh5MXZfSUpFWUhwOTdYRjNFMXZ6NWh6OERTVTZoSjNNNnRRalZleFpMY3hnSjlOUzk5aWd4alVfcTFOVDTSAYQCQVVfeXFMTURMY0pZMlktS1AtNHFNOTc1c0VWUHA5R2tuNV9TY3BGOGg1M0VVWFZHMnh5b09KdTlzNXpBeWtrLS15TlQxSDFobUNqLVdmTlhSa1hoOXY5SXNkblc1cE40TS1SMVR0dUpOYnhVekNhNEliY2Vvak5Yb3BYNTVEMzVRbmlxcFZuVmQ5djFFeW5MLVFqVy1fWmphMlBaU2FSbXA3YnU0MWlSX0Nfc241TEx3LUxJYnFSdDM1bU1wMEdiLXhIMnc1UjlVbE1PV1Fwb2YzOFYyTlRybXhYd0w0aWg1OUhIemlmVHZtWVlJNWJmNjhoLTJOcF9KcFdKd1VLMHZGb0Q?oc=5)
 
@@ -49,6 +49,16 @@ Esta página combina las indicaciones predichas por IA para Artemether con las �
 <span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «Conjuntivitis (conjunctivitis)» (L5)</span>
 
 Fuente: [El Español](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkNMVThZTDFxT3JXZ3RKLTU5NEhtV05fZnQ0VUdfTUpjLWR5UGgwZEJvWmUxWG8wQkxnYld5MUE1Q2R2TmRyWUVEbHgwSDJ0bE14aEFMdWRYT3ZIQkxaaUwtYXBkTGpYUDMtY25pdFZVWTR1ek9uLTJLdTFtNEtRTDdtNzR0OS00ZTZmSld3LWQ4RXdVUUZXY0lJV20zeUJTVnlHSkc0OU1aZDUwWnFmNm5aU2FVSlg0OF9OX3JpVFhQdmh5MXZfSUpFWUhwOTdYRjNFMXZ6NWh6OERTVTZoSjNNNnRRalZleFpMY3hnSjlOUzk5aWd4alVfcTFOVDTSAYQCQVVfeXFMTURMY0pZMlktS1AtNHFNOTc1c0VWUHA5R2tuNV9TY3BGOGg1M0VVWFZHMnh5b09KdTlzNXpBeWtrLS15TlQxSDFobUNqLVdmTlhSa1hoOXY5SXNkblc1cE40TS1SMVR0dUpOYnhVekNhNEliY2Vvak5Yb3BYNTVEMzVRbmlxcFZuVmQ5djFFeW5MLVFqVy1fWmphMlBaU2FSbXA3YnU0MWlSX0Nfc241TEx3LUxJYnFSdDM1bU1wMEdiLXhIMnc1UjlVbE1PV1Fwb2YzOFYyTlRybXhYd0w0aWg1OUhIemlmVHZtWVlJNWJmNjhoLTJOcF9KcFdKd1VLMHZGb0Q?oc=5)
+
+---
+
+### [Bellvitge participa en el ensayo internacional de un posible nuevo tratamiento oral para el angioedema hereditario - IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWU44YnloR2s2MXlMc2ZGYTZ2ZU1SR0tNTlRiOUZkODNWSDBIUjRVLTlxdjdjVElLTVhJWUpmUGhtQUt0YkdPdTlBTDg3WUhrRVpvZWdPdjA4Q3pzeGo3Vllrb3E1LTcxUE5wdi10cHpYcnlwaE42VGRxSzZ0OTNaOGF3WU5DZmtsLWY2SFNhS0VTU0l4QS01OGpjeDBUc212UThjbGFGcTRUQ2ZXLURRZVpSaF9QR0F5a0oyWmJaNXg3RHExLWlIVHp4MU9ZQWVFM05MUEdUd21TWUxSQk9V?oc=5)
+
+2026-12-18 <span class="news-indication-tag">angioedema</span>
+
+<span class="news-basis">Relación: “angioedema” → indicación predicha «angioedema» (L5)</span>
+
+Fuente: [IDIBELL – Institut d'Investigació Biomèdica de Bellvitge](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWU44YnloR2s2MXlMc2ZGYTZ2ZU1SR0tNTlRiOUZkODNWSDBIUjRVLTlxdjdjVElLTVhJWUpmUGhtQUt0YkdPdTlBTDg3WUhrRVpvZWdPdjA4Q3pzeGo3Vllrb3E1LTcxUE5wdi10cHpYcnlwaE42VGRxSzZ0OTNaOGF3WU5DZmtsLWY2SFNhS0VTU0l4QS01OGpjeDBUc212UThjbGFGcTRUQ2ZXLURRZVpSaF9QR0F5a0oyWmJaNXg3RHExLWlIVHp4MU9ZQWVFM05MUEdUd21TWUxSQk9V?oc=5)
 
 ---
 

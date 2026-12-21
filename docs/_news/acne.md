@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 14 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 15 noticias, 11 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>14 noticias</strong> y 11 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>15 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
 
 ### [Rostro hinchado, acné y piel seca: cómo cuidar tu rostro durante las fiestas de Navidad](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQklrUHJ4dURaamJOMElJNW50b3BuUzNhNFRtSkVzejI2U0ZyMEEtRlpqcnlYN1dLYW9LTFBMM0EyZ1I5a1FXbjJ3ZFdoS0hHcDh0WFhfbHpTRmpJZ1hhUkJ4WFQwVDFNTGhySFdQQjY4V3FjOFJWNS1LOTYyX0FUZWRYaXEyTDZvREVlMFhJTkZkYkFsT1dacno3X05XTmRZVzZXWHB0OWVocWtpSUZpTjVTNnZ3eDVPd21GSA?oc=5)
 
@@ -63,6 +63,14 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQW9
 2026-12-17
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNRTVlQXJ4WFhENVZtbk5aTkpRaV8zc1JzRjdCbFh6UHNSd2hEQWEtZ1pxWjJLNEFkb0xqVEctb2hPUlNOR1luT1JTZlZGbi1LM09tajMyQXh2VG9mRDdLT21hclU0c1UtaWVkaE1xNUZfYlhuQVRRQTBJYTFNZ3VtX01pOS10eTVqalBGdk9pZW56aFhkMGZjdXhhVWZUdw?oc=5)
+
+---
+
+### [Sin acné por la vía clascoterona - EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
+
+2026-12-16
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQ3UzSU96OG1lZEt4Q2RIdHV2NV9ZME0zUkFnbDFUa0dVM19aeTRHcDNwRXY5LUxqeVg4MzBCOV9PT0Q2NDZ6a1hoNFRRaEds?oc=5)
 
 ---
 

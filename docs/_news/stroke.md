@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre derrame cerebral (stroke)"
+title: "Noticias sobre accidente cerebrovascular (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre derrame cerebral (stroke). 38 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre accidente cerebrovascular (stroke). 39 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# Noticias sobre derrame cerebral (stroke)
+# Noticias sobre accidente cerebrovascular (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre derrame cerebral (stroke)?">
-<strong>derrame cerebral (stroke)</strong> tiene actualmente <strong>38 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
+<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>39 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y 
 </ul>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (39)
+
+### [La Gripe Puede Disparar Hasta Diez Veces el Riesgo de Infarto y Accidente Cerebrovascular - Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
+
+2026-12-21
+
+Fuente: [Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
+
+---
 
 ### [EE. UU.: El dueño sufre un derrame cerebral, su perro queda atrapado en el coche durante 5 días, un final conmovedor.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnhlc2hHcGROeEZQVFBFamNKeldTRXVwcXhXTzhQbnNjUEZvMWNXMWd6UGR0R21MenZ1cnpNdHBuRUNBbHlsdVkwWDhmbkZIOXJ2UHFCZ0tjNE5PdVNwbEREVkF3U3JxM0s5VU5MMHB4U2Y2R3huNjNxMEg3dHBoS04ya243R0JBcm95b3BzbmFIUF9NOGc?oc=5)
 
