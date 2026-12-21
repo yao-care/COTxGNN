@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Alverine?">
-<strong>Alverine</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
+<strong>Alverine</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <p><a href="{{ '/drugs/alverine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (41)
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
 
 ### [Carmen Lomana, sobre las ausencias en Navidad: "No te puedes quedar colgado de la melancolía. Tengo familia, hay niños pequeños e intentaremos ser felices"](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
 

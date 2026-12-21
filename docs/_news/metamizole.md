@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Metamizole
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
 
 ### [Ni una gota de alcohol al volante: Guadalajara premia a una treintena de conductores por dar 0,0 en los controles de alcoholemia de la Policía Local](https://news.google.com/rss/articles/CBMingJBVV95cUxQNFQ5T2VMTkNjQjVSckV2VDEwdVhHd2NVRzJGSnNNUE5ZRWcyRnBmNTR1MU9DUWxEcUFyYk04Vlg5cGxSeFRYVnlOU2hNWTRvUXlvMC03RWRYVFhObmFMeTk3Y0VPN29FSklYVk1BRkNBeWJ6dlF6Nkl1R1BUdEg3cWY4ZHpsNDNrZ0taUUMzeldVSVlqTnB0ZmRmSkJoX1JXQy1nekVtR0VRVFRVV2JnNFpJQjdGS1dnNmtBNGh1Y1l1c09NYi1pYmlSM2U4LVh3bjdydmdzX1NOY2VncF94akFaSHdHZDQtaFVpOWpDYjczRW15SHh0S05VODlmQWhUVUcwckRZM2JBcjBYemUwNGxpcU1UZlZGczN5ZXp3?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [Actualidad CEU](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUU
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [Vía País](https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFMwaFlHOEhfbU5UNXhHOEhYandCZ3VRcXQtSGgwSFJsdzV2TVpJQnh1UXJ5UjBuNmwzX0FjaHdKanIyOW9jQm12RmVIX0xQODFvVFhJTUU2T3ZDVUlidmxVN3BOMF9kcVRhZTZPMElXSGNFRGVHTHVmdF9CQ0NucTVQX1pSUGE3ODZxSl9xVklLM2ozS25NNkFUbTVlcTZpc2RhZUVSVWEtLTNiTzdPSmFRZUdHdExXQ1FnRndR?oc=5)
-
----
-
-### [Regidor de Santa Lucía queda en prisión preventiva; lo investigan por préstamos “gota a gota” - La Nigua](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVY2bnNuYm5hMDc2aGRlaFZaMExJUEhIdDc1LXNDaXI4czROTHVtaFVvN3o5ZWYzU0NGaDVBbi1Tb2I5c25wdTJkUDJJb21iWGZwWXhjN0dSU1lmVEZQLVpoeVp6dVpPZHNBcVllT0R0RGxTMTE0d1FKUHJWNC1PZW1lZGVPRnRCdmRvb2VCVDFIOFZERnJNZy1FempnRnFmVDlpYk9xZnd2Q25BaGpOdE5oS1A?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [La Nigua](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVY2bnNuYm5hMDc2aGRlaFZaMExJUEhIdDc1LXNDaXI4czROTHVtaFVvN3o5ZWYzU0NGaDVBbi1Tb2I5c25wdTJkUDJJb21iWGZwWXhjN0dSU1lmVEZQLVpoeVp6dVpPZHNBcVllT0R0RGxTMTE0d1FKUHJWNC1PZW1lZGVPRnRCdmRvb2VCVDFIOFZERnJNZy1FempnRnFmVDlpYk9xZnd2Q25BaGpOdE5oS1A?oc=5)
 
 ---
 

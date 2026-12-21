@@ -1,7 +1,1281 @@
 {
-  "generated": "2026-12-21T16:20:29.061949+00:00",
-  "count": 1228,
+  "generated": "2026-12-21T19:02:12.426582+00:00",
+  "count": 1238,
   "news": [
+    {
+      "id": "8b7d9a5c9564",
+      "title": "Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo",
+      "published": "2026-12-21T13:42:50+00:00",
+      "sources": [
+        {
+          "name": "CONICET",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b4f45aa29612",
+      "title": "La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma",
+      "published": "2026-12-21T12:39:00+00:00",
+      "sources": [
+        {
+          "name": "El Globalfarma",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migraña",
+          "related_drugs": [
+            {
+              "slug": "alverine",
+              "name": "Alverine",
+              "url": "/drugs/alverine/"
+            },
+            {
+              "slug": "aminofilina",
+              "name": "Aminofilina",
+              "url": "/drugs/aminofilina/"
+            },
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "bromazepam",
+              "name": "Bromazepam",
+              "url": "/drugs/bromazepam/"
+            },
+            {
+              "slug": "candesartan",
+              "name": "Candesartan",
+              "url": "/drugs/candesartan/"
+            },
+            {
+              "slug": "clenbuterol",
+              "name": "Clenbuterol",
+              "url": "/drugs/clenbuterol/"
+            },
+            {
+              "slug": "clonidine",
+              "name": "Clonidine",
+              "url": "/drugs/clonidine/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "dapoxetine",
+              "name": "Dapoxetine",
+              "url": "/drugs/dapoxetine/"
+            },
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "dexmedetomidine",
+              "name": "Dexmedetomidine",
+              "url": "/drugs/dexmedetomidine/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "doxazosin",
+              "name": "Doxazosin",
+              "url": "/drugs/doxazosin/"
+            },
+            {
+              "slug": "dronabinol",
+              "name": "Dronabinol",
+              "url": "/drugs/dronabinol/"
+            },
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "metamizole",
+              "name": "Metamizole",
+              "url": "/drugs/metamizole/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "morphine",
+              "name": "Morphine",
+              "url": "/drugs/morphine/"
+            },
+            {
+              "slug": "olmesartan",
+              "name": "Olmesartan",
+              "url": "/drugs/olmesartan/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "parecoxib",
+              "name": "Parecoxib",
+              "url": "/drugs/parecoxib/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "propofol",
+              "name": "Propofol",
+              "url": "/drugs/propofol/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "tapentadol",
+              "name": "Tapentadol",
+              "url": "/drugs/tapentadol/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "456648cb0850",
+      "title": "Una niña misionera con síndrome de Turner lleva más de un año sin recibir su medicación de Incluir Salud - Diario Noticias De La Calle de Misiones",
+      "published": "2026-12-21T12:31:54+00:00",
+      "sources": [
+        {
+          "name": "Diario Noticias De La Calle de Misiones",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEh6LWg2ZjQ3TEJuMzRfd3hIaEF6c0VadkM1VjUtYmRqcVM0OENfam1iWHQtc2NLOFhzVzdJeFpGVVlhTHR1dWpMZ0xmZUt1MTRxMVgxNjZqM2paZ19UcnJuaElOa0FCOWpfTUxCcm9GZUZNazluT2xObExtYTJmLVdPVG9ZcENIbjdIenRVdlA2YUdTWjh6VElfRm9nYUdYTGQ1b0lVZ1U2QUtwOFBtcEx1WENXeGFJWVB0OC1faXAwLTFsUjJrR3htU3l6bVpEMTFKbGRVcGk3LTl5Y2xDS1AzYm9STm12M0JPeWpFYklGNmVRaFNJSnZnX0rSAYICQVVfeXFMTTN0WWV4RFBLTzZjSEMweEtqWTZXTkZSeW1tVlZlb0NZeFE4UVRGc2xUZmh1cW9EWEpkUUFmeEllWlQ4T2FlVEcyNS05VXpiV3Q3LTJPb1ozVVN4U1NzME82UFBzTnBqUUNGV1FVcWZfV2M0d2lOR1pGcG9NRnU0dG5SX3liR0ZDT1pieDIzMVR5LUdGN0dnNEFVaXFEbEtSMjZhQ2FtRnVjdHgxcHVvUHlNazB3aEZUTElKOVBjVGtqSXFaVVlnc3A5TURyVlNQUkhQemxVM2lvY0Q2eVM3b3M0RkZibUcxdkdoUFdRdkt4VGlpem1US2h6QWxoZFFsdXFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "monosomy x",
+          "keyword": "síndrome de Turner",
+          "related_drugs": [
+            {
+              "slug": "canakinumab",
+              "name": "Canakinumab",
+              "url": "/drugs/canakinumab/"
+            },
+            {
+              "slug": "mecasermin",
+              "name": "Mecasermin",
+              "url": "/drugs/mecasermin/"
+            },
+            {
+              "slug": "polidocanol",
+              "name": "Polidocanol",
+              "url": "/drugs/polidocanol/"
+            },
+            {
+              "slug": "teprotumumab",
+              "name": "Teprotumumab",
+              "url": "/drugs/teprotumumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4194b536f297",
+      "title": "Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico",
+      "published": "2026-12-21T11:00:00+00:00",
+      "sources": [
+        {
+          "name": "IM Médico",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "celecoxib",
+          "name": "Celecoxib",
+          "slug": "celecoxib",
+          "url": "/drugs/celecoxib/"
+        },
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4ade8bb0ba7",
+      "title": "La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León",
+      "published": "2026-12-21T06:30:00+00:00",
+      "sources": [
+        {
+          "name": "Diario de Castilla y León",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e04dc1dd9161",
+      "title": "Cultura y sida",
+      "published": "2026-12-21T06:13:55+00:00",
+      "sources": [
+        {
+          "name": "MILENIO",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOei0yUm9KU0dQUXV2aTdMNnVHc04zNU5ZenFwZFFmSTBUQ2gyU3k5djk2QVkzQ1Y3YV9Bd3VuN1MzRTJLLWthbi1xcGdDX3ZoUjNqTU9WNXBmWHh1UXA1bVNwb0ZEWHhyNnhXYTJocE5lNmtJRnBQRHlJaFdoZWxPSFM1N3JSVDA3SjdvcdIBjAFBVV95cUxNNGFOZEN1WF92blVDTnRwTlY4aEFKZ3VQSGMwMnRPMWJFZVVVa1c0VVBHTG5VMlhfWkdBN1FXN2ptbDAxZ0VmQkFqd2Z2dVdUNDZIdnJzRm5faUpQeGhBM1ZuQ2x4OEtscEdmd1dKRTZYdklaQnFZZWVvbURIeGJWN3R4QWs2Sm9XOTVmSA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "93410a233d1a",
+      "title": "Montelukast se asocia con mayor riesgo de trastornos del sueño en niños pequeños",
+      "published": "2026-12-21T03:00:09+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1ZLSUpOaXBvN1FVRGN1UWRCcmpTb2tnaHQyUE1RTFo4amhrNlBYWVJNcUZxZ2t5YlV1aFlES0NqZnJ1WlRTOU9kdVUxa2xteTVudl8xQ2JMcDNUMUlVbk9id3BIMkc3NnBBNERGYm4tLTdqTnhLREl6dE5aNmEtN3BWRWl0UXBzck9NMjhWbXM2aUZmbDRUa3JFbHFPRktZcjR2a1lzYXhLOEZjeGJGV2ZvMEtXSEFld3dYc1Z30gGyAUFVX3lxTFBtTlFTNWJtbVJCNXo4ZlFZbk5SMGFwMm1ERFhXY1ZNZTNmbHJKeDZYTlduQ2VuNEtKMThjMnRLZ2ZtOHZERVlBUFRyYmd5NGtaaUNfZ21XeVZkZUpkZWFMU2NmUVVHNERDRTRlaXY1V2FtZVdnaVR4OXB2SVVWQzZyVG5XZjh3UEJ4MnVNaXc4bmlXVDREd1RoaFMyb3hXZGdvT1VHSHlWM2t2aE9kbjJFT2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "montelukast",
+          "name": "Montelukast",
+          "slug": "montelukast",
+          "url": "/drugs/montelukast/"
+        }
+      ]
+    },
+    {
+      "id": "cb5d65784e0f",
+      "title": "sida/sorry to say, you've grown a bit predictable (@potkba) on X",
+      "published": "2026-12-21T00:51:23+00:00",
+      "sources": [
+        {
+          "name": "Howl.link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rMDEtcGxBV196QU1BclpSbUsyaG5ZM012T2FuQk1xNHZsNElwZWxJUDJkN0NzUjR6RzhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd96316a2fe6",
+      "title": "Prevención y control proactivos de las enfermedades infecciosas y del VIH/SIDA.",
+      "published": "2026-12-20T18:42:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1o4aEJYeUJoZ1dsR3BYWFNVMHEtTERXX1JMdmoyM05tMmU3N3dScjZpWi1pQkFUMjhSLTlqbTNCMmZHcGxWb0hLTkYwRk9oa0wxc1FlcDU3UkVZNWdyT1ZXYUE3bDdjYnlwR3RXUnp5dTN3QUEzX3VPbExJTHgtZ1pB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "aids",
+          "keyword": "sida",
+          "related_drugs": [
+            {
+              "slug": "tinidazole",
+              "name": "Tinidazole",
+              "url": "/drugs/tinidazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1ba51ca9bfec",
+      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
+      "published": "2026-12-18T20:51:21+00:00",
+      "sources": [
+        {
+          "name": "Uno Entre Rios",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f8add90e7eaa",
+      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
+      "published": "2026-12-18T14:46:07+00:00",
+      "sources": [
+        {
+          "name": "Primera Edición",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8100aa8c4538",
+      "title": "No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.",
+      "published": "2026-12-18T11:22:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6105a80b3206",
+      "title": "Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña",
+      "published": "2026-12-18T10:26:01+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "427584a3ec7c",
+      "title": "Terapia génica del MIT muestra resultados prometedores contra el síndrome de Phelan-McDermid",
+      "published": "2026-12-17T22:19:15+00:00",
+      "sources": [
+        {
+          "name": "DiarioBitcoin",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVljSWRXMGR2T1JwMzNNTnlIak5fY2QwcDY5eVZvclZ3OHJ4eFF4dXQtSXhBSGhBRUJBcU9SbWpzTWV6ckFVcGZxc0JSNnU4X19nbkNjTnRjWmloZm5OMzdNdUQyUVdraHJ6SDVDN3U4V1Q0YnNDSDdBOGdVcHhCYjRSdjdoNW1rR3N3YTgyeENLa3RXTTl4Qi1xSUQ1N3ZFUG1naWFsZ2FiV0dzdHYxZUN1Z3piajVwaHlybFpDZWFYME9VemhwYzlqcks?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "phelan-mcdermid syndrome",
+          "keyword": "síndrome de Phelan-McDermid",
+          "related_drugs": [
+            {
+              "slug": "aripiprazole",
+              "name": "Aripiprazole",
+              "url": "/drugs/aripiprazole/"
+            },
+            {
+              "slug": "risperidone",
+              "name": "Risperidone",
+              "url": "/drugs/risperidone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0aab6ff202ae",
+      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
+      "published": "2026-12-17T21:45:00+00:00",
+      "sources": [
+        {
+          "name": "Radio Rafaela",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "Síndrome de ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7f9253f33a06",
+      "title": "Euskadi supera los 1.000 casos de salmonelosis en 2026",
+      "published": "2026-12-17T13:55:12+00:00",
+      "sources": [
+        {
+          "name": "GasteizBerri.com",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XaFVLNm1QNllzUGRKYlRjMkhMQ3F3dlZlOGpmUnV1LWw4VmtFeGh1VmlsVmhzeGxTTF8xNG11cVlCaFlGWHpEMm5KM05FYTA4Y1BwOWJKZ0wtTzNnZVpRanhwUG1nS3B2ZWktYjdEZnpNaElsV1JWZXNnWnU3dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e0a4fa61d5cb",
+      "title": "Euskadi intensificará controles ante el repunte de casos de salmonelosis - Onda Cero",
+      "published": "2026-12-17T12:41:36+00:00",
+      "sources": [
+        {
+          "name": "Onda Cero",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSktlTW1XX3paaWk2eU5MdUFWMGd0Q2YtVlpYeldXU1gxUWwycG5HX1o4R2E4T1MwX2VqU0JFRnNMMkU1TUhBeGxyYUNKY1JxN3ZtMFYzeXYwbUJNaUJOZ29qbnduQnVpV0hFQWxxRVN1OGFHM01ZYnpSTkVZei0tcExBeEZFMWlUVm8xSlhhVEFoN3NmMm95ajhPOEdjT2VpSWpiUUxUTDhOT0lxMV9tVzJyclRQNDF1ZTFoOFVzRVc4SWVGa25fc3JMdFlaMXpGalM4bEhfVkhaQUZJb3pMaTVfMNIB4wFBVV95cUxPbzdhTkVzdXdLM1QzUW1HQnFtWnMwTU5aeUZoM2ljYk5YaHQ5eDlWZTRrRG92U1YyR3lNaUhUamtNNW1MYmNrVGdfanItWkVPMm1QQkVXOGtrN0Z1Wi1rY1ZkVl9nVEI5NjVibDFuX1B0b0hCUzVXaVNUZ0QtbW02RDU3MC1VbEF0YkVsYjM0TGxXWnpWWnFNdHAzSFhXOXUyS2R1Q1NCUWN0RmhzQlFMUHJmcXh0aVVNTTVOVDZoa25GcEhnR3JhbnkzMktTQUtxeGxTRldoWlV1cElYQlJPb0gybw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "375dd03fe7d0",
+      "title": "Salud alerta de un repunte de casos de salmonela y refuerza la vigilancia en hostelería",
+      "published": "2026-12-17T11:32:11+00:00",
+      "sources": [
+        {
+          "name": "BizkaiaGaur",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVBNa3Z5SmM5ZHpRNkRkSHZONG9OTUVXWFp6YUpuNERCN25lX1ZxV2xGVkZVS1JJRl9uLWNNcUtsUTJhVzNoYnFCNWd2QXZWWDdLekp5RzYxdnk3SUVHYktHQ2MtR0d4amd0aVNSWTlHZHIzMkQ4cHJVRjBJN0N5NHdnYXBmMnNIeVBLb0IyV3lYMmJhQjNSSXVwaVB1NWQ5SmN4dFBISmsyLU81R3RoYUJjNU03V2dMbkpvOXl1MGY5MFM3eVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "304c5379c435",
+      "title": "Euskadi refuerza las inspecciones en bares y distribuidores ante el aumento de casos de salmonela",
+      "published": "2026-12-17T11:20:49+00:00",
+      "sources": [
+        {
+          "name": "Deia",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTdrNllsLWR1dU9XdVNZT3VzV0NGS213X3NzSEdYb3pVYWR5WjcwZG1sZUJaNmFlY014SERMZHdDNFVKOV9sMy1LSndGdy01WVMyUzBXQ3p5VVRQbzloUDBPM3N5R3I3Qm53akhSeTBlUkxQOXJ3WjhBQUlIU0RNd0FxUHVhWWE5SUt0em0wd3ZXc0lsZS1LV09WOGN0bEhBckFneNIBqgFBVV95cUxPdVRxTXE0RDNLRXY1NFlCcGFLcFUtbXB2RWR5THl5OGMybGM0UHRkWjJRaE9ZckhtYmw5R3ZhNGxYb2Fjcy1RUmJNR1ZYeGQtYkFhQ0VHc25VbXB4XzB6eE5wUWExRC1GbWFzSEpteXRjbEtlSU1razZtZ3J6dWFfTHVoQzVyc1F3WUdMVVR1a2FDMkxoanJTYUxjalZnYjZwQ1RaSl9VdndkZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a57ec6d78d9",
+      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
+      "published": "2026-12-17T11:04:35+00:00",
+      "sources": [
+        {
+          "name": "Diario El Día de La Plata",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "dry eye syndrome",
+          "keyword": "ojo seco",
+          "related_drugs": [
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "cysteine",
+              "name": "Cysteine",
+              "url": "/drugs/cysteine/"
+            },
+            {
+              "slug": "phenol",
+              "name": "Phenol",
+              "url": "/drugs/phenol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd1c546549af",
+      "title": "Aumento de casos de salmonela en Euskadi - Norte Exprés | Noticias de Vitoria-Gasteiz y Álava.",
+      "published": "2026-12-17T10:55:21+00:00",
+      "sources": [
+        {
+          "name": "Norte Exprés | Noticias de Vitoria-Gasteiz y Álava.",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9acE9jUGlvc2FxWlY1MTdBMTdnZWQ3YlF0elJUSTByWUNPUEloaGhncUJCa1VIMDhZMmpWelF5VlA1dk85RzJuR0FlbzFKNUlYSTJJQlBhQmY3T0prWjd4VzJKandDUUsxMmFuZWlVZ1pDUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5e813d1f1d44",
+      "title": "El Departamento de Salud del Gobierno Vasco recuerda a la ciudadanía cómo prevenir la salmonelosis al cocinar con huevo - Gobierno Vasco",
+      "published": "2026-12-17T10:34:04+00:00",
+      "sources": [
+        {
+          "name": "Euskadi.eus",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkM0LTJySHh6cTNfT2ZUakc1NG9MNXl1bzRIdUU2TVhxOWNPWUwta25aalA4WERCUE1INVgyUi03d2tJOUFON21kdGZQcU4wQ01xMlN0enkycXNEWjFCX2ZNUk5mRmNSMEFQMFRVWkpJUnBWNm9oYXB6RDI5RkpZanlSUGhxVmlqNGFHMnZaWGd4LXo4eUo2SFlxUWEtSW9OSE1VaFlSMUtKOThwWjF4QkhhREVGa1I1b3l0RGVvT1dCY0tVOTBTQzJWdE1yVVFmYXo2Rl9NRllVVk9pdHFKTWZ3UUVMQUlrSzB2QXcyZGI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonelosis",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dc2d21343b1",
+      "title": "Salud refuerza los controles de salmonela en hostelería y da recomendaciones a la ciudadanía tras detectar un repunte de casos",
+      "published": "2026-12-17T10:30:02+00:00",
+      "sources": [
+        {
+          "name": "GipuzkoaGaur",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONDJCeHFVRkVOTDlZMkttTUNOTlZNclBuOVhfMFZiZFlUNDktdU5YenVpVllGdGdzSHVHTDhxTnhUay1HRjlMSndEUjBfU282MTlCSkpHZ2JhRmdSenN2MFNlbWtyQ2xINnVJdWQ3Mll6dml4VzNMZEpUUS1TaENzbEpKczFtbWVnWVh6M1QtQVZTYmNPVjJNR0x4eUt6alAtV2RYcjBudFp6U1NGWTA3cG9BV1BIU0s1MWc5OXZyY0k4eC03eEo3dGdCVkMyU2pwc0lQenZWcEszbG0zNFUtbC1fRFhCXzVneklmMExWbW1laDhoWTRkUTMyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonela",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45f626fc7ba0",
+      "title": "Dos mujeres mueren en el Hospital por las secuelas de la COVID-19 - Ceuta Televisión",
+      "published": "2026-12-17T09:21:33+00:00",
+      "sources": [
+        {
+          "name": "Ceuta Televisión",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "secuelas de la covid",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5058dd3bf42",
+      "title": "Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes",
+      "published": "2026-12-16T22:30:00+00:00",
+      "sources": [
+        {
+          "name": "El Nacional - El diario de los lectores influyentes",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "chronic rhinosinusitis",
+          "keyword": "sinusitis crónica",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "sinusitis",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "colistin",
+              "name": "Colistin",
+              "url": "/drugs/colistin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400aea1e6f0",
+      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
+      "published": "2026-12-16T02:50:25+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a84f6a304e5d",
+      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
+      "published": "2026-12-15T13:31:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "shock anafiláctico",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fee60e71c3de",
+      "title": "Telemundo Atlanta. . Un trastorno genético raro afecta a dos pequeños hermanos: el síndrome de Sanfilippo, también conocido como Alzhéimer infantil. InvestigateTV+ en Español te cuenta de la lucha de una familia por un futuro para sus hijos, y también de un tratamiento que brinda una esperanza a todos quienes están afectados por esta condición.",
+      "published": "2026-12-15T12:45:09+00:00",
+      "sources": [
+        {
+          "name": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdW5iSkYzRks1Y1JsbjNPenFuVHdCUkZiVFE0aHpvLTVmRDNTUzc4eWhxaVc3LThwenBZV2ZnRWhTZkxSS3FPU0dhejA2anV5clV5QkVLQ1Jxc2hfVWRzTloxbWFuZmNtY3YxS0FuNThzbW9rYnJBSV9KdUoxZjh3X1BVa2lkLTA4MHNfa3FsMUJFT3BKb003a2pKdTNSTnBjR3FKb25jRHNoZmhEZlRxckU3d0dYTWc2STNVOGZ3TGxGZVdwSnJpM2V0Y0tNZkxtU0ZkSjkwN0lHb0QxZmNhYWw3VnVZQ3NjUzN0eUxoM25VRDEy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sanfilippo syndrome",
+          "keyword": "síndrome de Sanfilippo",
+          "related_drugs": [
+            {
+              "slug": "laronidase",
+              "name": "Laronidase",
+              "url": "/drugs/laronidase/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7291d1174fc6",
+      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
+      "published": "2026-12-01T11:00:17+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a63da3660f49",
+      "title": "Supersalud amplía la vigilancia del Plan de Choque en Salud ante las barreras de acceso a medicamentos y tratamientos",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "consultorsalud",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybHlMdk44VVliVzAtTDRvUzlScENaem00WXRjYU9UY2xRRWRnRFBuZnBCWGhoWDFhUGxTR3ZmbUN2ZGZLbXhhaWoxRDk2RFNVTnlabl9zb29XOWlEcVpSTGJhT1hyRTU5VEo4LW5wRzRILUQzVHYzMWJoSVlldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "86f7267fc780",
       "title": "El VHIO traza un mapa de vulnerabilidades del cáncer para impulsar terapias más precisas - Redacción Médica",
@@ -267,131 +1541,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8b7d9a5c9564",
-      "title": "Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo",
-      "published": "2026-12-21T13:41:51+00:00",
-      "sources": [
-        {
-          "name": "CONICET",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
           "related_drugs": [
             {
               "slug": "axitinib",
@@ -1643,41 +2792,6 @@
       ]
     },
     {
-      "id": "1ba51ca9bfec",
-      "title": "Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios",
-      "published": "2026-12-18T20:51:21+00:00",
-      "sources": [
-        {
-          "name": "Uno Entre Rios",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f6778ff2c34b",
       "title": "Un hombre reclama 245.000 euros al SAS por las secuelas tras una operación de un cáncer de páncreas que no tenía - Antena 3 Noticias",
       "published": "2026-12-18T18:57:54+00:00",
@@ -1957,41 +3071,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f8add90e7eaa",
-      "title": "Ojo seco en vacaciones: cómo prevenir las molestias durante los viajes y el verano - Primera Edición",
-      "published": "2026-12-18T14:46:07+00:00",
-      "sources": [
-        {
-          "name": "Primera Edición",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEFrcmw2NW42Q20zbzd1QkVNOHVTdlVSX1ZTMFdBb18tQmEyRmExT3AtNWFHZ3JqaV9MaUc1Rjg2bjBNT3MyYXVURnVvdG03dmZwTlo1dHpXZHBOT1lPTWJDMWx3S19EWTBkWXhIRV9SN2ZaNEd5UDM2aFVHSjlYanJnSFBfd2tmbTY3eVhLZGFMYWViZmtYMWNHMmc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
             }
           ]
         }
@@ -2545,41 +3624,6 @@
       ]
     },
     {
-      "id": "0aab6ff202ae",
-      "title": "Cómo prevenir el síndrome de ojo seco durante las vacaciones para evitar complicaciones oculares - Radio Rafaela",
-      "published": "2026-12-17T21:45:00+00:00",
-      "sources": [
-        {
-          "name": "Radio Rafaela",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFdjOXZfRzM2enF2Rno0Q2RSZ3U0SndBVzdjZkVPTkh6c2NGN2VKcldMT1FISkxnNDNGV1FPNHZTeW84ZDlFZE1iRFMtLW1hTnVXaVJHSVJDYl8teGs1YnBQQnRaQl9Qb2d4Tm9iNDFEcENoNmpZNVdVRWc5Uk9US2FOb3RuMHkySkFSN2ZqaU8yYUlxbFlHbXBnaWlIMy04VmdxcHZpOEd3V1VSQVBtR29jN2F1YVRZeWl4QXJJSE16NnNQVlJqYk5ubVR5VlJxcWs3Ty1jSQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "Síndrome de ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "1195897eb86d",
       "title": "Bhután elimina el paludismo, certifica la OMS - Maya Comunicación",
       "published": "2026-12-17T13:13:45+00:00",
@@ -2624,41 +3668,6 @@
               "slug": "clofazimine",
               "name": "Clofazimine",
               "url": "/drugs/clofazimine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2a57ec6d78d9",
-      "title": "Ruta, playa y pileta: los cuidados para evitar el ojo seco en vacaciones - Diario El Día de La Plata",
-      "published": "2026-12-17T11:04:35+00:00",
-      "sources": [
-        {
-          "name": "Diario El Día de La Plata",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS0d2eXdrWDhKSVd4VkdWZ0V3ajZSc0Vta3pybmgxMmZTRlVuWVZUQ3luRUpqZm9HVlNZcnpjX1dnbTRWeXZ5VGFYcVRxWktyelZzakZLNlRSY2VzalZ3Z2Z5SlFzMGxMMFhLOVJ2T1pTdVBBdzZqYThWMlJFcGZYOGN4NHFJOXpYSktITzhTYV9nSXdTbkRpbFUzakhpUVozMzNwSGVjVDdoeXl4VjNmb19YRmFBNmV1cTBwMklCT0VqSEZIUHlXTU5yekd6RGROUWF2VWQ3eElVTHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "dry eye syndrome",
-          "keyword": "ojo seco",
-          "related_drugs": [
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "cysteine",
-              "name": "Cysteine",
-              "url": "/drugs/cysteine/"
-            },
-            {
-              "slug": "phenol",
-              "name": "Phenol",
-              "url": "/drugs/phenol/"
             }
           ]
         }
@@ -3097,51 +4106,6 @@
       ]
     },
     {
-      "id": "a400aea1e6f0",
-      "title": "Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega",
-      "published": "2026-12-16T02:50:25+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ccf993b9d828",
       "title": "La FDA de Estados Unidos aprobó el primer análisis de sangre para detectar múltiples tipos de cáncer: ¿qué sabemos?",
       "published": "2026-12-15T08:00:00+00:00",
@@ -3261,96 +4225,6 @@
               "slug": "vinblastine",
               "name": "Vinblastine",
               "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7291d1174fc6",
-      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
-      "published": "2026-12-01T11:00:17+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a63da3660f49",
-      "title": "Supersalud amplía la vigilancia del Plan de Choque en Salud ante las barreras de acceso a medicamentos y tratamientos",
-      "published": "2026-11-27T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "consultorsalud",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybHlMdk44VVliVzAtTDRvUzlScENaem00WXRjYU9UY2xRRWRnRFBuZnBCWGhoWDFhUGxTR3ZmbUN2ZGZLbXhhaWoxRDk2RFNVTnlabl9zb29XOWlEcVpSTGJhT1hyRTU5VEo4LW5wRzRILUQzVHYzMWJoSVlldw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
             }
           ]
         }
@@ -4297,41 +5171,6 @@
       ]
     },
     {
-      "id": "a84f6a304e5d",
-      "title": "Un anciano sufre un shock anafiláctico grave tras ser picado por una abeja.",
-      "published": "2026-12-15T13:31:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUFpMb1ZZNGdEMmU3M2xYeXliVDEzcHEtcWxFcTgzT3pNejEzOVotMGl2cFpCck9VSWR3SWdoR1EtN2JJeDNSMFZEbXVtYmdWX1RVdTJzOHlhU09hQldDS0YxRTU2VFBCMWZXOWUxRFV2TkUySk13?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5e31c7260f03",
       "title": "SALUD | Alergias alimentarias y anafilaxia en Navidad: cómo distinguir, prevenir y actuar ante una reacción grave",
       "published": "2026-12-15T08:00:00+00:00",
@@ -4552,123 +5391,6 @@
           "name": "hypertension",
           "keyword": "hipertensión",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "427584a3ec7c",
-      "title": "Terapia génica del MIT muestra resultados prometedores contra el síndrome de Phelan-McDermid",
-      "published": "2026-12-17T22:19:15+00:00",
-      "sources": [
-        {
-          "name": "DiarioBitcoin",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOVljSWRXMGR2T1JwMzNNTnlIak5fY2QwcDY5eVZvclZ3OHJ4eFF4dXQtSXhBSGhBRUJBcU9SbWpzTWV6ckFVcGZxc0JSNnU4X19nbkNjTnRjWmloZm5OMzdNdUQyUVdraHJ6SDVDN3U4V1Q0YnNDSDdBOGdVcHhCYjRSdjdoNW1rR3N3YTgyeENLa3RXTTl4Qi1xSUQ1N3ZFUG1naWFsZ2FiV0dzdHYxZUN1Z3piajVwaHlybFpDZWFYME9VemhwYzlqcks?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "phelan-mcdermid syndrome",
-          "keyword": "síndrome de Phelan-McDermid",
-          "related_drugs": [
-            {
-              "slug": "aripiprazole",
-              "name": "Aripiprazole",
-              "url": "/drugs/aripiprazole/"
-            },
-            {
-              "slug": "risperidone",
-              "name": "Risperidone",
-              "url": "/drugs/risperidone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b5058dd3bf42",
-      "title": "Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes",
-      "published": "2026-12-16T22:30:00+00:00",
-      "sources": [
-        {
-          "name": "El Nacional - El diario de los lectores influyentes",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "chronic rhinosinusitis",
-          "keyword": "sinusitis crónica",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "sinusitis",
-          "keyword": "sinusitis",
-          "related_drugs": [
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "colistin",
-              "name": "Colistin",
-              "url": "/drugs/colistin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fee60e71c3de",
-      "title": "Telemundo Atlanta. . Un trastorno genético raro afecta a dos pequeños hermanos: el síndrome de Sanfilippo, también conocido como Alzhéimer infantil. InvestigateTV+ en Español te cuenta de la lucha de una familia por un futuro para sus hijos, y también de un tratamiento que brinda una esperanza a todos quienes están afectados por esta condición.",
-      "published": "2026-12-15T12:45:09+00:00",
-      "sources": [
-        {
-          "name": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdW5iSkYzRks1Y1JsbjNPenFuVHdCUkZiVFE0aHpvLTVmRDNTUzc4eWhxaVc3LThwenBZV2ZnRWhTZkxSS3FPU0dhejA2anV5clV5QkVLQ1Jxc2hfVWRzTloxbWFuZmNtY3YxS0FuNThzbW9rYnJBSV9KdUoxZjh3X1BVa2lkLTA4MHNfa3FsMUJFT3BKb003a2pKdTNSTnBjR3FKb25jRHNoZmhEZlRxckU3d0dYTWc2STNVOGZ3TGxGZVdwSnJpM2V0Y0tNZkxtU0ZkSjkwN0lHb0QxZmNhYWw3VnVZQ3NjUzN0eUxoM25VRDEy?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sanfilippo syndrome",
-          "keyword": "síndrome de Sanfilippo",
-          "related_drugs": [
-            {
-              "slug": "laronidase",
-              "name": "Laronidase",
-              "url": "/drugs/laronidase/"
-            }
-          ]
         }
       ]
     },
@@ -19115,41 +19837,6 @@
               "slug": "tropicamide",
               "name": "Tropicamide",
               "url": "/drugs/tropicamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8100aa8c4538",
-      "title": "No subestime el picor después de tomar medicamentos; el riesgo de shock anafiláctico es potencialmente mortal.",
-      "published": "2026-12-18T11:22:40+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3NtdE1DSlJLcTJzTjMtY3lzSGRkTmxfbWlqSW9zX2s5X095MFhab0FpS3g0dlVFeUtZRlJyNUJaaWpNaXlsUU1vWmJneG9ORVBwYXk1MUk1RGtVWUdNNmhLejV0dDFGODFJaUVNcElyRW5OdXJjNExtYTZURE5zd1dHZ2N3dWs0MU9GSU53ZThTdWgtSnZxVDF3RWRXTGZF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "shock anafiláctico",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "procaine",
-              "name": "Procaine",
-              "url": "/drugs/procaine/"
-            },
-            {
-              "slug": "salbutamol",
-              "name": "Salbutamol",
-              "url": "/drugs/salbutamol/"
             }
           ]
         }
@@ -35667,76 +36354,6 @@
       ]
     },
     {
-      "id": "09baafe9ac23",
-      "title": "Salmonelosis en Euskadi: más de 1.000 casos en 2026",
-      "published": "2026-12-17T13:55:12+00:00",
-      "sources": [
-        {
-          "name": "GasteizBerri.com",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XaFVLNm1QNllzUGRKYlRjMkhMQ3F3dlZlOGpmUnV1LWw4VmtFeGh1VmlsVmhzeGxTTF8xNG11cVlCaFlGWHpEMm5KM05FYTA4Y1BwOWJKZ0wtTzNnZVpRanhwUG1nS3B2ZWktYjdEZnpNaElsV1JWZXNnWnU3dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e0a4fa61d5cb",
-      "title": "Euskadi intensificará controles ante el repunte de casos de salmonelosis - Onda Cero",
-      "published": "2026-12-17T12:41:36+00:00",
-      "sources": [
-        {
-          "name": "Onda Cero",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSktlTW1XX3paaWk2eU5MdUFWMGd0Q2YtVlpYeldXU1gxUWwycG5HX1o4R2E4T1MwX2VqU0JFRnNMMkU1TUhBeGxyYUNKY1JxN3ZtMFYzeXYwbUJNaUJOZ29qbnduQnVpV0hFQWxxRVN1OGFHM01ZYnpSTkVZei0tcExBeEZFMWlUVm8xSlhhVEFoN3NmMm95ajhPOEdjT2VpSWpiUUxUTDhOT0lxMV9tVzJyclRQNDF1ZTFoOFVzRVc4SWVGa25fc3JMdFlaMXpGalM4bEhfVkhaQUZJb3pMaTVfMNIB4wFBVV95cUxPbzdhTkVzdXdLM1QzUW1HQnFtWnMwTU5aeUZoM2ljYk5YaHQ5eDlWZTRrRG92U1YyR3lNaUhUamtNNW1MYmNrVGdfanItWkVPMm1QQkVXOGtrN0Z1Wi1rY1ZkVl9nVEI5NjVibDFuX1B0b0hCUzVXaVNUZ0QtbW02RDU3MC1VbEF0YkVsYjM0TGxXWnpWWnFNdHAzSFhXOXUyS2R1Q1NCUWN0RmhzQlFMUHJmcXh0aVVNTTVOVDZoa25GcEhnR3JhbnkzMktTQUtxeGxTRldoWlV1cElYQlJPb0gybw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "199644679182",
       "title": "Euskadi supera los 1.000 casos de salmonelosis en 2026 y refuerza los controles sobre las tortillas de patata - Cadena SER",
       "published": "2026-12-17T12:10:05+00:00",
@@ -35751,181 +36368,6 @@
           "type": "indication",
           "name": "salmonellosis",
           "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "375dd03fe7d0",
-      "title": "Salud alerta de un repunte de casos de salmonela y refuerza la vigilancia en hostelería",
-      "published": "2026-12-17T11:32:11+00:00",
-      "sources": [
-        {
-          "name": "BizkaiaGaur",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNVBNa3Z5SmM5ZHpRNkRkSHZONG9OTUVXWFp6YUpuNERCN25lX1ZxV2xGVkZVS1JJRl9uLWNNcUtsUTJhVzNoYnFCNWd2QXZWWDdLekp5RzYxdnk3SUVHYktHQ2MtR0d4amd0aVNSWTlHZHIzMkQ4cHJVRjBJN0N5NHdnYXBmMnNIeVBLb0IyV3lYMmJhQjNSSXVwaVB1NWQ5SmN4dFBISmsyLU81R3RoYUJjNU03V2dMbkpvOXl1MGY5MFM3eVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "304c5379c435",
-      "title": "Euskadi refuerza las inspecciones en bares y distribuidores ante el aumento de casos de salmonela",
-      "published": "2026-12-17T11:20:49+00:00",
-      "sources": [
-        {
-          "name": "Deia",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTdrNllsLWR1dU9XdVNZT3VzV0NGS213X3NzSEdYb3pVYWR5WjcwZG1sZUJaNmFlY014SERMZHdDNFVKOV9sMy1LSndGdy01WVMyUzBXQ3p5VVRQbzloUDBPM3N5R3I3Qm53akhSeTBlUkxQOXJ3WjhBQUlIU0RNd0FxUHVhWWE5SUt0em0wd3ZXc0lsZS1LV09WOGN0bEhBckFneNIBqgFBVV95cUxPdVRxTXE0RDNLRXY1NFlCcGFLcFUtbXB2RWR5THl5OGMybGM0UHRkWjJRaE9ZckhtYmw5R3ZhNGxYb2Fjcy1RUmJNR1ZYeGQtYkFhQ0VHc25VbXB4XzB6eE5wUWExRC1GbWFzSEpteXRjbEtlSU1razZtZ3J6dWFfTHVoQzVyc1F3WUdMVVR1a2FDMkxoanJTYUxjalZnYjZwQ1RaSl9VdndkZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd1c546549af",
-      "title": "Aumento de casos de salmonela en Euskadi - Norte Exprés | Noticias de Vitoria-Gasteiz y Álava.",
-      "published": "2026-12-17T10:55:21+00:00",
-      "sources": [
-        {
-          "name": "Norte Exprés | Noticias de Vitoria-Gasteiz y Álava.",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9acE9jUGlvc2FxWlY1MTdBMTdnZWQ3YlF0elJUSTByWUNPUEloaGhncUJCa1VIMDhZMmpWelF5VlA1dk85RzJuR0FlbzFKNUlYSTJJQlBhQmY3T0prWjd4VzJKandDUUsxMmFuZWlVZ1pDUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5e813d1f1d44",
-      "title": "El Departamento de Salud del Gobierno Vasco recuerda a la ciudadanía cómo prevenir la salmonelosis al cocinar con huevo - Gobierno Vasco",
-      "published": "2026-12-17T10:32:31+00:00",
-      "sources": [
-        {
-          "name": "Euskadi.eus",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkM0LTJySHh6cTNfT2ZUakc1NG9MNXl1bzRIdUU2TVhxOWNPWUwta25aalA4WERCUE1INVgyUi03d2tJOUFON21kdGZQcU4wQ01xMlN0enkycXNEWjFCX2ZNUk5mRmNSMEFQMFRVWkpJUnBWNm9oYXB6RDI5RkpZanlSUGhxVmlqNGFHMnZaWGd4LXo4eUo2SFlxUWEtSW9OSE1VaFlSMUtKOThwWjF4QkhhREVGa1I1b3l0RGVvT1dCY0tVOTBTQzJWdE1yVVFmYXo2Rl9NRllVVk9pdHFKTWZ3UUVMQUlrSzB2QXcyZGI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonelosis",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7dc2d21343b1",
-      "title": "Salud refuerza los controles de salmonela en hostelería y da recomendaciones a la ciudadanía tras detectar un repunte de casos",
-      "published": "2026-12-17T10:30:02+00:00",
-      "sources": [
-        {
-          "name": "GipuzkoaGaur",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONDJCeHFVRkVOTDlZMkttTUNOTlZNclBuOVhfMFZiZFlUNDktdU5YenVpVllGdGdzSHVHTDhxTnhUay1HRjlMSndEUjBfU282MTlCSkpHZ2JhRmdSenN2MFNlbWtyQ2xINnVJdWQ3Mll6dml4VzNMZEpUUS1TaENzbEpKczFtbWVnWVh6M1QtQVZTYmNPVjJNR0x4eUt6alAtV2RYcjBudFp6U1NGWTA3cG9BV1BIU0s1MWc5OXZyY0k4eC03eEo3dGdCVkMyU2pwc0lQenZWcEszbG0zNFUtbC1fRFhCXzVneklmMExWbW1laDhoWTRkUTMyUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
           "related_drugs": [
             {
               "slug": "amikacin",

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Teprotumumab. 10 indicaciones predichas."
 permalink: /news/teprotumumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Teprotumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Teprotumumab?">
-<strong>Teprotumumab</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Teprotumumab</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Teprotumumab con las
 <p><a href="{{ '/drugs/teprotumumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Una niña misionera con síndrome de Turner lleva más de un año sin recibir su medicación de Incluir Salud - Diario Noticias De La Calle de Misiones](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEh6LWg2ZjQ3TEJuMzRfd3hIaEF6c0VadkM1VjUtYmRqcVM0OENfam1iWHQtc2NLOFhzVzdJeFpGVVlhTHR1dWpMZ0xmZUt1MTRxMVgxNjZqM2paZ19UcnJuaElOa0FCOWpfTUxCcm9GZUZNazluT2xObExtYTJmLVdPVG9ZcENIbjdIenRVdlA2YUdTWjh6VElfRm9nYUdYTGQ1b0lVZ1U2QUtwOFBtcEx1WENXeGFJWVB0OC1faXAwLTFsUjJrR3htU3l6bVpEMTFKbGRVcGk3LTl5Y2xDS1AzYm9STm12M0JPeWpFYklGNmVRaFNJSnZnX0rSAYICQVVfeXFMTTN0WWV4RFBLTzZjSEMweEtqWTZXTkZSeW1tVlZlb0NZeFE4UVRGc2xUZmh1cW9EWEpkUUFmeEllWlQ4T2FlVEcyNS05VXpiV3Q3LTJPb1ozVVN4U1NzME82UFBzTnBqUUNGV1FVcWZfV2M0d2lOR1pGcG9NRnU0dG5SX3liR0ZDT1pieDIzMVR5LUdGN0dnNEFVaXFEbEtSMjZhQ2FtRnVjdHgxcHVvUHlNazB3aEZUTElKOVBjVGtqSXFaVVlnc3A5TURyVlNQUkhQemxVM2lvY0Q2eVM3b3M0RkZibUcxdkdoUFdRdkt4VGlpem1US2h6QWxoZFFsdXFn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">síndrome de Turner</span>
+
+<span class="news-basis">Relación: “síndrome de Turner” → indicación predicha «Monosomía X (monosomy X)» (L5)</span>
+
+Fuente: [Diario Noticias De La Calle de Misiones](https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZEh6LWg2ZjQ3TEJuMzRfd3hIaEF6c0VadkM1VjUtYmRqcVM0OENfam1iWHQtc2NLOFhzVzdJeFpGVVlhTHR1dWpMZ0xmZUt1MTRxMVgxNjZqM2paZ19UcnJuaElOa0FCOWpfTUxCcm9GZUZNazluT2xObExtYTJmLVdPVG9ZcENIbjdIenRVdlA2YUdTWjh6VElfRm9nYUdYTGQ1b0lVZ1U2QUtwOFBtcEx1WENXeGFJWVB0OC1faXAwLTFsUjJrR3htU3l6bVpEMTFKbGRVcGk3LTl5Y2xDS1AzYm9STm12M0JPeWpFYklGNmVRaFNJSnZnX0rSAYICQVVfeXFMTTN0WWV4RFBLTzZjSEMweEtqWTZXTkZSeW1tVlZlb0NZeFE4UVRGc2xUZmh1cW9EWEpkUUFmeEllWlQ4T2FlVEcyNS05VXpiV3Q3LTJPb1ozVVN4U1NzME82UFBzTnBqUUNGV1FVcWZfV2M0d2lOR1pGcG9NRnU0dG5SX3liR0ZDT1pieDIzMVR5LUdGN0dnNEFVaXFEbEtSMjZhQ2FtRnVjdHgxcHVvUHlNazB3aEZUTElKOVBjVGtqSXFaVVlnc3A5TURyVlNQUkhQemxVM2lvY0Q2eVM3b3M0RkZibUcxdkdoUFdRdkt4VGlpem1US2h6QWxoZFFsdXFn?oc=5)
+
+---
 
 ### [Dr. Fernando Longo: "Las varices son ingratas". - Cadena del Mar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYy1Ec3REa2V3SGJVMEJULS1mZ0F5dWlqVTlqNF94N1ZMLTFURGQ5dXdsa1NNbmluMXY2VFRfYWZrbE9RY29kZTFtVF9UQ1F6MzM5MW9zeklfVGMtQ1Atc1FqRFlLT1hlQktoY0NRVS1aT2VmM1hFWWIxQUVhZWNOTU1jczJfa04x?oc=5)
 

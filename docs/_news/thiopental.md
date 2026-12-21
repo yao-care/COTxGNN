@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>24 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
 
 ### [Memo Valencia compara los apoyos sociales con una adicción a las drogas y ofrece "rehabilitar" a sus beneficiarios](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaC1VM09WT2tXbXRSVTBicDVOMzV2UWdKLTJJME13SjZVRVR5X1BOSzJmZ1BsRDhNdHFPc0ZfZkhlN0c2RVBwbkdtVEFvS2FkYjBIOTlHaV9PeUFRRG4xSDFtaXFEMkhSblJ0U1FubVpnYjEza0VzbHpxU1RReVB5cUExOWZyMmpCYUpLN3I3aU53Zk5pMGxpT3JKTjBjS0lmOWkxMHJvUV81MGd0M04tNGRqbVIwd3k3T09HZWc1UW5sRUhzSEtWbjdYalN2QzlydXYtRVpVeDMyMkNY0gHiAUFVX3lxTE9BZWFkZHpFb0FrZzB3T0JGd0ozWXNjWm85VWp1MjkyeW9iRllCeE1naWxnMlJpclgzLS1JRll2VUg2TlQyLTJBMzdoTFpjcC1mX29hcnRUQjNRejNKSVg5b0dCd2F3TXNqcEZ2bGVoYzdXNUNjZHZNVlYxWHZqbVBCRjdrek8yejlERzNodTNYb19mNEVlMkxEYndURElvR3B0MFhQRkVPZ01fUEk0Q05CVFVsanZZd3BzTVRydHAzZHpqaGxWS1QxTXY3Zkd1S2JOOFVFbnZJYzlaOGcwaXBDaWc?oc=5)
 

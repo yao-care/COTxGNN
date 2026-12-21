@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre covid persistente (sequela of covid-19)"
+title: "Noticias sobre secuelas de la covid (sequela of covid-19)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre covid persistente (sequela of covid-19). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre secuelas de la covid (sequela of covid-19). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
-# Noticias sobre covid persistente (sequela of covid-19)
+# Noticias sobre secuelas de la covid (sequela of covid-19)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre covid persistente (sequela of covid-19)?">
-<strong>covid persistente (sequela of covid-19)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre secuelas de la covid (sequela of covid-19)?">
+<strong>secuelas de la covid (sequela of covid-19)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «covid persistente» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «secuelas de la covid» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «covid persistente» y
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Dos mujeres mueren en el Hospital por las secuelas de la COVID-19 - Ceuta Televisión](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5)
+
+2026-12-17
+
+Fuente: [Ceuta Televisión](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5)
+
+---
 
 ### [¿Qué es el Covid persistente? Estas son las señales que pueden aparecer meses después de contagiarte](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWFPSGtSN3E3cUlRNkRNa056dG5NX3J1UjAtcEJKeTg2T21mMFEzek5pTmR1MnVNMHdiOUNFQzlpdDMxdzZQZE5vakdtUkZkSHVKWEdoTWhGRGJUNmNwY3JEN2FRengtTUpzV1NpLV9kOXI4cThOLVJVd1NvelJOaU5paFBFTFVLR2duVGVYUDZLN1pIY3VaZEVuZVE1ck9JdHBTcjJGOWxQd9IBqgFBVV95cUxOaFY0M1BmQTAtSmhIaFJ4V3haVmNBRng3eEExUnNmYnFDcnRvS2R0QVdwUWZSUDFnM2NyWS0yUjBFblF0SXUyY0tnNG9lSlJtMWh0TGIzT0NONWRRd29jaU00MnFuVzJ1c0FPRnBrWlh0UWhlQjZ3ZENNMDZmcXdhNmptR0U0LXJIcUVDQTBQT0FfV2NLTWNQLVdHQ2t6M3RCbkNzcUFDSXhiUQ?oc=5)
 
