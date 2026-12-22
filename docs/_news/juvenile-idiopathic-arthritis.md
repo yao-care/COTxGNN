@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre artritis idiopática juvenil (juvenile idiopathic arthritis). 1 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre artritis idiopática juvenil (juvenile idiopathic arthritis). 1 noticias, 11 medicamentos relacionados."
 permalink: /news/juvenile-idiopathic-arthritis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre artritis idiopática juvenil (juvenile idiopathic arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre artritis idiopática juvenil (juvenile idiopathic arthritis)?">
-<strong>artritis idiopática juvenil (juvenile idiopathic arthritis)</strong> tiene actualmente <strong>1 noticias</strong> y 6 medicamentos relacionados.
+<strong>artritis idiopática juvenil (juvenile idiopathic arthritis)</strong> tiene actualmente <strong>1 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,10 +28,13 @@ Esta página reúne las últimas noticias de salud sobre «artritis idiopática 
 <ul>
 <li><a href="{{ '/drugs/chloroquine/' | relative_url }}">Chloroquine</a></li>
 <li><a href="{{ '/drugs/diclofenac/' | relative_url }}">Diclofenac</a></li>
+<li><a href="{{ '/drugs/diclofenaco/' | relative_url }}">Diclofenaco</a></li>
+<li><a href="{{ '/drugs/indometacina/' | relative_url }}">Indometacina</a></li>
 <li><a href="{{ '/drugs/indomethacin/' | relative_url }}">Indomethacin</a></li>
 <li><a href="{{ '/drugs/piroxicam/' | relative_url }}">Piroxicam</a></li>
 <li><a href="{{ '/drugs/tramadol/' | relative_url }}">Tramadol</a></li>
 <li><a href="{{ '/drugs/tretinoin/' | relative_url }}">Tretinoin</a></li>
+<li><a href="{{ '/drugs/tretinoina/' | relative_url }}">Tretinoina</a></li>
 </ul>
 </div>
 

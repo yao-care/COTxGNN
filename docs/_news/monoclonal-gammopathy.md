@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre gammapatía monoclonal (monoclonal gammopathy). 1 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre gammapatía monoclonal (monoclonal gammopathy). 1 noticias, 14 medicamentos relacionados."
 permalink: /news/monoclonal-gammopathy/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre gammapatía monoclonal (monoclonal gammopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre gammapatía monoclonal (monoclonal gammopathy)?">
-<strong>gammapatía monoclonal (monoclonal gammopathy)</strong> tiene actualmente <strong>1 noticias</strong> y 9 medicamentos relacionados.
+<strong>gammapatía monoclonal (monoclonal gammopathy)</strong> tiene actualmente <strong>1 noticias</strong> y 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,12 +29,16 @@ Esta página reúne las últimas noticias de salud sobre «gammapatía monoclona
 <li><a href="{{ '/drugs/amoxicilina/' | relative_url }}">Amoxicilina</a></li>
 <li><a href="{{ '/drugs/azithromycin/' | relative_url }}">Azithromycin</a></li>
 <li><a href="{{ '/drugs/aztreonam/' | relative_url }}">Aztreonam</a></li>
+<li><a href="{{ '/drugs/cefuroxima/' | relative_url }}">Cefuroxima</a></li>
 <li><a href="{{ '/drugs/cefuroxime/' | relative_url }}">Cefuroxime</a></li>
 <li><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">Ciprofloxacin</a></li>
+<li><a href="{{ '/drugs/ciprofloxacina/' | relative_url }}">Ciprofloxacina</a></li>
 <li><a href="{{ '/drugs/levofloxacin/' | relative_url }}">Levofloxacin</a></li>
+<li><a href="{{ '/drugs/levofloxacina/' | relative_url }}">Levofloxacina</a></li>
 <li><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Moxifloxacin</a></li>
 <li><a href="{{ '/drugs/nifurtimox/' | relative_url }}">Nifurtimox</a></li>
 <li><a href="{{ '/drugs/norfloxacin/' | relative_url }}">Norfloxacin</a></li>
+<li><a href="{{ '/drugs/norfloxacina/' | relative_url }}">Norfloxacina</a></li>
 </ul>
 </div>
 

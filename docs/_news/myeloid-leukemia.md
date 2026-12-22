@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre Leucemia mieloide (myeloid leukemia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 20 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 22 noticias, 10 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Leucemia mieloide (myeloid leukemia)?">
-<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>20 noticias</strong> y 8 medicamentos relacionados.
+<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>22 noticias</strong> y 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,9 +26,11 @@ Esta página reúne las últimas noticias de salud sobre «Leucemia mieloide» y
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/clofarabina/' | relative_url }}">Clofarabina</a></li>
 <li><a href="{{ '/drugs/clofarabine/' | relative_url }}">Clofarabine</a></li>
 <li><a href="{{ '/drugs/epirubicin/' | relative_url }}">Epirubicin</a></li>
 <li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
 <li><a href="{{ '/drugs/plerixafor/' | relative_url }}">Plerixafor</a></li>
 <li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
@@ -36,7 +38,23 @@ Esta página reúne las últimas noticias de salud sobre «Leucemia mieloide» y
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (22)
+
+### [Leucemia mieloide aguda: un hemograma a tiempo salva vidas - ABC Color](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2lPUjlncUs3WVhjU0xlWE12bHl5OHFqQkZydEdZNmJON0xVUThmTkxGelRRTnlWNWM1a0p3ZGc2eFdhNGxyV0lHeS1INXhucVl3TGRtVzM4cm5Na3ktZTdoZEE3S0xjVXNDcVAwRVpqS2pDQ1pHVkJEVldMZEY4YzdQb1BIM2FwZGNMNFhma0piUm5vQ1Y3cVFEOTN6YThpTjFHOEFn?oc=5)
+
+2026-12-21
+
+Fuente: [ABC Color](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2lPUjlncUs3WVhjU0xlWE12bHl5OHFqQkZydEdZNmJON0xVUThmTkxGelRRTnlWNWM1a0p3ZGc2eFdhNGxyV0lHeS1INXhucVl3TGRtVzM4cm5Na3ktZTdoZEE3S0xjVXNDcVAwRVpqS2pDQ1pHVkJEVldMZEY4YzdQb1BIM2FwZGNMNFhma0piUm5vQ1Y3cVFEOTN6YThpTjFHOEFn?oc=5)
+
+---
+
+### [Ivosidenib sumado a la quimioterapia reduce a la mitad el riesgo de muerte en un tipo de leucemia mieloide aguda - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
+
+2026-12-20
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3ZFYkhYSlN1Y2ktRno4ZWFUZWR6WnNjU2NaXzhuZVdqOWgxejJRT2txUHg1VUxGNDlkRVJuZTBmVjFscTgyWnZ5SHhxRm5FZEZXWXR1bzJ6alEzaHpLdkRPeTVkdHVSTWRjU0JXWFp3RVdoTWVrX0NmbHBsS1JBaTZmSlo4TnpDMjNmZnRTRERCbzViaWZWcEZTbXQtUUpvaGV2U2llTlJJM0stb2EwZA?oc=5)
+
+---
 
 ### [Datos clave: TuHURA informa de cuatro respuestas, inicia un ensayo en leucemia mieloide aguda y dispone de unos $36 millones](https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQWNVNkpYZEJzNHVabGJrQ1JDeFplc2x5Vy1HRzUwUFNiY3cxS3lmR0xaQ2JJdkZodDY5TkZKUk9YTkJkVy1oWFZ5bzJ2Sm1TdVY3blZlLUxsU1VQVTI5dmpIV01xbURQTmVGdVRn?oc=5)
 

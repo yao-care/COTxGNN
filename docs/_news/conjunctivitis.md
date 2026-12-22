@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Conjuntivitis (conjunctivitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Conjuntivitis (conjunctivitis). 5 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Conjuntivitis (conjunctivitis). 5 noticias, 9 medicamentos relacionados."
 permalink: /news/conjunctivitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Conjuntivitis (conjunctivitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Conjuntivitis (conjunctivitis)?">
-<strong>Conjuntivitis (conjunctivitis)</strong> tiene actualmente <strong>5 noticias</strong> y 8 medicamentos relacionados.
+<strong>Conjuntivitis (conjunctivitis)</strong> tiene actualmente <strong>5 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,6 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «Conjuntivitis» y enu
 <li><a href="{{ '/drugs/artemether/' | relative_url }}">Artemether</a></li>
 <li><a href="{{ '/drugs/isoniazid/' | relative_url }}">Isoniazid</a></li>
 <li><a href="{{ '/drugs/loperamide/' | relative_url }}">Loperamide</a></li>
+<li><a href="{{ '/drugs/metocarbamol/' | relative_url }}">Metocarbamol</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
 <li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
 </ul>

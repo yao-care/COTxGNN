@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Colangitis esclerosante (sclerosing cholangitis). 2 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre Colangitis esclerosante (sclerosing cholangitis). 2 noticias, 9 medicamentos relacionados."
 permalink: /news/sclerosing-cholangitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Colangitis esclerosante (sclerosing cholangitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Colangitis esclerosante (sclerosing cholangitis)?">
-<strong>Colangitis esclerosante (sclerosing cholangitis)</strong> tiene actualmente <strong>2 noticias</strong> y 4 medicamentos relacionados.
+<strong>Colangitis esclerosante (sclerosing cholangitis)</strong> tiene actualmente <strong>2 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,9 +26,14 @@ Esta página reúne las últimas noticias de salud sobre «Colangitis esclerosan
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/fenilalanina/' | relative_url }}">Fenilalanina</a></li>
 <li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/histidina/' | relative_url }}">Histidina</a></li>
+<li><a href="{{ '/drugs/levocarnitina/' | relative_url }}">Levocarnitina</a></li>
+<li><a href="{{ '/drugs/nitrofurantoina/' | relative_url }}">Nitrofurantoina</a></li>
 <li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
+<li><a href="{{ '/drugs/valina/' | relative_url }}">Valina</a></li>
 </ul>
 </div>
 

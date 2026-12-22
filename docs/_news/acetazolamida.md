@@ -1,0 +1,211 @@
+---
+layout: default
+title: "Noticias sobre Acetazolamida"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Acetazolamida. 10 indicaciones predichas."
+permalink: /news/acetazolamida/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre Acetazolamida
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Acetazolamida?">
+<strong>Acetazolamida</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Acetazolamida con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (10)</strong>:<ul>
+<li>Hipertermia maligna inducida por el ejercicio (exercise-induced malignant hyperthermia)</li>
+<li class="indication-matched">hypertrophic cardiomyopathy<span class="indication-tag">📰 miocardiopatía hipertrófica</span></li>
+<li>congenital myopathy with excess of thin filaments</li>
+<li>hypertrophic cardiomyopathy due to intensive athletic training</li>
+<li>distal myopathy, Tateyama type</li>
+<li>cirrhotic cardiomyopathy</li>
+<li class="indication-matched">cardiomyopathy<span class="indication-tag">📰 miocardiopatía</span></li>
+<li>intestinal obstruction</li>
+<li>glycogen storage disease due to acid maltase deficiency, late-onset</li>
+<li>myopathic intestinal pseudoobstruction</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (12)
+
+### [Un niño superó una miocardiopatía con un corazón artificial y hoy juega al fútbol - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxVUx2LXNIUzRqU1B0b3U4c2xJeVpEeHlBeXNDTU5hTHQ3eFoyTVRnMV9SNWw0NURDU2lzXzB6ZEhOVkd5cE9KTGpXaGtHN0ROZG5NclEwUmNIQWVCSDJvcFF3NjJUM1RJRG9hQTZHTWl2a0VIaEpfTVJEdENqWnE2ank3cWVaVEIxbTNGOWFhNy1BcUU0REFwOTFaOTJWRHhvWW55Nll1WVJwMl9taUtfWnZhZTV4ekpGRFhwaG5xU3dOWmFSUtIBzgFBVV95cUxNblVzcGFMcm1tdG5ZY2NxZng2cWJOTmFrSzY4VnhXdzhLdEZPMF9fSVh1eF9Za19EZnBOLS16YVY1enZJaVo5Y2pYRHdLX3ZNbXNqdmoxNjhtczlyamVoSlZqQ1g1R292U1p6UzBOZ1pGWUZiOHg0UXd5eDdySXRlZjhsUk9wNnJ3aU1iZW5jOF9JU1dwVlNBWkoxTmx6eHpwOEpzTFp6S3pydnpWc213R0hoZkNPS2JkbGtZM2t0X0E5a0pzTHlDTXhSUXFHZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxVUx2LXNIUzRqU1B0b3U4c2xJeVpEeHlBeXNDTU5hTHQ3eFoyTVRnMV9SNWw0NURDU2lzXzB6ZEhOVkd5cE9KTGpXaGtHN0ROZG5NclEwUmNIQWVCSDJvcFF3NjJUM1RJRG9hQTZHTWl2a0VIaEpfTVJEdENqWnE2ank3cWVaVEIxbTNGOWFhNy1BcUU0REFwOTFaOTJWRHhvWW55Nll1WVJwMl9taUtfWnZhZTV4ekpGRFhwaG5xU3dOWmFSUtIBzgFBVV95cUxNblVzcGFMcm1tdG5ZY2NxZng2cWJOTmFrSzY4VnhXdzhLdEZPMF9fSVh1eF9Za19EZnBOLS16YVY1enZJaVo5Y2pYRHdLX3ZNbXNqdmoxNjhtczlyamVoSlZqQ1g1R292U1p6UzBOZ1pGWUZiOHg0UXd5eDdySXRlZjhsUk9wNnJ3aU1iZW5jOF9JU1dwVlNBWkoxTmx6eHpwOEpzTFp6S3pydnpWc213R0hoZkNPS2JkbGtZM2t0X0E5a0pzTHlDTXhSUXFHZw?oc=5)
+
+---
+
+### [Nueva técnica de imagen para predecir arritmias en la miocardiopatía dilatada](https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2hnWTk3UW8wdm9qdjlRRHhPVFU3Z05OcXJGZ2djeVVNOVNxcm05R0t3RHhXVWFNa3J1RHZmMWQzZmdxQ2daelZhWmVDS0I3RGpkUjVJOWF5WUg5OW13dGEwWHY4WDBBSmVJd3I4RlJBNzBIX1VTWHQzaVY2NWkyZ3V5RVo5VnlqZGhKcEM3ZTNtNDRjdFlLWg?oc=5)
+
+---
+
+### [“Estamos asistiendo a un cambio de paradigma en el tratamiento de la miocardiopatía hipertrófica” - El Globalfarma](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMimAFBVV95cUxNV05abGV4RGFyWjJQU0J5b3VKYTcwbDJ5OTJqVE5oa1F4NTA4S3NFXy1GczY0dTh5Q0hHVUtRTVJ0WE9PamRvRWQyUUQ4aG8wZS1NUkwzRE44TnRTemZHTFRjS19aMGhEa080OUIwbkpNRTlXbnJ4ckJubVNjUC1uT2xhZUlyRWhvUnlFS2hZU3poZTlwWWhodg?oc=5)
+
+---
+
+### [Dosis de los fármacos de la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmlCNkVldmd3S2xDMkh2RUtNamYya1U4WWFuVEVGR29UTFNuLUNLcG8tTHhIZ3JzOXQwTEJaeUJWQk90YVlUbzRHcU5zbUZJdC01UklBeEltbl9kdnJaMWJfVFJZcWhhUUZDNzhyNnJyOFBzeUhzQmFjMzNJOUptUjJDRDluU2dlMm0tMkhJQ05XT2VBRXJRdm9abHBXc3NnVm1iSUVUemFpRGpFVG1qN0tzRkFGa1ViaW9hVXp2WGc?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmlCNkVldmd3S2xDMkh2RUtNamYya1U4WWFuVEVGR29UTFNuLUNLcG8tTHhIZ3JzOXQwTEJaeUJWQk90YVlUbzRHcU5zbUZJdC01UklBeEltbl9kdnJaMWJfVFJZcWhhUUZDNzhyNnJyOFBzeUhzQmFjMzNJOUptUjJDRDluU2dlMm0tMkhJQ05XT2VBRXJRdm9abHBXc3NnVm1iSUVUemFpRGpFVG1qN0tzRkFGa1ViaW9hVXp2WGc?oc=5)
+
+---
+
+### [Dosis de los fármacos de la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkFrVGhJak40STg1V2ZkNUFLelgydzJhd0xVUWlpeWoxNDk0WE01NzIySnVBMW1mY3VQMFRheVVrN2gtMEt0Z1dVZEhvRDB5em54NkF0LVZETnF6TEgzVkhIQ3lvMEJGX1YzZWx6bFRUM2xCdnBoZHZGX2JnY1NHOXVxQ2htTWNFd2xtdXJwT3F3TFFURThDRDV3MnhadW5Oa1V5bFh4dWpKN05IZmtUOUtrYldCOGJ0dUduMDdhSWs?oc=5)
+
+---
+
+### [La miocardiopatía hipertrófica en una imagen: del sarcómero a la obstrucción](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUVmYVdLenYtc2JJZVZPeDQxUDQycHJJMjVmZVotUk04WDdOcjVlSk9pbGlyRm1wYTNnQjBlbVprXzhWMGllR3hpVUVRR1FROUtIbzE4YWgxREUwYTA3Q0N0c0tLX3oxcDhra3VqamJYaUsyRHJsYjE1NEVYb1J5aUE5TERDNHhLU2V2U0tjNXk5N0JTdVMyMC16N2JycE13QWFaTnY1SjVDZw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUVmYVdLenYtc2JJZVZPeDQxUDQycHJJMjVmZVotUk04WDdOcjVlSk9pbGlyRm1wYTNnQjBlbVprXzhWMGllR3hpVUVRR1FROUtIbzE4YWgxREUwYTA3Q0N0c0tLX3oxcDhra3VqamJYaUsyRHJsYjE1NEVYb1J5aUE5TERDNHhLU2V2U0tjNXk5N0JTdVMyMC16N2JycE13QWFaTnY1SjVDZw?oc=5)
+
+---
+
+### [Cuándo derivar y señales de alarma en la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR28xSy1LQWsyY0s0ZFBqMXNKTnBmODljWnVoU0prOWVTWGVUMEdDUTRzMGZwbGk5OWU4OHhjN1M3N2txWDZlQVhmR2V4aVAxN2NDcHpKdmlKTVNEWHc0Y3hKV0lIU2xuaUNTOUVvdVo2eWl4a1RYakNoMERFSjdJSERRZC1fbmZzdEQyencyaHpEZ1haMGltNUlVYnEzOVVJajY5SnVkVEpySVdhbjZYTFRCZ1llcTEtZ3F1cnQyRTg?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR28xSy1LQWsyY0s0ZFBqMXNKTnBmODljWnVoU0prOWVTWGVUMEdDUTRzMGZwbGk5OWU4OHhjN1M3N2txWDZlQVhmR2V4aVAxN2NDcHpKdmlKTVNEWHc0Y3hKV0lIU2xuaUNTOUVvdVo2eWl4a1RYakNoMERFSjdJSERRZC1fbmZzdEQyencyaHpEZ1haMGltNUlVYnEzOVVJajY5SnVkVEpySVdhbjZYTFRCZ1llcTEtZ3F1cnQyRTg?oc=5)
+
+---
+
+### [Miocardiopatía dilatada y no dilatada del ventrículo izquierdo](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTQ5a25pQ3o5MGhhS29lN1ZMaTI0bzhCX2ZmOGU2UTMyeDBVdnZDZnBLeTEtZkdIb0hGc25HTk04Vk1mdVB4UTJnMnpkMGVraUE0UUZoNE9FSU1RVnZ1Y1V3VXZHWEw1X0dxdmdBekEteVV0SXFqak80Y21MWWpGOGdOQjByWTU3Z1VhbzFqcHY4X0RiWjNJc1pRNFNaQUs5?oc=5)
+
+2026-12-13 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTQ5a25pQ3o5MGhhS29lN1ZMaTI0bzhCX2ZmOGU2UTMyeDBVdnZDZnBLeTEtZkdIb0hGc25HTk04Vk1mdVB4UTJnMnpkMGVraUE0UUZoNE9FSU1RVnZ1Y1V3VXZHWEw1X0dxdmdBekEteVV0SXFqak80Y21MWWpGOGdOQjByWTU3Z1VhbzFqcHY4X0RiWjNJc1pRNFNaQUs5?oc=5)
+
+---
+
+### [Caso interactivo: miocardiopatía hipertrófica obstructiva con disnea, del betabloqueante al inhibidor de la miosina con su control por la FEVI](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbDNrV19QVGo4dW0yYUZBWERTQW8yUkVqZndxUjgwZU44b3FmaXkxTlRFb1N5dzc0TVVBUTdyaFpJUHRLcUFUQ0xsMVB6SS1oUXI0cDFnYzJVQjlXNjFYN2V6ZGhxWEs4X1RPUXdKYkVMUkw3T0phWjE2NUR3YWZOaXZlelJSeUhJQXRGazE3YVdxTFg5XzZKc2ZYSFIwT2tQcHZUMG5Sb3gxMUpCYXZTVFBCbmpGYWJDRVRWS3FSYjlnZmVTU3Q1WFExSUZLblVBRTd4Ym1VYVdBeE9NaUtCYlpxVVZMcnFtZmU4?oc=5)
+
+---
+
+### [Caso interactivo: un soplo en la revisión deportiva de un futbolista de 23 años, del ecocardiograma al estudio genético en la miocardiopatía hipertrófica](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
+
+2026-12-12 <span class="news-indication-tag">miocardiopatía hipertrófica</span> <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía hipertrófica” → indicación predicha «hypertrophic cardiomyopathy» (L5); “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bTNvbWpoRlJDVkpldVIxOW40Z0NEUk9UTkE1M3J3Y2ZySjBoUkROTmV2WDNnWUxPM0NTMVVBd0RTOE5iaVZFaEhsd2RBZk1fRTRQcm9sTUl3blNycERoZTc5ZXctc3VhM25rWjhqaXZTNjR0eDFRLTROLTNWVTVjRVBsSFdoclB4QVk3TmRxanQtM2k1anpBTHVXVXFNakZpR3lBckVELWJBVlhldEs3Z282SDh3U0Z6elNTM0lIbkc5WE1QZjhDeVM5dW9aakNhbEV5VWlvcEt0M3BjRFk2aElnZHVOQ1E?oc=5)
+
+---
+
+### [Nuevos Tratamientos para la Miocardiopatía Amiloide](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
+
+2026-12-01 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [Cedars-Sinai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
+
+---
+
+### [Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">miocardiopatía</span>
+
+<span class="news-basis">Relación: “miocardiopatía” → indicación predicha «cardiomyopathy» (L5)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

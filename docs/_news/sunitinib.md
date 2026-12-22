@@ -39,6 +39,36 @@ Esta página combina las indicaciones predichas por IA para Sunitinib con las ú
 
 ## Noticias relacionadas (50)
 
+### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
+
+---
+
+### [Un barrio rico de EE.UU. reporta aumento de casos de un raro cáncer, y nadie sabe por qué](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmZGYVZUUS1SYkwzbU15ZTZ4MDdVcTY0V3g1dmhBUDJYSHVQUTlwVC16b2dVTXFQb3Q1c0FoVzFqeUhUNzdIRWpLVE9RS1ZCWHJoc3czMFgxZVhKWnV0R2h4RldnNGlsbmUzRTM0TktZQWkxUS1NbXNzR2NRU0hVQmJ6bjNYSlpkVzNWd1FucUpmek5FQmgzSHZ5QTV3UDNQc2ZIMmlPM3RaSklOVGdaemFvdDlNZV9wZWtV?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [lajornadanet](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmZGYVZUUS1SYkwzbU15ZTZ4MDdVcTY0V3g1dmhBUDJYSHVQUTlwVC16b2dVTXFQb3Q1c0FoVzFqeUhUNzdIRWpLVE9RS1ZCWHJoc3czMFgxZVhKWnV0R2h4RldnNGlsbmUzRTM0TktZQWkxUS1NbXNzR2NRU0hVQmJ6bjNYSlpkVzNWd1FucUpmek5FQmgzSHZ5QTV3UDNQc2ZIMmlPM3RaSklOVGdaemFvdDlNZV9wZWtV?oc=5)
+
+---
+
+### [The Wildhearts anuncian "Northern Spirit", su próximo disco y el primero desde que se conoció el diagnóstico de cáncer de Ginger Wildheart](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa01kNkhxaFBPR1kzOGc5T2tLblFfNzBqXzlBY05VM3Q1LW91Zl85OVltNWRtcWp1T0pQRDZYaVF2b25NOG5xQjcyM1Z1OWZKbzhWNFBJUzJpQ25QTFdQMUhEcDNGUUZtcklQbUJIaTNtbkcxcVRkODhaRmxzRUxCeFZQUGZuYkh6czhrVTdzMGpHaEtKOGFqbUZ1cWIyREhjZFNQREZzTkdFSXJHUVVqYXJSdGVWRmNnR0N6cElZamxZRTBwTFlzRXVqQTluTkxnV19zWU5vRnRhdGtXcWlZazJubzlzYjNoTHRyZ19aZE91RkRPVHFWcENCVWU2Wk9SX3pESEp0VjE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [MariskalRock.com](https://news.google.com/rss/articles/CBMiiAJBVV95cUxQa01kNkhxaFBPR1kzOGc5T2tLblFfNzBqXzlBY05VM3Q1LW91Zl85OVltNWRtcWp1T0pQRDZYaVF2b25NOG5xQjcyM1Z1OWZKbzhWNFBJUzJpQ25QTFdQMUhEcDNGUUZtcklQbUJIaTNtbkcxcVRkODhaRmxzRUxCeFZQUGZuYkh6czhrVTdzMGpHaEtKOGFqbUZ1cWIyREhjZFNQREZzTkdFSXJHUVVqYXJSdGVWRmNnR0N6cElZamxZRTBwTFlzRXVqQTluTkxnV19zWU5vRnRhdGtXcWlZazJubzlzYjNoTHRyZ19aZE91RkRPVHFWcENCVWU2Wk9SX3pESEp0VjE?oc=5)
+
+---
+
 ### [El VHIO traza un mapa de vulnerabilidades del cáncer para impulsar terapias más precisas - Redacción Médica](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaXAtWDBuQUtrTWEwOFZoYUpQQ1VlVnUtZHNMQklvWkh3TVc0ek5ncE5ZSnUwaTBINGtLX0szVWc1UXU3S1U2QUV0eFNuUFdOR2tYN0wwS2RSeTRpYmF1VldhTkUzQlFkcFl2Y0JmSkhma0s4ZmVLLXBpTlQzTVFFTDdiNloxcGIwVWdjV09lNjQyalRsYndScHZfam5VV1o3aW13ak45NTJKaVBBcUxnekcxM2NURVNlN0t4UjAtR19UMUxvT0lVdUNvblM1V1VRd0E4aldwdnlINmNnMm1kLUhwOEt2T1NmY3lWeDl4blVrdXhSdWU40gH8AUFVX3lxTFBhYVowVUtWS2hkWVh2bnZudEdWekFDWUQ3VnItdGhzU1AtQ19acG45Q0dqRGRfQXIwbTVMYkFuNV9laERNX082S3V1QXFVSFJWT3lJOHgzYk1YZXZvTE9UVG5TZGlpRU5sWG9jR1JmdGw4Y0w2OWo3RkN5NEtGVDk1akppN191VWpZUTNZWm5rcGRQMFBQNl9nNjdpa1A3Q0JmR29pdU1pVTVibDZ5dnlLOFhFOXlpbG5LejVuS1M0ZXNqdGx6akJKZmVndUdOMDVKdU9KSWVsQU1NbzZIc2RxSGdlWmktSVcyWG5fbjRraHlQUEUtS3p2M3NtTA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cáncer</span>
@@ -159,6 +189,36 @@ Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2
 
 ---
 
+### [Se ha descubierto en Estados Unidos un grupo poco común de casos de cáncer de hueso en niños.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEpSS3pGTGswU0F5dlVuUFg0clZORDc3d2xHQmdwUEFNVTV4MDlFdHZ5aXRzVHhyWk0wQ083VG1JaVJyWVhiLV9BbnBkYlRpZ3h3aEpmeXp4R0ZhRDVSODlmeERSNHZfOVRiQ3dVNDk1VGt2bExqRE5aZm5mdTFhc201OHdvdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEpSS3pGTGswU0F5dlVuUFg0clZORDc3d2xHQmdwUEFNVTV4MDlFdHZ5aXRzVHhyWk0wQ083VG1JaVJyWVhiLV9BbnBkYlRpZ3h3aEpmeXp4R0ZhRDVSODlmeERSNHZfOVRiQ3dVNDk1VGt2bExqRE5aZm5mdTFhc201OHdvdw?oc=5)
+
+---
+
+### [Eduardo Velay, profesor de niños con cáncer: "Incluso cuando saben que no hay esperanza, quieren venir a clase"](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Telecinco](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5)
+
+---
+
+### [Madre teme perder a su hija con cáncer por falta de medicamento que Senasa no cubre](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWZ6Y1FyWDN3anduYzltX1NpV2htWFpfb0ljSndDN21CMlVtUGx2d3dqZXpsSXNvVC0waEhJV1kyRTFFeEtZOTJUQ2pBNlUwWlllVEtwMUd3R3FNclFlYkFwN1lyTExaZHhpMVdkTTRYdTF1WHpsN2piWnhUT0Iyd3dvajRIeEVvZGpkUFlTZjE2NW94NThUT0EwbknSAaQBQVVfeXFMTk5SUGNVd2s3aGJURXBGdFFOYktLSWVmVXlPOVZQUDhEZVBfeUVCNm1NZklCaWJEWU41QlJWZXZZNXI1QVg0VThoUmZZMlBiSFZUUkRDNFZ2VGs3Qk5NdE9tSFlVd0Z6LVdGU3FZMG9SX2xuUEVhbjM5cVoxdnJ3ZlFQZWZoN2NZbmx0UVZQWnVJeUR5dU42WXk4M1VGYUZZcEJNZGY?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [CDN](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWZ6Y1FyWDN3anduYzltX1NpV2htWFpfb0ljSndDN21CMlVtUGx2d3dqZXpsSXNvVC0waEhJV1kyRTFFeEtZOTJUQ2pBNlUwWlllVEtwMUd3R3FNclFlYkFwN1lyTExaZHhpMVdkTTRYdTF1WHpsN2piWnhUT0Iyd3dvajRIeEVvZGpkUFlTZjE2NW94NThUT0EwbknSAaQBQVVfeXFMTk5SUGNVd2s3aGJURXBGdFFOYktLSWVmVXlPOVZQUDhEZVBfeUVCNm1NZklCaWJEWU41QlJWZXZZNXI1QVg0VThoUmZZMlBiSFZUUkRDNFZ2VGs3Qk5NdE9tSFlVd0Z6LVdGU3FZMG9SX2xuUEVhbjM5cVoxdnJ3ZlFQZWZoN2NZbmx0UVZQWnVJeUR5dU42WXk4M1VGYUZZcEJNZGY?oc=5)
+
+---
+
 ### [Bebidas muy calientes pueden aumentar el riesgo de cáncer de esófago - Radio RSD](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3J1WFVfbkQ5OXg2MkY3TVBUbGtUaGM0VnZHaWJDcGdrQThianI0RDJWQnp0Tk51M1BJV2V0RFNUOWlDTHNBb2hSV0JJeUlLWnpBalc1OFFwSEpNcTYzZEl0aS0zUkNvSGhNTnZEMUIxeGd2T3ZuTGJxbS1kbm1pNUJweVMyTldiemNhTHJobTMxVndqeXB6TC01bG84QQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -246,6 +306,26 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGJiUGY0b
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnZzczlhZThnYW9QX29LRmRBSmd0ZmpUX2s5X0lJV3R4V0s0RXplSUVGV2ZPalJBeGdSaFVDV0RWVUxoTUVzTzc1Z25vUUp4LVpzZGZIYnFlVWFRY3RrWHJsbk1Xd0w5S2VhbVprS1hSMlVNNUpySW5NSWcxZkI4VjUtYnRCa0otY1RPeHJsTVhHNlVIR1dHMUpQa1pQRzlENVVYRE9EZGE2bW8xR3JhZA?oc=5)
+
+---
+
+### [Cristian Prieto, el científico sevillano que regresa a Andalucía para investigar el cáncer de páncreas - Canal Sur](https://news.google.com/rss/articles/CBMipAFBVV95cUxONkl1dmJFaV94elZRNWRndENiVkthbWcxQ1VVVzZ3WjlUWTM0MlNxcElIb2xtaTlyQ2R6MjBnRWxyMi05SGczTTZ0c0JaYVFZTi10RlM3b09rOFlOM3liYXJ6bWJFMEZ1T0R3UVkyV1lzcm5nODFjdTN5RkFhTWZiSVJPczRmQURUNV83aElqeWNEUkhDMTJWamNWRC1DZEh3QU4tVQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Canal Sur](https://news.google.com/rss/articles/CBMipAFBVV95cUxONkl1dmJFaV94elZRNWRndENiVkthbWcxQ1VVVzZ3WjlUWTM0MlNxcElIb2xtaTlyQ2R6MjBnRWxyMi05SGczTTZ0c0JaYVFZTi10RlM3b09rOFlOM3liYXJ6bWJFMEZ1T0R3UVkyV1lzcm5nODFjdTN5RkFhTWZiSVJPczRmQURUNV83aElqeWNEUkhDMTJWamNWRC1DZEh3QU4tVQ?oc=5)
+
+---
+
+### [Con la voz quebrada, joven con cáncer suplica ayuda para continuar su tratamiento - Noticias Telemicro](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXhJREtxWTd3RkYwSUttVlU5c2V1dUtTMTEycDlJZm5sZVVPWTlxM09mbDhIMGNSOFU3RDNmb05NY18tVF9DUUJ2TTJsdmN2Mk1lOVRfelBfc1oybW1mYmw2b2VKMU12b1lMZkN3dmc5WThtQmNzTnlockRDeDlZSzhXYzh5a0FJaVNOd21kSEdtVG14cFF1eWU2cDRiZVF1aWxIQ1Bncw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Noticias Telemicro](https://news.google.com/rss/articles/CBMipwFBVV95cUxOTXhJREtxWTd3RkYwSUttVlU5c2V1dUtTMTEycDlJZm5sZVVPWTlxM09mbDhIMGNSOFU3RDNmb05NY18tVF9DUUJ2TTJsdmN2Mk1lOVRfelBfc1oybW1mYmw2b2VKMU12b1lMZkN3dmc5WThtQmNzTnlockRDeDlZSzhXYzh5a0FJaVNOd21kSEdtVG14cFF1eWU2cDRiZVF1aWxIQ1Bncw?oc=5)
 
 ---
 
@@ -349,6 +429,16 @@ Fuente: [Vanitatis](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEZNR1R
 
 ---
 
+### [Se ha descubierto en California un grupo inusual de casos de cáncer de hueso.](https://news.google.com/rss/articles/CBMihAFBVV95cUxONVhiUEFYa2ZpeXV1QndVR21aV0V0YWlzbWhUUno1cWhqZmp5dExHZEJxZDNLSTNaS0E2RDBWb0FJTGY3Rjkyc0RPTXlKdWIzdEJfWFB6bXQ3aGFqeWoyM01jbXRJTTdzOTg0TkRPTWY1WFB1WVRPUHJUV29fcFlkWHU4NU0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxONVhiUEFYa2ZpeXV1QndVR21aV0V0YWlzbWhUUno1cWhqZmp5dExHZEJxZDNLSTNaS0E2RDBWb0FJTGY3Rjkyc0RPTXlKdWIzdEJfWFB6bXQ3aGFqeWoyM01jbXRJTTdzOTg0TkRPTWY1WFB1WVRPUHJUV29fcFlkWHU4NU0?oc=5)
+
+---
+
 ### [Los expertos afirman que el cáncer gastrointestinal en etapa temprana se puede curar por completo.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFzbXdzMWl4em1DdDhfZVBCY3d6a1d5QUktdWtabks2STQyQ0M5dTZJRjJseVJ1bUJ3T1hRTnlLVmM0QkNnRjhFaWUwdnpfUzUya2R6R2R0LXNicjhkMEQyeHB6VVpGeldBR00yVFJHWWx3dXUzSGROVFVlQkdUcy1UT0p3NWxTSVFheXByY0x0Q09NWVRrM1BnZmtJbVZRTWc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -446,96 +536,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZV9aYjJWa
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [Instagram](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hcXJ1Q25tY05yeGlhVDkyX3dyVlRLNFdKdHZBNlRyeWp6MDUzZkhQY1oyOE41RDBpMUZ5cWM3RUFpX3lLRGRrVjNoeXI1UExtYjNJbGNR?oc=5)
-
----
-
-### [Horóscopo de Cáncer hoy, domingo 20 de diciembre de 2026 - La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15aXRaMmxlb0tpVHhLeG10Zmt2aDdoN3U3dVVvUjlYQ3VhVEMtVVBxaDQ0bmVnY1R2dE9TYVEzWGhyaDdXY0ZLUDJ6ZjRLYVZrTm5SZmpDalQwenN2V3d6MEdyQUItajA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15aXRaMmxlb0tpVHhLeG10Zmt2aDdoN3U3dVVvUjlYQ3VhVEMtVVBxaDQ0bmVnY1R2dE9TYVEzWGhyaDdXY0ZLUDJ6ZjRLYVZrTm5SZmpDalQwenN2V3d6MEdyQUItajA?oc=5)
-
----
-
-### [La calculadora genética que mide el riesgo personal de cáncer - Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3lEQkdINUYwazJFdHdwby1sc004RnpUN0V3S0dHcGV2WDdEYlA0dFFsMThDdk9SR2xQVVZjSnpKeHlkcmE1dFlQRU91alpOMmMxQWdPV0FiX1lSd0hvam16V0J0Nkp1X3VWS3VwNnlvRXR4N2VkdmxUZXBKT3g2SlRWTUJ3VnFTUEJxWTRJakk3TzlVOEk1ZWJ5a0FkdWpZRGZsOFpZaw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3lEQkdINUYwazJFdHdwby1sc004RnpUN0V3S0dHcGV2WDdEYlA0dFFsMThDdk9SR2xQVVZjSnpKeHlkcmE1dFlQRU91alpOMmMxQWdPV0FiX1lSd0hvam16V0J0Nkp1X3VWS3VwNnlvRXR4N2VkdmxUZXBKT3g2SlRWTUJ3VnFTUEJxWTRJakk3TzlVOEk1ZWJ5a0FkdWpZRGZsOFpZaw?oc=5)
-
----
-
-### [Horóscopo de Cáncer sábado 19 de diciembre: saná tu economía - La Nación](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGpEeVBKZ3NCMnFwYWNuSkJSQXc3SUdZUjRDS2tvallYdnNJaktLQnl2cmhsR3lIcTNVaVd5ajluYkRvRU5uZ0YzVzFmOVVlWFN2a29HQVRsTFJXS2N4N2VlNHZLVVo4ZW9IaGVtQldGZ1ZVMmpxRU1qLTJmbklLcnI4LWJ2S3Jqb1VpRjAxNG5NSXpUMDJsc01aNVpidjR2NzBTVnBEaHBlUEhJLWJSR3JYdnJIa1B4?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGpEeVBKZ3NCMnFwYWNuSkJSQXc3SUdZUjRDS2tvallYdnNJaktLQnl2cmhsR3lIcTNVaVd5ajluYkRvRU5uZ0YzVzFmOVVlWFN2a29HQVRsTFJXS2N4N2VlNHZLVVo4ZW9IaGVtQldGZ1ZVMmpxRU1qLTJmbklLcnI4LWJ2S3Jqb1VpRjAxNG5NSXpUMDJsc01aNVpidjR2NzBTVnBEaHBlUEhJLWJSR3JYdnJIa1B4?oc=5)
-
----
-
-### ["Melanoma" de Jacqueline Goldberg: la visión más poética de este cáncer de piel - El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [El Estímulo](https://news.google.com/rss/articles/CBMiekFVX3lxTE5BRlZOcmVnX3RDa1U4eHcxeXFoZlZGdlZDT0FBeEdVN3R5dHJ0NF8xX0hLWF9MVGF3NlVpVHdXS0pNYTg5cUxxak13M2FTUWtwLU1pUWNCcmlJMlNILVlTZ25ITzExalZCSWd3emRLTUFVbWRKcC13Z1NB?oc=5)
-
----
-
-### [California identifica casos inusuales de cáncer infantil en Ladera Ranch - Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinwFBVV95cUxORmktX245UG1PRVVZTm9rVDA1ZVcyVmxWM0pESmJZV1Jxajh4YjlEUm5jRXhRaW5LcmptOVVZRzQ1Mzh0eEl3WXM0ODRvc05xMERVUTJoaERtbXFpSDZlcEdPeU16WGFxazBNOVIyNUY5OE0xekw2dVVmOXVVN01QUUFIcWliV2hodDZ4WXpzbHVtWmFHRzhfRUF2azNPTHc?oc=5)
-
----
-
-### [Cultivar el tumor de cada paciente, un 'banco de pruebas' para combatir el cáncer cerebral - UDG TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUIxcm50aDYwSnduVW5ia1F4RHNCdXNzVEoteXNKdnlYMEFsRS1SWjFvdm4yUHBJdTN6UFhFS0dJZjJxSzdrbkwzYWdfbUd4VXJsRmFWaXRHR0JhOGUxaUZyV3ZCNHBHZVduN0ZEb3BoZXBkVDlQR3RQUTMtcGFHdGhJZjdKcEU?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [UDG TV](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUIxcm50aDYwSnduVW5ia1F4RHNCdXNzVEoteXNKdnlYMEFsRS1SWjFvdm4yUHBJdTN6UFhFS0dJZjJxSzdrbkwzYWdfbUd4VXJsRmFWaXRHR0JhOGUxaUZyV3ZCNHBHZVduN0ZEb3BoZXBkVDlQR3RQUTMtcGFHdGhJZjdKcEU?oc=5)
-
----
-
-### [Cáncer de próstata, primera causa de mortalidad oncológica entre hombres en Venezuela - La Web de la Salud](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHJNRVBBZUZjVWVCU2duak5NSUlLaG9BUkVRR0dtQlVjVGlIMV9hd21TcllqbGJha25yeUFBR0c0d0lKS1NrZ1VxMWJvRFpKdkxRekhRTk9Xbk5lN19oVEliUXVUdE9WOEwyZVZJdUgtSV9WVkE0Ni1feWNHRjlIbXhoTHlpdEwwZnh4dFJPNERuMVlmZHRsVndheXBYLUd5c1JOU1ZPbDVoZ2RwTE8xUlpB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHJNRVBBZUZjVWVCU2duak5NSUlLaG9BUkVRR0dtQlVjVGlIMV9hd21TcllqbGJha25yeUFBR0c0d0lKS1NrZ1VxMWJvRFpKdkxRekhRTk9Xbk5lN19oVEliUXVUdE9WOEwyZVZJdUgtSV9WVkE0Ni1feWNHRjlIbXhoTHlpdEwwZnh4dFJPNERuMVlmZHRsVndheXBYLUd5c1JOU1ZPbDVoZ2RwTE8xUlpB?oc=5)
-
----
-
-### [El hallazgo en la saliva que podría ayudar a detectar qué pacientes con cáncer tienen más riesgo de recaída - La Razón](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUFHbFBZRDU1M3FpVmtuT01tMGxaelg3Y1JDMEoza3JaZV94WmJtTnFpdGlfWkxHZHRCTV9EekJJYTdUTHV5T1dQUlFwWnR5VHVhc2J4RjF6QlFpdXB4ZnpEUWx0MmZEZmd2SHdsT2hjT1hPODZLb0pHQTdjdzFQWEN2NzA3TmpoOWwwWEFrLVRHTmFwZjc1VTZLZ3dXQ2hpX3BXYWRuZU1iako2RThtRkpqX3RRcktHU0UxQ2Y5WlZpVWVPcHhyMHcwMVlOenRCb0pYLXpUaG9ydWRvbDl2cjN1b202bGdVcWh3ctIBgAJBVV95cUxNNkxiN0pwcTJxeG9MSnZfbDVwcjBfdVRGNFlpXzdUdUtnRVI1dU1EN0pkOVlSSVVPWC0tX1VJOHBrbHM2VlRsdXVmeEwxQkU5dThFRW52eF9UT0dqRnd6UG1XdWhnS2w3a3NUbDJ5OER6VWw3WXVKblNnQlIxcjZlNHU2dDVHSjZVVUZlSGprR0V4ZkxBcXU2Z0dGelVBRk5TS0EtMXpfSXJYd1BKVC1tSGFiX21Ic203TnV1eTVRWkdzay1QS0VtbXhwQVpEWDA1emhVU0RhSHlFdlV5YTRvb0lhSTZuQlV4STUtcXdfSk5oSUV3NFkyQ0JFSzB5Z0lu?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUFHbFBZRDU1M3FpVmtuT01tMGxaelg3Y1JDMEoza3JaZV94WmJtTnFpdGlfWkxHZHRCTV9EekJJYTdUTHV5T1dQUlFwWnR5VHVhc2J4RjF6QlFpdXB4ZnpEUWx0MmZEZmd2SHdsT2hjT1hPODZLb0pHQTdjdzFQWEN2NzA3TmpoOWwwWEFrLVRHTmFwZjc1VTZLZ3dXQ2hpX3BXYWRuZU1iako2RThtRkpqX3RRcktHU0UxQ2Y5WlZpVWVPcHhyMHcwMVlOenRCb0pYLXpUaG9ydWRvbDl2cjN1b202bGdVcWh3ctIBgAJBVV95cUxNNkxiN0pwcTJxeG9MSnZfbDVwcjBfdVRGNFlpXzdUdUtnRVI1dU1EN0pkOVlSSVVPWC0tX1VJOHBrbHM2VlRsdXVmeEwxQkU5dThFRW52eF9UT0dqRnd6UG1XdWhnS2w3a3NUbDJ5OER6VWw3WXVKblNnQlIxcjZlNHU2dDVHSjZVVUZlSGprR0V4ZkxBcXU2Z0dGelVBRk5TS0EtMXpfSXJYd1BKVC1tSGFiX21Ic203TnV1eTVRWkdzay1QS0VtbXhwQVpEWDA1emhVU0RhSHlFdlV5YTRvb0lhSTZuQlV4STUtcXdfSk5oSUV3NFkyQ0JFSzB5Z0lu?oc=5)
-
----
-
-### [La Ivermectina y el Mebendazol exhiben actividad anticancerígena en 25 tipos de cáncer humano](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWpBY2hJMU8yU0NXQWJWaHJrczU2STJDeWJhZE9kcGNwbm1SZ2tWNi1XQzRSWnNxalAyeHdybGRZLXRfQ2diVWJacmJyU05yVUpUSzMydVFzV0EzZmtDQ3pHakcxMGlGOFBpM2R5d2FWSkFEejFONWNRTzd2TW5oc1lkdXVrai1kOGRCSzR5TGVHYlBuZ3N0U3cyc0I2MVEtR3g4UUZvTmxTZw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [CienciaySaludNatural.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWpBY2hJMU8yU0NXQWJWaHJrczU2STJDeWJhZE9kcGNwbm1SZ2tWNi1XQzRSWnNxalAyeHdybGRZLXRfQ2diVWJacmJyU05yVUpUSzMydVFzV0EzZmtDQ3pHakcxMGlGOFBpM2R5d2FWSkFEejFONWNRTzd2TW5oc1lkdXVrai1kOGRCSzR5TGVHYlBuZ3N0U3cyc0I2MVEtR3g4UUZvTmxTZw?oc=5)
 
 ---
 

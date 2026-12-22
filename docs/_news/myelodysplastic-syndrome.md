@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre síndromes mielodisplásicos (myelodysplastic syndrome). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre síndromes mielodisplásicos (myelodysplastic syndrome). 2 noticias, 3 medicamentos relacionados."
 permalink: /news/myelodysplastic-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre síndromes mielodisplásicos (myelodysplastic syndrome)?">
-<strong>síndromes mielodisplásicos (myelodysplastic syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>síndromes mielodisplásicos (myelodysplastic syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne las últimas noticias de salud sobre «síndromes mielodispl
 <ul>
 <li><a href="{{ '/drugs/busulfan/' | relative_url }}">Busulfan</a></li>
 <li><a href="{{ '/drugs/fludarabine/' | relative_url }}">Fludarabine</a></li>
+<li><a href="{{ '/drugs/ifosfamida/' | relative_url }}">Ifosfamida</a></li>
 </ul>
 </div>
 

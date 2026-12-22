@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Linfoma folicular (follicular lymphoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Linfoma folicular (follicular lymphoma). 2 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre Linfoma folicular (follicular lymphoma). 4 noticias, 4 medicamentos relacionados."
 permalink: /news/follicular-lymphoma/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Linfoma folicular (follicular lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma folicular (follicular lymphoma)?">
-<strong>Linfoma folicular (follicular lymphoma)</strong> tiene actualmente <strong>2 noticias</strong> y 4 medicamentos relacionados.
+<strong>Linfoma folicular (follicular lymphoma)</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «Linfoma folicular» y
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Lunsumio (Roche)+lenalidomida mantiene a dos tercios de pacientes sin progresión a 3 años en linfoma folicular](https://news.google.com/rss/articles/CBMi9gFBVV95cUxONmxidlhvNndqNElUNXhJaU9uWC1MSERpOHBORUlyeTdKMkh6UkkxMHZkTzByMDVKRTJZb185RXpVRDNfSk9oa1E0c08wS1V6T2tVTDJJUlBITG1tTUxVdGZnNTlBdnZPMW9jS3I5UmFfNXBNanRNejdIQld2UGxPZkJpV21PUHc0eVgyQm53SnByM3JRWlZkcW9TR0REN01zZGkwT19oV0FkYmhNZHhXV3dscHFNMDNFLVZVRkdZLXRXemJXMmQ1cGdpOHloSnM1LU9HQkQxUGlHV3ByXzlVQ2dJSjJMdlQtR3JTeEcwbjA3VTV0dlE?oc=5)
+
+2026-12-21
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi9gFBVV95cUxONmxidlhvNndqNElUNXhJaU9uWC1MSERpOHBORUlyeTdKMkh6UkkxMHZkTzByMDVKRTJZb185RXpVRDNfSk9oa1E0c08wS1V6T2tVTDJJUlBITG1tTUxVdGZnNTlBdnZPMW9jS3I5UmFfNXBNanRNejdIQld2UGxPZkJpV21PUHc0eVgyQm53SnByM3JRWlZkcW9TR0REN01zZGkwT19oV0FkYmhNZHhXV3dscHFNMDNFLVZVRkdZLXRXemJXMmQ1cGdpOHloSnM1LU9HQkQxUGlHV3ByXzlVQ2dJSjJMdlQtR3JTeEcwbjA3VTV0dlE?oc=5)
+
+---
+
+### [Mosunetuzumab más lenalidomida mejora el control del linfoma folicular desde segunda línea - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdi1iUFpINmZIVnk4MHAyQ3dLaUxSYTllUnBmaFNkdEo1bndUdTExamNOc2Z2UWZVWGlfWVc4YmFqc3lNMkVOa1k0aU9NaVp0ZGlic3RTYUhXSjJweHBRUE13UmxvNmZrdG0wYUJpYVRkcXFYN0RBbWJ2YnJYOTF5NXFJWU9aUUpteDIzZ0E2STJzWEZab3FBdEhrSlZ5eUdVdWY1c0Jub0ViM3Q3b0lUWV90Q3FJcTI0ZU1uRWNWMVN0UdIBvAFBVV95cUxQSm82VjNKbmx1QVdvSlVDT1BqNWo1eERnaHRjWFVBNFFlNUROV0Rqak56dGRqM0lkdjhzbjB1b0xoLVBzRVJxc1lOdmRTOC1INTd5ZFZQSUJMVkdhUzdXQXhQX3NGVzU3bXpYTlJfSFJPeWJURzVjamVpUkJPSFc4czRYRXVOUDlZc3FPY1JsVkR3NlMtSTBMWnNobnIwS1pIcmwwRkg4NXVvekpRSkJFQUFSNm9pOWJDNDVUYQ?oc=5)
+
+2026-12-21
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdi1iUFpINmZIVnk4MHAyQ3dLaUxSYTllUnBmaFNkdEo1bndUdTExamNOc2Z2UWZVWGlfWVc4YmFqc3lNMkVOa1k0aU9NaVp0ZGlic3RTYUhXSjJweHBRUE13UmxvNmZrdG0wYUJpYVRkcXFYN0RBbWJ2YnJYOTF5NXFJWU9aUUpteDIzZ0E2STJzWEZab3FBdEhrSlZ5eUdVdWY1c0Jub0ViM3Q3b0lUWV90Q3FJcTI0ZU1uRWNWMVN0UdIBvAFBVV95cUxQSm82VjNKbmx1QVdvSlVDT1BqNWo1eERnaHRjWFVBNFFlNUROV0Rqak56dGRqM0lkdjhzbjB1b0xoLVBzRVJxc1lOdmRTOC1INTd5ZFZQSUJMVkdhUzdXQXhQX3NGVzU3bXpYTlJfSFJPeWJURzVjamVpUkJPSFc4czRYRXVOUDlZc3FPY1JsVkR3NlMtSTBMWnNobnIwS1pIcmwwRkg4NXVvekpRSkJFQUFSNm9pOWJDNDVUYQ?oc=5)
+
+---
 
 ### [Más de 20 hospitales españoles se suman a un ensayo global sobre linfoma folicular resistente o en recaída](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGNEMlVxeFpRZXdMV2xPanJvTDVIZ05FTHdZa01EaDFBamdwZnZrWnljMmdMQVg3WFZDN2lNN0toR0hqZzRvX1Fmd0t5MTE0WWZLNWlidlBZMV9fVVAxLXFaeHpGSjNHYm9IUWdDb2JlMDE3MmdndXBHZ0NSOTBlYk9fNzBKU2c0Njl4NG9JRDliLU91ejlWeTBOM0VTZkRGbjJvUy1xUFNkZFRtdWYtSmJqcXR5NTJxWjVjWm1iSW5qVjZHZktmSHR6U3V0NVpzRF9GRkFqc9IB3AFBVV95cUxOOGFYeHBWTGRuWWV6QlR1Nm5BU3ZCLTdWUklvOGdwQ3lxaGs1MkVWWm5wRmNfTWotVGhEYU9LWll6ZDhDcTRoRGRsZzQ2VHpiSG03UnhvZjNBWEtVX1AxVGdOaks4eTRmaHBGVC1oNzFFc0VwOEdTcmxMM0ZIbWdGam9VSEFJWnJYV1BVNVpFMi10eURydlNCSzYwb2tOMGxKcGhBMVJ1WHVUdzRYdGZ2NGJVbzJPWmJ3ckxOZTViaXlMMHBMTjB3THVXUUFDSC1vX3ptdTZVNTRBcm9Y?oc=5)
 

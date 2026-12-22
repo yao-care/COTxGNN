@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy). 7 noticias, 2 medicamentos relacionados."
 permalink: /news/hypertrophic-cardiomyopathy/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía hipertrófica (hypertrophic cardiomyopathy)?">
-<strong>miocardiopatía hipertrófica (hypertrophic cardiomyopathy)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>miocardiopatía hipertrófica (hypertrophic cardiomyopathy)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía hiper
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/acetazolamida/' | relative_url }}">Acetazolamida</a></li>
 <li><a href="{{ '/drugs/acetazolamide/' | relative_url }}">Acetazolamide</a></li>
 </ul>
 </div>

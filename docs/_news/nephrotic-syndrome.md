@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre síndrome nefrótico (nephrotic syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre síndrome nefrótico (nephrotic syndrome). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre síndrome nefrótico (nephrotic syndrome). 2 noticias, 3 medicamentos relacionados."
 permalink: /news/nephrotic-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre síndrome nefrótico (nephrotic syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre síndrome nefrótico (nephrotic syndrome)?">
-<strong>síndrome nefrótico (nephrotic syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>síndrome nefrótico (nephrotic syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,8 @@ Esta página reúne las últimas noticias de salud sobre «síndrome nefrótico�
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/difluprednato/' | relative_url }}">Difluprednato</a></li>
+<li><a href="{{ '/drugs/lidocaina/' | relative_url }}">Lidocaina</a></li>
 <li><a href="{{ '/drugs/lidocaine/' | relative_url }}">Lidocaine</a></li>
 </ul>
 </div>

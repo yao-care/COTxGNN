@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 20 noticias, 16 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 20 noticias, 19 medicamentos relacionados."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>20 noticias</strong> y 16 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>20 noticias</strong> y 19 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,8 +31,10 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 <li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
 <li><a href="{{ '/drugs/diazoxide/' | relative_url }}">Diazoxide</a></li>
 <li><a href="{{ '/drugs/dobutamine/' | relative_url }}">Dobutamine</a></li>
+<li><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Dorzolamida</a></li>
 <li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
+<li><a href="{{ '/drugs/iopromida/' | relative_url }}">Iopromida</a></li>
 <li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
 <li><a href="{{ '/drugs/lubiprostone/' | relative_url }}">Lubiprostone</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>

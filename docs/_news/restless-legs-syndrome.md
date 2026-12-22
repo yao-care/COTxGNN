@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Síndrome de piernas inquietas (restless legs syndrome). 5 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre Síndrome de piernas inquietas (restless legs syndrome). 5 noticias, 8 medicamentos relacionados."
 permalink: /news/restless-legs-syndrome/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Síndrome de piernas inquietas (restless legs syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Síndrome de piernas inquietas (restless legs syndrome)?">
-<strong>Síndrome de piernas inquietas (restless legs syndrome)</strong> tiene actualmente <strong>5 noticias</strong> y 5 medicamentos relacionados.
+<strong>Síndrome de piernas inquietas (restless legs syndrome)</strong> tiene actualmente <strong>5 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -29,8 +29,10 @@ Esta página reúne las últimas noticias de salud sobre «Síndrome de piernas 
 <li><a href="{{ '/drugs/clobazam/' | relative_url }}">Clobazam</a></li>
 <li><a href="{{ '/drugs/clonazepam/' | relative_url }}">Clonazepam</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
+<li><a href="{{ '/drugs/oxcarbazepina/' | relative_url }}">Oxcarbazepina</a></li>
 <li><a href="{{ '/drugs/oxcarbazepine/' | relative_url }}">Oxcarbazepine</a></li>
 <li><a href="{{ '/drugs/oxybutynin/' | relative_url }}">Oxybutynin</a></li>
+<li><a href="{{ '/drugs/triptofano/' | relative_url }}">Triptofano</a></li>
 </ul>
 </div>
 
@@ -40,7 +42,7 @@ Esta página reúne las últimas noticias de salud sobre «Síndrome de piernas 
 
 2026-12-15
 
-Fuente: [Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5) · [Universidad de Granada](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTFlTT0hhZG10bmMwMDRyMWRwdElYYVJqTDJ6LUxVQzV0TEsxaUJDLVAxWFNpVHctREVWNXNSc0NfMi1XTzB4d09ndzM2NUliSzRGejlzRWxWb1BJZWFQckQzc1BhY2xWc0JCZVg3cnFjLXJUZGdlMFFIajVoQ1NGdjZINmRKNC1mTlE?oc=5)
+Fuente: [Canal UGR](https://news.google.com/rss/articles/CBMifkFVX3lxTE96OGR4Zl8wSV85T2RLZ1ZueWZGcEpod2JSazdwemZMb0dvNFFlNFNzRFYxcXg5WkRUa1ZBcTM3TEg5VU85cUZ0U096LXd2bUdjSDk3cTZUazUyd3BmMHJiLTZxTVRCMkxjZXZiTVhYV3RuZzlPeWhxUlgzUXhaQQ?oc=5)
 
 ---
 

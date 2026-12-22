@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre colon irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 8 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 8 noticias, 9 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre colon irritable (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
-<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>8 noticias</strong> y 7 medicamentos relacionados.
+<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>8 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,9 @@ Esta página reúne las últimas noticias de salud sobre «colon irritable» y e
 <li><a href="{{ '/drugs/flavoxate/' | relative_url }}">Flavoxate</a></li>
 <li><a href="{{ '/drugs/glucagon/' | relative_url }}">Glucagon</a></li>
 <li><a href="{{ '/drugs/glycerin/' | relative_url }}">Glycerin</a></li>
+<li><a href="{{ '/drugs/metocarbamol/' | relative_url }}">Metocarbamol</a></li>
 <li><a href="{{ '/drugs/tetracaine/' | relative_url }}">Tetracaine</a></li>
+<li><a href="{{ '/drugs/tropicamida/' | relative_url }}">Tropicamida</a></li>
 <li><a href="{{ '/drugs/tropicamide/' | relative_url }}">Tropicamide</a></li>
 </ul>
 </div>

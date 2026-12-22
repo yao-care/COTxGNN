@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre úlcera péptica (peptic ulcer disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre úlcera péptica (peptic ulcer disease). 4 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre úlcera péptica (peptic ulcer disease). 4 noticias, 4 medicamentos relacionados."
 permalink: /news/peptic-ulcer-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre úlcera péptica (peptic ulcer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre úlcera péptica (peptic ulcer disease)?">
-<strong>úlcera péptica (peptic ulcer disease)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
+<strong>úlcera péptica (peptic ulcer disease)</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

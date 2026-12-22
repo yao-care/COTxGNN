@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 3 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre insuficiencia respiratoria (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,11 +26,20 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Dorzolamida</a></li>
 <li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [En condiciones de frío intenso, las personas con enfermedad pulmonar obstructiva crónica (EPOC) se enfrentan al riesgo de insuficiencia respiratoria y muerte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+2026-12-21
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+---
 
 ### [Advertencia: El virus sincitial respiratorio (VSR) causa neumonía e insuficiencia respiratoria grave: Más del 80% de los niños son susceptibles.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlVtcXJtVU9kMlBWdVc3QXhVR0tOeU02SlJMMEdiaWdBS1NUNms2S2Q5ckxYekNYQXoyYnZSTU1nOFIzY2dhQ3hNUDNramhBek5ya3p3Sm9Ed2ZFak83Y3B4MTZCY0tnZUNfbUtLdE93OHcxRUhoS3hkZXJkZVphMmJFUXBpSVlISC16Sm9RbVRYN1FNdmVz?oc=5)
 

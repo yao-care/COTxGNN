@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertiroidismo (hyperthyroidism)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertiroidismo (hyperthyroidism). 2 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertiroidismo (hyperthyroidism). 2 noticias, 9 medicamentos relacionados."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Hipertiroidismo (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertiroidismo (hyperthyroidism)?">
-<strong>Hipertiroidismo (hyperthyroidism)</strong> tiene actualmente <strong>2 noticias</strong> y 7 medicamentos relacionados.
+<strong>Hipertiroidismo (hyperthyroidism)</strong> tiene actualmente <strong>2 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,6 +32,8 @@ Esta página reúne las últimas noticias de salud sobre «Hipertiroidismo» y e
 <li><a href="{{ '/drugs/fluorescein/' | relative_url }}">Fluorescein</a></li>
 <li><a href="{{ '/drugs/palbociclib/' | relative_url }}">Palbociclib</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>
+<li><a href="{{ '/drugs/tirosina/' | relative_url }}">Tirosina</a></li>
+<li><a href="{{ '/drugs/valina/' | relative_url }}">Valina</a></li>
 </ul>
 </div>
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Tourette (tourette syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Tourette (tourette syndrome). 1 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre Tourette (tourette syndrome). 2 noticias, 15 medicamentos relacionados."
 permalink: /news/tourette-syndrome/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Tourette (tourette syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> tiene actualmente <strong>1 noticias</strong> y 9 medicamentos relacionados.
+<strong>Tourette (tourette syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,18 +27,32 @@ Esta página reúne las últimas noticias de salud sobre «Tourette» y enumera 
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/clonidine/' | relative_url }}">Clonidine</a></li>
+<li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/fentanyl/' | relative_url }}">Fentanyl</a></li>
+<li><a href="{{ '/drugs/isoflurano/' | relative_url }}">Isoflurano</a></li>
+<li><a href="{{ '/drugs/lacosamida/' | relative_url }}">Lacosamida</a></li>
 <li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
 <li><a href="{{ '/drugs/meperidine/' | relative_url }}">Meperidine</a></li>
+<li><a href="{{ '/drugs/metadona/' | relative_url }}">Metadona</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>
 <li><a href="{{ '/drugs/procaine/' | relative_url }}">Procaine</a></li>
 <li><a href="{{ '/drugs/propofol/' | relative_url }}">Propofol</a></li>
+<li><a href="{{ '/drugs/sevoflurano/' | relative_url }}">Sevoflurano</a></li>
 <li><a href="{{ '/drugs/thiopental/' | relative_url }}">Thiopental</a></li>
+<li><a href="{{ '/drugs/tizanidina/' | relative_url }}">Tizanidina</a></li>
 <li><a href="{{ '/drugs/ziprasidone/' | relative_url }}">Ziprasidone</a></li>
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Marcos tiene síndrome de Tourette: «Pagaría todo el oro del mundo por estarme quieto y no enterarme de nada» - La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+2026-12-20
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+---
 
 ### [José pasó más de 30 años sin saber que tenía síndrome de Tourette: "Fue un policía quien reconoció mis síntomas"](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
 

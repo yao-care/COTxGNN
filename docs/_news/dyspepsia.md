@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dispepsia funcional (dyspepsia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dispepsia funcional (dyspepsia). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre dispepsia funcional (dyspepsia). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre dispepsia funcional (dyspepsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dispepsia funcional (dyspepsia)?">
-<strong>dispepsia funcional (dyspepsia)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>dispepsia funcional (dyspepsia)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «dispepsia funcional»
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/biotin/' | relative_url }}">Biotin</a></li>
+<li><a href="{{ '/drugs/biotina/' | relative_url }}">Biotina</a></li>
 </ul>
 </div>
 

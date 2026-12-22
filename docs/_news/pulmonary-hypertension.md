@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 5 noticias, 11 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 5 noticias, 15 medicamentos relacionados."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Hipertensión pulmonar (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertensión pulmonar (pulmonary hypertension)?">
-<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>5 noticias</strong> y 11 medicamentos relacionados.
+<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>5 noticias</strong> y 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,10 +28,12 @@ Esta página reúne las últimas noticias de salud sobre «Hipertensión pulmona
 <ul>
 <li><a href="{{ '/drugs/aminofilina/' | relative_url }}">Aminofilina</a></li>
 <li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
+<li><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Bicalutamida</a></li>
 <li><a href="{{ '/drugs/candesartan/' | relative_url }}">Candesartan</a></li>
 <li><a href="{{ '/drugs/dronabinol/' | relative_url }}">Dronabinol</a></li>
 <li><a href="{{ '/drugs/etoricoxib/' | relative_url }}">Etoricoxib</a></li>
 <li><a href="{{ '/drugs/lubiprostone/' | relative_url }}">Lubiprostone</a></li>
+<li><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Nitroglicerina</a></li>
 <li><a href="{{ '/drugs/olmesartan/' | relative_url }}">Olmesartan</a></li>
 <li><a href="{{ '/drugs/parecoxib/' | relative_url }}">Parecoxib</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
