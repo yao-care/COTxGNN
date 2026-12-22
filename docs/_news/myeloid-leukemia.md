@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre Leucemia mieloide (myeloid leukemia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 22 noticias, 10 medicamentos relacionados."
+description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 23 noticias, 10 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Leucemia mieloide (myeloid leukemia)?">
-<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>22 noticias</strong> y 10 medicamentos relacionados.
+<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>23 noticias</strong> y 10 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «Leucemia mieloide» y
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+2026-12-22
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
 
 ### [Leucemia mieloide aguda: un hemograma a tiempo salva vidas - ABC Color](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2lPUjlncUs3WVhjU0xlWE12bHl5OHFqQkZydEdZNmJON0xVUThmTkxGelRRTnlWNWM1a0p3ZGc2eFdhNGxyV0lHeS1INXhucVl3TGRtVzM4cm5Na3ktZTdoZEE3S0xjVXNDcVAwRVpqS2pDQ1pHVkJEVldMZEY4YzdQb1BIM2FwZGNMNFhma0piUm5vQ1Y3cVFEOTN6YThpTjFHOEFn?oc=5)
 

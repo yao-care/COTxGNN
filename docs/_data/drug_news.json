@@ -465,7 +465,7 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -492,7 +492,7 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/mantle-cell-lymphoma/",
@@ -1107,7 +1107,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/clofarabine/": [
@@ -1124,7 +1124,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/clofazimina/": [
@@ -1808,12 +1808,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/ethambutol/": [
@@ -2581,7 +2581,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2829,7 +2829,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2851,7 +2851,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -3480,6 +3480,13 @@
       "count": 1
     }
   ],
+  "/drugs/paracetamol/": [
+    {
+      "url": "/news/paracetamol/",
+      "title": "Noticias sobre Paracetamol",
+      "count": 1
+    }
+  ],
   "/drugs/parecoxib/": [
     {
       "url": "/news/parecoxib/",
@@ -3566,12 +3573,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/bronchitis/",
@@ -3826,7 +3833,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -4621,7 +4628,7 @@
     {
       "url": "/news/venetoclax/",
       "title": "Noticias sobre Venetoclax",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -4631,7 +4638,7 @@
     {
       "url": "/news/chronic-myelogenous-leukemia-bcr-abl1-positive/",
       "title": "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/follicular-lymphoma/",
@@ -4689,12 +4696,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/ziprasidone/": [

@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T16:06:45.126742+00:00",
-  "count": 96,
+  "fetched_at": "2026-12-22T16:46:33.059283+00:00",
+  "count": 106,
   "queries": [
     "iminoglicinuria",
     "incidentaloma suprarrenal",
@@ -64,7 +64,7 @@
     "liquen plano hipertrófico",
     "liquen plano penfigoide"
   ],
-  "failed": 2,
+  "failed": 4,
   "news": [
     {
       "id": "f2009e253ef3",
@@ -184,6 +184,19 @@
       "query": "insuficiencia cardiaca congestiva"
     },
     {
+      "id": "2a107aff057b",
+      "title": "Juicio por la muerte de Maradona llega a su fin en Argentina con pedidos de hasta 16 años de prisión - El Nacional — La voz de todos",
+      "published": "2026-12-22T15:07:57+00:00",
+      "summary": "Juicio por la muerte de Maradona llega a su fin en Argentina con pedidos de hasta 16 años de prisión&nbsp;&nbsp;El Nacional — La voz de todos",
+      "sources": [
+        {
+          "name": "El Nacional — La voz de todos",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTV8tcTZ6RTFSVkRWR1FLVTZfOWlxbEZjTHJDdzZWQk9qRFZwZWpWVGpUenBCWXplTWJZbFl1UkJsdUhscEJWelhySElFc2Z5WFpxSFVfU05QMTNSNnMzeFJIZG4wVlhLSFFwdHZQTUsxSzFXOHlUVXBKdlk5LW8xMFJ3RjI3QUpxZWZyeEx5VXdxRTJCaVhkYjE5UFZxYmR4Ykt1Q3ZNcUVhWDMyaUHSAbMBQVVfeXFMT1NDQlA1SFVWalBGUmNWUGJpS3ZwQkh1V25rTVZ1SUZSYXNPTzdRemh1d0QydGVsTE9wa0YwX09xdmtCUGN2TG9QOEVXTmNmc0NiRkJHLURUQkt1THBuZkliVVZJRXJKSDJCYlp5TlVVMlVYdnY5S0VEb1RpR1F0Y1BtbzBkS3ZqUi1PWjZTQW9zQUEyVUNDdnhaYy1lS21RbXdyUzR2TF9HNlhQYjZqaENCT28?oc=5"
+        }
+      ],
+      "query": "insuficiencia cardíaca"
+    },
+    {
       "id": "327208c8712f",
       "title": "BioCardia firma un acuerdo con Baylor College para terapia génica cardíaca - Investing.com España",
       "published": "2026-12-22T13:37:00+00:00",
@@ -249,32 +262,6 @@
       "query": "insuficiencia cardíaca"
     },
     {
-      "id": "74fdb6269687",
-      "title": "Válvula tricúspide por vía percutánea: reparación borde a borde y sustitución - CardioTeca",
-      "published": "2026-12-22T07:25:48+00:00",
-      "summary": "Válvula tricúspide por vía percutánea: reparación borde a borde y sustitución&nbsp;&nbsp;CardioTeca",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcmhOZDFNWmVDTU1UU1RMS3Z3SjRIM00tampfWDY1cGRyOEp6RldGRC1rZ3NxeWN0R0xVUXVIWHozdXBISDM3OEZ3VnhBMHhnY0NxbTVtRzdsYTVSOGtaZ1RnS0xRWjdZSTlHcVhzdW16RGY4MW9pbTM1VEF6bUhMM3piU0JiVkFrYnQtUW9BZ21CUkQtTGdzRlBBZDNTWm9GeEUtcjFnNmNoTlJvMFo0cFFEeGRNekhkWkVTSy1R?oc=5"
-        }
-      ],
-      "query": "insuficiencia cardíaca"
-    },
-    {
-      "id": "18728e3ec2a1",
-      "title": "Lo que se presentó en los congresos de cardiología intervencionista - CardioTeca",
-      "published": "2026-12-22T06:55:01+00:00",
-      "summary": "Lo que se presentó en los congresos de cardiología intervencionista&nbsp;&nbsp;CardioTeca",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEdwZW5BWnFRa0N1eUNRX1A0VG1JbFVNbkpFQktXMXB0c0tYbm9TN2llTzJtcnRCQUFlV0xlX2UyWURaUEFsUXNPZEE5MW9nYXRydndwbFpWMklfbzE4N1ctdGxfQ2ZGSXhKazhzcGREM0VSdHgxdEdlUmNPNVdmUkF4dzFoOU40aEF3WHkyTTEwMUwtUGgxcjFlWThMc2xMRXNYZ1FHQjdHc2txc1dv?oc=5"
-        }
-      ],
-      "query": "insuficiencia cardíaca"
-    },
-    {
       "id": "a7c3b19ea504",
       "title": "¿Por qué las películas de terror aceleran el ritmo cardíaco? - Diario de Salud",
       "published": "2026-12-22T03:36:00+00:00",
@@ -314,6 +301,19 @@
       "query": "insuficiencia cardíaca"
     },
     {
+      "id": "05a8b1f82fe5",
+      "title": "El General de Villalba apuesta por una atención coordinada más allá del corazón como clave para abordar la insuficiencia cardiaca - ConSalud",
+      "published": "2026-12-21T15:43:11+00:00",
+      "summary": "El General de Villalba apuesta por una atención coordinada más allá del corazón como clave para abordar la insuficiencia cardiaca&nbsp;&nbsp;ConSalud",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNS0NNb01rRFR3MDlQVFlPVnZRU21OaWZ4dFhNREhjOEV5VkJQZHB6bG80NVdydWt3SU5scjRaaUR2NmhLcHZhc0lDbWNSUEg2ZEg5REhsU2lGQjhSbEZkMHl5TWQxRThtS1lOZHdjZWZQTEhQeXBnaEZzVUVUSHJNeHlBdFA1WFR4UnMwdlRwVXJKQjBRcjdEMnd2aVFsRVM1Q0ZpMzNodGFycWk5dWM5MEFuN0NaRGo3d2ZtMi1sUzZobU9vTGQ4N1AyUjRPQzdrWHM3WE9UbHZOTTZZZkZEMldEUkVhc0lRNXNHRjV0TjJvcDBCODVIWGJibm0xREtjdHhwZnJRZGp0UQ?oc=5"
+        }
+      ],
+      "query": "insuficiencia cardíaca"
+    },
+    {
       "id": "de6a8daea29f",
       "title": "Muerte de Maradona: condenaron al doctor Luque a 10 años de prisión - Mendoza Post",
       "published": "2026-12-22T15:36:03+00:00",
@@ -322,6 +322,19 @@
         {
           "name": "Mendoza Post",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2pVXzVMd2RVeDk3RnpfbzhBYlN4NUVBRDNFazVVSHhPQjRvNUtmYlpQcWV5ZlRuNEdVMmd1MjljSGszYXFzZUh0Z0ZodUoybDFPZEN5T1hWTHpfMHRhVl91NFZ3TnVjSXJkV3NSTnd5cXhzaUtpVTllYTdIZm1XUjVNTjF3eGJEYW84T0VEUEJod9IBkgFBVV95cUxNd2pVXzVMd2RVeDk3RnpfbzhBYlN4NUVBRDNFazVVSHhPQjRvNUtmYlpQcWV5ZlRuNEdVMmd1MjljSGszYXFzZUh0Z0ZodUoybDFPZEN5T1hWTHpfMHRhVl91NFZ3TnVjSXJkV3NSTnd5cXhzaUtpVTllYTdIZm1XUjVNTjF3eGJEYW84T0VEUEJodw?oc=5"
+        }
+      ],
+      "query": "insuficiencia cardíaca congestiva"
+    },
+    {
+      "id": "dbf635b3dabe",
+      "title": "Condenan a largas penas de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino en 2020 - Acento",
+      "published": "2026-12-22T15:24:02+00:00",
+      "summary": "Condenan a largas penas de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino en 2020&nbsp;&nbsp;Acento",
+      "sources": [
+        {
+          "name": "Acento",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQWd6VnU0eGV5cFZZeGhCZ0NWa0FPbENITTgyM2x1TWhpSEtsWFZDd3EwRFcxWVAySkZBa1hyNTB0aERuREVtVFlRVG81Mk9vc1pnS1JoWGJwaFRnY1R5blNsUkNxeVptM3RBdmdOMVlySFN1WTZranFMU0ZzUkhtM3k0dlhEWVp0TWVETzlvTjVfUGNQWi1ZYWJoV0FISUVFSlFCY0Y1VDRiYTRzMVhtWVRoYnIxVGVYMmdnTU9QUGIyMjFGa0M2bHBNcnBfQXpHMEJRRGpvMURfdGNsUWhjYUhrd3VaaFpaT2Z2bDdGWGwzMEM5WGlSUjFIQTB4QdIB_gFBVV95cUxPQWd6VnU0eGV5cFZZeGhCZ0NWa0FPbENITTgyM2x1TWhpSEtsWFZDd3EwRFcxWVAySkZBa1hyNTB0aERuREVtVFlRVG81Mk9vc1pnS1JoWGJwaFRnY1R5blNsUkNxeVptM3RBdmdOMVlySFN1WTZranFMU0ZzUkhtM3k0dlhEWVp0TWVETzlvTjVfUGNQWi1ZYWJoV0FISUVFSlFCY0Y1VDRiYTRzMVhtWVRoYnIxVGVYMmdnTU9QUGIyMjFGa0M2bHBNcnBfQXpHMEJRRGpvMURfdGNsUWhjYUhrd3VaaFpaT2Z2bDdGWGwzMEM5WGlSUjFIQTB4QQ?oc=5"
         }
       ],
       "query": "insuficiencia cardíaca congestiva"
@@ -405,19 +418,6 @@
       "query": "insuficiencia cardíaca congestiva"
     },
     {
-      "id": "7210bf8784d4",
-      "title": "El turbulento triángulo amoroso entre Lee Majors, Farrah Fawcett y Ryan O’Neal - Independent en Español",
-      "published": "2026-12-16T17:08:00+00:00",
-      "summary": "El turbulento triángulo amoroso entre Lee Majors, Farrah Fawcett y Ryan O’Neal&nbsp;&nbsp;Independent en Español",
-      "sources": [
-        {
-          "name": "Independent en Español",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQME9JR05rNFJiMThuRnljTmR0MFFNWTNQWklJU0tQNU1URXRic2VLcWpINDEwcDNJUV9WRDViTEozZ0pYd3MxLXUyMVpmbndVNnZzd2xVZWRzLXVPb1EzU1BiYi1pZlJRUlltYmFKUHROZlFHeFllbUNTQ2h3YTJMT0FpTFRHRGFWMEVlU3Z0RnZNQjA5Y3JkcEIyTmQ0Mzl4bkJPRWpXUWN3UUxHWW53?oc=5"
-        }
-      ],
-      "query": "insuficiencia cardíaca congestiva"
-    },
-    {
       "id": "096d3e28228b",
       "title": "Tipos de cambio, tipo de cambio USD/VND hoy, 16 de diciembre: La tendencia alcista del USD está respaldada por dos factores principales. - Vietnam.vn",
       "published": "2026-12-16T02:21:28+00:00",
@@ -455,6 +455,19 @@
         }
       ],
       "query": "insuficiencia ovárica primaria"
+    },
+    {
+      "id": "fd87c6e00b78",
+      "title": "Fallece a los 92 años Frankie Valli, la legendaria voz de The Four Seasons - El Diario de Sonora",
+      "published": "2026-12-22T16:18:13+00:00",
+      "summary": "Fallece a los 92 años Frankie Valli, la legendaria voz de The Four Seasons&nbsp;&nbsp;El Diario de Sonora",
+      "sources": [
+        {
+          "name": "El Diario de Sonora",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEJXNHdDRWxzcF9MM2hHZGpjZzJSeGxOeFdDdjYwcWliLURBUVRoYl9hVmx0VGZwd2JIWExHdnJZQ2w1aVZfdTRXNHZrT0RVNEUwc2VkaHI0MzY0c1Jxc2ViN3gzX1JzX1RRQ0dTZVNpQTZxNi1JTXAxMVdMSFdSU2VGbzhzclFwTDhEdGFIa1Fsa1ZaZGNUUUxqR3NNcnU0RWV6T25ubkFMbUlXdkVITG1nLVlBS0xZeXpMeEtiWQ?oc=5"
+        }
+      ],
+      "query": "insuficiencia respiratoria"
     },
     {
       "id": "db8cc1882690",
@@ -569,19 +582,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0dXRVFkMWp6RFRWcTFuUFdLUlg0MEN1TjJJVU1lVVc0aDhPQ2tIQ1V5ZUt1NnhCQ1VuSXZkX0N6eUtsNnF5ME0ya2xXcGluOEtYNnpPeGVNaGpnQUtrc2tfWnpEOUQzdTk1Q2xNUjJWYm14ZFFUY0Y4NWV5LXFZbjJwem9VaGJTUmJ4Ny1PQ0VGNU9oeU9acVEwMA?oc=5"
-        }
-      ],
-      "query": "insuficiencia respiratoria"
-    },
-    {
-      "id": "1dfa550b69b4",
-      "title": "¿Qué es el coronavirus MERS y cuáles son sus síntomas? - El Universal",
-      "published": "2026-12-22T00:06:30+00:00",
-      "summary": "¿Qué es el coronavirus MERS y cuáles son sus síntomas?&nbsp;&nbsp;El Universal",
-      "sources": [
-        {
-          "name": "El Universal",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjZXRFFwbHA1R2Ryd0w1QlZXbk54dmZqT1FOTVB5M3dYSHhCT2RjeEZXRElPUXV3TzItd0UzSDFoVjJsc1lwVks1QkpxSVpfX1AzVkY1bW1ETzNxN3lOQUhHa0tEN09xSXVXcTBwTlBDZFFVZFJ3MVJXRDJ5WDl6RDZlNVoyejB1Y2FXc0laLVZVbVJBZUVWX0dnNkdPX2xybDc2eUN5Y2VSaXRWdDhvcWdYU242b2YxT19VUFBZMmVpQdIB1gFBVV95cUxNemZoSkdNbllsRXlPX1U2VU4tdzItZ0Y2ZHE5dFlTY1A4UFdVdzV0N2Y1X1AyTERMdHN1Sm1nWkpaS3kxLUxQeEcwRFhleHcyRmpsS1ZPQmh6WWUxYmp4dGhaSjdreDBWdzZUU1lzR0xyN3hqTnZQZTlBeEduQ2hsTlNrRC1jUVcxS3k0dVBlcXc5UmxwQ0JPcDZoWFJ4M2lIYnNEakpvSkhQUVJMblhtd3p5Z1Fmck5SSkQxZkdWM2FabUJPRUw5T3I2cnNwQ21Ub3NUWlNR?oc=5"
         }
       ],
       "query": "insuficiencia respiratoria"
@@ -769,14 +769,14 @@
       "query": "intestino irritable"
     },
     {
-      "id": "8821298d366c",
-      "title": "El uso repetido de antibióticos en la infancia se asoció a más IBS - El Zonda",
-      "published": "2026-12-20T11:15:46+00:00",
-      "summary": "El uso repetido de antibióticos en la infancia se asoció a más IBS&nbsp;&nbsp;El Zonda",
+      "id": "df17d216300a",
+      "title": "El uso repetido de antibióticos en la infancia se asoció a más IBS - Infovallefertil",
+      "published": "2026-12-20T08:41:00+00:00",
+      "summary": "El uso repetido de antibióticos en la infancia se asoció a más IBS&nbsp;&nbsp;Infovallefertil",
       "sources": [
         {
-          "name": "El Zonda",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1ZySHd4Mlk3R3U4OFZUQnoxekVYYkRLaXpuQlZxc3o3ZW1rVUVpdkdMeU5ja2xyd3R4SE1tZGRSNEN4XzdjenNHZlU3WVBIalJtN1FyMVNuMVVtNmgxc3RaRGxuTW9URDNISGI1YkFZMHJ1bDhzWjBxTkNIY19QVjVBckJGWU5hYVAzMHBPVHhTWlJkU0p4VU50aS1CSUZKSWMzc1ZZZmdwdDA?oc=5"
+          "name": "Infovallefertil",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNTBLaUp0elpBV3NvSWlGUHhkVTJGUFg0S2JuVWxjSTgxNjR4UTd6cUljQ0xKd1lRbnpTUVdaekhvN0lBMm00MDUyeDVIN0N3cWdhb0t2QVFiVXctcWRKZmQwbmJtVlR0LTQwMk5MWXFnLW95RkRxWHZKUnZXVERzdDB6WlRCNjBpblpJTEltRDlaWHpNektaTm5JZ25sMngxWUxWUWRQcHlnaHNVUGtr0gGnAUFVX3lxTE1jT2hWYmt4bUREX3dkQUo1ajJZTDY5RW1iR2Fzc1Fad3pUbWk1aXBpMU0xaXZkUjh1R3UyRVUxdzlXR21XdFdXcC1BUU5iQWFoVlVqMWZ1N3Azek96Y203X09GMHg5TDBUcU1aZHhuclE2elh0RG0yOXBhUmk0SmVQX29MSWZHOFhOZ2RvRUh5WEZTVWxFNTVsNXQ1YjV1ZFlGeEVZNm9J?oc=5"
         }
       ],
       "query": "intestino irritable"
@@ -977,6 +977,136 @@
       "query": "laringotraqueítis"
     },
     {
+      "id": "4b3444fa1950",
+      "title": "Avances notables en el tratamiento del cáncer para 2026 - Vietnam.vn",
+      "published": "2026-12-21T10:32:48+00:00",
+      "summary": "Avances notables en el tratamiento del cáncer para 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "ee9b594943b0",
+      "title": "Un análisis de sangre detecta el 89 % de los cánceres colorrectales y podría evitar miles de colonoscopias - El Debate",
+      "published": "2026-12-21T03:25:00+00:00",
+      "summary": "Un análisis de sangre detecta el 89 % de los cánceres colorrectales y podría evitar miles de colonoscopias&nbsp;&nbsp;El Debate",
+      "sources": [
+        {
+          "name": "El Debate",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMW51TGx1WnBfQmlXbzY0b0hMQnQ0clh6Q3NyZGVDMEZjcGxzWWJzWi1EOXUwQWxWNEE1Q3lYZjd5YWhUUVpmRmF6bWd2enY4ek5kUGtReVAxXzlFMXp0RTUyaFl1V0lGWlZuSHdOcEZhZk42dzZxRXVSVkpzTzg3N0g3MlNSaFh0RmgzYjdrWkpKRW1CT25tRm1QUXJGaVF1aGd0SVBfV3hjZU9oajFkVGtBbGtTbjRIQ3BPMVJkeUF5cnBnU1E1SzllN3RMb2tDaFZBdjh5SUhqRnozNGhLVnlLelpJaUVn0gHuAUFVX3lxTE1CLTAyVlhlZWRVeUdHbDJ4SHgxam1KSXpnRTd3VFppY3d5WjNIT3FGYUZCelFnX2tZTzlSSEtQOHVRMU5GU2FhdE1KRUhWX2xvRnNwSXUxOHpEU3YwYmFXVGVKR1FlQ0dBN1MtdmhTQVpWWGcxVXh1eFlyYjlPV2QyeUw2V2NodDJrdzdGakpiWld4M1BKNjJNcEprb1ZPbmt4elQ3X0hCam1xZFJpNGRJV0xIeDkyYjRXTUw1SGFsaE93YUkwQnRxTWh2Y2pfcGYwUEpWUnJkVHJCXzBQSVcxZ3dYaHhIby0yNU9CWGc?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "a0a29a0a1e27",
+      "title": "Los expertos afirman que el cáncer gastrointestinal en etapa temprana se puede curar por completo. - Vietnam.vn",
+      "published": "2026-12-20T03:16:16+00:00",
+      "summary": "Los expertos afirman que el cáncer gastrointestinal en etapa temprana se puede curar por completo.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFzbXdzMWl4em1DdDhfZVBCY3d6a1d5QUktdWtabks2STQyQ0M5dTZJRjJseVJ1bUJ3T1hRTnlLVmM0QkNnRjhFaWUwdnpfUzUya2R6R2R0LXNicjhkMEQyeHB6VVpGeldBR00yVFJHWWx3dXUzSGROVFVlQkdUcy1UT0p3NWxTSVFheXByY0x0Q09NWVRrM1BnZmtJbVZRTWc?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "b2ab54380cb1",
+      "title": "Un nuevo análisis de sangre ayuda a detectar el 89% de los casos de cáncer colorrectal. - Vietnam.vn",
+      "published": "2026-12-19T07:08:36+00:00",
+      "summary": "Un nuevo análisis de sangre ayuda a detectar el 89% de los casos de cáncer colorrectal.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVZYSE5NY0tFV1phUEVEY2xJM3I3WUNFampOQ3RIOUhaTXVpSTZkVW00NjVFS2dqa21GaE9wR2l4Rjh1UkZxWVZZOFRVbWNqWjFJM0NTYmtvNHQ2V0Zzcm51MnRmeUZFUHNiNnlqWTVxcmRYcGlDOHNyaTlfcTNUOVJkUXFhUnBDNFMzdkd3RHB4aDhSS2lsSGZzWEc?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "500f363a6a80",
+      "title": "El Principado avanza en su plan integral contra el cáncer y el refuerzo de la prevención - La Voz de Asturias",
+      "published": "2026-12-18T17:27:35+00:00",
+      "summary": "El Principado avanza en su plan integral contra el cáncer y el refuerzo de la prevención&nbsp;&nbsp;La Voz de Asturias",
+      "sources": [
+        {
+          "name": "La Voz de Asturias",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMlM5OU1mSEtJY00xMWxzbHdpd095SUJzdGtGSTB0SXI2Y0hjR0J5a25BWkdTQXRUbTVZZGNZQWZ5SVhnXzB5XzZwYk1tUGc1Y1JSSk00a3BIRVdWeXJMUldRLTh6Sl9NZjk2WmttXzJGNE02SDV4SXpPdnVSUjZ2Z0hjSkQ2X1NwU2VYRFRXTFVBVERkUlBwMElFdzB2UkQ2TkNLWUFWNWxfa0VPbDZfZy1qSTV2aGp2OE56MHZ1cDdIeFFoZmI4a2Eta21FdzE0QnpWMV81SEFwdVJpTFlsMzkyM1N4bm_SAYMCQVVfeXFMUE1vYWFVeUc0Um14YzFWRERMekozOElUakFjcVZmQkNZLXJmQnh6ZTd4ek5iaXo0V1JBcE05NE9sOUVQWkJHeng0TzZSTUtBUFF0S0VBbk00Y0ROa3FldVJhUDVMbzl5d0lFLUFGcWZDSi1kOEFBX1lsWHdaaTRCcVNXRl9yWFFNd21jam5hOF9zczQ3NWI1T3FpWWZFd2E3b0RJdERFT21xX1Z1RmRPaFB2YWpTNlh2YlI5UzZ6dl9oZUhTc0dOWi1tTXBReHlDWE1MLTVvN2tKM0hDRmFwZDNkdFE3Z19wYU5kekMwcldFajRlYzlVdFVPMXlzeGo2dHMzMA?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "277007c5751d",
+      "title": "Comprender correctamente el VPH es fundamental para proteger tu salud de forma proactiva. - Vietnam.vn",
+      "published": "2026-12-18T05:37:12+00:00",
+      "summary": "Comprender correctamente el VPH es fundamental para proteger tu salud de forma proactiva.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1waW5NSHc3SU5xX3RVU0N1LThHQzlXRFo1c0k1bUFwTVFoQkhRbG9kWXZfalJwbmZKdl9fTHhGeGxsbmk5TWRJN2ItNGh3S2kzNldOSmRHQmdjWlZTLUx6THhMeUtfWHByMFJQcVhxVHpXQVpVWUhVa05n?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "f4043d4b21c5",
+      "title": "Colonoscopia: a qué edad hacerla según existan o no antecedentes familiares de cáncer de colon - 65 y más",
+      "published": "2026-12-18T04:00:00+00:00",
+      "summary": "Colonoscopia: a qué edad hacerla según existan o no antecedentes familiares de cáncer de colon&nbsp;&nbsp;65 y más",
+      "sources": [
+        {
+          "name": "65 y más",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLWNzX00zdFZncl9yQnlfc1hBeHRyZzRfV1R4dlFsLVQ1Ukw2MW84XzZhcE1fME9XTUJjNW5MOUNaX2d6emxPU2ZtUjM4R0pzMVk0N001YUFDcWVvNzZ5dFFYSnJpTF92dzFHQmJiY1hjZmFaYVZTbm9ZLUs3OEcwYk5ySnpHT1NYTEo4elQzWDNpMDJxeVhkdzBzT0ZITVRRQXNRMi02NG5sMWh6dUNwM2c1Q09UazZJaHIyaGlpQ29CZ25Cb3Z3Tk5JRFVRWTI2S0JHNXMyeDd0bURVVERtaENDZXE?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "cccd53613f58",
+      "title": "La Fundación contra el Cáncer de Piel ofrece cerca de 2,700 exámenes de detección en 2026. - The Skin Cancer Foundation",
+      "published": "2026-12-17T20:41:46+00:00",
+      "summary": "La Fundación contra el Cáncer de Piel ofrece cerca de 2,700 exámenes de detección en 2026.&nbsp;&nbsp;The Skin Cancer Foundation",
+      "sources": [
+        {
+          "name": "The Skin Cancer Foundation",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDdVNExLUFpCMTVTVlRITjZwQ250RjVWUWNXY28wYWdrbTlpVVlhdndCQklWYnItcDg0SHBWWnBjQ2Q4UlRyTGE1Q1JITzVhU0dtNWtRVFdXVkRBemFxOVVpdzJuMDMtLW5pVmhkNW01Q09VZ2tqRTc5dTZmdllmbG0yd1pRX3RQelozUU5fUkpRb1NDbDVOOTVzc0lDMlNodUVYbQ?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "1d943e785117",
+      "title": "Junto con los estudiantes de la Universidad Nacional de Vietnam en Hanói, construyamos un entorno escolar libre de humo. - Vietnam.vn",
+      "published": "2026-12-17T10:03:20+00:00",
+      "summary": "Junto con los estudiantes de la Universidad Nacional de Vietnam en Hanói, construyamos un entorno escolar libre de humo.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWU9kQUJ6Z3RCMGI1ZW5tb0ZHWFZzNTBIaFZ2RWRud0FZdm1kTkh3eVY4RFFxandfQzBEeVlrN2VpS1Y5SldnZWwxb1Q3WGRSRkZIM0hweFRRcHlyS2FzYlJiVFZXeVR2TF9WMWVqNmtxRG1iZ1hUeFM3M1p2WnE2cHVDdE45NFdkMVZMQjRsRjJ4VUxQS3VkcXFR?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
+      "id": "93da7763af87",
+      "title": "Cáncer bucal: cómo prevenirlo y detectarlo a tiempo - Canal 9 Televida",
+      "published": "2026-12-17T01:23:14+00:00",
+      "summary": "Cáncer bucal: cómo prevenirlo y detectarlo a tiempo&nbsp;&nbsp;Canal 9 Televida",
+      "sources": [
+        {
+          "name": "Canal 9 Televida",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTm43VXoxT3RBNWtmREhpbjc1QVBqN1prM2tWTWxZNUt2dUtNN2x1ZzY0Yy1TNlJlTV9saERLTVVPLTFzbDN5Q0VMeEdrMklvekczLWY0TFFrVFFxNEUwaEQxUnJBZHktU1RmRXRua2lONEVlemJGN0JYbklOcXpBMkQ4bW5iTkVDQ2hwR0NibklFQU5GalE?oc=5"
+        }
+      ],
+      "query": "lesiones precancerosas"
+    },
+    {
       "id": "8c937629bbb0",
       "title": "Rezdiffra de Madrigal muestra mejoras hepáticas a 2 años en cirrosis - Investing.com España",
       "published": "2026-12-21T13:05:00+00:00",
@@ -988,6 +1118,32 @@
         }
       ],
       "query": "lesión hepática inducida por fármacos"
+    },
+    {
+      "id": "f5eb3079ed28",
+      "title": "Resumen semanal: IN8bio evalúa alternativas estratégicas y recibe un aviso de Nasdaq sobre el precio mínimo de cotización - TradingView",
+      "published": "2026-12-21T11:00:00+00:00",
+      "summary": "Resumen semanal: IN8bio evalúa alternativas estratégicas y recibe un aviso de Nasdaq sobre el precio mínimo de cotización&nbsp;&nbsp;TradingView",
+      "sources": [
+        {
+          "name": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0TzZkWF9kem1jUkEtd0Zmb0g1SHVUOV9xSngtdHFGd1RyX1RQdThtYkVjcTNoUm5BNHpfZGM0dmt1WDBick0wOHhVQTJjX2YzU0lQOWtBN2IwUFcwM0xkc0lya0VjWjNhR05TUjBB?oc=5"
+        }
+      ],
+      "query": "leucemia linfoblástica aguda"
+    },
+    {
+      "id": "61e67a22a7bc",
+      "title": "Madre de Horacio Beamonte, actor con leucemia, pide donaciones para pagar gastos del hospital - TVyNovelas",
+      "published": "2026-12-21T05:10:14+00:00",
+      "summary": "Madre de Horacio Beamonte, actor con leucemia, pide donaciones para pagar gastos del hospital&nbsp;&nbsp;TVyNovelas",
+      "sources": [
+        {
+          "name": "TVyNovelas",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdy0taGxxSEFOVTdBdENXODRNcjFBekEtQTlnal9xMVZ6bnNrQUd3NG1UVURxOVNoU2NISVhPejk3QzBLNTg4T1lqR25rbFlaYzB5bl9EcVlUQVotZGFtSVdkaUdicUlfVTZsb1huaFN5Rm43WGgyb3VHc2cxOUEzUS1RRTI4MjVmUXB4VjZTcWZWS19rNlVycjh3NFBneHZDVnJKQU5JXzVqV3lkSUlweEJMa2QxWjFkem1aY3VyZXF6ei1Q?oc=5"
+        }
+      ],
+      "query": "leucemia linfoblástica aguda"
     },
     {
       "id": "d669061c54e1",
@@ -1016,14 +1172,14 @@
       "query": "leucemia linfoblástica aguda"
     },
     {
-      "id": "9d511e23bb2e",
+      "id": "cda7d375c116",
       "title": "Horacio Beamonte preocupa por su salud; su mamá habla de su evolución y su decisión de 'muerte digna' - El Mañana de Nuevo Laredo",
       "published": "2026-12-18T15:44:46+00:00",
       "summary": "Horacio Beamonte preocupa por su salud; su mamá habla de su evolución y su decisión de 'muerte digna'&nbsp;&nbsp;El Mañana de Nuevo Laredo",
       "sources": [
         {
           "name": "El Mañana de Nuevo Laredo",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONURhTVJkR0hVMVFOOVBTcVg2QmFuczVpSXgtTHVqTDBrb2VPdjhfdnZzQlR4M0JKMFZKOXdGdTA2ckdyTzE0OFdMYUhjX0xETlRGb1lDX1FtOV9IY1pId2JINlhLRjZpcGNCN0pVUXdSMVFNbEZBWU1WaGtMX2xTZ0VsSGJKeFp6eWhpZ09lMmhzZmh5QmZGMjhKLUNpcmFBSW1mQUFWYU9fT045Ml9LVWFlckRrUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRjA4amt6cExqdkxGLUlrRjd6R2dCWXZiTlFzRHdBMDc4YjhJZUNmT19IcWJxRExyLXBoOEZTUkZPS1ZsclRJVU16cmpmNlh1YzJ0UVMtdS1sV1dpNnloMHFuY3phbmVPZEhnYUhuTVlWTUtjMk9iOGx2bXU1MmhaZC1yVUtvWEl3M1A5YnFEZGV6R1JXWDczeWFzNUppODBWMTRLY1JxMnJSSHBnWGxxYU1FY2htMmU3UGJZ?oc=5"
         }
       ],
       "query": "leucemia linfoblástica aguda"
@@ -1068,19 +1224,6 @@
       "query": "leucemia linfoblástica aguda"
     },
     {
-      "id": "4cd7c582c327",
-      "title": "Esté atento a la leucemia aguda si observa síntomas de dolor óseo en niños. - Vietnam.vn",
-      "published": "2026-12-16T03:36:18+00:00",
-      "summary": "Esté atento a la leucemia aguda si observa síntomas de dolor óseo en niños.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHlZNnk2X19kdnJqZXlRa0FfNUNYRFgyYklJY3lPMUtGZ3hkWGhfSDVBOXRyUGVaOFVMSGIwYVk4SWduTUljelZSNFRPZ3lualgtQWlESXh2NGxIQXVyQVFwUGkzeDU2MmhxSEs5enJUenRmTVlTblQ4aEZGTzVpbVR4SEllUHY4LUtFQg?oc=5"
-        }
-      ],
-      "query": "leucemia linfoblástica aguda"
-    },
-    {
       "id": "fbffffe5e7b2",
       "title": "El regalo del tiempo: una promesa de 40 años de Moffitt a los pacientes - Moffitt",
       "published": "2026-12-20T17:26:49+00:00",
@@ -1092,6 +1235,19 @@
         }
       ],
       "query": "leucemia linfocítica aguda"
+    },
+    {
+      "id": "46ad57786ba7",
+      "title": "Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general” - ConSalud",
+      "published": "2026-12-22T16:30:03+00:00",
+      "summary": "Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”&nbsp;&nbsp;ConSalud",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5"
+        }
+      ],
+      "query": "leucemia mieloide crónica"
     },
     {
       "id": "8837bfece509",
@@ -1185,19 +1341,6 @@
       "query": "leucemia mieloide crónica"
     },
     {
-      "id": "ad551fcf3b81",
-      "title": "Cáncer de mama y leucemia: los retos que persisten - PR Noticias",
-      "published": "2026-12-15T23:01:00+00:00",
-      "summary": "Cáncer de mama y leucemia: los retos que persisten&nbsp;&nbsp;PR Noticias",
-      "sources": [
-        {
-          "name": "PR Noticias",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGR2cjh0VDFfZktwRXJJc0lkbWNBbVQyUk51dksycFphNEl0OEhNTzkweXVNZVphMUhEVTRkbjBrdGEtZlV2SmJiOW5rZ0Q3b1VTcHBJVFBRbGhMWDNVQktnd0Y5c0JvaGFISks5VmFmU3dLOHN3Q0JOMUdHYThXYVNTS193VnJIcEJGcNIBjAFBVV95cUxQbGR2cjh0VDFfZktwRXJJc0lkbWNBbVQyUk51dksycFphNEl0OEhNTzkweXVNZVphMUhEVTRkbjBrdGEtZlV2SmJiOW5rZ0Q3b1VTcHBJVFBRbGhMWDNVQktnd0Y5c0JvaGFISks5VmFmU3dLOHN3Q0JOMUdHYThXYVNTS193VnJIcEJGcA?oc=5"
-        }
-      ],
-      "query": "leucemia mieloide crónica"
-    },
-    {
       "id": "93ec189118c0",
       "title": "Enfermedades raras: un desafío común para toda Europa - Radio Latina 107.1",
       "published": "2026-12-18T06:56:19+00:00",
@@ -1258,19 +1401,6 @@
         {
           "name": "Revista Pharma Market",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2FLbEZad1lRU0kyVGxYUGhwbWhaR0xtaTJEMzdvb1VuTG5kQ25LcWtfNU91Q1NzZVBVSEVZd0FRX1MweTMtVUstNTZQWURaWVF4T284VW5sVFYyU0JwQ1ZtdEZCQ1ZUam5GbUxtQ3FySkc0dnlfVlJuYWJNbHpiZlQySEtWS1NtejlOWXU2aXkxdFM2MjlaUW9iQWxoVlJTOWJ6Um1wRXo0YWlsbllUcWN2OVFLN2NhQUxBQzNR?oc=5"
-        }
-      ],
-      "query": "leucodistrofia metacromática"
-    },
-    {
-      "id": "744900096671",
-      "title": "La Farmacia reconoce la apuesta por las EERR en los PAM y muestra sus retos para la nueva legislatura: «Queremos ser parte de la solución - El Globalfarma",
-      "published": "2026-12-16T23:26:00+00:00",
-      "summary": "La Farmacia reconoce la apuesta por las EERR en los PAM y muestra sus retos para la nueva legislatura: «Queremos ser parte de la solución&nbsp;&nbsp;El Globalfarma",
-      "sources": [
-        {
-          "name": "El Globalfarma",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUxUMjUySUpfdUcwMTNtOUVsME5jYTJCMm5nRGF3Mm5nUmliVDdVZGx1RmlFVWg4Tm1qNkhMXzltN2I3U0pwQnlaS0hIMThITFQ4Tm9MVm5nb1pldGlQSmt1NERGS0JXaWV2aVlzNE1WRnQ0eUVaTGQta1dDWVVqZDc0bVhBLU5nVHFJVnl5LWp6X0dUYmRsN3I1TW93TUY3ZUpj?oc=5"
         }
       ],
       "query": "leucodistrofia metacromática"

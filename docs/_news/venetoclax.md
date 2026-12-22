@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>27 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>28 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
 
 ### [Lunsumio (Roche)+lenalidomida mantiene a dos tercios de pacientes sin progresión a 3 años en linfoma folicular](https://news.google.com/rss/articles/CBMi9gFBVV95cUxONmxidlhvNndqNElUNXhJaU9uWC1MSERpOHBORUlyeTdKMkh6UkkxMHZkTzByMDVKRTJZb185RXpVRDNfSk9oa1E0c08wS1V6T2tVTDJJUlBITG1tTUxVdGZnNTlBdnZPMW9jS3I5UmFfNXBNanRNejdIQld2UGxPZkJpV21PUHc0eVgyQm53SnByM3JRWlZkcW9TR0REN01zZGkwT19oV0FkYmhNZHhXV3dscHFNMDNFLVZVRkdZLXRXemJXMmQ1cGdpOHloSnM1LU9HQkQxUGlHV3ByXzlVQ2dJSjJMdlQtR3JTeEcwbjA3VTV0dlE?oc=5)
 

@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Bendamustina con las
 
 ## Noticias relacionadas (50)
 
+### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">leucemia mieloide crónica</span> <span class="news-indication-tag">Leucemia mieloide</span>
+
+<span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
+
 ### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -181,6 +191,16 @@ Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiwwFBVV95c
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [ABC](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMzVoYXdBRXZnU091Y3MtbF9zMEZfVzdCUWZiNTR0ZjRrbExYR1NiNUh3TVZkX21BbTBPR3NLcTJYVi1wcG9lWlFqWnVndjlMTDFVVFVlNWVVUkJhc1FBVXp4a1MtM3BJZXlLUTB1TU5CRjZOd1gxUElWMmtKQ2JtQXE0LXoxVlN2SEJIYVFCVW9DelVsV1hZb0c3VdIBoAFBVV95cUxQaFRTOHBLX2QxeXlxa0stNkxONU9iWDhXQlY2NWxwVGVHRVhEeklubllnZ2RhR3FmQUJ4dlFCVWpiaktDSnM3UEhrUlUwRXpSOGJnNTA0bUF3S3UxTFJzTWxRcUJKRlBKOGpmSi01di1ZYmxBdGdLTExGMHVUU1hEenVVek5sanB4SU5HUDlIdWxFSHIxalN4bktZVXYzdlQ5?oc=5)
+
+---
+
+### [Avances notables en el tratamiento del cáncer para 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [La Kalle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVFLdS1U
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Los Angeles Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDNqVERWRklhY3NlQWx4N0FqbUxqU2ZtNDVMMmZYeDA3YWYyaENMV1U4WVU1QWdSNDB5X1RyRlA3aWc1Y1dfVWlzWlFfbV9fal9pSGZ3YTFVeHVNUmJGVXptSkdCNzY4cGRSU0lJWUVndmNEc2FXdFUxMWttS0x1eGpkMVBzbk90Q0dRQTh6S1AxZUctbHdhQ3VCSFBFNXNjT2o1bEZQTFZ6Z3dDUlJlMC00d0VwVktpcEFFTmhpemZiR29vSTY0QVd1UnByalVGaGFMSXZPcWg1Q05FRTVXbm55VHY1dFhMenByMkl4NA?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVZSZGRZMlh3OHRMVVpuelBsYU9aUVFaSkhxemd2RkZmQmV5dTZ5VldTRndQX3kyNURxdkFFeTFiYmNsQ3c5VW5zLWdreGFnckh0R2sxQmUtd1hJRjBvYmhTZTBsc2MyT2hYamVfS2pkTHNPU081MklkRVpOcEd2aEwyVXVETGZ5c3RxY3VLWQ?oc=5)
-
----
-
-### [TuHURA Biosciences Reports Early Cancer Responses, Sets Sights on 2027 Data](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXNfR3huMUtwLURRQjZkMVlub211cGgwS3MxSzhROC05X0loejRSWXlRQWNCTzJVVnlzcnVtbl81dFFyWkhfRGlVMjdIUDVWMUJLZXhhcS1TOEZyODhiM0xhSGlxWTBpLWJKZnhPLWFDR1o3bm42SExibFpfcTk2a1FzdmxTT3pWYWNKZjZhekxUU08tMmdiUnBITFh6a3k3T1RmUlNTOXQtNTdqVFpQM0dOMGp3dzhEUnV2aEJLVXo4bThwQTFZamkyc1BGLUk?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Relación: “cancer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXNfR3huMUtwLURRQjZkMVlub211cGgwS3MxSzhROC05X0loejRSWXlRQWNCTzJVVnlzcnVtbl81dFFyWkhfRGlVMjdIUDVWMUJLZXhhcS1TOEZyODhiM0xhSGlxWTBpLWJKZnhPLWFDR1o3bm42SExibFpfcTk2a1FzdmxTT3pWYWNKZjZhekxUU08tMmdiUnBITFh6a3k3T1RmUlNTOXQtNTdqVFpQM0dOMGp3dzhEUnV2aEJLVXo4bThwQTFZamkyc1BGLUk?oc=5)
-
----
-
-### [El talco en los cosméticos: ¿qué se sabe sobre su posible vínculo con el cáncer? - Noticias SIN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmFhRmxSbkh0MUowSmNSTGRwUVRJbXhsWUNmdUNBNnpoT3JmT21WSlVzRWQ1T3c0VzdCRUdmc0psNEliWTh6Si1BMG9KRTVrQjNBYXVTZWVzamM2N29uWjBickxiM012S1NGc3c1MUU1X2VZYzEyZmxpNUlXVFVHWVU0cFljZmRBYTl5cDJCTmpsb2VFcTYzcTAzSjd2RnJaUFlseGpQSDRBajJycXfSAbYBQVVfeXFMTzdualhEb0lTZDEwaFBNdzlucTluMlBBUS1vSExzSEFBUVJyTzlkcGtTUlpuUklZeG42N3c2a2pjR0FxLTFqRXhxZ0Jra0o4TlQ0V0E2cEJyV2N3amR0TEdiY0s4NFlaTkhLSFJKam1uaThmd1J0LS1SNGdhQ2FDaFZNVWYtTTRINWx0U3FUZTVZRzd3UkpPYUpIWXFseDQ5bnhsYTZXVnBZLUNLNkFydG5OQndsVXc?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmFhRmxSbkh0MUowSmNSTGRwUVRJbXhsWUNmdUNBNnpoT3JmT21WSlVzRWQ1T3c0VzdCRUdmc0psNEliWTh6Si1BMG9KRTVrQjNBYXVTZWVzamM2N29uWjBickxiM012S1NGc3c1MUU1X2VZYzEyZmxpNUlXVFVHWVU0cFljZmRBYTl5cDJCTmpsb2VFcTYzcTAzSjd2RnJaUFlseGpQSDRBajJycXfSAbYBQVVfeXFMTzdualhEb0lTZDEwaFBNdzlucTluMlBBUS1vSExzSEFBUVJyTzlkcGtTUlpuUklZeG42N3c2a2pjR0FxLTFqRXhxZ0Jra0o4TlQ0V0E2cEJyV2N3amR0TEdiY0s4NFlaTkhLSFJKam1uaThmd1J0LS1SNGdhQ2FDaFZNVWYtTTRINWx0U3FUZTVZRzd3UkpPYUpIWXFseDQ5bnhsYTZXVnBZLUNLNkFydG5OQndsVXc?oc=5)
 
 ---
 

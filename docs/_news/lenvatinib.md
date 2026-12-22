@@ -179,6 +179,16 @@ Fuente: [ABC](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMzVoYXdBRXZnU
 
 ---
 
+### [Avances notables en el tratamiento del cáncer para 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
+
+---
+
 ### [El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales - Gaceta Médica](https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">cáncer</span>
@@ -526,16 +536,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXNfR
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
 
 Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmFhRmxSbkh0MUowSmNSTGRwUVRJbXhsWUNmdUNBNnpoT3JmT21WSlVzRWQ1T3c0VzdCRUdmc0psNEliWTh6Si1BMG9KRTVrQjNBYXVTZWVzamM2N29uWjBickxiM012S1NGc3c1MUU1X2VZYzEyZmxpNUlXVFVHWVU0cFljZmRBYTl5cDJCTmpsb2VFcTYzcTAzSjd2RnJaUFlseGpQSDRBajJycXfSAbYBQVVfeXFMTzdualhEb0lTZDEwaFBNdzlucTluMlBBUS1vSExzSEFBUVJyTzlkcGtTUlpuUklZeG42N3c2a2pjR0FxLTFqRXhxZ0Jra0o4TlQ0V0E2cEJyV2N3amR0TEdiY0s4NFlaTkhLSFJKam1uaThmd1J0LS1SNGdhQ2FDaFZNVWYtTTRINWx0U3FUZTVZRzd3UkpPYUpIWXFseDQ5bnhsYTZXVnBZLUNLNkFydG5OQndsVXc?oc=5)
-
----
-
-### [Un ingrediente presente en algunos cosméticos genera preocupación entre los oncólogos por su posible vínculo con el cáncer](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZV9aYjJWajI0Qzc0SzZsQUVlX2F6QmQ2MTBrUldoT2dVM29ENjVIbVR3WlRWNVc5YUdYN21zS25sTHlEYzJOTl82QkRZdDZLRTBFYS1lcWxsV3ZGdnVfUDh6TTJQSjVsNDRJdTQ5OC1wOFBLMmhPQ0F0dzg3MXd5TzFCOVFzUHFYX25IN1EzYkJrNkVwOHpRMW9JSXgxZW9yNVFuNFhvSkpROTVxQ2NsRHhfd3VYbmZrSk1vVmx5Qnc5Vy1SbnJJWTZzU2FJMEJKazRxWFJOWVlxeWRWNGJ4bTZVREp1ajd2TWY5ZlVWRmJuSHhQYlpB0gGSAkFVX3lxTE80aHBhMnNxTWdhbEJfNHBDdy1ZZEpNOWVyLUxXbTJVMnhsMC1FNlc0dXYydW5jT21KZlNDNTh6UFpoWE1aNTJSSFRTUkFxMWhLUnpiV0lTdjE3aERQSzQtWm01d3NJdTRFWHBrZ2NISVVDbTJGZ3ByRm1RZ0lzcUZmTlYxbzVIYkRETTBTa0Z5eC1hZzdMMGR2UFhHTXZZNzFxMEJfbzBLRjdGNEVlcnFzbVdQa3QtbXM2TXlGa2F4bTZaZ0V6aERuX1ZXOGlFT1NoUFl1NGJlYWYzeUl4dTJ0Nl9BeFQzd1VrVjFKXzBYZ004X1pjdFlMRllYLWtnd0MwOXEwTEVyNkJUMWZxNUltTEE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L3)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZV9aYjJWajI0Qzc0SzZsQUVlX2F6QmQ2MTBrUldoT2dVM29ENjVIbVR3WlRWNVc5YUdYN21zS25sTHlEYzJOTl82QkRZdDZLRTBFYS1lcWxsV3ZGdnVfUDh6TTJQSjVsNDRJdTQ5OC1wOFBLMmhPQ0F0dzg3MXd5TzFCOVFzUHFYX25IN1EzYkJrNkVwOHpRMW9JSXgxZW9yNVFuNFhvSkpROTVxQ2NsRHhfd3VYbmZrSk1vVmx5Qnc5Vy1SbnJJWTZzU2FJMEJKazRxWFJOWVlxeWRWNGJ4bTZVREp1ajd2TWY5ZlVWRmJuSHhQYlpB0gGSAkFVX3lxTE80aHBhMnNxTWdhbEJfNHBDdy1ZZEpNOWVyLUxXbTJVMnhsMC1FNlc0dXYydW5jT21KZlNDNTh6UFpoWE1aNTJSSFRTUkFxMWhLUnpiV0lTdjE3aERQSzQtWm01d3NJdTRFWHBrZ2NISVVDbTJGZ3ByRm1RZ0lzcUZmTlYxbzVIYkRETTBTa0Z5eC1hZzdMMGR2UFhHTXZZNzFxMEJfbzBLRjdGNEVlcnFzbVdQa3QtbXM2TXlGa2F4bTZaZ0V6aERuX1ZXOGlFT1NoUFl1NGJlYWYzeUl4dTJ0Nl9BeFQzd1VrVjFKXzBYZ004X1pjdFlMRllYLWtnd0MwOXEwTEVyNkJUMWZxNUltTEE?oc=5)
 
 ---
 
