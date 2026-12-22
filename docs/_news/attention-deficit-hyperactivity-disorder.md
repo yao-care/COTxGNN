@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre TDAH (attention deficit-hyperactivity disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 36 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre TDAH (attention deficit-hyperactivity disorder). 36 noticias, 11 medicamentos relacionados."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre TDAH (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre TDAH (attention deficit-hyperactivity disorder)?">
-<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>36 noticias</strong> y 9 medicamentos relacionados.
+<strong>TDAH (attention deficit-hyperactivity disorder)</strong> tiene actualmente <strong>36 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,10 +30,12 @@ Esta página reúne las últimas noticias de salud sobre «TDAH» y enumera por 
 <li><a href="{{ '/drugs/biperiden/' | relative_url }}">Biperiden</a></li>
 <li><a href="{{ '/drugs/bupropion/' | relative_url }}">Bupropion</a></li>
 <li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
+<li><a href="{{ '/drugs/clozapina/' | relative_url }}">Clozapina</a></li>
 <li><a href="{{ '/drugs/diazepam/' | relative_url }}">Diazepam</a></li>
 <li><a href="{{ '/drugs/flavoxate/' | relative_url }}">Flavoxate</a></li>
 <li><a href="{{ '/drugs/imipramine/' | relative_url }}">Imipramine</a></li>
 <li><a href="{{ '/drugs/midodrine/' | relative_url }}">Midodrine</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
 </ul>
 </div>

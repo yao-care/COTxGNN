@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Lepra (leprosy). 26 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre Lepra (leprosy). 26 noticias, 7 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lepra (leprosy)?">
-<strong>Lepra (leprosy)</strong> tiene actualmente <strong>26 noticias</strong> y 5 medicamentos relacionados.
+<strong>Lepra (leprosy)</strong> tiene actualmente <strong>26 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,8 +27,10 @@ Esta página reúne las últimas noticias de salud sobre «Lepra» y enumera por
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/aprepitant/' | relative_url }}">Aprepitant</a></li>
+<li><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Bicalutamida</a></li>
 <li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
 <li><a href="{{ '/drugs/rifabutin/' | relative_url }}">Rifabutin</a></li>
+<li><a href="{{ '/drugs/rifapentina/' | relative_url }}">Rifapentina</a></li>
 <li><a href="{{ '/drugs/rifapentine/' | relative_url }}">Rifapentine</a></li>
 </ul>
 </div>

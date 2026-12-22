@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 7 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 7 noticias, 3 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>7 noticias</strong> y 2 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/apomorphine/' | relative_url }}">Apomorphine</a></li>
+<li><a href="{{ '/drugs/rotigotina/' | relative_url }}">Rotigotina</a></li>
 <li><a href="{{ '/drugs/rotigotine/' | relative_url }}">Rotigotine</a></li>
 </ul>
 </div>

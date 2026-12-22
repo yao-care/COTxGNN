@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Bronquitis (bronchitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Bronquitis (bronchitis). 5 noticias, 14 medicamentos relacionados."
+description: "Noticias de salud sobre Bronquitis (bronchitis). 5 noticias, 17 medicamentos relacionados."
 permalink: /news/bronchitis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Bronquitis (bronchitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bronquitis (bronchitis)?">
-<strong>Bronquitis (bronchitis)</strong> tiene actualmente <strong>5 noticias</strong> y 14 medicamentos relacionados.
+<strong>Bronquitis (bronchitis)</strong> tiene actualmente <strong>5 noticias</strong> y 17 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,9 +26,12 @@ Esta página reúne las últimas noticias de salud sobre «Bronquitis» y enumer
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/budesonida/' | relative_url }}">Budesonida</a></li>
 <li><a href="{{ '/drugs/budesonide/' | relative_url }}">Budesonide</a></li>
 <li><a href="{{ '/drugs/cefalotin/' | relative_url }}">Cefalotin</a></li>
 <li><a href="{{ '/drugs/cefazolin/' | relative_url }}">Cefazolin</a></li>
+<li><a href="{{ '/drugs/cefazolina/' | relative_url }}">Cefazolina</a></li>
+<li><a href="{{ '/drugs/ciclesonida/' | relative_url }}">Ciclesonida</a></li>
 <li><a href="{{ '/drugs/ciclesonide/' | relative_url }}">Ciclesonide</a></li>
 <li><a href="{{ '/drugs/cilastatin/' | relative_url }}">Cilastatin</a></li>
 <li><a href="{{ '/drugs/dupilumab/' | relative_url }}">Dupilumab</a></li>

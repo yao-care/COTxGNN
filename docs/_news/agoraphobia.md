@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre agorafobia (agoraphobia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre agorafobia (agoraphobia). 1 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre agorafobia (agoraphobia). 1 noticias, 11 medicamentos relacionados."
 permalink: /news/agoraphobia/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre agorafobia (agoraphobia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre agorafobia (agoraphobia)?">
-<strong>agorafobia (agoraphobia)</strong> tiene actualmente <strong>1 noticias</strong> y 9 medicamentos relacionados.
+<strong>agorafobia (agoraphobia)</strong> tiene actualmente <strong>1 noticias</strong> y 11 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,12 +26,14 @@ Esta página reúne las últimas noticias de salud sobre «agorafobia» y enumer
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/agomelatina/' | relative_url }}">Agomelatina</a></li>
 <li><a href="{{ '/drugs/agomelatine/' | relative_url }}">Agomelatine</a></li>
 <li><a href="{{ '/drugs/alverine/' | relative_url }}">Alverine</a></li>
 <li><a href="{{ '/drugs/clomipramine/' | relative_url }}">Clomipramine</a></li>
 <li><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">Desvenlafaxine</a></li>
 <li><a href="{{ '/drugs/duloxetine/' | relative_url }}">Duloxetine</a></li>
 <li><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Fluvoxamine</a></li>
+<li><a href="{{ '/drugs/olanzapina/' | relative_url }}">Olanzapina</a></li>
 <li><a href="{{ '/drugs/olanzapine/' | relative_url }}">Olanzapine</a></li>
 <li><a href="{{ '/drugs/trazodone/' | relative_url }}">Trazodone</a></li>
 <li><a href="{{ '/drugs/zolpidem/' | relative_url }}">Zolpidem</a></li>

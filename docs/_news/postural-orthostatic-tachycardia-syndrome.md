@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre POTS (postural orthostatic tachycardia syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 3 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 3 noticias, 3 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne las últimas noticias de salud sobre «POTS» y enumera por 
 <ul>
 <li><a href="{{ '/drugs/fenoterol/' | relative_url }}">Fenoterol</a></li>
 <li><a href="{{ '/drugs/iobenguane/' | relative_url }}">Iobenguane</a></li>
+<li><a href="{{ '/drugs/tirosina/' | relative_url }}">Tirosina</a></li>
 </ul>
 </div>
 

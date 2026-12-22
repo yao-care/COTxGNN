@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de vulva (vulvar neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de vulva (vulvar neoplasm). 1 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de vulva (vulvar neoplasm). 1 noticias, 6 medicamentos relacionados."
 permalink: /news/vulvar-neoplasm/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre cáncer de vulva (vulvar neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de vulva (vulvar neoplasm)?">
-<strong>cáncer de vulva (vulvar neoplasm)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
+<strong>cáncer de vulva (vulvar neoplasm)</strong> tiene actualmente <strong>1 noticias</strong> y 6 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,8 +27,10 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de vulva» y 
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/calcipotriol/' | relative_url }}">Calcipotriol</a></li>
+<li><a href="{{ '/drugs/secnidazol/' | relative_url }}">Secnidazol</a></li>
 <li><a href="{{ '/drugs/secnidazole/' | relative_url }}">Secnidazole</a></li>
 <li><a href="{{ '/drugs/terconazole/' | relative_url }}">Terconazole</a></li>
+<li><a href="{{ '/drugs/tinidazol/' | relative_url }}">Tinidazol</a></li>
 <li><a href="{{ '/drugs/tinidazole/' | relative_url }}">Tinidazole</a></li>
 </ul>
 </div>

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre glaucoma"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre glaucoma. 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre glaucoma. 1 noticias, 4 medicamentos relacionados."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre glaucoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre glaucoma?">
-<strong>glaucoma</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>glaucoma</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «glaucoma» y enumera 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/cabergolina/' | relative_url }}">Cabergolina</a></li>
 <li><a href="{{ '/drugs/cabergoline/' | relative_url }}">Cabergoline</a></li>
+<li><a href="{{ '/drugs/rivastigmina/' | relative_url }}">Rivastigmina</a></li>
 <li><a href="{{ '/drugs/rivastigmine/' | relative_url }}">Rivastigmine</a></li>
 </ul>
 </div>

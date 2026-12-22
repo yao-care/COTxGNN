@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre neurosis (neurotic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre neurosis (neurotic disorder). 4 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre neurosis (neurotic disorder). 4 noticias, 4 medicamentos relacionados."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre neurosis (neurotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
+<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «neurosis» y enumera 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/agomelatina/' | relative_url }}">Agomelatina</a></li>
 <li><a href="{{ '/drugs/agomelatine/' | relative_url }}">Agomelatine</a></li>
 <li><a href="{{ '/drugs/alverine/' | relative_url }}">Alverine</a></li>
 <li><a href="{{ '/drugs/vortioxetine/' | relative_url }}">Vortioxetine</a></li>

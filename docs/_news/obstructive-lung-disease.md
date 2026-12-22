@@ -1,37 +1,46 @@
 ---
 layout: default
-title: "Noticias sobre EPOC (obstructive lung disease)"
+title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 20 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 21 noticias, 3 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
-# Noticias sobre EPOC (obstructive lung disease)
+# Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>20 noticias</strong> y 2 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
+<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>21 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar obstructiva crónica» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/adrenalina/' | relative_url }}">Adrenalina</a></li>
 <li><a href="{{ '/drugs/epinephrine/' | relative_url }}">Epinephrine</a></li>
 <li><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Norepinephrine</a></li>
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
+
+### [En condiciones de frío intenso, las personas con enfermedad pulmonar obstructiva crónica (EPOC) se enfrentan al riesgo de insuficiencia respiratoria y muerte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+2026-12-21
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
+
+---
 
 ### [Airfield Bio debuta con una ronda Serie A biotech de 285 millones para un fármaco contra la EPOC](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVNJeW11OFBnNWctd2toRW8yTnp4WmtFY2RyT3BBOTUyaTlBUVUwTGNzTE1yRnBoN1FaWEl4SnRadktwb0xoUW9HTmNtNVgxVElxWlVET1RDRnFIYUduVG02d2VCWmpqQmdZb3VYdnlFVUtrQ3lUTER6NWc4UXdYOVBB?oc=5)
 

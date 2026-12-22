@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 13 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre ojo seco (dry eye syndrome). 13 noticias, 7 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre ojo seco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>13 noticias</strong> y 5 medicamentos relacionados.
+<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>13 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,7 +26,9 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/acetilcisteina/' | relative_url }}">Acetilcisteina</a></li>
 <li><a href="{{ '/drugs/acetylcysteine/' | relative_url }}">Acetylcysteine</a></li>
+<li><a href="{{ '/drugs/cisteina/' | relative_url }}">Cisteina</a></li>
 <li><a href="{{ '/drugs/cysteine/' | relative_url }}">Cysteine</a></li>
 <li><a href="{{ '/drugs/phenol/' | relative_url }}">Phenol</a></li>
 </ul>

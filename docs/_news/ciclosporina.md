@@ -1,0 +1,258 @@
+---
+layout: default
+title: "Noticias sobre Ciclosporina"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud relacionadas con Ciclosporina. 7 indicaciones predichas."
+permalink: /news/ciclosporina/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre Ciclosporina
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre Ciclosporina?">
+<strong>Ciclosporina</strong> tiene actualmente <strong>17 noticias</strong> y 7 indicaciones predichas.
+</p>
+
+<div class="key-takeaway">
+Esta página combina las indicaciones predichas por IA para Ciclosporina con las últimas noticias de salud. Las indicaciones resaltadas en naranja cuentan con cobertura informativa reciente.
+</div>
+
+<div class="drug-info-card">
+<strong>Información del medicamento</strong>
+<ul>
+<li><strong>Nivel de evidencia</strong>: L5</li>
+<li><strong>Indicaciones predichas (7)</strong>:<ul>
+<li>Enfermedad granulomatosa crónica autosómica recesiva (granulomatous disease, chronic, autosomal recessive)</li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 aneurisma cerebral</span></li>
+<li>colobomatous microphthalmia-rhizomelic dysplasia syndrome</li>
+<li>congenital ichthyosiform erythroderma</li>
+<li>fetal erythroblastosis</li>
+<li>brachydactyly-syndactyly syndrome</li>
+<li>prolapse of lacrimal gland</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/ciclosporina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
+</div>
+
+## Noticias relacionadas (17)
+
+### [El tabaco y la postmenopausia elevan el riesgo de sufrir un aneurisma cerebral - El Norte de Castilla](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVWlLSERVdzE4WXpHNFhtbV9sUnRzQXB4Qng5TWxxMUVMQkVXV0FvOE5QLWpVcHU5U180QmhqWmdwR0xtWWVKejlhWDFOVXVEZ0QzNm5aZmh5V29zdzBPS2Q0ZXRpVUF4TlI4cXNfZUZ4aTMxUGVjZUlmUTFlTGNHWndmWFYtS0phSlQ4YWloZ21HTWlsbWZoeS13dWFBSWxwTHZwMTRKSlRKamRESzdQeHkzTl9zb1BBcHdIYkdMdHprZURid3loOW44UzdvZ1poOEJ3OFo0bmozLXR6THBrNmRpaVAza0RpY3ItRmE5R3jSAfYBQVVfeXFMUHd3WVpQakhvSFo3eGhYeXVyOEVjeXNIZkRBWmNtRmdlenQ2MzhIWXpiZ2ZiSEVDb0c0NEk0RlQwcTAwUURjVEZkTk5EUjlUaV9GQTk5anc5UlJIMkI3ZHRJb1RIR3htd3dvbzlHUk1VQXRWSFNEWWpGM19MVUsxb3JSR0RHdEFUYnNwclA1NS1sSzVVYTJSN09fTmdCemNEd2JjMk5ValA3d0VRYVFoWGhOTEhKUkpnYnhZc2Zxa0Z1RGt2dVBhV2p1cGR3SXNCSWxHZHJTTFFfN2c4bzRYVnhHLWRYczNTN3gwRGh0UGVCMGk3aExn?oc=5)
+
+---
+
+### [El Clínico de Valladolid lidera un estudio sobre 'stents' que han revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5)
+
+---
+
+### [Jujuy hizo historia con una cirugía de alta complejidad por un aneurisma cerebral - Qué Pasa Jujuy](https://news.google.com/rss/articles/CBMivwFBVV95cUxOczdWSGYzZFVNQUdIcllaVXd3enNUTXlqOTJHX1ZtemVfQldKZDZuUEphTXB3dzBnLW9ja21oRTB4VGdERC1DZTJnS3JCeHdkcFcxSjNkMFFvSFAxZVZldGt5dXo4dGVJcU5CWHllUm96aVg5VlFBM2o3bEdzaTF4c0JmdllzNnRicHZwMEF5Vnd1bktnd0pqYlJ1WWVndmFDZnJvZ0RFOHlJM2xCWHRLeTNQN3k2UGltT3kyMENGMA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Qué Pasa Jujuy](https://news.google.com/rss/articles/CBMivwFBVV95cUxOczdWSGYzZFVNQUdIcllaVXd3enNUTXlqOTJHX1ZtemVfQldKZDZuUEphTXB3dzBnLW9ja21oRTB4VGdERC1DZTJnS3JCeHdkcFcxSjNkMFFvSFAxZVZldGt5dXo4dGVJcU5CWHllUm96aVg5VlFBM2o3bEdzaTF4c0JmdllzNnRicHZwMEF5Vnd1bktnd0pqYlJ1WWVndmFDZnJvZ0RFOHlJM2xCWHRLeTNQN3k2UGltT3kyMENGMA?oc=5)
+
+---
+
+### [Hito en el NOA: médicos de Jujuy concretaron una cirugía exitosa por aneurisma cerebral - Somos Jujuy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpYSlZpQ3M5MlZGaE1lWjhpVUJSdXpEbEpocDhPaFpNZGJBLVF4aFlXbGpuLURfal94RUJKMTlHeDVzTVhGNS1Mb3hUZVZGMm8xQjRfS3hTOE9LcW1uZkJTYlhLeHJDQ0UwNEkwalZUYzBTbGZuaGhYSkVhVGVuaHVYQzZZRHFZOHhkdG9Bc1dDS3lBUmdGUWR0emlXWWt3cW9lOU1aQU1iWnc5THAtZVQxWlJLWm0y0gG-AUFVX3lxTE1mUEoyTUFrMHFfNHJDSlJfVWdpNGtQdnlvWlRPeWF6THRRSTRMY3AyM1E4ODNZQXVQTEVNMVg1LVNXZ01BWTFDcWE5RTM5QVA0dE5TTm1ZOFBFTmNlejg3WEgzVzBQWFhIdXRfSkRNOWpqUTJiQ2o1dHlMQ09ZVk5FMEFTWm9VTHduRWg4dG1RWkI5Rk5lY1dKOU5vWjBYeGZVWUtFLWZnT3YwQnRyX2pCYVpjRHRHZEFfLWlrOHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Somos Jujuy](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpYSlZpQ3M5MlZGaE1lWjhpVUJSdXpEbEpocDhPaFpNZGJBLVF4aFlXbGpuLURfal94RUJKMTlHeDVzTVhGNS1Mb3hUZVZGMm8xQjRfS3hTOE9LcW1uZkJTYlhLeHJDQ0UwNEkwalZUYzBTbGZuaGhYSkVhVGVuaHVYQzZZRHFZOHhkdG9Bc1dDS3lBUmdGUWR0emlXWWt3cW9lOU1aQU1iWnc5THAtZVQxWlJLWm0y0gG-AUFVX3lxTE1mUEoyTUFrMHFfNHJDSlJfVWdpNGtQdnlvWlRPeWF6THRRSTRMY3AyM1E4ODNZQXVQTEVNMVg1LVNXZ01BWTFDcWE5RTM5QVA0dE5TTm1ZOFBFTmNlejg3WEgzVzBQWFhIdXRfSkRNOWpqUTJiQ2o1dHlMQ09ZVk5FMEFTWm9VTHduRWg4dG1RWkI5Rk5lY1dKOU5vWjBYeGZVWUtFLWZnT3YwQnRyX2pCYVpjRHRHZEFfLWlrOHc?oc=5)
+
+---
+
+### [Hito médico en el Hospital Pablo Soria: hicieron la primera neurointervención por aneurisma cerebral del NOA](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjBqcGZVejdsY0xFSzVCVVB0Ty1XZHNQZnFCc2tYcTR5bnRnQW1UaFFuLVB1OUdMS0t2bnZVNUFWaVZSYk1uMnFhcFNVZGxDbGgyS1dPYnRrMFhPa3F4V212TWkycWRaSVJ5Wi00dGh3Vk5zS2dlREVVZFhVd0FtVGtDc1JCRlpaLXZyVlcya1EzZGJoa3NUQXpobzVfbE5hV2hsSFNHSjRhZTdkSFRjbEdoYnNFLVBvRF9FUzFWeUIya3lxXzJiRjM3bEVCQmlK?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [PalpaláInforma](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcjBqcGZVejdsY0xFSzVCVVB0Ty1XZHNQZnFCc2tYcTR5bnRnQW1UaFFuLVB1OUdMS0t2bnZVNUFWaVZSYk1uMnFhcFNVZGxDbGgyS1dPYnRrMFhPa3F4V212TWkycWRaSVJ5Wi00dGh3Vk5zS2dlREVVZFhVd0FtVGtDc1JCRlpaLXZyVlcya1EzZGJoa3NUQXpobzVfbE5hV2hsSFNHSjRhZTdkSFRjbEdoYnNFLVBvRF9FUzFWeUIya3lxXzJiRjM3bEVCQmlK?oc=5)
+
+---
+
+### [Inédita cirugía por aneurisma cerebral en el Pablo Soria - El Submarino Jujuy](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1lCWVZpM3B4NXVIbHd0M1NqQjd6WmZ6Ti1VQzJvRHdkdzExRy1wZ2lOeEdFbzhnZEJ1M29KQzVkeG5YemxnWjVFaU14VzZtbDBHeFljb1FHeTRTQTM5Q3JITFBEOGlFLXZBSTdza3hUWjRVWEhzUGYzNXE2WWpObGprTU1uVHNWWmYyenZiVVM0Vk3SAZgBQVVfeXFMUDRqTTcxMEp4Q1pTSWhkQnNIY0NOU3hpZ2E1aGVZYzNkQ1k3MmZPSEVYYWVMdFV2N2NQT2FPbTZaa3dnSm55dVZBcnphSnVCRTEwQWlVWlFYRnlZczFETWhoRUs1YTJwUzhNSzhCMEhnT0M2WFl4UXJkR21SMnllZmFCUUhjMjNVaV92Umh1VEU5S28zS0MwT2k?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [El Submarino Jujuy](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN1lCWVZpM3B4NXVIbHd0M1NqQjd6WmZ6Ti1VQzJvRHdkdzExRy1wZ2lOeEdFbzhnZEJ1M29KQzVkeG5YemxnWjVFaU14VzZtbDBHeFljb1FHeTRTQTM5Q3JITFBEOGlFLXZBSTdza3hUWjRVWEhzUGYzNXE2WWpObGprTU1uVHNWWmYyenZiVVM0Vk3SAZgBQVVfeXFMUDRqTTcxMEp4Q1pTSWhkQnNIY0NOU3hpZ2E1aGVZYzNkQ1k3MmZPSEVYYWVMdFV2N2NQT2FPbTZaa3dnSm55dVZBcnphSnVCRTEwQWlVWlFYRnlZczFETWhoRUs1YTJwUzhNSzhCMEhnT0M2WFl4UXJkR21SMnllZmFCUUhjMjNVaV92Umh1VEU5S28zS0MwT2k?oc=5)
+
+---
+
+### [Jujuy realizó por primera vez en el NOA una compleja cirugía invasiva por aneurisma cerebral - Página Central Jujuy](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0VjOGc3R19Bdzl5MXdvUFo1R0JLYjhVU3A0dXI5aGxWTmVqQm5zSWZYX0NhTHplX1VNalZpUEs1ck5LazY3R2s3SnBsYkxnd3Q3RHpXeUtPWmJqekszMGY2eV9oOG1rRThjQ2tnNTNzT2tzQVdsTzZWSXJkMGpDWTJxN1preUp2NHZ0MllvRjk3ek1UZ0E1UkxabVBBVFVVcDVIekp1TEVNNTBXeUowRmVfN3ZXMVR0Nm05S0JFYlVuVlVOVkM4MnJ3ZzTSAdIBQVVfeXFMTzNSMXhUU0VSdTNZMjFWYWlkRi01NzhJTC1NWkJpVHdfRmVnWFU3dGVmOXhUaFBCSWt6U0JyV3FhQlNLRlZ5WXJLa3RJZ3F5dm9NYTlFTXFWTnJCRmtDNnFVTlMxb2xkQ1hjX3dVRW5JYjZrQk9KT1lFbDBabHJlWnBWbTdOdVFJZVdYYkdEdUdOMkxNaHpkZ29kRmtDd1NBSnhCUDBycDFocTVXS3NDZ3pocE1nU3BVQTY0dnk0c0pPQkVMSWk5OV9NU1NJYWF5SjVB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Página Central Jujuy](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ0VjOGc3R19Bdzl5MXdvUFo1R0JLYjhVU3A0dXI5aGxWTmVqQm5zSWZYX0NhTHplX1VNalZpUEs1ck5LazY3R2s3SnBsYkxnd3Q3RHpXeUtPWmJqekszMGY2eV9oOG1rRThjQ2tnNTNzT2tzQVdsTzZWSXJkMGpDWTJxN1preUp2NHZ0MllvRjk3ek1UZ0E1UkxabVBBVFVVcDVIekp1TEVNNTBXeUowRmVfN3ZXMVR0Nm05S0JFYlVuVlVOVkM4MnJ3ZzTSAdIBQVVfeXFMTzNSMXhUU0VSdTNZMjFWYWlkRi01NzhJTC1NWkJpVHdfRmVnWFU3dGVmOXhUaFBCSWt6U0JyV3FhQlNLRlZ5WXJLa3RJZ3F5dm9NYTlFTXFWTnJCRmtDNnFVTlMxb2xkQ1hjX3dVRW5JYjZrQk9KT1lFbDBabHJlWnBWbTdOdVFJZVdYYkdEdUdOMkxNaHpkZ29kRmtDd1NBSnhCUDBycDFocTVXS3NDZ3pocE1nU3BVQTY0dnk0c0pPQkVMSWk5OV9NU1NJYWF5SjVB?oc=5)
+
+---
+
+### [Por primera vez en el NOA, en Jujuy se realizó una intervención por aneurisma cerebral - Todo Jujuy](https://news.google.com/rss/articles/CBMitgFBVV95cUxORVNBd0pnZ2RjMWQ0MFNiNHUwb2ppU05DbnRRb2cwcHNpNW9hOWRWU1hNeXdmSGFldXB1N2NGT0FPeVZKRDVRSEQ1MVYwWEtMVXhXSk1ySE5WRGU4MlZCaTBCenlzS3pqX1BBcTB5Wm9lMml5b254TTU5T1VTWnotaW1sbXd0T3lyS2dnSEMzNEg0WFFONWNpWkxnU3pwWk4xQ0NISzhLQVJwc09XcS1jcVowVWVVZ9IBuwFBVV95cUxOY29yTDlhM3VybzB5X3Y1SzFQX2g3dEtsTUxrdU13Zl9rQWMtUy1pM09pVXVMQmU1eVRfNnBSbXVTOFhlSkV2VFB2VVBUbGwyVnQ1NFhhTUxxbnlKU20xamhDVHdOX2JOV19SUmNRdUtTV2xQYVJGN1JQVjR6S2RLUEhMeFhLQUJmUHVaTHBIMWFoTFVzUzBmTnVKMUNnZFVKREdDUnBJQ01BaVc4eWhVYU9pWkJfNmhYcjdF?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Todo Jujuy](https://news.google.com/rss/articles/CBMitgFBVV95cUxORVNBd0pnZ2RjMWQ0MFNiNHUwb2ppU05DbnRRb2cwcHNpNW9hOWRWU1hNeXdmSGFldXB1N2NGT0FPeVZKRDVRSEQ1MVYwWEtMVXhXSk1ySE5WRGU4MlZCaTBCenlzS3pqX1BBcTB5Wm9lMml5b254TTU5T1VTWnotaW1sbXd0T3lyS2dnSEMzNEg0WFFONWNpWkxnU3pwWk4xQ0NISzhLQVJwc09XcS1jcVowVWVVZ9IBuwFBVV95cUxOY29yTDlhM3VybzB5X3Y1SzFQX2g3dEtsTUxrdU13Zl9rQWMtUy1pM09pVXVMQmU1eVRfNnBSbXVTOFhlSkV2VFB2VVBUbGwyVnQ1NFhhTUxxbnlKU20xamhDVHdOX2JOV19SUmNRdUtTV2xQYVJGN1JQVjR6S2RLUEhMeFhLQUJmUHVaTHBIMWFoTFVzUzBmTnVKMUNnZFVKREdDUnBJQ01BaVc4eWhVYU9pWkJfNmhYcjdF?oc=5)
+
+---
+
+### [Médicos de Jujuy realizaron exitosa cirugía por aneurisma cerebral - El Tribuno de Jujuy](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDBWS2dMTVZ3ay1NNFhDcnhsSEtITXltRVY4di03ZzY1U3htRl85TVowTHNWUVZWNkdRbHBzTVF0d2N0Tjl2TXRTY1B2THZIdEpsdXN0Uy1sVXA1VUJQeWFHTG5RMGs0RU9fX3Y0bFRwem42Zk5OVEJMR21ENDRNdFZubjZKNGc0M0NMLXZ0RVh6Y1drZUxVb1Q3OEN4T1VyQUk3VEFEOGVFak9FeHB0TlNQYW1KakFpMkZDSEhKbG0tUlRPcmRGbTN4ZEZIQWvSAdQBQVVfeXFMT1o5ckRFZEhnTXpRVzdOSWFFSDF2Z18wTExLR09ObWFRNUNBT3AtM256VjBacm94OVJ1VEM4Yngxam5yVFVsZXJWWE5rWDZ4cHlVZlhvVUFMSVMydjZBNVY3bVdfNjJXWTZ0bmFKM1FOXzItR2NyS2NMaGtUNXQ1WlQwZWJUTERSazdZTkV2ZnVWN2swOWpkNERfWDdtbHUtYkxUdlhXVmp0NkVTanFhZ2JCZGRUNXNnZXJQSXAyUXotT2w1SFdORTFKeTBQdjlMZ09zX2Y?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [El Tribuno de Jujuy](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMDBWS2dMTVZ3ay1NNFhDcnhsSEtITXltRVY4di03ZzY1U3htRl85TVowTHNWUVZWNkdRbHBzTVF0d2N0Tjl2TXRTY1B2THZIdEpsdXN0Uy1sVXA1VUJQeWFHTG5RMGs0RU9fX3Y0bFRwem42Zk5OVEJMR21ENDRNdFZubjZKNGc0M0NMLXZ0RVh6Y1drZUxVb1Q3OEN4T1VyQUk3VEFEOGVFak9FeHB0TlNQYW1KakFpMkZDSEhKbG0tUlRPcmRGbTN4ZEZIQWvSAdQBQVVfeXFMT1o5ckRFZEhnTXpRVzdOSWFFSDF2Z18wTExLR09ObWFRNUNBT3AtM256VjBacm94OVJ1VEM4Yngxam5yVFVsZXJWWE5rWDZ4cHlVZlhvVUFMSVMydjZBNVY3bVdfNjJXWTZ0bmFKM1FOXzItR2NyS2NMaGtUNXQ1WlQwZWJUTERSazdZTkV2ZnVWN2swOWpkNERfWDdtbHUtYkxUdlhXVmp0NkVTanFhZ2JCZGRUNXNnZXJQSXAyUXotT2w1SFdORTFKeTBQdjlMZ09zX2Y?oc=5)
+
+---
+
+### [Avance en la salud pública: médicos del Hospital Pablo Soria operaron un aneurisma cerebral sin abrir el cráneo - La Voz de Jujuy](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLTl2TkhnOTVIUzg0OTY3VDJpODhvRGlGQ1hjMVBFcVFjQW5TUFdQempNZDNPMUVoMzZUSFFVWWMxZ2R6MHZGLXFGZmJkZUFxSnpJTEs5bVoyY05RNlpqZWQ1a3ZsQVBoODYyZW5xbVNRdjBucE4xeFZjZHNHWFR6emZianlqdUtjVUVsYk9USHhlWVN4bG80Z2tXTjlfN0hSOVdHbnhVcEhvRm96OFA3TkN1S1lYT2o0WVQxRlBzSG9Ud1d0QzFwSmV0NHptMDdYQWdjaG5FZGVvbVRmNUx4NjFB?oc=5)
+
+2026-12-18 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [La Voz de Jujuy](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLTl2TkhnOTVIUzg0OTY3VDJpODhvRGlGQ1hjMVBFcVFjQW5TUFdQempNZDNPMUVoMzZUSFFVWWMxZ2R6MHZGLXFGZmJkZUFxSnpJTEs5bVoyY05RNlpqZWQ1a3ZsQVBoODYyZW5xbVNRdjBucE4xeFZjZHNHWFR6emZianlqdUtjVUVsYk9USHhlWVN4bG80Z2tXTjlfN0hSOVdHbnhVcEhvRm96OFA3TkN1S1lYT2o0WVQxRlBzSG9Ud1d0QzFwSmV0NHptMDdYQWdjaG5FZGVvbVRmNUx4NjFB?oc=5)
+
+---
+
+### [Aneurisma cerebral roto: ¿cuándo recurrir a la microcirugía o al tratamiento endovascular? - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVZdFd6X3N5OTNac0h4QnJGNjV3RDM2NHRENE12bGhJT0tud0gwTERVbkpXVkpVUmpDTjh1cFNKUWcwWFgwZkxfWHBqTUExYkpoWXVNWkJpcUhBazlId09PQTM2b0dkdnNybDVRbDlYTThsQTZ5OXlNNU9sN3JEVXhNRGVHNEY4NU0zWm9rRldBYndDdGFQVHpZVXRCSng1YXpFdHRnVGlGSWRERjV6eVhfYUpNMmJQNE1IM2l1MFBWTll4XzNjaEFzajNNRTROQ2lGZUg5b203aVBaOHlmOdIB5gFBVV95cUxOUTRjT3NrdzVhRlFpZkhETzZaZERfNE5EMzRjYkt0WmVvSVJhZTBQTUE4cWZPZTdwMGRZTDNRZFZPSmdnQV9FblZHcXI3Z2ZLUjJHYm9JaEVqbW1faXNxNWZYOEZUTFlyR3RETWpFcU43NC1JckgyQm9Obk9kT3R6b0lERXlmUXo3NDdocWRhdnlzcVFTMEs5MHFHaEZaRzc2OVdHemkwa2V1TU5MUVV2S21mX1lwUjJYYkZpTUV1czZvaEZTQVdyWXpNdTBHX1AwZVR5Sjh4aXJ5aE1fRnNiRThNSXlJQQ?oc=5)
+
+---
+
+### [Penélope Cruz revela que temió morir durante el rodaje de ‘La bola negra’ por posible aneurisma cerebral - El Universo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMXpkU0cwMFFDaVFQa2hGR2JvTkV6NFR5U1pfaTZycFdtOXNfd1lKRFd4RXlBbEM4WkFLTU4tT0FOZi1RQU1OMHRwRnQ4QW1mcmtvdlIyNlBLWjh0QkJBVGZzVXV2UWNURHBxUERLeHd1cm5CVEQ5UlBsWTM1SE4wRTdtalVpdE02eXZyeGlCYnJRcUUydGZmc2FHSldLRTgxb0EyYkJ5NUoxX1RfazV6aHkyNHA1ckJNeFB1cnYzQ21mb3dBY2pDeHdMOUhTLUN0VkxVQTJNMV9kZlBrUFNuNy1fRXdmSGRCNkJCNldB0gGCAkFVX3lxTFBOVnk4bWoxVTNackVsUzVkNE5oUmhkLTRhU2NxTVQ0TEJuaUhsQ0kzaW1Ncm5zdUI2NktQV0U4NjZ1Wll3NGRlVzh6eU00QW9BSWFHc1B6YVZ3cVNJd3duLUtiUGlPYlgxNjNKajluZDhXVWFzblMwbUJjb2ZlRlBadVRkRFN4cGU2OF9YSE83VmlrYmFLVUFJSGZLalZjYThOSlpZSWNJYmNsZjNEQVFrSWI2MkEtMFpjUVJzbkE4eG1JZjRVYnZFMnBRTy0yNHkxc3d4QTJIR2RrQkFGRWF5UEVoVjJ2Wm9RMHJzZWF6MUJIM2tRMWRvWG5wNjZKWnN0UQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [El Universo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMXpkU0cwMFFDaVFQa2hGR2JvTkV6NFR5U1pfaTZycFdtOXNfd1lKRFd4RXlBbEM4WkFLTU4tT0FOZi1RQU1OMHRwRnQ4QW1mcmtvdlIyNlBLWjh0QkJBVGZzVXV2UWNURHBxUERLeHd1cm5CVEQ5UlBsWTM1SE4wRTdtalVpdE02eXZyeGlCYnJRcUUydGZmc2FHSldLRTgxb0EyYkJ5NUoxX1RfazV6aHkyNHA1ckJNeFB1cnYzQ21mb3dBY2pDeHdMOUhTLUN0VkxVQTJNMV9kZlBrUFNuNy1fRXdmSGRCNkJCNldB0gGCAkFVX3lxTFBOVnk4bWoxVTNackVsUzVkNE5oUmhkLTRhU2NxTVQ0TEJuaUhsQ0kzaW1Ncm5zdUI2NktQV0U4NjZ1Wll3NGRlVzh6eU00QW9BSWFHc1B6YVZ3cVNJd3duLUtiUGlPYlgxNjNKajluZDhXVWFzblMwbUJjb2ZlRlBadVRkRFN4cGU2OF9YSE83VmlrYmFLVUFJSGZLalZjYThOSlpZSWNJYmNsZjNEQVFrSWI2MkEtMFpjUVJzbkE4eG1JZjRVYnZFMnBRTy0yNHkxc3d4QTJIR2RrQkFGRWF5UEVoVjJ2Wm9RMHJzZWF6MUJIM2tRMWRvWG5wNjZKWnN0UQ?oc=5)
+
+---
+
+### [Penélope Cruz revela que temió morir durante el rodaje de 'La bola negra': "Creía que tenía un aneurisma cerebral" - Noticias de Gipuzkoa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFRpdTdsbzEwaU9KUm5tcjBwX0xTYUNaaW1tN3pwRmpoRkxjajdXcFlsRll6QmNyVDdmZFdXQXBlMVJOdm5VbmlVd0tyZTREQWJ3NzhEaXNGRFpZQWVLbkd6ZTl6V09QVWlSQ0QzNU5Gc2tJQzRrcWlSRkFTVkxfTlo3OGtvcG4xQzFTaTc0bTZ0TExUcnNVWFM2V18tTWhJa1BwamVxWjRoUzhaRmEybTZnWVRHNUFaTmQ4SDZZWS1rdDd3SVhxdDlGTjc1eDTSAdQBQVVfeXFMTlgwNHNlZkVDTklEelp5cmRHZmEtUnpxODljV0ItblI1Ql93d1h5dl9qc3Q4OEFZTmNpWkRWVXZaOHpOY1FkWE5rbl9nUDRUT1JJRXlKS1ZpZF94VjlReks0U0R0bFc4YmNjdXRNSzBraERyek1jOFg2QXdCSXNpUkkwd1AzQTdnNlNtbEhoNVFRWmRiaFlWSERGdngtc2E1cVh1NDJwT2huM2F0d0pUd2E4UmtZRjROVTFCb1JuZ0dYaWJ6NnVFaDlOZk9fMWtQbjZMOFU?oc=5)
+
+2026-12-15 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Noticias de Gipuzkoa](https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFRpdTdsbzEwaU9KUm5tcjBwX0xTYUNaaW1tN3pwRmpoRkxjajdXcFlsRll6QmNyVDdmZFdXQXBlMVJOdm5VbmlVd0tyZTREQWJ3NzhEaXNGRFpZQWVLbkd6ZTl6V09QVWlSQ0QzNU5Gc2tJQzRrcWlSRkFTVkxfTlo3OGtvcG4xQzFTaTc0bTZ0TExUcnNVWFM2V18tTWhJa1BwamVxWjRoUzhaRmEybTZnWVRHNUFaTmQ4SDZZWS1rdDd3SVhxdDlGTjc1eDTSAdQBQVVfeXFMTlgwNHNlZkVDTklEelp5cmRHZmEtUnpxODljV0ItblI1Ql93d1h5dl9qc3Q4OEFZTmNpWkRWVXZaOHpOY1FkWE5rbl9nUDRUT1JJRXlKS1ZpZF94VjlReks0U0R0bFc4YmNjdXRNSzBraERyek1jOFg2QXdCSXNpUkkwd1AzQTdnNlNtbEhoNVFRWmRiaFlWSERGdngtc2E1cVh1NDJwT2huM2F0d0pUd2E4UmtZRjROVTFCb1JuZ0dYaWJ6NnVFaDlOZk9fMWtQbjZMOFU?oc=5)
+
+---
+
+### [Penélope Cruz cuenta cómo rodó el baile de La bola negra ante la sospecha de un aneurisma cerebral: "Fui a la guerra"](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmsxeTVlMUNGOTBfVVZnU3Q1X0pOaXUwWkJ1SkZDVUdRdHFDUG1zLUdpdmE3aHJJOHRsQU9ybkZ1bDZIYzZlQUt1b2U4T3pwQ3RQNjVTaHdaRDNFelRqcUtGdnlqNUhLblR3ak1GZnI4VXVsM2F5SFpwTkNlWnNGNHJiU3FxdWdHM0ZMUVUwdkJ5bXdjZXZEZC0xYmZETU1EcVVzZDg0LVRXdExUS295Vm5xc0dCNUUyeWFLYWVseVlLT2k0RzFoTVRBcUd3VDNzMTJvaWJ5NNIB3AFBVV95cUxNeVBmUGdyWldKRGtFNkdlZXBxSm9NVkhHYzAyc0tOaXVmZmlRNEh6NVdMaFZ4SXZZSzh0Z09YMUxjWUhHREN1ODFQMlAxMWNuLUdKUzlUSEpxRHlXN2hpVlM0SV9YcXp6T1htTHh3NG9qV3pkWVJyZmRYZXUzU1NrZ0RocFhoNlVMM2RiRWZ5YWxOUUxjWE1rZkJTdFZkYUJ4M3ZSQ2Ewbkd2aVpNRi1qVzRTX2tRTGE4MWVidWRrLU82YmFJOVFINXBPRjJWUUc5ZHhxUmc0QUN1Y2hK?oc=5)
+
+2026-12-15 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Elplural.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmsxeTVlMUNGOTBfVVZnU3Q1X0pOaXUwWkJ1SkZDVUdRdHFDUG1zLUdpdmE3aHJJOHRsQU9ybkZ1bDZIYzZlQUt1b2U4T3pwQ3RQNjVTaHdaRDNFelRqcUtGdnlqNUhLblR3ak1GZnI4VXVsM2F5SFpwTkNlWnNGNHJiU3FxdWdHM0ZMUVUwdkJ5bXdjZXZEZC0xYmZETU1EcVVzZDg0LVRXdExUS295Vm5xc0dCNUUyeWFLYWVseVlLT2k0RzFoTVRBcUd3VDNzMTJvaWJ5NNIB3AFBVV95cUxNeVBmUGdyWldKRGtFNkdlZXBxSm9NVkhHYzAyc0tOaXVmZmlRNEh6NVdMaFZ4SXZZSzh0Z09YMUxjWUhHREN1ODFQMlAxMWNuLUdKUzlUSEpxRHlXN2hpVlM0SV9YcXp6T1htTHh3NG9qV3pkWVJyZmRYZXUzU1NrZ0RocFhoNlVMM2RiRWZ5YWxOUUxjWE1rZkJTdFZkYUJ4M3ZSQ2Ewbkd2aVpNRi1qVzRTX2tRTGE4MWVidWRrLU82YmFJOVFINXBPRjJWUUc5ZHhxUmc0QUN1Y2hK?oc=5)
+
+---
+
+### [Penélope Cruz relata susto que sufrió por un supuesto aneurisma cerebral mientras rodaba ‘La Bola Negra’ - Independent en Español](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGs0aEJIWlhORTNac2ZHMUJLZ1BJdjI4OEJpYktMZlJwb3lteDhnMWh5ZkZrSFBuWlRiSnN0VUNJZWxITW1xVEdLTlZxYXhDaW1YYVNZVjE3eEI0Vy1GdkVadWlxWVVkSnpGekdkeTVEbi1EaDA5clRCUEI4N3VLU1RheVo2SzlkSXRNaVpqMkhKd1QzVmE4Q0NZb0VKOVF2MzR1V2ZqbzMyc3dxS0hudTRoZXBHRFpfUkNWWUVfYW5qa0VB?oc=5)
+
+2026-12-14 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Independent en Español](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcGs0aEJIWlhORTNac2ZHMUJLZ1BJdjI4OEJpYktMZlJwb3lteDhnMWh5ZkZrSFBuWlRiSnN0VUNJZWxITW1xVEdLTlZxYXhDaW1YYVNZVjE3eEI0Vy1GdkVadWlxWVVkSnpGekdkeTVEbi1EaDA5clRCUEI4N3VLU1RheVo2SzlkSXRNaVpqMkhKd1QzVmE4Q0NZb0VKOVF2MzR1V2ZqbzMyc3dxS0hudTRoZXBHRFpfUkNWWUVfYW5qa0VB?oc=5)
+
+---
+
+### [La confesión de Tato Young después del aneurisma cerebral: “Yo ya me morí y le perdí el...” - Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2xBTVNlVGxHTTl1cnMxZ1E5czFkYnBiYnNaRWR1Rmx5NDM3Rm9fNlUyOWtOa3J2RjZneDJiWTNzWEhoQ2xxcGVoWnJDUHpXcFZKNlc3YUJLTGxGTXZLa21MZzFOQ2hlS2VtZVJyTTh3M0Q4dUdPZEluMjJyTEVlN2tPQjItLXktUFB0MFdydEIxLTJ3eWE4YktOdDRRSFVwZUVzZFVibnh5U2xLcU41aUJIRElJdnlhaGFKaWFqSFJ5bEtzMTF2Yk9ILUdPNUZL?oc=5)
+
+2026-12-06 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [Contexto Tucumán](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2xBTVNlVGxHTTl1cnMxZ1E5czFkYnBiYnNaRWR1Rmx5NDM3Rm9fNlUyOWtOa3J2RjZneDJiWTNzWEhoQ2xxcGVoWnJDUHpXcFZKNlc3YUJLTGxGTXZLa21MZzFOQ2hlS2VtZVJyTTh3M0Q4dUdPZEluMjJyTEVlN2tPQjItLXktUFB0MFdydEIxLTJ3eWE4YktOdDRRSFVwZUVzZFVibnh5U2xLcU41aUJIRElJdnlhaGFKaWFqSFJ5bEtzMTF2Yk9ILUdPNUZL?oc=5)
+
+---
+
+### [El susto médico de Penélope Cruz: qué es un aneurisma cerebral, síntomas y cuándo puede ser peligroso](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">aneurisma cerebral</span>
+
+<span class="news-basis">Relación: “aneurisma cerebral” → indicación predicha «brain aneurysm» (L5)</span>
+
+Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiigJBVV95cUxPNEJfWUV1XzdxQmVCbnFIaDc4UzBwbzlRdndrNGtTSHdjcm9jMVAzVzJaNDJOb21vV1BmcUVBZzV6emplU1UtWXVuc3loaDJnYnlpazBfNmdRa0o2dFo3alBQRGtPYTFCTGxwclpyVy1jQVFBWDFHTEZKeXc5ZWdTU0FwbV9zb09RQTdtMGlELXBRR0Z2dlFoZ3B6NGxxMk5xZHdmWXBJcmJlalNGbjhQLUpVeGstNE9Fd2l6ZlBTSXA4UmxJQ3dyeGFBSXYxeTNnc2lxWjlBMFRSZGZKZWN2R2tLWk5mUjd2LVBVd0d3bC1xcVlZODJjcGFOWlBhRFRuWDFCVmRGd210Z9IBigJBVV95cUxNMzFnUVB6SWJkbHBES3RUSFJOMmE3ZEtrazEzdjdwbTh0R0ZXdXhKQWVUVzNZZXh1SGtFU1ZMQS1BX24zcExTRE1HcVpleGpHRUtSNWlGZXFSZEFSRFplUkpyMEhrLXJTMTJmSzhob0hraGxBOGJuU3BYbzRPSFRCQnZLbHMtZVVfNlZiUlVZYVFaMDIxX3AwQTRlM0NNdWlVaV9aSnBUREltdUJSYXVaWkhEdkI0d3NOejlrVXFBQ1ZRazA3THNfX1RlT3lYYVlmeTQxSkVfaWRrUHJ6Q1FBU0JGeU5sLVpVbUJ5d2tZdEQ1UjJqZnVRbnZoME91Zk9zc1dxR1c5Tl9kZw?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

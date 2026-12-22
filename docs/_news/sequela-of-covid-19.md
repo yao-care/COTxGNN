@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre secuelas de la covid (sequela of covid-19)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre secuelas de la covid (sequela of covid-19). 9 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre secuelas de la covid (sequela of covid-19). 9 noticias, 2 medicamentos relacionados."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre secuelas de la covid (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre secuelas de la covid (sequela of covid-19)?">
-<strong>secuelas de la covid (sequela of covid-19)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
+<strong>secuelas de la covid (sequela of covid-19)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ Esta página reúne las últimas noticias de salud sobre «secuelas de la covid�
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/aciclovir/' | relative_url }}">Aciclovir</a></li>
 <li><a href="{{ '/drugs/acyclovir/' | relative_url }}">Acyclovir</a></li>
 </ul>
 </div>

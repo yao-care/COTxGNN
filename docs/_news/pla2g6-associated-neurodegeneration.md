@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre PLAN (pla2g6-associated neurodegeneration)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 50 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre PLAN (pla2g6-associated neurodegeneration). 50 noticias, 7 medicamentos relacionados."
 permalink: /news/pla2g6-associated-neurodegeneration/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>50 noticias</strong> y 5 medicamentos relacionados.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> tiene actualmente <strong>50 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,9 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 <ul>
 <li><a href="{{ '/drugs/amantadine/' | relative_url }}">Amantadine</a></li>
 <li><a href="{{ '/drugs/biperiden/' | relative_url }}">Biperiden</a></li>
+<li><a href="{{ '/drugs/entacapona/' | relative_url }}">Entacapona</a></li>
 <li><a href="{{ '/drugs/entacapone/' | relative_url }}">Entacapone</a></li>
+<li><a href="{{ '/drugs/rasagilina/' | relative_url }}">Rasagilina</a></li>
 <li><a href="{{ '/drugs/rasagiline/' | relative_url }}">Rasagiline</a></li>
 <li><a href="{{ '/drugs/safinamide/' | relative_url }}">Safinamide</a></li>
 </ul>

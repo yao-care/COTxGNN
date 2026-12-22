@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis). 1 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis). 1 noticias, 2 medicamentos relacionados."
 permalink: /news/polyarticular-juvenile-rheumatoid-arthritis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis)?">
-<strong>artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis)</strong> tiene actualmente <strong>1 noticias</strong> y 1 medicamentos relacionados.
+<strong>artritis idiopática juvenil poliarticular (polyarticular juvenile rheumatoid arthritis)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «artritis idiopática 
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/etofenamate/' | relative_url }}">Etofenamate</a></li>
+<li><a href="{{ '/drugs/etofenamato/' | relative_url }}">Etofenamato</a></li>
 </ul>
 </div>
 

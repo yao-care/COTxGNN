@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Linfoma de Hodgkin (hodgkins lymphoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Linfoma de Hodgkin (hodgkins lymphoma). 1 noticias, 6 medicamentos relacionados."
+description: "Noticias de salud sobre Linfoma de Hodgkin (hodgkins lymphoma). 1 noticias, 9 medicamentos relacionados."
 permalink: /news/hodgkins-lymphoma/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Linfoma de Hodgkin (hodgkins lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma de Hodgkin (hodgkins lymphoma)?">
-<strong>Linfoma de Hodgkin (hodgkins lymphoma)</strong> tiene actualmente <strong>1 noticias</strong> y 6 medicamentos relacionados.
+<strong>Linfoma de Hodgkin (hodgkins lymphoma)</strong> tiene actualmente <strong>1 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -26,10 +26,13 @@ Esta página reúne las últimas noticias de salud sobre «Linfoma de Hodgkin» 
 <strong>Medicamentos con una indicación predicha relacionada</strong>
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
+<li><a href="{{ '/drugs/bendamustina/' | relative_url }}">Bendamustina</a></li>
 <li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
 <li><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Daunorubicin</a></li>
+<li><a href="{{ '/drugs/mercaptopurina/' | relative_url }}">Mercaptopurina</a></li>
 <li><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Mercaptopurine</a></li>
 <li><a href="{{ '/drugs/methotrexate/' | relative_url }}">Methotrexate</a></li>
+<li><a href="{{ '/drugs/metotrexate/' | relative_url }}">Metotrexate</a></li>
 <li><a href="{{ '/drugs/pegaspargase/' | relative_url }}">Pegaspargase</a></li>
 <li><a href="{{ '/drugs/venetoclax/' | relative_url }}">Venetoclax</a></li>
 </ul>

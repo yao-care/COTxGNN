@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bromfenac. 10 indicaciones predichas."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Bromfenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bromfenac?">
-<strong>Bromfenac</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Bromfenac</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Bromfenac con las ú
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUpQM1l5dVNvMDZLclFGdXg0d1VpalEyR3ZfNkxKWWpkMEUxV3RRTGZZRVRaejJxcWs5dzNBWEZQSUNXN0U1VUphalIzQVVEaFd2QXRJUjR6eEtjanY2YU5Bbjc5OW02LUhySmc1TzB3bEtTLXJTME5PQnVlNmVfcW8tTFF5dzNySjZxZm05X21ySFRCMmxkRVI2X1NTdmFzbHNycE1RWURLWDjSAbABQVVfeXFMTVU4YXZzQXZlRVZBZV93VlM3eEtncXRQem8yVDkwbW5peUNMQUJMWjAxQktvVlgxSE05cWxHeW9PUkFWZFhQNzV1eVdKeGNwakxaWnU0bjlSSFUtZ3l5QWZPLTFUM0tsZEx4V1E2Uk5IT2RveF9TdmZiZzdGeWVOVXNuYkh1RWoyNHdhX1BKeU5XejRnQ3NnVXNaRUxOVVVlcGZ0N1REUFQ1T1FRMHprWnY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Enfermedad ocular</span>
+
+<span class="news-basis">Relación: “Enfermedad ocular” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUpQM1l5dVNvMDZLclFGdXg0d1VpalEyR3ZfNkxKWWpkMEUxV3RRTGZZRVRaejJxcWs5dzNBWEZQSUNXN0U1VUphalIzQVVEaFd2QXRJUjR6eEtjanY2YU5Bbjc5OW02LUhySmc1TzB3bEtTLXJTME5PQnVlNmVfcW8tTFF5dzNySjZxZm05X21ySFRCMmxkRVI2X1NTdmFzbHNycE1RWURLWDjSAbABQVVfeXFMTVU4YXZzQXZlRVZBZV93VlM3eEtncXRQem8yVDkwbW5peUNMQUJMWjAxQktvVlgxSE05cWxHeW9PUkFWZFhQNzV1eVdKeGNwakxaWnU0bjlSSFUtZ3l5QWZPLTFUM0tsZEx4V1E2Uk5IT2RveF9TdmZiZzdGeWVOVXNuYkh1RWoyNHdhX1BKeU5XejRnQ3NnVXNaRUxOVVVlcGZ0N1REUFQ1T1FRMHprWnY?oc=5)
+
+---
 
 ### ["Se tropieza una y nos caemos todas": Una enfermedad ocular amenaza con dejar ciegas a varias mujeres de una misma familia](https://news.google.com/rss/articles/CBMiggJBVV95cUxPQWJ4b2xxVXZEdGVVZUh2VTlRS0NkZ2I3OXJvUnZsZ1o0VFJxeUN6REFLMHN6MzNOdkFILVJJZG1xaHZablQ2bUFEWXFMU042dFFQeFFUV0F3Q3NFeUJTRWxNRUhuTm01ZG56RWRWbDB1Yi1pTDlCNzFTNHlsTTJyTTYwYjI0SE8yV1A0UFJ0UHcteVptYlQwU0ROZjdZZGtvdUFoeUZoLUJtMHFqNXNseW1LV1piY2k1ODAxYlVEeG5qZ3UzMVc0cXlNWlpaelhuSVZZWWM4OFNiQ0E0LXgwYW50bU5SLVdtbW9VbGR3YThabE5DVVpkSkZWeHZ6REIyRlE?oc=5)
 

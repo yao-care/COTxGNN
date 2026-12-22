@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome). 1 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome). 1 noticias, 3 medicamentos relacionados."
 permalink: /news/phelan-mcdermid-syndrome/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)?">
-<strong>síndrome de Phelan-McDermid (phelan-mcdermid syndrome)</strong> tiene actualmente <strong>1 noticias</strong> y 2 medicamentos relacionados.
+<strong>síndrome de Phelan-McDermid (phelan-mcdermid syndrome)</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -27,6 +27,7 @@ Esta página reúne las últimas noticias de salud sobre «síndrome de Phelan-M
 <p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
 <ul>
 <li><a href="{{ '/drugs/aripiprazole/' | relative_url }}">Aripiprazole</a></li>
+<li><a href="{{ '/drugs/risperidona/' | relative_url }}">Risperidona</a></li>
 <li><a href="{{ '/drugs/risperidone/' | relative_url }}">Risperidone</a></li>
 </ul>
 </div>

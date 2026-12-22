@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre espondilitis anquilosante (ankylosing spondylitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre espondilitis anquilosante (ankylosing spondylitis). 1 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre espondilitis anquilosante (ankylosing spondylitis). 1 noticias, 4 medicamentos relacionados."
 permalink: /news/ankylosing-spondylitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre espondilitis anquilosante (ankylosing spondylitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre espondilitis anquilosante (ankylosing spondylitis)?">
-<strong>espondilitis anquilosante (ankylosing spondylitis)</strong> tiene actualmente <strong>1 noticias</strong> y 3 medicamentos relacionados.
+<strong>espondilitis anquilosante (ankylosing spondylitis)</strong> tiene actualmente <strong>1 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -28,6 +28,7 @@ Esta página reúne las últimas noticias de salud sobre «espondilitis anquilos
 <ul>
 <li><a href="{{ '/drugs/abatacept/' | relative_url }}">Abatacept</a></li>
 <li><a href="{{ '/drugs/etofenamate/' | relative_url }}">Etofenamate</a></li>
+<li><a href="{{ '/drugs/etofenamato/' | relative_url }}">Etofenamato</a></li>
 <li><a href="{{ '/drugs/tocilizumab/' | relative_url }}">Tocilizumab</a></li>
 </ul>
 </div>
