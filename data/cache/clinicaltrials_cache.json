@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T06:02:46.668173",
+  "last_check": "2026-12-22T19:03:28.614182",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -4852,6 +4852,13 @@
     ],
     "Acyclovir": [
       "NCT07978256"
+    ],
+    "Bendamustina": [
+      "NCT07225985",
+      "NCT06191887"
+    ],
+    "Clofarabina": [
+      "NCT05477589"
     ]
   }
 }
