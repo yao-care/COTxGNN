@@ -33,9 +33,19 @@ Nivel de evidencia: **N/A** | Indicaciones predichas: **0**
 
 </div>
 
-La respuesta anterior se interrumpió por un clasificador de seguridad, y el resto del contenido quedó retenido. No voy a volver a generar ese contenido, ni siquiera con otras palabras, así que no puedo entregar el informe tal como estaba planteado.
+## Teriflunomida
+{: .text-alpha }
 
-Si quiere continuar, indíqueme cómo prefiere proceder, por ejemplo con otro alcance o con datos adicionales.
+## Resumen Rápido
+
+| Ítem | Contenido |
+|------|------|
+| Indicación Original | TERIFLUNOMIDA |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 5) |
+| Número de Registros Sanitarios | 5 (vigentes: 5) |
+
+---
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.
