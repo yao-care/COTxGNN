@@ -126,7 +126,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria en Colombia (registro cancelado)" | Ya no aparece tras regenerar el informe (2026-11-12: el informe se regeneró en noviembre de 2026 y ya no contiene esta afirmación; antes: Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro)) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
-| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Ya no aparece tras regenerar el informe (2026-12-22: 報告重產後原句已不在頁面；由新的作用機轉紀錄接手; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [ChEMBL CHEMBL2105704 (lenvatinib mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2105704) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [ChEMBL CHEMBL2105704 (lenvatinib mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2105704) |
 
 <!-- review:end log -->
 
