@@ -1,12 +1,12 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 48,
+  "count": 49,
   "by_level": {
    "L1": 22,
-   "L2": 26
+   "L2": 27
   },
-  "with_current": 47,
+  "with_current": 48,
   "none_current": 1,
   "without_data": 10,
   "with_reviews": 40,
@@ -494,6 +494,17 @@
     "r": 3,
     "rs": "Número de registros vigentes: 4 → 7",
     "x": 0
+   },
+   {
+    "t": "Sucralfato",
+    "u": "/drugs/sucralfato/",
+    "l": "L2",
+    "i": "Reflujo duodenogástrico",
+    "lt": 9,
+    "lv": 7,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Sunitinib",
@@ -1447,11 +1458,11 @@
   }
  },
  "low": {
-  "count": 681,
+  "count": 680,
   "by_level": {
-   "L5": 681
+   "L5": 680
   },
-  "with_current": 670,
+  "with_current": 669,
   "none_current": 11,
   "without_data": 136,
   "with_reviews": 602,
@@ -3165,7 +3176,7 @@
     "t": "Cianocobalamina",
     "u": "/drugs/cianocobalamina/",
     "l": "L5",
-    "i": "biotin metabolic disease",
+    "i": "Enfermedad del metabolismo de la biotina",
     "lt": 0,
     "lv": 13,
     "r": 0,
@@ -4339,17 +4350,6 @@
     "x": 0
    },
    {
-    "t": "Sucralfato",
-    "u": "/drugs/sucralfato/",
-    "l": "L5",
-    "i": "duodenogastric reflux",
-    "lt": 9,
-    "lv": 7,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Amiodarone",
     "u": "/drugs/amiodarone/",
     "l": "L5",
@@ -4903,7 +4903,7 @@
     "t": "Guaifenesina",
     "u": "/drugs/guaifenesina/",
     "l": "L5",
-    "i": "nasal cavity disease",
+    "i": "Enfermedad de la cavidad nasal",
     "lt": 6,
     "lv": 5,
     "r": 0,
@@ -5123,7 +5123,7 @@
     "t": "Sulbactam Sódico",
     "u": "/drugs/sulbactam-sódico/",
     "l": "L5",
-    "i": "bacterial arthritis",
+    "i": "Artritis bacteriana",
     "lt": 8,
     "lv": 5,
     "r": 0,
@@ -7829,7 +7829,7 @@
     "t": "Gadodiamida",
     "u": "/drugs/gadodiamida/",
     "l": "L5",
-    "i": "rheumatoid arthritis",
+    "i": "Artritis reumatoide",
     "lt": 1,
     "lv": 1,
     "r": 0,

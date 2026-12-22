@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00213
 monitor_inn: "Pantoprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Pantoprazol
@@ -33,24 +33,17 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 </div>
 
-我先前的回覆被安全分類器中止了，這不是工具或 API 錯誤。依照該通知，我不會重新產生那份內容，也不會改寫後再輸出，因此這次不提供這份報告。
+這份報告我沒有產出。系統通知顯示，我先前的回應被安全分類器中止，並要求不得以任何形式（包括改寫）重新產生該內容，所以我不會重做或提供部分版本。
 
-如果有其他不涉及該內容的工作需要協助，請告訴我。
+通知沒有說明中止原因，我無法判斷是哪一部分觸發的。您的請求看起來是例行的藥物再利用評估，有可能是誤判，但我無法確認。
+
+您可以：
+
+- **回報誤判**：若您認為這是正常的研究用途，請透過您使用的平台回報，並附上這次請求的時間與候選編號 `TW-DB00213-multi`。
+- **交由人工撰寫**：請團隊成員依既有範本完成這一筆。
+- **批次流程中先標記**：若這是批次產生的一部分，建議將此筆標為「未產出，待人工處理」，避免網站上出現空白或不完整的頁面。
 ## Pantoprazol: Duodenal obstruction
 {: .text-alpha }
-
-## Información de Mercado en Colombia
-
-<!-- licenses:begin -->
-
-| Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
-|---------|------|------|------|------|
-| 19963586 | SEGREGAM® 40 MG COMPRIMIDOS CON CUBIERTA ENTERICA | TABLETA CON CUBIERTA ENTERICA CON PELICULA | PANTOPRAZOL | Vigente |
-| 20102044 | PANTOPRAZOL 40 MG | TABLETA DE LIBERACION RETARDADA | PANTOPRAZOL | Vigente |
-
-Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
-
-<!-- licenses:end -->
 
 ## Descargo de responsabilidad
 

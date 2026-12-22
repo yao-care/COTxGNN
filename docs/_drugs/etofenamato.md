@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB08984
 monitor_inn: "Etofenamate"
 predicted_indications: ["ankylosing spondylitis", "rheumatoid vasculitis", "hypermobility of coccyx", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "pseudoachondroplasia", "myosclerosis", "polyarticular juvenile rheumatoid arthritis", "Kummell disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Etofenamato: nueva indicación predicha, Espondilitis anquilosante (ankylosing spondylitis) (nivel de evidencia L5). Indicación original: ETOFENAMATO"
 ---
 
@@ -39,8 +39,9 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-El modelo TxGNN predice que podría ser útil en la **espondilitis anquilosante (ankylosing spondylitis)**.
-No hay ensayos clínicos, y la única publicación encontrada es un estudio farmacocinético que no evalúa esta enfermedad.
+Etofenamato es un antiinflamatorio no esteroideo (AINE) de la familia de los fenamatos, éster del ácido flufenámico, que se presenta principalmente en formas de uso tópico.
+El modelo TxGNN predice que podría ser efectivo para **Espondilitis anquilosante (ankylosing spondylitis)**,
+pero la evidencia es muy limitada: **0 ensayos clínicos** y **1 publicación**, un estudio farmacocinético que no evalúa eficacia en esta enfermedad.
 
 ## Resumen Rápido
 
@@ -49,18 +50,18 @@ No hay ensayos clínicos, y la única publicación encontrada es un estudio farm
 | Indicación Original | ETOFENAMATO |
 | Nueva Indicación Predicha | Espondilitis anquilosante (ankylosing spondylitis) |
 | Puntaje de Predicción TxGNN | 1.0000 |
-| Nivel de Evidencia | L5 (solo predicción del modelo, sin estudios directos en esta enfermedad) |
+| Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 3) |
 | Número de Registros Sanitarios | 3 (vigentes: 1) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
 
-El etofenamato es un éster del ácido flufenámico. Como AINE, inhibe la ciclooxigenasa y reduce la inflamación mediada por prostaglandinas. Los datos recopilados para este informe no incluyen una descripción detallada de su mecanismo de acción.
+Actualmente no se dispone de datos detallados sobre el mecanismo de acción registrado para este fármaco. Por su clase, etofenamato es un AINE que inhibe la ciclooxigenasa y reduce la inflamación y el dolor mediados por prostaglandinas. Los AINE son el tratamiento sintomático de primera línea de la espondilitis anquilosante, de modo que la lógica a nivel de clase es plausible.
 
-Los AINE son el tratamiento sintomático de primera línea en la espondilitis anquilosante, por lo que la predicción es plausible desde el punto de vista farmacológico. Esta plausibilidad se basa en la clase del fármaco y no demuestra que el etofenamato sea eficaz en esta enfermedad.
+Sin embargo, esa plausibilidad es solo de clase farmacológica. No hay estudios que evalúen etofenamato en espondilitis anquilosante ni en otras formas de espondiloartritis axial. La única publicación disponible muestra que el fármaco alcanza el suero y el líquido sinovial tras iontoforesis, lo que demuestra llegada al tejido pero no eficacia clínica.
 
-La vía de administración es una limitación importante. La espondilitis anquilosante afecta principalmente el esqueleto axial, y la aplicación tópica es poco adecuada para tratarlo. Tampoco se encontraron datos sobre la solución inyectable en esta enfermedad.
+Además, la vía de administración es una limitación importante. Una aplicación tópica difícilmente alcanzaría concentraciones eficaces en las articulaciones axiales (columna y sacroilíacas), que son el blanco principal de esta enfermedad. El puntaje alto del modelo debe leerse como una hipótesis de investigación y no como una demostración de eficacia.
 
 ## Evidencia de Ensayos Clínicos
 
@@ -68,11 +69,9 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ## Evidencia de Literatura
 
-La siguiente publicación trata sobre la penetración del fármaco en los tejidos. No estudia pacientes con espondilitis anquilosante ni demuestra eficacia en ella.
-
 | PMID | Año | Tipo | Revista | Hallazgos Principales |
 |------|-----|------|------|---------|
-| [11455681](https://pubmed.ncbi.nlm.nih.gov/11455681/) | 2001 | Estudio farmacocinético en humanos | Arzneimittel-Forschung | Evaluó la absorción de etofenamato en gel por iontoforesis (100 mg diarios durante 5 días) en 11 pacientes con lumbalgia y 13 con sinovitis de rodilla. El fármaco alcanzó el suero y el líquido sinovial. |
+| [11455681](https://pubmed.ncbi.nlm.nih.gov/11455681/) | 2001 | Estudio farmacocinético | Arzneimittel-Forschung | En 11 pacientes con lumbalgia y 13 con sinovitis de rodilla, el gel de etofenamato aplicado por iontoforesis durante 5 días (100 mg diarios) se midió en suero y líquido sinovial. El estudio documenta penetración tisular, no eficacia clínica, y no incluyó pacientes con espondilitis anquilosante. |
 
 ## Información de Mercado en Colombia
 
@@ -88,9 +87,6 @@ Se muestran los 3 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
-- **Solución inyectable:** cuenta con registro vigente.
-- **Gel tópico:** los registros figuran como no comercializados.
-
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -100,14 +96,13 @@ Consultar el prospecto para información de seguridad.
 **Decisión: Hold**
 
 **Justificación:**
-La predicción es coherente con el uso de los AINE en la espondilitis anquilosante, pero no hay ningún estudio que evalúe el etofenamato en esta enfermedad. Además, aún falta la información de seguridad del prospecto, necesaria para iniciar la evaluación de seguridad.
+La predicción se apoya en la lógica de clase de los AINE, pero no existe ningún estudio que evalúe etofenamato en espondilitis anquilosante. La única publicación es farmacocinética y la vía tópica limita el acceso a las articulaciones axiales, por lo que el nivel de evidencia es L5.
 
 **Para avanzar se necesita:**
-- Obtener y analizar el prospecto aprobado por INVIMA (advertencias, contraindicaciones e indicaciones).
-- Completar los datos del mecanismo de acción.
-- Ampliar la búsqueda de ensayos clínicos y literatura sobre etofenamato en espondilitis anquilosante o espondiloartritis axial.
-- Definir qué vía de administración sería viable y reunir datos de exposición sistémica y de seguridad para un uso prolongado.
-- Valorar qué ventaja podría ofrecer frente a los AINE que ya se usan en esta enfermedad.
+- Datos de mecanismo de acción y de seguridad (advertencias y contraindicaciones) tomados del prospecto aprobado en Colombia.
+- Estudios que evalúen si la formulación inyectable o tópica alcanza concentraciones eficaces en articulaciones axiales.
+- Estudios preclínicos o clínicos exploratorios de eficacia en espondilitis anquilosante, con comparación frente a los AINE de uso estándar.
+- Análisis de la ventaja real de etofenamato frente a los AINE sistémicos ya establecidos para esta enfermedad.
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.
