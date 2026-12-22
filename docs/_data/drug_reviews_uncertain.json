@@ -1356,6 +1356,240 @@
    ],
    "resolved": "2026-11-24",
    "resolution": "2026-11-24 第二輪：逐句對照事實層與證據包，寫 correct 紀錄更正（舊表說明句刪除；數詞改成不寫數字或「Todos」）"
+  },
+  {
+   "file": "alanina.md",
+   "drug": "alanina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'alanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'alanine'"
+  },
+  {
+   "file": "benzocaina.md",
+   "drug": "benzocaina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'benzocaine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'benzocaine'"
+  },
+  {
+   "file": "carbocisteina.md",
+   "drug": "carbocisteina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'carbocisteine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'carbocisteine'"
+  },
+  {
+   "file": "histidina.md",
+   "drug": "histidina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'histidine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'histidine'"
+  },
+  {
+   "file": "isoleucina.md",
+   "drug": "isoleucina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'isoleucine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'isoleucine'"
+  },
+  {
+   "file": "levocarnitina.md",
+   "drug": "levocarnitina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'levocarnitine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1149 has no mechanism entry"
+  },
+  {
+   "file": "trimebutina.md",
+   "drug": "trimebutina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'trimebutine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'trimebutine'"
+  },
+  {
+   "file": "vitamina_e.md",
+   "drug": "vitamina_e",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-21",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vitamin e' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL3989727 has no mechanism entry"
+  },
+  {
+   "file": "fenilalanina.md",
+   "drug": "fenilalanina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'phenylalanine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'phenylalanine'"
+  },
+  {
+   "file": "glicina.md",
+   "drug": "glicina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'glycine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL773 has no mechanism entry"
+  },
+  {
+   "file": "metionina.md",
+   "drug": "metionina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'methionine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'methionine'"
+  },
+  {
+   "file": "retinol.md",
+   "drug": "retinol",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'vitamin a' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'vitamin a'"
+  },
+  {
+   "file": "serina.md",
+   "drug": "serina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'serine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'serine'"
+  },
+  {
+   "file": "tiamina.md",
+   "drug": "tiamina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'thiamine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL1588 has no mechanism entry"
+  },
+  {
+   "file": "tirosina.md",
+   "drug": "tirosina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tyrosine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL925 has no mechanism entry"
+  },
+  {
+   "file": "treonina.md",
+   "drug": "treonina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'threonine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'threonine'"
+  },
+  {
+   "file": "triptofano.md",
+   "drug": "triptofano",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'tryptophan' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; ChEMBL CHEMBL54976 has no mechanism entry"
+  },
+  {
+   "file": "valina.md",
+   "drug": "valina",
+   "source": "mechanism of action",
+   "status": "open",
+   "added": "2026-12-22",
+   "issue": "Page says mechanism-of-action data is not available; no citable source found",
+   "searched": [
+    "openFDA drug label (US prescribing information)",
+    "ChEMBL drug mechanism"
+   ],
+   "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'valine' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'valine'"
   }
  ]
 }

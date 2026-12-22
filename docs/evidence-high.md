@@ -3,7 +3,7 @@ layout: default
 title: Evidencia Alta (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "36 medicamentos con nivel de evidencia L1–L2 en este sitio (Colombia), p. ej. Acetylcysteine, Bendamustine, Bromfenac, con la nueva indicación principal predicha, los registros sanitarios del INVIMA (CUM) y las revisiones de cada uno."
+description: "48 medicamentos con nivel de evidencia L1–L2 en este sitio (Colombia), p. ej. Acetylcysteine, Bendamustina, Bendamustine, con la nueva indicación principal predicha, los registros sanitarios del INVIMA (CUM) y las revisiones de cada uno."
 ---
 
 # Evidencia Alta (L1-L2)

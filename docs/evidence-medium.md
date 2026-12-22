@@ -3,7 +3,7 @@ layout: default
 title: Evidencia Moderada (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "70 medicamentos con nivel de evidencia L3–L4 en este sitio (Colombia), p. ej. Abatacept, Beclomethasone Dipropionate, Calcipotriol, con la nueva indicación principal predicha, los registros sanitarios del INVIMA (CUM) y las revisiones de cada uno."
+description: "79 medicamentos con nivel de evidencia L3–L4 en este sitio (Colombia), p. ej. Abatacept, Beclomethasone Dipropionate, Calcipotriol, con la nueva indicación principal predicha, los registros sanitarios del INVIMA (CUM) y las revisiones de cada uno."
 ---
 
 # Evidencia Moderada (L3-L4)

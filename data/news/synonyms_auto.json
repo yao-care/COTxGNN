@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "abdominal ectopic pregnancy": {
       "terms": [
@@ -150,6 +150,18 @@
         "déficit de adenosina desaminasa": "llm",
         "deficiencia de adenosina desaminasa": "llm",
         "ADA-SCID": "llm"
+      }
+    },
+    "adrenocortical insufficiency": {
+      "terms": [
+        "insuficiencia suprarrenal",
+        "insuficiencia adrenal",
+        "insuficiencia corticosuprarrenal"
+      ],
+      "sources": {
+        "insuficiencia suprarrenal": "llm",
+        "insuficiencia adrenal": "llm",
+        "insuficiencia corticosuprarrenal": "llm"
       }
     },
     "adult astrocytic tumour": {
@@ -684,6 +696,20 @@
       "sources": {
         "Enfermedad metabólica de la biotina": "page",
         "déficit de biotinidasa": "llm"
+      }
+    },
+    "bipolar disorder": {
+      "terms": [
+        "trastorno bipolar",
+        "trastorno afectivo bipolar",
+        "bipolaridad",
+        "enfermedad bipolar"
+      ],
+      "sources": {
+        "trastorno bipolar": "llm",
+        "trastorno afectivo bipolar": "llm",
+        "bipolaridad": "llm",
+        "enfermedad bipolar": "llm"
       }
     },
     "bladder exstrophy-epispadias-cloacal exstrophy complex": {
@@ -1284,6 +1310,14 @@
         "urticaria a frigore": "llm"
       }
     },
+    "colobomatous microphthalmia-rhizomelic dysplasia syndrome": {
+      "terms": [
+        "Síndrome de microftalmía colobomatosa-displasia rizomélica"
+      ],
+      "sources": {
+        "Síndrome de microftalmía colobomatosa-displasia rizomélica": "page"
+      }
+    },
     "common cold": {
       "terms": [
         "resfriado común",
@@ -1382,6 +1416,14 @@
       "sources": {
         "insuficiencia cardiaca congestiva": "llm",
         "insuficiencia cardíaca congestiva": "llm"
+      }
+    },
+    "conjunctival folliculosis": {
+      "terms": [
+        "foliculosis conjuntival"
+      ],
+      "sources": {
+        "foliculosis conjuntival": "page"
       }
     },
     "conjunctivitis": {
@@ -1584,7 +1626,12 @@
         "xanthomatosis",
         "hydranencephaly",
         "congenital isolated adrenocorticotropic hormone deficiency",
-        "conjunctivitis"
+        "conjunctivitis",
+        "hypertrichosis",
+        "rhabdomyosarcoma",
+        "insomnia",
+        "acne",
+        "amenorrhea"
       ],
       "sources": {
         "transient ischemic attack": "page",
@@ -1611,7 +1658,12 @@
         "xanthomatosis": "page",
         "hydranencephaly": "page",
         "congenital isolated adrenocorticotropic hormone deficiency": "page",
-        "conjunctivitis": "page"
+        "conjunctivitis": "page",
+        "hypertrichosis": "page",
+        "rhabdomyosarcoma": "page",
+        "insomnia": "page",
+        "acne": "page",
+        "amenorrhea": "page"
       }
     },
     "disease of orbital region": {
@@ -1715,13 +1767,15 @@
         "Enfermedad infecciosa por Echinococcus granulosus",
         "hidatidosis",
         "quiste hidatídico",
-        "equinococosis quística"
+        "equinococosis quística",
+        "Equinococosis por Echinococcus granulosus"
       ],
       "sources": {
         "Enfermedad infecciosa por Echinococcus granulosus": "page",
         "hidatidosis": "llm",
         "quiste hidatídico": "llm",
-        "equinococosis quística": "llm"
+        "equinococosis quística": "llm",
+        "Equinococosis por Echinococcus granulosus": "page"
       }
     },
     "ectothrix infectious disease": {
@@ -1886,10 +1940,12 @@
     },
     "exercise-induced malignant hyperthermia": {
       "terms": [
-        "Hipertermia maligna inducida por ejercicio"
+        "Hipertermia maligna inducida por ejercicio",
+        "Hipertermia maligna inducida por el ejercicio"
       ],
       "sources": {
-        "Hipertermia maligna inducida por ejercicio": "page"
+        "Hipertermia maligna inducida por ejercicio": "page",
+        "Hipertermia maligna inducida por el ejercicio": "page"
       }
     },
     "exposure keratitis": {
@@ -1958,10 +2014,12 @@
     },
     "familial visceral myopathy": {
       "terms": [
-        "Miopatía visceral familiar"
+        "Miopatía visceral familiar",
+        "enfermedad visceral miopática familiar"
       ],
       "sources": {
-        "Miopatía visceral familiar": "page"
+        "Miopatía visceral familiar": "page",
+        "enfermedad visceral miopática familiar": "page"
       }
     },
     "fascioliasis": {
@@ -2078,10 +2136,12 @@
     },
     "focal stiff limb syndrome": {
       "terms": [
-        "Síndrome de la extremidad rígida focal"
+        "Síndrome de la extremidad rígida focal",
+        "Síndrome de extremidad rígida focal"
       ],
       "sources": {
-        "Síndrome de la extremidad rígida focal": "page"
+        "Síndrome de la extremidad rígida focal": "page",
+        "Síndrome de extremidad rígida focal": "page"
       }
     },
     "follicular lymphoma": {
@@ -2090,6 +2150,14 @@
       ],
       "sources": {
         "Linfoma folicular": "page"
+      }
+    },
+    "food-dependent exercise-induced anaphylaxis": {
+      "terms": [
+        "anafilaxia por ejercicio dependiente de alimentos"
+      ],
+      "sources": {
+        "anafilaxia por ejercicio dependiente de alimentos": "llm"
       }
     },
     "furuncular myiasis": {
@@ -2116,6 +2184,18 @@
       ],
       "sources": {
         "Anomalía de la secreción de gastrina": "page"
+      }
+    },
+    "gastroparesis": {
+      "terms": [
+        "gastroparesia",
+        "parálisis estomacal",
+        "parálisis gástrica"
+      ],
+      "sources": {
+        "gastroparesia": "page",
+        "parálisis estomacal": "llm",
+        "parálisis gástrica": "llm"
       }
     },
     "genetic alopecia": {
@@ -2164,6 +2244,16 @@
       "sources": {
         "síndrome de Posner-Schlossman": "llm",
         "crisis glaucomatociclítica": "llm"
+      }
+    },
+    "glaucomatous atrophy of optic disc": {
+      "terms": [
+        "atrofia óptica glaucomatosa",
+        "neuropatía óptica glaucomatosa"
+      ],
+      "sources": {
+        "atrofia óptica glaucomatosa": "llm",
+        "neuropatía óptica glaucomatosa": "llm"
       }
     },
     "glycogen storage disease": {
@@ -2508,10 +2598,12 @@
     },
     "homozygous familial hypercholesterolemia": {
       "terms": [
-        "Hipercolesterolemia familiar homocigota"
+        "Hipercolesterolemia familiar homocigota",
+        "Hipercolesterolemia familiar homocigótica"
       ],
       "sources": {
-        "Hipercolesterolemia familiar homocigota": "page"
+        "Hipercolesterolemia familiar homocigota": "page",
+        "Hipercolesterolemia familiar homocigótica": "page"
       }
     },
     "human herpesvirus 8-related tumor": {
@@ -3240,6 +3332,16 @@
         "neoplasia linfoide": "llm"
       }
     },
+    "major affective disorder": {
+      "terms": [
+        "trastorno depresivo mayor",
+        "depresión clínica"
+      ],
+      "sources": {
+        "trastorno depresivo mayor": "llm",
+        "depresión clínica": "llm"
+      }
+    },
     "malan overgrowth syndrome": {
       "terms": [
         "síndrome de Malan"
@@ -3642,6 +3744,14 @@
         "papiloma invertido": "llm"
       }
     },
+    "necrobiosis lipoidica": {
+      "terms": [
+        "necrobiosis lipoídica"
+      ],
+      "sources": {
+        "necrobiosis lipoídica": "llm"
+      }
+    },
     "neonatal candidiasis": {
       "terms": [
         "candidiasis neonatal"
@@ -3658,6 +3768,14 @@
       "sources": {
         "pólipo adenomatoso": "llm",
         "adenoma de colon": "llm"
+      }
+    },
+    "neovascular glaucoma": {
+      "terms": [
+        "glaucoma neovascular"
+      ],
+      "sources": {
+        "glaucoma neovascular": "llm"
       }
     },
     "nephrogenic syndrome of inappropriate antidiuresis": {
@@ -3840,10 +3958,12 @@
     },
     "obsolete bundle branch block": {
       "terms": [
-        "Bloqueo de rama"
+        "Bloqueo de rama",
+        "Bloqueo de rama obsoleto"
       ],
       "sources": {
-        "Bloqueo de rama": "page"
+        "Bloqueo de rama": "page",
+        "Bloqueo de rama obsoleto": "page"
       }
     },
     "obsolete familial combined hyperlipidemia": {
@@ -4108,6 +4228,14 @@
         "pericoronaritis": "llm"
       }
     },
+    "perioral myoclonia with absences": {
+      "terms": [
+        "Mioclonía perioral con ausencias"
+      ],
+      "sources": {
+        "Mioclonía perioral con ausencias": "page"
+      }
+    },
     "peripheral vascular disease": {
       "terms": [
         "enfermedad vascular periférica",
@@ -4226,6 +4354,14 @@
         "Malaria por Plasmodium falciparum": "page",
         "paludismo por Plasmodium falciparum": "llm",
         "malaria falciparum": "llm"
+      }
+    },
+    "pleural adenomatoid tumor": {
+      "terms": [
+        "Tumor adenomatoide pleural"
+      ],
+      "sources": {
+        "Tumor adenomatoide pleural": "page"
       }
     },
     "pleural biphasic mesothelioma": {
@@ -4924,10 +5060,12 @@
     },
     "rheumatoid nodulosis": {
       "terms": [
-        "nódulos reumatoides"
+        "nódulos reumatoides",
+        "nodulosis reumatoide"
       ],
       "sources": {
-        "nódulos reumatoides": "page"
+        "nódulos reumatoides": "page",
+        "nodulosis reumatoide": "page"
       }
     },
     "rheumatoid vasculitis": {
@@ -5018,6 +5156,14 @@
       ],
       "sources": {
         "esquizofrenia": "llm"
+      }
+    },
+    "schizophreniform disorder": {
+      "terms": [
+        "trastorno esquizofreniforme"
+      ],
+      "sources": {
+        "trastorno esquizofreniforme": "llm"
       }
     },
     "schizotypal personality disorder": {
@@ -5396,6 +5542,16 @@
         "tabique vaginal transverso": "llm"
       }
     },
+    "traumatic glaucoma": {
+      "terms": [
+        "glaucoma traumático",
+        "glaucoma postraumático"
+      ],
+      "sources": {
+        "glaucoma traumático": "llm",
+        "glaucoma postraumático": "llm"
+      }
+    },
     "trichomonal vulvovaginitis": {
       "terms": [
         "Vulvovaginitis tricomonásica",
@@ -5654,6 +5810,16 @@
         "enfermedad tromboembólica venosa": "llm"
       }
     },
+    "ventricular tachycardia": {
+      "terms": [
+        "taquicardia ventricular",
+        "taquicardias ventriculares"
+      ],
+      "sources": {
+        "taquicardia ventricular": "llm",
+        "taquicardias ventriculares": "llm"
+      }
+    },
     "vestibular neuronitis": {
       "terms": [
         "neuronitis vestibular",
@@ -5662,6 +5828,20 @@
       "sources": {
         "neuronitis vestibular": "llm",
         "neuritis vestibular": "llm"
+      }
+    },
+    "vitreous detachment": {
+      "terms": [
+        "desprendimiento de vítreo",
+        "desprendimiento del vítreo",
+        "desprendimiento vítreo posterior",
+        "desprendimiento posterior del vítreo"
+      ],
+      "sources": {
+        "desprendimiento de vítreo": "llm",
+        "desprendimiento del vítreo": "llm",
+        "desprendimiento vítreo posterior": "llm",
+        "desprendimiento posterior del vítreo": "llm"
       }
     },
     "vulvar inverted follicular keratosis": {
@@ -5748,10 +5928,12 @@
     },
     "zinc, elevated plasma": {
       "terms": [
-        "Zinc plasmático elevado"
+        "Zinc plasmático elevado",
+        "zinc elevado en plasma"
       ],
       "sources": {
-        "Zinc plasmático elevado": "page"
+        "Zinc plasmático elevado": "page",
+        "zinc elevado en plasma": "page"
       }
     }
   },
@@ -5832,7 +6014,8 @@
       "infarto cerebral": "同一個詞指到 2 個預測病名（['cerebral infarction', 'stroke disorder']）"
     },
     "cholesterol-ester transfer protein deficiency": {
-      "Deficiencia de la proteína de transferencia de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞"
+      "Deficiencia de la proteína de transferencia de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞",
+      "Deficiencia de proteína de transferencia de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞"
     },
     "cholesteryl ester storage disease": {
       "enfermedad por depósito de ésteres de colesterol": "長度不在 4～60 字或超過 6 個詞"
@@ -5851,7 +6034,8 @@
       "Síndrome de microftalmía colobomatosa con displasia rizomélica": "長度不在 4～60 字或超過 6 個詞"
     },
     "congenital disorder of glycosylation with defective fucosylation": {
-      "Defecto congénito de la glicosilación con fucosilación defectuosa": "長度不在 4～60 字或超過 6 個詞"
+      "Defecto congénito de la glicosilación con fucosilación defectuosa": "長度不在 4～60 字或超過 6 個詞",
+      "trastorno congénito de la glicosilación con fucosilación defectuosa": "長度不在 4～60 字或超過 6 個詞"
     },
     "cytomegalovirus infection": {
       "CMV": "長度不在 4～60 字或超過 6 個詞"
@@ -5878,6 +6062,9 @@
     "exostosis": {
       "exostosis": "跟英文標準名相同（已是比對鍵）"
     },
+    "familial adrenal hypoplasia with absent pituitary luteinizing hormone": {
+      "Hipoplasia suprarrenal familiar con ausencia de hormona luteinizante hipofisaria": "長度不在 4～60 字或超過 6 個詞"
+    },
     "fascioliasis": {
       "fascioliasis": "跟英文標準名相同（已是比對鍵）"
     },
@@ -5887,6 +6074,9 @@
     "feline acquired immunodeficiency syndrome": {
       "VIF": "長度不在 4～60 字或超過 6 個詞"
     },
+    "food-dependent exercise-induced anaphylaxis": {
+      "anafilaxia inducida por ejercicio dependiente de alimentos": "長度不在 4～60 字或超過 6 個詞"
+    },
     "galactosemia": {
       "galactosemia": "跟英文標準名相同（已是比對鍵）"
     },
@@ -5895,6 +6085,9 @@
     },
     "gastroduodenitis": {
       "gastroduodenitis": "跟英文標準名相同（已是比對鍵）"
+    },
+    "gaze palsy, familial horizontal, with progressive scoliosis": {
+      "Parálisis de la mirada horizontal familiar con escoliosis progresiva": "長度不在 4～60 字或超過 6 個詞"
     },
     "gingivitis": {
       "gingivitis": "跟英文標準名相同（已是比對鍵）"
@@ -5926,6 +6119,9 @@
     "ichthyosis, x-linked, without steroid sulfatase deficiency": {
       "Ictiosis ligada al X sin deficiencia de esteroide sulfatasa": "長度不在 4～60 字或超過 6 個詞"
     },
+    "inborn disorder of bilirubin metabolism": {
+      "Trastorno congénito del metabolismo de la bilirrubina": "長度不在 4～60 字或超過 6 個詞"
+    },
     "infectious bovine rhinotracheitis": {
       "IBR": "長度不在 4～60 字或超過 6 個詞"
     },
@@ -5949,6 +6145,9 @@
     },
     "lymphangioleiomyomatosis": {
       "LAM": "長度不在 4～60 字或超過 6 個詞"
+    },
+    "major affective disorder": {
+      "depresión mayor": "人工同義詞表已把這個詞給「depression」"
     },
     "malaria": {
       "malaria": "跟英文標準名相同（已是比對鍵）"
@@ -6026,7 +6225,8 @@
       "proctitis": "跟英文標準名相同（已是比對鍵）"
     },
     "progeria-short stature-pigmented nevi syndrome": {
-      "síndrome de progeria, talla baja y nevos pigmentados": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
+      "síndrome de progeria, talla baja y nevos pigmentados": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）",
+      "Síndrome de progeria, talla baja y nevus pigmentados": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "progesterone-receptor negative breast cancer": {
       "cáncer de mama con receptor de progesterona negativo": "長度不在 4～60 字或超過 6 個詞"
@@ -6066,7 +6266,9 @@
     },
     "simian immunodeficiency virus infection": {
       "infección por virus de la inmunodeficiencia simia": "長度不在 4～60 字或超過 6 個詞",
-      "VIS": "長度不在 4～60 字或超過 6 個詞"
+      "VIS": "長度不在 4～60 字或超過 6 個詞",
+      "Infección por el virus de la inmunodeficiencia simia": "長度不在 4～60 字或超過 6 個詞",
+      "Infección por el virus de la inmunodeficiencia en simios": "長度不在 4～60 字或超過 6 個詞"
     },
     "sinusitis": {
       "sinusitis": "跟英文標準名相同（已是比對鍵）"
@@ -6106,7 +6308,8 @@
       "ETV": "長度不在 4～60 字或超過 6 個詞"
     },
     "vertebral anomalies and variable endocrine and t-cell dysfunction": {
-      "Anomalías vertebrales con disfunción endocrina y de células T variable": "長度不在 4～60 字或超過 6 個詞"
+      "Anomalías vertebrales con disfunción endocrina y de células T variable": "長度不在 4～60 字或超過 6 個詞",
+      "Anomalías vertebrales y disfunción endocrina y de células T variable": "長度不在 4～60 字或超過 6 個詞"
     },
     "vulvitis": {
       "vulvitis": "跟英文標準名相同（已是比對鍵）"
@@ -7160,6 +7363,21 @@
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "46,xy disorder of sex development": "2026-12-21",
+    "adrenocortical insufficiency": "2026-12-21",
+    "bipolar disorder": "2026-12-21",
+    "familial adrenal hypoplasia with absent pituitary luteinizing hormone": "2026-12-21",
+    "gastroparesis": "2026-12-21",
+    "major affective disorder": "2026-12-21",
+    "necrobiosis lipoidica": "2026-12-21",
+    "pagod syndrome": "2026-12-21",
+    "schizophreniform disorder": "2026-12-21",
+    "vitreous detachment": "2026-12-21",
+    "food-dependent exercise-induced anaphylaxis": "2026-12-22",
+    "glaucomatous atrophy of optic disc": "2026-12-22",
+    "neovascular glaucoma": "2026-12-22",
+    "traumatic glaucoma": "2026-12-22",
+    "ventricular tachycardia": "2026-12-22"
   }
 }

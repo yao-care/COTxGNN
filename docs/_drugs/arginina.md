@@ -2,14 +2,14 @@
 layout: default
 title: Arginina
 parent: Solo Predicción del Modelo (L5)
-nav_order: 63
+nav_order: 72
 evidence_level: L5
 indication_count: 1
 drugbank_id: DB00125
 monitor_inn: "Arginine"
 predicted_indications: ["gastroparesis (disease)"]
-last_modified_at: 2026-12-01
-description: "Arginina: nueva indicación predicha, Gastroparesis (disease) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20"
+last_modified_at: 2026-12-22
+description: "Arginina: nueva indicación predicha, gastroparesia (gastroparesis (disease)) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: al menos 20"
 ---
 
 # Arginina
@@ -34,7 +34,7 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 
 </div>
 
-## Arginina: Gastroparesis (disease)
+## Arginina: gastroparesia (gastroparesis (disease))
 {: .text-alpha }
 
 ## Resumen en Una Frase
@@ -47,7 +47,7 @@ El modelo TxGNN predice que podría ser efectivo para **gastroparesia (gastropar
 | Item | Contenido |
 |------|------|
 | Indicación Original | No consta en los datos locales |
-| Nueva Indicación Predicha | Gastroparesis (disease) |
+| Nueva Indicación Predicha | gastroparesia (gastroparesis (disease)) |
 | Puntaje de Predicción TxGNN | 0.9942 |
 | Nivel de Evidencia | L5 |
 | Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |

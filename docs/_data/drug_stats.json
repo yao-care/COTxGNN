@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-19",
-  "total_drugs": 622,
+  "generated": "2026-12-22",
+  "total_drugs": 830,
   "level_counts": {
-    "L1": 15,
-    "L2": 21,
-    "L3": 25,
-    "L4": 45,
-    "L5": 499
+    "L1": 22,
+    "L2": 26,
+    "L3": 30,
+    "L4": 49,
+    "L5": 681
   },
   "all_drugs": [
     {
@@ -34,6 +34,12 @@
       "indication_count": 0
     },
     {
+      "name": "Acetazolamida",
+      "slug": "acetazolamida",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Acetazolamide",
       "slug": "acetazolamide",
       "level": "L5",
@@ -46,9 +52,21 @@
       "indication_count": 9
     },
     {
+      "name": "Acetilcisteina",
+      "slug": "acetilcisteina",
+      "level": "L2",
+      "indication_count": 10
+    },
+    {
       "name": "Acetylcysteine",
       "slug": "acetylcysteine",
       "level": "L1",
+      "indication_count": 10
+    },
+    {
+      "name": "Aciclovir",
+      "slug": "aciclovir",
+      "level": "L5",
       "indication_count": 10
     },
     {
@@ -70,10 +88,28 @@
       "indication_count": 1
     },
     {
+      "name": "Adapaleno",
+      "slug": "adapaleno",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Adenosina",
+      "slug": "adenosina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Adenosine",
       "slug": "adenosine",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Adrenalina",
+      "slug": "adrenalina",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Aflibercept",
@@ -82,10 +118,28 @@
       "indication_count": 1
     },
     {
+      "name": "Agomelatina",
+      "slug": "agomelatina",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
       "name": "Agomelatine",
       "slug": "agomelatine",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Alanina",
+      "slug": "alanina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Albendazol",
+      "slug": "albendazol",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Albendazole",
@@ -358,6 +412,12 @@
       "indication_count": 6
     },
     {
+      "name": "Bendamustina",
+      "slug": "bendamustina",
+      "level": "L1",
+      "indication_count": 10
+    },
+    {
       "name": "Bendamustine",
       "slug": "bendamustine",
       "level": "L1",
@@ -368,6 +428,12 @@
       "slug": "benralizumab",
       "level": "L5",
       "indication_count": 5
+    },
+    {
+      "name": "Benzocaina",
+      "slug": "benzocaina",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Benzocaine",
@@ -394,6 +460,12 @@
       "indication_count": 0
     },
     {
+      "name": "Betametasona",
+      "slug": "betametasona",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
       "name": "Betamethasone",
       "slug": "betamethasone",
       "level": "L4",
@@ -406,6 +478,12 @@
       "indication_count": 10
     },
     {
+      "name": "Bicalutamida",
+      "slug": "bicalutamida",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Bimatoprost",
       "slug": "bimatoprost",
       "level": "L5",
@@ -414,6 +492,12 @@
     {
       "name": "Biotin",
       "slug": "biotin",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
+      "name": "Biotina",
+      "slug": "biotina",
       "level": "L5",
       "indication_count": 2
     },
@@ -432,6 +516,12 @@
     {
       "name": "Bisoprolol",
       "slug": "bisoprolol",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
+      "name": "Bisoprolol Fumarato",
+      "slug": "bisoprolol_fumarato",
       "level": "L5",
       "indication_count": 4
     },
@@ -460,6 +550,12 @@
       "indication_count": 9
     },
     {
+      "name": "Brinzolamida",
+      "slug": "brinzolamida",
+      "level": "N/A",
+      "indication_count": 0
+    },
+    {
       "name": "Brinzolamide",
       "slug": "brinzolamide",
       "level": "N/A",
@@ -484,16 +580,34 @@
       "indication_count": 10
     },
     {
+      "name": "Budesonida",
+      "slug": "budesonida",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Budesonide",
       "slug": "budesonide",
       "level": "L5",
       "indication_count": 10
     },
     {
+      "name": "Bupivacaina",
+      "slug": "bupivacaina",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Bupivacaine",
       "slug": "bupivacaine",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Buprenorfina",
+      "slug": "buprenorfina",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Buprenorphine",
@@ -518,6 +632,12 @@
       "slug": "cabazitaxel",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Cabergolina",
+      "slug": "cabergolina",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Cabergoline",
@@ -562,6 +682,12 @@
       "indication_count": 4
     },
     {
+      "name": "Capecitabina",
+      "slug": "capecitabina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Capecitabine",
       "slug": "capecitabine",
       "level": "L5",
@@ -580,6 +706,12 @@
       "indication_count": 3
     },
     {
+      "name": "Carbamazepina",
+      "slug": "carbamazepina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Carbamazepine",
       "slug": "carbamazepine",
       "level": "L4",
@@ -590,6 +722,12 @@
       "slug": "carbetocin",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Carbocisteina",
+      "slug": "carbocisteina",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Carboplatin",
@@ -628,16 +766,34 @@
       "indication_count": 8
     },
     {
+      "name": "Cefazolina",
+      "slug": "cefazolina",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
       "name": "Cefpodoxime",
       "slug": "cefpodoxime",
       "level": "L5",
       "indication_count": 2
     },
     {
+      "name": "Ceftriaxona",
+      "slug": "ceftriaxona",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
       "name": "Ceftriaxone",
       "slug": "ceftriaxone",
       "level": "L5",
       "indication_count": 5
+    },
+    {
+      "name": "Cefuroxima",
+      "slug": "cefuroxima",
+      "level": "L5",
+      "indication_count": 8
     },
     {
       "name": "Cefuroxime",
@@ -650,6 +806,12 @@
       "slug": "celecoxib",
       "level": "L5",
       "indication_count": 7
+    },
+    {
+      "name": "Cetirizina",
+      "slug": "cetirizina",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Cetirizine",
@@ -706,10 +868,28 @@
       "indication_count": 4
     },
     {
+      "name": "Cianocobalamina",
+      "slug": "cianocobalamina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Ciclesonida",
+      "slug": "ciclesonida",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
       "name": "Ciclesonide",
       "slug": "ciclesonide",
       "level": "L5",
       "indication_count": 5
+    },
+    {
+      "name": "Ciclosporina",
+      "slug": "ciclosporina",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Cilastatin",
@@ -724,8 +904,32 @@
       "indication_count": 2
     },
     {
+      "name": "Ciprofibrato",
+      "slug": "ciprofibrato",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Ciprofloxacin",
       "slug": "ciprofloxacin",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Ciprofloxacina",
+      "slug": "ciprofloxacina",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Cisteina",
+      "slug": "cisteina",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Citarabina",
+      "slug": "citarabina",
       "level": "L5",
       "indication_count": 9
     },
@@ -734,6 +938,12 @@
       "slug": "citric_acid",
       "level": "L5",
       "indication_count": 8
+    },
+    {
+      "name": "Cladribina",
+      "slug": "cladribina",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Cladribine",
@@ -748,6 +958,12 @@
       "indication_count": 5
     },
     {
+      "name": "Claritromicina",
+      "slug": "claritromicina",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
       "name": "Clavulanic Acid",
       "slug": "clavulanic_acid",
       "level": "L5",
@@ -758,6 +974,12 @@
       "slug": "clenbuterol",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Clindamicina",
+      "slug": "clindamicina",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Clindamycin",
@@ -778,10 +1000,28 @@
       "indication_count": 10
     },
     {
+      "name": "Clobetasol Propionato",
+      "slug": "clobetasol_propionato",
+      "level": "L3",
+      "indication_count": 1
+    },
+    {
+      "name": "Clofarabina",
+      "slug": "clofarabina",
+      "level": "L1",
+      "indication_count": 8
+    },
+    {
       "name": "Clofarabine",
       "slug": "clofarabine",
       "level": "L1",
       "indication_count": 8
+    },
+    {
+      "name": "Clofazimina",
+      "slug": "clofazimina",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Clofazimine",
@@ -820,10 +1060,40 @@
       "indication_count": 7
     },
     {
+      "name": "Clopidogrel Bisulfato",
+      "slug": "clopidogrel_bisulfato",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Clorfeniramina",
+      "slug": "clorfeniramina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Clortalidona",
+      "slug": "clortalidona",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Clotrimazol",
+      "slug": "clotrimazol",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Clotrimazole",
       "slug": "clotrimazole",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Clozapina",
+      "slug": "clozapina",
+      "level": "L2",
+      "indication_count": 9
     },
     {
       "name": "Cobicistat",
@@ -838,16 +1108,34 @@
       "indication_count": 9
     },
     {
+      "name": "Codeina",
+      "slug": "codeina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Codeine",
       "slug": "codeine",
       "level": "L5",
       "indication_count": 3
     },
     {
+      "name": "Colchicina",
+      "slug": "colchicina",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Colchicine",
       "slug": "colchicine",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Colecalciferol",
+      "slug": "colecalciferol",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Colistin",
@@ -910,6 +1198,12 @@
       "indication_count": 5
     },
     {
+      "name": "Dacarbazina",
+      "slug": "dacarbazina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Dacarbazine",
       "slug": "dacarbazine",
       "level": "L5",
@@ -940,10 +1234,28 @@
       "indication_count": 3
     },
     {
+      "name": "Dapsona",
+      "slug": "dapsona",
+      "level": "L1",
+      "indication_count": 1
+    },
+    {
       "name": "Dapsone",
       "slug": "dapsone",
       "level": "L1",
       "indication_count": 1
+    },
+    {
+      "name": "Daptomicina",
+      "slug": "daptomicina",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Darolutamida",
+      "slug": "darolutamida",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Darunavir",
@@ -964,6 +1276,12 @@
       "indication_count": 10
     },
     {
+      "name": "Decitabina",
+      "slug": "decitabina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Decitabine",
       "slug": "decitabine",
       "level": "L5",
@@ -976,16 +1294,40 @@
       "indication_count": 5
     },
     {
+      "name": "Deferasirox Micronizado",
+      "slug": "deferasirox_micronizado",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
+      "name": "Deferiprona",
+      "slug": "deferiprona",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
       "name": "Deferiprone",
       "slug": "deferiprone",
       "level": "L4",
       "indication_count": 8
     },
     {
+      "name": "Degarelix Acetato",
+      "slug": "degarelix_acetato",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Denosumab",
       "slug": "denosumab",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Desloratadina",
+      "slug": "desloratadina",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Desloratadine",
@@ -1006,6 +1348,12 @@
       "indication_count": 10
     },
     {
+      "name": "Desonida",
+      "slug": "desonida",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Desonide",
       "slug": "desonide",
       "level": "L5",
@@ -1018,6 +1366,12 @@
       "indication_count": 8
     },
     {
+      "name": "Dexametasona",
+      "slug": "dexametasona",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Dexamethasone",
       "slug": "dexamethasone",
       "level": "L5",
@@ -1026,6 +1380,12 @@
     {
       "name": "Dexchlorpheniramine",
       "slug": "dexchlorpheniramine",
+      "level": "N/A",
+      "indication_count": 0
+    },
+    {
+      "name": "Dexclorfeniramina Maleato",
+      "slug": "dexclorfeniramina_maleato",
       "level": "N/A",
       "indication_count": 0
     },
@@ -1066,6 +1426,12 @@
       "indication_count": 5
     },
     {
+      "name": "Dextrometorfano",
+      "slug": "dextrometorfano",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
       "name": "Diatrizoate",
       "slug": "diatrizoate",
       "level": "L5",
@@ -1090,8 +1456,26 @@
       "indication_count": 10
     },
     {
+      "name": "Diclofenaco",
+      "slug": "diclofenaco",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Dienogest",
       "slug": "dienogest",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Dienogest Micronizado",
+      "slug": "dienogest_micronizado",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Difluprednato",
+      "slug": "difluprednato",
       "level": "L5",
       "indication_count": 10
     },
@@ -1156,16 +1540,34 @@
       "indication_count": 3
     },
     {
+      "name": "Domperidona",
+      "slug": "domperidona",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Donepezil",
       "slug": "donepezil",
       "level": "L5",
       "indication_count": 8
     },
     {
+      "name": "Doravirina",
+      "slug": "doravirina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Doravirine",
       "slug": "doravirine",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Dorzolamida",
+      "slug": "dorzolamida",
+      "level": "L5",
+      "indication_count": 7
     },
     {
       "name": "Dorzolamide",
@@ -1178,6 +1580,12 @@
       "slug": "doxazosin",
       "level": "L4",
       "indication_count": 2
+    },
+    {
+      "name": "Doxilamina Succinato",
+      "slug": "doxilamina_succinato",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Doxorubicin",
@@ -1228,6 +1636,12 @@
       "indication_count": 6
     },
     {
+      "name": "Dutasterida",
+      "slug": "dutasterida",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Dutasteride",
       "slug": "dutasteride",
       "level": "L5",
@@ -1270,6 +1684,18 @@
       "indication_count": 3
     },
     {
+      "name": "Empagliflozina",
+      "slug": "empagliflozina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
+      "name": "Emtricitabina",
+      "slug": "emtricitabina",
+      "level": "L4",
+      "indication_count": 3
+    },
+    {
       "name": "Emtricitabine",
       "slug": "emtricitabine",
       "level": "L4",
@@ -1288,6 +1714,12 @@
       "indication_count": 1
     },
     {
+      "name": "Entacapona",
+      "slug": "entacapona",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Entacapone",
       "slug": "entacapone",
       "level": "L5",
@@ -1298,6 +1730,12 @@
       "slug": "entecavir",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Enzalutamida",
+      "slug": "enzalutamida",
+      "level": "L5",
+      "indication_count": 5
     },
     {
       "name": "Enzalutamide",
@@ -1348,10 +1786,22 @@
       "indication_count": 1
     },
     {
+      "name": "Esomeprazol",
+      "slug": "esomeprazol",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Esomeprazole",
       "slug": "esomeprazole",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Espironolactona",
+      "slug": "espironolactona",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Estriol",
@@ -1378,8 +1828,20 @@
       "indication_count": 1
     },
     {
+      "name": "Etinilestradiol",
+      "slug": "etinilestradiol",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Etofenamate",
       "slug": "etofenamate",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Etofenamato",
+      "slug": "etofenamato",
       "level": "L5",
       "indication_count": 9
     },
@@ -1400,6 +1862,12 @@
       "slug": "etoricoxib",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Etravirina",
+      "slug": "etravirina",
+      "level": "L5",
+      "indication_count": 8
     },
     {
       "name": "Etravirine",
@@ -1426,10 +1894,28 @@
       "indication_count": 6
     },
     {
+      "name": "Exemestano",
+      "slug": "exemestano",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Ezetimiba",
+      "slug": "ezetimiba",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Ezetimibe",
       "slug": "ezetimibe",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Famotidina",
+      "slug": "famotidina",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Famotidine",
@@ -1444,8 +1930,32 @@
       "indication_count": 3
     },
     {
+      "name": "Fenilalanina",
+      "slug": "fenilalanina",
+      "level": "L4",
+      "indication_count": 2
+    },
+    {
+      "name": "Fenilefrina",
+      "slug": "fenilefrina",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
+      "name": "Fenobarbital",
+      "slug": "fenobarbital",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Fenofibrate",
       "slug": "fenofibrate",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Fenofibrato",
+      "slug": "fenofibrato",
       "level": "L5",
       "indication_count": 1
     },
@@ -1468,6 +1978,12 @@
       "indication_count": 4
     },
     {
+      "name": "Fexofenadina",
+      "slug": "fexofenadina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Fexofenadine",
       "slug": "fexofenadine",
       "level": "L5",
@@ -1486,6 +2002,12 @@
       "indication_count": 10
     },
     {
+      "name": "Finasterida",
+      "slug": "finasterida",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
       "name": "Finasteride",
       "slug": "finasteride",
       "level": "L5",
@@ -1502,6 +2024,12 @@
       "slug": "flubendazole",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Fluconazol",
+      "slug": "fluconazol",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Fluconazole",
@@ -1570,10 +2098,22 @@
       "indication_count": 8
     },
     {
+      "name": "Flutamida",
+      "slug": "flutamida",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
       "name": "Flutamide",
       "slug": "flutamide",
       "level": "L5",
       "indication_count": 8
+    },
+    {
+      "name": "Fluticasona Propionato",
+      "slug": "fluticasona_propionato",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Fluvoxamine",
@@ -1594,6 +2134,12 @@
       "indication_count": 2
     },
     {
+      "name": "Formoterol Fumarato",
+      "slug": "formoterol_fumarato",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Fulvestrant",
       "slug": "fulvestrant",
       "level": "L4",
@@ -1604,6 +2150,12 @@
       "slug": "fusidic_acid",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Gadodiamida",
+      "slug": "gadodiamida",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Gadoxetic Acid",
@@ -1660,6 +2212,24 @@
       "indication_count": 9
     },
     {
+      "name": "Glatiramer Acetato",
+      "slug": "glatiramer_acetato",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Glicina",
+      "slug": "glicina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Glimepirida",
+      "slug": "glimepirida",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Glimepiride",
       "slug": "glimepiride",
       "level": "L5",
@@ -1708,6 +2278,12 @@
       "indication_count": 4
     },
     {
+      "name": "Guaifenesina",
+      "slug": "guaifenesina",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Guselkumab",
       "slug": "guselkumab",
       "level": "L5",
@@ -1716,6 +2292,12 @@
     {
       "name": "Haloperidol",
       "slug": "haloperidol",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Haloperidol Micronizado",
+      "slug": "haloperidol_micronizado",
       "level": "L5",
       "indication_count": 9
     },
@@ -1730,6 +2312,18 @@
       "slug": "hesperidin",
       "level": "L5",
       "indication_count": 5
+    },
+    {
+      "name": "Hidrocortisona",
+      "slug": "hidrocortisona",
+      "level": "L1",
+      "indication_count": 9
+    },
+    {
+      "name": "Histidina",
+      "slug": "histidina",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Hydrocodone",
@@ -1774,10 +2368,22 @@
       "indication_count": 7
     },
     {
+      "name": "Ibuprofeno",
+      "slug": "ibuprofeno",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
       "name": "Icatibant",
       "slug": "icatibant",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Ifosfamida",
+      "slug": "ifosfamida",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Imatinib",
@@ -1818,6 +2424,12 @@
     {
       "name": "Indacaterol",
       "slug": "indacaterol",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Indometacina",
+      "slug": "indometacina",
       "level": "L5",
       "indication_count": 10
     },
@@ -1864,6 +2476,12 @@
       "indication_count": 10
     },
     {
+      "name": "Insulina Glargina",
+      "slug": "insulina_glargina",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Interferon Beta-1B",
       "slug": "interferon_beta-1b",
       "level": "L5",
@@ -1886,6 +2504,12 @@
       "slug": "iohexol",
       "level": "L5",
       "indication_count": 2
+    },
+    {
+      "name": "Iopromida",
+      "slug": "iopromida",
+      "level": "L5",
+      "indication_count": 9
     },
     {
       "name": "Ioversol",
@@ -1912,6 +2536,18 @@
       "indication_count": 1
     },
     {
+      "name": "Isoflurano",
+      "slug": "isoflurano",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Isoleucina",
+      "slug": "isoleucina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Isoniazid",
       "slug": "isoniazid",
       "level": "L5",
@@ -1930,10 +2566,22 @@
       "indication_count": 1
     },
     {
+      "name": "Isotretinoina",
+      "slug": "isotretinoina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Itopride",
       "slug": "itopride",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Itraconazol",
+      "slug": "itraconazol",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Itraconazole",
@@ -1950,6 +2598,12 @@
     {
       "name": "Ivermectin",
       "slug": "ivermectin",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Ivermectina",
+      "slug": "ivermectina",
       "level": "L5",
       "indication_count": 9
     },
@@ -1988,6 +2642,12 @@
       "slug": "labetalol",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Lacosamida",
+      "slug": "lacosamida",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Lacosamide",
@@ -2104,6 +2764,18 @@
       "indication_count": 1
     },
     {
+      "name": "Levocarnitina",
+      "slug": "levocarnitina",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Levocetirizina",
+      "slug": "levocetirizina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Levocetirizine",
       "slug": "levocetirizine",
       "level": "L5",
@@ -2122,9 +2794,21 @@
       "indication_count": 9
     },
     {
+      "name": "Levofloxacina",
+      "slug": "levofloxacina",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Levonorgestrel",
       "slug": "levonorgestrel",
       "level": "L2",
+      "indication_count": 5
+    },
+    {
+      "name": "Levonorgestrel Micronizado",
+      "slug": "levonorgestrel_micronizado",
+      "level": "L5",
       "indication_count": 5
     },
     {
@@ -2132,6 +2816,12 @@
       "slug": "levothyroxine",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Lidocaina",
+      "slug": "lidocaina",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Lidocaine",
@@ -2200,8 +2890,20 @@
       "indication_count": 9
     },
     {
+      "name": "Loteprednol Etabonato",
+      "slug": "loteprednol_etabonato",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Lovastatin",
       "slug": "lovastatin",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Lovastatina",
+      "slug": "lovastatina",
       "level": "L5",
       "indication_count": 1
     },
@@ -2230,6 +2932,12 @@
       "indication_count": 10
     },
     {
+      "name": "Mebendazol",
+      "slug": "mebendazol",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Mebendazole",
       "slug": "mebendazole",
       "level": "L5",
@@ -2245,6 +2953,12 @@
       "name": "Meclizine",
       "slug": "meclizine",
       "level": "L5",
+      "indication_count": 6
+    },
+    {
+      "name": "Medroxiprogesterona Acetato",
+      "slug": "medroxiprogesterona_acetato",
+      "level": "L3",
       "indication_count": 6
     },
     {
@@ -2266,6 +2980,12 @@
       "indication_count": 7
     },
     {
+      "name": "Megestrol Acetato",
+      "slug": "megestrol_acetato",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
       "name": "Meloxicam",
       "slug": "meloxicam",
       "level": "L5",
@@ -2276,6 +2996,12 @@
       "slug": "melphalan",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Memantina Hcl",
+      "slug": "memantina_hcl",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Meperidine",
@@ -2296,6 +3022,12 @@
       "indication_count": 5
     },
     {
+      "name": "Mercaptopurina",
+      "slug": "mercaptopurina",
+      "level": "L2",
+      "indication_count": 8
+    },
+    {
       "name": "Mercaptopurine",
       "slug": "mercaptopurine",
       "level": "L3",
@@ -2308,10 +3040,22 @@
       "indication_count": 7
     },
     {
+      "name": "Mesalazina",
+      "slug": "mesalazina",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
       "name": "Mesalazine",
       "slug": "mesalazine",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Metadona",
+      "slug": "metadona",
+      "level": "L4",
+      "indication_count": 7
     },
     {
       "name": "Metamizole",
@@ -2322,6 +3066,12 @@
     {
       "name": "Metformin",
       "slug": "metformin",
+      "level": "L5",
+      "indication_count": 5
+    },
+    {
+      "name": "Metformina",
+      "slug": "metformina",
       "level": "L5",
       "indication_count": 5
     },
@@ -2344,6 +3094,24 @@
       "indication_count": 8
     },
     {
+      "name": "Metilprednisolona",
+      "slug": "metilprednisolona",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
+      "name": "Metionina",
+      "slug": "metionina",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Metocarbamol",
+      "slug": "metocarbamol",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Metoclopramide",
       "slug": "metoclopramide",
       "level": "L5",
@@ -2354,6 +3122,18 @@
       "slug": "metoprolol",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Metotrexate",
+      "slug": "metotrexate",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Metronidazol",
+      "slug": "metronidazol",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Metronidazole",
@@ -2392,6 +3172,12 @@
       "indication_count": 9
     },
     {
+      "name": "Miltefosina",
+      "slug": "miltefosina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Miltefosine",
       "slug": "miltefosine",
       "level": "L5",
@@ -2408,6 +3194,12 @@
       "slug": "minoxidil",
       "level": "L4",
       "indication_count": 10
+    },
+    {
+      "name": "Mirtazapina",
+      "slug": "mirtazapina",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Mirtazapine",
@@ -2458,6 +3250,12 @@
       "indication_count": 10
     },
     {
+      "name": "Mosaprida",
+      "slug": "mosaprida",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Moxifloxacin",
       "slug": "moxifloxacin",
       "level": "L5",
@@ -2488,6 +3286,12 @@
       "indication_count": 4
     },
     {
+      "name": "Naproxeno",
+      "slug": "naproxeno",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Naratriptan",
       "slug": "naratriptan",
       "level": "L5",
@@ -2512,6 +3316,12 @@
       "indication_count": 10
     },
     {
+      "name": "Nepafenaco",
+      "slug": "nepafenaco",
+      "level": "L1",
+      "indication_count": 10
+    },
+    {
       "name": "Neratinib",
       "slug": "neratinib",
       "level": "N/A",
@@ -2520,6 +3330,12 @@
     {
       "name": "Nifurtimox",
       "slug": "nifurtimox",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Nifurtimox Micronizado",
+      "slug": "nifurtimox_micronizado",
       "level": "L5",
       "indication_count": 7
     },
@@ -2536,10 +3352,28 @@
       "indication_count": 10
     },
     {
+      "name": "Nistatina",
+      "slug": "nistatina",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Nitisinone",
       "slug": "nitisinone",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Nitrofurantoina",
+      "slug": "nitrofurantoina",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Nitroglicerina",
+      "slug": "nitroglicerina",
+      "level": "L3",
+      "indication_count": 4
     },
     {
       "name": "Norepinephrine",
@@ -2554,8 +3388,20 @@
       "indication_count": 0
     },
     {
+      "name": "Noretisterona Acetato",
+      "slug": "noretisterona_acetato",
+      "level": "N/A",
+      "indication_count": 0
+    },
+    {
       "name": "Norfloxacin",
       "slug": "norfloxacin",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Norfloxacina",
+      "slug": "norfloxacina",
       "level": "L5",
       "indication_count": 10
     },
@@ -2578,6 +3424,12 @@
       "indication_count": 5
     },
     {
+      "name": "Octreotida",
+      "slug": "octreotida",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Octreotide",
       "slug": "octreotide",
       "level": "L5",
@@ -2588,6 +3440,12 @@
       "slug": "ofatumumab",
       "level": "L1",
       "indication_count": 4
+    },
+    {
+      "name": "Olanzapina",
+      "slug": "olanzapina",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Olanzapine",
@@ -2608,6 +3466,12 @@
       "indication_count": 10
     },
     {
+      "name": "Olmesartan Medoxomil",
+      "slug": "olmesartan_medoxomil",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Olodaterol",
       "slug": "olodaterol",
       "level": "N/A",
@@ -2624,6 +3488,12 @@
       "slug": "omalizumab",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Omeprazol",
+      "slug": "omeprazol",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Omeprazole",
@@ -2650,10 +3520,22 @@
       "indication_count": 8
     },
     {
+      "name": "Oxcarbazepina",
+      "slug": "oxcarbazepina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Oxcarbazepine",
       "slug": "oxcarbazepine",
       "level": "L4",
       "indication_count": 1
+    },
+    {
+      "name": "Oxibutinina Hcl",
+      "slug": "oxibutinina_hcl",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Oxybutynin",
@@ -2680,6 +3562,12 @@
       "indication_count": 4
     },
     {
+      "name": "Paliperidona",
+      "slug": "paliperidona",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Paliperidone",
       "slug": "paliperidone",
       "level": "L5",
@@ -2704,6 +3592,12 @@
       "indication_count": 2
     },
     {
+      "name": "Pantoprazol",
+      "slug": "pantoprazol",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Pantoprazole",
       "slug": "pantoprazole",
       "level": "L5",
@@ -2714,6 +3608,12 @@
       "slug": "papaverine",
       "level": "L4",
       "indication_count": 10
+    },
+    {
+      "name": "Paracetamol",
+      "slug": "paracetamol",
+      "level": "N/A",
+      "indication_count": 0
     },
     {
       "name": "Parecoxib",
@@ -2830,6 +3730,12 @@
       "indication_count": 10
     },
     {
+      "name": "Piroxicam Micronizado",
+      "slug": "piroxicam_micronizado",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Pitavastatin",
       "slug": "pitavastatin",
       "level": "L5",
@@ -2878,6 +3784,12 @@
       "indication_count": 10
     },
     {
+      "name": "Pralatrexato",
+      "slug": "pralatrexato",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Prasugrel",
       "slug": "prasugrel",
       "level": "L5",
@@ -2896,9 +3808,27 @@
       "indication_count": 7
     },
     {
+      "name": "Prednicarbato",
+      "slug": "prednicarbato",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
+      "name": "Prednisolona",
+      "slug": "prednisolona",
+      "level": "L1",
+      "indication_count": 9
+    },
+    {
       "name": "Prednisolone",
       "slug": "prednisolone",
       "level": "L2",
+      "indication_count": 9
+    },
+    {
+      "name": "Prednisona",
+      "slug": "prednisona",
+      "level": "L3",
       "indication_count": 9
     },
     {
@@ -2910,6 +3840,12 @@
     {
       "name": "Pregabalin",
       "slug": "pregabalin",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
+      "name": "Pregabalina",
+      "slug": "pregabalina",
       "level": "L5",
       "indication_count": 6
     },
@@ -2936,6 +3872,12 @@
       "slug": "procaine",
       "level": "L4",
       "indication_count": 10
+    },
+    {
+      "name": "Progesterona",
+      "slug": "progesterona",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Progesterone",
@@ -2980,6 +3922,12 @@
       "indication_count": 2
     },
     {
+      "name": "Quetiapina Fumarato",
+      "slug": "quetiapina_fumarato",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Quetiapine",
       "slug": "quetiapine",
       "level": "L5",
@@ -3012,6 +3960,18 @@
     {
       "name": "Ranitidine",
       "slug": "ranitidine",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
+      "name": "Ranolazina",
+      "slug": "ranolazina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Rasagilina",
+      "slug": "rasagilina",
       "level": "L5",
       "indication_count": 6
     },
@@ -3052,6 +4012,12 @@
       "indication_count": 6
     },
     {
+      "name": "Retinol",
+      "slug": "retinol",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Ribociclib",
       "slug": "ribociclib",
       "level": "L4",
@@ -3067,6 +4033,12 @@
       "name": "Rifampicin",
       "slug": "rifampicin",
       "level": "L4",
+      "indication_count": 10
+    },
+    {
+      "name": "Rifapentina",
+      "slug": "rifapentina",
+      "level": "L1",
       "indication_count": 10
     },
     {
@@ -3112,6 +4084,12 @@
       "indication_count": 1
     },
     {
+      "name": "Risperidona",
+      "slug": "risperidona",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
       "name": "Risperidone",
       "slug": "risperidone",
       "level": "L5",
@@ -3128,6 +4106,18 @@
       "slug": "rivaroxaban",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Rivaroxaban Micronizado",
+      "slug": "rivaroxaban_micronizado",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
+      "name": "Rivastigmina",
+      "slug": "rivastigmina",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Rivastigmine",
@@ -3148,10 +4138,28 @@
       "indication_count": 6
     },
     {
+      "name": "Rosuvastatina",
+      "slug": "rosuvastatina",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
+      "name": "Rotigotina",
+      "slug": "rotigotina",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Rotigotine",
       "slug": "rotigotine",
       "level": "L5",
       "indication_count": 10
+    },
+    {
+      "name": "Rufinamida",
+      "slug": "rufinamida",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Rufinamide",
@@ -3196,10 +4204,22 @@
       "indication_count": 8
     },
     {
+      "name": "Salbutamol Sulfato",
+      "slug": "salbutamol_sulfato",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
       "name": "Salmeterol",
       "slug": "salmeterol",
       "level": "L5",
       "indication_count": 3
+    },
+    {
+      "name": "Secnidazol",
+      "slug": "secnidazol",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Secnidazole",
@@ -3214,6 +4234,12 @@
       "indication_count": 3
     },
     {
+      "name": "Serina",
+      "slug": "serina",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
       "name": "Serine",
       "slug": "serine",
       "level": "L5",
@@ -3226,14 +4252,32 @@
       "indication_count": 2
     },
     {
+      "name": "Sertralina",
+      "slug": "sertralina",
+      "level": "L5",
+      "indication_count": 7
+    },
+    {
       "name": "Sertraline",
       "slug": "sertraline",
       "level": "L5",
       "indication_count": 7
     },
     {
+      "name": "Sevoflurano",
+      "slug": "sevoflurano",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Silodosin",
       "slug": "silodosin",
+      "level": "L5",
+      "indication_count": 6
+    },
+    {
+      "name": "Silodosina",
+      "slug": "silodosina",
       "level": "L5",
       "indication_count": 6
     },
@@ -3274,8 +4318,20 @@
       "indication_count": 2
     },
     {
+      "name": "Sucralfato",
+      "slug": "sucralfato",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Sulbactam",
       "slug": "sulbactam",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Sulbactam Sódico",
+      "slug": "sulbactam_sódico",
       "level": "L5",
       "indication_count": 1
     },
@@ -3286,16 +4342,40 @@
       "indication_count": 10
     },
     {
+      "name": "Sulfadiazina",
+      "slug": "sulfadiazina",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Sulfadiazine",
       "slug": "sulfadiazine",
       "level": "L5",
       "indication_count": 2
     },
     {
+      "name": "Sulfadoxina",
+      "slug": "sulfadoxina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Sulfamethoxazole",
       "slug": "sulfamethoxazole",
       "level": "L5",
       "indication_count": 1
+    },
+    {
+      "name": "Sulfametoxazol",
+      "slug": "sulfametoxazol",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Sulfasalazina",
+      "slug": "sulfasalazina",
+      "level": "L5",
+      "indication_count": 8
     },
     {
       "name": "Sulfasalazine",
@@ -3324,6 +4404,12 @@
     {
       "name": "Tadalafil",
       "slug": "tadalafil",
+      "level": "L5",
+      "indication_count": 8
+    },
+    {
+      "name": "Tadalafil Micronizado",
+      "slug": "tadalafil_micronizado",
       "level": "L5",
       "indication_count": 8
     },
@@ -3364,6 +4450,12 @@
       "indication_count": 3
     },
     {
+      "name": "Tazaroteno",
+      "slug": "tazaroteno",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Tazobactam",
       "slug": "tazobactam",
       "level": "N/A",
@@ -3374,6 +4466,12 @@
       "slug": "telmisartan",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Temozolomida",
+      "slug": "temozolomida",
+      "level": "L5",
+      "indication_count": 1
     },
     {
       "name": "Temozolomide",
@@ -3388,6 +4486,12 @@
       "indication_count": 7
     },
     {
+      "name": "Tenofovir Alafenamida",
+      "slug": "tenofovir_alafenamida",
+      "level": "L4",
+      "indication_count": 3
+    },
+    {
       "name": "Tenofovir Alafenamide",
       "slug": "tenofovir_alafenamide",
       "level": "L4",
@@ -3398,6 +4502,18 @@
       "slug": "tenofovir_disoproxil",
       "level": "L5",
       "indication_count": 4
+    },
+    {
+      "name": "Tenofovir Disoproxil Fumarate",
+      "slug": "tenofovir_disoproxil_fumarate",
+      "level": "L5",
+      "indication_count": 4
+    },
+    {
+      "name": "Teofilina",
+      "slug": "teofilina",
+      "level": "L5",
+      "indication_count": 6
     },
     {
       "name": "Teprotumumab",
@@ -3412,6 +4528,12 @@
       "indication_count": 10
     },
     {
+      "name": "Terbutalina Sulfato",
+      "slug": "terbutalina_sulfato",
+      "level": "L5",
+      "indication_count": 2
+    },
+    {
       "name": "Terbutaline",
       "slug": "terbutaline",
       "level": "L5",
@@ -3424,16 +4546,34 @@
       "indication_count": 8
     },
     {
+      "name": "Teriflunomida",
+      "slug": "teriflunomida",
+      "level": "N/A",
+      "indication_count": 0
+    },
+    {
       "name": "Teriflunomide",
       "slug": "teriflunomide",
       "level": "N/A",
       "indication_count": 0
     },
     {
+      "name": "Teriparatida",
+      "slug": "teriparatida",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Teriparatide",
       "slug": "teriparatide",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Tetrabenazina",
+      "slug": "tetrabenazina",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Tetrabenazine",
@@ -3472,10 +4612,22 @@
       "indication_count": 8
     },
     {
+      "name": "Tiamina",
+      "slug": "tiamina",
+      "level": "L5",
+      "indication_count": 3
+    },
+    {
       "name": "Ticagrelor",
       "slug": "ticagrelor",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Tinidazol",
+      "slug": "tinidazol",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Tinidazole",
@@ -3488,6 +4640,24 @@
       "slug": "tipiracil",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Tirosina",
+      "slug": "tirosina",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
+      "name": "Tizanidina",
+      "slug": "tizanidina",
+      "level": "L2",
+      "indication_count": 5
+    },
+    {
+      "name": "Tobramicina",
+      "slug": "tobramicina",
+      "level": "L5",
+      "indication_count": 10
     },
     {
       "name": "Tobramycin",
@@ -3508,6 +4678,12 @@
       "indication_count": 1
     },
     {
+      "name": "Topiramato",
+      "slug": "topiramato",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Topotecan",
       "slug": "topotecan",
       "level": "L5",
@@ -3522,6 +4698,12 @@
     {
       "name": "Tramadol",
       "slug": "tramadol",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Tramadol Hcl",
+      "slug": "tramadol_hcl",
       "level": "L5",
       "indication_count": 9
     },
@@ -3568,6 +4750,12 @@
       "indication_count": 9
     },
     {
+      "name": "Treonina",
+      "slug": "treonina",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
       "name": "Treprostinil",
       "slug": "treprostinil",
       "level": "L5",
@@ -3576,6 +4764,12 @@
     {
       "name": "Tretinoin",
       "slug": "tretinoin",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
+      "name": "Tretinoina",
+      "slug": "tretinoina",
       "level": "L5",
       "indication_count": 9
     },
@@ -3592,16 +4786,40 @@
       "indication_count": 1
     },
     {
+      "name": "Trimebutina",
+      "slug": "trimebutina",
+      "level": "L2",
+      "indication_count": 2
+    },
+    {
       "name": "Trimethoprim",
       "slug": "trimethoprim",
       "level": "L5",
       "indication_count": 1
     },
     {
+      "name": "Trimetoprima",
+      "slug": "trimetoprima",
+      "level": "L5",
+      "indication_count": 1
+    },
+    {
+      "name": "Triptofano",
+      "slug": "triptofano",
+      "level": "L3",
+      "indication_count": 8
+    },
+    {
       "name": "Triptorelin",
       "slug": "triptorelin",
       "level": "L5",
       "indication_count": 9
+    },
+    {
+      "name": "Tropicamida",
+      "slug": "tropicamida",
+      "level": "L5",
+      "indication_count": 3
     },
     {
       "name": "Tropicamide",
@@ -3625,6 +4843,12 @@
       "name": "Ustekinumab",
       "slug": "ustekinumab",
       "level": "L2",
+      "indication_count": 10
+    },
+    {
+      "name": "Valina",
+      "slug": "valina",
+      "level": "L5",
       "indication_count": 10
     },
     {
@@ -3676,10 +4900,22 @@
       "indication_count": 9
     },
     {
+      "name": "Vildagliptina",
+      "slug": "vildagliptina",
+      "level": "L5",
+      "indication_count": 9
+    },
+    {
       "name": "Vinblastine",
       "slug": "vinblastine",
       "level": "L4",
       "indication_count": 10
+    },
+    {
+      "name": "Vincristina Sulfato",
+      "slug": "vincristina_sulfato",
+      "level": "L5",
+      "indication_count": 2
     },
     {
       "name": "Vincristine",
@@ -3706,6 +4942,12 @@
       "indication_count": 10
     },
     {
+      "name": "Vitamina E",
+      "slug": "vitamina_e",
+      "level": "L5",
+      "indication_count": 10
+    },
+    {
       "name": "Vortioxetine",
       "slug": "vortioxetine",
       "level": "L5",
@@ -3722,6 +4964,12 @@
       "slug": "zanubrutinib",
       "level": "L5",
       "indication_count": 6
+    },
+    {
+      "name": "Zidovudina",
+      "slug": "zidovudina",
+      "level": "L5",
+      "indication_count": 4
     },
     {
       "name": "Zidovudine",
