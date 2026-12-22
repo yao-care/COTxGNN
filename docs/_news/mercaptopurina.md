@@ -52,6 +52,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUz
 
 ---
 
+### [Suecia registra la menor mortalidad por cáncer de pulmón de la UE, pero su éxito esconde una paradoja - Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
+
+---
+
 ### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [Bloomberg Línea](https://news.google.com/rss/articles/CBMixwFBVV95cUxP
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
-
----
-
-### ["Amo mi vida"; Natalia busca recursos para importar medicamento contra un cáncer raro - Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWC1IdVlkcWRNYlNMa2hMU0pRTnFrZXNHcHk5bkFjQzlQa1lLNUxvanhSU0JBU28ta21EVUt3VnB0STVZWFg0SWZhUVVyMmN6UXJpM1ZKMFhGN2doYk5wQV9PRm9aVHFjai1IaVEyVWpHSVBKajNjMzFKM3lXMVVSdHF1TXlaYi04SmhuRzcyZjhxdlJZS0p3clFQa2Y0WERnVGwyMmFUY1hQQno5TWdRRVhmampjS3lRMllXbUktSzJSQncyckhxajRDcTdQRnZhYlBQWl9R?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWC1IdVlkcWRNYlNMa2hMU0pRTnFrZXNHcHk5bkFjQzlQa1lLNUxvanhSU0JBU28ta21EVUt3VnB0STVZWFg0SWZhUVVyMmN6UXJpM1ZKMFhGN2doYk5wQV9PRm9aVHFjai1IaVEyVWpHSVBKajNjMzFKM3lXMVVSdHF1TXlaYi04SmhuRzcyZjhxdlJZS0p3clFQa2Y0WERnVGwyMmFUY1hQQno5TWdRRVhmampjS3lRMllXbUktSzJSQncyckhxajRDcTdQRnZhYlBQWl9R?oc=5)
 
 ---
 

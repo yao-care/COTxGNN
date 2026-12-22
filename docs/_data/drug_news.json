@@ -308,12 +308,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/aprepitant/": [
@@ -438,7 +438,7 @@
     {
       "url": "/news/baclofen/",
       "title": "Noticias sobre Baclofen",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -448,7 +448,7 @@
     {
       "url": "/news/nicotine-dependence/",
       "title": "Noticias sobre tabaquismo (nicotine dependence)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/bendamustina/": [
@@ -1237,7 +1237,7 @@
     {
       "url": "/news/clozapina/",
       "title": "Noticias sobre Clozapina",
-      "count": 44
+      "count": 48
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1245,13 +1245,18 @@
       "count": 42
     },
     {
+      "url": "/news/bipolar-disorder/",
+      "title": "Noticias sobre trastorno bipolar (bipolar disorder)",
+      "count": 4
+    },
+    {
       "url": "/news/tourette-syndrome/",
       "title": "Noticias sobre Tourette (tourette syndrome)",
       "count": 2
     },
     {
-      "url": "/news/bipolar-disorder/",
-      "title": "Noticias sobre trastorno bipolar (bipolar disorder)",
+      "url": "/news/major-affective-disorder/",
+      "title": "Noticias sobre trastorno depresivo mayor (major affective disorder)",
       "count": 1
     }
   ],
@@ -1549,13 +1554,13 @@
       "count": 4
     },
     {
-      "url": "/news/adrenocortical-insufficiency/",
-      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
+      "url": "/news/nephrotic-syndrome/",
+      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
       "count": 2
     },
     {
-      "url": "/news/nephrotic-syndrome/",
-      "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
       "count": 2
     }
   ],
@@ -2497,23 +2502,6 @@
       "count": 2
     }
   ],
-  "/drugs/lacosamide/": [
-    {
-      "url": "/news/lacosamide/",
-      "title": "Noticias sobre Lacosamide",
-      "count": 22
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Noticias sobre migraña (migraine disorder)",
-      "count": 20
-    },
-    {
-      "url": "/news/tourette-syndrome/",
-      "title": "Noticias sobre Tourette (tourette syndrome)",
-      "count": 2
-    }
-  ],
   "/drugs/lactulose/": [
     {
       "url": "/news/lactulose/",
@@ -2931,7 +2919,7 @@
     {
       "url": "/news/metocarbamol/",
       "title": "Noticias sobre Metocarbamol",
-      "count": 27
+      "count": 30
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2947,6 +2935,11 @@
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
       "count": 5
+    },
+    {
+      "url": "/news/ventricular-tachycardia/",
+      "title": "Noticias sobre taquicardia ventricular (ventricular tachycardia)",
+      "count": 3
     }
   ],
   "/drugs/metoclopramide/": [
@@ -3999,7 +3992,7 @@
     {
       "url": "/news/rotigotina/",
       "title": "Noticias sobre Rotigotina",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -4009,14 +4002,14 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Noticias sobre Rotigotine",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -4026,7 +4019,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ruxolitinib/": [
@@ -4283,13 +4276,13 @@
       "count": 2
     },
     {
-      "url": "/news/vulvar-neoplasm/",
-      "title": "Noticias sobre cáncer de vulva (vulvar neoplasm)",
+      "url": "/news/herpetic-vulvovaginitis/",
+      "title": "Noticias sobre herpes genital (herpetic vulvovaginitis)",
       "count": 1
     },
     {
-      "url": "/news/herpetic-vulvovaginitis/",
-      "title": "Noticias sobre herpes genital (herpetic vulvovaginitis)",
+      "url": "/news/vulvar-neoplasm/",
+      "title": "Noticias sobre cáncer de vulva (vulvar neoplasm)",
       "count": 1
     }
   ],

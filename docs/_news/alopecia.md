@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 20 noticias, 19 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 20 noticias, 18 medicamentos relacionados."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>20 noticias</strong> y 19 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>20 noticias</strong> y 18 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

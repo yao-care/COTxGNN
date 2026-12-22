@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 5 noticias, 15 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 5 noticias, 14 medicamentos relacionados."
 permalink: /news/pulmonary-hypertension/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertensión pulmonar (pulmonary hypertension)?">
-<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>5 noticias</strong> y 15 medicamentos relacionados.
+<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>5 noticias</strong> y 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

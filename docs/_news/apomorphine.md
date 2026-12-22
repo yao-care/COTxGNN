@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Apomorphine?">
-<strong>Apomorphine</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Apomorphine</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Apomorphine con las 
 <p><a href="{{ '/drugs/apomorphine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “esquizofrenia” → indicación predicha «schizophrenia» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+---
 
 ### [Palabra de Antígona / Derechos fundamentales: esquizofrenia gubernamental - El Sol de México](https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXZvUG9fSEhNaWJoN1UtUDNrdXo4YW1razBDaXJyMF9uM3FWeUk2MXJMR1plblRCZXpjd3dmVkhZLXRGM2tFU1RSNFdZT0lwZHZjM21vYTBoR0U4c0dRUEtuNFYyQ3l6WG9RdmVvNXltNi1mRHloSTBjcmdNUVBJMG5oX0FVdG5xU1NPVmNBTlFvbEZVdzg1OEtDTEtmTUtHQUZmTlYxQmtTdlc3SXJPd0VYdktjbmM3TGRsTExR?oc=5)
 

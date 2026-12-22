@@ -54,6 +54,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUz
 
 ---
 
+### [Suecia registra la menor mortalidad por cáncer de pulmón de la UE, pero su éxito esconde una paradoja - Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Gizmodo en Español](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRHRtekdLZUVsVFVFTU5NMUMzNnRlRXBaVzIxUDNERndVcXR4V1NyMDN4dXpHa3R1dTJmdXlaa3AzRExwdXh6MWViZTBMWXc1U2dpM3JoSUZFUUlpQnkybkE4Q2ZmN19ZTW5FQUlsX21UVkZYelFLTXBKbkJqQWxmYUlVNUxSc25xVmhSVXEzenVselpzZ1Z0bW0zUkVoWG5Sck1jSVhSRXlIU0VPdFRiOEhiSGtKY05vaDNUOFhwYXhnbmdLUGMzQXQ3YkozSWM?oc=5)
+
+---
+
 ### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [Su Médico](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWC1IdV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [La Kalle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVFLdS1UU0VhUlZDM1VQcU41N05FbXFiM0w5SS1FQ3JUVFR2SHBvTzdJQUVNT09PZnFMMk5WbG8taURvN0pCbUdKRUZGVkZSS1JDRk5qdjVvaGxCT2R5VjZKV18xb2labHNsWldMYVIydFFacmozRVpnTFdFWVNPcUNSU1Y3ZWR1VjFvS3J3ZEZnM0tWa0tQaThvSE05YWtrNENWY0YzMGRNTmxEeWpvRmp2bjFOU2dBX2RqXzFMbzFWQjRVaU42NWxkeC1VaGZiTGZSeGxR0gHjAUFVX3lxTFBpQnVnclM4QWh2S3IxT1FFU1pWRHlaVDZ3bXg3dFBWbFNaWkNyTXUyamh2SzRiTDhfeGR1Z2ZwQjFJR185TGZTN21RcnE2V0V4eE5KWUJ6UmhYZldUZzNJR2xtc3RQa0RWdkN0MnQzeVpFN0RwT2lnYmg3ekNQVkdQM25uRHhmSWFucDlMZjdxcTVQZGE5N1VlckhURVM0UVpaWmY5WkpfUWZTWE1qZm5EcnJLN3FIQzEtcWZwQ054ZXZiaGxsNUNHblh6RmhEQ1lVRUYwZlZKX3VTQ3hfbzdaWU1N?oc=5)
-
----
-
-### [Iba a retirarse para cuidar a su madre con cáncer; terminó llevando a México al Mundial y a las Olimpiadas - Los Angeles Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDNqVERWRklhY3NlQWx4N0FqbUxqU2ZtNDVMMmZYeDA3YWYyaENMV1U4WVU1QWdSNDB5X1RyRlA3aWc1Y1dfVWlzWlFfbV9fal9pSGZ3YTFVeHVNUmJGVXptSkdCNzY4cGRSU0lJWUVndmNEc2FXdFUxMWttS0x1eGpkMVBzbk90Q0dRQTh6S1AxZUctbHdhQ3VCSFBFNXNjT2o1bEZQTFZ6Z3dDUlJlMC00d0VwVktpcEFFTmhpemZiR29vSTY0QVd1UnByalVGaGFMSXZPcWg1Q05FRTVXbm55VHY1dFhMenByMkl4NA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Los Angeles Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDNqVERWRklhY3NlQWx4N0FqbUxqU2ZtNDVMMmZYeDA3YWYyaENMV1U4WVU1QWdSNDB5X1RyRlA3aWc1Y1dfVWlzWlFfbV9fal9pSGZ3YTFVeHVNUmJGVXptSkdCNzY4cGRSU0lJWUVndmNEc2FXdFUxMWttS0x1eGpkMVBzbk90Q0dRQTh6S1AxZUctbHdhQ3VCSFBFNXNjT2o1bEZQTFZ6Z3dDUlJlMC00d0VwVktpcEFFTmhpemZiR29vSTY0QVd1UnByalVGaGFMSXZPcWg1Q05FRTVXbm55VHY1dFhMenByMkl4NA?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVZSZGRZMlh3OHRMVVpuelBsYU9aUVFaSkhxemd2RkZmQmV5dTZ5VldTRndQX3kyNURxdkFFeTFiYmNsQ3c5VW5zLWdreGFnckh0R2sxQmUtd1hJRjBvYmhTZTBsc2MyT2hYamVfS2pkTHNPU081MklkRVpOcEd2aEwyVXVETGZ5c3RxY3VLWQ?oc=5)
 
 ---
 

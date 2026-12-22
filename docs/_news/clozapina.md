@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clozapina?">
-<strong>Clozapina</strong> tiene actualmente <strong>44 noticias</strong> y 9 indicaciones predichas.
+<strong>Clozapina</strong> tiene actualmente <strong>48 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Clozapina con las ú
 <li>trichotillomania</li>
 <li>schizophreniform disorder</li>
 <li class="indication-matched">bipolar disorder<span class="indication-tag">📰 trastorno bipolar</span></li>
-<li>major affective disorder</li>
+<li class="indication-matched">major affective disorder<span class="indication-tag">📰 trastorno depresivo mayor</span></li>
 <li class="indication-matched">attention deficit-hyperactivity disorder<span class="indication-tag">📰 TDAH</span></li>
 <li>attention deficit hyperactivity disorder, inattentive type</li>
 <li>Malan overgrowth syndrome</li>
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Clozapina con las ú
 <p><a href="{{ '/drugs/clozapina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (48)
 
 ### [TDAH entre los diagnósticos más atendidos, pero su medicamento es el que más escasea - El Sol de México](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYURzNEVNblY1b2ZubW5ubjZGZjkyaHJ6RkJ6cU5aZWZ2dXJBVG9BSGZoNTNKOUF5cHpfUHNITkMxN0Z0YnZYWDVtVFdTMlZoLXRNSXlWV282U3IzV1pIaTFla0VhSGVGcUpldnZpMzFGUjl5NlZMUHI2eXl6b0p2ZnBrT1RzNEx5b0w3R1NxNEw3SDYyQlZwUVVCVVdERWdtMTR6SXI0ZFNrU0lBWmdCbVVWN3Z0VW9VdnJVSm4wTmtLdTVKbDIxT1JGd0E?oc=5)
 
@@ -73,6 +73,16 @@ Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN
 
 ---
 
+### [Antipsicóticos inyectables de acción prolongada en la esquizofrenia y el trastorno bipolar tipo I: menos crisis y muertes](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">esquizofrenia</span> <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVUd1T0s5Q1dLZ0cyQU5KUUs4UTlfc0dNT2Rva2NoMVprTENjWjNlR3JuOWhwLThGNHJPalctbUlVSnNqTDdZVDltWEJncF9iSFYzeEJITE55RDVoVnNHS003enFqQUg3Y2V0MFZwX0FueGFBVmlQVG5SbVNDM2lHOFV1aWZ4M2ZTWWxMMGV2S2VYRFR6MV9FY1ljSjlzQno5LVBfTldR?oc=5)
+
+---
+
 ### [TDAH en la infancia: la historia de una mamá que aprendió a acompañar a su hijo - MDZ Online](https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0NhQ3pySmNVLUFMcUs3dXBiTVhvMjFzeGlEazA1LUtsRWpfTGY1TlFKMzRYVVM0c1A3UjFjaTFad2x1S3lvd0w2bHBRWmVOOERJODVoMl9HbDRCVGFLOUYzeTY4M0E0SjBGbUZRVTNjOGR2OE84WDNMUVJ2ZS1CS2dzTGdqSjVZU0Y0SGJOVGJDR3g2d2x5Nk9WV3FQQXdTRUM5Tzc3NDJTQ1NkeEtHT2p4ODl0MFQ2YmloVUxnY25TXzZMZThIWEJrMFZ3Zw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">TDAH</span>
@@ -80,6 +90,16 @@ Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMizgFBVV95cUxNS0NhQ3pySmNVLUFMcUs3dXBiTVhvMjFzeGlEazA1LUtsRWpfTGY1TlFKMzRYVVM0c1A3UjFjaTFad2x1S3lvd0w2bHBRWmVOOERJODVoMl9HbDRCVGFLOUYzeTY4M0E0SjBGbUZRVTNjOGR2OE84WDNMUVJ2ZS1CS2dzTGdqSjVZU0Y0SGJOVGJDR3g2d2x5Nk9WV3FQQXdTRUM5Tzc3NDJTQ1NkeEtHT2p4ODl0MFQ2YmloVUxnY25TXzZMZThIWEJrMFZ3Zw?oc=5)
+
+---
+
+### [Sentencias de pacientes con trastorno bipolar alertan del infradiagnóstico y la discontinuidad asistencial](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmpESDZCSzhUOHBrdm52cmRNdWF2M1BNd1p3Z05HaEVqZjlNc3g2ckw4U1lEOUZKUjlPa0RkZzY0Tkozdzh2dnRkQnE3QVNFQWs2YXRaenVIZXpnQ0kwRmUzSHlxV291WGwwZjZyaXczNHRVb2x6cnlLYkkxMERSRlpBb3J3MjJ0cnRzSWM2TXFzYlNfM29VbF9ESkRiV3UwZXI0Y0ZyRzBXLTAtZlE?oc=5)
 
 ---
 
@@ -110,6 +130,16 @@ Fuente: [AhoraMismo.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNk
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Tourette syndrome» (L5)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMigwJBVV95cUxQVTRfOU1IRGRtQlV4NWQ0R3JET0xDVnlvT09MWmY2eFdwcjZBVFNlZmFnM0s0dVh6SDh5bmFBVVhic21RTE1mUHB3czhlUno1QzlpeWw1WnVfZjNEUkFwSTItVVVndFlXQW05NDF0YUJmVmRmMTNxR1Yyc2ZmemRwU3ktZDFnVDJiVkJNMms0R2V3Rk5kZWNlenppWTNsS3pkck1WWkNzbjJkdWRGQlhYUlBtSFRCbktFd2lmdkVVbXNfaEowN2Z1c2VTUmZvUWlhc0dDUHllTU1vTVdGQ2tpWWR3VWM1UzVyLWRuSFE1ZHdjUUdvd3M3bkRsR1VGc0ZsZWo40gGIAkFVX3lxTE9TeENCZktzaElpVXBFY3FoYVVoSFZ4SnlMTjFEYTJucFJFckFrZXJFdUJMYll2YU5UZXYwNXkxWldRSUhCT0IxMld2NTFfcG9hYUEtcUxNMGdUTVVNNDE1RlM0bE1jWFI2b29nQUNiQk82dUtycWk2Ri1IblZaM1k1NUpNdnJyb3d1NDhoek1yQnp1aUsycE1fakp1ODNYc3BsNTBjc2w5QmxmRTVPWW0wV3dvV202QmdrdV9RakZmNXZ1YmNzdDBBSlA3YUdBd1JDckd3THlHVndsdHlibjAzV3h2Z2Y4cXdRaUMxN3FMd2NuTEd0S1lPdkdyN1E5WlZHV2trSjNwLQ?oc=5)
+
+---
+
+### [Ari Telch ha rechazado que los problemas con sus vecinos estén relacionados con el trastorno bipolar que padece.](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [anamariacanseco.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2Zia29rMFNLNjUyV3NaNm9mRjlWbklvaFhxdm9WaDJuZm5STTN3UmNXVUNsNlJkbGZ3X05XenZHNmlJbVdmbkRzMjM0ekFhLVNYaG5CUFBmYUdfbzNYZFNBMXljREFrRzJlaHZkbjd1cmM0WmMxa2tCcEV6V2NpbHl2Q1FISUpPMEhOTVBLanpTbmFwQloySTA3Y191ZE1ET1czRQ?oc=5)
 
 ---
 
@@ -230,6 +260,16 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkc
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
+
+---
+
+### [En una década se triplicó el trastorno depresivo mayor en Colombia - El Quindiano](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3BFdFF3amNJTzFHZmpOQ3FYOG9ab1N2TDcxU2ZISm1lMXVDN2dsV1ZwNGxMTU1yb2lNNWFLckJwWFFFd3FITUtKTWZud1JIeUp1dV9seVRGWXRwbnI4TkEtWEZNZ3hBdE5SSXBGLVdTTEdTem9oNDV5MnowaEp3RVlVWkd3NEJOWVkza3kxMG5RbkZiUEY3VVEyd19sRG9meGZXOWxZMWNaUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">trastorno depresivo mayor</span>
+
+<span class="news-basis">Relación: “trastorno depresivo mayor” → indicación predicha «major affective disorder» (L5)</span>
+
+Fuente: [El Quindiano](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY3BFdFF3amNJTzFHZmpOQ3FYOG9ab1N2TDcxU2ZISm1lMXVDN2dsV1ZwNGxMTU1yb2lNNWFLckJwWFFFd3FITUtKTWZud1JIeUp1dV9seVRGWXRwbnI4TkEtWEZNZ3hBdE5SSXBGLVdTTEdTem9oNDV5MnowaEp3RVlVWkd3NEJOWVkza3kxMG5RbkZiUEY3VVEyd19sRG9meGZXOWxZMWNaUQ?oc=5)
 
 ---
 

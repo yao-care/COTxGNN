@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre menopausia precoz (primary ovarian failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 2 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre menopausia precoz (primary ovarian failure). 2 noticias, 2 medicamentos relacionados."
 permalink: /news/primary-ovarian-failure/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre menopausia precoz (primary ovarian failure)?">
-<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
+<strong>menopausia precoz (primary ovarian failure)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">

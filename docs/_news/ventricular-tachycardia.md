@@ -1,0 +1,62 @@
+---
+layout: default
+title: "Noticias sobre taquicardia ventricular (ventricular tachycardia)"
+parent: Noticias de salud
+nav_exclude: true
+description: "Noticias de salud sobre taquicardia ventricular (ventricular tachycardia). 3 noticias, 1 medicamentos relacionados."
+permalink: /news/ventricular-tachycardia/
+last_modified_at: 2026-12-22
+---
+
+# Noticias sobre taquicardia ventricular (ventricular tachycardia)
+
+[← Volver al resumen de noticias]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="¿Qué noticias hay sobre taquicardia ventricular (ventricular tachycardia)?">
+<strong>taquicardia ventricular (ventricular tachycardia)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+</p>
+
+<div class="key-takeaway">
+Esta página reúne las últimas noticias de salud sobre «taquicardia ventricular» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+</div>
+
+<div class="related-drugs-card">
+<strong>Medicamentos con una indicación predicha relacionada</strong>
+<p>Las indicaciones predichas por IA de los siguientes medicamentos incluyen esta enfermedad. Las predicciones no han sido validadas clínicamente:</p>
+<ul>
+<li><a href="{{ '/drugs/metocarbamol/' | relative_url }}">Metocarbamol</a></li>
+</ul>
+</div>
+
+## Noticias relacionadas (3)
+
+### [El alero del UCAM Murcia Sander Raieste, operado de una taquicardia ventricular - La Opinión de Murcia](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGl0cmV5bTlkYmJVMkxxQ05WNWFOSXdIaHV2dWYwR0xDYmFodzg4QWNSNjF1SFlBc1pUanI1Ni1URUQ4czU4YkJlRWZnVE53TUhYVEtVX2l2RndRUVVyNWxiaXk2SmRoRHY5VzdCYmZ3RGtjVHZ5LUpPWENvMEhpT3FUdzRjb3pfU0lwNXRGbjY0bzV3RXZIbEc5LUN6UGIxdEHSAacBQVVfeXFMTXM2RmJlWlJPWnRmMWZTcUg2T1JsMXRIa1gzT1lrY0QweXVIZDVZX1U3dnI2NFNqT3JqZFctTXQ0OEl0eklERE5LaEh4YU51MHVZaEVNV2lrLVIyNVhMVldKRjkzWElyazRKRDNXNVZFQ0pUZm03cFo5X3ZGaVktLXBOWFBBblNiLU4yWHhORmVJZUFlb20tUThvcUFpbmdXRDRDZ1VXRGM?oc=5)
+
+2026-12-17
+
+Fuente: [La Opinión de Murcia](https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGl0cmV5bTlkYmJVMkxxQ05WNWFOSXdIaHV2dWYwR0xDYmFodzg4QWNSNjF1SFlBc1pUanI1Ni1URUQ4czU4YkJlRWZnVE53TUhYVEtVX2l2RndRUVVyNWxiaXk2SmRoRHY5VzdCYmZ3RGtjVHZ5LUpPWENvMEhpT3FUdzRjb3pfU0lwNXRGbjY0bzV3RXZIbEc5LUN6UGIxdEHSAacBQVVfeXFMTXM2RmJlWlJPWnRmMWZTcUg2T1JsMXRIa1gzT1lrY0QweXVIZDVZX1U3dnI2NFNqT3JqZFctTXQ0OEl0eklERE5LaEh4YU51MHVZaEVNV2lrLVIyNVhMVldKRjkzWElyazRKRDNXNVZFQ0pUZm03cFo5X3ZGaVktLXBOWFBBblNiLU4yWHhORmVJZUFlb20tUThvcUFpbmdXRDRDZ1VXRGM?oc=5)
+
+---
+
+### [Sander Raieste ha sido intervenido con éxito de una taquicardia ventricular - Cadena SER](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFlTNlJFb2NEUk91elZSdmVvbVg5UkxzZWt4YW9xUkNQWHQyeTZKcVd1NkVRRWs2eWs4ZUtTZXVYSVFsem9WVFhPXzF0YzZtNGR6WGFtRUlhU1ZtMDNfVjdYWFZLOWg2cDRyUWpXcHpURF9YbkN0UEtSeFVjSW5FRXN4Yy1MaHBmSzJaSUc5eWhNNmh1cU40R3VJbWlNNVZtQXpvelZVVnpyaFBUYWNWM2hOemtsUmZpTERVQ3JGUUxVaXpjV01WY9IB3AFBVV95cUxONUdJMVI3cF9qc1pTR3R4YXdnaWY1Tm5fcldBbXdaLWczX0ZVV2RybFMxR1ZQUHU0OVhYOEg0SDBiZ3JkQkx1YldCaVZBNHNhZFZhT0FpbHFMVmM2dGd6NHlVYThXRHpzZzd1bTV5d2hWMm9Day02Z2RoU1FDQ1ZxUHZncGM0ZGdZbjZTdWwtWXlWbkNlVDdtdHhKeVRIWFFnQnA1aDRjUHU3QWQyUWxyTkNEcHZ0T3R5Z25oWWlWekV3aGVvRDdMTjRuSC1LUnZvNW5vdlJzVzkwOGNw?oc=5)
+
+2026-12-17
+
+Fuente: [Cadena SER](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWFlTNlJFb2NEUk91elZSdmVvbVg5UkxzZWt4YW9xUkNQWHQyeTZKcVd1NkVRRWs2eWs4ZUtTZXVYSVFsem9WVFhPXzF0YzZtNGR6WGFtRUlhU1ZtMDNfVjdYWFZLOWg2cDRyUWpXcHpURF9YbkN0UEtSeFVjSW5FRXN4Yy1MaHBmSzJaSUc5eWhNNmh1cU40R3VJbWlNNVZtQXpvelZVVnpyaFBUYWNWM2hOemtsUmZpTERVQ3JGUUxVaXpjV01WY9IB3AFBVV95cUxONUdJMVI3cF9qc1pTR3R4YXdnaWY1Tm5fcldBbXdaLWczX0ZVV2RybFMxR1ZQUHU0OVhYOEg0SDBiZ3JkQkx1YldCaVZBNHNhZFZhT0FpbHFMVmM2dGd6NHlVYThXRHpzZzd1bTV5d2hWMm9Day02Z2RoU1FDQ1ZxUHZncGM0ZGdZbjZTdWwtWXlWbkNlVDdtdHhKeVRIWFFnQnA1aDRjUHU3QWQyUWxyTkNEcHZ0T3R5Z25oWWlWekV3aGVvRDdMTjRuSC1LUnZvNW5vdlJzVzkwOGNw?oc=5) · [ACB](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHhfM0drdzFKak5ZMzNlV3RFMUlwQVRKSGR4RjF1dTcwRTVwak9QU2ZGOHF0MFRZdHhEalp4UER5bTBUal9ERmpuZXpZRUx6RkQyMDMxS1Y1NUZaVlhndWxNc3ZxQ2RPVDc1RnhVS3I2Ulp2X2hvMm5nTkZFTnR4Q09ZT0R6VTI3b2pVWHN2X0JmdzM3MUZWVm5BbnpUOFlsQk9vd0w0dVpLTTA?oc=5)
+
+---
+
+### [Operan con éxito a Sander Raieste de una taquicardia ventricular](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVN6VUN4VlV0Z3pnZmxIdG56ZzhpZk5fd2FqLWxZWmR4QW9fN2oxU2QydWhUd09QODFUcVlaaFZRUjkzTlJpWWZUdmZidDFyb0tCVUN0aU5Kejk3SjI4R25IdlVEcm9UVUZWWC1uLTRQMXpiX042YjBKOV9VcE1lVFZNVWotSDRyQUp1S1RWZGFtb2VkQ24zN21KSkNzR09ncGU4NmpKQ192SHk0RGxudXpfYjZ5ZXFJOEFIczRmY3N3N0pFNjRScGZSemlyTjNKYmNuQ1FXcklFNnZEenU3aF9TYnRNRjhsWGlrOFVGYTBqOGltSUtrYVJwampWY1E4ZklQZktyVWlyYUpLUFNMWWxBSGRWZ9IBmwJBVV95cUxOVjF2a1hRclg1djAxUkZrQXllQ1RPel9YMFhTZURORzRpQVQ5aFFsTTk4TVd2R0MxYzFFWXFXcXRmbjdNOXl1OG00YnBBU01iYm5YQjcwYUFqRHI3MW9PdFVWZ3JTcGFlZURtbDN6UFpDa29RT0F0THZSR21aNHgwRnk1M0p4X3F4YUNIRTBWaV9OanAxYnBkY1VWTWNhZGUyYVpvTHVXc2JaMU5iOFFLRGUxSWgtNk1XZnlGTDJwQnhzRHl0U2kxclVzN2k4UkZsbWIxalBBXzJudnQ4THpMWDNxNG9XZVREUVNHblFTTDZOMFkyVjlFYlZiTWRBRVNnUWR4RlY1VVotbV9CcU5BUUhVQ2FFQlN0QWNv?oc=5)
+
+2026-12-17
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVN6VUN4VlV0Z3pnZmxIdG56ZzhpZk5fd2FqLWxZWmR4QW9fN2oxU2QydWhUd09QODFUcVlaaFZRUjkzTlJpWWZUdmZidDFyb0tCVUN0aU5Kejk3SjI4R25IdlVEcm9UVUZWWC1uLTRQMXpiX042YjBKOV9VcE1lVFZNVWotSDRyQUp1S1RWZGFtb2VkQ24zN21KSkNzR09ncGU4NmpKQ192SHk0RGxudXpfYjZ5ZXFJOEFIczRmY3N3N0pFNjRScGZSemlyTjNKYmNuQ1FXcklFNnZEenU3aF9TYnRNRjhsWGlrOFVGYTBqOGltSUtrYVJwampWY1E4ZklQZktyVWlyYUpLUFNMWWxBSGRWZ9IBmwJBVV95cUxOVjF2a1hRclg1djAxUkZrQXllQ1RPel9YMFhTZURORzRpQVQ5aFFsTTk4TVd2R0MxYzFFWXFXcXRmbjdNOXl1OG00YnBBU01iYm5YQjcwYUFqRHI3MW9PdFVWZ3JTcGFlZURtbDN6UFpDa29RT0F0THZSR21aNHgwRnk1M0p4X3F4YUNIRTBWaV9OanAxYnBkY1VWTWNhZGUyYVpvTHVXc2JaMU5iOFFLRGUxSWgtNk1XZnlGTDJwQnhzRHl0U2kxclVzN2k4UkZsbWIxalBBXzJudnQ4THpMWDNxNG9XZVREUVNHblFTTDZOMFkyVjlFYlZiTWRBRVNnUWR4RlY1VVotbV9CcU5BUUhVQ2FFQlN0QWNv?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Descargo de responsabilidad</strong>: Las noticias de esta página se recopilan automáticamente y son solo de referencia para investigación; no constituyen asesoramiento médico.
+</div>

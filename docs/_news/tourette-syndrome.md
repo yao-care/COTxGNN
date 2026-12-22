@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre Tourette (tourette syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Tourette (tourette syndrome). 2 noticias, 15 medicamentos relacionados."
+description: "Noticias de salud sobre Tourette (tourette syndrome). 2 noticias, 14 medicamentos relacionados."
 permalink: /news/tourette-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tourette (tourette syndrome)?">
-<strong>Tourette (tourette syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 15 medicamentos relacionados.
+<strong>Tourette (tourette syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,6 @@ Esta página reúne las últimas noticias de salud sobre «Tourette» y enumera 
 <li><a href="{{ '/drugs/fentanyl/' | relative_url }}">Fentanyl</a></li>
 <li><a href="{{ '/drugs/isoflurano/' | relative_url }}">Isoflurano</a></li>
 <li><a href="{{ '/drugs/lacosamida/' | relative_url }}">Lacosamida</a></li>
-<li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
 <li><a href="{{ '/drugs/meperidine/' | relative_url }}">Meperidine</a></li>
 <li><a href="{{ '/drugs/metadona/' | relative_url }}">Metadona</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>

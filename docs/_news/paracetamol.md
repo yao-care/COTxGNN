@@ -32,18 +32,15 @@ Esta página combina las indicaciones predichas por IA para Paracetamol con las 
 
 ## Noticias relacionadas (1)
 
-### [🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.
+### [🔴🔵En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.
 
-📻 95.5 FM
-📡 6.1 señal digital abierta
-📺 Movistar: 34 SD - 734 HD
-🌐http://exitosanoticias.pe](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSzVHcjZ3LXdjUWZhS0pKcEcwcVhfMENjdXNSSjhaYVZROFgtTjNzcV9MY1VmOHJ4ZUhYSWRaVmxsZ2N3VG8tQ3ZzSmtuY01kNE15Yk8zd3hqQnM2ZnR3OVhFcnRNRlJFYVN3UnZUNmhnTGh6RktKV2lsZlkxX2dDTWJtLWxrbmlVZkM5cjE5T0NQR0lLLTVhWGdsMzRDVDloUVJlYmIyVEcxeEM3NWhYX1JkeWRfUWRvWlc3ckJQUlByS1VHNVlrNFE1TW9fS1BOWjBnV01iaFNrZWRtVmZYYjJaSWR0WWNVVXFYQ3NLVHNkajhUSXRkelpac3BJYlRnYlRiV091VUNBZnhlMUt5ZE1jMkg?oc=5)
+🌐Más información en: https://www.exitosanoticias.pe](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVFFRnhQS0Q0M1lCanpZeEVBeERVVndkLWx3QWhjdG9rN1VfbzFlc3BzcExuMmpQb1JHSDgyRmhPNXIteUc2d0hHUTN3UnBoMUdLZnBxVnRIT3N3WGoxbURGalFVV2d2M2c0TWUwNkFSX2MxcVB6ZUo4SF9OWV9jSlMzX2RTQ1BJeU90Y1RNSVF2SGY4UmRacFNVLTNONHg3bUZyTVBlWFhlVVpwZ1NGTmtXcmE5TjNfTXVKNTIyTjNfX2RESEcyQng3OHVzNktWbmJuTWl6cjY4SnpQQXY1V3dnMy1td0NTclRqY0pfaDJ2MmpaZEVLcWl3?oc=5)
 
 2026-12-22 <span class="news-drug-tag">Paracetamol</span>
 
 <span class="news-basis">Relación: “paracetamol” → la noticia menciona este medicamento</span>
 
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSzVHcjZ3LXdjUWZhS0pKcEcwcVhfMENjdXNSSjhaYVZROFgtTjNzcV9MY1VmOHJ4ZUhYSWRaVmxsZ2N3VG8tQ3ZzSmtuY01kNE15Yk8zd3hqQnM2ZnR3OVhFcnRNRlJFYVN3UnZUNmhnTGh6RktKV2lsZlkxX2dDTWJtLWxrbmlVZkM5cjE5T0NQR0lLLTVhWGdsMzRDVDloUVJlYmIyVEcxeEM3NWhYX1JkeWRfUWRvWlc3ckJQUlByS1VHNVlrNFE1TW9fS1BOWjBnV01iaFNrZWRtVmZYYjJaSWR0WWNVVXFYQ3NLVHNkajhUSXRkelpac3BJYlRnYlRiV091VUNBZnhlMUt5ZE1jMkg?oc=5)
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVFFRnhQS0Q0M1lCanpZeEVBeERVVndkLWx3QWhjdG9rN1VfbzFlc3BzcExuMmpQb1JHSDgyRmhPNXIteUc2d0hHUTN3UnBoMUdLZnBxVnRIT3N3WGoxbURGalFVV2d2M2c0TWUwNkFSX2MxcVB6ZUo4SF9OWV9jSlMzX2RTQ1BJeU90Y1RNSVF2SGY4UmRacFNVLTNONHg3bUZyTVBlWFhlVVpwZ1NGTmtXcmE5TjNfTXVKNTIyTjNfX2RESEcyQng3OHVzNktWbmJuTWl6cjY4SnpQQXY1V3dnMy1td0NTclRqY0pfaDJ2MmpaZEVLcWl3?oc=5) · [Facebook](https://news.google.com/rss/articles/CBMilAJBVV95cUxQSzVHcjZ3LXdjUWZhS0pKcEcwcVhfMENjdXNSSjhaYVZROFgtTjNzcV9MY1VmOHJ4ZUhYSWRaVmxsZ2N3VG8tQ3ZzSmtuY01kNE15Yk8zd3hqQnM2ZnR3OVhFcnRNRlJFYVN3UnZUNmhnTGh6RktKV2lsZlkxX2dDTWJtLWxrbmlVZkM5cjE5T0NQR0lLLTVhWGdsMzRDVDloUVJlYmIyVEcxeEM3NWhYX1JkeWRfUWRvWlc3ckJQUlByS1VHNVlrNFE1TW9fS1BOWjBnV01iaFNrZWRtVmZYYjJaSWR0WWNVVXFYQ3NLVHNkajhUSXRkelpac3BJYlRnYlRiV091VUNBZnhlMUt5ZE1jMkg?oc=5)
 
 ---
 

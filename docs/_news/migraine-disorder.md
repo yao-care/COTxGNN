@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre migraña (migraine disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre migraña (migraine disorder). 20 noticias, 45 medicamentos relacionados."
+description: "Noticias de salud sobre migraña (migraine disorder). 20 noticias, 43 medicamentos relacionados."
 permalink: /news/migraine-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre migraña (migraine disorder)?">
-<strong>migraña (migraine disorder)</strong> tiene actualmente <strong>20 noticias</strong> y 45 medicamentos relacionados.
+<strong>migraña (migraine disorder)</strong> tiene actualmente <strong>20 noticias</strong> y 43 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,6 @@ Esta página reúne las últimas noticias de salud sobre «migraña» y enumera 
 <li><a href="{{ '/drugs/inclisiran/' | relative_url }}">Inclisiran</a></li>
 <li><a href="{{ '/drugs/isoflurano/' | relative_url }}">Isoflurano</a></li>
 <li><a href="{{ '/drugs/lacosamida/' | relative_url }}">Lacosamida</a></li>
-<li><a href="{{ '/drugs/lacosamide/' | relative_url }}">Lacosamide</a></li>
 <li><a href="{{ '/drugs/metamizole/' | relative_url }}">Metamizole</a></li>
 <li><a href="{{ '/drugs/milrinone/' | relative_url }}">Milrinone</a></li>
 <li><a href="{{ '/drugs/morphine/' | relative_url }}">Morphine</a></li>

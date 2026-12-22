@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tabaquismo (nicotine dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tabaquismo (nicotine dependence). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre tabaquismo (nicotine dependence). 9 noticias, 1 medicamentos relacionados."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre tabaquismo (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tabaquismo (nicotine dependence)?">
-<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>tabaquismo (nicotine dependence)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «tabaquismo» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (9)
+
+### [Médicos comparan redes sociales con el tabaquismo y piden límites para menores](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nZU9LMDdYSVk0bThMSzRITlM3QXBEMkM2Rm1adjdDU05sSEU3NGQ5Rk8zazItVEhsUWd4N1ZiZWVxenRlVjNGeFQyNUF6UWRsaFR4NUhvYmFKSS0xSFFrREZ3QlktXzQtQV9J?oc=5)
+
+2026-12-21
+
+Fuente: [Catholic.net](https://news.google.com/rss/articles/CBMia0FVX3lxTE1nZU9LMDdYSVk0bThMSzRITlM3QXBEMkM2Rm1adjdDU05sSEU3NGQ5Rk8zazItVEhsUWd4N1ZiZWVxenRlVjNGeFQyNUF6UWRsaFR4NUhvYmFKSS0xSFFrREZ3QlktXzQtQV9J?oc=5)
+
+---
+
+### [Los efectos nocivos del tabaquismo en las probabilidades de ser padre.](https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YWhZSktmX0FNb3hqdzd5MkpqWldpMXdiX1VWdVFoVkhWWGtVMnBmRDBaNkY4VzdRaUdTNFhzSXZZQnVHV09IdFVkZWpnS3FJMTJyRUljZHlWVE13U0JpY0xjTElqQ1lBbXNUNjVXc1U1VnhuUV9idw?oc=5)
+
+2026-12-20
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YWhZSktmX0FNb3hqdzd5MkpqWldpMXdiX1VWdVFoVkhWWGtVMnBmRDBaNkY4VzdRaUdTNFhzSXZZQnVHV09IdFVkZWpnS3FJMTJyRUljZHlWVE13U0JpY0xjTElqQ1lBbXNUNjVXc1U1VnhuUV9idw?oc=5)
+
+---
 
 ### [Ghazi Zaatari, experto en tabaquismo: “Se está intentando normalizar de nuevo el consumo y asociarlo con una imagen de glamour” - Radio Latina 107.1](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUxXdjVpSkRnak1sdEtnTnp1MHA2MzFVa3VHMnkyMTZNMkJ4aUUzLW1hbGlaaVZ5dnN4UVpGSFVKbVVjRjhTa0tGVnMweEx5elFob1N0VTZWTXZMT2Y5VnFFTWxZQ1pFQlRRcmFpQjJtcGhBM0JaX0ptZlQ4RURyeUJUdjhCUlBtZW5velRIYS1UUnFOYmtpMzc1RjRpMlNETVpNQ0xCYzM4cEl5VklyVTQwdDNOOTE2d0NORHpDb2psMzdZeUItZXZ5U19nMjJBSjJCcXVmV25ILW8?oc=5)
 

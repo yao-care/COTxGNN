@@ -40,6 +40,16 @@ Esta página combina las indicaciones predichas por IA para Rasagiline con las �
 
 ## Noticias relacionadas (50)
 
+### [Plan de Choque en Salud llega al 86,55% de avance al cumplirse el plazo de 90 días: cerca de 1,5 millones de personas tienen resueltas sus atenciones - IFM Noticias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVSZnQzWEx6SE51UjJiY0ZxckF4d3YySGU4azkzeEMtY2FSSXc1Q1JwOWVSTi1mQlZUU1BTSEtsei1uVHozTVRVY1NvdVVKbGpCckhsNjZLTXdCdVYtdU5aaC0tdDZVWG9Kc1lEZ2wydW9MSHNtb1FueGRUT2lkM25ZejZ5Tm5kTlp5alpqemRKVExHQ1Z2RGJHSEo4ZHAtY0xETFJVLVo2czRmMGszR254NUU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVSZnQzWEx6SE51UjJiY0ZxckF4d3YySGU4azkzeEMtY2FSSXc1Q1JwOWVSTi1mQlZUU1BTSEtsei1uVHozTVRVY1NvdVVKbGpCckhsNjZLTXdCdVYtdU5aaC0tdDZVWG9Kc1lEZ2wydW9MSHNtb1FueGRUT2lkM25ZejZ5Tm5kTlp5alpqemRKVExHQ1Z2RGJHSEo4ZHAtY0xETFJVLVo2czRmMGszR254NUU?oc=5)
+
+---
+
 ### [Playas del Atlántico: Dimar activa plan de seguridad para fin de año - Atlántico en Noticias](https://news.google.com/rss/articles/CBMi2wJBVV95cUxQVTcxa0lOS1o0SVVtS3cwNk9MNm45bkNULU90Y1BDNDJkSXU4bDBrVEtpR0xabWwySk9KYktBLV8yVjg0NTVGN1pQcXJoMHZ4RlhBMElNWFFrczR2MUtuX2JEbHpucmRGQy16SnEtSWh0SXN5MXBqQ0tlS0g5emMwUFpOYWFfVkFEWGpqOVcyUzhvYzc2Mzl4MzhBVGJBU1czRWFlVk1JNWZQWlJTLVJ3Rk1OM2lnaGI5UmlLYVdrOWE3QVhLcGc2ZWV4bUt5Um1aWGZIdlFiM0pxZE1qeEVQazRTYVhNcDhvUG5yNkktYUhBX0dvWGJTWi1tcXB6Rml2UHNCRWtLcEFTNFJIUE9uVm1WNTB3M2s3aEhMU1E4UXJScU1TWVZ5QngxZ1A4Mmx2U3Nnd1BOck10OXFrNHE3bzJRT3h1a2I3c2FTcHVHOC1INDN4VTBpaG4wWdIB4wJBVV95cUxOX21rTTVaVWxVNUpRVlBhSFF0VWs0R2JlX29GWkFzbHBZTVYxVF8zWkNaeGRKNDJCNHJGaTBuNFg2OHRoTGp6akl5RmowX19HUG1UbkJmVnhYdmVNRzJHREdpSjh5TnU1UERQU1F2ODQ0V0hpUm1iQ1hreFRhbVRscFMwdEJ3c2VQbE1SZTJvbUkzUUtrTDRMdXBOSFhtTlBNQzFTeWFHV2J2YUt1ZWpPdXBteTFpUW40LTFhOUxHTlI3Y2ttLVl4bkQyQ20ycEVMUUtYalpOSm9wcTBnYWVGNHhvWC12cGhjOXV5QXd4cHVMaENrV1pPMnJpOHNyUkNKTXJXNW53a2hMVE13dlZCa1FGRzRJS0VVV3RvbGljWUZaalVIQVd5NThBN0ZCYmw5NFFrQjRFVkM1bkg5a0pRU2lrRFVRR2pya21VVllzVUlWMThiN3NicnMzTlRId1V0TnhJ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">PLAN</span>
@@ -538,16 +548,6 @@ Fuente: [AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUk3SXRKN
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [MinSalud](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
-
----
-
-### [Plan de Choque en Salud alcanza el 65,94 % de solicitudes resueltas y supera el millón de pacientes atendidos](https://news.google.com/rss/articles/CBMifkFVX3lxTE54Y1RuZFc4ZENqM05ONUVCNUU5N1FaWk1kcDhPTFROeEh2dmx0RmVwUkw3TXNzLVpHb1RjWnBpNXdzSXlTT0t5NW9UZGJYRjV0MlBBNTljT0pORzEyTWE5eGt2WjE5VGNqUkR3U0I2V1FLZlZEenF2cmZ0d2R6UQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMifkFVX3lxTE54Y1RuZFc4ZENqM05ONUVCNUU5N1FaWk1kcDhPTFROeEh2dmx0RmVwUkw3TXNzLVpHb1RjWnBpNXdzSXlTT0t5NW9UZGJYRjV0MlBBNTljT0pORzEyTWE5eGt2WjE5VGNqUkR3U0I2V1FLZlZEenF2cmZ0d2R6UQ?oc=5)
 
 ---
 
