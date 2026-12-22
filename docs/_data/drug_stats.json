@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 825,
+  "total_drugs": 823,
   "level_counts": {
     "L1": 22,
     "L2": 27,
     "L3": 30,
     "L4": 49,
-    "L5": 675
+    "L5": 673
   },
   "all_drugs": [
     {
@@ -4474,12 +4474,6 @@
       "indication_count": 4
     },
     {
-      "name": "Tenofovir Disoproxil Fumarate",
-      "slug": "tenofovir_disoproxil_fumarate",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
       "name": "Teofilina",
       "slug": "teofilina",
       "level": "L5",
@@ -4668,12 +4662,6 @@
     {
       "name": "Tramadol",
       "slug": "tramadol",
-      "level": "L5",
-      "indication_count": 9
-    },
-    {
-      "name": "Tramadol Hcl",
-      "slug": "tramadol_hcl",
       "level": "L5",
       "indication_count": 9
     },

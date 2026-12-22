@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 825,
+  "total_count": 823,
   "source": "COTxGNN",
   "drugs": [
     {
@@ -7444,16 +7444,6 @@
       "url": "/drugs/tenofovir-disoproxil/"
     },
     {
-      "slug": "tenofovir-disoproxil-fumarate",
-      "name": "Tenofovir Disoproxil Fumarate",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tenofovir-disoproxil-fumarate/"
-    },
-    {
       "slug": "teofilina",
       "name": "Teofilina",
       "evidence_level": "L5",
@@ -7772,16 +7762,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/tramadol/"
-    },
-    {
-      "slug": "tramadol-hcl",
-      "name": "Tramadol Hcl",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/tramadol-hcl/"
     },
     {
       "slug": "trandolapril",

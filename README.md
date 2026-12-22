@@ -19,7 +19,7 @@ Predicciones de reposicionamiento de medicamentos para medicamentos aprobados po
 
 | Elemento | Cantidad |
 |------|------|
-| **Informes de medicamentos** | 825 |
+| **Informes de medicamentos** | 823 |
 | **Predicciones totales** | 155,988,711 |
 | **Medicamentos unicos** | 910 |
 | **Indicaciones unicas** | 17,041 |

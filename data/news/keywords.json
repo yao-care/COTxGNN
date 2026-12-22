@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 825,
+  "drug_count": 823,
   "drugs": [
     {
       "slug": "abacavir",
@@ -8187,17 +8187,6 @@
       "url": "/drugs/tenofovir-disoproxil/"
     },
     {
-      "slug": "tenofovir-disoproxil-fumarate",
-      "name": "Tenofovir Disoproxil Fumarate",
-      "keywords": {
-        "en": [
-          "tenofovir disoproxil fumarate"
-        ],
-        "es": []
-      },
-      "url": "/drugs/tenofovir-disoproxil-fumarate/"
-    },
-    {
       "slug": "teofilina",
       "name": "Teofilina",
       "keywords": {
@@ -8548,17 +8537,6 @@
         "es": []
       },
       "url": "/drugs/tramadol/"
-    },
-    {
-      "slug": "tramadol-hcl",
-      "name": "Tramadol Hcl",
-      "keywords": {
-        "en": [
-          "tramadol hcl"
-        ],
-        "es": []
-      },
-      "url": "/drugs/tramadol-hcl/"
     },
     {
       "slug": "trandolapril",
@@ -9433,7 +9411,6 @@
         "tenofovir-alafenamida",
         "tenofovir-alafenamide",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-fumarate",
         "velpatasvir",
         "zidovudina",
         "zidovudine"
@@ -9619,12 +9596,6 @@
             "level": "L5"
           }
         ],
-        "tenofovir-disoproxil-fumarate": [
-          {
-            "name": "Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)",
-            "level": "L5"
-          }
-        ],
         "velpatasvir": [
           {
             "name": "Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)",
@@ -9688,7 +9659,6 @@
         "tenofovir-alafenamida",
         "tenofovir-alafenamide",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-fumarate",
         "velpatasvir",
         "zidovudina",
         "zidovudine"
@@ -9862,12 +9832,6 @@
             "level": "L5"
           }
         ],
-        "tenofovir-disoproxil-fumarate": [
-          {
-            "name": "simian immunodeficiency virus infection",
-            "level": "L5"
-          }
-        ],
         "velpatasvir": [
           {
             "name": "infección por virus de la inmunodeficiencia simia (simian immunodeficiency virus infection)",
@@ -9932,7 +9896,6 @@
         "tenofovir-alafenamida",
         "tenofovir-alafenamide",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-fumarate",
         "velpatasvir",
         "zidovudina",
         "zidovudine"
@@ -10137,12 +10100,6 @@
           }
         ],
         "tenofovir-disoproxil": [
-          {
-            "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-            "level": "L5"
-          }
-        ],
-        "tenofovir-disoproxil-fumarate": [
           {
             "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
             "level": "L5"
@@ -11045,8 +11002,7 @@
         "piroxicam-micronizado",
         "sulfasalazina",
         "sulfasalazine",
-        "tramadol",
-        "tramadol-hcl"
+        "tramadol"
       ],
       "related_basis": {
         "aceclofenaco": [
@@ -11204,12 +11160,6 @@
             "name": "Síndrome de braquiolmia-amelogénesis imperfecta (brachyolmia-amelogenesis imperfecta syndrome)",
             "level": "L5"
           }
-        ],
-        "tramadol-hcl": [
-          {
-            "name": "brachyolmia-amelogenesis imperfecta syndrome",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -11255,7 +11205,6 @@
         "sulfasalazina",
         "sulfasalazine",
         "tramadol",
-        "tramadol-hcl",
         "tretinoin",
         "tretinoina"
       ],
@@ -11422,12 +11371,6 @@
             "level": "L5"
           }
         ],
-        "tramadol-hcl": [
-          {
-            "name": "Displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
-            "level": "L5"
-          }
-        ],
         "tretinoin": [
           {
             "name": "displasia acromesomélica tipo Hunter-Thompson (acromesomelic dysplasia, Hunter-Thompson type)",
@@ -11474,8 +11417,7 @@
         "piroxicam-micronizado",
         "sulfasalazina",
         "sulfasalazine",
-        "tramadol",
-        "tramadol-hcl"
+        "tramadol"
       ],
       "related_basis": {
         "aceclofenaco": [
@@ -11615,12 +11557,6 @@
             "name": "myosclerosis",
             "level": "L5"
           }
-        ],
-        "tramadol-hcl": [
-          {
-            "name": "myosclerosis",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -11658,8 +11594,7 @@
         "oxaprozin",
         "piroxicam",
         "piroxicam-micronizado",
-        "tramadol",
-        "tramadol-hcl"
+        "tramadol"
       ],
       "related_basis": {
         "aceclofenaco": [
@@ -11781,12 +11716,6 @@
             "name": "brachyolmia",
             "level": "L5"
           }
-        ],
-        "tramadol-hcl": [
-          {
-            "name": "brachyolmia",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -11828,7 +11757,6 @@
         "piroxicam",
         "piroxicam-micronizado",
         "tramadol",
-        "tramadol-hcl",
         "tretinoin",
         "tretinoina"
       ],
@@ -11956,12 +11884,6 @@
         "tramadol": [
           {
             "name": "Pseudoacondroplasia (pseudoachondroplasia)",
-            "level": "L5"
-          }
-        ],
-        "tramadol-hcl": [
-          {
-            "name": "pseudoachondroplasia",
             "level": "L5"
           }
         ],
@@ -26361,7 +26283,6 @@
         "lamivudine",
         "prucalopride",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-fumarate",
         "zidovudina",
         "zidovudine"
       ],
@@ -26421,12 +26342,6 @@
           }
         ],
         "tenofovir-disoproxil": [
-          {
-            "name": "obsolete familial combined hyperlipidemia",
-            "level": "L5"
-          }
-        ],
-        "tenofovir-disoproxil-fumarate": [
           {
             "name": "obsolete familial combined hyperlipidemia",
             "level": "L5"
@@ -37822,7 +37737,6 @@
         "piroxicam",
         "piroxicam-micronizado",
         "tramadol",
-        "tramadol-hcl",
         "tretinoin",
         "tretinoina"
       ],
@@ -37878,12 +37792,6 @@
         "tramadol": [
           {
             "name": "nódulos reumatoides (rheumatoid nodulosis)",
-            "level": "L5"
-          }
-        ],
-        "tramadol-hcl": [
-          {
-            "name": "rheumatoid nodulosis",
             "level": "L5"
           }
         ],
@@ -38513,7 +38421,6 @@
         "indometacina",
         "indomethacin",
         "tramadol",
-        "tramadol-hcl",
         "tretinoin",
         "tretinoina"
       ],
@@ -38539,12 +38446,6 @@
         "tramadol": [
           {
             "name": "Artritis idiopática juvenil poliarticular con factor reumatoide positivo (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis)",
-            "level": "L5"
-          }
-        ],
-        "tramadol-hcl": [
-          {
-            "name": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
             "level": "L5"
           }
         ],
@@ -38627,7 +38528,6 @@
         "piroxicam",
         "piroxicam-micronizado",
         "tramadol",
-        "tramadol-hcl",
         "tretinoin",
         "tretinoina"
       ],
@@ -38675,12 +38575,6 @@
           }
         ],
         "tramadol": [
-          {
-            "name": "juvenile idiopathic arthritis",
-            "level": "L5"
-          }
-        ],
-        "tramadol-hcl": [
           {
             "name": "juvenile idiopathic arthritis",
             "level": "L5"
@@ -51650,7 +51544,6 @@
       "related_drugs": [
         "ketoprofen",
         "tramadol",
-        "tramadol-hcl",
         "tretinoin",
         "tretinoina"
       ],
@@ -51662,12 +51555,6 @@
           }
         ],
         "tramadol": [
-          {
-            "name": "juvenile arthritis due to defect in LACC1",
-            "level": "L5"
-          }
-        ],
-        "tramadol-hcl": [
           {
             "name": "juvenile arthritis due to defect in LACC1",
             "level": "L5"

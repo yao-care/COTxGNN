@@ -1458,14 +1458,14 @@
   }
  },
  "low": {
-  "count": 675,
+  "count": 673,
   "by_level": {
-   "L5": 675
+   "L5": 673
   },
-  "with_current": 664,
+  "with_current": 662,
   "none_current": 11,
-  "without_data": 132,
-  "with_reviews": 605,
+  "without_data": 130,
+  "with_reviews": 604,
   "rows": [
    {
     "t": "Aciclovir",
@@ -2469,17 +2469,6 @@
     "x": 0
    },
    {
-    "t": "Tramadol Hcl",
-    "u": "/drugs/tramadol-hcl/",
-    "l": "L5",
-    "i": "Displasia acromesomélica tipo Hunter-Thompson",
-    "lt": 0,
-    "lv": 18,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Alanina",
     "u": "/drugs/alanina/",
     "l": "L5",
@@ -2896,17 +2885,6 @@
     "r": 4,
     "rs": "„comercializado con 15 registros vigentes“ → figura en los datos del INVIMA; estado en el Resumen rápido y la…",
     "x": 0
-   },
-   {
-    "t": "Tenofovir Disoproxil Fumarate",
-    "u": "/drugs/tenofovir-disoproxil-fumarate/",
-    "l": "L5",
-    "i": "Síndrome de inmunodeficiencia adquirida felina",
-    "lt": 0,
-    "lv": 15,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
    },
    {
     "t": "Thiocolchicoside",
