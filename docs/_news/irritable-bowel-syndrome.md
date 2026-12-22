@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)"
+title: "Noticias sobre colon irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Síndrome del intestino irritable (irritable bowel syndrome). 6 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 8 noticias, 7 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# Noticias sobre Síndrome del intestino irritable (irritable bowel syndrome)
+# Noticias sobre colon irritable (irritable bowel syndrome)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre Síndrome del intestino irritable (irritable bowel syndrome)?">
-<strong>Síndrome del intestino irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 7 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
+<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>8 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «Síndrome del intestino irritable» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «colon irritable» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -36,7 +36,23 @@ Esta página reúne las últimas noticias de salud sobre «Síndrome del intesti
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
+
+2026-12-20
+
+Fuente: [TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
+
+---
+
+### [El uso de antibióticos en la infancia podría aumentar el riesgo de síndrome de intestino irritable en adultos jóvenes - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQelNHdkYxbnZRZjFlOTFaamlpcHAtcDlYa2dkT2MwUy1xN00wV3N2RV94bkRnTldhQlhzbm9nQm9iY0E4ZFpmdzA3cW94SzNrWjlxMXRTSGg1Q1hUZlRPR2N3RnBBQmp3bkhRTWE0RDJzQUJDNXQwLXZpMjBrZGE4T0JsY1hoYVBSYU5JZmZnSExoeDJsTnpWQjdlT0FuXzB5Mm9wVTFWa0ZLeDBzVkczck1NVXJfYkRuMVdhX01kdFU4VVF0ZDZSMmxNUzg0RTUyOEZicktJMzhXTmo1TW9OQWh5OUtJSTRadGYyc3hGWmVrODh2Ry1J0gH8AUFVX3lxTE9paEtBTkRTb1RiRk9ZZDlxMzJja043d2dqMEFmY283WlR3dTFKZV9tUDJ1TGt0aTdCbXpBM0dhWUdvMi1JZ0pDaUN1Z0ZvSU9ReHd2Wm0xRldPZXBNQ052d2EtU1Z3VlFJNkZFY0N5OWZReW9Eb1drU05pamdjbXFqM0YtbGFjWUNvY0FfdUx3d2RsZUdXNXktcEdzTXpfWk9OTGxncEtKWUNTeHh0ZkF0Q1NiTURJTTBTZEV1aGctRF81clVEQzNXY2NsS01YYWMwVU5wa0M5azVMejAyVUhqTEJROFdPYzU3NjZLb1Y0cHdaRGN1VFliaTdueQ?oc=5)
+
+2026-12-20
+
+Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQelNHdkYxbnZRZjFlOTFaamlpcHAtcDlYa2dkT2MwUy1xN00wV3N2RV94bkRnTldhQlhzbm9nQm9iY0E4ZFpmdzA3cW94SzNrWjlxMXRTSGg1Q1hUZlRPR2N3RnBBQmp3bkhRTWE0RDJzQUJDNXQwLXZpMjBrZGE4T0JsY1hoYVBSYU5JZmZnSExoeDJsTnpWQjdlT0FuXzB5Mm9wVTFWa0ZLeDBzVkczck1NVXJfYkRuMVdhX01kdFU4VVF0ZDZSMmxNUzg0RTUyOEZicktJMzhXTmo1TW9OQWh5OUtJSTRadGYyc3hGWmVrODh2Ry1J0gH8AUFVX3lxTE9paEtBTkRTb1RiRk9ZZDlxMzJja043d2dqMEFmY283WlR3dTFKZV9tUDJ1TGt0aTdCbXpBM0dhWUdvMi1JZ0pDaUN1Z0ZvSU9ReHd2Wm0xRldPZXBNQ052d2EtU1Z3VlFJNkZFY0N5OWZReW9Eb1drU05pamdjbXFqM0YtbGFjWUNvY0FfdUx3d2RsZUdXNXktcEdzTXpfWk9OTGxncEtKWUNTeHh0ZkF0Q1NiTURJTTBTZEV1aGctRF81clVEQzNXY2NsS01YYWMwVU5wa0M5azVMejAyVUhqTEJROFdPYzU3NjZLb1Y0cHdaRGN1VFliaTdueQ?oc=5)
+
+---
 
 ### [El uso de antibióticos en la infancia aumenta el riesgo de síndrome del intestino irritable en la edad adulta joven - Uruguay Al Día](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQUJKMG1wb3QycFMwZXBsdWo3WEVUQ1l6XzZ2SjBBMlpSYjJMTDd2WnhYTE5yaXBNODRkMDk2TEVSaC1BWldVd2VvSE9EcWZUdTBaQXBPa3VjNWx4NVFkQmVvaHdhV1gxTS13TWVHSS1SYUpJb2U3QmNiX3hoSng1YkJvTkd2NWgyaEtWWENBbTRfRDVKMEZDc3VtSzJoOEdfVVl4a2xvb3c3YjhCbmY1eWlkbnpYMUxoMHBLRjZnOWd1LUhDZHZWN1l6VzJsejI2QUo3cG4wM0pDM3dw?oc=5)
 

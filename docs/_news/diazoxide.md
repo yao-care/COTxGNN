@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Diazoxide. 9 indicaciones predichas."
 permalink: /news/diazoxide/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Diazoxide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Diazoxide?">
-<strong>Diazoxide</strong> tiene actualmente <strong>18 noticias</strong> y 9 indicaciones predichas.
+<strong>Diazoxide</strong> tiene actualmente <strong>20 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Diazoxide con las ú
 <p><a href="{{ '/drugs/diazoxide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (20)
+
+### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
 
 ### [Qué factores se vinculan con una recaída de alopecia, según dermatólogos](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzOWRyTDhqZUYzRVBDZlBYd2pROXpTaWF2djNaRFNJa01tckZDZG5HMngtQ21icENIS1cyQXZzZzZ1Vk4xNW5xQkhQU0puN1hzUTV4ZUpSdmNrUFRrejlHMU5jMDJoamJyMUFaZVgxNVhhR19NdnpGWlJxdzJLS0VacW55eEwwRDFkYXl3cFhta1EtZTBiNFhvTEVjc3F3SkNIQUFpd0dDQ2laN0JCNNIBzgFBVV95cUxQMEREdEU3U2NRbG5YaW5wVGV2RjBETTFaRFBXaXhlNDRSTXU1QTZydEs5SUFiZUZkUGhkNXJPVzhfWW1JcTRhRFROemhWek5QU0trTVdGVHFLdzdWZjVlbnpQYTFtZkh0bmVKZ0JRR0NsdVFJUmdaaC1MbzF4blE5WHUxdnRjZkhJVnlQcUVCVmF1Y3RhVXRVS0dMd3Q3UFZ5clRpcGMzTUprRWpHazU5cHdKdXR5NVNOUzh6OTZ3UFBiMFhWNkZGZWRQODZYZw?oc=5)
 
@@ -60,6 +70,16 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnVuOTJzO
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV95cUxPLVdZbVBTbmdDS3h0UlRWN3VHR1RPdWNyYzlJVnd4UzNFRHhTS3VYQ2NTZzFRc2EybDRHc0xHRksteU1qVkwtWG5RY3VlX3ZvWFRxRnZLUFB2VmJZYUoxMDlabUw0UVZMd0pvcTlJVjRCNHVlLXFPNUJaMGtWZ3B5N1p5X1oyVHgxZXc?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 

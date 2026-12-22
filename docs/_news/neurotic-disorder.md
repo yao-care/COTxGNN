@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre neurosis (neurotic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre neurosis (neurotic disorder). 3 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre neurosis (neurotic disorder). 4 noticias, 3 medicamentos relacionados."
 permalink: /news/neurotic-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre neurosis (neurotic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre neurosis (neurotic disorder)?">
-<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
+<strong>neurosis (neurotic disorder)</strong> tiene actualmente <strong>4 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «neurosis» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
 
 ### [Neurosis anuncia su inminente regreso al estudio con material inédito - El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUtQOTRDbUpER1NncFpZSjFSamZzY2dXYXlhNUVRbmRjT2E5MTNsNXNzY2YtMkQ1MHVpZXJHQnVjM1c4RjdUVWNMWDA1djluVXF5eFN2M090U3p5djl3cE94ckV4UGNGVVV0QUhSSUFEcjItdXNDd1J4bm1WdjdEUVVNdmlxU1NhbmdvZUMxd0lFNFAwNTFwRHY4MVZyRGNoNTFkM21xM0gwTEZXWGcwN094YzV3QQ?oc=5)
 
@@ -47,6 +47,14 @@ Fuente: [El Cuartel del Metal](https://news.google.com/rss/articles/CBMitgFBVV95
 2026-12-18
 
 Fuente: [IMDb](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fS21HYmYzX0JfZlVPY0xhb3ZzUzlVQ2lPV0t2TVNfcDZzSzVNSENJbkh1OWxPX21oM0dYSXRCOXdhWEJTWGxvVFJlYW5QRHhpQ3RWUG1mZmxhNFNCOXgwaE9UYlhjVmVU?oc=5)
+
+---
+
+### [Neurosis nuestra de cada día / ¿Estás cansado o estás quemado? - El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
+
+2026-12-18
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSm0tY3JtbXJaRW1vaHFZNFRoZG5VcVVPRUdFMzUzNkx1cGhER01BeGhpY3dIRU5UelhHNG5SSFhSZHBNNmZQWGJHRDY2LU1xdlhIY2d3Z3Z4azhMSVJ5UldTUnlYbUxwZm16Z2k0QVZHejRfTC15U1NnajJuWlNtUkRIVml4Qy1jSmJxNG91YnpOUVJjdFVRYm8zX1NhRXdFTGJ5RmF5NWpxQUkyZGxZdnA0ZTcwNWJMd0kwOVdua2Y?oc=5)
 
 ---
 

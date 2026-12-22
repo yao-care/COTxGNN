@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imipenem?">
-<strong>Imipenem</strong> tiene actualmente <strong>47 noticias</strong> y 9 indicaciones predichas.
+<strong>Imipenem</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (49)
+
+### [La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+2026-12-21 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
+
+---
+
+### [Vinculan el calentamiento global con un mayor riesgo de salmonelosis, legionelosis y criptosporidiosis en Cataluña](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMijAJBVV95cUxPSWUzeGw1U1JqSjl2dnhEbjZGTTNDUm9SNnFyRG51TFdmUFFydHpBalowTWNPNmp6US1YSTQ0U09sQzZwdWRhMVF6cGFaYlcxbkR2VTY2WUVUYmJjdGhrMks3R1dtSXBwa0hZcHo5azYxLTVzWFRRdmV3Zy1NY2Z6c1VUd3F6U3RHdnBZUkNWVVpBSnh4Q3ZNRm9TX01ZblMwbTRKWW9kSGprdFRLTjFoVDNFQzBxb0pCLUdySEtIcllpU082eUZrVF9CLXk2QVVQZjVVMFFmZWw0cFhuUElsTklmREdEa1NoN1Q1YmJhQ293NzNBVkdPcUdYZi1lLUJnSXI4WnZSSjBLTlFv?oc=5)
+
+---
 
 ### [Pais Vasco eleva sus controles ante el repunte de la salmonelosis e insta a conservar y cocinar bien el huevo](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRVbXJGN21jVVMyaGhrVlcyaDNyUDZwYUFmd21BWVZoVTFsOUhKN0J0Qy1jNWdHUi1fSzg1azh1RlpsYWVuUEMwUS1jT1lscFJBWXdjVU9lRFNrLVdyUUdoY0FFUVNuU01GX0FFTURRNnhSRWRMZ0gxNC0xQ2xQWTB4aDE1R0lJenpPTWdtNnduUVM5QkN4aU9HaEthSWE4UVZwNUF3SlRNRVdqa0lYamJWR3Q4ZXBmUFZ4ZVQwTW1LMjA5c1RSaWc1RmNqeHVxOGpjb0R4N2ljLU1zUjU5RUlGOFlvaVFCNW53?oc=5)
 
@@ -53,7 +73,7 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0lyVjRV
 
 ---
 
-### [Salmonelosis en Euskadi: más de 1.000 casos en 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XaFVLNm1QNllzUGRKYlRjMkhMQ3F3dlZlOGpmUnV1LWw4VmtFeGh1VmlsVmhzeGxTTF8xNG11cVlCaFlGWHpEMm5KM05FYTA4Y1BwOWJKZ0wtTzNnZVpRanhwUG1nS3B2ZWktYjdEZnpNaElsV1JWZXNnWnU3dw?oc=5)
+### [Euskadi supera los 1.000 casos de salmonelosis en 2026](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XaFVLNm1QNllzUGRKYlRjMkhMQ3F3dlZlOGpmUnV1LWw4VmtFeGh1VmlsVmhzeGxTTF8xNG11cVlCaFlGWHpEMm5KM05FYTA4Y1BwOWJKZ0wtTzNnZVpRanhwUG1nS3B2ZWktYjdEZnpNaElsV1JWZXNnWnU3dw?oc=5)
 
 2026-12-17 <span class="news-indication-tag">salmonelosis</span>
 

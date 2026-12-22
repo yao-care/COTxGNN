@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre delirium tremens (alcohol withdrawal delirium)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre delirium tremens (alcohol withdrawal delirium). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre delirium tremens (alcohol withdrawal delirium). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/alcohol-withdrawal-delirium/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre delirium tremens (alcohol withdrawal delirium)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre delirium tremens (alcohol withdrawal delirium)?">
-<strong>delirium tremens (alcohol withdrawal delirium)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>delirium tremens (alcohol withdrawal delirium)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «delirium tremens» y 
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [JAVIER VÁSQUEZ PRESENTA HOY SU SEGUNDO POEMARIO, “DELIRIUM TREMENS”](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlBEVFJPU2gwenZ5bktOR3VpT1d5QmRNMVdvdUJLWFJpVTJFMnpXY1ktNUxiekEwS3lsa1ViVzlNZGVGR2Z6WjFwTnNya0RieGNJaWNWS0J0eGxuTUVYODdKRGcyQzlWVU03azJ4aTJFWjFic2l5RzVDWEpqb1RSMWZOcE13MjdsTmN3TWM1V25Ta05oYTEwcUZnRTM1cTFDMWJmX3Bn?oc=5)
+
+2026-12-17
+
+Fuente: [ProyContra](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlBEVFJPU2gwenZ5bktOR3VpT1d5QmRNMVdvdUJLWFJpVTJFMnpXY1ktNUxiekEwS3lsa1ViVzlNZGVGR2Z6WjFwTnNya0RieGNJaWNWS0J0eGxuTUVYODdKRGcyQzlWVU03azJ4aTJFWjFic2l5RzVDWEpqb1RSMWZOcE13MjdsTmN3TWM1V25Ta05oYTEwcUZnRTM1cTFDMWJmX3Bn?oc=5)
+
+---
 
 ### [JAVIER VÁSQUEZ PRESENTA HOY SU SEGUNDO POEMARIO, “DELIRIUM TREMENS”](https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUlvbGE3ZjBZOWM1aFZlWWN1WVBMVVJHTGpKRm5vc3R1dkhreFY4N2huN0w5cGZUMVJXbzN5MWVwRWZia01hUGR1QnlFOFVES3JTQ0pzYl9NdkNmMGs1cHA0MTVzdUZHVTRoT0hGS0tWZEN5UUpwQ3lFcXM3b05tVmlnUllmOGppSWpVek9oRjBxQ28tNVN3TlZTMVFYUEVxZVdpbA?oc=5)
 

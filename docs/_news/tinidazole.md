@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tinidazole. 10 indicaciones predichas."
 permalink: /news/tinidazole/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Tinidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>36 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (36)
+
+### [Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+2026-12-21 <span class="news-drug-tag">Celecoxib</span> <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
+
+---
+
+### [Cultura y sida](https://news.google.com/rss/articles/CBMijAFBVV95cUxOei0yUm9KU0dQUXV2aTdMNnVHc04zNU5ZenFwZFFmSTBUQ2gyU3k5djk2QVkzQ1Y3YV9Bd3VuN1MzRTJLLWthbi1xcGdDX3ZoUjNqTU9WNXBmWHh1UXA1bVNwb0ZEWHhyNnhXYTJocE5lNmtJRnBQRHlJaFdoZWxPSFM1N3JSVDA3SjdvcdIBjAFBVV95cUxNNGFOZEN1WF92blVDTnRwTlY4aEFKZ3VQSGMwMnRPMWJFZVVVa1c0VVBHTG5VMlhfWkdBN1FXN2ptbDAxZ0VmQkFqd2Z2dVdUNDZIdnJzRm5faUpQeGhBM1ZuQ2x4OEtscEdmd1dKRTZYdklaQnFZZWVvbURIeGJWN3R4QWs2Sm9XOTVmSA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [MILENIO](https://news.google.com/rss/articles/CBMijAFBVV95cUxOei0yUm9KU0dQUXV2aTdMNnVHc04zNU5ZenFwZFFmSTBUQ2gyU3k5djk2QVkzQ1Y3YV9Bd3VuN1MzRTJLLWthbi1xcGdDX3ZoUjNqTU9WNXBmWHh1UXA1bVNwb0ZEWHhyNnhXYTJocE5lNmtJRnBQRHlJaFdoZWxPSFM1N3JSVDA3SjdvcdIBjAFBVV95cUxNNGFOZEN1WF92blVDTnRwTlY4aEFKZ3VQSGMwMnRPMWJFZVVVa1c0VVBHTG5VMlhfWkdBN1FXN2ptbDAxZ0VmQkFqd2Z2dVdUNDZIdnJzRm5faUpQeGhBM1ZuQ2x4OEtscEdmd1dKRTZYdklaQnFZZWVvbURIeGJWN3R4QWs2Sm9XOTVmSA?oc=5)
+
+---
+
+### [sida/sorry to say, you've grown a bit predictable (@potkba) on X](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rMDEtcGxBV196QU1BclpSbUsyaG5ZM012T2FuQk1xNHZsNElwZWxJUDJkN0NzUjR6RzhF?oc=5)
+
+2026-12-21 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rMDEtcGxBV196QU1BclpSbUsyaG5ZM012T2FuQk1xNHZsNElwZWxJUDJkN0NzUjR6RzhF?oc=5)
+
+---
+
+### [Prevención y control proactivos de las enfermedades infecciosas y del VIH/SIDA.](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1o4aEJYeUJoZ1dsR3BYWFNVMHEtTERXX1JMdmoyM05tMmU3N3dScjZpWi1pQkFUMjhSLTlqbTNCMmZHcGxWb0hLTkYwRk9oa0wxc1FlcDU3UkVZNWdyT1ZXYUE3bDdjYnlwR3RXUnp5dTN3QUEzX3VPbExJTHgtZ1pB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">sida</span>
+
+<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1o4aEJYeUJoZ1dsR3BYWFNVMHEtTERXX1JMdmoyM05tMmU3N3dScjZpWi1pQkFUMjhSLTlqbTNCMmZHcGxWb0hLTkYwRk9oa0wxc1FlcDU3UkVZNWdyT1ZXYUE3bDdjYnlwR3RXUnp5dTN3QUEzX3VPbExJTHgtZ1pB?oc=5)
+
+---
 
 ### [Marcadores sanguíneos de rutina podrían revelar signos de diseminación ganglionar en cáncer de vulva - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNVZKTnNmYTNOUEp0V3MxMWJUS3JHak94Y20tSmg4RWVhdEQwQk1BM1VFVGIyZWRMUnZDZnVkS0JzRDBnQjZmVnluX2hEZGd6Sk5UM3MwSTRxZ0pKamJOWkd0S0t1dDJITzFSbURBelluQ0VzZXUyQmowa1FURk1xczdZODY3SnlJcXdSSHVRTmNMOVhBbmdfeFlHU29jS2VOcVlkSkJRX1JzSGVWXzgyV3UxWTBQSTdyODNUQVpOd1VxcmlPWUhtN25BQlNNTzN4M2F6R2UtYzZpSTZjdkJWR0Ztb0R6cVZPYVBObHktcGY0dDJuZE9WYtIBggJBVV95cUxQbXR0bk8zeFEyS0JTWldsQnI2OVFoLVdzbU1XOWtJOTIzVG8wNjFsNGdOb0dBaE5nWEZZTEpjdDlqckp0akpNOWJ6dTI4RjdUVmlSMjBRa0NCSlp0VGFmem5PcWNiZGlBeGZjTFdndEVSMlNCS044UGRDdnc0OEw1SzFONDJrWEo1cGRPbmNZc01XUVh4eHBObWtVY2w0WVlHYTAxNjR3alc1RHlRMGRZVnZuTU9kZWFKeDVXbFgwejRwMjAzSWg1R21GUlFTWU5lWmRjNFg5TkprenFWQUpPVVlSWUVEanFEcENIZ0oydnZNOUZPeDhvVzZkZVJDN1NkTXc?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dobutamine. 10 indicaciones predichas."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Dobutamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dobutamine?">
-<strong>Dobutamine</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
+<strong>Dobutamine</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Esta página combina las indicaciones predichas por IA para Dobutamine con las �
 <p><a href="{{ '/drugs/dobutamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
+
+### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
+
+### [Los ciclos de tarjetas amarillas, un dolor de cabeza para el Córdoba CF](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
+
+---
+
+### [Rosalinda Galán: "Algunos creen que pasas de Despeñaperros hacia arriba y el acento se te va como un dolor de cabeza"](https://news.google.com/rss/articles/CBMihgJBVV95cUxQa2EtbG5fSll6S1Z4RFVTUzRHUnZZM3VvR3BOUnJSeVFxVG9lemJPTDlObzItOVNzT1dja0RBTzJGcmQtakNWa2ltM2FEZzRQWTBKSjh0NFFpRjRoQTRRQ2UxMHRYUnhSdk5hekQxZEhRbDNjei1Ra2pKN0FQOEFXUDdldkt6R3pBZmcyblcxeDZTQ2xoTjlLdzBVTVYwTzZZNEdobk1EaHEtZFhpTWRvWXhZTEVGM2pMM1NmUGprTFRJODI3VFZ3MnlwUklzWGJNTkJ2cnIyYU4tVVlxTnF5bV9qaUtHOFpDaFFjY29JYWRXTUVQcUU1Yk1pd2pjN0lINWRlZ2NR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [lavozdelsur.es](https://news.google.com/rss/articles/CBMihgJBVV95cUxQa2EtbG5fSll6S1Z4RFVTUzRHUnZZM3VvR3BOUnJSeVFxVG9lemJPTDlObzItOVNzT1dja0RBTzJGcmQtakNWa2ltM2FEZzRQWTBKSjh0NFFpRjRoQTRRQ2UxMHRYUnhSdk5hekQxZEhRbDNjei1Ra2pKN0FQOEFXUDdldkt6R3pBZmcyblcxeDZTQ2xoTjlLdzBVTVYwTzZZNEdobk1EaHEtZFhpTWRvWXhZTEVGM2pMM1NmUGprTFRJODI3VFZ3MnlwUklzWGJNTkJ2cnIyYU4tVVlxTnF5bV9qaUtHOFpDaFFjY29JYWRXTUVQcUU1Yk1pd2pjN0lINWRlZ2NR?oc=5)
+
+---
+
+### [Marchamo digital 2027: revise dónde pagarlo en línea y evite un dolor de cabeza en enero - La Teja](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTg4Z2lNZElYX080RWJ3eTZjSnhLa21DS1U0dEdiRFVVQXRiRmRRMU5IeDlIa2REbWpITmRhSVRtaWptOUx1UkFRWnNJa216QTBjdTV2UmtOM2pVVHdwRG5wRmdoTDdvWFVxTjV1a1dfZUZ2XzRGS2JnUGROTVlwc3JpT0JsOVRGNGtCLVdiVmd6bWFzeHNzYVE5ejlIamxVSzlkWVZ6bmdwZGVkTy1V?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Teja](https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTg4Z2lNZElYX080RWJ3eTZjSnhLa21DS1U0dEdiRFVVQXRiRmRRMU5IeDlIa2REbWpITmRhSVRtaWptOUx1UkFRWnNJa216QTBjdTV2UmtOM2pVVHdwRG5wRmdoTDdvWFVxTjV1a1dfZUZ2XzRGS2JnUGROTVlwc3JpT0JsOVRGNGtCLVdiVmd6bWFzeHNzYVE5ejlIamxVSzlkWVZ6bmdwZGVkTy1V?oc=5)
+
+---
+
+### [Crece la tensión en el vestuario del United: llegó el primer dolor de cabeza para Pochettino - FM Alpina](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFIyeWhKUVNXc25XN3c4RTVVT0ZzNjVNWEVSVk5OdjVuSjFPMEhld1JVVnIwWDVreS1paWJIT0J6T3cxRW5SbU5xVnRUY1M2V3hsY2FqZzdkRlhzck5oTjFacHBMSGtIbThJbGNteWFqZld4ZnhsTVVIVkE5S0laODB4UDNwNVhQU0hZazB6R2ItMjlvNU1ET2hKTTVwU3pxNVBBUzVubkFnUWxnN1Nka2FjMXRWNmR2bHduTERKNHpxSFdtSGc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [FM Alpina](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcFIyeWhKUVNXc25XN3c4RTVVT0ZzNjVNWEVSVk5OdjVuSjFPMEhld1JVVnIwWDVreS1paWJIT0J6T3cxRW5SbU5xVnRUY1M2V3hsY2FqZzdkRlhzck5oTjFacHBMSGtIbThJbGNteWFqZld4ZnhsTVVIVkE5S0laODB4UDNwNVhQU0hZazB6R2ItMjlvNU1ET2hKTTVwU3pxNVBBUzVubkFnUWxnN1Nka2FjMXRWNmR2bHduTERKNHpxSFdtSGc?oc=5)
+
+---
+
+### [¿Cuándo un dolor de cabeza puede ser una señal de alarma? - Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpmQXdBeS1xTV9aUW5IVGxnMUowaWs5T3drNmFuZWxJdjBVZlZvTGNVbmVzb3pBNmlubFZtTDYteWRkcTR0YzlLb3RjUHVRdjh5VW10N2xQak9reU03dHEyTVFoYTRLSGNwS01QemgtZWhBeDFseFhMcHctVko0b0xCQnRpd0w5cS1hQWJPNldtQlNsWThhV0JEZzd3eEVrLXcxWWQ5MllyZG9ENnBsbEZBMmrSAboBQVVfeXFMUERIREVoRElHNktlSDZoZ2xaRnV3aE40VTNaUURtZ3UzaGtRaEthVEdoNVMtTmRvV0dHQ1ktaTJ4dVduZUQzSEtrS291eGU4ZlpQSW5WSW9fUXF6a3BzTkgwa3gwRXJadF9ETlVGcEozYmlCVGw2NkltaVEzOVRhV0EtZUl5d05mY1hPTmg1cU9JNkViTl9JYjBTSGVadWstbFN6cko2a2pzWUNLYTBWMF84OU91b2JUWDNn?oc=5)
+
+2026-12-19 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Diario Libre](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmpmQXdBeS1xTV9aUW5IVGxnMUowaWs5T3drNmFuZWxJdjBVZlZvTGNVbmVzb3pBNmlubFZtTDYteWRkcTR0YzlLb3RjUHVRdjh5VW10N2xQak9reU03dHEyTVFoYTRLSGNwS01QemgtZWhBeDFseFhMcHctVko0b0xCQnRpd0w5cS1hQWJPNldtQlNsWThhV0JEZzd3eEVrLXcxWWQ5MllyZG9ENnBsbEZBMmrSAboBQVVfeXFMUERIREVoRElHNktlSDZoZ2xaRnV3aE40VTNaUURtZ3UzaGtRaEthVEdoNVMtTmRvV0dHQ1ktaTJ4dVduZUQzSEtrS291eGU4ZlpQSW5WSW9fUXF6a3BzTkgwa3gwRXJadF9ETlVGcEozYmlCVGw2NkltaVEzOVRhV0EtZUl5d05mY1hPTmg1cU9JNkViTl9JYjBTSGVadWstbFN6cko2a2pzWUNLYTBWMF84OU91b2JUWDNn?oc=5)
+
+---
 
 ### [Educación y seguimiento: así personaliza la enfermería la atención de las personas con migraña](https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG1SeHVobFFaaE9uamdfa0sxNnVEWlI0NDVONjhmS1hVVkdKNFJUcDczS3ljdjdtbmgtaVVoRF90TFV4RDA2UkJoSVM4ZU5NQkl1dEdPYkFCaS1aUlQ5Zkl6ZTVYaGZ6YkFHQ1EtVDZNdk9KV2xONnVkZ1FtMDRtQ1NLSFRIdjBrSGFzUHZtdzNxMFFyaG8tUVBaSF82VTB4ODZPbVdFa3cxZW10Ujln0gG0AUFVX3lxTFBUQXFKYkdnUnFaMmZnc1RaM2dZck4ycHpCbUMxTzNCTVJZbTNILVBDbC1lX01MZ21hSWlzb2ZBNGdOai1xYWdIQmQtQW9zYWdlQ2ZOR1lKdmpMZXFKR3ZtaVg2RGV0ZjE3SlRlcGR0eHhkbjJZcnZiZVhaWTFITE1ac1V0Z0tHX2lBRUdjcVFyR2lWWC1xYmc0WDJXNHNJUkdUSFVIc1BPaHVhUjljTGtEMnl4Vw?oc=5)
 
@@ -191,6 +261,16 @@ Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ2JxS3RSRkZpOGVlYno3ejFYcVBDd0ltZzdiS0kyaE1ydkVBSS1QbW1kNk5IRDdhMkVzZkxXVmhJQlRMRWpLNHpyT2N2NGJURm1Za3E3NEVKemlyYjVuRnRSelVUN2N4V1d5a01IOHZXUWZvWWZ2X21lcnhDUElwRThoT3dTWWtncmdLSmZSVnpMdUZPWEhpN0NZVnlUZGw3SEZzTTBEZ3gzejhWa2pSS1hv?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 
@@ -461,76 +541,6 @@ Fuente: [Diario del Sur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMV
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
-
----
-
-### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
----
-
-### [Estudio sobre jugo de cebolla no probó que sirva contra la calvicie masculina - Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HLUpSckg2eC0xZmxISUpXalR6ZDBRaDJYT0pNbVVoMkRLOVdjWFJCRmtBa29SUk0zYnViTFU2QWRhQ3g1ekVXcUVKanI1QzRGX0I2cDF5NXB2V0R6ZDM4YzhiUTZDaE00MkxDWU9ndFo4M1pUMFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HLUpSckg2eC0xZmxISUpXalR6ZDBRaDJYT0pNbVVoMkRLOVdjWFJCRmtBa29SUk0zYnViTFU2QWRhQ3g1ekVXcUVKanI1QzRGX0I2cDF5NXB2V0R6ZDM4YzhiUTZDaE00MkxDWU9ndFo4M1pUMFE?oc=5)
-
----
-
-### [¿Dolor de cabeza? Conoce las señales de alarma para buscar ayuda médica urgente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
----
-
-### [Científicos crearon un peine eléctrico contra la calvicie y obtuvieron resultados prometedores - MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NHZjbHZNZy1jeG03X3lSOTlCblJxLWxwX05La2VUZ0xValB5OXVWU0t1d0phczBTRmpsTEdCNXk1NTNBQ2czQzRvTldJVXdST2p5LXVNakhGUVBEUzhwaHFaR196OGZELXpQWC1kLVNEdG44aWJQVk1NSUtBQmtxcVdEU2cxR2lyV1ZWSWtOTEtxSnBWQUJ0amlld0NqN2kzUmh2cVNIQmRib2NicThtMEpfYUNsajctNTVQeVlEOXZqdlM1Z2Y3eEMxUWt6VVJRaDM4MHBuUHVUdlgwSXhVTW4?oc=5)
-
-2026-12-02 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NHZjbHZNZy1jeG03X3lSOTlCblJxLWxwX05La2VUZ0xValB5OXVWU0t1d0phczBTRmpsTEdCNXk1NTNBQ2czQzRvTldJVXdST2p5LXVNakhGUVBEUzhwaHFaR196OGZELXpQWC1kLVNEdG44aWJQVk1NSUtBQmtxcVdEU2cxR2lyV1ZWSWtOTEtxSnBWQUJ0amlld0NqN2kzUmh2cVNIQmRib2NicThtMEpfYUNsajctNTVQeVlEOXZqdlM1Z2Y3eEMxUWt6VVJRaDM4MHBuUHVUdlgwSXhVTW4?oc=5)
-
----
-
-### [Pablo Chiapella celebra sus 50 años con una foto sin camiseta y bromea en televisión sobre su calvicie: “Tengo un helipuerto incipiente” - Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

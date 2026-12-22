@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acyclovir. 10 indicaciones predichas."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acyclovir?">
-<strong>Acyclovir</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Acyclovir</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Acyclovir con las ú
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Dos mujeres mueren en el Hospital por las secuelas de la COVID-19 - Ceuta Televisión](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5)
+
+2026-12-17 <span class="news-indication-tag">secuelas de la covid</span>
+
+<span class="news-basis">Relación: “secuelas de la covid” → indicación predicha «sequela of COVID-19» (L5)</span>
+
+Fuente: [Ceuta Televisión](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVk4RjVOakZ2SmtqS2NVSnlHbnR1U1I1bUx5NVROWHctMG1BbUhUY2tqbVlqbXhWNDdrUzFBclA4WVoydUFtZ0RVY25SU0lYUm1jamtNY0llTUFDUjJvMHhEb0U2WnAzVHM2TFFHal9LbEg4NFhHc29rMnMwSkdfS2hIb0FWclhjcnBsMlc0RWM1ZUplQlVGdGlmRi0yYzl3SEozVVBpTFhWWGxQTGx4V0Y4Qm13TnF6NkJ3SmZkM1hWQdIBxwFBVV95cUxQWFNEbDYzdXhfM2Z0aUp1bkpCMjFROUpuQVpfZnF1OS11eDVuemVZbmNqQ2lTbXh1N3dLREhUVkRwcDlDdmxsaG8wX0dSMklxWllMNEhwNWsyanFKOWstYzFjM1RnTFN1NzhJWEhVWURzcWVIWnZ0UF84TmVSbUp6ZktGQVVYeVA2cDRVMFFoLTdOY3JaOUZmcWNBOE9ieTZDRnl4NVQ2QTRRcGN6MzdtcHlleGx5YWhZSTVvZUJOd2IwdkQ4ZHVN?oc=5)
+
+---
 
 ### [¿Qué es el Covid persistente? Estas son las señales que pueden aparecer meses después de contagiarte](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWFPSGtSN3E3cUlRNkRNa056dG5NX3J1UjAtcEJKeTg2T21mMFEzek5pTmR1MnVNMHdiOUNFQzlpdDMxdzZQZE5vakdtUkZkSHVKWEdoTWhGRGJUNmNwY3JEN2FRengtTUpzV1NpLV9kOXI4cThOLVJVd1NvelJOaU5paFBFTFVLR2duVGVYUDZLN1pIY3VaZEVuZVE1ck9JdHBTcjJGOWxQd9IBqgFBVV95cUxOaFY0M1BmQTAtSmhIaFJ4V3haVmNBRng3eEExUnNmYnFDcnRvS2R0QVdwUWZSUDFnM2NyWS0yUjBFblF0SXUyY0tnNG9lSlJtMWh0TGIzT0NONWRRd29jaU00MnFuVzJ1c0FPRnBrWlh0UWhlQjZ3ZENNMDZmcXdhNmptR0U0LXJIcUVDQTBQT0FfV2NLTWNQLVdHQ2t6M3RCbkNzcUFDSXhiUQ?oc=5)
 

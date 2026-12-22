@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Norepinephrine. 3 indicaciones predichas."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Norepinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Norepinephrine?">
-<strong>Norepinephrine</strong> tiene actualmente <strong>15 noticias</strong> y 3 indicaciones predichas.
+<strong>Norepinephrine</strong> tiene actualmente <strong>20 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,57 @@ Esta página combina las indicaciones predichas por IA para Norepinephrine con l
 <p><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (20)
+
+### [Airfield Bio debuta con una ronda Serie A biotech de 285 millones para un fármaco contra la EPOC](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVNJeW11OFBnNWctd2toRW8yTnp4WmtFY2RyT3BBOTUyaTlBUVUwTGNzTE1yRnBoN1FaWEl4SnRadktwb0xoUW9HTmNtNVgxVElxWlVET1RDRnFIYUduVG02d2VCWmpqQmdZb3VYdnlFVUtrQ3lUTER6NWc4UXdYOVBB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMiggFBVV95cUxNSVNJeW11OFBnNWctd2toRW8yTnp4WmtFY2RyT3BBOTUyaTlBUVUwTGNzTE1yRnBoN1FaWEl4SnRadktwb0xoUW9HTmNtNVgxVElxWlVET1RDRnFIYUduVG02d2VCWmpqQmdZb3VYdnlFVUtrQ3lUTER6NWc4UXdYOVBB?oc=5)
+
+---
+
+### [Lo que debe saber acerca de la EPOC - Arizona Daily Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkcxYnFyX1g0Y2F3NVBUQWJWZ3AzaUkxbHF0T1FobzQzRGtyZWNTOExyMUIyd0M1WjNPM3gzSmFRcmMtNTk1eE5fRk5VRjh6LTBnTkh4V1BqVjliSXBuc1JWUWgwYXlaZ19iQ3l2U1JGQWNsU1ZkU19wWk82bXpEVk8wNmVwVkw1bHhWYl9CTE84OFFzYTM4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Arizona Daily Star](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkcxYnFyX1g0Y2F3NVBUQWJWZ3AzaUkxbHF0T1FobzQzRGtyZWNTOExyMUIyd0M1WjNPM3gzSmFRcmMtNTk1eE5fRk5VRjh6LTBnTkh4V1BqVjliSXBuc1JWUWgwYXlaZ19iQ3l2U1JGQWNsU1ZkU19wWk82bXpEVk8wNmVwVkw1bHhWYl9CTE84OFFzYTM4?oc=5)
+
+---
+
+### [El ejercicio físico logra mejoras medibles en los pulmones de pacientes con EPOC que las pruebas tradicionales no detectaban](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY2JEMTJOWXNhNU5lODZWOTBpMG1NZjVtd0lsaFQtWmF3amFoeXh2VVhER245aGU0dllUUHNmRFItREJrMzh2RmFvMVU2QzMyNk0xRG9jMVFYUmJJVzFRanZxWkZJYmFMSUxNLWpJSzhROV9xOEgzbmU1OVU2OWJaelNnR3d0cUllYmE2eFBKMVFJaFAySHBRRGNsbkpRWkVEOFRmb21XYTdhdUUyWXBQX3hxZXRnSi1HRERZMU1MWVNScWxwMzlUd05FaVBtcFdCX1VLdXpQV25mMS1HSjdBLUZIaF9WdXlxQWNBNjhaWHhiYXdCSHc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY2JEMTJOWXNhNU5lODZWOTBpMG1NZjVtd0lsaFQtWmF3amFoeXh2VVhER245aGU0dllUUHNmRFItREJrMzh2RmFvMVU2QzMyNk0xRG9jMVFYUmJJVzFRanZxWkZJYmFMSUxNLWpJSzhROV9xOEgzbmU1OVU2OWJaelNnR3d0cUllYmE2eFBKMVFJaFAySHBRRGNsbkpRWkVEOFRmb21XYTdhdUUyWXBQX3hxZXRnSi1HRERZMU1MWVNScWxwMzlUd05FaVBtcFdCX1VLdXpQV25mMS1HSjdBLUZIaF9WdXlxQWNBNjhaWHhiYXdCSHc?oc=5)
+
+---
+
+### [Familia de niño con EPOC, de escasos recursos, apela a la solidaridad en Asunción - Última Hora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVluQkdVRnJ4V2kzRHFJV2J2ekRiUmY2RXp3djRqblE3dG9wUnd0c20tNXY4Z1F5Rmxsd3lKTFBVanJIZXhYQV93RV90NTF3TXJMX1dHWFRkYmN5Z1A2WVR6b0ptWFpQbjNPWllSQmxYMGtvSDhGa2JjRFJWVThwVzE1b3lIa3VZZEJ1djlDV3dFQWlNWGN3RDVCVDlEWThtT2RJa2NxZ01Yd9IBtwFBVV95cUxQb1pfWmpyaVBnbWJqdnNPOFBNa3hEZXU4QVRPZzJweEdkU3NFemR3dXJ2SkFxSmNBV3Aza0RGZVRXRFh0S0JhQ2dYNW9RYXV5Z1hjMk5WLW1MSFRyMW41dERNYlBDcnJCYlNRZlhaOHRSam9HRUZWNnRyUDgyTXU3TUVUc25rdnk1cV9QR1RhQzZQSjl1cWxnS0YzNXo5RHV5TzNjU3hJeGk0RnIwUnJfVVhRRWhoMEU?oc=5)
+
+2026-12-19 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [Última Hora](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWVluQkdVRnJ4V2kzRHFJV2J2ekRiUmY2RXp3djRqblE3dG9wUnd0c20tNXY4Z1F5Rmxsd3lKTFBVanJIZXhYQV93RV90NTF3TXJMX1dHWFRkYmN5Z1A2WVR6b0ptWFpQbjNPWllSQmxYMGtvSDhGa2JjRFJWVThwVzE1b3lIa3VZZEJ1djlDV3dFQWlNWGN3RDVCVDlEWThtT2RJa2NxZ01Yd9IBtwFBVV95cUxQb1pfWmpyaVBnbWJqdnNPOFBNa3hEZXU4QVRPZzJweEdkU3NFemR3dXJ2SkFxSmNBV3Aza0RGZVRXRFh0S0JhQ2dYNW9RYXV5Z1hjMk5WLW1MSFRyMW41dERNYlBDcnJCYlNRZlhaOHRSam9HRUZWNnRyUDgyTXU3TUVUc25rdnk1cV9QR1RhQzZQSjl1cWxnS0YzNXo5RHV5TzNjU3hJeGk0RnIwUnJfVVhRRWhoMEU?oc=5)
+
+---
+
+### [Primer tratamiento biológico para la EPOC](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmVTRDBPV05IYld4MENXNUFuLVVHdEhhd0Jnc3R2S285QkJGd2VTQ1M3R1REbVVvekRhWEV1MWlKZjVMMUs3cmE0S0l0RUxxVEtvLWpCNjhPN3F2Y09fTVhfYV9HVFJTczM3aXZNM1VvRS1XOFN5WkFNSGJzMmlyLWo3c1RaMWxHVkM3Z3pn?oc=5)
+
+2026-12-18 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L4)</span>
+
+Fuente: [www.atlas-news.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmVTRDBPV05IYld4MENXNUFuLVVHdEhhd0Jnc3R2S285QkJGd2VTQ1M3R1REbVVvekRhWEV1MWlKZjVMMUs3cmE0S0l0RUxxVEtvLWpCNjhPN3F2Y09fTVhfYV9HVFJTczM3aXZNM1VvRS1XOFN5WkFNSGJzMmlyLWo3c1RaMWxHVkM3Z3pn?oc=5)
+
+---
 
 ### [Desentrañando las complejidades del diagnóstico y tratamiento de la enfermedad pulmonar obstructiva crónica.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNYmx2Mm0zcTdUS3NSMlBITF9kZXcwdW90SGJqdzhrOXdDUGU5UHNwb3J0eFVZUnN5aFp2VjJFdnFsOHNvUVpTTXpNamNuX05SalZTVnNtczlhYVAxdjhUYVd5MFMzejhtaFlFMl85UHpEakxjMTcydlpZRUF4aXJoZTdKZWI0WTg3cC01TW0yTGROVVptYmc?oc=5)
 

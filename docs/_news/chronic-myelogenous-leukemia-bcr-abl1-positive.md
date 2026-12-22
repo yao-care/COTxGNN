@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/chronic-myelogenous-leukemia-bcr-abl1-positive/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)?">
-<strong>leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>leucemia mieloide crónica (chronic myelogenous leukemia, bcr-abl1 positive)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «leucemia mieloide cr�
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [La leucemia mieloide crónica cambia de pronóstico: "El objetivo es que los pacientes puedan dejar el tratamiento" - El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
+
+2026-12-18
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
+
+---
 
 ### [Optimizar el tratamiento desde las primeras fases, reto en leucemia mieloide crónica](https://news.google.com/rss/articles/CBMivgFBVV95cUxOdGhaZ2lXb2JqVXhFNmpWREJaeEdFQ2g4TFoyN2RuUGdCUEJ3VlYxRFpwa2hvQUxpWkxYbXVxNWd2aFJ6YS1XUEV4TnBvb2V2dGdtbFJ4d0tPS0ZWUWJNUzVnR1JoRDhXTXZIVXFhMjQ3RVdtbnFjU1M2TlpRNFowTlRUZURGcXhhYnNyUjU4b0RuS0hEUElWRDRXbG5DZnFlazZ2ek5BelFEOWpLU3BweFg0VE5FdHllRGt0Y0p30gHDAUFVX3lxTE9VcDVYOU1nT0dJdlBFcGMweXlJTlhVcEVzWTY0RDJpTlZoOXpWVkZvbUdpNHVWd203UFkzSTVfX0o2SUNYLUw1SjNuaHU3VmdjWThQOUZ5a0lZZk90eU9IYWtiWkY1UFQtTG9qVktjVzF6M3RtWGJPakota2p0V3pFX1NFZ1FQMkc0Um00cjdMQ0xfblZ6SjJtTDU0TG1LdHVWOU1TUlhIWktjenVBVkpuZlN2cXhBX3owLXQ3R01KNEVuZw?oc=5)
 

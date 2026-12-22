@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 9 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 12 noticias, 2 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 ---
 
 # Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
+<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>12 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Esta página reúne las últimas noticias de salud sobre «Cáncer de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (12)
+
+### [Identifican en Asturias bacterias en la saliva vinculadas al cáncer de cabeza y cuello - Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+2026-12-18
+
+Fuente: [Radiotelevisión del Principado de Asturias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcXpUc0xxQXk4anROcXdQUG1qNWNKZmRoRTVGTk1LZWJKeU1yOW9mb1RhMW5WbDdMbGdBLUJHWkN5MHE2Z3E2Q2t5MW1WS3NRdURDZWJFT2VDdGtyYjR3dDllLTBTZkc4RjlkU1I4cmlaTlRESmxBVFJjYVA4ZGxvQXVjMzQ2R0JPRmZEbXZpVW5HbVloNk5rT19pTjBOamFLVFhVc2JOck41SGQ1ektIamlvZ04wTUZqaUNSTVh0enByaGFMM2s0OFBpeWRUaGVFTTFaMnlvS1dDTFc5ZXU5S3NIdkw0cmvSAewBQVVfeXFMT09abmFKa2k1ZVdURDBJbVVleUJnYmRiY25oVEhXZ0s2Wk9kYU1BMm94SVRBZGl3VlFXUmR2S2J1TWp5eUsxWnhZVHNmVXk5bVplaVNLcXU1cVRsRVpIUGxRdURCZHJacFpxZzhGOHN1MlhHaF9XSFQ2ZEozR3dXODlySlhzRjMwNk5CRWtOa3N1U3lDSHZjNEdEU3UwcmwtYmxlR2hkcGV5dHpEZ3BaUVhhUFZ5ZjNRQW16TUJuSktaeDJUYmExTmdaZE9BQW1yd0NHTEg0eHBaWDlNak1ONTRoSmJ1VnVPOHJzSmY?oc=5)
+
+---
+
+### [La saliva podría anticipar recaídas en cáncer de cabeza y cuello - Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXVrSVJVY3FsSjhBdmZzRVdzWkxhWm9LNlBnWEVSRXZiQlJySkdicWtpTVNma3RIbDBvLWtYY1BwNVVwU1ZUam84c2JWdVEtc2RlUzFWRFpaTFJqcmxpRDlXOC1TSklwV24xd0tnc2I2MjJkRWx0NEF6M0tRUnd3dXFkTjVRaU1EMXJrOUFWelJjanRmcUpGRE55NFBnQU50V2tNRVlaQ0FWRkU?oc=5)
+
+2026-12-18
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSXVrSVJVY3FsSjhBdmZzRVdzWkxhWm9LNlBnWEVSRXZiQlJySkdicWtpTVNma3RIbDBvLWtYY1BwNVVwU1ZUam84c2JWdVEtc2RlUzFWRFpaTFJqcmxpRDlXOC1TSklwV24xd0tnc2I2MjJkRWx0NEF6M0tRUnd3dXFkTjVRaU1EMXJrOUFWelJjanRmcUpGRE55NFBnQU50V2tNRVlaQ0FWRkU?oc=5)
+
+---
+
+### [La saliva puede revelar qué pacientes con cáncer de cabeza y cuello tienen más riesgo de recaída - 20 Minutos](https://news.google.com/rss/articles/CBMiywFBVV95cUxOODR0b0xIMXRMWnNjd0hWSHBvQlF0WTdGakM0RkFBQzJNZDlpblZlWXVUSjJ3Q0ZQMjllZ2FrSVhqMWNlSHRRS2pZa1lHQk9pcDdsVVpHcXladWFPOHMyTHE3UUdnY1hQTHNYOC1mU3IzbUJTQ25XTGFScUhKRUV3M1FoSjB3VzBadENFZVRoaVY3Si1FeGd4UnVoU3VYU3dKLWZWZ3FIV21ucnZnQ3EtbnR2S2lZanpSMTNCTklYVUIzek5WS2dTbG1VOA?oc=5)
+
+2026-12-18
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMiywFBVV95cUxOODR0b0xIMXRMWnNjd0hWSHBvQlF0WTdGakM0RkFBQzJNZDlpblZlWXVUSjJ3Q0ZQMjllZ2FrSVhqMWNlSHRRS2pZa1lHQk9pcDdsVVpHcXladWFPOHMyTHE3UUdnY1hQTHNYOC1mU3IzbUJTQ25XTGFScUhKRUV3M1FoSjB3VzBadENFZVRoaVY3Si1FeGd4UnVoU3VYU3dKLWZWZ3FIV21ucnZnQ3EtbnR2S2lZanpSMTNCTklYVUIzek5WS2dTbG1VOA?oc=5)
+
+---
 
 ### [Documental sobre cáncer de cabeza y cuello - Somos Pacientes](https://news.google.com/rss/articles/CBMihwJBVV95cUxQVElJYmJrdUZvdUV6QjJpVkZUWTg3OUFUWjR4dWNwd1BVWE9hb196ODVXam9rY0V5VTExSVpwOGUycmFab2M3Y1o0UFQ0VkpVX0s3SGtCNzFKeVdTcnZ3dlZiSzlEaGstV3AxY1VFMU9mWkoyY0dQQkwtTVdlUkV5cDBvc2cydkJacFZKOC1MblVYRkZWUDVkMEQ0OThRUU5ycUtsN09WOGNxUkVIUllBX1F1UWtIU3lxNlJ2YXZWM1dRX1p1X0dGaGF1OTVpNlczNlVSd21WMlpDcGV4N3ZSMXlsRHJPQnp5LXY5ZTlReW5KN285MlhHb2hXTEp0ZHNVS3NSaU1Ebw?oc=5)
 

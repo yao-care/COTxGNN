@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flubendazole. 10 indicaciones predichas."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Flubendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flubendazole?">
-<strong>Flubendazole</strong> tiene actualmente <strong>21 noticias</strong> y 10 indicaciones predichas.
+<strong>Flubendazole</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Flubendazole con las
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (24)
+
+### [Prueba de orina detecta cáncer de vejiga canino meses antes - Dosya Haber](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1Jfc1BiU1B4YzNQQ1ExbWlJbEZXd1NXM09FYll3bDNocERGRjhGR3dQNVFiMHh5SVJkZ0lQMk5rZTdzWVdDaVByVDBlVXFHdzhrY3lneTRNM19VcUoybzA1b05wV2gzRW5fd1IyZ21wLXQzUk1pRHVCTC1HSXpwZXA5MllWRkx3b2gza3BPQW13Ti05S3Q4OXRvWGE3bGR5SUlGWg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1Jfc1BiU1B4YzNQQ1ExbWlJbEZXd1NXM09FYll3bDNocERGRjhGR3dQNVFiMHh5SVJkZ0lQMk5rZTdzWVdDaVByVDBlVXFHdzhrY3lneTRNM19VcUoybzA1b05wV2gzRW5fd1IyZ21wLXQzUk1pRHVCTC1HSXpwZXA5MllWRkx3b2gza3BPQW13Ti05S3Q4OXRvWGE3bGR5SUlGWg?oc=5)
+
+---
+
+### [Un análisis de orina permite detectar el cáncer de vejiga en perros meses antes del diagnóstico convencional](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGJiUGY0by1RX1NxaTJWMERNUVN4UVNRSUVNTHQtdlVkMHZ3OUNVbDdlZzNoc1lXMVNXdlBjdnZ5cEFSNDRMa3Q5dXFpeGhwTk9FX05FeFJEblFQXzhRZDI1NkpCQW5UUGpzdjJmYzRpS1R6V2ZPSmlMT0V0VDBDMnlpWmF0SlRYZVJCZVVKNjAyVW84eXJHa1ZkS2hybUNEZl9WOU84VEVJdk8td1R0ZW54d1JmTUVjS244T09vc0tsRHJjYWVaNnpWak5XWkZPTk9VWExRTWR3WFlTMkIxbHIzTEV6UkhMLVI2V1ZaRWTSAYsCQVVfeXFMUFhLc3FIdTEwSi1CaVd0UkdRTEw0VGtnTFJSbzhtdXlTVW04UHJ4M2VLSzJGNk0xYXd6WTdVZEhmem5vNENEOEV2eTVyUW5qRktuck4tbnFseDZHUzdnOUNVODRmcElrdGNXeC1WYmJtWGlwb2h6eDdkZmozSE9QVk9NVGRXRXEtSDhnZ0hKcV96LU1zelhqMXJkWE9Vdzg0azRlMnhBTjcwVkswZFBVMDdqTWpNSmRBUFBtMHZBcjhoa3Z0dzRCZFQ4cG1udUxyUUI0djZJZ04xeEJGY2lhSDNpWGp2TXVsU0tlVkVCdm9NS1NVajFrRDQ5YjJpZDJlU29RRk9vWHp0Mlc4?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcGJiUGY0by1RX1NxaTJWMERNUVN4UVNRSUVNTHQtdlVkMHZ3OUNVbDdlZzNoc1lXMVNXdlBjdnZ5cEFSNDRMa3Q5dXFpeGhwTk9FX05FeFJEblFQXzhRZDI1NkpCQW5UUGpzdjJmYzRpS1R6V2ZPSmlMT0V0VDBDMnlpWmF0SlRYZVJCZVVKNjAyVW84eXJHa1ZkS2hybUNEZl9WOU84VEVJdk8td1R0ZW54d1JmTUVjS244T09vc0tsRHJjYWVaNnpWak5XWkZPTk9VWExRTWR3WFlTMkIxbHIzTEV6UkhMLVI2V1ZaRWTSAYsCQVVfeXFMUFhLc3FIdTEwSi1CaVd0UkdRTEw0VGtnTFJSbzhtdXlTVW04UHJ4M2VLSzJGNk0xYXd6WTdVZEhmem5vNENEOEV2eTVyUW5qRktuck4tbnFseDZHUzdnOUNVODRmcElrdGNXeC1WYmJtWGlwb2h6eDdkZmozSE9QVk9NVGRXRXEtSDhnZ0hKcV96LU1zelhqMXJkWE9Vdzg0azRlMnhBTjcwVkswZFBVMDdqTWpNSmRBUFBtMHZBcjhoa3Z0dzRCZFQ4cG1udUxyUUI0djZJZ04xeEJGY2lhSDNpWGp2TXVsU0tlVkVCdm9NS1NVajFrRDQ5YjJpZDJlU29RRk9vWHp0Mlc4?oc=5)
+
+---
+
+### [Avance científico: Terapia personalizada de ARNm muestra resultados prometedores contra el cáncer de vejiga - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnZzczlhZThnYW9QX29LRmRBSmd0ZmpUX2s5X0lJV3R4V0s0RXplSUVGV2ZPalJBeGdSaFVDV0RWVUxoTUVzTzc1Z25vUUp4LVpzZGZIYnFlVWFRY3RrWHJsbk1Xd0w5S2VhbVprS1hSMlVNNUpySW5NSWcxZkI4VjUtYnRCa0otY1RPeHJsTVhHNlVIR1dHMUpQa1pQRzlENVVYRE9EZGE2bW8xR3JhZA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnZzczlhZThnYW9QX29LRmRBSmd0ZmpUX2s5X0lJV3R4V0s0RXplSUVGV2ZPalJBeGdSaFVDV0RWVUxoTUVzTzc1Z25vUUp4LVpzZGZIYnFlVWFRY3RrWHJsbk1Xd0w5S2VhbVprS1hSMlVNNUpySW5NSWcxZkI4VjUtYnRCa0otY1RPeHJsTVhHNlVIR1dHMUpQa1pQRzlENVVYRE9EZGE2bW8xR3JhZA?oc=5)
+
+---
 
 ### [Datos clave: El programa de Moderna contra el cáncer de vejiga alcanzó el umbral provisional de eficacia en fase 2; la vacuna contra el cáncer redujo un 42% el riesgo de recurrencia o muerte](https://news.google.com/rss/articles/CBMibkFVX3lxTFBqODZydlQ3d2dTSVZRQlc1T2JuejJ3bGZrRHhpZ0RldG5UeGxTdnlJaVIwZnYyZ200UWhGZUk4cGNjRFpVU2dtUUJQNmlGOFZlbnBuVzZ2NnlJZnN5YUx2akFjVDVkZXdpUVI5Q0R3?oc=5)
 

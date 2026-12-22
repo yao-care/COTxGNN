@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre apendicitis (appendicitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre apendicitis (appendicitis). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre apendicitis (appendicitis). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre apendicitis (appendicitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre apendicitis (appendicitis)?">
-<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «apendicitis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [Casadei, de baja dos meses por apendicitis con el Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUNMUHVyNF9VbEtZaEtlSkdGZDRtbnBONjhJYWNfaFc0WTJjaHY3aFFDdkNWbmx4RHREN2swdnVXRlBoeUZydGZNWTdYQy1WdWUtUzJfangyM2tpV05hOGdRcFF6SlZvZGEySFRWRXhTUDE1aENLSDRsUDNUUW5LanpoOHJJU3dyMzhfRXdwZXZKZHlxdTVHMGVFTjN1NnJubkE?oc=5)
+
+2026-12-20
+
+Fuente: [Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUNMUHVyNF9VbEtZaEtlSkdGZDRtbnBONjhJYWNfaFc0WTJjaHY3aFFDdkNWbmx4RHREN2swdnVXRlBoeUZydGZNWTdYQy1WdWUtUzJfangyM2tpV05hOGdRcFF6SlZvZGEySFRWRXhTUDE1aENLSDRsUDNUUW5LanpoOHJJU3dyMzhfRXdwZXZKZHlxdTVHMGVFTjN1NnJubkE?oc=5)
+
+---
+
+### [Una mujer tendrá que pagar 15.400 euros a su empleada del hogar sin papeles por despedirla justo después de operarse de apendicitis - El Economista](https://news.google.com/rss/articles/CBMingJBVV95cUxPTzBVRGd0clZmd3NWdmtkVHoxTU91N0ViTXduZ1JaNDl1YWhDa2ZiQjd3aFJrTUlBcW8tdDBRXzY5ajQzeVRyVEZpMGxYbUNQMFMtNWFQSHExZmhac3BadWZ2UmNQUzRTTFJoWFo0NjBqc29nUFM3OWlQVjViRGw3cS1kWXBoYnZPM1R2QWtXTEdxYXhRRkNsaHNLMG1UMzNxS3JhZjd3d1lVZmFvTm8xUGp0dlM5V1FQa3FSTFRVSnd1QXk3VnhyenE2UDNCa2NsLUFGMXdEZFA3WDhGaWt1MnVMNlZqTHV4eVhTeUdRSWNFcDl2cVVQdnhxTURIR2lJNUFjc1ROSWF2RlBqWTVRNlpwRlJRUGhjMVl2cmtR0gGIAkFVX3lxTE1YWS1vejlqbEJLcGpPLXN2QU1uNjY1TGhQQjhySDVMc25DSkZKelZ1SHMwZkNqOWFkOG5Ucnk4N3VOMGFkTEFuclowMjZ0MU9JTnFNdG1LblFTaGRZOHZnUUxiX2thT2RUb055Ml9TbnM4bm5Wc0JIS0czUUJ6S09SUm5GM24tejlCb2JUYXJZSUswRDA5R0pUUlRvdkx3UVJncm9mcnY4WGpkaDJEWjNNMk12OWNyYW9lMUZReV9sWUt0aS1DVnhYMW1ZUnowNTFvUkxOSVJZem9GQTYyWnY2ZHVWbHNZdThrVkRoR3cycjB2VkpZbXFkMGJ1ZVFRQ2ZEc2hOaXFrQQ?oc=5)
+
+2026-12-17
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMingJBVV95cUxPTzBVRGd0clZmd3NWdmtkVHoxTU91N0ViTXduZ1JaNDl1YWhDa2ZiQjd3aFJrTUlBcW8tdDBRXzY5ajQzeVRyVEZpMGxYbUNQMFMtNWFQSHExZmhac3BadWZ2UmNQUzRTTFJoWFo0NjBqc29nUFM3OWlQVjViRGw3cS1kWXBoYnZPM1R2QWtXTEdxYXhRRkNsaHNLMG1UMzNxS3JhZjd3d1lVZmFvTm8xUGp0dlM5V1FQa3FSTFRVSnd1QXk3VnhyenE2UDNCa2NsLUFGMXdEZFA3WDhGaWt1MnVMNlZqTHV4eVhTeUdRSWNFcDl2cVVQdnhxTURIR2lJNUFjc1ROSWF2RlBqWTVRNlpwRlJRUGhjMVl2cmtR0gGIAkFVX3lxTE1YWS1vejlqbEJLcGpPLXN2QU1uNjY1TGhQQjhySDVMc25DSkZKelZ1SHMwZkNqOWFkOG5Ucnk4N3VOMGFkTEFuclowMjZ0MU9JTnFNdG1LblFTaGRZOHZnUUxiX2thT2RUb055Ml9TbnM4bm5Wc0JIS0czUUJ6S09SUm5GM24tejlCb2JUYXJZSUswRDA5R0pUUlRvdkx3UVJncm9mcnY4WGpkaDJEWjNNMk12OWNyYW9lMUZReV9sWUt0aS1DVnhYMW1ZUnowNTFvUkxOSVJZem9GQTYyWnY2ZHVWbHNZdThrVkRoR3cycjB2VkpZbXFkMGJ1ZVFRQ2ZEc2hOaXFrQQ?oc=5)
+
+---
 
 ### [Los nueve estudios científicos que han marcado 2026: del café contra la demencia a los antibióticos para evitar una operación de apendicitis - El Economista](https://news.google.com/rss/articles/CBMitwJBVV95cUxOeV9NYWFKSUIzamdkUjhfb1djZ1dHTnN6LXZEdzdHSTVJVTlJX29CSkVNM2piTGhBRE1EN3ltWWdmYUtDZ3hSc3JuV3J0X3hxU1lnVHhzQ3hFV2pSX0lDQmtuZ0MxcmljX19ZeGh0aW1HbnU3Y3JDVlI3RVFOclJORzZHZkR5Q3lpdFhLU0hDU0ZjNE54bUM3VVROMEdkY1dGWUlpbkNXdmxRT0FQV3I1cURrZ1c0bk9WS21nbFpTWkxuSi1XUUFVM1JWRDY3ak9DRmRkc3NySl9lMGdBNjlYU1ZVRmIzc3pEN3NLV202LUdycTZkV3g5S01mRFYxUlN1aEZfV2UwS0hfU1BtdGxlUFk3WENGckotTURGTmYxMy1kNDRrN2pKSzRZMTkwMTlLU2ZfU2pCb9IBogJBVV95cUxQRXVLVzJLTG1FQTVCa1VmMUhpellkbzludHlTZi1zM1RpOEN4M25oMmpzWXRnMDliS0NZRlRLUDlWR0hMbHJJWGF1SXNUNUlaSHNES3NvZUVXV1ZxUmZRWUQtUWxGSkRsY0Nab0x5elFUNmxvc0hVMkRFWlhqUEtTZFNVenlncHNmZ1M0V1kyd0tiSE8xa3BEZE1NZ2NPRVF1a05fdjVnZFhwWWRyY1hlVXpuTGVmRl9xeHdzYUR5NEFiTnBWQVRlY0dRdWdTdTJPMHlXSFVRanNSRS1iNHdoOVEzN19TM1VDeW1CcUk0OVNaSWZkR1NBVlNLaHJkbTE5YUlXdjJBYVd3eVhZd1cwRllxRDRPRjJBbk1jczFnV1AtQQ?oc=5)
 

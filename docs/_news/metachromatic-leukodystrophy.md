@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre leucodistrofia metacromática (metachromatic leukodystrophy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre leucodistrofia metacromática (metachromatic leukodystrophy). 2 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre leucodistrofia metacromática (metachromatic leukodystrophy). 3 noticias, 1 medicamentos relacionados."
 permalink: /news/metachromatic-leukodystrophy/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre leucodistrofia metacromática (metachromatic leukodystrophy)?">
-<strong>leucodistrofia metacromática (metachromatic leukodystrophy)</strong> tiene actualmente <strong>2 noticias</strong> y 1 medicamentos relacionados.
+<strong>leucodistrofia metacromática (metachromatic leukodystrophy)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «leucodistrofia metacr
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
 
 ### [Los farmacéuticos reconocen una terapia génica para tratar la leucodistrofia metacromática como el medicamento más innovador de 2026](https://news.google.com/rss/articles/CBMiigJBVV95cUxNWFZubjF5YWRUVlkyNVFtMWRzM1hmU0Z4TmRqMnNRbWJaMTBhOW1ROHl2M0JybmEyRjRjUUZTTWF5M1RubXhBN3NEWmNLQnVFZUlVS1RmZHloN0RTSnlpdEczbFNGZGRBS1hRb0djR3UySE9ta1BEbFhpd3dRZlFOUENfZDBHV0pIY3lrWHNxMDBuUkcwMnB6SXJLYld1TVBrclpJME45cG9aT2pfQU5oRHBxc0FaZURkWHV5SXYtUjRESkVqQl9fS2NzQmEwcS1GVURXSTdodGVhX0ttNmNTa3REYWJ2MFVfNTZfeFF2UnJfVDlTeUxwMFlzeDk3ZDV6NkxhWUcxLUdSUQ?oc=5)
 
 2026-12-18
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMiigJBVV95cUxNWFZubjF5YWRUVlkyNVFtMWRzM1hmU0Z4TmRqMnNRbWJaMTBhOW1ROHl2M0JybmEyRjRjUUZTTWF5M1RubXhBN3NEWmNLQnVFZUlVS1RmZHloN0RTSnlpdEczbFNGZGRBS1hRb0djR3UySE9ta1BEbFhpd3dRZlFOUENfZDBHV0pIY3lrWHNxMDBuUkcwMnB6SXJLYld1TVBrclpJME45cG9aT2pfQU5oRHBxc0FaZURkWHV5SXYtUjRESkVqQl9fS2NzQmEwcS1GVURXSTdodGVhX0ttNmNTa3REYWJ2MFVfNTZfeFF2UnJfVDlTeUxwMFlzeDk3ZDV6NkxhWUcxLUdSUQ?oc=5)
+
+---
+
+### [Una terapia génica para tratar la leucodistrofia metacromática, considerado por los farmacéuticos el medicamento más innovador de 2026](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUVTb1RpMGpYVTlYc21WSDFqekRvZW80ZkZwVlBNYlVXWWxsSXpPbE02Nzl2UHpoWjB6SzRQNkd3bHpEQ2VFUFZsd3JLaGZBa25hZ0ZxUElnZmpjVktyWExHNjAwRmJhWTRkU05kNWkwcy1ra2FzMXBwOTAtVXliV19BcVl4bzVVTmdvaUd3MGpBb29rOTdJOU1Lc2k4T0RtNlVzel9Va2hLa2NPTFlvdEtEVmxzeXdVa3FTd1JhTlhSTnNaQ05Jeg?oc=5)
+
+2026-12-17
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeUVTb1RpMGpYVTlYc21WSDFqekRvZW80ZkZwVlBNYlVXWWxsSXpPbE02Nzl2UHpoWjB6SzRQNkd3bHpEQ2VFUFZsd3JLaGZBa25hZ0ZxUElnZmpjVktyWExHNjAwRmJhWTRkU05kNWkwcy1ra2FzMXBwOTAtVXliV19BcVl4bzVVTmdvaUd3MGpBb29rOTdJOU1Lc2k4T0RtNlVzel9Va2hLa2NPTFlvdEtEVmxzeXdVa3FTd1JhTlhSTnNaQ05Jeg?oc=5)
 
 ---
 

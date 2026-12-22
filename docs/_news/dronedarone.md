@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>30 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>39 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,97 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (39)
+
+### [La Gripe Puede Disparar Hasta Diez Veces el Riesgo de Infarto y Accidente Cerebrovascular - Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
+
+2026-12-21 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Diario CAMBIO22](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3BEaHpRa0l4MTJ6TXVwclk3aUxld2I3NG1HNy04LXpmMGFvZmhTTXJKQlVrdHA2YzJOZGdKcEJEeXpUdjhhNFJqSUlmMXY1aURGM0EwWV9HNVhvbWJOZlVUalpLajBDRnh4ZEFyVEtCakJtUUxObDZLbkhIM2NnbDFIR0Y4aXFWaENyb0JsV0lzMktBMkpLUmtvenNIZVk5Qll4NktrbHZvLWhCaE56WkVLbm5HU00?oc=5)
+
+---
+
+### [EE. UU.: El dueño sufre un derrame cerebral, su perro queda atrapado en el coche durante 5 días, un final conmovedor.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnhlc2hHcGROeEZQVFBFamNKeldTRXVwcXhXTzhQbnNjUEZvMWNXMWd6UGR0R21MenZ1cnpNdHBuRUNBbHlsdVkwWDhmbkZIOXJ2UHFCZ0tjNE5PdVNwbEREVkF3U3JxM0s5VU5MMHB4U2Y2R3huNjNxMEg3dHBoS04ya243R0JBcm95b3BzbmFIUF9NOGc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnhlc2hHcGROeEZQVFBFamNKeldTRXVwcXhXTzhQbnNjUEZvMWNXMWd6UGR0R21MenZ1cnpNdHBuRUNBbHlsdVkwWDhmbkZIOXJ2UHFCZ0tjNE5PdVNwbEREVkF3U3JxM0s5VU5MMHB4U2Y2R3huNjNxMEg3dHBoS04ya243R0JBcm95b3BzbmFIUF9NOGc?oc=5)
+
+---
+
+### [Estas son las primeras declaraciones de Alejandro Marcovich luego de sufrir derrame cerebral en 2026 - TV Azteca Baja California](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM3pCQlhWTzlvbDQ4UFd3RGhvbUpkaXFMVFpERzhSa2huSGhFamNSZjFCbV9FOGo0VnlRT2dKaERzVXJydEJ1N2Q2V2lmSE1uaHNOSU1xZm1FdnhzSjlhRU91a21Ba2VHUnRRNmJzQXdTNXhzcWh6NjRmMEwzU1lLUG82NWhJa3YtdmF3M2d5OW1zbE5tRlhoNEJON0sycnBpa1JUMG5Tci1MQjhiZnlZRTYxYVhqTjVFZWtObXdfVzRjWXp2MzBXcTAwNUpQQ3JRSDlJT3pB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [TV Azteca Baja California](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM3pCQlhWTzlvbDQ4UFd3RGhvbUpkaXFMVFpERzhSa2huSGhFamNSZjFCbV9FOGo0VnlRT2dKaERzVXJydEJ1N2Q2V2lmSE1uaHNOSU1xZm1FdnhzSjlhRU91a21Ba2VHUnRRNmJzQXdTNXhzcWh6NjRmMEwzU1lLUG82NWhJa3YtdmF3M2d5OW1zbE5tRlhoNEJON0sycnBpa1JUMG5Tci1MQjhiZnlZRTYxYVhqTjVFZWtObXdfVzRjWXp2MzBXcTAwNUpQQ3JRSDlJT3pB?oc=5)
+
+---
+
+### [Hondureño muere tras sufrir un derrame cerebral mientras estaba bajo custodia de ICE en Louisiana - Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRW1oX200d3Z0NlYtVEo2SElVRmY5MEF1RmVjWmZwek50OFk4SFUwX2JwNzlpamt2czRKLURMR1NUMFNHMVRVVXl1UHFsampOeFlHMmt2S2VMUjhydjg1TVlXajRqT1hZMVdyRE1wcS0xZVY3b2lrR1R4ZkszeG1GbG5HdGVSeTJBbVlsaGVZV1pzV0U?oc=5)
+
+2026-12-20 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMikwFBVV95cUxNRW1oX200d3Z0NlYtVEo2SElVRmY5MEF1RmVjWmZwek50OFk4SFUwX2JwNzlpamt2czRKLURMR1NUMFNHMVRVVXl1UHFsampOeFlHMmt2S2VMUjhydjg1TVlXajRqT1hZMVdyRE1wcS0xZVY3b2lrR1R4ZkszeG1GbG5HdGVSeTJBbVlsaGVZV1pzV0U?oc=5)
+
+---
+
+### [Tras sufrir un derrame cerebral, Alejandro Marcovich comparte cómo se encuentra](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzlpZFV0OUFLOG1rQTZ4eWFiMHJ3ZkNUSnBTLWhESlVGa0VWMlFZUDBVbzN3bUtTaHp3ODZXeEsteWxWZVBGSmY0ZUthcWdXTGhWRm9PRWp6bHE5T29XenhpQ01Lcm5wR3Zkc2ZJTmFzQlRQWW1uajJqS29vb29BV0FVY2ZuR1NMakM2MEFEWTUyRFNoanhyai1OX21URnBYbEFNa3RPQjhlSWQ3SHdlcdIBtgFBVV95cUxNdlVOek1DblZ3NncxMDhoYk1OaUYwVXhVVi0ybzFpZ1I1cnRieGlHQ2FiTzdjVE5WZjFRM3R6cFJPVDljc3RyUUF0NXFPb0owMWNBMTBQRkJCSExXaVBCaURmX3JOazVtWDFYS0FUWF83WTNqVTdJdkJaLUotYWtmcTdqZXNTQWRoU1g1Qy1MOUhPV3J3NVIwU3JNUXBUU2dCRFY3WUJnVk1GMlA4ZUM1bEthWDRsZw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Excélsior](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzlpZFV0OUFLOG1rQTZ4eWFiMHJ3ZkNUSnBTLWhESlVGa0VWMlFZUDBVbzN3bUtTaHp3ODZXeEsteWxWZVBGSmY0ZUthcWdXTGhWRm9PRWp6bHE5T29XenhpQ01Lcm5wR3Zkc2ZJTmFzQlRQWW1uajJqS29vb29BV0FVY2ZuR1NMakM2MEFEWTUyRFNoanhyai1OX21URnBYbEFNa3RPQjhlSWQ3SHdlcdIBtgFBVV95cUxNdlVOek1DblZ3NncxMDhoYk1OaUYwVXhVVi0ybzFpZ1I1cnRieGlHQ2FiTzdjVE5WZjFRM3R6cFJPVDljc3RyUUF0NXFPb0owMWNBMTBQRkJCSExXaVBCaURmX3JOazVtWDFYS0FUWF83WTNqVTdJdkJaLUotYWtmcTdqZXNTQWRoU1g1Qy1MOUhPV3J3NVIwU3JNUXBUU2dCRFY3WUJnVk1GMlA4ZUM1bEthWDRsZw?oc=5)
+
+---
+
+### [Un niño de 10 años reconoció dos señales de un derrame cerebral y llamó al 911 para pedir ayuda para su madre](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcm45NGRMOVNmdWozS0pBM0tCM2VDSDZSbjV1OFl6SFI3QnVhNm9aSTVJRVpzazdkVkJDbFAzWmRvNVVFcnNNQk5BaG9SY2tZN2ROem1IcjNQVFlQT1ZObDdMY2VfZEpRNHhLeWg0Z2dDaGNUdjhUWUlqZHNoUXRJOVVyWFFpeXo5X1FtcDFrdGdYU3FUejZGS1BYc0pGUnRHSmE2VEs1dXF5aFYyVk5Ld3dwQlVoUGd1elUxVS14aWdGNmd3c29mOWdpQdIB0AFBVV95cUxQZGtKamh4U2U3ZUJpZlRGa0VRdnpoVEJtX3U3MzJUM2ZfeHU1d2YxdXk1dmpOakVaVU1aMmFsYWh5TkUwc3V4Ulp6c0NPMXNQbVFSaDh4UFlQSHQ0YThWb0FQOHRTMXFEbW91M0l3bkZUZU1sZlRmY0JJNVh4TkU1eHFCakFKNU83X2V3ZDFXd1luRV8xZ2dEWDhuamdwMXFiOVp0NnpWMXZJZE1MWnFjSlN0NzNadTlNa2s5eWZxUzY2QW56N2tlU1FYSTRjSjhS?oc=5)
+
+2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcm45NGRMOVNmdWozS0pBM0tCM2VDSDZSbjV1OFl6SFI3QnVhNm9aSTVJRVpzazdkVkJDbFAzWmRvNVVFcnNNQk5BaG9SY2tZN2ROem1IcjNQVFlQT1ZObDdMY2VfZEpRNHhLeWg0Z2dDaGNUdjhUWUlqZHNoUXRJOVVyWFFpeXo5X1FtcDFrdGdYU3FUejZGS1BYc0pGUnRHSmE2VEs1dXF5aFYyVk5Ld3dwQlVoUGd1elUxVS14aWdGNmd3c29mOWdpQdIB0AFBVV95cUxQZGtKamh4U2U3ZUJpZlRGa0VRdnpoVEJtX3U3MzJUM2ZfeHU1d2YxdXk1dmpOakVaVU1aMmFsYWh5TkUwc3V4Ulp6c0NPMXNQbVFSaDh4UFlQSHQ0YThWb0FQOHRTMXFEbW91M0l3bkZUZU1sZlRmY0JJNVh4TkU1eHFCakFKNU83X2V3ZDFXd1luRV8xZ2dEWDhuamdwMXFiOVp0NnpWMXZJZE1MWnFjSlN0NzNadTlNa2s5eWZxUzY2QW56N2tlU1FYSTRjSjhS?oc=5)
+
+---
+
+### [‘Vamos a seguir tocando’: Alejandro Marcoivh reaparece tras sufrir un derrame cerebral - El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJpM0Z2cVc0S1hVUVkteFMwcDFtc25ad2E4a2N0blpnMklQVjRaWGF1SkJtSlpjdEhrb2ZWM1RicTlBcldRN0Y4enJYNDJ4VFJkaEh6ZFdoR0cxNHVPZzJyVTVuLUZmWDVqQ0dYMEhnY0ZNRnlIUHZkMXNzVGVyQzZ2Y3RtMTRwUkRWSXgxRVVGU09IbW5xSnQyWWR1UGtUT2I5SjZyVFFFYVJlSXlZWnRDV19ycGZf?oc=5)
+
+2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJpM0Z2cVc0S1hVUVkteFMwcDFtc25ad2E4a2N0blpnMklQVjRaWGF1SkJtSlpjdEhrb2ZWM1RicTlBcldRN0Y4enJYNDJ4VFJkaEh6ZFdoR0cxNHVPZzJyVTVuLUZmWDVqQ0dYMEhnY0ZNRnlIUHZkMXNzVGVyQzZ2Y3RtMTRwUkRWSXgxRVVGU09IbW5xSnQyWWR1UGtUT2I5SjZyVFFFYVJlSXlZWnRDV19ycGZf?oc=5)
+
+---
+
+### [Alejandro Marcovich camina tras el coma por derrame cerebral](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZE1xMXJwUFhXYlItVWdsU3NXX3p6ZUhUUGF4bGM1Y1laTGlaQXpZTk5ETVRzeUYwRXZHVUdjMkJ1ZldKa0FnOVV4bmpLX2hySkJfLWc4SHhKZ1hJcFhzSUh5QWwtSWNPeEsyWjRPbGtOd1AwbC1aQVZFeFZKVjdSRl9Uc24tWHdKbUM0clVR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Contramuro](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZE1xMXJwUFhXYlItVWdsU3NXX3p6ZUhUUGF4bGM1Y1laTGlaQXpZTk5ETVRzeUYwRXZHVUdjMkJ1ZldKa0FnOVV4bmpLX2hySkJfLWc4SHhKZ1hJcFhzSUh5QWwtSWNPeEsyWjRPbGtOd1AwbC1aQVZFeFZKVjdSRl9Uc24tWHdKbUM0clVR?oc=5)
+
+---
+
+### [Alejandro Marcovich reaparece tras sufrir derrame cerebral](https://news.google.com/rss/articles/CBMioAFBVV95cUxNajJ3LWg3b2prZm5Ib3NUU0RXaUdKQmh2YThaU1dCczcxdjBzYXFQWjRrY2ZubjVibUZZaEI3aHJPV2RYWmpRNVEwZnJYdkZYMHlvaGtZcFhGemtUUThZa2FpNVRCY05DT1c5NTZ5YXBka0NEM1BTZ0tXcmdiSUhUakZxQmhyUklVRjlqUFo1M2wzdFltWXZ5UmVqRlBnZUxr?oc=5)
+
+2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [INFO7](https://news.google.com/rss/articles/CBMioAFBVV95cUxNajJ3LWg3b2prZm5Ib3NUU0RXaUdKQmh2YThaU1dCczcxdjBzYXFQWjRrY2ZubjVibUZZaEI3aHJPV2RYWmpRNVEwZnJYdkZYMHlvaGtZcFhGemtUUThZa2FpNVRCY05DT1c5NTZ5YXBka0NEM1BTZ0tXcmdiSUhUakZxQmhyUklVRjlqUFo1M2wzdFltWXZ5UmVqRlBnZUxr?oc=5)
+
+---
 
 ### [Las mujeres siguen teniendo mayor riesgo de morir por infarto e ictus que los hombres, incluso con un sistema sanitario universal - Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
 

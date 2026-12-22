@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimine. 3 indicaciones predichas."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 # Noticias sobre Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clofazimine?">
-<strong>Clofazimine</strong> tiene actualmente <strong>13 noticias</strong> y 3 indicaciones predichas.
+<strong>Clofazimine</strong> tiene actualmente <strong>20 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,57 @@ Esta página combina las indicaciones predichas por IA para Clofazimine con las 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (20)
+
+### [Paludismo no se ha erradicado; hay decenas de casos - Cuarto Poder - Tu Diario Vivir](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjBVZWJfWFJFY2ZRbjNfZFE5V1NVejVJOFNVN1FTaTZfTzh5YXUwUWJDUkVpZ2s0UFdyZ3oyTVJhMGNjZ3ZOZUtYNG1pRU5QeFJKOEZkeG8xRjlva0hCekZIeWFQNGVRMGlBSldGNVZLYmZvd2JMNXgzVXB3RFJhUWJja0xYcHNMSGpRaUVrdTZRWV9NYXE40gGcAUFVX3lxTFBDUl9LQlQ5ZXlRdHJIY3pzVUV1Zko2RG1pdVN0aUpuVVFJYzRCQThaNjJvY3h1VXJrWlNOaWlLMXlxMVlEQm9tamJvQnJFclNCNFJxcGV3cEtLelNLVHJGai1EMWROalFrN3ctakZVTC15LVFFbEt6Y2JOSlk0a3lnZ3c4Zk9SSzd6QXJQVmxBQ1k1M1hDa2RTZ0VnNA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Cuarto Poder - Tu Diario Vivir](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjBVZWJfWFJFY2ZRbjNfZFE5V1NVejVJOFNVN1FTaTZfTzh5YXUwUWJDUkVpZ2s0UFdyZ3oyTVJhMGNjZ3ZOZUtYNG1pRU5QeFJKOEZkeG8xRjlva0hCekZIeWFQNGVRMGlBSldGNVZLYmZvd2JMNXgzVXB3RFJhUWJja0xYcHNMSGpRaUVrdTZRWV9NYXE40gGcAUFVX3lxTFBDUl9LQlQ5ZXlRdHJIY3pzVUV1Zko2RG1pdVN0aUpuVVFJYzRCQThaNjJvY3h1VXJrWlNOaWlLMXlxMVlEQm9tamJvQnJFclNCNFJxcGV3cEtLelNLVHJGai1EMWROalFrN3ctakZVTC15LVFFbEt6Y2JOSlk0a3lnZ3c4Zk9SSzd6QXJQVmxBQ1k1M1hDa2RTZ0VnNA?oc=5)
+
+---
+
+### [De las 70.000 camas a frenar el paludismo: cómo Ramón Carrillo cambió la salud pública en ocho años - Nuevo Diario Web](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZktJSHBmalAycVNvS3dlQVN2bUMySzU4d1BvckdlNTQyNkVrZ2c1MXlLTUNXeXdici1LWi1jWVFnMmVMNkpyNGV1OFE4NXNrcVQwZFZVeENnby1ELUVZb3ZlSHpmQ0RZZUZnZGxKc1dKZ2dlckVtcnlyeDVuR2xGZV8teXVTMFFnRmI0bW04Vm1mTlRTZEk4MmMtWTRaeTMyeWdiUzdsejk1SGRTSlR6UXZkM1pWZnRFNGZhdGV2T3U2X0RzY3djUnQwYVkwMmZYX3NtVmhJY2lzbFZTd091R3BLVENaUmJQbmxCRC02SnRGV0VMcGc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Nuevo Diario Web](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZktJSHBmalAycVNvS3dlQVN2bUMySzU4d1BvckdlNTQyNkVrZ2c1MXlLTUNXeXdici1LWi1jWVFnMmVMNkpyNGV1OFE4NXNrcVQwZFZVeENnby1ELUVZb3ZlSHpmQ0RZZUZnZGxKc1dKZ2dlckVtcnlyeDVuR2xGZV8teXVTMFFnRmI0bW04Vm1mTlRTZEk4MmMtWTRaeTMyeWdiUzdsejk1SGRTSlR6UXZkM1pWZnRFNGZhdGV2T3U2X0RzY3djUnQwYVkwMmZYX3NtVmhJY2lzbFZTd091R3BLVENaUmJQbmxCRC02SnRGV0VMcGc?oc=5)
+
+---
+
+### [Busca Matamoros prevenir paludismo - El Mañana de Reynosa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2JFTXRSSDRhQl8tbmdqNWI1Rl9taU5RY1FXTDc2MWk0ZVNwMVNEZlZnZkNiaDNKbW8tNHBlRFJtNXBGTTdaNC13a2c4NFlqeWpJc09QT2pBRm1XRExMcVBMallMeWVWVmVhMlZtVGRZWkgwMGM1ci1BVHBxUXpwd1FLS1dseE83b2VqOTZNQ2xqOXAxaWl3Ynp4TWk3cDJT0gGmAUFVX3lxTFAtMFBsSnVDZFVVX3I1bExsaS1BVjBrbW1aVGVoTTlOUEt3aGd3amhqU21DbWpUQXhqRDlyR1NqYm5WRFFhWTZGZW1JbnNpRUZWNThxSHAzNDlLYWFFMUlZc3hNdE9mS09uSUEwclBwX2xaelNJTUdNWTl2VWtocnAzSVlnaV9PNHJJWU50Qm5tQ1JUSmlyWjdYZWVEQ0ZfMnVKU0UtUHc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Mañana de Reynosa](https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2JFTXRSSDRhQl8tbmdqNWI1Rl9taU5RY1FXTDc2MWk0ZVNwMVNEZlZnZkNiaDNKbW8tNHBlRFJtNXBGTTdaNC13a2c4NFlqeWpJc09QT2pBRm1XRExMcVBMallMeWVWVmVhMlZtVGRZWkgwMGM1ci1BVHBxUXpwd1FLS1dseE83b2VqOTZNQ2xqOXAxaWl3Ynp4TWk3cDJT0gGmAUFVX3lxTFAtMFBsSnVDZFVVX3I1bExsaS1BVjBrbW1aVGVoTTlOUEt3aGd3amhqU21DbWpUQXhqRDlyR1NqYm5WRFFhWTZGZW1JbnNpRUZWNThxSHAzNDlLYWFFMUlZc3hNdE9mS09uSUEwclBwX2xaelNJTUdNWTl2VWtocnAzSVlnaV9PNHJJWU50Qm5tQ1JUSmlyWjdYZWVEQ0ZfMnVKU0UtUHc?oc=5)
+
+---
+
+### [Sin riesgo de malaria en Yucatán: hallan nueva especie de mosquito - Diario de Yucatán](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVk50X2hHdm45elpnYldLZmdQbDhia3MtVHBDdzlOdnJnWUloN1lGZGNudzlRXzlzVlNSVnZkU0NENmx1Uy1KUTZnNTdITHZjOUVmVm02Rzk4VGtrWWplX3FQNkd3YTFMRTdKUGkwOXpPSXpXSmR4WHFNWW56TDBtcDdzU0loYU5vWlJNNzAzUl9TUURJYXIzOGg3dm40OXpVc3NjLXJOSWVGakxpZ2xQb3dRcGR5QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVk50X2hHdm45elpnYldLZmdQbDhia3MtVHBDdzlOdnJnWUloN1lGZGNudzlRXzlzVlNSVnZkU0NENmx1Uy1KUTZnNTdITHZjOUVmVm02Rzk4VGtrWWplX3FQNkd3YTFMRTdKUGkwOXpPSXpXSmR4WHFNWW56TDBtcDdzU0loYU5vWlJNNzAzUl9TUURJYXIzOGg3dm40OXpVc3NjLXJOSWVGakxpZ2xQb3dRcGR5QQ?oc=5)
+
+---
+
+### [Bhután elimina el paludismo, certifica la OMS - Maya Comunicación](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMHBJSk1kM1dWWG40WkNqLWF6OVdjdmxBLWdwdk12bGZuX0JiLUFyQmEwUHhkaDYySVBkSGhsdFZ0aENiYVhfZ28wZTNxY3ZHN2luZ3BaRm9hcENyb1BRWjZpdW1pNUFXeF9sMWxrZzk?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [Maya Comunicación](https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMHBJSk1kM1dWWG40WkNqLWF6OVdjdmxBLWdwdk12bGZuX0JiLUFyQmEwUHhkaDYySVBkSGhsdFZ0aENiYVhfZ28wZTNxY3ZHN2luZ3BaRm9hcENyb1BRWjZpdW1pNUFXeF9sMWxrZzk?oc=5)
+
+---
 
 ### [Chiapas concentra todos los casos de malaria en México y supera cifras de 2025 - El Sol de México](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN1d0VXhoM1E1enBYRHA1REdOSUo3RHBQelE1REtic3pyamc1aXNCcVFEaWZyMzZndUx4T1hHRENvTElKVHQzYmE1eG1aemxObG93Ym9TVzBrZHZXdW93cHdkYWptUDhvVGhpdmFIdDNmZFNmYjF2NWJqZGVodkhVMm5oa1RpMF9SX3dKa3VON3FtMktodzFDcmlCN0Y0eW1fOVp5amtqQ2ZjdmJoeHhsZWFuaU95ZFJ0VFVaUXkzVHZRVkE?oc=5)
 
@@ -47,6 +97,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwwFBVV95cUx
 
 ---
 
+### [Chiapas concentra todos los casos de malaria en México y supera cifras de 2025 - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTZSZGJ3RDlvc0M5cmpDTnd4cmQ5NkhYXzFsM1NkWThJQTlqTlh6c04zUFhHM0RuQmVjbmRIUE1HY1JqQkszYTdSY0pKMlpNM0xQRFNRMEdDejhSLU5SaVBwV1JiV1pkaUZLclYxU3pQQXJnb2FobGlid2JZR1drVXNkSVByZ0xPTkRPZnZZcFk3UktQWjN0QmVoMkl1eWNYY3VzV0ZuYWhWTjlNSGJsbnJpRDE3UEtIX2pmV1IxZHJBZk1Ec2xyVi1GUmJ6RHRyMDJBOFp3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTZSZGJ3RDlvc0M5cmpDTnd4cmQ5NkhYXzFsM1NkWThJQTlqTlh6c04zUFhHM0RuQmVjbmRIUE1HY1JqQkszYTdSY0pKMlpNM0xQRFNRMEdDejhSLU5SaVBwV1JiV1pkaUZLclYxU3pQQXJnb2FobGlid2JZR1drVXNkSVByZ0xPTkRPZnZZcFk3UktQWjN0QmVoMkl1eWNYY3VzV0ZuYWhWTjlNSGJsbnJpRDE3UEtIX2pmV1IxZHJBZk1Ec2xyVi1GUmJ6RHRyMDJBOFp3?oc=5)
+
+---
+
 ### [La OMS certifica que Bhután está libre de paludismo](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sVmhITDZ3aHUzNWdXSlpKVTRNY2Jma3pLQ3lDMVlhMG9jdXFMeHJpd2MxMm45RWZ1TmhHbEdQcTN3cHZTUTRtNTdpNXMyTmI5UHNwV2Nlek9OWGc0MUE?oc=5)
 
 2026-12-17 <span class="news-indication-tag">paludismo</span>
@@ -54,6 +114,16 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMiwwFBVV95cUx
 <span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sVmhITDZ3aHUzNWdXSlpKVTRNY2Jma3pLQ3lDMVlhMG9jdXFMeHJpd2MxMm45RWZ1TmhHbEdQcTN3cHZTUTRtNTdpNXMyTmI5UHNwV2Nlek9OWGc0MUE?oc=5)
+
+---
+
+### [La OMS certifica que Bhután está libre de paludismo](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXdNa3c1SVVsX1QzNWE4TGdXeU5wcU1aYlQ1bVlickp6ekNpYnh0NW1SZHdjV1Z2OTk2dDJld1RFRDFDdk1UT0EwejdpdnFNczF5aEREWG11eERhV043aElRUGZWYmFtdlVScW9EQXRrSVM2YzJfc05nV29TVWpkbTcwTkttQldQRHdadkRVQmRQUElTYkE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">paludismo</span>
+
+<span class="news-basis">Relación: “paludismo” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXdNa3c1SVVsX1QzNWE4TGdXeU5wcU1aYlQ1bVlickp6ekNpYnh0NW1SZHdjV1Z2OTk2dDJld1RFRDFDdk1UT0EwejdpdnFNczF5aEREWG11eERhV043aElRUGZWYmFtdlVScW9EQXRrSVM2YzJfc05nV29TVWpkbTcwTkttQldQRHdadkRVQmRQUElTYkE?oc=5)
 
 ---
 
