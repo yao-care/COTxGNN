@@ -320,12 +320,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Noticias sobre Atosiban",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/axitinib/": [
@@ -441,12 +441,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Noticias sobre Bimatoprost",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -636,17 +636,17 @@
     {
       "url": "/news/candesartan/",
       "title": "Noticias sobre Candesartan",
-      "count": 44
+      "count": 46
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 20
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -873,7 +873,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/clofazimine/": [
@@ -1194,12 +1194,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Noticias sobre Diazoxide",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/diclofenac/": [
@@ -1245,6 +1245,11 @@
       "count": 50
     },
     {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 20
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 20
@@ -1252,11 +1257,6 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 18
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
       "count": 18
     }
   ],
@@ -1281,12 +1281,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1436,12 +1436,12 @@
     {
       "url": "/news/epirubicin/",
       "title": "Noticias sobre Epirubicin",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/ethambutol/": [
@@ -1608,12 +1608,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 23
+      "count": 24
     }
   ],
   "/drugs/fludarabine/": [
@@ -1743,17 +1743,17 @@
     {
       "url": "/news/glycerin/",
       "title": "Noticias sobre Glycerin",
-      "count": 46
+      "count": 48
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 20
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1932,12 +1932,12 @@
     {
       "url": "/news/ioversol/",
       "title": "Noticias sobre Ioversol",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/isoniazid/": [
@@ -2079,7 +2079,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/lenvatinib/": [
@@ -2158,12 +2158,12 @@
     {
       "url": "/news/lubiprostone/",
       "title": "Noticias sobre Lubiprostone",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2269,7 +2269,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -2388,6 +2388,11 @@
       "count": 50
     },
     {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 20
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 20
@@ -2395,11 +2400,6 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 18
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
       "count": 18
     }
   ],
@@ -2482,12 +2482,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Noticias sobre Naphazoline",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/natalizumab/": [
@@ -2617,17 +2617,17 @@
     {
       "url": "/news/olmesartan/",
       "title": "Noticias sobre Olmesartan",
-      "count": 43
+      "count": 45
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 20
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2832,12 +2832,12 @@
     {
       "url": "/news/plerixafor/",
       "title": "Noticias sobre Plerixafor",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/bronchitis/",
@@ -3063,7 +3063,7 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/thrombocytopenia/",
@@ -3326,12 +3326,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Noticias sobre Tamsulosin",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/tapentadol/": [
@@ -3384,17 +3384,17 @@
     {
       "url": "/news/terazosin/",
       "title": "Noticias sobre Terazosin",
-      "count": 38
+      "count": 40
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Noticias sobre calvicie (alopecia)",
+      "count": 20
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Noticias sobre migraña (migraine disorder)",
       "count": 20
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
     }
   ],
   "/drugs/terconazole/": [
@@ -3440,12 +3440,12 @@
     {
       "url": "/news/thimerosal/",
       "title": "Noticias sobre Thimerosal",
-      "count": 20
+      "count": 22
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/potassium-deficiency-disease/",
@@ -3706,12 +3706,12 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "Noticias sobre Zanubrutinib",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
-      "count": 19
+      "count": 20
     }
   ],
   "/drugs/ziprasidone/": [

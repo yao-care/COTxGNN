@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Leucemia mieloide (myeloid leukemia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 19 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Leucemia mieloide (myeloid leukemia). 20 noticias, 8 medicamentos relacionados."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Leucemia mieloide (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Leucemia mieloide (myeloid leukemia)?">
-<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>19 noticias</strong> y 8 medicamentos relacionados.
+<strong>Leucemia mieloide (myeloid leukemia)</strong> tiene actualmente <strong>20 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Esta página reúne las últimas noticias de salud sobre «Leucemia mieloide» y
 </ul>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (20)
+
+### [Datos clave: TuHURA informa de cuatro respuestas, inicia un ensayo en leucemia mieloide aguda y dispone de unos $36 millones](https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQWNVNkpYZEJzNHVabGJrQ1JDeFplc2x5Vy1HRzUwUFNiY3cxS3lmR0xaQ2JJdkZodDY5TkZKUk9YTkJkVy1oWFZ5bzJ2Sm1TdVY3blZlLUxsU1VQVTI5dmpIV01xbURQTmVGdVRn?oc=5)
+
+2026-12-20
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBwQWNVNkpYZEJzNHVabGJrQ1JDeFplc2x5Vy1HRzUwUFNiY3cxS3lmR0xaQ2JJdkZodDY5TkZKUk9YTkJkVy1oWFZ5bzJ2Sm1TdVY3blZlLUxsU1VQVTI5dmpIV01xbURQTmVGdVRn?oc=5)
+
+---
 
 ### [La leucemia mieloide crónica cambia de pronóstico: "El objetivo es que los pacientes puedan dejar el tratamiento" - El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxPY2ExSHd2VGN0OV9tM3QxSG1FblJ2VTJCVEFKQlRyaDdBN2R1YVdjRWlCeW50S0JtdThPV3pzdFpZMHd6b3hEbk5oRTBiSzFZOWpoSGV2TVhiazlfY0gzUjVsdlk0UkV4cDFoWjJWT0g2Q1ktYzg0ZFl5eWk3Zk9IMEh0aWItRmliMnZxc1BwVGJCcEJhZVVJM0VjVUMxVGg4cS0tZmdTM0swMEh0ZU1vRG5XblpuVzd4UXl6eTd0TUw0NGJYa0tsVWNvekJrUGtkTWkyRWJodER3NkdvY2J2bGkwQVlwWGRMMERkbjV6QUNENDRmRmI5UXY2QktKaWJkei0tejdxcTFDRTF5UEROVNIB-wFBVV95cUxOazg4and1TFdkTlk0ODVIUVJybHVzVzhrTkhoR1F1dFZwblZpREIzLS1tZ0o0LTA0MldXV1N4eWtJUjNpd3NfU1BXOURNMWl1VTFqUVc1WTZYTG1KTWdPVjFpMjlkM1BrTEdMSWw4TmVWeVR3RTYxZHRGeW8yTFBod0hhYmhleWV2TWFWSllibnB5dnRXS0JackJVRVRRZEhIQTVsUDQ2eUc2WUJmd0ZYMHpod1VQR0FkbVlieUJoeno1b1M1Q1pJdmNoX3lJOXl3eFJGRXFwVm1DZW9uM3U0ZTFEREg3QU9aRV90SmJkdGFDblVwWXJPd1ZxSQ?oc=5)
 

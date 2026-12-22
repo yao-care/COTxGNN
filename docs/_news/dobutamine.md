@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dobutamine. 10 indicaciones predichas."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Dobutamine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Dobutamine con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+2026-12-21 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
 
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 
@@ -251,6 +261,16 @@ Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMiigFBVV9
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ2JxS3RSRkZpOGVlYno3ejFYcVBDd0ltZzdiS0kyaE1ydkVBSS1QbW1kNk5IRDdhMkVzZkxXVmhJQlRMRWpLNHpyT2N2NGJURm1Za3E3NEVKemlyYjVuRnRSelVUN2N4V1d5a01IOHZXUWZvWWZ2X21lcnhDUElwRThoT3dTWWtncmdLSmZSVnpMdUZPWEhpN0NZVnlUZGw3SEZzTTBEZ3gzejhWa2pSS1hv?oc=5)
+
+---
+
+### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie - Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
+
+2026-12-15 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Diario del Sur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMV
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
-
----
-
-### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
----
-
-### [Estudio sobre jugo de cebolla no probó que sirva contra la calvicie masculina - Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HLUpSckg2eC0xZmxISUpXalR6ZDBRaDJYT0pNbVVoMkRLOVdjWFJCRmtBa29SUk0zYnViTFU2QWRhQ3g1ekVXcUVKanI1QzRGX0I2cDF5NXB2V0R6ZDM4YzhiUTZDaE00MkxDWU9ndFo4M1pUMFE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HLUpSckg2eC0xZmxISUpXalR6ZDBRaDJYT0pNbVVoMkRLOVdjWFJCRmtBa29SUk0zYnViTFU2QWRhQ3g1ekVXcUVKanI1QzRGX0I2cDF5NXB2V0R6ZDM4YzhiUTZDaE00MkxDWU9ndFo4M1pUMFE?oc=5)
 
 ---
 

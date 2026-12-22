@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre Biperiden
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Plan de choque del Gobierno en salud no cumplirá la meta de los 90 días: estos son los avances, las dificultades y lo que sigue - El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
+
+---
+
+### [Ana Galán, psicóloga: “Cancelar un plan puede aliviar la ansiedad de hoy, pero también puede alimentar el mied - Diario AS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY3lBeHBQcHc2S1plczZ4R3BRLTVRR3owa1B0VTctWEVUbjgtZDdSclJsMDR3NmxhbHdPSENuVGltUi1vdFNETDhPeWphdzhzV2JwNkJEU0daQm5sNW9xMDVLNU51eE1CZVYxRjBhNGFuR3FlckRjd2Z0czhLTnpvUXJxVC0wMEtQMWpJNndtZ2R5NjJOSGRQUkRmU21jQTJ2S2ZvdnBSSkJUNXZ3dDVwSzJwNWdnbmpxWFBXcFdrU0RDQmJ0V21yXzdHX1VNSi14QkdONXNabVVyRV84b2hTcFEwMWRMaDR6MzhEa3hqMVRIV3dhU0pLOWxCRdIBjwJBVV95cUxOcjQydXBTZUtKZF82bnVGWjBQYkFwLVQ2Z3ZRUzhuRXdSVDFmS3lwOVJ6bEp6cU9TN3dlcVhCbi1FYWpkVVlEMzE2T1lfcjJObnE4bGRuZlFDLVBFOFRTX0JzdzI3MnY0Rkx1X2MxOFlRWldfeDNTRW0yeUVzSUxnM2M1bDAwQnNVcGJ5RmxZTGNJbVpuLWRrWjZPOWloZFB4NlVJZTZPQUtCTVN6OWtna2tzWC1wX29Jb2d3bGUyWTdVV0FtUmNROXJtamozdmJ2VVJvRURhRGk3QXB3VEtNOGdHTXY5NEdRNE9GeHhRYWI4WTB0WUs1MC1xclMydHJKVE0wX1AxU0hWQW1laTlz?oc=5)
+
+2026-12-21 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY3lBeHBQcHc2S1plczZ4R3BRLTVRR3owa1B0VTctWEVUbjgtZDdSclJsMDR3NmxhbHdPSENuVGltUi1vdFNETDhPeWphdzhzV2JwNkJEU0daQm5sNW9xMDVLNU51eE1CZVYxRjBhNGFuR3FlckRjd2Z0czhLTnpvUXJxVC0wMEtQMWpJNndtZ2R5NjJOSGRQUkRmU21jQTJ2S2ZvdnBSSkJUNXZ3dDVwSzJwNWdnbmpxWFBXcFdrU0RDQmJ0V21yXzdHX1VNSi14QkdONXNabVVyRV84b2hTcFEwMWRMaDR6MzhEa3hqMVRIV3dhU0pLOWxCRdIBjwJBVV95cUxOcjQydXBTZUtKZF82bnVGWjBQYkFwLVQ2Z3ZRUzhuRXdSVDFmS3lwOVJ6bEp6cU9TN3dlcVhCbi1FYWpkVVlEMzE2T1lfcjJObnE4bGRuZlFDLVBFOFRTX0JzdzI3MnY0Rkx1X2MxOFlRWldfeDNTRW0yeUVzSUxnM2M1bDAwQnNVcGJ5RmxZTGNJbVpuLWRrWjZPOWloZFB4NlVJZTZPQUtCTVN6OWtna2tzWC1wX29Jb2d3bGUyWTdVV0FtUmNROXJtamozdmJ2VVJvRURhRGk3QXB3VEtNOGdHTXY5NEdRNE9GeHhRYWI4WTB0WUs1MC1xclMydHJKVE0wX1AxU0hWQW1laTlz?oc=5)
+
+---
 
 ### [Nueva EPS reporta entrega de 15,5 millones de medicamentos en plan de choque, pero persisten dudas sobre el rezago total - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
 
@@ -532,26 +552,6 @@ Fuente: [MILENIO](https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUppaFNRM
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMihwJBVV95cUxNbkcwWVdMSlJRX1AzUkZOSjk2LTRQX3ZWNFBZNXJOakQ0YmZtUVVOQk95dExLbV9hUDQ0LUQ0elU5WkdfdHlISFFzb3RLQnFhNzRkZGc4SjhpbTN2SjdMc2hEWEJaeWwwTFg2UG5VSGg2WWRNdzdpMlN1bHVjU2YyVEotb0tQTzJYTldlbmZzckM1aFR3RzIxTDVHTmgwaWMzTXlDUDBmN091enRaQlJPWUdROV9xWXI2TXV4QkNIMkd2Skppci1mTXdmSmROMkJUd0JCRE16OHBTZHEyZUdkLTNEZmtkdW5VbWFOekNPSjFETVhjMjRCTkRHVEEzYWM1bk5mUUh0NNIBjAJBVV95cUxPd1NxTWsxOFk0Z2R4VnNaQllvQkNwaHZsZ2dPY3dXR3pHZHpYLXJGUDJ3U0NfX3pxcTFPZTIzN3BCNmJrMmtCRXZfSjExR3gyNU5HMWtueHlIQUlsdERSVTQzdTZYbDVHdmdjdGNDWVY1NU5rWW4tRllONHZxSUcxNlhOWHdWbkpQbUNZVFdxbVpIcHFERFRQSW5EMV9NU2pRSFpKbi0zSmFhUERTZmR5RDRKNnZCYVdldjBTMnZZY0JEVF9rclZTV1pFTVp2R0FtQnpGdnc0MU5vUkFBYVpWUnNWSWhELXRzcEE0LThzN1A4V09oYTZYUXVDYnE4bU80andWcFI5aTYxbmhS?oc=5)
-
----
-
-### [¿Puede un videojuego de realidad virtual ayudar a reducir la medicación en niños con TDAH? - El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
-
-2026-12-17 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [El Periódico](https://news.google.com/rss/articles/CBMimAFBVV95cUxNSW1lcVQtbkZVVVJSbDNuNFZsRTdfREFZdGxLaWlHU3Y5Tzd1ZzV5dDVJNjQtRlRxa0tWOF8tWUNHWWwzbWNOblp5a3JMZEdTM180NlBvMUhIOGxwbFlOZmlwNmRBMWtiY3lGSkVZOW03Qk1ZWG5ZX09VckVTLXhGbm9XbnBqTWtMYWxNeWJROW1ZNXp4bE5FMg?oc=5)
-
----
-
-### [Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [MinSalud](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
 
 ---
 
