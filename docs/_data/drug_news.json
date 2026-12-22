@@ -1546,17 +1546,17 @@
     {
       "url": "/news/difluprednato/",
       "title": "Noticias sobre Difluprednato",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/adrenocortical-insufficiency/",
+      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
+      "count": 2
     },
     {
       "url": "/news/nephrotic-syndrome/",
       "title": "Noticias sobre síndrome nefrótico (nephrotic syndrome)",
       "count": 2
-    },
-    {
-      "url": "/news/adrenocortical-insufficiency/",
-      "title": "Noticias sobre insuficiencia suprarrenal (adrenocortical insufficiency)",
-      "count": 1
     }
   ],
   "/drugs/dihydrocodeine/": [
@@ -1614,7 +1614,7 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
@@ -1624,7 +1624,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1636,7 +1636,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
@@ -1646,7 +1646,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1709,12 +1709,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Noticias sobre Dronedarone",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/stroke/",
       "title": "Noticias sobre ictus (stroke)",
-      "count": 41
+      "count": 42
     }
   ],
   "/drugs/duloxetine/": [
@@ -3467,16 +3467,16 @@
     {
       "url": "/news/papaverine/",
       "title": "Noticias sobre Papaverine",
-      "count": 2
-    },
-    {
-      "url": "/news/venous-thromboembolism/",
-      "title": "Noticias sobre tromboembolismo venoso (venous thromboembolism)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/ischemic-disease/",
       "title": "Noticias sobre isquemia (ischemic disease)",
+      "count": 3
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "Noticias sobre tromboembolismo venoso (venous thromboembolism)",
       "count": 1
     }
   ],
@@ -4358,16 +4358,16 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
-      "count": 2
-    },
-    {
-      "url": "/news/venous-thromboembolism/",
-      "title": "Noticias sobre tromboembolismo venoso (venous thromboembolism)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/ischemic-disease/",
       "title": "Noticias sobre isquemia (ischemic disease)",
+      "count": 3
+    },
+    {
+      "url": "/news/venous-thromboembolism/",
+      "title": "Noticias sobre tromboembolismo venoso (venous thromboembolism)",
       "count": 1
     }
   ],
@@ -4472,12 +4472,12 @@
     {
       "url": "/news/trandolapril/",
       "title": "Noticias sobre Trandolapril",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/heart-disease/",
       "title": "Noticias sobre insuficiencia cardíaca (heart disease)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/trazodone/": [

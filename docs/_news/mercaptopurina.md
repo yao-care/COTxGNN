@@ -482,6 +482,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkFzbX
 
 ---
 
+### [Más de 2.000 mujeres de escasos recursos recibieron exámenes de detección de cáncer gratuitos.](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWo4V1ZhZXpkUHJtVm0yOXI0WWVQeW9LSjZDWkpFdVZIcVdud1R5RHB4RHVBbkkzRlBxR3lWZGFYaXhTTDBDMzdJQk02MGxpem1GdENCdHpkNjQxZjB0NTU2bjdtaUFDRGk2SHVSSXAxMndRbW9ud0dOYnFEcVRQRTVtM0l6VTRSVEE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWo4V1ZhZXpkUHJtVm0yOXI0WWVQeW9LSjZDWkpFdVZIcVdud1R5RHB4RHVBbkkzRlBxR3lWZGFYaXhTTDBDMzdJQk02MGxpem1GdENCdHpkNjQxZjB0NTU2bjdtaUFDRGk2SHVSSXAxMndRbW9ud0dOYnFEcVRQRTVtM0l6VTRSVEE?oc=5)
+
+---
+
 ### [El sueño de las vacunas personalizadas contra el cáncer choca de frente con la realidad - Bloomberg Línea](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUVltN0lXcGMzbEdvOEp3Mk03UkhYZXliS2dtb1ZWQUJYbGRZeFQxdlFnTmQ2UHd3YldOUnRPZDAycWZCOXppZ0VvOEI1Q1laR0hxbng3US1NM1VqUzI2UFZqdDZPc3I3bjVGMDQxamgwbFlFbUlkakxUVXprZ0tyX0xQV05zZU9xSDJrcXpJU09TekRSVUxNaDFLR0lfanlmczV5OWEwVkNBRGhuVHRDWGU2ME9nSmtpbi1UZzQyV0xvMll2TEVv0gHbAUFVX3lxTE9xbV9ZU3lhQ0l5Qndxdi1NUldHUjRia21MOGwwR1BHZHJZM2FIMjFVNGVCdE9UV2ZsNlJBUFBVUVVxaUpzSDJEYy1TTTgzXzV2WXZobmhXMF9VVVJDOW1Sb25PQlc4QXhjQ3p5S0s0QWYtTFBnX1hPU3Y0Sl9UeDFiNEJCcWZSNU1aNExzZFUyeHB2YXdwMW5fMjBkYVRhdkF0WndIdHBKOVBDODJzbzFuMlBmMUpiaW43Q1BnODNVbDZpT0s3NWRlSF9KdktOYldqNXNiLWZjWDdkQQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [La Kalle](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbVFLdS1U
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [Los Angeles Times](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeDNqVERWRklhY3NlQWx4N0FqbUxqU2ZtNDVMMmZYeDA3YWYyaENMV1U4WVU1QWdSNDB5X1RyRlA3aWc1Y1dfVWlzWlFfbV9fal9pSGZ3YTFVeHVNUmJGVXptSkdCNzY4cGRSU0lJWUVndmNEc2FXdFUxMWttS0x1eGpkMVBzbk90Q0dRQTh6S1AxZUctbHdhQ3VCSFBFNXNjT2o1bEZQTFZ6Z3dDUlJlMC00d0VwVktpcEFFTmhpemZiR29vSTY0QVd1UnByalVGaGFMSXZPcWg1Q05FRTVXbm55VHY1dFhMenByMkl4NA?oc=5) · [Yahoo](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVZSZGRZMlh3OHRMVVpuelBsYU9aUVFaSkhxemd2RkZmQmV5dTZ5VldTRndQX3kyNURxdkFFeTFiYmNsQ3c5VW5zLWdreGFnckh0R2sxQmUtd1hJRjBvYmhTZTBsc2MyT2hYamVfS2pkTHNPU081MklkRVpOcEd2aEwyVXVETGZ5c3RxY3VLWQ?oc=5)
-
----
-
-### [TuHURA Biosciences Reports Early Cancer Responses, Sets Sights on 2027 Data](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXNfR3huMUtwLURRQjZkMVlub211cGgwS3MxSzhROC05X0loejRSWXlRQWNCTzJVVnlzcnVtbl81dFFyWkhfRGlVMjdIUDVWMUJLZXhhcS1TOEZyODhiM0xhSGlxWTBpLWJKZnhPLWFDR1o3bm42SExibFpfcTk2a1FzdmxTT3pWYWNKZjZhekxUU08tMmdiUnBITFh6a3k3T1RmUlNTOXQtNTdqVFpQM0dOMGp3dzhEUnV2aEJLVXo4bThwQTFZamkyc1BGLUk?oc=5)
-
-2026-12-19 <span class="news-indication-tag">cancer</span>
-
-<span class="news-basis">Relación: “cancer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMizwFBVV95cUxQMXNfR3huMUtwLURRQjZkMVlub211cGgwS3MxSzhROC05X0loejRSWXlRQWNCTzJVVnlzcnVtbl81dFFyWkhfRGlVMjdIUDVWMUJLZXhhcS1TOEZyODhiM0xhSGlxWTBpLWJKZnhPLWFDR1o3bm42SExibFpfcTk2a1FzdmxTT3pWYWNKZjZhekxUU08tMmdiUnBITFh6a3k3T1RmUlNTOXQtNTdqVFpQM0dOMGp3dzhEUnV2aEJLVXo4bThwQTFZamkyc1BGLUk?oc=5)
 
 ---
 

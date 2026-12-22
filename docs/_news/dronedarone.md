@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>42 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (42)
 
 ### [Espasticidad después de un ictus: qué es, tratamiento y dolor de hombro](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5)
 
@@ -60,6 +60,16 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZV
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
+
+---
+
+### [Adaptar la casa después de un ictus: baño, escaleras y caídas](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZXVKMXgwaHk5dzlZaFFRTi1sMVhJNm5IMzdfM3JGS2hDQWFFakc1ank2M0dONFdNWEtGOTRLNFpVSXVyeTJhVllLcFZZZ1hSSGZ6dlc0Z2k1S2ZCeGJxVmQtVEVkbEcxU2c1ZFJLOHU1NWpVMUtSelJfTUxTMkF3QmN2LW9RSzV1ZmQ5M0FmQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZXVKMXgwaHk5dzlZaFFRTi1sMVhJNm5IMzdfM3JGS2hDQWFFakc1ank2M0dONFdNWEtGOTRLNFpVSXVyeTJhVllLcFZZZ1hSSGZ6dlc0Z2k1S2ZCeGJxVmQtVEVkbEcxU2c1ZFJLOHU1NWpVMUtSelJfTUxTMkF3QmN2LW9RSzV1ZmQ5M0FmQQ?oc=5)
 
 ---
 

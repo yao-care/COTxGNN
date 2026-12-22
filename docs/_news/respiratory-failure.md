@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 3 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Frankie Valli falleció de neumonía debido a insuficiencia respiratoria: Informe](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFBYUFZueXhfZmpqa1ZITWVyb09xaV9mczNPOXJ5OUZLSk02SFVnSFVGYlJHMVVHWFZjMG9fTkNaSTVJcE1QRnBHM0lEZ2NCbTZMMnhuRGY4OWVLeHZRdGRFNHdXa2Z1X3Y2eGtXamtuOXVJdXJrY2hRQ0dEelJPeVZ6ZXJVN002NXNTY3NzdDRMYkwyUkdGQXNudFQ4eU1sX0diSlFXOERpbWhzdUd0b0hBRzJPOUZuU3BZ0gHAAUFVX3lxTE9tSGhUQWNISEJqdEdzakVKVUFlTzBxSnRZdzhUYXZVQkh2TlNuTDFnQWpMU25uU1dBaGJmQ0VlcmlCTF9penRnZTJYcE9DS3ZmYkZUWkRrODFQRndwQTlkTEd6WFVMVlc3WmxKZm94U1B3cEo2ZmhSV1hTSFdjVUtOOXNoR3Rma01KaHdhNFBsZUJYMUdoQWRJeG1uMkU5bnlPSDVSRXJ0Nk9fUUFLZ0xtLXc1bnNVUGdzQndBMHNGNw?oc=5)
+
+2026-12-22
+
+Fuente: [WFLA](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFBYUFZueXhfZmpqa1ZITWVyb09xaV9mczNPOXJ5OUZLSk02SFVnSFVGYlJHMVVHWFZjMG9fTkNaSTVJcE1QRnBHM0lEZ2NCbTZMMnhuRGY4OWVLeHZRdGRFNHdXa2Z1X3Y2eGtXamtuOXVJdXJrY2hRQ0dEelJPeVZ6ZXJVN002NXNTY3NzdDRMYkwyUkdGQXNudFQ4eU1sX0diSlFXOERpbWhzdUd0b0hBRzJPOUZuU3BZ0gHAAUFVX3lxTE9tSGhUQWNISEJqdEdzakVKVUFlTzBxSnRZdzhUYXZVQkh2TlNuTDFnQWpMU25uU1dBaGJmQ0VlcmlCTF9penRnZTJYcE9DS3ZmYkZUWkRrODFQRndwQTlkTEd6WFVMVlc3WmxKZm94U1B3cEo2ZmhSV1hTSFdjVUtOOXNoR3Rma01KaHdhNFBsZUJYMUdoQWRJeG1uMkU5bnlPSDVSRXJ0Nk9fUUFLZ0xtLXc1bnNVUGdzQndBMHNGNw?oc=5)
+
+---
 
 ### [En condiciones de frío intenso, las personas con enfermedad pulmonar obstructiva crónica (EPOC) se enfrentan al riesgo de insuficiencia respiratoria y muerte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Difluprednato?">
-<strong>Difluprednato</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
+<strong>Difluprednato</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Difluprednato con la
 <p><a href="{{ '/drugs/difluprednato/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Insuficiencia suprarrenal debida al abuso de analgésicos.](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
+
+2026-12-20 <span class="news-indication-tag">insuficiencia suprarrenal</span>
+
+<span class="news-basis">Relación: “insuficiencia suprarrenal” → indicación predicha «adrenocortical insufficiency» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQkdxMU1GOG5MRi1pcE5yVjZFMzluRXdDWVY2bEUzT3pxaXRmTjhmUzE4WG9GSU5oeElRS1FZM0o4Z1YyQU1xcXV1cFdHNW9rZ2JFaEtkdEtLM3ZFSWhIUVVZMnlmUENRMkRtUlN1S0E5bFlMN3BQY1gtNEUyQ0k?oc=5)
+
+---
 
 ### [Pruebas genéticas podrían ayudar a personalizar monitoreo del síndrome nefrótico - Lab Medica en Español](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMU9Jd3ZmOU5veGRaVEJodHYyS3Z2RFNRZ1dCVU9oYjF0MDFvVGxmZng4b2VwREdoVlN6RVhicXBfYUpfMXRzMHlQQVUwQWlsYVpWTk82ZURxZG9IYTdlREZCVGk1SXdiZUxqWGViWXV4YjdBN2xSSXh0UmtUVURzNElqZkRuYTJReHBvbXhPMk8tbW45N1dfVGUyTlNNMDZQWlFYV0FpdER1aGdyS2pid3VSZUQ4c3oxTFFVUWFzUDV3NnRuck1vbGtuUnFhVkdpQ0kyNlkyTGxlZjdFXzA1eVZxbEg1Z9IB7wFBVV95cUxPdGkxWXp1VVZUdC1FOFBCU21qcXg1Qm9MdjlnemQ0N01wb2dnS1UyUTA1ZDVlQ3RhTHhUcExtb2R3NmNoM3ctX0s3WmtYdWNBZG0wUXdqTGlOWldvYmNadE5DenRjUm8yWURPdk5RYVF4cVVBa2pCN3F5d0hyRTQzQnRmbE1wLW85NmJudzJFb21EYmVIV092S3dUWHdVcVJzREY0b2pSNl9JRVRuSUVxc1Q4VFgzczlSalRpZHh4MWZQTEdxWFdOTnk3MUF1MUEwNmt2QVh4NkdEVmxIbFdVSDRhNzZZZTBkTThyR0FDVQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia cardíaca (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 14 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 15 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Noticias sobre insuficiencia cardíaca (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia cardíaca (heart disease)?">
-<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia cardía
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [Mayo Clinic destaca avances en la detección temprana y el tratamiento de la insuficiencia cardíaca - Diario de Salud](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkhNUFJ5WHZWYV9uUEp1cjlCeXhVQVNSN2hvU05FZEQ1NHN4YldwbmJKcGdRYnoyYUdxbG1uaGlTRkZHT1dNbUVTTGdxaFZzQXVNYkxtMHJHbVN6ZFhBbUstaUVTVnBJRnBJbG9GcDdOSTI5SUNrdHpueEoxRDl1UmFLbkdOUk5mWGpZU2hxdnA1ME14eUhmVGhMclk4RmY1V1FDZ0lMZk55Z3JZeGpKUWJjY0Z2TWVuNHFUOVJTQmtQTlBlR2VUakhMNThNcDUwUzdWb0I1Z01JNG8?oc=5)
+
+2026-12-22
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkhNUFJ5WHZWYV9uUEp1cjlCeXhVQVNSN2hvU05FZEQ1NHN4YldwbmJKcGdRYnoyYUdxbG1uaGlTRkZHT1dNbUVTTGdxaFZzQXVNYkxtMHJHbVN6ZFhBbUstaUVTVnBJRnBJbG9GcDdOSTI5SUNrdHpueEoxRDl1UmFLbkdOUk5mWGpZU2hxdnA1ME14eUhmVGhMclk4RmY1V1FDZ0lMZk55Z3JZeGpKUWJjY0Z2TWVuNHFUOVJTQmtQTlBlR2VUakhMNThNcDUwUzdWb0I1Z01JNG8?oc=5)
+
+---
 
 ### [Insuficiencia cardíaca: cuáles son los síntomas y cómo la inteligencia artificial ayuda a detectarla antes - El Litoral](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMTZNb1pHTnl5d1ptRkswNmhZYklSbXZxNTg1dndidmtpV3hGZUN2N29VaG1YQjM1NnJ2a1p3aXJiZTVILTg4VldzbHg2Ti1XcFZHSkgzbnF3cHMtdDBrZm8tdHVqMU1rNGVycTR1SVFZbUNlLUJBUW5lM2FDNVNGRXhtaG5pUGVGZHI3ZXMtbWlISUdLLXdtNFJMX28wWDNKZmlFejZfOG1nV3VSTWFoalFoTVhPNndxMkhJek9nMXdxNTg0QnZYNjFvOU95UkdNNi1iQUx6aXVsa0V1d29FUTZPQm1CQUwtRTFVcTMtMjJZVjh0VUVTUWZfRzNIcmFjaHV6M1hIS2F2VDZETnlqLUd5ZGNIdzYtYk0wQXdEMzh1Sm53bjBXQTZtbw?oc=5)
 
