@@ -133,6 +133,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Oravig (miconazole) prescribing information, Galt Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dc2427ff-e566-4b48-b289-9e51c011250a) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „registro sanitario vigente“ → figura en los datos del INVIMA | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Ya no aparece tras regenerar el informe (2026-12-22: 報告重產後原句已不在頁面；由新的作用機轉紀錄接手; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [ChEMBL CHEMBL91 (miconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL91) |
+| 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Ya no aparece tras regenerar el informe (2026-12-22: 報告重產後原句已不在頁面；由新的作用機轉紀錄接手; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [ChEMBL CHEMBL91 (miconazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL91) |
 
 <!-- review:end log -->
 

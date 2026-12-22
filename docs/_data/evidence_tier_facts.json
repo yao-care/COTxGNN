@@ -9,7 +9,7 @@
   "with_current": 48,
   "none_current": 1,
   "without_data": 10,
-  "with_reviews": 40,
+  "with_reviews": 41,
   "rows": [
    {
     "t": "Acetylcysteine",
@@ -403,7 +403,7 @@
     "i": "Acné",
     "lt": 0,
     "lv": 18,
-    "r": 3,
+    "r": 5,
     "rs": "Eliminado: \"La lista puede ser parcial.\"",
     "x": 0
    },
@@ -414,7 +414,7 @@
     "i": "Trastorno de cefalea",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 4,
     "rs": "„se comercializa en tabletas de 500 mg“ → figura en los datos del INVIMA en tabletas de 500 mg",
     "x": 0
    },
@@ -502,8 +502,8 @@
     "i": "Reflujo duodenogástrico",
     "lt": 9,
     "lv": 7,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
    },
    {
@@ -650,7 +650,7 @@
     "i": "Carcinoma pulmonar de células pequeñas",
     "lt": 12,
     "lv": 4,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -738,7 +738,7 @@
     "i": "liposarcoma",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 2,
     "rs": "Eliminado: \"Aclarar la situación regulatoria en Colombia (registro cancelado)\"",
     "x": 0
    },
@@ -760,7 +760,7 @@
     "i": "Enfermedad fibroquística de la mama",
     "lt": 7,
     "lv": 4,
-    "r": 4,
+    "r": 6,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -848,7 +848,7 @@
     "i": "alopecia areata",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 3,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
@@ -936,7 +936,7 @@
     "i": "alopecia mucinosa",
     "lt": 0,
     "lv": 18,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"Los registros listados pueden ser una lista parcial.\"",
     "x": 0
    },
@@ -1068,7 +1068,7 @@
     "i": "Trastorno de accidente cerebrovascular",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"Aclaración de la situación regulatoria local (registro cancelado)\"",
     "x": 0
    },
@@ -1244,7 +1244,7 @@
     "i": "acné",
     "lt": 3,
     "lv": 1,
-    "r": 4,
+    "r": 6,
     "rs": "„registro sanitario vigente“ → figura en los datos del INVIMA",
     "x": 0
    },
@@ -1321,7 +1321,7 @@
     "i": "Enfermedad fibroquística de la mama",
     "lt": 15,
     "lv": 10,
-    "r": 1,
+    "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -1458,14 +1458,14 @@
   }
  },
  "low": {
-  "count": 680,
+  "count": 675,
   "by_level": {
-   "L5": 680
+   "L5": 675
   },
-  "with_current": 669,
+  "with_current": 664,
   "none_current": 11,
-  "without_data": 136,
-  "with_reviews": 602,
+  "without_data": 132,
+  "with_reviews": 605,
   "rows": [
    {
     "t": "Aciclovir",
@@ -1991,7 +1991,7 @@
     "i": "malformación respiratoria",
     "lt": 0,
     "lv": 19,
-    "r": 1,
+    "r": 3,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
@@ -2101,7 +2101,7 @@
     "i": "Trastorno de migraña",
     "lt": 0,
     "lv": 18,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"La lista de registros puede estar incompleta.\"",
     "x": 0
    },
@@ -2200,7 +2200,7 @@
     "i": "alopecia mucinosa",
     "lt": 0,
     "lv": 18,
-    "r": 5,
+    "r": 7,
     "rs": "formas disponibles: también inyectables, orales y tópicas",
     "x": 0
    },
@@ -2260,24 +2260,13 @@
     "x": null
    },
    {
-    "t": "Lacosamide",
-    "u": "/drugs/lacosamide/",
-    "l": "L5",
-    "i": "manic bipolar affective disorder",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Eliminado: \"Aclarar la situación regulatoria: los 3 registros sanitarios están cancelados, por lo que no hay…",
-    "x": 0
-   },
-   {
     "t": "Levofloxacin",
     "u": "/drugs/levofloxacin/",
     "l": "L5",
     "i": "Queratoconjuntivitis epitelial punteada",
     "lt": 0,
     "lv": 18,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"Es posible que esta lista de registros sea parcial.\"",
     "x": 0
    },
@@ -2365,7 +2354,7 @@
     "i": "Enfermedad de la región orbitaria",
     "lt": 0,
     "lv": 18,
-    "r": 3,
+    "r": 5,
     "rs": "„comercializado en un producto en forma de óvulo“ → varias formas en los datos del INVIMA; estado en el…",
     "x": 0
    },
@@ -2401,17 +2390,6 @@
     "r": 4,
     "rs": "Eliminado: \"Análisis de la viabilidad comercial dado el estado cancelado del registro\"",
     "x": 0
-   },
-   {
-    "t": "Olmesartan Medoxomil",
-    "u": "/drugs/olmesartan-medoxomil/",
-    "l": "L5",
-    "i": "Angina de Prinzmetal",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
    },
    {
     "t": "Rifaximin",
@@ -2456,17 +2434,6 @@
     "r": 4,
     "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
     "x": 0
-   },
-   {
-    "t": "Rivaroxaban Micronizado",
-    "u": "/drugs/rivaroxaban-micronizado/",
-    "l": "L5",
-    "i": "artritis reumatoide",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
    },
    {
     "t": "Telmisartan",
@@ -2717,7 +2684,7 @@
     "i": "Malformación esofágica no sindrómica",
     "lt": 0,
     "lv": 16,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"La lista puede ser parcial.\"",
     "x": 0
    },
@@ -2731,17 +2698,6 @@
     "r": 3,
     "rs": "Eliminado: \"dado que no hay registro vigente\"",
     "x": 0
-   },
-   {
-    "t": "Dienogest Micronizado",
-    "u": "/drugs/dienogest-micronizado/",
-    "l": "L5",
-    "i": "amenorrea",
-    "lt": 0,
-    "lv": 16,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
-    "x": null
    },
    {
     "t": "Metoclopramide",
@@ -2827,7 +2783,7 @@
     "i": "esclerodermia difusa",
     "lt": 0,
     "lv": 15,
-    "r": 3,
+    "r": 5,
     "rs": "„registros vigentes en forma de solución inyectable“ → varias formas en los datos del INVIMA; estado en el…",
     "x": 0
    },
@@ -2904,8 +2860,8 @@
     "i": "Artritis bacteriana",
     "lt": 17,
     "lv": 15,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -3179,8 +3135,8 @@
     "i": "Enfermedad del metabolismo de la biotina",
     "lt": 0,
     "lv": 13,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
    },
    {
@@ -3399,7 +3355,7 @@
     "i": "Infección crónica por el virus de la hepatitis C",
     "lt": 15,
     "lv": 12,
-    "r": 1,
+    "r": 3,
     "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
     "x": 0
    },
@@ -4323,7 +4279,7 @@
     "i": "alopecia mucinosa",
     "lt": 8,
     "lv": 7,
-    "r": 3,
+    "r": 5,
     "rs": "Eliminado: \"La lista puede ser parcial.\"",
     "x": 0
    },
@@ -4356,7 +4312,7 @@
     "i": "Taquicardia ventricular polimórfica catecolaminérgica",
     "lt": 6,
     "lv": 6,
-    "r": 1,
+    "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -4411,7 +4367,7 @@
     "i": "hiperamilasemia",
     "lt": 11,
     "lv": 6,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"La información de registros puede ser parcial.\"",
     "x": 0
    },
@@ -4906,8 +4862,8 @@
     "i": "Enfermedad de la cavidad nasal",
     "lt": 6,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": null
    },
    {
@@ -5082,7 +5038,7 @@
     "i": "Enfermedad infecciosa ectotrix",
     "lt": 5,
     "lv": 5,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"…ambos registros sanitarios listados figuran como vigentes…\"",
     "x": 0
    },
@@ -5126,8 +5082,8 @@
     "i": "Artritis bacteriana",
     "lt": 8,
     "lv": 5,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
    },
    {
@@ -5181,7 +5137,7 @@
     "i": "Insomnio",
     "lt": 5,
     "lv": 4,
-    "r": 1,
+    "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -6050,8 +6006,8 @@
     "i": "liposarcoma",
     "lt": 4,
     "lv": 3,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -6094,7 +6050,7 @@
     "i": "Vulvovaginitis tricomonásica",
     "lt": 4,
     "lv": 3,
-    "r": 1,
+    "r": 3,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
@@ -6127,7 +6083,7 @@
     "i": "Hipertricosis",
     "lt": 4,
     "lv": 3,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"Los registros mostrados pueden ser una lista parcial.\"",
     "x": 0
    },
@@ -6226,7 +6182,7 @@
     "i": "neoplasia de la cauda equina",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 3,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
@@ -6567,7 +6523,7 @@
     "i": "Penfigoide liquenoide plano",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 3,
     "rs": "Eliminado: \"Registros sanitarios en los datos compilados (la lista puede ser parcial):\"",
     "x": 0
    },
@@ -6853,7 +6809,7 @@
     "i": "insomnio",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -6930,7 +6886,7 @@
     "i": "bronquitis",
     "lt": 2,
     "lv": 2,
-    "r": 2,
+    "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -6966,17 +6922,6 @@
     "r": 3,
     "rs": "Eliminado: \"el único registro sanitario en Colombia está cancelado, y\"",
     "x": 0
-   },
-   {
-    "t": "Pantoprazol",
-    "u": "/drugs/pantoprazol/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 2,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Pantoprazole",
@@ -7040,7 +6985,7 @@
     "i": "Perforación de úlcera péptica",
     "lt": 3,
     "lv": 2,
-    "r": 2,
+    "r": 4,
     "rs": "Eliminado: \"La lista de registros puede estar incompleta.\"",
     "x": 0
    },
@@ -7117,7 +7062,7 @@
     "i": "liposarcoma",
     "lt": 2,
     "lv": 2,
-    "r": 1,
+    "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
@@ -7535,7 +7480,7 @@
     "i": "Esclerodermia difusa",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 4,
     "rs": "„con registro sanitario vigente“ → figura en los datos del INVIMA",
     "x": 0
    },
@@ -7722,7 +7667,7 @@
     "i": "Displasia acromesomélica tipo Campailla-Martinelli",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 5,
     "rs": "„el estado … es comercializado“ → eliminado (la tabla muestra el estado)",
     "x": 0
    },
@@ -7887,7 +7832,7 @@
     "i": "Síndrome del intestino irritable",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 4,
     "rs": "„registro sanitario vigente“ → figura en los datos del INVIMA (GLUCAGEN INYECTABLE)",
     "x": 0
    },
@@ -8096,7 +8041,7 @@
     "i": "Síndrome de Sanfilippo",
     "lt": 1,
     "lv": 1,
-    "r": 3,
+    "r": 5,
     "rs": "„comercializada actualmente en Colombia“ → figura en los datos del INVIMA (ALDURAZYME®)",
     "x": 0
    },
@@ -8514,7 +8459,7 @@
     "i": "Infección por VIH",
     "lt": 1,
     "lv": 1,
-    "r": 1,
+    "r": 3,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
@@ -8723,8 +8668,8 @@
     "i": "adenoma velloso del ciego",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -8866,8 +8811,8 @@
     "i": "linfoma pulmonar primario",
     "lt": 2,
     "lv": 0,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {

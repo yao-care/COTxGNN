@@ -5,6 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 568
 evidence_level: L5
 indication_count: 4
+drugbank_id: DB06228
 last_modified_at: 2026-11-24
 description: "Rivaroxaban: nueva indicación predicha, Artritis reumatoide (nivel de evidencia L5). Indicación original: Rivaroxabán"
 monitor_inn: "RIVAROXABAN"

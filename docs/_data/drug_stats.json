@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 830,
+  "total_drugs": 825,
   "level_counts": {
     "L1": 22,
-    "L2": 26,
+    "L2": 27,
     "L3": 30,
     "L4": 49,
-    "L5": 681
+    "L5": 675
   },
   "all_drugs": [
     {
@@ -1468,12 +1468,6 @@
       "indication_count": 10
     },
     {
-      "name": "Dienogest Micronizado",
-      "slug": "dienogest_micronizado",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Difluprednato",
       "slug": "difluprednato",
       "level": "L5",
@@ -2650,12 +2644,6 @@
       "indication_count": 10
     },
     {
-      "name": "Lacosamide",
-      "slug": "lacosamide",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Lactic Acid",
       "slug": "lactic_acid",
       "level": "L5",
@@ -3466,12 +3454,6 @@
       "indication_count": 10
     },
     {
-      "name": "Olmesartan Medoxomil",
-      "slug": "olmesartan_medoxomil",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Olodaterol",
       "slug": "olodaterol",
       "level": "N/A",
@@ -3590,12 +3572,6 @@
       "slug": "panitumumab",
       "level": "L5",
       "indication_count": 2
-    },
-    {
-      "name": "Pantoprazol",
-      "slug": "pantoprazol",
-      "level": "L5",
-      "indication_count": 1
     },
     {
       "name": "Pantoprazole",
@@ -4108,12 +4084,6 @@
       "indication_count": 4
     },
     {
-      "name": "Rivaroxaban Micronizado",
-      "slug": "rivaroxaban_micronizado",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
       "name": "Rivastigmina",
       "slug": "rivastigmina",
       "level": "L5",
@@ -4320,7 +4290,7 @@
     {
       "name": "Sucralfato",
       "slug": "sucralfato",
-      "level": "L5",
+      "level": "L2",
       "indication_count": 2
     },
     {

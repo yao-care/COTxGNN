@@ -5,6 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 481
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB00275
 last_modified_at: 2026-12-01
 monitor_inn: "OLMESARTAN"
 predicted_indications: ["Prinzmetal angina", "hypotrichosis simplex of the scalp", "migraine disorder", "alopecia", "pulmonary hypertension", "congenital hypotrichosis milia", "diffuse alopecia areata", "migraine with brainstem aura", "kyphoscoliotic heart disease", "open-angle glaucoma"]

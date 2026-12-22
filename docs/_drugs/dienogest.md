@@ -5,6 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 220
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB09123
 last_modified_at: 2026-11-24
 description: "Dienogest: nueva indicación predicha, Amenorrea (nivel de evidencia L5). Indicación original: Dienogest y Etinilestradiol"
 monitor_inn: "DIENOGEST"

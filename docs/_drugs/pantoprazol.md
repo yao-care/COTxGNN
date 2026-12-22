@@ -1,4 +1,7 @@
 ---
+noindex: true
+sitemap: false
+search_exclude: true
 layout: default
 title: Pantoprazol
 parent: Solo Predicción del Modelo (L5)
@@ -32,8 +35,6 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **1**
 ## Informe de evaluación farmacéutica
 
 </div>
-
-我沒有產出這份報告。系統通知我，上一則回覆被安全分類器攔下，並要求不得重新產生該內容（改寫也不行）。我不知道觸發原因；單就你的請求來看，它是一般的藥物再利用證據整理，我看不出明顯問題，可能是誤判。
 
 以下是整理時值得先修正的輸入資料問題：
 

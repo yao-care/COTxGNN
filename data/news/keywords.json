@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 830,
+  "drug_count": 825,
   "drugs": [
     {
       "slug": "abacavir",
@@ -2676,17 +2676,6 @@
       "url": "/drugs/dienogest/"
     },
     {
-      "slug": "dienogest-micronizado",
-      "name": "Dienogest Micronizado",
-      "keywords": {
-        "en": [
-          "dienogest micronizado"
-        ],
-        "es": []
-      },
-      "url": "/drugs/dienogest-micronizado/"
-    },
-    {
       "slug": "difluprednato",
       "name": "Difluprednato",
       "keywords": {
@@ -4843,17 +4832,6 @@
       "url": "/drugs/lacosamida/"
     },
     {
-      "slug": "lacosamide",
-      "name": "Lacosamide",
-      "keywords": {
-        "en": [
-          "lacosamide"
-        ],
-        "es": []
-      },
-      "url": "/drugs/lacosamide/"
-    },
-    {
       "slug": "lactic-acid",
       "name": "Lactic Acid",
       "keywords": {
@@ -6339,17 +6317,6 @@
       "url": "/drugs/olmesartan/"
     },
     {
-      "slug": "olmesartan-medoxomil",
-      "name": "Olmesartan Medoxomil",
-      "keywords": {
-        "en": [
-          "olmesartan medoxomil"
-        ],
-        "es": []
-      },
-      "url": "/drugs/olmesartan-medoxomil/"
-    },
-    {
       "slug": "olodaterol",
       "name": "Olodaterol",
       "keywords": {
@@ -6568,17 +6535,6 @@
         "es": []
       },
       "url": "/drugs/panitumumab/"
-    },
-    {
-      "slug": "pantoprazol",
-      "name": "Pantoprazol",
-      "keywords": {
-        "en": [
-          "pantoprazol"
-        ],
-        "es": []
-      },
-      "url": "/drugs/pantoprazol/"
     },
     {
       "slug": "pantoprazole",
@@ -7514,17 +7470,6 @@
         "es": []
       },
       "url": "/drugs/rivaroxaban/"
-    },
-    {
-      "slug": "rivaroxaban-micronizado",
-      "name": "Rivaroxaban Micronizado",
-      "keywords": {
-        "en": [
-          "rivaroxaban micronizado"
-        ],
-        "es": []
-      },
-      "url": "/drugs/rivaroxaban-micronizado/"
     },
     {
       "slug": "rivastigmina",
@@ -10560,7 +10505,6 @@
         "piroxicam-micronizado",
         "prasugrel",
         "rivaroxaban",
-        "rivaroxaban-micronizado",
         "sulfasalazina",
         "sulfasalazine",
         "upadacitinib"
@@ -10767,12 +10711,6 @@
         "rivaroxaban": [
           {
             "name": "Síndrome de braquidactilia-sindactilia (brachydactyly-syndactyly syndrome)",
-            "level": "L5"
-          }
-        ],
-        "rivaroxaban-micronizado": [
-          {
-            "name": "brachydactyly-syndactyly syndrome",
             "level": "L5"
           }
         ],
@@ -17168,7 +17106,6 @@
         "naphazoline",
         "nepafenaco",
         "olmesartan",
-        "olmesartan-medoxomil",
         "spironolactone",
         "tamsulosin",
         "terazosin",
@@ -17308,12 +17245,6 @@
             "level": "L5"
           }
         ],
-        "olmesartan-medoxomil": [
-          {
-            "name": "hypotrichosis simplex of the scalp",
-            "level": "L5"
-          }
-        ],
         "spironolactone": [
           {
             "name": "Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)",
@@ -17381,7 +17312,6 @@
         "nepafenaco",
         "nitroglicerina",
         "olmesartan",
-        "olmesartan-medoxomil",
         "spironolactone",
         "tamsulosin",
         "terazosin",
@@ -17534,12 +17464,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "congenital hypotrichosis milia",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -18230,7 +18154,6 @@
         "clonazepam",
         "diazepam",
         "iohexol",
-        "lacosamide",
         "midazolam",
         "modafinil",
         "mosaprida",
@@ -18256,12 +18179,6 @@
           }
         ],
         "iohexol": [
-          {
-            "name": "Insomnio (insomnia (disease))",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
           {
             "name": "Insomnio (insomnia (disease))",
             "level": "L5"
@@ -18945,14 +18862,12 @@
         "inclisiran",
         "isoflurano",
         "lacosamida",
-        "lacosamide",
         "mefenamic-acid",
         "memantina-hcl",
         "metamizole",
         "milrinone",
         "morphine",
         "olmesartan",
-        "olmesartan-medoxomil",
         "palonosetron",
         "parecoxib",
         "prasugrel",
@@ -19107,12 +19022,6 @@
             "level": "L5"
           }
         ],
-        "lacosamide": [
-          {
-            "name": "migraña (migraine disorder)",
-            "level": "L5"
-          }
-        ],
         "mefenamic-acid": [
           {
             "name": "migraña (migraine disorder)",
@@ -19146,12 +19055,6 @@
         "olmesartan": [
           {
             "name": "migraña (migraine disorder)",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
-          {
-            "name": "migraine disorder",
             "level": "L5"
           }
         ],
@@ -20619,14 +20522,12 @@
         "glycerin",
         "inclisiran",
         "lacosamida",
-        "lacosamide",
         "mefenamic-acid",
         "memantina-hcl",
         "metamizole",
         "milrinone",
         "morphine",
         "olmesartan",
-        "olmesartan-medoxomil",
         "palonosetron",
         "parecoxib",
         "prasugrel",
@@ -20759,12 +20660,6 @@
             "level": "L5"
           }
         ],
-        "lacosamide": [
-          {
-            "name": "migraña con aura del tronco encefálico (migraine with brainstem aura)",
-            "level": "L5"
-          }
-        ],
         "mefenamic-acid": [
           {
             "name": "migraña con aura del tronco encefálico (migraine with brainstem aura)",
@@ -20798,12 +20693,6 @@
         "olmesartan": [
           {
             "name": "migraña con aura del tronco encefálico (migraine with brainstem aura)",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
-          {
-            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ],
@@ -21070,7 +20959,6 @@
         "isoflurano",
         "losartan",
         "olmesartan",
-        "olmesartan-medoxomil",
         "propafenone",
         "propofol",
         "ramipril",
@@ -21125,12 +21013,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "Angina de Prinzmetal (Prinzmetal angina)",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
           {
             "name": "Angina de Prinzmetal (Prinzmetal angina)",
             "level": "L5"
@@ -21218,7 +21100,6 @@
         "memantina-hcl",
         "nitroglicerina",
         "olmesartan",
-        "olmesartan-medoxomil",
         "parecoxib",
         "prasugrel",
         "selpercatinib"
@@ -21287,12 +21168,6 @@
         "olmesartan": [
           {
             "name": "Hipertensión pulmonar (pulmonary hypertension)",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
-          {
-            "name": "pulmonary hypertension",
             "level": "L5"
           }
         ],
@@ -21440,7 +21315,6 @@
         "memantina-hcl",
         "nitroglicerina",
         "olmesartan",
-        "olmesartan-medoxomil",
         "prasugrel",
         "tadalafil",
         "tadalafil-micronizado",
@@ -21508,12 +21382,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "kyphoscoliotic heart disease",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
           {
             "name": "kyphoscoliotic heart disease",
             "level": "L5"
@@ -21634,7 +21502,6 @@
         "rifapentina",
         "rifapentine",
         "rivaroxaban",
-        "rivaroxaban-micronizado",
         "sacubitril",
         "talc",
         "warfarin"
@@ -21820,12 +21687,6 @@
             "level": "L5"
           }
         ],
-        "rivaroxaban-micronizado": [
-          {
-            "name": "artritis reumatoide (rheumatoid arthritis)",
-            "level": "L5"
-          }
-        ],
         "sacubitril": [
           {
             "name": "Artritis reumatoide (rheumatoid arthritis)",
@@ -21867,7 +21728,6 @@
         "clozapina",
         "isoflurano",
         "lacosamida",
-        "lacosamide",
         "meperidine",
         "metadona",
         "metoprolol",
@@ -21915,12 +21775,6 @@
         "lacosamida": [
           {
             "name": "trichotillomania",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
-          {
-            "name": "Tricotilomanía (trichotillomania)",
             "level": "L5"
           }
         ],
@@ -22022,7 +21876,6 @@
         "metamizole",
         "nitrofurantoina",
         "rivaroxaban",
-        "rivaroxaban-micronizado",
         "sulfadoxina"
       ],
       "related_basis": {
@@ -22075,12 +21928,6 @@
           }
         ],
         "rivaroxaban": [
-          {
-            "name": "gout",
-            "level": "L5"
-          }
-        ],
-        "rivaroxaban-micronizado": [
           {
             "name": "gout",
             "level": "L5"
@@ -25367,7 +25214,6 @@
         "isoflurano",
         "ivabradine",
         "lacosamida",
-        "lacosamide",
         "metadona",
         "nimodipine",
         "propafenone",
@@ -25434,12 +25280,6 @@
         "lacosamida": [
           {
             "name": "nephrogenic syndrome of inappropriate antidiuresis",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
-          {
-            "name": "Síndrome nefrogénico de antidiuresis inapropiada (nephrogenic syndrome of inappropriate antidiuresis)",
             "level": "L5"
           }
         ],
@@ -26864,7 +26704,6 @@
         "rifapentina",
         "rifapentine",
         "rivaroxaban",
-        "rivaroxaban-micronizado",
         "rosuvastatin",
         "rosuvastatina",
         "simvastatin",
@@ -26995,12 +26834,6 @@
         "rivaroxaban": [
           {
             "name": "Infección por VIH (HIV infectious disease)",
-            "level": "L5"
-          }
-        ],
-        "rivaroxaban-micronizado": [
-          {
-            "name": "HIV infectious disease",
             "level": "L5"
           }
         ],
@@ -27288,7 +27121,6 @@
         "glycerin",
         "naphazoline",
         "olmesartan",
-        "olmesartan-medoxomil",
         "thimerosal",
         "tiamina",
         "triptofano"
@@ -27337,12 +27169,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "open-angle glaucoma",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
           {
             "name": "open-angle glaucoma",
             "level": "L5"
@@ -27398,7 +27224,6 @@
         "milrinone",
         "naphazoline",
         "olmesartan",
-        "olmesartan-medoxomil",
         "tamsulosin",
         "terazosin",
         "thimerosal"
@@ -27494,12 +27319,6 @@
             "level": "L5"
           }
         ],
-        "olmesartan-medoxomil": [
-          {
-            "name": "alopecia",
-            "level": "L5"
-          }
-        ],
         "tamsulosin": [
           {
             "name": "alopecia",
@@ -27587,7 +27406,6 @@
         "minoxidil",
         "naphazoline",
         "olmesartan",
-        "olmesartan-medoxomil",
         "tamsulosin",
         "terazosin",
         "thimerosal"
@@ -27690,12 +27508,6 @@
           }
         ],
         "olmesartan": [
-          {
-            "name": "diffuse alopecia areata",
-            "level": "L5"
-          }
-        ],
-        "olmesartan-medoxomil": [
           {
             "name": "diffuse alopecia areata",
             "level": "L5"
@@ -30657,7 +30469,6 @@
         "guaifenesin",
         "guaifenesina",
         "lacosamida",
-        "lacosamide",
         "lidocaina",
         "lidocaine",
         "metronidazol",
@@ -30712,12 +30523,6 @@
         "lacosamida": [
           {
             "name": "papillary conjunctivitis",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
-          {
-            "name": "Conjuntivitis papilar (papillary conjunctivitis)",
             "level": "L5"
           }
         ],
@@ -36376,7 +36181,6 @@
       "related_drugs": [
         "calcipotriol",
         "dienogest",
-        "dienogest-micronizado",
         "etonogestrel",
         "letrozol",
         "medroxiprogesterona-acetato",
@@ -36399,12 +36203,6 @@
         "dienogest": [
           {
             "name": "Enfermedad fibroquística de la mama (breast fibrocystic disease)",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
-          {
-            "name": "breast fibrocystic disease",
             "level": "L5"
           }
         ],
@@ -41064,8 +40862,7 @@
       "related_drugs": [
         "clomifene",
         "desogestrel",
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "clomifene": [
@@ -41081,12 +40878,6 @@
           }
         ],
         "dienogest": [
-          {
-            "name": "symptomatic form of fragile X syndrome in female carrier",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "symptomatic form of fragile X syndrome in female carrier",
             "level": "L5"
@@ -41112,8 +40903,7 @@
       ],
       "related_drugs": [
         "clomifene",
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "clomifene": [
@@ -41123,12 +40913,6 @@
           }
         ],
         "dienogest": [
-          {
-            "name": "blepharophimosis-epicanthus inversus-ptosis",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "blepharophimosis-epicanthus inversus-ptosis",
             "level": "L5"
@@ -41147,8 +40931,7 @@
       },
       "related_drugs": [
         "clomifene",
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "clomifene": [
@@ -41158,12 +40941,6 @@
           }
         ],
         "dienogest": [
-          {
-            "name": "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome",
             "level": "L5"
@@ -41182,8 +40959,7 @@
       },
       "related_drugs": [
         "clomifene",
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "clomifene": [
@@ -41193,12 +40969,6 @@
           }
         ],
         "dienogest": [
-          {
-            "name": "partial trisomy/tetrasomy of the short arm of chromosome 18",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "partial trisomy/tetrasomy of the short arm of chromosome 18",
             "level": "L5"
@@ -41217,8 +40987,7 @@
       },
       "related_drugs": [
         "clomifene",
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "clomifene": [
@@ -41228,12 +40997,6 @@
           }
         ],
         "dienogest": [
-          {
-            "name": "partial trisomy/tetrasomy of the short arm of chromosome 5",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "partial trisomy/tetrasomy of the short arm of chromosome 5",
             "level": "L5"
@@ -41513,7 +41276,6 @@
         "fentanyl",
         "isoflurano",
         "lacosamida",
-        "lacosamide",
         "meperidine",
         "metadona",
         "morphine",
@@ -41552,12 +41314,6 @@
         "lacosamida": [
           {
             "name": "Tourette syndrome",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
-          {
-            "name": "Síndrome de Tourette (Tourette syndrome)",
             "level": "L5"
           }
         ],
@@ -41662,7 +41418,6 @@
         "fluoxetine",
         "isoflurano",
         "lacosamida",
-        "lacosamide",
         "metadona",
         "morphine",
         "prilocaine",
@@ -41696,12 +41451,6 @@
           }
         ],
         "lacosamida": [
-          {
-            "name": "Trastorno afectivo bipolar maníaco (manic bipolar affective disorder)",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
           {
             "name": "Trastorno afectivo bipolar maníaco (manic bipolar affective disorder)",
             "level": "L5"
@@ -42670,7 +42419,6 @@
       "related_drugs": [
         "cyclobenzaprine",
         "lacosamida",
-        "lacosamide",
         "morphine"
       ],
       "related_basis": {
@@ -42683,12 +42431,6 @@
         "lacosamida": [
           {
             "name": "myofascial pain syndrome",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
-          {
-            "name": "Síndrome de dolor miofascial (myofascial pain syndrome)",
             "level": "L5"
           }
         ],
@@ -43083,7 +42825,6 @@
         "danazol",
         "desogestrel",
         "dienogest",
-        "dienogest-micronizado",
         "diosmin",
         "estriol",
         "etonogestrel",
@@ -43109,12 +42850,6 @@
         "dienogest": [
           {
             "name": "Amenorrea (amenorrhea (disease))",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
-          {
-            "name": "amenorrea (amenorrhea (disease))",
             "level": "L5"
           }
         ],
@@ -43948,8 +43683,7 @@
       ],
       "related_drugs": [
         "desogestrel",
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "desogestrel": [
@@ -43959,12 +43693,6 @@
           }
         ],
         "dienogest": [
-          {
-            "name": "primary ovarian failure",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "primary ovarian failure",
             "level": "L5"
@@ -44084,7 +43812,6 @@
         "duloxetine",
         "imipramine",
         "lacosamida",
-        "lacosamide",
         "trazodone"
       ],
       "related_basis": {
@@ -44109,12 +43836,6 @@
         "lacosamida": [
           {
             "name": "obsessive-compulsive disorder",
-            "level": "L5"
-          }
-        ],
-        "lacosamide": [
-          {
-            "name": "Trastorno obsesivo-compulsivo (obsessive-compulsive disorder)",
             "level": "L5"
           }
         ],
@@ -44453,7 +44174,6 @@
         "lansoprazol",
         "omeprazol",
         "omeprazole",
-        "pantoprazol",
         "pantoprazole",
         "ranitidine",
         "sucralfate",
@@ -44513,12 +44233,6 @@
         "omeprazole": [
           {
             "name": "Obstrucción duodenal (duodenal obstruction)",
-            "level": "L5"
-          }
-        ],
-        "pantoprazol": [
-          {
-            "name": "duodenal obstruction",
             "level": "L5"
           }
         ],
@@ -44853,17 +44567,10 @@
         "déficit aislado de hormona del crecimiento"
       ],
       "related_drugs": [
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "dienogest": [
-          {
-            "name": "isolated growth hormone deficiency",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "isolated growth hormone deficiency",
             "level": "L5"
@@ -44888,17 +44595,10 @@
         "hipogonadismo hipogonadotrópico"
       ],
       "related_drugs": [
-        "dienogest",
-        "dienogest-micronizado"
+        "dienogest"
       ],
       "related_basis": {
         "dienogest": [
-          {
-            "name": "hypogonadotropic hypogonadism with or without anosmia",
-            "level": "L5"
-          }
-        ],
-        "dienogest-micronizado": [
           {
             "name": "hypogonadotropic hypogonadism with or without anosmia",
             "level": "L5"

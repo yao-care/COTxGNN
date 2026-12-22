@@ -4,7 +4,7 @@ title: Brinzolamida
 parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 130
 drugbank_id: DB01194
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Brinzolamida: usos conocidos y estado de mercado en Colombia; actualmente sin nueva indicación candidata"
 predicted_indications: []
 indication_count: 0

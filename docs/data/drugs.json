@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 830,
+  "total_count": 825,
   "source": "COTxGNN",
   "drugs": [
     {
@@ -2434,16 +2434,6 @@
       "url": "/drugs/dienogest/"
     },
     {
-      "slug": "dienogest-micronizado",
-      "name": "Dienogest Micronizado",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/dienogest-micronizado/"
-    },
-    {
       "slug": "difluprednato",
       "name": "Difluprednato",
       "evidence_level": "L5",
@@ -4404,16 +4394,6 @@
       "url": "/drugs/lacosamida/"
     },
     {
-      "slug": "lacosamide",
-      "name": "Lacosamide",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/lacosamide/"
-    },
-    {
       "slug": "lactic-acid",
       "name": "Lactic Acid",
       "evidence_level": "L5",
@@ -5764,16 +5744,6 @@
       "url": "/drugs/olmesartan/"
     },
     {
-      "slug": "olmesartan-medoxomil",
-      "name": "Olmesartan Medoxomil",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/olmesartan-medoxomil/"
-    },
-    {
       "slug": "olodaterol",
       "name": "Olodaterol",
       "evidence_level": "N/A",
@@ -5972,16 +5942,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/panitumumab/"
-    },
-    {
-      "slug": "pantoprazol",
-      "name": "Pantoprazol",
-      "evidence_level": "L5",
-      "indication_count": 1,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/pantoprazol/"
     },
     {
       "slug": "pantoprazole",
@@ -6834,16 +6794,6 @@
       "url": "/drugs/rivaroxaban/"
     },
     {
-      "slug": "rivaroxaban-micronizado",
-      "name": "Rivaroxaban Micronizado",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/rivaroxaban-micronizado/"
-    },
-    {
       "slug": "rivastigmina",
       "name": "Rivastigmina",
       "evidence_level": "L5",
@@ -7186,7 +7136,7 @@
     {
       "slug": "sucralfato",
       "name": "Sucralfato",
-      "evidence_level": "L5",
+      "evidence_level": "L2",
       "indication_count": 2,
       "original_indication": "",
       "predicted_indication": "",
