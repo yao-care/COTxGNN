@@ -8,8 +8,8 @@ indication_count: 9
 monitor_inn: "dronabinol"
 drugbank_id: DB00470
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia", "pulmonary hypertension", "hypertrichosis (disease)", "kyphoscoliotic heart disease", "Ambras type hypertrichosis universalis congenita", "atrophoderma vermiculata"]
-last_modified_at: 2026-11-24
-description: "Dronabinol: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 0; además, temporalmente no comercializados: 4)"
+last_modified_at: 2026-12-23
+description: "Dronabinol: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 3; además, temporalmente no comercializados: 1)"
 ---
 
 # Dronabinol
@@ -56,8 +56,8 @@ El modelo TxGNN predice que podría ser efectivo para **trastorno de migraña (m
 | Nueva Indicación Predicha | Trastorno de migraña (migraine disorder) |
 | Puntaje de Predicción TxGNN | 0.9992 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Autorizado pero no comercializado (registros: 4) |
-| Número de Registros Sanitarios | 4 (vigentes: 0) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 3) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -84,9 +84,9 @@ El puntaje del modelo es muy alto y coherente con esta biología, pero es una pr
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
-| 19967436 | LAXENOL 2.5 MG | CAPSULA BLANDA | DRONABINOL | Temp. no comerc - Vigente |
-| 19967437 | LAXENOL 5 MG | CAPSULA BLANDA | DRONABINOL | Temp. no comerc - Vigente |
-| 19967647 | LAXENOL 10 MG | CAPSULA BLANDA | DRONABINOL | Temp. no comerc - Vigente |
+| 19967436 | LAXENOL 2.5 MG | CAPSULA BLANDA | DRONABINOL | Vigente |
+| 19967437 | LAXENOL 5 MG | CAPSULA BLANDA | DRONABINOL | Vigente |
+| 19967647 | LAXENOL 10 MG | CAPSULA BLANDA | DRONABINOL | Vigente |
 | 20233134 | LAXENOL® 5 MG | CAPSULA BLANDA | DRONABINOL | Temp. no comerc - Vigente |
 
 Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.

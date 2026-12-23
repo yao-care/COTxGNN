@@ -42,9 +42,9 @@
       "date": "2026-12-01"
     },
     "dronabinol": {
-      "tail": "En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 0; además, temporalmente no comercializados: 4)",
+      "tail": "En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 3; además, temporalmente no comercializados: 1)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-11-19"
+      "date": "2026-12-23"
     },
     "glatiramer_acetato": {
       "tail": "En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)",
@@ -57,14 +57,14 @@
       "date": "2026-12-01"
     },
     "lactic_acid": {
-      "tail": "En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)",
+      "tail": "En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 3)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-12-01"
+      "date": "2026-12-23"
     },
     "rutin": {
-      "tail": "En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)",
+      "tail": "En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 2)",
       "original": "Indicación original: No consta en los datos locales",
-      "date": "2026-12-01"
+      "date": "2026-12-23"
     },
     "talc": {
       "tail": "En Colombia, registros sanitarios del INVIMA: 1 (vigentes: 1)",
@@ -244,6 +244,27 @@
       "date": "2026-12-22",
       "from": "\"Glatiramer Acetato: nueva indicación predicha, hemoglobinopatía (hemoglobinopathy) (nivel de evidencia L5). Indicación original: No consta en los datos locales\"",
       "to": "\"Glatiramer Acetato: nueva indicación predicha, hemoglobinopatía (hemoglobinopathy) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/dronabinol.md",
+      "date": "2026-12-23",
+      "from": "\"Dronabinol: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 0; además, temporalmente no comercializados: 4)\"",
+      "to": "\"Dronabinol: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 4 (vigentes: 3; además, temporalmente no comercializados: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/lactic_acid.md",
+      "date": "2026-12-23",
+      "from": "\"Lactic Acid: nueva indicación predicha, Coartacion atipica de la aorta (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 2; además, temporalmente no comercializados: 1)\"",
+      "to": "\"Lactic Acid: nueva indicación predicha, Coartacion atipica de la aorta (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 3 (vigentes: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/rutin.md",
+      "date": "2026-12-23",
+      "from": "\"Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)\"",
+      "to": "\"Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 2)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

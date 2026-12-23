@@ -5,7 +5,7 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 374
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 description: "Lamivudine: nueva indicación predicha, Infección por el virus de la inmunodeficiencia de los simios (SIV) (nivel de evidencia L4). Indicación original: Lamivudina (solo y en combinaciones con abacavi…"
 monitor_inn: "Lamivudine"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
@@ -96,7 +96,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
-| 19975104 | LAMIVUDINA SOLUCION ORAL 10 MG /ML | SOLUCION ORAL | LAMIVUDINA | Vigente |
+| 19904593 | LUTIC TABLETAS 150 MG | TABLETA RECUBIERTA | LAMIVUDINA | Vigente |
 | 20008845 | ABACAVIR 600 MG Y LAMIVUDINA 300 MG | TABLETA CUBIERTA CON PELICULA | LAMIVUDINA Y ABACAVIR | Vigente |
 | 20081132 | TRIUMEQ® 50 MG / 600 MG / 300 MG | TABLETA RECUBIERTA | LAMIDUBINA. ABACAVIR Y DOLUTEGRAVIR | Vigente |
 | 20085320 | ABACAVIR 600 MG + LAMIVUDINA 300 MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | LAMIVUDINA Y ABACAVIR | Vigente |

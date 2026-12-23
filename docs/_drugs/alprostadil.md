@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 41
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 monitor_inn: "ALPROSTADIL"
 predicted_indications: ["aortic malformation", "congenital tricuspid stenosis", "congenital valvular dysplasia", "straddling or overriding tricuspid valve", "tricuspid valve prolapse (disease)", "anomaly of the tricuspid subvalvular apparatus", "double outlet right ventricle with atrioventricular septal defect, pulmonary stenosis, heterotaxy", "heart septal defect", "endemic goiter"]
 description: "Alprostadil: nueva indicación predicha, Malformación aórtica (aortic malformation) (nivel de evidencia L5). Indicación original: ALPROSTADIL"
@@ -48,8 +48,8 @@ Alprostadil es la prostaglandina E1 (PGE1), un vasodilatador que relaja el músc
 | Nueva Indicación Predicha | Malformación aórtica (aortic malformation) |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 7) |
-| Número de Registros Sanitarios | 7 (vigentes: 5) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 7) |
+| Número de Registros Sanitarios | 7 (vigentes: 4) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -79,7 +79,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ## Información de Mercado en Colombia
 
-Alprostadil se encuentra comercializado en Colombia, con 5 registros vigentes.
+Alprostadil se encuentra comercializado en Colombia, con 4 registros vigentes.
 
 <!-- licenses:begin -->
 
@@ -87,9 +87,9 @@ Alprostadil se encuentra comercializado en Colombia, con 5 registros vigentes.
 |---------|------|------|------|------|
 | 19954356 | CAVERJECT 20 MCG | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | ALPROSTADIL | Vigente |
 | 20093133 | DALVEOL 20 MCG/MLSOLUCION INYECTABLE | INYECTABLES | ALPROSTADIL | Vigente |
-| 20256489 | VESGLANDIN-E®500 MCG/ML SOLUCIÓN INYECTABLE | SOLUCION INYECTABLE | ALPROSTADIL | Vigente |
 | 20270758 | ALPROSTADIL 20 MCG / ML SOLUCIÓN INYECTABLE | SOLUCION INYECTABLE | ALPROSTADIL | Vigente |
 | 27612 | PROSTIN VR PEDIÁTRICO SOLUCIÓN INYECTABLE | SOLUCION INYECTABLE | ALPROSTADIL | Vigente |
+| 19926427 | ALPROSTAPINT 20 µG AMPOLLAS | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | ALPROSTADIL | Temp. no comerc - Vigente |
 
 Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

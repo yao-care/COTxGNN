@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB06769
 monitor_inn: "Bendamustine"
 predicted_indications: ["mantle cell lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Hodgkins lymphoma", "small intestinal Burkitt lymphoma", "small intestinal mucosa-associated lymphoid tissue lymphoma", "thyroid gland mucosa-associated lymphoid tissue lymphoma", "breast mucosa-associated lymphoid tissue lymphoma", "tonsillar lymphoma", "MALT lymphoma", "relapsing-remitting multiple sclerosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Bendamustina: nueva indicación predicha, Linfoma de células del manto (mantle cell lymphoma) (nivel de evidencia L1). Indicación original: BENDAMUSTINE"
 ---
 
@@ -49,8 +49,8 @@ Bendamustina es un agente alquilante bifuncional que daña el ADN de las célula
 | Nueva Indicación Predicha | Linfoma de células del manto (mantle cell lymphoma) |
 | Puntaje de Predicción TxGNN | 0.9963 |
 | Nivel de Evidencia | L1 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 18) |
-| Número de Registros Sanitarios | 18 (vigentes: 12) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 18) |
+| Número de Registros Sanitarios | 18 (vigentes: 11) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ## ¿Por qué es Razonable esta Predicción?

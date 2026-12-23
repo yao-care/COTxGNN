@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB01609
 monitor_inn: "Deferasirox"
 predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Deferasirox Micronizado: nueva indicación predicha, Infección por VIH (HIV infectious disease) (nivel de evidencia L5). Indicación original: DEFERASIROX"
 ---
 
@@ -49,8 +49,8 @@ Deferasirox micronizado es un quelante oral de hierro con 18 registros sanitario
 | Nueva Indicación Predicha | Infección por VIH (HIV infectious disease) |
 | Puntaje de Predicción TxGNN | 0.9940 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 15 de 18) |
-| Número de Registros Sanitarios | 18 (vigentes: 15) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 14 de 18) |
+| Número de Registros Sanitarios | 18 (vigentes: 14) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?

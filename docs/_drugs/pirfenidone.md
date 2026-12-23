@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 517
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 monitor_inn: "pirfenidone"
 predicted_indications: ["extracutaneous mastocytoma", "dermatofibrosarcoma protuberans", "aggressive systemic mastocytosis", "heart fibrosarcoma", "conventional fibrosarcoma", "autosomal recessive familial Mediterranean fever", "kidney fibrosarcoma", "hepatic infarction", "fibroblastic neoplasm", "low grade fibromyxoid sarcoma"]
 description: "Pirfenidone: nueva indicación predicha, Extracutaneous mastocytoma (nivel de evidencia L5). Indicación original: PIRFENIDONA"
@@ -99,11 +99,11 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
-| 20093425 | ESBRIET® CÁPSULAS DURAS 267 MG | CAPSULA DURA | PIRFENIDONA | Vigente |
 | 20095491 | PIRFENEX | TABLETA RECUBIERTA | PIRFENIDONA | Vigente |
 | 20162688 | ESBRIET® PIRFENIDONA | TABLETA | PIRFENIDONA | Vigente |
 | 20201009 | ESGRINIL® 267 MG CAPSULAS DURAS | CAPSULA DURA | PIRFENIDONA | Vigente |
 | 20201017 | ESGRINIL® 801 MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | PIRFENIDONA | Vigente |
+| 20210999 | ESBRIET TABLETAS RECUBIERTAS 267MG | TABLETA RECUBIERTA | PIRFENIDONA | Vigente |
 
 Se muestran 5 de 17 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

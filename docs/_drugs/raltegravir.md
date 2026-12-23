@@ -5,7 +5,7 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 545
 evidence_level: L4
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "RALTEGRAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Raltegravir: nueva indicación predicha, Simian immunodeficiency virus infection (nivel de evidencia L4). Indicación original: RALTEGRAVIR"
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para la **infección por virus 
 | Nueva Indicación Predicha | Simian immunodeficiency virus infection |
 | Puntaje de Predicción TxGNN | 0.9978 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 5) |
-| Número de Registros Sanitarios | 5 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 5) |
+| Número de Registros Sanitarios | 5 (vigentes: 2) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -100,7 +100,7 @@ Todos los estudios son preclínicos (macacos o in vitro). No se identificaron EC
 |---------|------|------|------|------|
 | 20060995 | ISENTRESS® TABLETAS MASTICABLES 25 MG | TABLETA MASTICABLE | RALTEGRAVIR | Vigente |
 | 20082552 | ISENTRESS® GRÁNULOS PARA SUSPENSIÓN ORAL 100 MG | GRANULOS | RALTEGRAVIR | Vigente |
-| 20152990 | ISENTRESS® 600 MG TABLETAS | TABLETA RECUBIERTA | RALTEGRAVIR | Vigente |
+| 20152990 | ISENTRESS® 600 MG TABLETAS | TABLETA RECUBIERTA | RALTEGRAVIR | Temp. no comerc - Vigente |
 | 20210081 | NEOVIR ® 400 | TABLETA RECUBIERTA | RALTEGRAVIR | Temp. no comerc - Vigente |
 | 19988423 | ISENTRESS® 400 MG | TABLETA RECUBIERTA | RALTEGRAVIR | Perdida Fuerza Ejec |
 

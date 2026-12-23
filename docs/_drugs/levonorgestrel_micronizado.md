@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00367
 monitor_inn: "Levonorgestrel"
 predicted_indications: ["acne (disease)", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "blunt duct adenosis of breast", "apocrine adenosis of breast"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Levonorgestrel Micronizado: nueva indicación predicha, acné (acne (disease)) (nivel de evidencia L5). Indicación original: LEVONORGESTREL"
 ---
 
@@ -50,7 +50,7 @@ El modelo TxGNN predice que podría ser efectivo para **acné (acne (disease))**
 | Nueva Indicación Predicha | acné (acne (disease)) |
 | Puntaje de Predicción TxGNN | 0.9988 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 18) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -91,9 +91,9 @@ La lista puede ser parcial: hay al menos 20 registros sanitarios, de los cuales 
 |---------|------|------|------|------|
 | 19900498 | MIRENA | IMPLANTES Y SISTEMAS INTRAUTERINOS E INTRAOCULARES | LEVONORGESTREL | Vigente |
 | 19907975 | MICROFEMIN | TABLETA CUBIERTA (GRAGEA) | LEVONORGESTREL Y ETINILESTRADIOL | Vigente |
+| 19908046 | POSTINOR ® - 2. | TABLETA | LEVONORGESTREL | Vigente |
 | 19934015 | JADELLE ® | IMPLANTE | LEVONORGESTREL | Vigente |
 | 19951553 | POSTDAY® 0.75 MG TABLETA | TABLETA | LEVONORGESTREL | Vigente |
-| 19965149 | POSTINOR-1® COMPRIMIDOS | COMPRIMIDO | LEVONORGESTREL | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

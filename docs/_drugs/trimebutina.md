@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB09089
 monitor_inn: "Trimebutine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Trimebutina: nueva indicación predicha, Trastorno de migraña (migraine disorder) (nivel de evidencia L2). Indicación original: TRIMEBUTINA"
 ---
 
@@ -51,7 +51,7 @@ con **0 ensayos clínicos** y **3 publicaciones** (1 ECA, 1 revisión y 1 report
 | Nueva Indicación Predicha | Trastorno de migraña (migraine disorder) |
 | Puntaje de Predicción TxGNN | 0.9964 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 20) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 

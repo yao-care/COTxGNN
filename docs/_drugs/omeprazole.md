@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 485
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "Omeprazole"
 predicted_indications: ["duodenal obstruction"]
 description: "Omeprazole: nueva indicación predicha, Duodenal obstruction (nivel de evidencia L5). Indicación original: OMEPRAZOL"
@@ -50,7 +50,7 @@ Omeprazol es un inhibidor de la bomba de protones que suprime la secreción de �
 | Nueva Indicación Predicha | Duodenal obstruction |
 | Puntaje de Predicción TxGNN | 0.9964 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 16) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 15) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -97,10 +97,10 @@ Hay además una señal de precaución. Estudios preclínicos en ratas (PMID 1038
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19922566 | OMEPRAZOL 40 MG | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | OMEPRAZOL | Vigente |
-| 19942064 | UPRAZOL® 20 MG | CAPSULA DURA | OMEPRAZOL | Vigente |
 | 19989805 | SUMICETRON® 40 MG | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | OMEPRAZOL | Vigente |
 | 20044344 | K- DELPRAZOL® | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | OMEPRAZOL | Vigente |
 | 20056433 | ULCEPAR® 20 MG | CAPSULA DURA | OMEPRAZOL | Vigente |
+| 20066112 | OMEPRAZOL 40 MG | CAPSULA DURA | OMEPRAZOL | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

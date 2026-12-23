@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "fluorometholone"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "otitis externa", "infective urethral stricture", "post-infectious syndrome", "punctate epithelial keratoconjunctivitis", "infection-related hemolytic uremic syndrome", "Chagas cardiomyopathy", "glaucomatocyclitic crisis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Fluorometholone: nueva indicación predicha, Vasculitis postinfecciosa (postinfectious vasculitis) (nivel de evidencia L5). Indicación original: FLUOROMETOLONA"
 ---
 
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Vasculitis postinfecciosa (postinfectious vasculitis) |
 | Puntaje de Predicción TxGNN | 0,9991 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 3) |
+| Número de Registros Sanitarios | 3 (vigentes: 2) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -78,7 +78,7 @@ Actualmente no hay literatura relacionada disponible para vasculitis postinfecci
 |---------|------|------|------|------|
 | 19959732 | FLUOFTAL ® 0.1 % SUSPENSION OFTALMICA. | SUSPENSION OFTALMICA | FLUOROMETOLONA | Vigente |
 | 20050754 | FLU-SURE T® SUSPENSIÓN OFTÁLMICA | SUSPENSION OFTALMICA | TETRIZOLINA COMBINACIONES | Vigente |
-| 20058411 | FLUOMAX® SUSPENSIÓN OFTÁLMICA | SUSPENSION OFTALMICA | FLUOROMETOLONA | Vigente |
+| 20058411 | FLUOMAX® SUSPENSIÓN OFTÁLMICA | SUSPENSION OFTALMICA | FLUOROMETOLONA | Temp. no comerc - Vigente |
 
 Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

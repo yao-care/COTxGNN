@@ -6,7 +6,7 @@ nav_order: 220
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB09123
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Dienogest: nueva indicación predicha, Amenorrea (nivel de evidencia L5). Indicación original: Dienogest y Etinilestradiol"
 monitor_inn: "DIENOGEST"
 predicted_indications: ["amenorrhea (disease)", "primary ovarian failure", "breast fibrocystic disease", "isolated growth hormone deficiency", "symptomatic form of fragile X syndrome in female carrier", "blepharophimosis-epicanthus inversus-ptosis", "hypogonadotropic hypogonadism with or without anosmia", "partial trisomy/tetrasomy of the short arm of chromosome 5", "blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome", "partial trisomy/tetrasomy of the short arm of chromosome 18"]
@@ -51,7 +51,7 @@ Dienogest es un progestágeno que, según el registro sanitario de INVIMA, figur
 | Nueva Indicación Predicha | Amenorrea |
 | Puntaje de Predicción TxGNN | 0.9971 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 16) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 17) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -98,8 +98,8 @@ Ninguna de estas publicaciones demuestra que dienogest trate la amenorrea como e
 | 20001058 | BELLAFACE® | TABLETA CUBIERTA CON PELICULA | DIENOGEST Y ETINILESTRADIOL | Vigente |
 | 20005233 | GIANDA® TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | DIENOGEST Y ETINILESTRADIOL | Vigente |
 | 20005723 | QLAIRA | TABLETA | DIENOGEST Y ESTRADIOL | Vigente |
+| 20016014 | YAEL® | TABLETA RECUBIERTA | DIENOGEST Y ETINILESTRADIOL | Vigente |
 | 20018592 | VISANNE® | TABLETA | DIENOGEST | Vigente |
-| 20038827 | DIENOMET 2 MG TABLETAS | TABLETA | DIENOGEST | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

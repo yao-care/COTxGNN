@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00273
 monitor_inn: "Topiramate"
 predicted_indications: ["trigeminal nerve neoplasm"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Topiramato: nueva indicación predicha, Neoplasia del nervio trigémino (trigeminal nerve neoplasm) (nivel de evidencia L5). Indicación original: TOPIRAMATO"
 ---
 
@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Neoplasia del nervio trigémino (trigeminal nerve neoplasm) |
 | Puntaje de Predicción TxGNN | 0.9970 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 8 de 9) |
-| Número de Registros Sanitarios | 9 (vigentes: 8) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 9) |
+| Número de Registros Sanitarios | 9 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?

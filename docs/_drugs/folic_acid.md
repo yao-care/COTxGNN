@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 302
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Folic Acid: nueva indicación predicha, Enfermedad metabólica de la biotina (nivel de evidencia L5). Indicación original: Multivitaminas más hierro"
 monitor_inn: "Folic acid"
 predicted_indications: ["biotin metabolic disease"]
@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para la **enfermedad metabólic
 | Nueva Indicación Predicha | Enfermedad metabólica de la biotina |
 | Puntaje de Predicción TxGNN | 0.9949 |
 | Nivel de Evidencia | L5 (solo predicción del modelo; la literatura es indirecta y no evalúa esta indicación) |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 10) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 15) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -94,11 +94,11 @@ Todas las publicaciones identificadas son de apoyo indirecto: revisiones sobre v
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
+| 19908281 | SUPRAVITAL | CAPSULA BLANDA | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Vigente |
 | 19908845 | ACIDO FOLICO 1 MG. | TABLETA | FOLICO ACIDO | Vigente |
 | 19935634 | GESTAFER® | CAPSULA BLANDA | MULTIVITAMINAS MAS HIERRO | Vigente |
 | 19939451 | MULTI-12/K1 PEDIATRICO | SOLUCION INYECTABLE | COMBINACIONES | Vigente |
 | 19940561 | IOFI® TABLETAS CUBIERTAS | TABLETA RECUBIERTA | FERROSO FUMARATO | Vigente |
-| 19948035 | ACIDO FOLICO 10 MG /ML | SOLUCION ORAL | FOLICO ACIDO | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

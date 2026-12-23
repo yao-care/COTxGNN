@@ -5,7 +5,7 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 441
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 monitor_inn: "Miconazole"
 predicted_indications: ["acne (disease)"]
 description: "Miconazole: nueva indicación predicha, acné (acne (disease)) (nivel de evidencia L4). Indicación original: METRONIDAZOL"
@@ -88,8 +88,8 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19985092 | GYNOTRAN® OVULO | OVULO | METRONIDAZOL | Vigente |
+| 20005052 | TENSONORM® | OVULO | CLINDAMICINA. COMBINACIONES | Temp. no comerc - Vigente |
 | 20101088 | BIOGYNOL® OVULOS | OVULO | MICONAZOL / METRONIDAZOL | Temp. no comerc - Vigente |
-| 20005052 | TENSONORM® | OVULO | CLINDAMICINA. COMBINACIONES | Vencido |
 
 Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

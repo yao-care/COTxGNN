@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB09038
 monitor_inn: "Empagliflozin"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Empagliflozina: nueva indicación predicha, Síndrome de la persona rígida clásico (classic stiff person syndrome) (nivel de evidencia L5). Indicación original: EMPAGLIFLOZINA"
 ---
 
@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Síndrome de la persona rígida clásico (classic stiff person syndrome) |
 | Puntaje de Predicción TxGNN | 0.9906 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 12) |
-| Número de Registros Sanitarios | 12 (vigentes: 11) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 12) |
+| Número de Registros Sanitarios | 12 (vigentes: 10) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?

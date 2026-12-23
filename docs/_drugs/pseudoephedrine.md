@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 543
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Pseudoephedrine: nueva indicación predicha, Enfermedad de la cavidad nasal (nivel de evidencia L5). Indicación original: Combinaciones de paracetamol excluyendo psicolépticos"
 monitor_inn: "pseudoephedrine"
 predicted_indications: ["nasal cavity disease", "allergic urticaria"]
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectiva para **enfermedad de la cavidad
 | Nueva Indicación Predicha | Enfermedad de la cavidad nasal |
 | Puntaje de Predicción TxGNN | 0.9975 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 7) |
-| Número de Registros Sanitarios | 7 (vigentes: 1) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 7) |
+| Número de Registros Sanitarios | 7 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -93,11 +93,11 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
-| 20252575 | CETIRIZINA DICLORHIDRATO 5 MG/5 ML + SULFATO DE PSEUDOEFEDRINA 60 MG/5 ML | JARABE | PSEUDOEFEDRINA | Vigente |
-| 20013450 | ROSSFELJARABE | JARABE | PSEUDOEFEDRINA COMBINACIONES | Vencido |
-| 20013677 | ROSSFELL® CAPSULAS | CAPSULA DURA | PSEUDOEFEDRINA COMBINACIONES | Vencido |
-| 20018638 | TYPIREC ANTIGRIPAL | CAPSULA BLANDA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vencido |
-| 20018641 | NIOFEN® FLU FORTE CAPS | CAPSULA BLANDA | IBUPROFENO | Vencido |
+| 20013450 | ROSSFELJARABE | JARABE | PSEUDOEFEDRINA COMBINACIONES | Vigente |
+| 20013677 | ROSSFELL® CAPSULAS | CAPSULA DURA | PSEUDOEFEDRINA COMBINACIONES | Vigente |
+| 20018638 | TYPIREC ANTIGRIPAL | CAPSULA BLANDA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
+| 20018641 | NIOFEN® FLU FORTE CAPS | CAPSULA BLANDA | IBUPROFENO | Vigente |
+| 20018642 | NIOFEN FLU CAPS | CAPSULA BLANDA | IBUPROFENO | Vigente |
 
 Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

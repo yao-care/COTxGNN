@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB01114
 monitor_inn: "Chlorpheniramine"
 predicted_indications: ["nasal cavity disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Clorfeniramina: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). Indicación original: CLORFENAMINA COMBINACIONES"
 ---
 
@@ -51,7 +51,7 @@ Hasta el momento no hay **ningún ensayo clínico** registrado y existen **8 pub
 | Nueva Indicación Predicha | Enfermedad de la cavidad nasal (nasal cavity disease) |
 | Puntaje de Predicción TxGNN | 0.9953 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 17) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 18) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 

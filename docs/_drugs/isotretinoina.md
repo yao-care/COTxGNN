@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00982
 monitor_inn: "Isotretinoin"
 predicted_indications: ["malignant hypertensive renal disease"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Isotretinoina: nueva indicación predicha, Enfermedad renal hipertensiva maligna (malignant hypertensive renal disease) (nivel de evidencia L5). Indicación original: ISOTETRINOINA"
 ---
 
@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Enfermedad renal hipertensiva maligna (malignant hypertensive renal disease) |
 | Puntaje de Predicción TxGNN | 0.9901 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 18) |
-| Número de Registros Sanitarios | 18 (vigentes: 9) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 18) |
+| Número de Registros Sanitarios | 18 (vigentes: 10) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -73,7 +73,7 @@ La enfermedad renal hipertensiva maligna se debe principalmente a elevaciones gr
 | 19970684 | ISOTRETINOINA 20 MG | CAPSULA BLANDA | ISOTETRINOINA | Vigente |
 | 19970685 | ISOTRETINOINA 10 MG | CAPSULA BLANDA | ISOTETRINOINA | Vigente |
 | 19980098 | REYTRIN 20 MG CAPSULA | CAPSULA BLANDA | ISOTETRINOINA | Vigente |
-| 20020357 | ISOFACE 20 MG | CAPSULA BLANDA | ISOTETRINOINA | Vigente |
+| 20020351 | ISOFACE 10 MG | CAPSULA BLANDA | ISOTETRINOINA | Vigente |
 
 Se muestran 5 de 18 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

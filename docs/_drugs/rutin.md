@@ -5,8 +5,8 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 574
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-12-01
-description: "Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 0; además, temporalmente no comercializados: 2)"
+last_modified_at: 2026-12-23
+description: "Rutin: nueva indicación predicha, Enfermedad fibroquística de la mama (nivel de evidencia L5). En Colombia, registros sanitarios del INVIMA: 2 (vigentes: 2)"
 monitor_inn: "rutin"
 predicted_indications: ["breast fibrocystic disease", "apocrine adenosis of breast", "blunt duct adenosis of breast", "benign mammary dysplasia", "vulvovaginal candidiasis", "breast abscess", "fat necrosis of breast", "vaginitis (disease)"]
 ---
@@ -50,8 +50,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Enfermedad fibroquística de la mama |
 | Puntaje de Predicción TxGNN | 0.9974 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Autorizado pero no comercializado (registros: 2) |
-| Número de Registros Sanitarios | 2 (vigentes: 0) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
+| Número de Registros Sanitarios | 2 (vigentes: 2) |
 | Decisión Recomendada | Hold |
 
 <!-- review:begin co-lic-20261201y-rutin-1 -->
@@ -84,8 +84,8 @@ Para la predicción de vaginitis (una indicación secundaria) se recuperaron dos
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
-| 19908281 | SUPRAVITAL | CAPSULA BLANDA | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Temp. no comerc - Vigente |
-| 19942493 | SUPRAVITAL PLUS | CAPSULA BLANDA | MULTIVITAMINAS MAS HIERRO | Temp. no comerc - Vigente |
+| 19908281 | SUPRAVITAL | CAPSULA BLANDA | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Vigente |
+| 19942493 | SUPRAVITAL PLUS | CAPSULA BLANDA | MULTIVITAMINAS MAS HIERRO | Vigente |
 
 Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

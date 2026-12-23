@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 640
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 monitor_inn: "TRAVOPROST"
 predicted_indications: ["visceral calciphylaxis", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "vascular disease", "angiodysplasia of stomach", "blue toe syndrome", "idiopathic spontaneous coronary artery dissection", "lymphangiectasis", "hemangioendothelioma"]
 description: "Travoprost: nueva indicación predicha, Visceral calciphylaxis (nivel de evidencia L5). Indicación original: TRAVOPROST"
@@ -109,7 +109,7 @@ Como contexto, la literatura asociada a otras predicciones se centra en el uso o
 | 19950508 | GLAUCOPROST SOLUCION OFTALMICA | SOLUCION OFTALMICA | TRAVOPROST | Vigente |
 | 20236408 | BRISTRIO® | SOLUCION OFTALMICA | TRAVOPROST | Vigente |
 | 20087519 | FOCUS® | SOLUCION OFTALMICA | TRAVOPROST | Temp. no comerc - Vigente |
-| 20219978 | GLAUCOPROST SOLUCIÓN OFTÁLMICA ESTÉRIL | SOLUCION OFTALMICA | TRAVOPROST | Vencido |
+| 20219978 | GLAUCOPROST SOLUCIÓN OFTÁLMICA ESTÉRIL | SOLUCION OFTALMICA | TRAVOPROST | Temp. no comerc - Vigente |
 
 Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

@@ -5,7 +5,7 @@ layout: default
 title: Azacitidina
 parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 81
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -41,8 +41,8 @@ Nivel de evidencia: **N/A** | Indicaciones predichas: **0**
 | Ítem | Contenido |
 |------|-----------|
 | Indicación Original | AZACITIDINA |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 13) |
-| Número de Registros Sanitarios | 13 (vigentes: 10) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 13) |
+| Número de Registros Sanitarios | 13 (vigentes: 11) |
 
 ---
 

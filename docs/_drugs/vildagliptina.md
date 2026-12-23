@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB04876
 monitor_inn: "Vildagliptin"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Vildagliptina: nueva indicación predicha, Síndrome de extremidad rígida focal (focal stiff limb syndrome) (nivel de evidencia L5). Indicación original: VILDAGLIPTINA"
 ---
 
@@ -51,7 +51,7 @@ Actualmente **no hay ensayos clínicos ni publicaciones** que respalden esta dir
 | Nueva Indicación Predicha | Síndrome de extremidad rígida focal (focal stiff limb syndrome) |
 | Puntaje de Predicción TxGNN | 0.9988 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 17) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 16) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 

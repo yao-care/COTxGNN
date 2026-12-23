@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00363
 monitor_inn: "Clozapine"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "schizophreniform disorder", "bipolar disorder", "major affective disorder", "attention deficit-hyperactivity disorder", "attention deficit hyperactivity disorder, inattentive type", "Malan overgrowth syndrome"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Clozapina: nueva indicación predicha, Trastorno afectivo bipolar maníaco (manic bipolar affective disorder) (nivel de evidencia L2). Indicación original: CLOZAPINA"
 ---
 
@@ -51,8 +51,8 @@ con **1 ensayo clínico** y **20 publicaciones** que respaldan esta dirección.
 | Nueva Indicación Predicha | Trastorno afectivo bipolar maníaco (manic bipolar affective disorder) |
 | Puntaje de Predicción TxGNN | 0.9995 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 6 de 7) |
-| Número de Registros Sanitarios | 7 (vigentes: 6) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 7) |
+| Número de Registros Sanitarios | 7 (vigentes: 5) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -94,7 +94,7 @@ Sin datos de mecanismo, el vínculo mecanístico entre clozapina y la manía bip
 | 20011384 | CLOZAPINA 25 MG TABLETAS | TABLETA | CLOZAPINA | Vigente |
 | 20155337 | CLOZAPINA 100MG TABLETAS | TABLETA | CLOZAPINA | Vigente |
 | 1980471 | LEPONEX ® 25 MG COMPRIMIDOS | COMPRIMIDO | CLOZAPINA | Vigente |
-| 19975977 | CLOZAPINA TABLETAS 25 MG | TABLETA | CLOZAPINA | Vigente |
+| 22511 | LEPONEX ® 100 MG. COMPRIMIDOS | COMPRIMIDO | CLOZAPINA | Vigente |
 
 Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

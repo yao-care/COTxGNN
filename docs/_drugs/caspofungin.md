@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 140
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Caspofungin: nueva indicación predicha, Anomalía de la secreción de gastrina (nivel de evidencia L5). Indicación original: Caspofungina"
 monitor_inn: "caspofungin"
 predicted_indications: ["gastrin secretion abnormality"]
@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **anomalía de la secreci�
 | Nueva Indicación Predicha | Anomalía de la secreción de gastrina |
 | Puntaje de Predicción TxGNN | 0.9944 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 14 de 18) |
-| Número de Registros Sanitarios | 18 (vigentes: 14) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 18) |
+| Número de Registros Sanitarios | 18 (vigentes: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?

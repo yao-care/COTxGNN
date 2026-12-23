@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00331
 monitor_inn: "Metformin"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "thiamine-responsive dysfunction syndrome", "drug-induced localized lipodystrophy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Metformina: nueva indicación predicha, Síndrome de la persona rígida clásico (classic stiff person syndrome) (nivel de evidencia L5). Indicación original: METFORMINA Y SULFONILUREAS"
 ---
 
@@ -78,10 +78,10 @@ Actualmente no hay literatura relacionada disponible.
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19924741 | GLUCOVANCE 500/2.5 MG TABLETAS | TABLETA CUBIERTA CON PELICULA | METFORMINA Y SULFONILUREAS | Vigente |
+| 19926882 | GLUCOPHAGE 1000 MG TABLETAS | TABLETA CUBIERTA CON PELICULA | METFORMINA | Vigente |
 | 19936956 | METFORMINA CLORHIDRATO TABLETAS 850 MG | TABLETA RECUBIERTA | METFORMINA | Vigente |
 | 19941292 | GLUCOPHAGE ® XR TABLETA DE LIBERACION PROLONGADA | TABLETA DE LIBERACION PROLONGADA | METFORMINA | Vigente |
 | 19944665 | METFORMINA CLORHIDRATO 850 MG | TABLETA RECUBIERTA | METFORMINA | Vigente |
-| 19977388 | AMARYL® M 2 MG/500 MG COMPRIMIDOS | TABLETA CUBIERTA CON PELICULA | METFORMINA Y SULFONILUREAS | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

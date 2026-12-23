@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00152
 monitor_inn: "Thiamine"
 predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Tiamina: nueva indicación predicha, Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta (nivel de evidencia L5). Indicación original: MULTIVITAMINAS MAS HIERRO"
 ---
 
@@ -51,7 +51,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden dir
 | Nueva Indicación Predicha | Resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta |
 | Puntaje de Predicción TxGNN | 0.9943 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 17) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 18) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 

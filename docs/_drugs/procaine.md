@@ -5,7 +5,7 @@ parent: Evidencia Moderada (L3-L4)
 nav_order: 536
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 description: "Procaine: nueva indicación predicha, Metahemoglobinemia (nivel de evidencia L4). Indicación original: Procaína"
 monitor_inn: "procaine"
 predicted_indications: ["methemoglobinemia", "methemoglobinemia, alpha type", "Tourette syndrome", "anaphylaxis", "methemoglobin reductase deficiency", "hyperthyroidism", "fibromyalgia", "tendinitis", "myositis fibrosa", "idiopathic granulomatous myositis"]
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectiva para **metahemoglobinemia**, pe
 | Nueva Indicación Predicha | Metahemoglobinemia |
 | Puntaje de Predicción TxGNN | 0.9950 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 6 de 7) |
-| Número de Registros Sanitarios | 7 (vigentes: 6) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 7) |
+| Número de Registros Sanitarios | 7 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -91,11 +91,11 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
+| 19942493 | SUPRAVITAL PLUS | CAPSULA BLANDA | MULTIVITAMINAS MAS HIERRO | Vigente |
 | 19989473 | VERSENIKCAINA 1%. | SOLUCION INYECTABLE | PROCAINA | Vigente |
 | 19996990 | VERSENIKCAINA® 2% | SOLUCION INYECTABLE | PROCAINA | Vigente |
 | 20013866 | PROCAINA INYECTABLE AL 1% | SOLUCION INYECTABLE | PROCAINA | Vigente |
 | 20026717 | SATYA®AL 1% | SOLUCION INYECTABLE | PROCAINA | Vigente |
-| 20061114 | PROCAINA AL 1% SOLUCION INYECTABLE | SOLUCION INYECTABLE | PROCAINA | Vigente |
 
 Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

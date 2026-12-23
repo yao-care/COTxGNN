@@ -28,7 +28,7 @@
     "l": "L1",
     "i": "Linfoma de células del manto",
     "lt": 18,
-    "lv": 12,
+    "lv": 11,
     "r": 2,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
@@ -39,7 +39,7 @@
     "l": "L1",
     "i": "mantle cell lymphoma",
     "lt": 18,
-    "lv": 12,
+    "lv": 11,
     "r": 5,
     "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
     "x": 0
@@ -171,7 +171,7 @@
     "l": "L1",
     "i": "Trastorno de Cefalea",
     "lt": 11,
-    "lv": 5,
+    "lv": 6,
     "r": 4,
     "rs": "Eliminado: \"y gestionar un registro sanitario, ya que todos los vigentes están cancelados\"",
     "x": 0
@@ -270,7 +270,7 @@
     "l": "L2",
     "i": "Infección por VIH",
     "lt": 0,
-    "lv": 18,
+    "lv": 19,
     "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
@@ -314,7 +314,7 @@
     "l": "L2",
     "i": "Trastorno afectivo bipolar maníaco",
     "lt": 7,
-    "lv": 6,
+    "lv": 5,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
@@ -402,7 +402,7 @@
     "l": "L2",
     "i": "Acné",
     "lt": 0,
-    "lv": 18,
+    "lv": 19,
     "r": 5,
     "rs": "Eliminado: \"La lista puede ser parcial.\"",
     "x": 0
@@ -534,7 +534,7 @@
     "l": "L2",
     "i": "Trastorno de migraña",
     "lt": 0,
-    "lv": 20,
+    "lv": 19,
     "r": 0,
     "rs": "",
     "x": null
@@ -1012,7 +1012,7 @@
     "l": "L4",
     "i": "HIV infectious disease",
     "lt": 18,
-    "lv": 15,
+    "lv": 14,
     "r": 2,
     "rs": "Eliminado: \"los registros en Colombia están cancelados y\"",
     "x": 0
@@ -1309,7 +1309,7 @@
     "l": "L4",
     "i": "methemoglobinemia",
     "lt": 7,
-    "lv": 6,
+    "lv": 7,
     "r": 3,
     "rs": "«Además, no existen ensayos clínicos, el único registro sanit…» → «Además, no existen ensayos clínicos y…",
     "x": 0
@@ -1342,7 +1342,7 @@
     "l": "L4",
     "i": "simian immunodeficiency virus infection",
     "lt": 5,
-    "lv": 3,
+    "lv": 2,
     "r": 3,
     "rs": "Eliminado: \"Aclarar el estado real de comercialización en Colombia, ya que los registros cancelados podrían…",
     "x": 0
@@ -1419,7 +1419,7 @@
     "l": "L4",
     "i": "Enfermedad renal hipertensiva maligna",
     "lt": 0,
-    "lv": 16,
+    "lv": 15,
     "r": 3,
     "rs": "„confirmar si existe algún producto vigente“ → confirmar el estado actual; Resumen rápido y tabla",
     "x": 0
@@ -1462,8 +1462,8 @@
   "by_level": {
    "L5": 673
   },
-  "with_current": 662,
-  "none_current": 11,
+  "with_current": 665,
+  "none_current": 8,
   "without_data": 130,
   "with_reviews": 604,
   "rows": [
@@ -1743,6 +1743,17 @@
     "x": null
    },
    {
+    "t": "Amlodipine",
+    "u": "/drugs/amlodipine/",
+    "l": "L5",
+    "i": "Infarto del tronco encefálico",
+    "lt": 0,
+    "lv": 19,
+    "r": 4,
+    "rs": "Composición de los registros sanitarios corregida: amlodipino solo y en combinación (no solo con valsartán)",
+    "x": 0
+   },
+   {
     "t": "Arginina",
     "u": "/drugs/arginina/",
     "l": "L5",
@@ -1751,6 +1762,28 @@
     "lv": 19,
     "r": 4,
     "rs": "description: «AMINOACIDOS» → «No consta en los datos locales»",
+    "x": 0
+   },
+   {
+    "t": "Dexametasona",
+    "u": "/drugs/dexametasona/",
+    "l": "L5",
+    "i": "alopecia mucinosa",
+    "lt": 0,
+    "lv": 19,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
+    "t": "Dexamethasone",
+    "u": "/drugs/dexamethasone/",
+    "l": "L5",
+    "i": "alopecia mucinosa",
+    "lt": 0,
+    "lv": 19,
+    "r": 7,
+    "rs": "formas disponibles: también inyectables, orales y tópicas",
     "x": 0
    },
    {
@@ -1774,28 +1807,6 @@
     "r": 0,
     "rs": "",
     "x": null
-   },
-   {
-    "t": "Ezetimiba",
-    "u": "/drugs/ezetimiba/",
-    "l": "L5",
-    "i": "Deficiencia de la proteína de transferencia de ésteres de colesterol",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "cholesterol-ester transfer protein deficiency",
-    "lt": 0,
-    "lv": 19,
-    "r": 2,
-    "rs": "Eliminado: \"La lista puede ser parcial.\"",
-    "x": 0
    },
    {
     "t": "Fexofenadina",
@@ -1908,6 +1919,17 @@
     "x": null
    },
    {
+    "t": "Levonorgestrel Micronizado",
+    "u": "/drugs/levonorgestrel-micronizado/",
+    "l": "L5",
+    "i": "acné",
+    "lt": 0,
+    "lv": 19,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
     "t": "Meloxicam",
     "u": "/drugs/meloxicam/",
     "l": "L5",
@@ -1961,6 +1983,17 @@
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
+   },
+   {
+    "t": "Olmesartan",
+    "u": "/drugs/olmesartan/",
+    "l": "L5",
+    "i": "Prinzmetal angina",
+    "lt": 0,
+    "lv": 19,
+    "r": 4,
+    "rs": "Eliminado: \"Análisis de la viabilidad comercial dado el estado cancelado del registro\"",
+    "x": 0
    },
    {
     "t": "Pregabalin",
@@ -2040,6 +2073,17 @@
     "x": null
    },
    {
+    "t": "Tramadol",
+    "u": "/drugs/tramadol/",
+    "l": "L5",
+    "i": "acromesomelic dysplasia, Hunter-Thompson type",
+    "lt": 0,
+    "lv": 19,
+    "r": 3,
+    "rs": "Eliminado: \"ya que los 3 registros están cancelados\"",
+    "x": 0
+   },
+   {
     "t": "Treonina",
     "u": "/drugs/treonina/",
     "l": "L5",
@@ -2070,17 +2114,6 @@
     "lv": 18,
     "r": 4,
     "rs": "formas registradas: también solución para inhalación",
-    "x": 0
-   },
-   {
-    "t": "Amlodipine",
-    "u": "/drugs/amlodipine/",
-    "l": "L5",
-    "i": "Infarto del tronco encefálico",
-    "lt": 0,
-    "lv": 18,
-    "r": 4,
-    "rs": "Composición de los registros sanitarios corregida: amlodipino solo y en combinación (no solo con valsartán)",
     "x": 0
    },
    {
@@ -2139,6 +2172,28 @@
     "x": 0
    },
    {
+    "t": "Chlorpheniramine",
+    "u": "/drugs/chlorpheniramine/",
+    "l": "L5",
+    "i": "enfermedad de la cavidad nasal",
+    "lt": 0,
+    "lv": 18,
+    "r": 4,
+    "rs": "description: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales»",
+    "x": 0
+   },
+   {
+    "t": "Cianocobalamina",
+    "u": "/drugs/cianocobalamina/",
+    "l": "L5",
+    "i": "Enfermedad del metabolismo de la biotina",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
     "t": "Clarithromycin",
     "u": "/drugs/clarithromycin/",
     "l": "L5",
@@ -2159,6 +2214,28 @@
     "r": 2,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
+   },
+   {
+    "t": "Clorfeniramina",
+    "u": "/drugs/clorfeniramina/",
+    "l": "L5",
+    "i": "Enfermedad de la cavidad nasal",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+    "x": null
+   },
+   {
+    "t": "Cyanocobalamin",
+    "u": "/drugs/cyanocobalamin/",
+    "l": "L5",
+    "i": "biotin metabolic disease",
+    "lt": 0,
+    "lv": 18,
+    "r": 4,
+    "rs": "„se comercializó“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla",
+    "x": 0
    },
    {
     "t": "Desonida",
@@ -2183,28 +2260,6 @@
     "x": 0
    },
    {
-    "t": "Dexametasona",
-    "u": "/drugs/dexametasona/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 0,
-    "lv": 18,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Dexamethasone",
-    "u": "/drugs/dexamethasone/",
-    "l": "L5",
-    "i": "alopecia mucinosa",
-    "lt": 0,
-    "lv": 18,
-    "r": 7,
-    "rs": "formas disponibles: también inyectables, orales y tópicas",
-    "x": 0
-   },
-   {
     "t": "Ethinylestradiol",
     "u": "/drugs/ethinylestradiol/",
     "l": "L5",
@@ -2225,6 +2280,28 @@
     "r": 2,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
+   },
+   {
+    "t": "Ezetimiba",
+    "u": "/drugs/ezetimiba/",
+    "l": "L5",
+    "i": "Deficiencia de la proteína de transferencia de ésteres de colesterol",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "cholesterol-ester transfer protein deficiency",
+    "lt": 0,
+    "lv": 18,
+    "r": 2,
+    "rs": "Eliminado: \"La lista puede ser parcial.\"",
+    "x": 0
    },
    {
     "t": "Fluconazol",
@@ -2275,17 +2352,6 @@
     "u": "/drugs/levofloxacina/",
     "l": "L5",
     "i": "queratoconjuntivitis epitelial punteada",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Levonorgestrel Micronizado",
-    "u": "/drugs/levonorgestrel-micronizado/",
-    "l": "L5",
-    "i": "acné",
     "lt": 0,
     "lv": 18,
     "r": 2,
@@ -2359,39 +2425,6 @@
     "x": 0
    },
    {
-    "t": "Olanzapina",
-    "u": "/drugs/olanzapina/",
-    "l": "L5",
-    "i": "Tortícolis paroxística benigna de la infancia",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Olanzapine",
-    "u": "/drugs/olanzapine/",
-    "l": "L5",
-    "i": "benign paroxysmal torticollis of infancy",
-    "lt": 0,
-    "lv": 18,
-    "r": 2,
-    "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
-    "x": 0
-   },
-   {
-    "t": "Olmesartan",
-    "u": "/drugs/olmesartan/",
-    "l": "L5",
-    "i": "Prinzmetal angina",
-    "lt": 0,
-    "lv": 18,
-    "r": 4,
-    "rs": "Eliminado: \"Análisis de la viabilidad comercial dado el estado cancelado del registro\"",
-    "x": 0
-   },
-   {
     "t": "Rifaximin",
     "u": "/drugs/rifaximin/",
     "l": "L5",
@@ -2447,6 +2480,17 @@
     "x": 0
    },
    {
+    "t": "Tiamina",
+    "u": "/drugs/tiamina/",
+    "l": "L5",
+    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+    "lt": 0,
+    "lv": 18,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Tirosina",
     "u": "/drugs/tirosina/",
     "l": "L5",
@@ -2458,17 +2502,6 @@
     "x": null
    },
    {
-    "t": "Tramadol",
-    "u": "/drugs/tramadol/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Hunter-Thompson type",
-    "lt": 0,
-    "lv": 18,
-    "r": 3,
-    "rs": "Eliminado: \"ya que los 3 registros están cancelados\"",
-    "x": 0
-   },
-   {
     "t": "Alanina",
     "u": "/drugs/alanina/",
     "l": "L5",
@@ -2478,6 +2511,17 @@
     "r": 0,
     "rs": "",
     "x": null
+   },
+   {
+    "t": "Ascorbic Acid",
+    "u": "/drugs/ascorbic-acid/",
+    "l": "L5",
+    "i": "Malformación esofágica no sindrómica",
+    "lt": 0,
+    "lv": 17,
+    "r": 4,
+    "rs": "Eliminado: \"La lista puede ser parcial.\"",
+    "x": 0
    },
    {
     "t": "Bisoprolol",
@@ -2502,26 +2546,59 @@
     "x": null
    },
    {
-    "t": "Chlorpheniramine",
-    "u": "/drugs/chlorpheniramine/",
+    "t": "Cholecalciferol",
+    "u": "/drugs/cholecalciferol/",
     "l": "L5",
-    "i": "enfermedad de la cavidad nasal",
+    "i": "acromesomelic dysplasia, Campailla Martinelli type",
     "lt": 0,
     "lv": 17,
     "r": 4,
-    "rs": "description: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales»",
+    "rs": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
     "x": 0
    },
    {
-    "t": "Clorfeniramina",
-    "u": "/drugs/clorfeniramina/",
+    "t": "Ciprofloxacin",
+    "u": "/drugs/ciprofloxacin/",
     "l": "L5",
-    "i": "Enfermedad de la cavidad nasal",
+    "i": "esclerodermia difusa",
+    "lt": 0,
+    "lv": 17,
+    "r": 5,
+    "rs": "„registros vigentes en forma de solución inyectable“ → varias formas en los datos del INVIMA; estado en el…",
+    "x": 0
+   },
+   {
+    "t": "Ciprofloxacina",
+    "u": "/drugs/ciprofloxacina/",
+    "l": "L5",
+    "i": "esclerodermia difusa",
+    "lt": 0,
+    "lv": 17,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
+    "t": "Colecalciferol",
+    "u": "/drugs/colecalciferol/",
+    "l": "L5",
+    "i": "Displasia acromesomélica tipo Campailla-Martinelli",
     "lt": 0,
     "lv": 17,
     "r": 2,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
     "x": null
+   },
+   {
+    "t": "Dienogest",
+    "u": "/drugs/dienogest/",
+    "l": "L5",
+    "i": "amenorrhea (disease)",
+    "lt": 0,
+    "lv": 17,
+    "r": 3,
+    "rs": "Eliminado: \"dado que no hay registro vigente\"",
+    "x": 0
    },
    {
     "t": "Naphazoline",
@@ -2557,6 +2634,28 @@
     "x": null
    },
    {
+    "t": "Olanzapina",
+    "u": "/drugs/olanzapina/",
+    "l": "L5",
+    "i": "Tortícolis paroxística benigna de la infancia",
+    "lt": 0,
+    "lv": 17,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
+    "t": "Olanzapine",
+    "u": "/drugs/olanzapine/",
+    "l": "L5",
+    "i": "benign paroxysmal torticollis of infancy",
+    "lt": 0,
+    "lv": 17,
+    "r": 2,
+    "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
+    "x": 0
+   },
+   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -2565,28 +2664,6 @@
     "lv": 17,
     "r": 5,
     "rs": "Eliminado: «o la necesidad de un nuevo registro»",
-    "x": 0
-   },
-   {
-    "t": "Quetiapina Fumarato",
-    "u": "/drugs/quetiapina-fumarato/",
-    "l": "L5",
-    "i": "Distrofia retiniana con o sin anomalías extraoculares",
-    "lt": 0,
-    "lv": 17,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Quetiapine",
-    "u": "/drugs/quetiapine/",
-    "l": "L5",
-    "i": "retinal dystrophy with or without extraocular anomalies",
-    "lt": 0,
-    "lv": 17,
-    "r": 4,
-    "rs": "«el único registro sanitario colombiano disponible» → «los registros sanitarios colombianos»",
     "x": 0
    },
    {
@@ -2634,58 +2711,36 @@
     "x": 0
    },
    {
-    "t": "Tiamina",
-    "u": "/drugs/tiamina/",
+    "t": "Dextromethorphan",
+    "u": "/drugs/dextromethorphan/",
     "l": "L5",
-    "i": "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta",
+    "i": "nasal cavity disease",
     "lt": 0,
-    "lv": 17,
+    "lv": 16,
+    "r": 2,
+    "rs": "Eliminado: \"y el único registro sanitario en Colombia está cancelado\"",
+    "x": 0
+   },
+   {
+    "t": "Dextrometorfano",
+    "u": "/drugs/dextrometorfano/",
+    "l": "L5",
+    "i": "Enfermedad de la cavidad nasal",
+    "lt": 0,
+    "lv": 16,
     "r": 0,
     "rs": "",
     "x": null
    },
    {
-    "t": "Vildagliptin",
-    "u": "/drugs/vildagliptin/",
+    "t": "Meropenem",
+    "u": "/drugs/meropenem/",
     "l": "L5",
-    "i": "focal stiff limb syndrome",
-    "lt": 0,
-    "lv": 17,
-    "r": 3,
-    "rs": "Eliminado: \"dado que el registro sanitario está cancelado\"",
-    "x": 0
-   },
-   {
-    "t": "Vildagliptina",
-    "u": "/drugs/vildagliptina/",
-    "l": "L5",
-    "i": "Síndrome de extremidad rígida focal",
-    "lt": 0,
-    "lv": 17,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
-    "x": null
-   },
-   {
-    "t": "Ascorbic Acid",
-    "u": "/drugs/ascorbic-acid/",
-    "l": "L5",
-    "i": "Malformación esofágica no sindrómica",
-    "lt": 0,
+    "i": "Artritis bacteriana",
+    "lt": 17,
     "lv": 16,
-    "r": 4,
-    "rs": "Eliminado: \"La lista puede ser parcial.\"",
-    "x": 0
-   },
-   {
-    "t": "Dienogest",
-    "u": "/drugs/dienogest/",
-    "l": "L5",
-    "i": "amenorrhea (disease)",
-    "lt": 0,
-    "lv": 16,
-    "r": 3,
-    "rs": "Eliminado: \"dado que no hay registro vigente\"",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -2711,28 +2766,6 @@
     "x": 0
    },
    {
-    "t": "Omeprazol",
-    "u": "/drugs/omeprazol/",
-    "l": "L5",
-    "i": "Obstrucción duodenal",
-    "lt": 0,
-    "lv": 16,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Omeprazole",
-    "u": "/drugs/omeprazole/",
-    "l": "L5",
-    "i": "duodenal obstruction",
-    "lt": 0,
-    "lv": 16,
-    "r": 3,
-    "rs": "Eliminado: \"ya que los dos registros sanitarios están cancelados\"",
-    "x": 0
-   },
-   {
     "t": "Paclitaxel",
     "u": "/drugs/paclitaxel/",
     "l": "L5",
@@ -2744,6 +2777,39 @@
     "x": 0
    },
    {
+    "t": "Quetiapina Fumarato",
+    "u": "/drugs/quetiapina-fumarato/",
+    "l": "L5",
+    "i": "Distrofia retiniana con o sin anomalías extraoculares",
+    "lt": 0,
+    "lv": 16,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
+    "t": "Quetiapine",
+    "u": "/drugs/quetiapine/",
+    "l": "L5",
+    "i": "retinal dystrophy with or without extraocular anomalies",
+    "lt": 0,
+    "lv": 16,
+    "r": 4,
+    "rs": "«el único registro sanitario colombiano disponible» → «los registros sanitarios colombianos»",
+    "x": 0
+   },
+   {
+    "t": "Retinol",
+    "u": "/drugs/retinol/",
+    "l": "L5",
+    "i": "Deficiencia congénita de protrombina",
+    "lt": 0,
+    "lv": 16,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Tamsulosin",
     "u": "/drugs/tamsulosin/",
     "l": "L5",
@@ -2752,6 +2818,39 @@
     "lv": 16,
     "r": 3,
     "rs": "Eliminado: \"Evaluar si, dado el estado cancelado del registro, existe una presentación vigente de tamsulosina…",
+    "x": 0
+   },
+   {
+    "t": "Vildagliptin",
+    "u": "/drugs/vildagliptin/",
+    "l": "L5",
+    "i": "focal stiff limb syndrome",
+    "lt": 0,
+    "lv": 16,
+    "r": 3,
+    "rs": "Eliminado: \"dado que el registro sanitario está cancelado\"",
+    "x": 0
+   },
+   {
+    "t": "Vildagliptina",
+    "u": "/drugs/vildagliptina/",
+    "l": "L5",
+    "i": "Síndrome de extremidad rígida focal",
+    "lt": 0,
+    "lv": 16,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
+    "x": null
+   },
+   {
+    "t": "Vitamin A",
+    "u": "/drugs/vitamin-a/",
+    "l": "L5",
+    "i": "congenital prothrombin deficiency",
+    "lt": 0,
+    "lv": 16,
+    "r": 3,
+    "rs": "formas de vitamina A: no solo cápsulas",
     "x": 0
    },
    {
@@ -2766,28 +2865,6 @@
     "x": 0
    },
    {
-    "t": "Ciprofloxacin",
-    "u": "/drugs/ciprofloxacin/",
-    "l": "L5",
-    "i": "esclerodermia difusa",
-    "lt": 0,
-    "lv": 15,
-    "r": 5,
-    "rs": "„registros vigentes en forma de solución inyectable“ → varias formas en los datos del INVIMA; estado en el…",
-    "x": 0
-   },
-   {
-    "t": "Ciprofloxacina",
-    "u": "/drugs/ciprofloxacina/",
-    "l": "L5",
-    "i": "esclerodermia difusa",
-    "lt": 0,
-    "lv": 15,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
     "t": "Clortalidona",
     "u": "/drugs/clortalidona/",
     "l": "L5",
@@ -2795,17 +2872,6 @@
     "lt": 16,
     "lv": 15,
     "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Deferasirox Micronizado",
-    "u": "/drugs/deferasirox-micronizado/",
-    "l": "L5",
-    "i": "Infección por VIH",
-    "lt": 18,
-    "lv": 15,
-    "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
    },
@@ -2819,6 +2885,17 @@
     "r": 0,
     "rs": "",
     "x": null
+   },
+   {
+    "t": "Folic Acid",
+    "u": "/drugs/folic-acid/",
+    "l": "L5",
+    "i": "biotin metabolic disease",
+    "lt": 0,
+    "lv": 15,
+    "r": 4,
+    "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
+    "x": 0
    },
    {
     "t": "Levetiracetam",
@@ -2843,17 +2920,6 @@
     "x": null
    },
    {
-    "t": "Meropenem",
-    "u": "/drugs/meropenem/",
-    "l": "L5",
-    "i": "Artritis bacteriana",
-    "lt": 17,
-    "lv": 15,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
     "t": "Moxifloxacin",
     "u": "/drugs/moxifloxacin/",
     "l": "L5",
@@ -2865,14 +2931,25 @@
     "x": 0
    },
    {
-    "t": "Simvastatin",
-    "u": "/drugs/simvastatin/",
+    "t": "Omeprazol",
+    "u": "/drugs/omeprazol/",
     "l": "L5",
-    "i": "brain stem infarction",
+    "i": "Obstrucción duodenal",
     "lt": 0,
     "lv": 15,
     "r": 2,
-    "rs": "«Sin embargo, es un uso ya establecido, el único registro san…» → «Sin embargo, es un uso ya establecido y…",
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
+    "t": "Omeprazole",
+    "u": "/drugs/omeprazole/",
+    "l": "L5",
+    "i": "duodenal obstruction",
+    "lt": 0,
+    "lv": 15,
+    "r": 3,
+    "rs": "Eliminado: \"ya que los dos registros sanitarios están cancelados\"",
     "x": 0
    },
    {
@@ -2898,17 +2975,6 @@
     "x": 0
    },
    {
-    "t": "Caspofungin",
-    "u": "/drugs/caspofungin/",
-    "l": "L5",
-    "i": "gastrin secretion abnormality",
-    "lt": 18,
-    "lv": 14,
-    "r": 3,
-    "rs": "Eliminado: \"dado que no hay registros vigentes\"",
-    "x": 0
-   },
-   {
     "t": "Codeina",
     "u": "/drugs/codeina/",
     "l": "L5",
@@ -2931,25 +2997,14 @@
     "x": 0
    },
    {
-    "t": "Dextromethorphan",
-    "u": "/drugs/dextromethorphan/",
+    "t": "Deferasirox Micronizado",
+    "u": "/drugs/deferasirox-micronizado/",
     "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 0,
+    "i": "Infección por VIH",
+    "lt": 18,
     "lv": 14,
-    "r": 2,
-    "rs": "Eliminado: \"y el único registro sanitario en Colombia está cancelado\"",
-    "x": 0
-   },
-   {
-    "t": "Dextrometorfano",
-    "u": "/drugs/dextrometorfano/",
-    "l": "L5",
-    "i": "Enfermedad de la cavidad nasal",
-    "lt": 0,
-    "lv": 14,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
    },
    {
@@ -3005,6 +3060,17 @@
     "lv": 14,
     "r": 3,
     "rs": "Número de registros vigentes: 3 → 14",
+    "x": 0
+   },
+   {
+    "t": "Simvastatin",
+    "u": "/drugs/simvastatin/",
+    "l": "L5",
+    "i": "brain stem infarction",
+    "lt": 0,
+    "lv": 14,
+    "r": 2,
+    "rs": "«Sin embargo, es un uso ya establecido, el único registro san…» → «Sin embargo, es un uso ya establecido y…",
     "x": 0
    },
    {
@@ -3093,50 +3159,6 @@
     "lv": 13,
     "r": 3,
     "rs": "Número de registros vigentes: 7 → 12",
-    "x": 0
-   },
-   {
-    "t": "Cholecalciferol",
-    "u": "/drugs/cholecalciferol/",
-    "l": "L5",
-    "i": "acromesomelic dysplasia, Campailla Martinelli type",
-    "lt": 0,
-    "lv": 13,
-    "r": 4,
-    "rs": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
-    "x": 0
-   },
-   {
-    "t": "Cianocobalamina",
-    "u": "/drugs/cianocobalamina/",
-    "l": "L5",
-    "i": "Enfermedad del metabolismo de la biotina",
-    "lt": 0,
-    "lv": 13,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
-    "t": "Colecalciferol",
-    "u": "/drugs/colecalciferol/",
-    "l": "L5",
-    "i": "Displasia acromesomélica tipo Campailla-Martinelli",
-    "lt": 0,
-    "lv": 13,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL",
-    "x": null
-   },
-   {
-    "t": "Cyanocobalamin",
-    "u": "/drugs/cyanocobalamin/",
-    "l": "L5",
-    "i": "biotin metabolic disease",
-    "lt": 0,
-    "lv": 13,
-    "r": 4,
-    "rs": "„se comercializó“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla",
     "x": 0
    },
    {
@@ -3283,6 +3305,17 @@
     "x": 0
    },
    {
+    "t": "Caspofungin",
+    "u": "/drugs/caspofungin/",
+    "l": "L5",
+    "i": "gastrin secretion abnormality",
+    "lt": 18,
+    "lv": 12,
+    "r": 3,
+    "rs": "Eliminado: \"dado que no hay registros vigentes\"",
+    "x": 0
+   },
+   {
     "t": "Dexmedetomidine",
     "u": "/drugs/dexmedetomidine/",
     "l": "L5",
@@ -3360,6 +3393,17 @@
     "x": null
    },
    {
+    "t": "Glycerin",
+    "u": "/drugs/glycerin/",
+    "l": "L5",
+    "i": "Síndrome de la cauda equina",
+    "lt": 13,
+    "lv": 12,
+    "r": 3,
+    "rs": "Número de registros vigentes: 4 → 10",
+    "x": 0
+   },
+   {
     "t": "Pirfenidone",
     "u": "/drugs/pirfenidone/",
     "l": "L5",
@@ -3369,17 +3413,6 @@
     "r": 5,
     "rs": "Eliminado: «(motivo de la cancelación y posibilidad de nuevo registro)»",
     "x": 0
-   },
-   {
-    "t": "Retinol",
-    "u": "/drugs/retinol/",
-    "l": "L5",
-    "i": "Deficiencia congénita de protrombina",
-    "lt": 0,
-    "lv": 12,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Spironolactone",
@@ -3393,6 +3426,17 @@
     "x": 0
    },
    {
+    "t": "Ticagrelor",
+    "u": "/drugs/ticagrelor/",
+    "l": "L5",
+    "i": "intracranial arteriosclerosis",
+    "lt": 20,
+    "lv": 12,
+    "r": 3,
+    "rs": "Eliminado: \"Confirmar la situación regulatoria: los tres registros están cancelados\"",
+    "x": 0
+   },
+   {
     "t": "Trastuzumab",
     "u": "/drugs/trastuzumab/",
     "l": "L5",
@@ -3401,17 +3445,6 @@
     "lv": 12,
     "r": 3,
     "rs": "Eliminado: \"que en Colombia contó con registros sanitarios para presentaciones de trastuzumab solo y en…",
-    "x": 0
-   },
-   {
-    "t": "Vitamin A",
-    "u": "/drugs/vitamin-a/",
-    "l": "L5",
-    "i": "congenital prothrombin deficiency",
-    "lt": 0,
-    "lv": 12,
-    "r": 3,
-    "rs": "formas de vitamina A: no solo cápsulas",
     "x": 0
    },
    {
@@ -3492,26 +3525,15 @@
     "x": 0
    },
    {
-    "t": "Empagliflozin",
-    "u": "/drugs/empagliflozin/",
+    "t": "Diphenhydramine",
+    "u": "/drugs/diphenhydramine/",
     "l": "L5",
-    "i": "Síndrome de la persona rígida clásico",
+    "i": "Conjuntivitis rosácea",
     "lt": 12,
     "lv": 11,
     "r": 2,
-    "rs": "Eliminado: \"Los registros disponibles pueden ser parciales.\"",
+    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
-   },
-   {
-    "t": "Empagliflozina",
-    "u": "/drugs/empagliflozina/",
-    "l": "L5",
-    "i": "Síndrome de la persona rígida clásico",
-    "lt": 12,
-    "lv": 11,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
    },
    {
     "t": "Formoterol",
@@ -3534,17 +3556,6 @@
     "r": 0,
     "rs": "",
     "x": null
-   },
-   {
-    "t": "Glycerin",
-    "u": "/drugs/glycerin/",
-    "l": "L5",
-    "i": "Síndrome de la cauda equina",
-    "lt": 13,
-    "lv": 11,
-    "r": 3,
-    "rs": "Número de registros vigentes: 4 → 10",
-    "x": 0
    },
    {
     "t": "Ivermectin",
@@ -3613,17 +3624,6 @@
     "x": null
    },
    {
-    "t": "Ticagrelor",
-    "u": "/drugs/ticagrelor/",
-    "l": "L5",
-    "i": "intracranial arteriosclerosis",
-    "lt": 20,
-    "lv": 11,
-    "r": 3,
-    "rs": "Eliminado: \"Confirmar la situación regulatoria: los tres registros están cancelados\"",
-    "x": 0
-   },
-   {
     "t": "Treprostinil",
     "u": "/drugs/treprostinil/",
     "l": "L5",
@@ -3657,17 +3657,6 @@
     "x": null
    },
    {
-    "t": "Diphenhydramine",
-    "u": "/drugs/diphenhydramine/",
-    "l": "L5",
-    "i": "Conjuntivitis rosácea",
-    "lt": 12,
-    "lv": 10,
-    "r": 2,
-    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
-    "x": 0
-   },
-   {
     "t": "Duloxetine",
     "u": "/drugs/duloxetine/",
     "l": "L5",
@@ -3677,6 +3666,28 @@
     "r": 3,
     "rs": "Número de registros vigentes: 2 → 10",
     "x": 0
+   },
+   {
+    "t": "Empagliflozin",
+    "u": "/drugs/empagliflozin/",
+    "l": "L5",
+    "i": "Síndrome de la persona rígida clásico",
+    "lt": 12,
+    "lv": 10,
+    "r": 2,
+    "rs": "Eliminado: \"Los registros disponibles pueden ser parciales.\"",
+    "x": 0
+   },
+   {
+    "t": "Empagliflozina",
+    "u": "/drugs/empagliflozina/",
+    "l": "L5",
+    "i": "Síndrome de la persona rígida clásico",
+    "lt": 12,
+    "lv": 10,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
    },
    {
     "t": "Enoxaparin",
@@ -3690,36 +3701,25 @@
     "x": 0
    },
    {
-    "t": "Folic Acid",
-    "u": "/drugs/folic-acid/",
+    "t": "Isotretinoin",
+    "u": "/drugs/isotretinoin/",
     "l": "L5",
-    "i": "biotin metabolic disease",
-    "lt": 0,
+    "i": "enfermedad renal hipertensiva maligna",
+    "lt": 18,
     "lv": 10,
-    "r": 4,
-    "rs": "Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido)",
+    "r": 2,
+    "rs": "3 registros (la lista puede ser parcial) → sin cifra fija",
     "x": 0
    },
    {
-    "t": "Haloperidol",
-    "u": "/drugs/haloperidol/",
+    "t": "Isotretinoina",
+    "u": "/drugs/isotretinoina/",
     "l": "L5",
-    "i": "congenital disorder of glycosylation with defective fucosylation",
-    "lt": 13,
+    "i": "Enfermedad renal hipertensiva maligna",
+    "lt": 18,
     "lv": 10,
-    "r": 1,
-    "rs": "Eliminado: \"Los datos pueden ser parciales.\"",
-    "x": 0
-   },
-   {
-    "t": "Haloperidol Micronizado",
-    "u": "/drugs/haloperidol-micronizado/",
-    "l": "L5",
-    "i": "trastorno congénito de la glicosilación con fucosilación defectuosa",
-    "lt": 13,
-    "lv": 10,
-    "r": 0,
-    "rs": "",
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
    },
    {
@@ -3866,25 +3866,25 @@
     "x": 0
    },
    {
-    "t": "Isotretinoin",
-    "u": "/drugs/isotretinoin/",
+    "t": "Haloperidol",
+    "u": "/drugs/haloperidol/",
     "l": "L5",
-    "i": "enfermedad renal hipertensiva maligna",
-    "lt": 18,
+    "i": "congenital disorder of glycosylation with defective fucosylation",
+    "lt": 13,
     "lv": 9,
-    "r": 2,
-    "rs": "3 registros (la lista puede ser parcial) → sin cifra fija",
+    "r": 1,
+    "rs": "Eliminado: \"Los datos pueden ser parciales.\"",
     "x": 0
    },
    {
-    "t": "Isotretinoina",
-    "u": "/drugs/isotretinoina/",
+    "t": "Haloperidol Micronizado",
+    "u": "/drugs/haloperidol-micronizado/",
     "l": "L5",
-    "i": "Enfermedad renal hipertensiva maligna",
-    "lt": 18,
+    "i": "trastorno congénito de la glicosilación con fucosilación defectuosa",
+    "lt": 13,
     "lv": 9,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "r": 0,
+    "rs": "",
     "x": null
    },
    {
@@ -4108,28 +4108,6 @@
     "x": 0
    },
    {
-    "t": "Topiramate",
-    "u": "/drugs/topiramate/",
-    "l": "L5",
-    "i": "trigeminal nerve neoplasm",
-    "lt": 9,
-    "lv": 8,
-    "r": 4,
-    "rs": "«su único registro sanitario en Colombia (TOPAMAC® 100 mg tabletas)…» → «el registro sanitario de TOPAMAC®…",
-    "x": 0
-   },
-   {
-    "t": "Topiramato",
-    "u": "/drugs/topiramato/",
-    "l": "L5",
-    "i": "Neoplasia del nervio trigémino",
-    "lt": 9,
-    "lv": 8,
-    "r": 2,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": null
-   },
-   {
     "t": "Vitamin E",
     "u": "/drugs/vitamin-e/",
     "l": "L5",
@@ -4161,6 +4139,17 @@
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": null
+   },
+   {
+    "t": "Brivaracetam",
+    "u": "/drugs/brivaracetam/",
+    "l": "L5",
+    "i": "Deficiencia de beta-cetotiolasa",
+    "lt": 8,
+    "lv": 7,
+    "r": 1,
+    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
+    "x": 0
    },
    {
     "t": "Cabazitaxel",
@@ -4240,17 +4229,6 @@
     "x": 0
    },
    {
-    "t": "Methylphenidate",
-    "u": "/drugs/methylphenidate/",
-    "l": "L5",
-    "i": "faciodigitogenital syndrome",
-    "lt": 7,
-    "lv": 7,
-    "r": 4,
-    "rs": "Eliminado: \"registros están cancelados\"",
-    "x": 0
-   },
-   {
     "t": "Methylprednisolone",
     "u": "/drugs/methylprednisolone/",
     "l": "L5",
@@ -4284,6 +4262,39 @@
     "x": 0
    },
    {
+    "t": "Pseudoephedrine",
+    "u": "/drugs/pseudoephedrine/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 7,
+    "lv": 7,
+    "r": 2,
+    "rs": "Eliminado: \"y ambos registros sanitarios colombianos están cancelados\"",
+    "x": 0
+   },
+   {
+    "t": "Topiramate",
+    "u": "/drugs/topiramate/",
+    "l": "L5",
+    "i": "trigeminal nerve neoplasm",
+    "lt": 9,
+    "lv": 7,
+    "r": 4,
+    "rs": "«su único registro sanitario en Colombia (TOPAMAC® 100 mg tabletas)…» → «el registro sanitario de TOPAMAC®…",
+    "x": 0
+   },
+   {
+    "t": "Topiramato",
+    "u": "/drugs/topiramato/",
+    "l": "L5",
+    "i": "Neoplasia del nervio trigémino",
+    "lt": 9,
+    "lv": 7,
+    "r": 2,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": null
+   },
+   {
     "t": "Amiodarone",
     "u": "/drugs/amiodarone/",
     "l": "L5",
@@ -4314,17 +4325,6 @@
     "lv": 6,
     "r": 2,
     "rs": "Eliminado: \"Aclarar la situación regulatoria en Colombia (registros cancelados) y la viabilidad de una nueva…",
-    "x": 0
-   },
-   {
-    "t": "Brivaracetam",
-    "u": "/drugs/brivaracetam/",
-    "l": "L5",
-    "i": "Deficiencia de beta-cetotiolasa",
-    "lt": 8,
-    "lv": 6,
-    "r": 1,
-    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
     "x": 0
    },
    {
@@ -4504,6 +4504,17 @@
     "x": null
    },
    {
+    "t": "Methylphenidate",
+    "u": "/drugs/methylphenidate/",
+    "l": "L5",
+    "i": "faciodigitogenital syndrome",
+    "lt": 7,
+    "lv": 6,
+    "r": 4,
+    "rs": "Eliminado: \"registros están cancelados\"",
+    "x": 0
+   },
+   {
     "t": "Nitisinone",
     "u": "/drugs/nitisinone/",
     "l": "L5",
@@ -4512,6 +4523,17 @@
     "lv": 6,
     "r": 4,
     "rs": "„comercializado y los 6 registros de 6 vigentes“ → confirmar situación (ver Resumen rápido y tabla)",
+    "x": 0
+   },
+   {
+    "t": "Paroxetine",
+    "u": "/drugs/paroxetine/",
+    "l": "L5",
+    "i": "Ohdo syndrome and variants",
+    "lt": 6,
+    "lv": 6,
+    "r": 4,
+    "rs": "Eliminado: \"dado que ambos registros están cancelados\"",
     "x": 0
    },
    {
@@ -4614,11 +4636,11 @@
     "x": 0
    },
    {
-    "t": "Alprostadil",
-    "u": "/drugs/alprostadil/",
+    "t": "Alprazolam",
+    "u": "/drugs/alprazolam/",
     "l": "L5",
-    "i": "Malformación aórtica",
-    "lt": 7,
+    "i": "Insomnio",
+    "lt": 5,
     "lv": 5,
     "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
@@ -4999,17 +5021,6 @@
     "x": 0
    },
    {
-    "t": "Paroxetine",
-    "u": "/drugs/paroxetine/",
-    "l": "L5",
-    "i": "Ohdo syndrome and variants",
-    "lt": 6,
-    "lv": 5,
-    "r": 4,
-    "rs": "Eliminado: \"dado que ambos registros están cancelados\"",
-    "x": 0
-   },
-   {
     "t": "Sertaconazole",
     "u": "/drugs/sertaconazole/",
     "l": "L5",
@@ -5109,11 +5120,11 @@
     "x": 0
    },
    {
-    "t": "Alprazolam",
-    "u": "/drugs/alprazolam/",
+    "t": "Alprostadil",
+    "u": "/drugs/alprostadil/",
     "l": "L5",
-    "i": "Insomnio",
-    "lt": 5,
+    "i": "Malformación aórtica",
+    "lt": 7,
     "lv": 4,
     "r": 3,
     "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
@@ -5164,17 +5175,6 @@
     "x": 0
    },
    {
-    "t": "Candesartan Cilexetil",
-    "u": "/drugs/candesartan-cilexetil/",
-    "l": "L5",
-    "i": "enfermedad renal hipertensiva maligna",
-    "lt": 9,
-    "lv": 4,
-    "r": 2,
-    "rs": "Eliminado: \"Los registros pueden ser parciales.\"",
-    "x": 0
-   },
-   {
     "t": "Carbamazepina",
     "u": "/drugs/carbamazepina/",
     "l": "L5",
@@ -5216,6 +5216,17 @@
     "lv": 4,
     "r": 2,
     "rs": "Eliminado: \"Los registros sanitarios disponibles en los datos compilados (la lista puede ser parcial):\"",
+    "x": 0
+   },
+   {
+    "t": "Dalteparin",
+    "u": "/drugs/dalteparin/",
+    "l": "L5",
+    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
+    "lt": 4,
+    "lv": 4,
+    "r": 3,
+    "rs": "Eliminado: \"el único registro sanitario colombiano está cancelado y\"",
     "x": 0
    },
    {
@@ -5626,6 +5637,17 @@
     "x": 0
    },
    {
+    "t": "Candesartan Cilexetil",
+    "u": "/drugs/candesartan-cilexetil/",
+    "l": "L5",
+    "i": "enfermedad renal hipertensiva maligna",
+    "lt": 9,
+    "lv": 3,
+    "r": 2,
+    "rs": "Eliminado: \"Los registros pueden ser parciales.\"",
+    "x": 0
+   },
+   {
     "t": "Cefalotin",
     "u": "/drugs/cefalotin/",
     "l": "L5",
@@ -5659,17 +5681,6 @@
     "x": 0
    },
    {
-    "t": "Dalteparin",
-    "u": "/drugs/dalteparin/",
-    "l": "L5",
-    "i": "thrombophilia due to protein C deficiency, autosomal recessive",
-    "lt": 4,
-    "lv": 3,
-    "r": 3,
-    "rs": "Eliminado: \"el único registro sanitario colombiano está cancelado y\"",
-    "x": 0
-   },
-   {
     "t": "Desogestrel",
     "u": "/drugs/desogestrel/",
     "l": "L5",
@@ -5678,6 +5689,17 @@
     "lv": 3,
     "r": 3,
     "rs": "Eliminado: \"Aclarar la situación regulatoria: los dos registros están cancelados, por lo que sería necesaria…",
+    "x": 0
+   },
+   {
+    "t": "Dronabinol",
+    "u": "/drugs/dronabinol/",
+    "l": "L5",
+    "i": "Trastorno de migraña",
+    "lt": 4,
+    "lv": 3,
+    "r": 1,
+    "rs": "„registros que actualmente no se comercializan“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
     "x": 0
    },
    {
@@ -5758,17 +5780,6 @@
     "x": 0
    },
    {
-    "t": "Fluorometholone",
-    "u": "/drugs/fluorometholone/",
-    "l": "L5",
-    "i": "Vasculitis postinfecciosa",
-    "lt": 3,
-    "lv": 3,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
     "t": "Hydroxyurea",
     "u": "/drugs/hydroxyurea/",
     "l": "L5",
@@ -5788,6 +5799,17 @@
     "lv": 3,
     "r": 2,
     "rs": "„comercializado, 3 de 3 vigentes“ → figura en los datos del INVIMA",
+    "x": 0
+   },
+   {
+    "t": "Lactic Acid",
+    "u": "/drugs/lactic-acid/",
+    "l": "L5",
+    "i": "atypical coarctation of aorta",
+    "lt": 3,
+    "lv": 3,
+    "r": 6,
+    "rs": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
     "x": 0
    },
    {
@@ -6209,17 +6231,6 @@
     "x": 0
    },
    {
-    "t": "Chloroquine",
-    "u": "/drugs/chloroquine/",
-    "l": "L5",
-    "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
-    "lt": 2,
-    "lv": 2,
-    "r": 3,
-    "rs": "«Evaluar la viabilidad regulatoria, dado que no hay registros…» → «Evaluar la viabilidad regulatoria y…",
-    "x": 0
-   },
-   {
     "t": "Ciclesonida",
     "u": "/drugs/ciclesonida/",
     "l": "L5",
@@ -6517,6 +6528,17 @@
     "x": 0
    },
    {
+    "t": "Fluorometholone",
+    "u": "/drugs/fluorometholone/",
+    "l": "L5",
+    "i": "Vasculitis postinfecciosa",
+    "lt": 3,
+    "lv": 2,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
+    "x": 0
+   },
+   {
     "t": "Galantamine",
     "u": "/drugs/galantamine/",
     "l": "L5",
@@ -6624,17 +6646,6 @@
     "lv": 2,
     "r": 3,
     "rs": "«Evaluar la disponibilidad real del fármaco en Colombia, dado…» → «Evaluar la disponibilidad real del fármaco…",
-    "x": 0
-   },
-   {
-    "t": "Lactic Acid",
-    "u": "/drugs/lactic-acid/",
-    "l": "L5",
-    "i": "atypical coarctation of aorta",
-    "lt": 3,
-    "lv": 2,
-    "r": 6,
-    "rs": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
     "x": 0
    },
    {
@@ -6858,17 +6869,6 @@
     "x": 0
    },
    {
-    "t": "Omalizumab",
-    "u": "/drugs/omalizumab/",
-    "l": "L5",
-    "i": "bronquitis",
-    "lt": 2,
-    "lv": 2,
-    "r": 3,
-    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
-    "x": 0
-   },
-   {
     "t": "Oxaprozin",
     "u": "/drugs/oxaprozin/",
     "l": "L5",
@@ -7012,6 +7012,17 @@
     "x": 0
    },
    {
+    "t": "Rutin",
+    "u": "/drugs/rutin/",
+    "l": "L5",
+    "i": "breast fibrocystic disease",
+    "lt": 2,
+    "lv": 2,
+    "r": 4,
+    "rs": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
+    "x": 0
+   },
+   {
     "t": "Safinamide",
     "u": "/drugs/safinamide/",
     "l": "L5",
@@ -7152,28 +7163,6 @@
     "lv": 2,
     "r": 1,
     "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
-    "x": 0
-   },
-   {
-    "t": "Zidovudina",
-    "u": "/drugs/zidovudina/",
-    "l": "L5",
-    "i": "Síndrome de inmunodeficiencia adquirida felina",
-    "lt": 6,
-    "lv": 2,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
-    "t": "Zidovudine",
-    "u": "/drugs/zidovudine/",
-    "l": "L5",
-    "i": "feline acquired immunodeficiency syndrome",
-    "lt": 6,
-    "lv": 2,
-    "r": 2,
-    "rs": "«Requerirían protecciones por mielotoxicidad, desplazamiento …» → «Requerirían protecciones por…",
     "x": 0
    },
    {
@@ -7463,6 +7452,17 @@
     "x": 0
    },
    {
+    "t": "Chloroquine",
+    "u": "/drugs/chloroquine/",
+    "l": "L5",
+    "i": "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis",
+    "lt": 2,
+    "lv": 1,
+    "r": 3,
+    "rs": "«Evaluar la viabilidad regulatoria, dado que no hay registros…» → «Evaluar la viabilidad regulatoria y…",
+    "x": 0
+   },
+   {
     "t": "Clofazimina",
     "u": "/drugs/clofazimina/",
     "l": "L5",
@@ -7636,6 +7636,17 @@
     "lv": 1,
     "r": 3,
     "rs": "Eliminado: \"Revisar el estado del registro sanitario cancelado, o considerar otras indicaciones predichas con…",
+    "x": 0
+   },
+   {
+    "t": "Epirubicin",
+    "u": "/drugs/epirubicin/",
+    "l": "L5",
+    "i": "linfoma pulmonar primario",
+    "lt": 2,
+    "lv": 1,
+    "r": 1,
+    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -8200,6 +8211,17 @@
     "x": 0
    },
    {
+    "t": "Omalizumab",
+    "u": "/drugs/omalizumab/",
+    "l": "L5",
+    "i": "bronquitis",
+    "lt": 2,
+    "lv": 1,
+    "r": 3,
+    "rs": "Eliminado: \"La lista de registros puede ser parcial.\"",
+    "x": 0
+   },
+   {
     "t": "Panitumumab",
     "u": "/drugs/panitumumab/",
     "l": "L5",
@@ -8340,17 +8362,6 @@
     "lv": 1,
     "r": 4,
     "rs": "Eliminado: \"dado que el registro de Resolor® está cancelado\"",
-    "x": 0
-   },
-   {
-    "t": "Pseudoephedrine",
-    "u": "/drugs/pseudoephedrine/",
-    "l": "L5",
-    "i": "nasal cavity disease",
-    "lt": 7,
-    "lv": 1,
-    "r": 2,
-    "rs": "Eliminado: \"y ambos registros sanitarios colombianos están cancelados\"",
     "x": 0
    },
    {
@@ -8750,6 +8761,28 @@
     "x": 0
    },
    {
+    "t": "Zidovudina",
+    "u": "/drugs/zidovudina/",
+    "l": "L5",
+    "i": "Síndrome de inmunodeficiencia adquirida felina",
+    "lt": 6,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
+    "t": "Zidovudine",
+    "u": "/drugs/zidovudine/",
+    "l": "L5",
+    "i": "feline acquired immunodeficiency syndrome",
+    "lt": 6,
+    "lv": 1,
+    "r": 2,
+    "rs": "«Requerirían protecciones por mielotoxicidad, desplazamiento …» → «Requerirían protecciones por…",
+    "x": 0
+   },
+   {
     "t": "Acetazolamida",
     "u": "/drugs/acetazolamida/",
     "l": "L5",
@@ -8769,28 +8802,6 @@
     "lv": 0,
     "r": 2,
     "rs": "Eliminado: \"y el único registro sanitario en Colombia está cancelado\"",
-    "x": 0
-   },
-   {
-    "t": "Dronabinol",
-    "u": "/drugs/dronabinol/",
-    "l": "L5",
-    "i": "Trastorno de migraña",
-    "lt": 4,
-    "lv": 0,
-    "r": 1,
-    "rs": "„registros que actualmente no se comercializan“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
-    "x": 0
-   },
-   {
-    "t": "Epirubicin",
-    "u": "/drugs/epirubicin/",
-    "l": "L5",
-    "i": "linfoma pulmonar primario",
-    "lt": 2,
-    "lv": 0,
-    "r": 1,
-    "rs": "Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE.…",
     "x": 0
    },
    {
@@ -8838,17 +8849,6 @@
     "x": 0
    },
    {
-    "t": "Rutin",
-    "u": "/drugs/rutin/",
-    "l": "L5",
-    "i": "breast fibrocystic disease",
-    "lt": 2,
-    "lv": 0,
-    "r": 4,
-    "rs": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
-    "x": 0
-   },
-   {
     "t": "Tafenoquine",
     "u": "/drugs/tafenoquine/",
     "l": "L5",
@@ -8881,14 +8881,6 @@
     "u": "/drugs/acetazolamide/"
    },
    {
-    "t": "Dronabinol",
-    "u": "/drugs/dronabinol/"
-   },
-   {
-    "t": "Epirubicin",
-    "u": "/drugs/epirubicin/"
-   },
-   {
     "t": "Ethambutol",
     "u": "/drugs/ethambutol/"
    },
@@ -8903,10 +8895,6 @@
    {
     "t": "Hydroxyzine",
     "u": "/drugs/hydroxyzine/"
-   },
-   {
-    "t": "Rutin",
-    "u": "/drugs/rutin/"
    },
    {
     "t": "Tafenoquine",

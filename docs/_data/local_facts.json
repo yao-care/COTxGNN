@@ -13,12 +13,12 @@
  "licence_snapshot": "co_licenses.json.gz",
  "licence": {
   "drugs_with_data": 668,
-  "drugs_with_current": 656,
-  "drugs_none_current": 12,
+  "drugs_with_current": 659,
+  "drugs_none_current": 9,
   "drugs_without_data": 155,
   "drugs_partial": 0,
   "items_total": 3700,
-  "items_current": 3051
+  "items_current": 3054
  },
  "reviews": {
   "records": 2074,
@@ -137,24 +137,6 @@
    "i": "anxiety disorder"
   },
   {
-   "t": "Dronabinol",
-   "u": "/drugs/dronabinol/",
-   "l": "L5",
-   "lt": 4,
-   "lv": 0,
-   "r": 1,
-   "i": "Trastorno de migraña"
-  },
-  {
-   "t": "Epirubicin",
-   "u": "/drugs/epirubicin/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 0,
-   "r": 1,
-   "i": "linfoma pulmonar primario"
-  },
-  {
    "t": "Ethambutol",
    "u": "/drugs/ethambutol/",
    "l": "L5",
@@ -191,15 +173,6 @@
    "i": "conjuntivitis por rosácea"
   },
   {
-   "t": "Rutin",
-   "u": "/drugs/rutin/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 0,
-   "r": 4,
-   "i": "breast fibrocystic disease"
-  },
-  {
    "t": "Tafenoquine",
    "u": "/drugs/tafenoquine/",
    "l": "L5",
@@ -234,7 +207,7 @@
    "u": "/drugs/dexamethasone/",
    "l": "L5",
    "lt": 0,
-   "lv": 18,
+   "lv": 19,
    "r": 7,
    "i": "alopecia mucinosa"
   },
@@ -261,7 +234,7 @@
    "u": "/drugs/lactic-acid/",
    "l": "L5",
    "lt": 3,
-   "lv": 2,
+   "lv": 3,
    "r": 6,
    "i": "atypical coarctation of aorta"
   },
@@ -503,7 +476,7 @@
   },
   "L5": {
    "n": 673,
-   "current": 662
+   "current": 665
   }
  },
  "cross": {

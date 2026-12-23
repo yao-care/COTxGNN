@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "BRIVARACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Brivaracetam: nueva indicación predicha, Deficiencia de beta-cetotiolasa (beta-ketothiolase deficiency) (nivel de evidencia L5). Indicación original: BRIVARACETAM"
 ---
 
@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **Deficiencia de beta-ceto
 | Nueva Indicación Predicha | Deficiencia de beta-cetotiolasa (beta-ketothiolase deficiency) |
 | Puntaje de Predicción TxGNN | 0,9914 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 6 de 8) |
-| Número de Registros Sanitarios | 8 (vigentes: 6) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 8) |
+| Número de Registros Sanitarios | 8 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -75,11 +75,11 @@ Actualmente no hay literatura relacionada disponible.
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
+| 20149182 | BRIVIACT ® 25 MG COMPRIMIDOS RECUBIERTOS. | COMPRIMIDO | BRIVARACETAM | Vigente |
 | 20149183 | BRIVIACT ® 50 MG COMPRIMIDOS RECUBIERTOS. | TABLETA | BRIVARACETAM | Vigente |
 | 20149185 | BRIVIACT ® 100MG COMPRIMIDOS RECUBIERTOS | TABLETA RECUBIERTA | BRIVARACETAM | Vigente |
 | 20149186 | BRIVIACT® 10 MG/ML SOLUCIÓN ORAL | SOLUCION ORAL | BRIVARACETAM | Vigente |
 | 20149188 | BRIVIACT ® 10 MG/ML SOLUCION INYECTABLE PARA PERFUSION | SOLUCION INYECTABLE | BRIVARACETAM | Vigente |
-| 20162350 | BRIVAXON® 100 MG TABLETA RECUBIERTA | TABLETA RECUBIERTA | BRIVARACETAM | Vigente |
 
 Se muestran 5 de 8 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

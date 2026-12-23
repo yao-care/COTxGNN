@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00514
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Dextrometorfano: nueva indicación predicha, Enfermedad de la cavidad nasal (nasal cavity disease) (nivel de evidencia L5). Indicación original: CLORFENAMINA COMBINACIONES"
 ---
 
@@ -50,7 +50,7 @@ El modelo TxGNN predice que podría ser efectivo para **enfermedad de la cavidad
 | Nueva Indicación Predicha | Enfermedad de la cavidad nasal (nasal cavity disease) |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 14) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 16) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -81,8 +81,8 @@ Hay al menos 20 registros sanitarios y la lista puede ser parcial. De los 20 rev
 | 19391 | DOCEFAL TOSUS | JARABE | CLORFENAMINA COMBINACIONES | Vigente |
 | 19965223 | DEXTROMETORFANO BROMHIDRATO 15MG/5ML JARABE | JARABE | DEXTROMETORFANO | Vigente |
 | 20005160 | TRIATUSIC® JARABE | JARABE | AMBROXOL | Vigente |
-| 20023975 | TUSSINAR® JARABE | JARABE | OPIO DERIVADOS Y EXPECTORANTES | Vigente |
-| 20030934 | DEXONAVJARABE 15 MG /5 ML | JARABE | DEXTROMETORFANO | Vigente |
+| 20018638 | TYPIREC ANTIGRIPAL | CAPSULA BLANDA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
+| 20018647 | GEX GRIPE Y TOS | CAPSULA BLANDA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

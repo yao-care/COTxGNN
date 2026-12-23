@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00495
 monitor_inn: "Zidovudine"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Zidovudina: nueva indicación predicha, Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) (nivel de evidencia L5). Indicación original: ZIDOVUDINA"
 ---
 
@@ -51,8 +51,8 @@ Esta dirección se apoya en **19 publicaciones** y **ningún ensayo clínico reg
 | Nueva Indicación Predicha | Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome) |
 | Puntaje de Predicción TxGNN | 0.9996 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 6) |
-| Número de Registros Sanitarios | 6 (vigentes: 2) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 6) |
+| Número de Registros Sanitarios | 6 (vigentes: 1) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -93,7 +93,7 @@ Los estudios publicados se realizaron en gatos, modelos animales o in vitro. No 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19237 | RETROVIR IV PARA INFUSION | SOLUCION INYECTABLE | ZIDOVUDINA | Vigente |
-| 19974944 | ZIDOVUDINA SOLUCION ORAL 10 MG/ML. | SOLUCION ORAL | ZIDOVUDINA | Vigente |
+| 19974944 | ZIDOVUDINA SOLUCION ORAL 10 MG/ML. | SOLUCION ORAL | ZIDOVUDINA | Temp. no comerc - Vigente |
 | 20063923 | LAVUZID® | TABLETA | LAMIVUDINA Y ZIDOVUDINA | Temp. no comerc - Vigente |
 | 20065187 | ZIDO H ® SOLUCION ORAL 10MG/ML | SOLUCION ORAL | ZIDOVUDINA | Temp. no comerc - Vigente |
 | 20064177 | ZIDO H®300MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | ZIDOVUDINA | Temp. no comerc - Vigente |

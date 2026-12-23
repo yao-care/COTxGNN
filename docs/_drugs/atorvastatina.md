@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB01076
 monitor_inn: "Atorvastatin"
 predicted_indications: ["HIV infectious disease", "brain stem infarction", "cholesterol-ester transfer protein deficiency", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Atorvastatina: nueva indicación predicha, Infección por VIH (HIV infectious disease) (nivel de evidencia L2). Indicación original: ATORVASTATIN"
 ---
 
@@ -49,7 +49,7 @@ Atorvastatina es una estatina, es decir, un inhibidor de la HMG-CoA reductasa, c
 | Nueva Indicación Predicha | Infección por VIH (HIV infectious disease) |
 | Puntaje de Predicción TxGNN | 0.9931 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 18) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Proceed with Guardrails |
 
@@ -105,7 +105,7 @@ Se muestran 10 de las 20 publicaciones, priorizando ensayos aleatorizados.
 | 19913750 | ATORVASTATINA 20 MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | ATORVASTATIN | Vigente |
 | 19913753 | ATORVASTATINA 10 MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | ATORVASTATIN | Vigente |
 | 19919867 | LIPITOR® 40 MG. TABLETAS | TABLETA | ATORVASTATIN | Vigente |
-| 19935527 | LIPITOR®80 MG TABLETAS | TABLETA RECUBIERTA | ATORVASTATIN | Vigente |
+| 19935425 | ATOVAROL®80 MG | TABLETA RECUBIERTA | ATORVASTATIN | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

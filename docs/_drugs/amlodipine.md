@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 51
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 description: "Amlodipine: nueva indicación predicha, Infarto del tronco encefálico (brain stem infarction) (nivel de evidencia L5). Indicación original: Valsartán y amlodipino (combinación antihipertensiva)"
 monitor_inn: "Amlodipine"
 predicted_indications: ["brain stem infarction", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "malignant hypertensive renal disease", "cerebral artery occlusion", "Braddock syndrome", "MRI defined brain infarct", "ABri amyloidosis", "intracerebral hemorrhage"]
@@ -58,7 +58,7 @@ La evidencia más sólida de todo el análisis corresponde a otra indicación pr
 | Nueva Indicación Predicha | Infarto del tronco encefálico (brain stem infarction) |
 | Puntaje de Predicción TxGNN | 0.9994 |
 | Nivel de Evidencia | L5 (solo predicción del modelo) |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 18) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 19) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -109,11 +109,11 @@ Publicaciones más relevantes de la indicación con mayor evidencia (hemorragia 
 
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
+| 1980545 | NORVAS ® 10 MG TABLETAS | TABLETA | AMLODIPINO | Vigente |
 | 19902457 | AMDIPIN H 5-12.5 | TABLETA | HIDROCLOROTIAZIDA Y AGENTES AHORRADORES DE POTASIO | Vigente |
 | 19902458 | AMDIPIN H® 10 MG | TABLETA | HIDROCLOROTIAZIDA Y AGENTES AHORRADORES DE POTASIO | Vigente |
 | 19915210 | AMLODIPINO 5MG TABLETAS | TABLETA | AMLODIPINO | Vigente |
 | 19928328 | AMLODIPINO 10 MG TABLETAS | TABLETA | AMLODIPINO | Vigente |
-| 19928630 | AMLODIPINO 5 MG TABLETAS | TABLETA | AMLODIPINO | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

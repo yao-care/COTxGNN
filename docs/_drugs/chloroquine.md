@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 152
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 description: "Chloroquine: nueva indicación predicha, Artritis idiopática juvenil poliarticular con factor reumatoide positivo (nivel de evidencia L5). Indicación original: No especificada en los registros"
 monitor_inn: "chloroquine"
 predicted_indications: ["rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis", "juvenile chronic polyarthritis", "juvenile idiopathic arthritis"]
@@ -52,8 +52,8 @@ pero actualmente hay **0 ensayos clínicos** y solo **1 publicación** relaciona
 | Nueva Indicación Predicha | Artritis idiopática juvenil poliarticular con factor reumatoide positivo |
 | Puntaje de Predicción TxGNN | 0.9941 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
-| Número de Registros Sanitarios | 2 (vigentes: 2) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 2) |
+| Número de Registros Sanitarios | 2 (vigentes: 1) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -91,7 +91,7 @@ Para la indicación general de artritis idiopática juvenil (predicciones relaci
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19973372 | CLOROQUINA FOSFATO 250MG | TABLETA | CLOROQUINA | Vigente |
-| 20305885 | CLOROQUINA TABLETAS 150 MG | TABLETA | CLOROQUINA | Vigente |
+| 20305885 | CLOROQUINA TABLETAS 150 MG | TABLETA | CLOROQUINA | Temp. no comerc - Vigente |
 
 Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

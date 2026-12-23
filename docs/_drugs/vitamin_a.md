@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 663
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-23
 description: "Vitamin A: nueva indicación predicha, Deficiencia congénita de protrombina (nivel de evidencia L5). Indicación original: Retinol (vitamina A)"
 monitor_inn: "Vitamin A"
 predicted_indications: ["congenital prothrombin deficiency", "biotin metabolic disease", "non-syndromic esophageal malformation", "injury", "cell proliferation disorder", "florid cemento-osseous dysplasia", "perinatal disease", "segmental odontomaxillary dysplasia", "disease by subcellular system affected", "radiation or chemically induced disorder"]
@@ -55,7 +55,7 @@ El modelo TxGNN predice que podría ser efectivo para **enfermedad congénita po
 | Nueva Indicación Predicha | Deficiencia congénita de protrombina (rank 1 del modelo) |
 | Puntaje de Predicción TxGNN | 0.9997 |
 | Nivel de Evidencia | L5 (para la indicación principal); la candidata con más soporte, enfermedad perinatal, alcanza L1 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 12) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 16) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -104,8 +104,8 @@ Para la indicación principal no hay literatura disponible. Las publicaciones m�
 | 19900780 | VITALIPID® - NINFANT | EMULSION INYECTABLE | COMBINACIONES | Vigente |
 | 19900781 | VITALIPID® N - ADULT | EMULSION INYECTABLE | COMBINACIONES | Vigente |
 | 19904368 | RETIBLAN 50 CAPSULAS | CAPSULA BLANDA | RETINOL ( VIT A) | Vigente |
+| 19908281 | SUPRAVITAL | CAPSULA BLANDA | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Vigente |
 | 19939451 | MULTI-12/K1 PEDIATRICO | SOLUCION INYECTABLE | COMBINACIONES | Vigente |
-| 19940150 | PEDIAVIT ZINC | SOLUCION ORAL | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

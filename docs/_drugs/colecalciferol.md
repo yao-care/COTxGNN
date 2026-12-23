@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB00169
 monitor_inn: "Cholecalciferol"
 predicted_indications: ["acromesomelic dysplasia, Campailla Martinelli type", "craniofacial conodysplasia", "renal osteodystrophy", "renal tubular acidosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Colecalciferol: nueva indicación predicha, Displasia acromesomélica tipo Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) (nivel de evidencia L5)."
 ---
 
@@ -50,7 +50,7 @@ El modelo TxGNN predice que podría ser efectivo para la **displasia acromesomé
 | Nueva Indicación Predicha | Displasia acromesomélica tipo Campailla-Martinelli (acromesomelic dysplasia, Campailla Martinelli type) |
 | Puntaje de Predicción TxGNN | 0.9978 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 13) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 17) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -79,10 +79,10 @@ El estado de mercado es comercializado. Se muestran los 5 principales:
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19902785 | CALCIBON D® 315 MG | TABLETA RECUBIERTA | MULTIVITAMINAS Y CALCIO | Vigente |
+| 19908281 | SUPRAVITAL | CAPSULA BLANDA | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Vigente |
 | 19939451 | MULTI-12/K1 PEDIATRICO | SOLUCION INYECTABLE | COMBINACIONES | Vigente |
 | 19940150 | PEDIAVIT ZINC | SOLUCION ORAL | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | Vigente |
-| 19942963 | ZIVICAL® D TABLETAS | TABLETA CUBIERTA CON PELICULA | CALCIO (DIFERENTES SALES EN COMBINACION) | Vigente |
-| 20037895 | CALCIBON D SOYA FORTE TABLETAS | TABLETA | CALCIO (DIFERENTES SALES EN COMBINACION) | Vigente |
+| 19942547 | SUPRAVITAL PLATINUM | CAPSULA BLANDA | MULTIVITAMINAS MAS HIERRO | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

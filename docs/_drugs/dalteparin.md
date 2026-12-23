@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 192
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Dalteparin: nueva indicación predicha, Trombofilia por deficiencia de proteína C, autosómica recesiva (nivel de evidencia L5). Indicación original: No especificada"
 monitor_inn: "dalteparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive", "primary release disorder of platelets", "pseudo-von Willebrand disease", "atypical hemolytic-uremic syndrome with thrombomodulin anomaly", "neuropathy, painful"]
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectiva para **trombofilia por deficien
 | Nueva Indicación Predicha | Trombofilia por deficiencia de proteína C, autosómica recesiva |
 | Puntaje de Predicción TxGNN | 0.9988 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 4) |
-| Número de Registros Sanitarios | 4 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -88,7 +88,7 @@ Actualmente no hay literatura relacionada disponible.
 | 19904162 | FRAGMIN® 5000 UI SOLUCION INYECTABLE | SOLUCION INYECTABLE | DALTEPARINA | Vigente |
 | 19905001 | FRAGMIN® 2500 UI SOLUCION INYECTABLE | SOLUCION INYECTABLE | DALTEPARINA | Vigente |
 | 19979363 | FRAGMIN 7500 UI ANTI-XA/ 0.3 ML SOLUCION INYECTABLE | SOLUCION INYECTABLE | DALTEPARINA | Vigente |
-| 19981427 | FRAGMIN® 10000 UIANTI FACTOR - XA / 0.4 ML SOLUCION INYECTABLE | SOLUCION INYECTABLE | DALTEPARINA | Vencido |
+| 19981427 | FRAGMIN® 10000 UIANTI FACTOR - XA / 0.4 ML SOLUCION INYECTABLE | SOLUCION INYECTABLE | DALTEPARINA | Vigente |
 
 Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

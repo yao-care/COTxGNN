@@ -5,7 +5,7 @@ parent: Solo Predicción del Modelo (L5)
 nav_order: 215
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Dextromethorphan: nueva indicación predicha, Enfermedad de la cavidad nasal (nivel de evidencia L5). Indicación original: Tos (supresores y expectorantes)"
 monitor_inn: "Dextromethorphan"
 predicted_indications: ["nasal cavity disease", "faucial diphtheria", "trigeminal autonomic cephalalgia", "cervical disc degenerative disorder", "allergic urticaria"]
@@ -50,7 +50,7 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Enfermedad de la cavidad nasal |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 14) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 16) |
 | Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
@@ -81,8 +81,8 @@ Otras predicciones del modelo, todas de nivel L5 y sin ensayos ni literatura, so
 | 19391 | DOCEFAL TOSUS | JARABE | CLORFENAMINA COMBINACIONES | Vigente |
 | 19965223 | DEXTROMETORFANO BROMHIDRATO 15MG/5ML JARABE | JARABE | DEXTROMETORFANO | Vigente |
 | 20005160 | TRIATUSIC® JARABE | JARABE | AMBROXOL | Vigente |
-| 20023975 | TUSSINAR® JARABE | JARABE | OPIO DERIVADOS Y EXPECTORANTES | Vigente |
-| 20030934 | DEXONAVJARABE 15 MG /5 ML | JARABE | DEXTROMETORFANO | Vigente |
+| 20018638 | TYPIREC ANTIGRIPAL | CAPSULA BLANDA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
+| 20018647 | GEX GRIPE Y TOS | CAPSULA BLANDA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
 
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 

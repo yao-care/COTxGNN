@@ -5,7 +5,7 @@ parent: Solo usos conocidos (sin nuevas predicciones)
 nav_order: 103
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 description: "Bepotastine: usos conocidos y estado de mercado en Colombia; actualmente sin nueva indicación candidata"
 predicted_indications: []
 ---
@@ -85,7 +85,7 @@ Los candidatos que el modelo TxGNN (puntuación ≥ 0.99) generó para Bepotasti
 | 20201515 | ELAR-B | SOLUCION OFTALMICA | BEPOTASTINA | Vigente |
 | 20079303 | DOLCETTINA® | SOLUCION OFTALMICA | BEPOTASTINA | Temp. no comerc - Vigente |
 | 20215922 | TRALER POEN® LC SOLUCIÓN OFTÁLMICA ESTÉRIL | SOLUCION OFTALMICA | BEPOTASTINA | Temp. no comerc - Vigente |
-| 20067043 | TRALER POEN | SOLUCION OFTALMICA | BEPOTASTINA | Vencido |
+| 20067043 | TRALER POEN | SOLUCION OFTALMICA | BEPOTASTINA | Perdida Fuerza Ejec |
 
 Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 

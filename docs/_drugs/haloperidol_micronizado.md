@@ -8,7 +8,7 @@ indication_count: 9
 drugbank_id: DB00502
 monitor_inn: "Haloperidol"
 predicted_indications: ["congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "syndromic myopia", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "atypical glycine encephalopathy"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 description: "Haloperidol Micronizado: nueva indicación predicha, trastorno congénito de la glicosilación con fucosilación defectuosa (congenital disorder of glycosylation with defective fucosylation) (nivel de evidencia L5)."
 ---
 
@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | trastorno congénito de la glicosilación con fucosilación defectuosa (congenital disorder of glycosylation with defective fucosylation) |
 | Puntaje de Predicción TxGNN | 0.9991 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 13) |
-| Número de Registros Sanitarios | 13 (vigentes: 10) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 13) |
+| Número de Registros Sanitarios | 13 (vigentes: 9) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
