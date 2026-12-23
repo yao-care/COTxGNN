@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 
 ## Noticias relacionadas (50)
 
+### [Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata - El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
+
+---
+
 ### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
@@ -45,6 +55,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1); “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
+
+---
+
+### [No todo problema prostático es cáncer: conocé las diferencias y la importancia de los controles - Diario Huarpe](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Diario Huarpe](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5)
 
 ---
 
@@ -155,6 +175,16 @@ Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [lajornadanet](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmZGYVZUUS1SYkwzbU15ZTZ4MDdVcTY0V3g1dmhBUDJYSHVQUTlwVC16b2dVTXFQb3Q1c0FoVzFqeUhUNzdIRWpLVE9RS1ZCWHJoc3czMFgxZVhKWnV0R2h4RldnNGlsbmUzRTM0TktZQWkxUS1NbXNzR2NRU0hVQmJ6bjNYSlpkVzNWd1FucUpmek5FQmgzSHZ5QTV3UDNQc2ZIMmlPM3RaSklOVGdaemFvdDlNZV9wZWtV?oc=5)
+
+---
+
+### [Ganglios linfáticos inflamados e indoloros: ¿Cuándo se debe realizar una revisión para detectar el riesgo de cáncer?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVUxhVFFMaV9MbWRpYS1KSTJyTlVyd0xCNzNialhzeDZpczQzeE9ETjI3NmM1RTZtbFNLaE92alRHTG9BM2FCTTI1dHF1NzNpbDMyX3VOTldrNVk0Q3pscHRJZ0xlMlk5QUlVUTI3QmNUYWxUOXBfOEo3TDBuTnNhZzZKWXRp?oc=5)
+
+2026-12-21 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVUxhVFFMaV9MbWRpYS1KSTJyTlVyd0xCNzNialhzeDZpczQzeE9ETjI3NmM1RTZtbFNLaE92alRHTG9BM2FCTTI1dHF1NzNpbDMyX3VOTldrNVk0Q3pscHRJZ0xlMlk5QUlVUTI3QmNUYWxUOXBfOEo3TDBuTnNhZzZKWXRp?oc=5)
 
 ---
 
@@ -338,6 +368,16 @@ Fuente: [Telecinco](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHh
 
 ---
 
+### [Madre pide ayuda para conseguir el tratamiento contra el cáncer de su hija](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTh2QUNycjVZdFdNN1pyRlFBSTVXNGFMMXBUVTdiN2JYMzd1Q2h6MzdGUEVienVtbVpLeE45U042UUxrRTZTc25VaG9zVktENUUxS0tQVVcydmFXZjZaNi1lVEIxQlMyZi1SNkFpVjA4eUloM1FGNktfNm9yOUE5NHN3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [atardecer.com.do](https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTh2QUNycjVZdFdNN1pyRlFBSTVXNGFMMXBUVTdiN2JYMzd1Q2h6MzdGUEVienVtbVpLeE45U042UUxrRTZTc25VaG9zVktENUUxS0tQVVcydmFXZjZaNi1lVEIxQlMyZi1SNkFpVjA4eUloM1FGNktfNm9yOUE5NHN3?oc=5)
+
+---
+
 ### [Madre teme perder a su hija con cáncer por falta de medicamento que Senasa no cubre](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWZ6Y1FyWDN3anduYzltX1NpV2htWFpfb0ljSndDN21CMlVtUGx2d3dqZXpsSXNvVC0waEhJV1kyRTFFeEtZOTJUQ2pBNlUwWlllVEtwMUd3R3FNclFlYkFwN1lyTExaZHhpMVdkTTRYdTF1WHpsN2piWnhUT0Iyd3dvajRIeEVvZGpkUFlTZjE2NW94NThUT0EwbknSAaQBQVVfeXFMTk5SUGNVd2s3aGJURXBGdFFOYktLSWVmVXlPOVZQUDhEZVBfeUVCNm1NZklCaWJEWU41QlJWZXZZNXI1QVg0VThoUmZZMlBiSFZUUkRDNFZ2VGs3Qk5NdE9tSFlVd0Z6LVdGU3FZMG9SX2xuUEVhbjM5cVoxdnJ3ZlFQZWZoN2NZbmx0UVZQWnVJeUR5dU42WXk4M1VGYUZZcEJNZGY?oc=5)
 
 2026-12-20 <span class="news-indication-tag">cáncer</span>
@@ -495,46 +535,6 @@ Fuente: [www.elsevier.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxP
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [Diario Neuquino](https://news.google.com/rss/articles/CBMi1AFBVV95cUxORm1BaFNGeUJvOGZaVVpNUTl5SXgtVk9LMmxfcm1ieWVrU3M2aXp6bmdyVWNiS01vRGFJMENSYjczU2NRUEJsUmpWT2tMeHVKSmtEZnk5bFItMnFoWDQ4R012RG8zSmdMZzk1RGtyMkZDNXUwU0djaHhaclhoOE9YNTRJYVU3MVRDM2JyTG04MkN0b0gyZldQbldnNjlrX0k0M1BLMEpIbzRFRjRBblZtS0hxRHRlaHVvLXdIOFJxYUtpRE9sY0VQb2drbG5mOG10X29qRA?oc=5)
-
----
-
-### [Acceso ensayos clínicos cáncer infantil - Somos Pacientes](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFNelc0ZTQ3Q1htY3pSbWdPNUctN2dIV2JJdjNXdEdNMDlEUjJ0QmdScmUzMERQSE05RmJHS2M5OWxsdkQtczNKSDBFYzJza2lkaDJLUFdTYm80NXZRQ0g4SlVGbGIxbHF0YXNzQWJYSzhXNkQzaDN4SGk0LWE3a2FKc29zRU9OTnlpdmQ5X3F4RW5hQWlPQk1TUml6XzBs?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMioAFBVV95cUxQZmFNelc0ZTQ3Q1htY3pSbWdPNUctN2dIV2JJdjNXdEdNMDlEUjJ0QmdScmUzMERQSE05RmJHS2M5OWxsdkQtczNKSDBFYzJza2lkaDJLUFdTYm80NXZRQ0g4SlVGbGIxbHF0YXNzQWJYSzhXNkQzaDN4SGk0LWE3a2FKc29zRU9OTnlpdmQ5X3F4RW5hQWlPQk1TUml6XzBs?oc=5)
-
----
-
-### [¿Cómo han evolucionado las cifras del cáncer en las últimas décadas? Incidencia, nuevos perfiles y retos de futuro](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnExZjdDV1g4eVdGVkZkYWNhVV9MaXNMUWl5WWhNY0w5clhycTgxdkdPX1FaWWlEREpwbm5VMm1QZHJOMnFBQkhFWUd4RUltTkRYMFhvTjV1OWlVZG5wdzE5S3c0cGk1RW0yN2R5aF9UWldDbG5ZZFVodjFzaGJodTUxaDQ3aXFUWDJ0YmpiUGozR2MyR09yNy1YcUtxWHhOM2UzUFM2ZHBaMHdwNjIxcjU3R1Bsd1A1OGQzdEZqU1FrY2ItWWl4UEZuR1lVM2JWYWc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVnExZjdDV1g4eVdGVkZkYWNhVV9MaXNMUWl5WWhNY0w5clhycTgxdkdPX1FaWWlEREpwbm5VMm1QZHJOMnFBQkhFWUd4RUltTkRYMFhvTjV1OWlVZG5wdzE5S3c0cGk1RW0yN2R5aF9UWldDbG5ZZFVodjFzaGJodTUxaDQ3aXFUWDJ0YmpiUGozR2MyR09yNy1YcUtxWHhOM2UzUFM2ZHBaMHdwNjIxcjU3R1Bsd1A1OGQzdEZqU1FrY2ItWWl4UEZuR1lVM2JWYWc?oc=5)
-
----
-
-### [Tiene 21 años y le diagnosticaron un cáncer incurable en el intestino - La Nación](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUlZlWDI1RERUeXhoTGs3X1d1WjhpMXZNNkZsZWtMV1doYUtlYWFsNkZ4MFZKaks1THBhTklkMVphWU9wX2lEc3RlM3Bqb3RPS0o2OGhndzBiZnpYTW10U2hBcnVfNWZmXzJjUVA5OGJNZlJWQV9tNkVBSjVxRlNZc2RCUjFfOW5hVVR5U1p2Y3FPTENTSEpMejgyWV9jWkNpdm9pQmtDOHY0cmV5Z25LRWVjZENGclJ3VnRV?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUlZlWDI1RERUeXhoTGs3X1d1WjhpMXZNNkZsZWtMV1doYUtlYWFsNkZ4MFZKaks1THBhTklkMVphWU9wX2lEc3RlM3Bqb3RPS0o2OGhndzBiZnpYTW10U2hBcnVfNWZmXzJjUVA5OGJNZlJWQV9tNkVBSjVxRlNZc2RCUjFfOW5hVVR5U1p2Y3FPTENTSEpMejgyWV9jWkNpdm9pQmtDOHY0cmV5Z25LRWVjZENGclJ3VnRV?oc=5)
-
----
-
-### [Grace murió de cáncer a los 4 años, pero su sueño de volar sigue vivo gracias a un mecánico - El Comercio Perú](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTU1uc00zb0MtWHpmcW1KWHR6d3RYbzQyX1ZSamQwOUYyVEpiQ0wxLURMNlJxODlRaXI3aUdqZjhKOXlXRlNvVzBMMWhCdHRLQnhyMkV0bDA4T2FNZVlCZ0lLQUl4c1pHdGI5UFE1R1Y5bjR4Qm5xYjJpaEhGaVlwZThsaHNuUTQtT3JDd0pZaTdqNXBVbnptSnhSV1hMamtLdTdUU1lySUEtMEdzWVJRajV6TWFrSjdLX1BCUDBTeEUyMmtCeExzdlZqZFFsa3FzVnpPbEpGMERBeFBoaEFMRUdNY19JdGZkd1JOS1V3NXRTQ05GaFNkVXJR?oc=5)
-
-2026-12-20 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTU1uc00zb0MtWHpmcW1KWHR6d3RYbzQyX1ZSamQwOUYyVEpiQ0wxLURMNlJxODlRaXI3aUdqZjhKOXlXRlNvVzBMMWhCdHRLQnhyMkV0bDA4T2FNZVlCZ0lLQUl4c1pHdGI5UFE1R1Y5bjR4Qm5xYjJpaEhGaVlwZThsaHNuUTQtT3JDd0pZaTdqNXBVbnptSnhSV1hMamtLdTdUU1lySUEtMEdzWVJRajV6TWFrSjdLX1BCUDBTeEUyMmtCeExzdlZqZFFsa3FzVnpPbEpGMERBeFBoaEFMRUdNY19JdGZkd1JOS1V3NXRTQ05GaFNkVXJR?oc=5)
 
 ---
 

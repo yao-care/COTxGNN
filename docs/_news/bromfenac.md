@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bromfenac. 10 indicaciones predichas."
 permalink: /news/bromfenac/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Bromfenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bromfenac?">
-<strong>Bromfenac</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
+<strong>Bromfenac</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Bromfenac con las ú
 <p><a href="{{ '/drugs/bromfenac/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Enfermedad ocular</span>
+
+<span class="news-basis">Relación: “Enfermedad ocular” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
+
+---
 
 ### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUpQM1l5dVNvMDZLclFGdXg0d1VpalEyR3ZfNkxKWWpkMEUxV3RRTGZZRVRaejJxcWs5dzNBWEZQSUNXN0U1VUphalIzQVVEaFd2QXRJUjR6eEtjanY2YU5Bbjc5OW02LUhySmc1TzB3bEtTLXJTME5PQnVlNmVfcW8tTFF5dzNySjZxZm05X21ySFRCMmxkRVI2X1NTdmFzbHNycE1RWURLWDjSAbABQVVfeXFMTVU4YXZzQXZlRVZBZV93VlM3eEtncXRQem8yVDkwbW5peUNMQUJMWjAxQktvVlgxSE05cWxHeW9PUkFWZFhQNzV1eVdKeGNwakxaWnU0bjlSSFUtZ3l5QWZPLTFUM0tsZEx4V1E2Uk5IT2RveF9TdmZiZzdGeWVOVXNuYkh1RWoyNHdhX1BKeU5XejRnQ3NnVXNaRUxOVVVlcGZ0N1REUFQ1T1FRMHprWnY?oc=5)
 

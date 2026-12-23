@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amantadine. 4 indicaciones predichas."
 permalink: /news/amantadine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Amantadine
@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Amantadine con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+---
 
 ### [Plan de Choque en Salud llega al 86,55% de avance al cumplirse el plazo de 90 días: cerca de 1,5 millones de personas tienen resueltas sus atenciones - IFM Noticias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVSZnQzWEx6SE51UjJiY0ZxckF4d3YySGU4azkzeEMtY2FSSXc1Q1JwOWVSTi1mQlZUU1BTSEtsei1uVHozTVRVY1NvdVVKbGpCckhsNjZLTXdCdVYtdU5aaC0tdDZVWG9Kc1lEZ2wydW9MSHNtb1FueGRUT2lkM25ZejZ5Tm5kTlp5alpqemRKVExHQ1Z2RGJHSEo4ZHAtY0xETFJVLVo2czRmMGszR254NUU?oc=5)
 
@@ -536,16 +546,6 @@ Fuente: [El Expreso](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXFCY0
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUk3SXRKNFE2anh5MnFIVndnWmpvV2J1YkNLOU9FZE1IbE1iaTZEak9mY21Ya0g0a2hkWElkY1U0SG5Gcm1YMDhyY0lKeWk4VU1TdDN4clE1YUdycUpIVTNhaDF4V0w2ZzFMQnZ5NU9qZXhYNHg4SWhUa09xX1ktZ3pTb0QzeDFhYUNubVpOeUxkMzlRc0FLQkZKd0xTQk9KblZfRw?oc=5)
-
----
-
-### [Plan de Choque en Salud: más de 306 mil personas que esperaban sus medicamentos ya ven avances en su entrega](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [MinSalud](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTF9Td3l0LTJRZzY2RC1lWkd4MVJNX213OWQ1TlFrTzZYbDVGVnJqLUIxYUY3bkM0YWVOOVhyaVFDQ0dBTFRLNlZqal9qLXZEM2lUNGNWelJuOTFmeU9oeDhuYm9PdXFrYkthTVlFR2o1cVdjYkpoakNrM0x4NURlQkVEVVRSRGJBMldVM09adXhCT3JhTk1xRzJrdjdRRTdyYWlxLU1JdDVLSkJoWlB3amFVN2QyWnhndUktX003X3ZYblZ5QURoX1lSbmVNMVpkeFlKcUFVTUU1UGVRaVhqMUhYR0Nva0pIRUpFdG80Wjd1WXVKcG8yYVZxVnFidXlCTHlYeTVZREg?oc=5)
 
 ---
 

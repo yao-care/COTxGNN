@@ -63,6 +63,16 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o
 
 ---
 
+### [Minoxidil oral: de antihipertensivo a posible blockbuster de la alopecia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Minoxidil</span> <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
 ### [Alopecia: lo que no cabe en la foto del antes y el después - La Razón](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">alopecia</span>
@@ -530,16 +540,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
-
----
-
-### [Abogada de Gualeguaychú llevará la voz de los pacientes con migraña a Berlín - Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
 
 ---
 

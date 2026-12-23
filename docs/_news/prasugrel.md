@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 
 ## Noticias relacionadas (50)
 
+### [Atento, Lepra: River va a fondo por Alex Arce y está dispuesto a pagar la cifra millonaria que pide el azul - Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
+
+---
+
+### [Primero que se suma a la lepra: Lorenzo Faravelli es nuevo refuerzo de Newells - 11 Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Z9IBtgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [11 Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Z9IBtgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Zw?oc=5)
+
+---
+
+### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
+
+---
+
 ### [Pautas para reducir las crisis de migraña durante las fiestas navideñas - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1VNXy1WM1k3U094NUtjYUVTQ0dCRXJNYTFaWjI3c1A0eUlGaVRvTmZkeDdIV3VLTm14UGpUQmJUcWtnOWtkQ0I5YTBpUzJMcGxVY1VDSktFWXItaEtGRmE3UVpsM0hSS28wS1hUeVhMOFRCWDB2SzRzaDhJaWJ1N2VqVWFhcG1lYTk4T2ViQ0ZYS04teWRWdjZ3c2hVeGFzMHVkZENEQl9Rbl9DX2NNanp6M0dTNGNKclVpQmLSAbsBQVVfeXFMUExMa3pEV3hMVy12TXEzczJfLUxVMXp6T3VXbENocDVhLU1YejN3Y3F0SENaZElnV0F4NHNmNEZtaHBheWtKeXl5QVQ0QWZCQ0NSaEhvNUlQNWJKbTA1NHRpanFoN2x5eFpCb0Jfc2VfZXhvWUlUbXRUdGlYSWZLS19iZU0zUXVxOVN6aE13SDZKVDJtaU04bFdqRlI2X25UZjF4dEVvcmltc3ZBcEpLMkRuMEluMGtxaUlOYw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
@@ -53,6 +83,16 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1
 
 ---
 
+### [Hipertensión pulmonar: las proteínas que avisan del riesgo](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
+
+<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
+
+Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+---
+
 ### [Dra. Elena Riva, neuróloga: "A partir de cuatro ataques de migraña al mes hay que valorar un tratamiento preventivo" - La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
@@ -60,6 +100,16 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
+
+---
+
+### [Se sorteó el fixture de la Liga Profesional: el camino del Lobo, la Lepra y del Tomba - Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRGgwLUlRVG41cTNERmJnZ1drMktPNl9odXYzRDNkMTlFMldKR2hPTDhKUFFnUDltbEtXNXhXWnBaQWFTYjRUVkpaSEE1U1ZSN3AtRjlvRVBueFBlZkV1Sm9QR1BxS1Y40gHCAUFVX3lxTFBLS3dOcEdyS2l6OXItUTNjSHBjU015OEczaVRMOERWM0haa3B1RkxCbjllSTliODNVdzJLQjQxc2tPSXhLUGdRdkNQRG9ZOERrTnd6U3RRc0pOc21WQjRDRDBqekhGbVdCMnBVZ3Rvb3F1Rm5wTnNTcDR4SDh6N1Qwc2hFSF80N0VBWFNVbmpUc2MtOGZRWkZqbi1GZWlmVXd4YVRpRDFWWEM0ZUJNMnVEN0RnM2lGQkF0N3phVms5dHlR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRGgwLUlRVG41cTNERmJnZ1drMktPNl9odXYzRDNkMTlFMldKR2hPTDhKUFFnUDltbEtXNXhXWnBaQWFTYjRUVkpaSEE1U1ZSN3AtRjlvRVBueFBlZkV1Sm9QR1BxS1Y40gHCAUFVX3lxTFBLS3dOcEdyS2l6OXItUTNjSHBjU015OEczaVRMOERWM0haa3B1RkxCbjllSTliODNVdzJLQjQxc2tPSXhLUGdRdkNQRG9ZOERrTnd6U3RRc0pOc21WQjRDRDBqekhGbVdCMnBVZ3Rvb3F1Rm5wTnNTcDR4SDh6N1Qwc2hFSF80N0VBWFNVbmpUc2MtOGZRWkZqbi1GZWlmVXd4YVRpRDFWWEM0ZUJNMnVEN0RnM2lGQkF0N3phVms5dHlR?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
-
----
-
-### [La Lepra prende velas al Canalla para que salga campeón - Los Andes](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JBeDB1YnF2dWFBYjNuQ1BwYmUxRUpSSFdGdjFrek1xUE5hX196TDB3WHZ5QVBwanNBTV9yZVFael9ySzVXRGdEZDhXcjJyRlJmS01yOTJ6Q2V1Szd3WDBrbGNZcXBoUElCV2tGV2R5NzZNcTlHMzhvbXZQVC1PeThDOWpkdTRhRWdQZTd4eWVVX2NtTFBHeld0d3Q?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Los Andes](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JBeDB1YnF2dWFBYjNuQ1BwYmUxRUpSSFdGdjFrek1xUE5hX196TDB3WHZ5QVBwanNBTV9yZVFael9ySzVXRGdEZDhXcjJyRlJmS01yOTJ6Q2V1Szd3WDBrbGNZcXBoUElCV2tGV2R5NzZNcTlHMzhvbXZQVC1PeThDOWpkdTRhRWdQZTd4eWVVX2NtTFBHeld0d3Q?oc=5)
-
----
-
-### [Central vs. River: qué tiene que pasar para que la Lepra entre a grupos en la Libertadores 2027 - MDZ Online](https://news.google.com/rss/articles/CBMihgJBVV95cUxPM2kyTXNYVkJnR0JJNTJoVC1qWTFJZ1hiOElTbDU1dXh1X3diU1N6SlY5eGVZRXNBNnBHb2RUeHRoVlBOSUE1NGZlRkRnUnVyWWdwX2diTFBzN2tTWl9IeE5nNUpLMnc0cy02N2dDTHJHNFVaTXQtV2ZDMzdEd3JNM0RTdHVBMmcwbElFcHNEaHU3Tl9XWGhRUTNISGRuMkJIdEl1R0JZaFVWT0R0ckwzbHRXY25IV1dNalRfYlpMMUpZSk00MFQ1Z2o0aHl1LTE4VDM2WDRNTjUyN1ZhTEhFaDlDVVRCVk1lUkRVb2R2RnZ3OXF3NEpWNjM1VUo0X21TUnFuS1p3?oc=5)
-
-2026-12-07 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMihgJBVV95cUxPM2kyTXNYVkJnR0JJNTJoVC1qWTFJZ1hiOElTbDU1dXh1X3diU1N6SlY5eGVZRXNBNnBHb2RUeHRoVlBOSUE1NGZlRkRnUnVyWWdwX2diTFBzN2tTWl9IeE5nNUpLMnc0cy02N2dDTHJHNFVaTXQtV2ZDMzdEd3JNM0RTdHVBMmcwbElFcHNEaHU3Tl9XWGhRUTNISGRuMkJIdEl1R0JZaFVWT0R0ckwzbHRXY25IV1dNalRfYlpMMUpZSk00MFQ1Z2o0aHl1LTE4VDM2WDRNTjUyN1ZhTEhFaDlDVVRCVk1lUkRVb2R2RnZ3OXF3NEpWNjM1VUo0X21TUnFuS1p3?oc=5)
-
----
-
-### [Lundbeck aspira a unas ventas de 2.300 millones USD en tratamientos para la migraña de aquí a 2036 - MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
-
----
-
-### [Abogada de Gualeguaychú llevará la voz de los pacientes con migraña a Berlín - Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
-
----
-
-### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
 
 ---
 

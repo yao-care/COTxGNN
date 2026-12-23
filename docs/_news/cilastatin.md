@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatin. 9 indicaciones predichas."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Cilastatin
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
 
 ### [La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQW
 <span class="news-basis">Relación: “Staphylococcus aureus” → indicación predicha «Infección por Staphylococcus aureus (staphylococcus aureus infection)» (L3)</span>
 
 Fuente: [Zamora24horas](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGFVamJMWk1rbjRERmxmTDM2Q05CckRkQlVwblJmMWZRSXdIMHBpeTlaQk1xVnRIbG01aktqR1c1dWxTcWpNLXROOUNLX0VmSDdxMldmTFVuc0dQWURFbjExZldGa0duVk1zd2ZYYUlRcGxzMWpsU0hobEFtc0Z4dy0waw?oc=5)
-
----
-
-### [Cómo actuar ante la alerta sanitaria por salmonela - Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
 
 ---
 

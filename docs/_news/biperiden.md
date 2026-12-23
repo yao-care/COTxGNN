@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Biperiden. 10 indicaciones predichas."
 permalink: /news/biperiden/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Biperiden
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+---
 
 ### [Plan de Choque en Salud llega al 86,55% de avance al cumplirse el plazo de 90 días: cerca de 1,5 millones de personas tienen resueltas sus atenciones - IFM Noticias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGVSZnQzWEx6SE51UjJiY0ZxckF4d3YySGU4azkzeEMtY2FSSXc1Q1JwOWVSTi1mQlZUU1BTSEtsei1uVHozTVRVY1NvdVVKbGpCckhsNjZLTXdCdVYtdU5aaC0tdDZVWG9Kc1lEZ2wydW9MSHNtb1FueGRUT2lkM25ZejZ5Tm5kTlp5alpqemRKVExHQ1Z2RGJHSEo4ZHAtY0xETFJVLVo2czRmMGszR254NUU?oc=5)
 
@@ -542,16 +552,6 @@ Fuente: [La Patria](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlN2NUQ
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Car and Driver](https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkxrbVpQbG1mWmdNQk9TU3FLYUloU2tRbl8xN1huWEVPbktiUGxJU3B6OXo3YXZ4cEo2ZkRRT19WbXBQM0FYYXoteWpXcXBRbVlIMFVWX0VJSHNoSGxTbUxrcVBMdnlrQ2JHdGdwaVBQWW9WR19yUWJZb2ZNOXUza3ViVGdxSGRfZ2pGT3B1bGVieXNpNjhqVko3OEpvYUxjaTdPVkJra01rME1jVGZQbkp5LUdJWU45TkMtT2RVYw?oc=5)
-
----
-
-### [Ni siquiera el rey Carlos III parece convencido del plan de Burnham para Gran Bretaña - Bloomberg Línea](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUFCTDVQd3RaQ1J4LUlvbEo4b19SVkZyUGZkSnZRYWlLM2F1QTFpU3BPcm5VaDZSVkQ0YzVnRFBqMkZJaHI4ajdzc2hQUnJzMHR5djFVVU1CaHBwRzladGF4T3VQc3FiUGxkRUM3LWhfVmpaNjRXNlVZeWUwYkhtcUt3RDBscmc3bEJndk5BZzNJVzZWWkZjWjNBVDdaZmlMSDdKUGJXV1pZMXN3czN2UXBtTEhoeld5N2dvZUpqOU_SAdQBQVVfeXFMUF90aVZWRl8tbDczM3V4REdybVNhZzM1Q0wtNWlNUDhRdGFIczJmdWJ4NFY2S3ZPZkpKX25DR2dEOEZkcFFiZDJuS2hxSW1yR0pKcjlFYzNLekRMMkN1QVhJRjVlM0gtODZiWG5pU0Z1UDROWGZmTEp4Q1p0TlJHbDNXblIwUDhCSVNuc3M1UzBJZmhRTXQ4Ni1GVTdHeWdGYWswMkhkZDlqeEVVUlhIRk9kYjdkNmFwOXNieTVDOU9ZMUgwRDltU0dKWTlMVnJHOU44OWI?oc=5)
-
-2026-12-18 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Bloomberg Línea](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUFCTDVQd3RaQ1J4LUlvbEo4b19SVkZyUGZkSnZRYWlLM2F1QTFpU3BPcm5VaDZSVkQ0YzVnRFBqMkZJaHI4ajdzc2hQUnJzMHR5djFVVU1CaHBwRzladGF4T3VQc3FiUGxkRUM3LWhfVmpaNjRXNlVZeWUwYkhtcUt3RDBscmc3bEJndk5BZzNJVzZWWkZjWjNBVDdaZmlMSDdKUGJXV1pZMXN3czN2UXBtTEhoeld5N2dvZUpqOU_SAdQBQVVfeXFMUF90aVZWRl8tbDczM3V4REdybVNhZzM1Q0wtNWlNUDhRdGFIczJmdWJ4NFY2S3ZPZkpKX25DR2dEOEZkcFFiZDJuS2hxSW1yR0pKcjlFYzNLekRMMkN1QVhJRjVlM0gtODZiWG5pU0Z1UDROWGZmTEp4Q1p0TlJHbDNXblIwUDhCSVNuc3M1UzBJZmhRTXQ4Ni1GVTdHeWdGYWswMkhkZDlqeEVVUlhIRk9kYjdkNmFwOXNieTVDOU9ZMUgwRDltU0dKWTlMVnJHOU44OWI?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 22 noticias, 18 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 23 noticias, 18 medicamentos relacionados."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>22 noticias</strong> y 18 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>23 noticias</strong> y 18 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (23)
+
+### [Minoxidil oral: de antihipertensivo a posible blockbuster de la alopecia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+2026-12-22
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
 
 ### [Alopecia: lo que no cabe en la foto del antes y el después - La Razón](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5)
 

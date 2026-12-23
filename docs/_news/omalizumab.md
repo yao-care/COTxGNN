@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omalizumab. 9 indicaciones predichas."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omalizumab?">
-<strong>Omalizumab</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Omalizumab</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
 
 ### [Los pacientes con un buen control de la dermatitis atópica consumen menos recursos sanitarios - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYW5GUkczaTZRcm9JaWpsWkVhbWE3dFhzZGVaU3VzWUVHTWxXT2VxcWFkbmtMYnJzUXJ0cFpIMGloZ2x2UGRpVzhTc3ZFTHZpQm40WnBkSXNqRW8zYldlTHpYZnRDMHEtTHB1a2dkc0cwTXpadlNJQ2NkenpGb1dQZ0NTUGhseV9YdW81d3d5MmdReVF5N2tFM2dCUDJWNjU2OXYyUWFiYTZ3NUU1aGFZV3gzQ0hIQlFxSVJ5UnNDY0E4QdIBvAFBVV95cUxQNEdmbVdiNk9HWG9NbGl3RGRKRU9vQXlpYkN1VEVBaHlFTGRrdEIwSmFhMGNlckpoSGxEVGotTDJMY0dtU1BoYWJyajZPNEo2cWdrRjhYR2VFNW0zc0pvWlpsS0p6Q2cwTktlNWE1a25GOGRwZXlpZ0w4YXZ4UzFxUm9UR1BwdmhGZWU3WVJPd3RvUnQ3anZPZHl3aDBXREh4a1hyTjIyeXg0OVFoMGEwVXhpaWhDXzIxSnZqcg?oc=5)
 

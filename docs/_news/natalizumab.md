@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Natalizumab. 5 indicaciones predichas."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Natalizumab?">
-<strong>Natalizumab</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
+<strong>Natalizumab</strong> tiene actualmente <strong>7 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Natalizumab con las 
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
 
 ### [El sesgo de género atraviesa (también) la psoriasis: ellas sufren más efectos secundarios con los fármacos biológicos - EL PAÍS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNy1EZjhfMWVhUmlBTlRGWjFUdHF2RGttTDZDTGJwMWFpU245VENIVExwQ3ZfcG9aRDZOR3Y4dEhSZ1BJb3B0dUhrbnFIN1NFWmFhZS1KcC1XVXpGbU5IcU9aX2ZSYXRDT2J4U2YtVk9YUW1fVEhlaDRMS3B4UlE2eEthUlhmT1M0c3ZoNWJTVHpCWGFOdmpJNl9CTUJEalJyem1UamZrdzFHNkZ3RXJ6MFJqN2NrYmF4bkNqVXJaRGN1dzI0c3NLUGxaYmRaM1hzRWcyNE9HWkhnODYxMFM4NkZvczg4QThGLWhFUzh5bG5oRVJKX0NLTzJhb9IBjwJBVV95cUxQTFI1MUswcjJqYzM5bXVudkJjLVlaZ0Q2N2I2UnZCcno4UmJMa3ZZUnE0ckF1bjFWV0QwWVljN2psdndjdTU1cTJ0YzNJWTl4dy1RdVZobk5CZUZRQmU1XzBhRWp0cUhCU3pWRWh2dDF5Q2ZkNHRBSExvUlRGWlZieWhyLWdBM3JYRWhBZ0RaMmxRQW9OaEwyeUJUei1sSkR4U0IyeDZCdjJnYndTRzBFUWxNYjVVUjFRZHlaaUFITFpaeHZNZzJ2WnBQUVhvTHFsdHhkalZZRm1ucmxQVXFmVmpKc1BiRTM3bmN4LVBEczZWSzQ3andjODItbnNHLXZCY2tJbmNiSUlUdDcydy1r?oc=5)
 

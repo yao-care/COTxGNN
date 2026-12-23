@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Enfermedad ocular (eye disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Enfermedad ocular (eye disease). 9 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Enfermedad ocular (eye disease). 10 noticias, 3 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Enfermedad ocular (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Enfermedad ocular (eye disease)?">
-<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
+<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>10 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «Enfermedad ocular» y
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
+
+2026-12-22
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
+
+---
 
 ### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYUpQM1l5dVNvMDZLclFGdXg0d1VpalEyR3ZfNkxKWWpkMEUxV3RRTGZZRVRaejJxcWs5dzNBWEZQSUNXN0U1VUphalIzQVVEaFd2QXRJUjR6eEtjanY2YU5Bbjc5OW02LUhySmc1TzB3bEtTLXJTME5PQnVlNmVfcW8tTFF5dzNySjZxZm05X21ySFRCMmxkRVI2X1NTdmFzbHNycE1RWURLWDjSAbABQVVfeXFMTVU4YXZzQXZlRVZBZV93VlM3eEtncXRQem8yVDkwbW5peUNMQUJMWjAxQktvVlgxSE05cWxHeW9PUkFWZFhQNzV1eVdKeGNwakxaWnU0bjlSSFUtZ3l5QWZPLTFUM0tsZEx4V1E2Uk5IT2RveF9TdmZiZzdGeWVOVXNuYkh1RWoyNHdhX1BKeU5XejRnQ3NnVXNaRUxOVVVlcGZ0N1REUFQ1T1FRMHprWnY?oc=5)
 

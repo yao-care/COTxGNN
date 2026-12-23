@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Clobazam
@@ -44,13 +44,13 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 
 ## Noticias relacionadas (25)
 
-### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
 
 2026-12-22 <span class="news-indication-tag">FIRES</span>
 
 <span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
 
-Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2FCbkJqZFc1aVRYOTFKZ2R1SXppZkxkZV8zLUxKaDJaZWdPQ2RuRVFrZnRzVmQxaHBhVGdZU3ZBLXVQLU1QNllMZi1NUjUza0hHcjMzMDRVUGdUS2l6WktaM1NRemdnYnZtZ3FwNXNvaEJxWVg1bEo2UlloWlRiOVNkY1RFb3VxbTlfSzJoSnFVeHdDMGF6TzlhaFhnS09RV2JlWVpLbHpQZGhtTjBnRndDY1dGWU92bFRtc1BFTlM1SkZ3YUE?oc=5)
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5) · [OneFootball](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2FCbkJqZFc1aVRYOTFKZ2R1SXppZkxkZV8zLUxKaDJaZWdPQ2RuRVFrZnRzVmQxaHBhVGdZU3ZBLXVQLU1QNllMZi1NUjUza0hHcjMzMDRVUGdUS2l6WktaM1NRemdnYnZtZ3FwNXNvaEJxWVg1bEo2UlloWlRiOVNkY1RFb3VxbTlfSzJoSnFVeHdDMGF6TzlhaFhnS09RV2JlWVpLbHpQZGhtTjBnRndDY1dGWU92bFRtc1BFTlM1SkZ3YUE?oc=5)
 
 ---
 

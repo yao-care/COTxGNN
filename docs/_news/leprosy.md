@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Lepra (leprosy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Lepra (leprosy). 26 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre Lepra (leprosy). 29 noticias, 7 medicamentos relacionados."
 permalink: /news/leprosy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Lepra (leprosy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Lepra (leprosy)?">
-<strong>Lepra (leprosy)</strong> tiene actualmente <strong>26 noticias</strong> y 7 medicamentos relacionados.
+<strong>Lepra (leprosy)</strong> tiene actualmente <strong>29 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,31 @@ Esta página reúne las últimas noticias de salud sobre «Lepra» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (29)
+
+### [Atento, Lepra: River va a fondo por Alex Arce y está dispuesto a pagar la cifra millonaria que pide el azul - Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
+
+2026-12-23
+
+Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
+
+---
+
+### [Primero que se suma a la lepra: Lorenzo Faravelli es nuevo refuerzo de Newells - 11 Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Z9IBtgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Zw?oc=5)
+
+2026-12-23
+
+Fuente: [11 Noticias](https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Z9IBtgFBVV95cUxPR0lsZlhZUzB2NnpnQlZGZ2RsaHF6X3VFT1lWV01HWnE2dmhKQm45NzY5akUxUDlrYVpmMkxpSXdBQVJXTzhRSFRCOEw5THBGQW5PcFE0NHA5dU1UT3RLYVBtbE1TZ2MyQ3h4b0pXU1NRUlJmMEpjUFFZWlVqdDhIV002Sm9nVXhEdkViRy1NeVBwUllxTkE0X1VmN0J4bTFubUdHUFZQV1VMM3pyb3hTbTBqTEp4Zw?oc=5)
+
+---
+
+### [Se sorteó el fixture de la Liga Profesional: el camino del Lobo, la Lepra y del Tomba - Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRGgwLUlRVG41cTNERmJnZ1drMktPNl9odXYzRDNkMTlFMldKR2hPTDhKUFFnUDltbEtXNXhXWnBaQWFTYjRUVkpaSEE1U1ZSN3AtRjlvRVBueFBlZkV1Sm9QR1BxS1Y40gHCAUFVX3lxTFBLS3dOcEdyS2l6OXItUTNjSHBjU015OEczaVRMOERWM0haa3B1RkxCbjllSTliODNVdzJLQjQxc2tPSXhLUGdRdkNQRG9ZOERrTnd6U3RRc0pOc21WQjRDRDBqekhGbVdCMnBVZ3Rvb3F1Rm5wTnNTcDR4SDh6N1Qwc2hFSF80N0VBWFNVbmpUc2MtOGZRWkZqbi1GZWlmVXd4YVRpRDFWWEM0ZUJNMnVEN0RnM2lGQkF0N3phVms5dHlR?oc=5)
+
+2026-12-22
+
+Fuente: [Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRGgwLUlRVG41cTNERmJnZ1drMktPNl9odXYzRDNkMTlFMldKR2hPTDhKUFFnUDltbEtXNXhXWnBaQWFTYjRUVkpaSEE1U1ZSN3AtRjlvRVBueFBlZkV1Sm9QR1BxS1Y40gHCAUFVX3lxTFBLS3dOcEdyS2l6OXItUTNjSHBjU015OEczaVRMOERWM0haa3B1RkxCbjllSTliODNVdzJLQjQxc2tPSXhLUGdRdkNQRG9ZOERrTnd6U3RRc0pOc21WQjRDRDBqekhGbVdCMnBVZ3Rvb3F1Rm5wTnNTcDR4SDh6N1Qwc2hFSF80N0VBWFNVbmpUc2MtOGZRWkZqbi1GZWlmVXd4YVRpRDFWWEM0ZUJNMnVEN0RnM2lGQkF0N3phVms5dHlR?oc=5)
+
+---
 
 ### [Sorokdo y la historia de la lepra](https://news.google.com/rss/articles/CBMickFVX3lxTE05cm5mdnNTcl9wOC1MeU9FR2MtV2ZuU1hJb002Wk5fMENlRFZ2YTgzSmpIY0xoeGR2MEhDNGZsUUkxTTFtS1dicFNJRVh5R2NYOGM4Y2xWSnVQMXhxbVhRLTZTZzFsa1dkOHBESk1tbE55Zw?oc=5)
 

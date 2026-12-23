@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis). 3 noticias, 2 medicamentos relacionados."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)?">
-<strong>Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>Esclerosis lateral amiotrófica (amyotrophic lateral sclerosis)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «Esclerosis lateral am
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [El Campo de Fútbol Municipal Las Veredillas acoge este sábado, 26 de diciembre, un partido a beneficio de los enfermos de Esclerosis Lateral Amiotrófica (ELA) - Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
+
+2026-12-23
+
+Fuente: [Ayuntamiento de Torrejon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbloyWVpBSEtRNHZmZWlGbDNTeXJTUlMzVUJpQjV1d3g4TC10Vjg2YnBDcWNYTXlvYUxaM0I0MVRicEJ5MjNTaksyVFR1RnZpbnE1VHp1VzBtTmlMZ1lrS0lGSnBqSFFzUU81LUE3Y21ocUtNMU15VFlhQlR6aG9LeUJkLTJxcm1KUXNTYmh2Zkw5VHBFdlYyYUp2VGlFazFHSEdmUmtaQmdyVHAydnhqbWpfMEgtVmNnSlZV?oc=5)
+
+---
 
 ### [10 celebridades que han luchado como Yolanda Andrade contra la esclerosis lateral amiotrófica - Show News](https://news.google.com/rss/articles/CBMizwFBVV95cUxNcl9mS2k5bUdKVW1wRWhENzJ4RTl5TFJfTDY0bUJLQW9WUzdScUdLWWhBUWVOUXRUWDFDREV3OFc1UnpWdmNScmttc1dHOWdZc0YyQWlIc3ktUm5mbWhQX0gyX0xFdjBKaEtqRXhjbmdldm1uZGc0RDUwdnA5eWZ4UTVXWGFSNVJyYllrb24ydnRaR3ktMGZjS2w4dzJWdmlsV0EtVUZCV1JhelczN01OeUk4VVMwalZuRXd1WUQ5bldxdzNpdzhSNWprUXFSSkU?oc=5)
 
