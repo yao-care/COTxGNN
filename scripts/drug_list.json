@@ -1,6 +1,6 @@
 {
-  "total": 804,
-  "generated_at": "2026-12-22T18:55:00.760763",
+  "total": 802,
+  "generated_at": "2026-12-23T05:16:19.341543",
   "drugs": [
     {
       "name": "Abacavir",
@@ -11370,20 +11370,6 @@
       ]
     },
     {
-      "name": "Tenofovir Disoproxil Fumarate",
-      "file": "tenofovir_disoproxil_fumarate.md",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "predicted_indication": "",
-      "inn": "Tenofovir disoproxil",
-      "predicted_indications": [
-        "feline acquired immunodeficiency syndrome",
-        "simian immunodeficiency virus infection",
-        "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-        "obsolete familial combined hyperlipidemia"
-      ]
-    },
-    {
       "name": "Teofilina",
       "file": "teofilina.md",
       "evidence_level": "L5",
@@ -11877,25 +11863,6 @@
       "indication_count": 9,
       "predicted_indication": "",
       "inn": "TRAMADOL",
-      "predicted_indications": [
-        "acromesomelic dysplasia, Hunter-Thompson type",
-        "brachyolmia-amelogenesis imperfecta syndrome",
-        "myosclerosis",
-        "brachyolmia",
-        "pseudoachondroplasia",
-        "juvenile idiopathic arthritis",
-        "juvenile arthritis due to defect in LACC1",
-        "rheumatoid nodulosis",
-        "rheumatoid factor-positive polyarticular juvenile idiopathic arthritis"
-      ]
-    },
-    {
-      "name": "Tramadol Hcl",
-      "file": "tramadol_hcl.md",
-      "evidence_level": "L5",
-      "indication_count": 9,
-      "predicted_indication": "",
-      "inn": "Tramadol",
       "predicted_indications": [
         "acromesomelic dysplasia, Hunter-Thompson type",
         "brachyolmia-amelogenesis imperfecta syndrome",
