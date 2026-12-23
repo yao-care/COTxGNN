@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dexmedetomidine?">
-<strong>Dexmedetomidine</strong> tiene actualmente <strong>43 noticias</strong> y 5 indicaciones predichas.
+<strong>Dexmedetomidine</strong> tiene actualmente <strong>49 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,67 @@ Esta página combina las indicaciones predichas por IA para Dexmedetomidine con 
 <p><a href="{{ '/drugs/dexmedetomidine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (43)
+## Noticias relacionadas (49)
+
+### [Jake Paul convierte su pelea navideña en un dolor de cabeza financiero de un millón de dólares para Floyd Mayweather - marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
+
+---
+
+### [Colpensiones advirtió cómo solucionar dolor de cabeza que se avecina para miles de colombianos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Pulzo](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+---
+
+### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+---
+
+### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+---
+
+### [Niebla mental y migraña: ¿por qué a veces nos cuesta tanto concentrarnos?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+---
+
+### [El nuevo dolor de cabeza que trajo la Navidad a Meiggs: toldos azules llegan hasta la Alameda y alertan que "bloquea accesos y frena el ingreso de clientes" - The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+---
 
 ### [Pautas para reducir las crisis de migraña durante las fiestas navideñas - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1VNXy1WM1k3U094NUtjYUVTQ0dCRXJNYTFaWjI3c1A0eUlGaVRvTmZkeDdIV3VLTm14UGpUQmJUcWtnOWtkQ0I5YTBpUzJMcGxVY1VDSktFWXItaEtGRmE3UVpsM0hSS28wS1hUeVhMOFRCWDB2SzRzaDhJaWJ1N2VqVWFhcG1lYTk4T2ViQ0ZYS04teWRWdjZ3c2hVeGFzMHVkZENEQl9Rbl9DX2NNanp6M0dTNGNKclVpQmLSAbsBQVVfeXFMUExMa3pEV3hMVy12TXEzczJfLUxVMXp6T3VXbENocDVhLU1YejN3Y3F0SENaZElnV0F4NHNmNEZtaHBheWtKeXl5QVQ0QWZCQ0NSaEhvNUlQNWJKbTA1NHRpanFoN2x5eFpCb0Jfc2VfZXhvWUlUbXRUdGlYSWZLS19iZU0zUXVxOVN6aE13SDZKVDJtaU04bFdqRlI2X25UZjF4dEVvcmltc3ZBcEpLMkRuMEluMGtxaUlOYw?oc=5)
 

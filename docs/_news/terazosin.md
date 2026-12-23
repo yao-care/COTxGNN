@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Terazosin?">
-<strong>Terazosin</strong> tiene actualmente <strong>48 noticias</strong> y 10 indicaciones predichas.
+<strong>Terazosin</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 <p><a href="{{ '/drugs/terazosin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (50)
+
+### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+---
+
+### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+---
+
+### [Niebla mental y migraña: ¿por qué a veces nos cuesta tanto concentrarnos?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+---
 
 ### [Pautas para reducir las crisis de migraña durante las fiestas navideñas - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1VNXy1WM1k3U094NUtjYUVTQ0dCRXJNYTFaWjI3c1A0eUlGaVRvTmZkeDdIV3VLTm14UGpUQmJUcWtnOWtkQ0I5YTBpUzJMcGxVY1VDSktFWXItaEtGRmE3UVpsM0hSS28wS1hUeVhMOFRCWDB2SzRzaDhJaWJ1N2VqVWFhcG1lYTk4T2ViQ0ZYS04teWRWdjZ3c2hVeGFzMHVkZENEQl9Rbl9DX2NNanp6M0dTNGNKclVpQmLSAbsBQVVfeXFMUExMa3pEV3hMVy12TXEzczJfLUxVMXp6T3VXbENocDVhLU1YejN3Y3F0SENaZElnV0F4NHNmNEZtaHBheWtKeXl5QVQ0QWZCQ0NSaEhvNUlQNWJKbTA1NHRpanFoN2x5eFpCb0Jfc2VfZXhvWUlUbXRUdGlYSWZLS19iZU0zUXVxOVN6aE13SDZKVDJtaU04bFdqRlI2X25UZjF4dEVvcmltc3ZBcEpLMkRuMEluMGtxaUlOYw?oc=5)
 
@@ -511,16 +541,6 @@ Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NH
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

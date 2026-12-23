@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 
 ## Noticias relacionadas (50)
 
+### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+---
+
+### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+---
+
+### [Niebla mental y migraña: ¿por qué a veces nos cuesta tanto concentrarnos?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+---
+
 ### [Galán le cierra la llave al gota a gota: comerciantes recibirán bienes gratis pa'l negocio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Gota</span>
@@ -510,36 +540,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwcl
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMikwJBVV95cUxNM1dSRG02ODJheXdxVV8zSTNCeGF2bUZCRUlOWTU4TXZuQnE2aVRwVGE0cVFiQWJFTU4tMHB0cjJFenR3VzQta3F5M001bThlaUxCYlU0NEJ6LUdKM2diZ0c4SDBqbFhFMVVjTHhEWFRENnNjQjlLYXZVbjFrdlRxbjVHa2VKeWVUbU9CdjR6cktVSXJ4aW9uNzJPMHprd1h2aDZGRTM0amRuSzJTRTRmMW5WbVItajh5cEFMZ3ZBekFOVUZnSHl2N1JIdU5rMEZuQjZJcWMxOFRIVTFiMGM5dTJjX3h0cUpJeEVEYmtVeVN3dXd4TFhycnZlSTdLcTU1U1ljb0JfMXNHZVBDdVJ0bTQ1Z9IBrgJBVV95cUxQcktUSng5MnktMHlXWjZhSXpJcXVJWjM1U3JRWDlDVml5eVM5LVhoZWN5QzBqU18tWUZfcXZNajZOSWxfZFJZSmc0T3hKaXhFVDhTUEtEcDRuZW1jWGRVVnkzWVVSMVREUU92TGx1X1NDOVVZMy1fcFczaDAxRU5ISVVTVkQxUFZfcVFURlhRd1l3SG90b2lESXFST0RNZWhzY0J1eDUwS2JtQkFZWmR4ci00Tzc3bmxpZDVBWTdVVTlmT0N3T0NUM0ZlMWU0Z2V0ODZpaTRyT2t0VmYxU0NYT3E4MzU1aXFFNDlfZlgzYUFtUjVRQnlxVHV3dU5IcG1hN1B1V0tMc19ITjNfTE5IVDJDU0JWeXNPdW9hbm1hQWZkc2NUSG54Y3lCVDEzUQ?oc=5) · [Infobae](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNX2tOTksxUHdHbFhpUS1GMENJU2dHTVNqaEtuS3YyU21TSTU0V3dlWE8yMmZmaExtbVZBbkdRVUNtSTYyeWROTVNiTHQxbmFKZjFfaUwwOU1sZ1QxQkhOd1c3eFhPdHlIb3JtUlVpSkhzLU1ha1ZwVldBSlg4MzRzZUVQLXJjN0RGZHdTNzJDQm01TzgyT3NlUE5qeWlDV1hZYm05ZnRocExKRTdBanBBdEpsWFMyRnk4bXRNdUMyN2xGQlY5SEhnczFtdnlYTGNkMkFUTy01ZnhkZ2ViY0MxaDJLUFZtallULVFjRmxPX3BtQjNvMXpEUk9zSTU?oc=5)
-
----
-
-### [LA MAFIA DE LOS ‘GOTA A GOTA’ EN EL PAÍS - Diario del Sur](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWC1IUUlfRlBpRzY5UjdveTFaTkZyc2Zld1dFQnF3MG80Z3lDRHJ2YWluZTZrWVN0d3dOOWRnSkJtUkVnR2dJMERVcjctMGx3a19vcmVVU0k5ZndGbUcyYUo0dDA0YW5lNFJONXUxdE1aVzlNMzBwanJHck9YVTg?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Diario del Sur](https://news.google.com/rss/articles/CBMif0FVX3lxTE8yWC1IUUlfRlBpRzY5UjdveTFaTkZyc2Zld1dFQnF3MG80Z3lDRHJ2YWluZTZrWVN0d3dOOWRnSkJtUkVnR2dJMERVcjctMGx3a19vcmVVU0k5ZndGbUcyYUo0dDA0YW5lNFJONXUxdE1aVzlNMzBwanJHck9YVTg?oc=5)
-
----
-
-### [Cayeron los integrantes de ‘La Oficina’: la red de ‘gota a gota’ señalada de extorsionar a deudores en el Valle del Cauca - Revista Semana](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1Xb1piWTV6N0lBeklDWkEtbmJobDNfeThSMzJYeE1zMU8yQ3JSdzdaazBxZUZCcTRldnZVNjRjNlFRS19PRThSSC1PbVh2Z0JBS2NKM2JzWkQ3Q3gxTEJYOEZHalRmaFBVXzB6YW85T1pmQlBTSXJhN2lxdTY3bFhRaEZUdTc3VjJHUzE3Wm5GYnBIWEJlNG9HLWpTa1g2M2dYMzhIbk1MVUpzVDk2eFNMLWcxLTZBd2phejh3TmZ0WjVIbkw1cGhGLXdvSUNRVTFWR1pHSk9KWVg0THFTY3ZZTnV1R19oX2hRQlBnN0xRUQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWk1Xb1piWTV6N0lBeklDWkEtbmJobDNfeThSMzJYeE1zMU8yQ3JSdzdaazBxZUZCcTRldnZVNjRjNlFRS19PRThSSC1PbVh2Z0JBS2NKM2JzWkQ3Q3gxTEJYOEZHalRmaFBVXzB6YW85T1pmQlBTSXJhN2lxdTY3bFhRaEZUdTc3VjJHUzE3Wm5GYnBIWEJlNG9HLWpTa1g2M2dYMzhIbk1MVUpzVDk2eFNMLWcxLTZBd2phejh3TmZ0WjVIbkw1cGhGLXdvSUNRVTFWR1pHSk9KWVg0THFTY3ZZTnV1R19oX2hRQlBnN0xRUQ?oc=5)
-
----
-
-### [Cae red de gota a gota en Valle Del Cauca y Eje Cafetero - hoy diario del magdalena](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ1J4YThRYmZZdFRtUE5oRmVSU19XNmw0RTNaNV9aNmlweXREbkZHYmdIWUpuUm9EMzVaekdOTDVNZVA2SUlJXzRlYThIZGJBdlNNMGFPY29pNW9KeGZtb0V1eXptUnFRY1pwVnZWNW0yMUk5Y0FWXzhzdVU2c0E2dC1Bc2hRMm9ONzRkYWhRUGd6dXRsNFlFSGFNNU9scWNacVVBTDJfZkVVWi1CR0sxaA?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [hoy diario del magdalena](https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ1J4YThRYmZZdFRtUE5oRmVSU19XNmw0RTNaNV9aNmlweXREbkZHYmdIWUpuUm9EMzVaekdOTDVNZVA2SUlJXzRlYThIZGJBdlNNMGFPY29pNW9KeGZtb0V1eXptUnFRY1pwVnZWNW0yMUk5Y0FWXzhzdVU2c0E2dC1Bc2hRMm9ONzRkYWhRUGd6dXRsNFlFSGFNNU9scWNacVVBTDJfZkVVWi1CR0sxaA?oc=5)
 
 ---
 

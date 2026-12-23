@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> tiene actualmente <strong>20 noticias</strong> y 8 indicaciones predichas.
+<strong>Dihydrocodeine</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Dihydrocodeine con l
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (23)
+
+### [Jake Paul convierte su pelea navideña en un dolor de cabeza financiero de un millón de dólares para Floyd Mayweather - marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
+
+---
+
+### [Colpensiones advirtió cómo solucionar dolor de cabeza que se avecina para miles de colombianos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Pulzo](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+---
+
+### [El nuevo dolor de cabeza que trajo la Navidad a Meiggs: toldos azules llegan hasta la Alameda y alertan que "bloquea accesos y frena el ingreso de clientes" - The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+---
 
 ### [Cuatro pequeños cuidados para disfrutar de la Navidad sin dolor de cabeza - 20 Minutos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWV6UThmWkZpVGtheVZSanlfOTVCU3ZhS01hRVg0YkJVLVEweFhvbVpFTjFOMTVCOFpmRENuYVAtZzVTaWhVS2lieGk0TlAtMGljbGJhNS1jYXBTZnluVFpPMDI3M2tRaEVBNmFvT2hpYnhJNHhJTnY5QkJzQXlsUG9nUXNMRHFKcXdR?oc=5)
 

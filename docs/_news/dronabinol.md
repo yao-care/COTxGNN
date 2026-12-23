@@ -43,6 +43,66 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 
 ## Noticias relacionadas (50)
 
+### [Jake Paul convierte su pelea navideña en un dolor de cabeza financiero de un millón de dólares para Floyd Mayweather - marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
+
+---
+
+### [Colpensiones advirtió cómo solucionar dolor de cabeza que se avecina para miles de colombianos](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Pulzo](https://news.google.com/rss/articles/CBMiswFBVV95cUxNczF5VzFfMjZIdEFQR2E0VndKZ1IwODlSMnE1WDVBdHRwZEtSdHVOLWdCWnI1NEVkRGFfdUVkTkZSMEFGQ0hXTWs5bkNNS1JiV2pnMi1JX0ZldnpTNVoxZDRNYmFfRnM3b3ZJbnpVWFBtRzRKOGJGR2NFVExOTmxUQnphNFdLYngxZmV4VnM2ODVKa2lpLVJwTWZ4ZFB1cXc0MlR2V0o4ZlNWVHdVMGVFb2laMNIBuAFBVV95cUxOMnFZVGx1TnUwNWN1eFh5dlVKeF9wUHJuZlIxdG9oeW9UR1JKRUxoV0Z3emJ0a1JlcHVVMFk1R2djdVZrQnhWbG5PbGJlNXRpbTJiSG4yZGNKT3JNMkJKWHFHVVN2SXU2ZE5IMVp1MlZBRkN2SHJFSTR5MFA0Z1JtMHM1cHRvbV9nVHY0bmdwMzgzSTBMUkFUbzlOY3EySjNFRVBtYmtnR3JZOGtJZ2VpMElWQzNBZXcx?oc=5)
+
+---
+
+### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+---
+
+### [La migraña reclama su lugar en la futura Estrategia Europea de Salud Neurológica](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+---
+
+### [Niebla mental y migraña: ¿por qué a veces nos cuesta tanto concentrarnos?](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTm9zVzViQjFmRWI3T1R3OExsTkp0X0RVVkVqS2ZPdU01VFFBSFU3NHFpb2lZSHZuTVUxZkJ4bEZSSmlWbE1PSUhfUXFyeFBlUUp5VHRJTGIyQjFVTWpscGk1OEdTWTRScUliMVlucXBkal9tVWdiN2ZJY0Z1RTNVN1l1R0RqdG9ENFRVQXZQVDJLMWpaaUc4MXRFRDVrSnJwejI4?oc=5)
+
+---
+
+### [El nuevo dolor de cabeza que trajo la Navidad a Meiggs: toldos azules llegan hasta la Alameda y alertan que "bloquea accesos y frena el ingreso de clientes" - The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [The Clinic](https://news.google.com/rss/articles/CBMipAJBVV95cUxOUjdJc0dCSnc2Rl9VTEJHVGRxdmNhYk5LV3N4MkhEeDIwUHkxd1lOQ01kSDBhQ2NPdkNySlNkWVN1VjhiTF9NQmZ3MmhadXJHRmFmRVBFcU00WUZFVFVTV3oxanB6ZmNWMUtqbVR3cjB0cmpBalc4UFdkOVdzQno2ZnRLWW5zOW50UjkybkpwaEk1MXBUS0R2MktsWlk2SGF6MS1vYjdONURWbWx4dU9tYW1ZdGNLTDVyamFqbE5YNjB2M3BsbndMcDlmWEg1Vl83QnlHckxGRmVidF9nMmcxdTMteGNKMjN6U0VvcG1KSVJGZ01xWThJRk05RDJnbTVKOWxYWC0xUDh0S2J4eTNMamd3cW9BUTYyRVNmOXdnejVRZGlz?oc=5)
+
+---
+
 ### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
 
 2026-12-23 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
@@ -480,66 +540,6 @@ Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
-
----
-
-### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
----
-
-### [¿Dolor de cabeza? Conoce las señales de alarma para buscar ayuda médica urgente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
----
-
-### [Cereno Scientific obtiene luz verde en Argentina para su ensayo de fase 2b contra la hipertensión pulmonar - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
-
----
-
-### [Un relato ilustrado acerca a la sociedad la realidad de la hipertensión pulmonar](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
-
----
-
-### [Abordaje Integral de la Migraña: Avances Neurobiológicos, Desafíos Epidemiológicos y Traslación Clínica](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
-
-2026-11-28 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [INFOMED](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGRRZUtYOHhQRk8wbWozSUMza2xTczV3RkxuMVdpSlFKTFFFNktLSmJBS1hITkxKZjVtMWhXdG5WUHZxMVZXd1NLLXRLQV9CRzlZVmtkYWU3dy0tNlNieDlqWU9lbVh4dUZHaVpvSnQyekxvemVaaV9kaWYxS2FROWFpZXc3RkFYbjB3dGJOOWNycXBOVVdIeGZaZDg0RGoyU0RpZm1KR2JnbEFmcUtUS1IzdzJBX0JWWENjdWxZNGRxQ1k?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre metástasis (metastatic neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre metástasis (metastatic neoplasm). 21 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre metástasis (metastatic neoplasm). 22 noticias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre metástasis (metastatic neoplasm)?">
-<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>21 noticias</strong> y 2 medicamentos relacionados.
+<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>22 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «metástasis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
 
 ### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
 
@@ -70,6 +70,14 @@ Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/C
 2026-12-22
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OU1RqdjFyQ0VXdDdsMzNtRmJjeEZmY0pjSks1cHNkdVlUQl9TUzZremxNdmJ5WXpESHlFdWtJN25KODJEdnJ5R25GM1lZVE9aS2FXcnZwMHUtX0M4eGtRXzJCUEpKT2tHc0l1eg?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjOFl5QlVpdC0yYmIxMDJWQThiZXFTQ1F0b2hVWm9MbV91VXEzR3pmbkd2TFpOTk04R3UtUm5LcGFNY3dXTTJSUmhOOEVWdTJBbER1cXpVUzA1QUV1WUN0cWhaUXdScjlsTm45MElR?oc=5)
+
+---
+
+### [El fármaco gallego que busca combatir el cáncer de pulmón cuando ya hay metástasis - La Razón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWRhaGxUbElUTzh5VmtYNlRFblNHNnVNZnlTc0xaYkVGeUttVERDTTA5TkpSc1NNYzlWREl6aElXVENLSlZxQUVKTnd0RmpnYWlmaTI5enRnV0g4VkJ4U3pLRzdzc3FvekF2bnh3T1o2WTVqdnU5czI0S1dLNGRTZU1xM1NRUmswd1RleXZ2aUo1VURWa1FIS3laaVRBeVJGQkdyQmxsTWNWcGpVRmpvcnQ5UWgzYWpNM3RzM1paUHFTWHhUOWFHbGdsdGJNM0R2dDFUUVd30gHqAUFVX3lxTE1hRmRackRTa0lnSzZldWtQc1hoMVpvMjhKV21kRFlOd05QV3FTYnhWazZhVG5pWTZDU0w3VExXMlU0ZU9oZ3lCdnVjckVMZjFwdVdsWGxFOFV5YXZzSjFrc1JaSEEyYjVJaFBpZUgxLU5FTWY4N25jemhHcG40dDhQVTBfUkRXclpXblp1Z3pwV05tUGkyRUEwMVRXV2lkbUZxVkc0dExqWHVxX25SUTJlNkpob2tGMWEwQ3ZVUjNIbkpMZWhyLThlR3JFLW9RWW03dWJiUk5pY3hrVktTRXJLTFdMd18tOWFmdw?oc=5)
+
+2026-12-21
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWRhaGxUbElUTzh5VmtYNlRFblNHNnVNZnlTc0xaYkVGeUttVERDTTA5TkpSc1NNYzlWREl6aElXVENLSlZxQUVKTnd0RmpnYWlmaTI5enRnV0g4VkJ4U3pLRzdzc3FvekF2bnh3T1o2WTVqdnU5czI0S1dLNGRTZU1xM1NRUmswd1RleXZ2aUo1VURWa1FIS3laaVRBeVJGQkdyQmxsTWNWcGpVRmpvcnQ5UWgzYWpNM3RzM1paUHFTWHhUOWFHbGdsdGJNM0R2dDFUUVd30gHqAUFVX3lxTE1hRmRackRTa0lnSzZldWtQc1hoMVpvMjhKV21kRFlOd05QV3FTYnhWazZhVG5pWTZDU0w3VExXMlU0ZU9oZ3lCdnVjckVMZjFwdVdsWGxFOFV5YXZzSjFrc1JaSEEyYjVJaFBpZUgxLU5FTWY4N25jemhHcG40dDhQVTBfUkRXclpXblp1Z3pwV05tUGkyRUEwMVRXV2lkbUZxVkc0dExqWHVxX25SUTJlNkpob2tGMWEwQ3ZVUjNIbkpMZWhyLThlR3JFLW9RWW03dWJiUk5pY3hrVktTRXJLTFdMd18tOWFmdw?oc=5)
 
 ---
 

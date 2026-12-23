@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Amantadine con las �
 
 ## Noticias relacionadas (50)
 
+### [Farmacias privadas alistan plan para evitar desabasto de medicinas controladas y psiquiátricas - UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+---
+
 ### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">PLAN</span>
@@ -536,16 +546,6 @@ Fuente: [CNN en Español](https://news.google.com/rss/articles/CBMikAFBVV95cUxPV
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [El Expreso](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXFCY0V2UGw1Ukk1SFFBUnJ1WWxXWEdkajVjVDc3THo2RTJ6eEgzNDg5MkxINEFPeEhmbUk4aTR1Z2paeF93V2YxZE9SREotNVVSQ0FkbGlveHQxWkFRclkzSWV4RldBZzZXQnV6cTk3ZWRnOGN0dC1ucUUwSF9VZzh5ZGtWLWRKQ0VZa2ZXR2FzVWVuVXJDZkl1ZnBGNlYtWVlwTGxaZVRnZGh2VllmekZtejhoZkNiME5LSVdKd2NiZw?oc=5)
-
----
-
-### [Burnham planea abolir Cámara de los Lores dentro de plan de reformas a 10 años para el Reino Unido - AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUk3SXRKNFE2anh5MnFIVndnWmpvV2J1YkNLOU9FZE1IbE1iaTZEak9mY21Ya0g0a2hkWElkY1U0SG5Gcm1YMDhyY0lKeWk4VU1TdDN4clE1YUdycUpIVTNhaDF4V0w2ZzFMQnZ5NU9qZXhYNHg4SWhUa09xX1ktZ3pTb0QzeDFhYUNubVpOeUxkMzlRc0FLQkZKd0xTQk9KblZfRw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUk3SXRKNFE2anh5MnFIVndnWmpvV2J1YkNLOU9FZE1IbE1iaTZEak9mY21Ya0g0a2hkWElkY1U0SG5Gcm1YMDhyY0lKeWk4VU1TdDN4clE1YUdycUpIVTNhaDF4V0w2ZzFMQnZ5NU9qZXhYNHg4SWhUa09xX1ktZ3pTb0QzeDFhYUNubVpOeUxkMzlRc0FLQkZKd0xTQk9KblZfRw?oc=5)
 
 ---
 

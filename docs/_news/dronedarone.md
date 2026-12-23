@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dronedarone?">
-<strong>Dronedarone</strong> tiene actualmente <strong>48 noticias</strong> y 9 indicaciones predichas.
+<strong>Dronedarone</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (48)
+## Noticias relacionadas (50)
+
+### [El café y el té son dos bebidas que las personas con diabetes y que han sufrido un derrame cerebral "temen", pero ¿cómo deben consumirse?](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnRrTV9ESkR6c3QyenpzVHY5eHlPWnptNnRiQ19PaWkwR2hxYktTbm5QVzBlSVBMbG0tNVdOTkdYelpZUXZXeWlpakRzUEZDNFZ4ZE9ZYmhsSlgycVFJWFNoU1ExTzZ5Q0F0UUNNLTZQV1VRN0ZLSTlqeTJwX08wNC1Td1BLdUNaRk14OG1pSC1Xc09PN3JtT1dKRldSUTNXRWdMVHYycw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnRrTV9ESkR6c3QyenpzVHY5eHlPWnptNnRiQ19PaWkwR2hxYktTbm5QVzBlSVBMbG0tNVdOTkdYelpZUXZXeWlpakRzUEZDNFZ4ZE9ZYmhsSlgycVFJWFNoU1ExTzZ5Q0F0UUNNLTZQV1VRN0ZLSTlqeTJwX08wNC1Td1BLdUNaRk14OG1pSC1Xc09PN3JtT1dKRldSUTNXRWdMVHYycw?oc=5)
+
+---
+
+### [Salvadoreño con TPS pierde Seguro Social tras derrame cerebral debido a confusión migratoria](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGl3aVVIOHdXZGFVZmFwRmxJZjZ0TDEwdVJYemVRdjg4ZEFZN21HaFVCNHZPby1zWGhTakpZRjZhNFRzejQ4UHlSSkt4Qld4OVZfNW5qc2I3UjFNcE9kM2VDeUNPOVVrdk9TQlZCSVBuNkd0ZmJXdU1TRm1XQnZ5NndVa3F4N29SWlhpeTc5SlBvMy0yZ2hVUmN0Wjg5U2tRSHBDNmE4RkM5QW9wbU5ycVhUcU9PSXNrRkdMc3U4cW5FQVduQlVIUFR4QjM1VFJLN0paazlQcFBTUQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMGl3aVVIOHdXZGFVZmFwRmxJZjZ0TDEwdVJYemVRdjg4ZEFZN21HaFVCNHZPby1zWGhTakpZRjZhNFRzejQ4UHlSSkt4Qld4OVZfNW5qc2I3UjFNcE9kM2VDeUNPOVVrdk9TQlZCSVBuNkd0ZmJXdU1TRm1XQnZ5NndVa3F4N29SWlhpeTc5SlBvMy0yZ2hVUmN0Wjg5U2tRSHBDNmE4RkM5QW9wbU5ycVhUcU9PSXNrRkdMc3U4cW5FQVduQlVIUFR4QjM1VFJLN0paazlQcFBTUQ?oc=5)
+
+---
+
+### [Advertencia: Mayor riesgo de accidente cerebrovascular con la llegada del frío.](https://news.google.com/rss/articles/CBMihwFBVV95cUxORVRlQXpwYXVaUGg5N1Z2WWJYNHpzb04yZ3ExTURCVW1yQmNSZUZ0a0wzOGE0LUVLVU9rTmRwWHZYZHRKbHVESFFiQmtUMk9fODBNRmVVSVhoaTgzNTBBQW5oemR2YnVaa1Y3M29IMmw5QUZPSDk2VTZQc0VRM0JWdzg3TzNRUEU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxORVRlQXpwYXVaUGg5N1Z2WWJYNHpzb04yZ3ExTURCVW1yQmNSZUZ0a0wzOGE0LUVLVU9rTmRwWHZYZHRKbHVESFFiQmtUMk9fODBNRmVVSVhoaTgzNTBBQW5oemR2YnVaa1Y3M29IMmw5QUZPSDk2VTZQc0VRM0JWdzg3TzNRUEU?oc=5)
+
+---
+
+### [No subestime el riesgo de sufrir un derrame cerebral cuando llega el frío.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZF9RV0J3R0JLSERxQjJtb1k4T2QzcGVVNEtSUUV4ZjczdTQyRmh1cGx6ZXF2NXBIRjVQQXRJTDRMaVg3VVZIbkh6Y0FKUXZUcDJpa1E5UDVxbEFjRkZ0dnhJMHVsZUtwWTVDNUxsMzhyTVhTQXhsM292bzEyRnhiRnJ4V2Y?oc=5)
+
+2026-12-23 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZF9RV0J3R0JLSERxQjJtb1k4T2QzcGVVNEtSUUV4ZjczdTQyRmh1cGx6ZXF2NXBIRjVQQXRJTDRMaVg3VVZIbkh6Y0FKUXZUcDJpa1E5UDVxbEFjRkZ0dnhJMHVsZUtwWTVDNUxsMzhyTVhTQXhsM292bzEyRnhiRnJ4V2Y?oc=5)
+
+---
 
 ### [Ictus en Navidad: advierten que sus síntomas pueden confundirse con cansancio o alcohol - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObzh4TGt6YzB5WERqTU9GcUl0ZTVKemFYLWYxOUJMWXlEV2xIM2RPTkh3RmE3Q20tMWRlYmNjUUpFNWRCa3RES3dFb1pFSEp3NFlHcGFnRWNWbXlIM3BwdmZUM0c5NkJ3N0pOVWJGUjFQNEs1YkM5SnQ5S0xQMW9jWlpxVFEwbWNWRDltbGpIQ3NLQWw1bzdMZC1SNFZxdzdKT0hOVmJYSkcydFpIbXZHVlZ3NnFoS18yX2s40gHAAUFVX3lxTE1vbkdYS0x6ZVdCVmN4X3VaQVVZN01NWjZQRWpsYm9GMjV1SGU0MF9YcTJoci1iSnRMby1heFBOdzZKT0VVcTl2N2FINlhqeG9GbG9jc3c3d1ZDWEt2b1U2eVNrRVpBaWpMcVJEUVJhb25nVGp6OUtuM05aOGRRbDgyMHNBUlp6WW45am1veENsSVM4Y2tReFhsaFNoSU9RZmVLdEJ5azdSVm9tNFIwQkdzWFVCTVY3MUM1UWhIOGxBUQ?oc=5)
 
@@ -93,13 +133,13 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZX
 
 ---
 
-### [El clima frío aumenta el riesgo de sufrir un derrame cerebral.](https://news.google.com/rss/articles/CBMia0FVX3lxTE41UkJYSkphRmNzV0JCZHlsZGxwbHdOc3Z5bzRORHptTGhsYjAwWWFhX1kxZVJqY0RBQU1IZTRLUE5uR05NS1F0YU1fczU0VzhSNGhTVW5qWHkyTGxoTFdGVUFDaWV4Z3hOMjFr?oc=5)
+### [En climas muy fríos, aumenta el riesgo de sufrir un derrame cerebral.](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0Fqb0l5cHVhV0dvX3ZGQ3JHU3NiTW1lYjU4UmtTWkJCVkxXcUMzelE3cnExTGVtWUJMNm1VNm1Md21IVnpfOUptcTkzeG01cDVnb09paUVrTkE5Q19pMGZWUXBlRjBHcHVyRUx3Zw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">derrame cerebral</span>
 
 <span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE41UkJYSkphRmNzV0JCZHlsZGxwbHdOc3Z5bzRORHptTGhsYjAwWWFhX1kxZVJqY0RBQU1IZTRLUE5uR05NS1F0YU1fczU0VzhSNGhTVW5qWHkyTGxoTFdGVUFDaWV4Z3hOMjFr?oc=5)
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0Fqb0l5cHVhV0dvX3ZGQ3JHU3NiTW1lYjU4UmtTWkJCVkxXcUMzelE3cnExTGVtWUJMNm1VNm1Md21IVnpfOUptcTkzeG01cDVnb09paUVrTkE5Q19pMGZWUXBlRjBHcHVyRUx3Zw?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE41UkJYSkphRmNzV0JCZHlsZGxwbHdOc3Z5bzRORHptTGhsYjAwWWFhX1kxZVJqY0RBQU1IZTRLUE5uR05NS1F0YU1fczU0VzhSNGhTVW5qWHkyTGxoTFdGVUFDaWV4Z3hOMjFr?oc=5)
 
 ---
 
@@ -110,6 +150,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE41UkJYSk
 <span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk14d3dLaEZma3pCYmZKZzloXzRETkkzaVFuMnpCcGFxWlFWZ2hVbTM1MHQ1NF9wTnZpMi16UFgySFp6N0FSUm1Oc19LazBnSEY1UEN3SWZkdzJsOEVsN2NqRU85ZDA0cXQ2ZFNyNTZzLVgwQnkyeFNpTjVwN3FlYVFSSHEyU3dGOVFKNnhfajZUSWVtNEZz?oc=5)
+
+---
+
+### [Tres momentos del día en que el clima frío aumenta el riesgo de sufrir un derrame cerebral.](https://news.google.com/rss/articles/CBMif0FVX3lxTE9UYlhQejlKQ0U4WURZMUlJcnh2VmpUQ1l2M095U3A4SHJ2aERncncyaVFKQXdBUXJPQ2gweUl2RDRoeVE1SUV3NXNmNFhwWWdYUDR6NmppX2s0T1R1b0x1Q0hvbzFaT2NVQnhlbE4yN09FbGxlOERQTXlucVFRZnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9UYlhQejlKQ0U4WURZMUlJcnh2VmpUQ1l2M095U3A4SHJ2aERncncyaVFKQXdBUXJPQ2gweUl2RDRoeVE1SUV3NXNmNFhwWWdYUDR6NmppX2s0T1R1b0x1Q0hvbzFaT2NVQnhlbE4yN09FbGxlOERQTXlucVFRZnc?oc=5)
 
 ---
 
@@ -490,36 +540,6 @@ Fuente: [Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [DAZN](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG8zN3FRS1pOYmp2VGhOdlRIdFlPT1VsVC1aUDVfTGMxdUJUOGRmUDJSX1hlTGV2aDZUUW9UdEV3bEVPOGlWeFprWjFrYmJaWlkzaFlUOEt2OVpZU0F2QXliTnRHZVMxR0lZWFhUaUR6RGVVTlYxdElqYk9LdklLVnk1YloyRUVGS1FqZDB5Ym1heWUzWEZ6OFhEUjdvRDJhTGNOTWJ0ZTQtYXJXbXdFeTI2cTN6LUk0eG9NOQ?oc=5)
-
----
-
-### [Después del ictus: el reto de evitar que vuelva a ocurrir · Las claves / Las voces - Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHNNTXlDY3dYdkw2QURvWTVJZk1QQnpKQ1R4Q3FoSkxjQk5OVkFfMHJIdk83YzBnQ3RscW1SUHFBdXlMbFlrVW9oMGxPbWo3WDVBRGVRUFE3ZjZDU204dkZkVzc2U0ZCLXVvVVJhajRXQmphaGN1SGR4eFB2bVVOd2JYZFZfbnJSdHlzb1RpTE9iNzZvYVJVNTE0eVVBUGs?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Faro de Vigo](https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHNNTXlDY3dYdkw2QURvWTVJZk1QQnpKQ1R4Q3FoSkxjQk5OVkFfMHJIdk83YzBnQ3RscW1SUHFBdXlMbFlrVW9oMGxPbWo3WDVBRGVRUFE3ZjZDU204dkZkVzc2U0ZCLXVvVVJhajRXQmphaGN1SGR4eFB2bVVOd2JYZFZfbnJSdHlzb1RpTE9iNzZvYVJVNTE0eVVBUGs?oc=5)
-
----
-
-### [Neuroprótesis sin batería permite a pacientes con ictus recuperar movilidad](https://news.google.com/rss/articles/CBMia0FVX3lxTFBoR0NpTDUxUTF3T0RfTDRDZWdfek5EeW9ELUFkV0NmTjR1ZlFCVWhSTTJRcTdxa0VfeC1FQU9IS1JKLTFOUUtHaWRBUV9xV0hUYnd1cU93VC1vVHMxTmRqRndVMTlmak1FVElv?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMia0FVX3lxTFBoR0NpTDUxUTF3T0RfTDRDZWdfek5EeW9ELUFkV0NmTjR1ZlFCVWhSTTJRcTdxa0VfeC1FQU9IS1JKLTFOUUtHaWRBUV9xV0hUYnd1cU93VC1vVHMxTmRqRndVMTlmak1FVElv?oc=5)
-
----
-
-### [La ansiedad aumenta el riesgo de accidente cerebrovascular en un 71%: los pacientes cardíacos no deben confiarse.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">accidente cerebrovascular</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3dCWlRIMmpGVU5EZnpPS0V2M0U4Ri1TMmJiSWNLNVdrV1JBR2lJNkJUaDktbjNTNWpyR00tSjFSNGpvTUZkRWZpNTQ1OU9HalBPNnNRQXhsM1cxblg3N3hPck1PLUs0WkdaN0kxbURvSUc5Ml92cHlEeGlkRVA0QTlGWFNQeTlhb3pXLWlSRzg?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dermatitis"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dermatitis. 4 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre dermatitis. 5 noticias, 4 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre dermatitis
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dermatitis?">
-<strong>dermatitis</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
+<strong>dermatitis</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne las últimas noticias de salud sobre «dermatitis» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Adolfo Remartínez, farmacéutico, advierte: "Un champú que lleva demasiado tiempo abierto puede provocar dermatitis o picor en el pelo"](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
+
+2026-12-22
+
+Fuente: [Cosmopolitan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
+
+---
 
 ### [Los pacientes con un buen control de la dermatitis atópica consumen menos recursos sanitarios - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYW5GUkczaTZRcm9JaWpsWkVhbWE3dFhzZGVaU3VzWUVHTWxXT2VxcWFkbmtMYnJzUXJ0cFpIMGloZ2x2UGRpVzhTc3ZFTHZpQm40WnBkSXNqRW8zYldlTHpYZnRDMHEtTHB1a2dkc0cwTXpadlNJQ2NkenpGb1dQZ0NTUGhseV9YdW81d3d5MmdReVF5N2tFM2dCUDJWNjU2OXYyUWFiYTZ3NUU1aGFZV3gzQ0hIQlFxSVJ5UnNDY0E4QdIBvAFBVV95cUxQNEdmbVdiNk9HWG9NbGl3RGRKRU9vQXlpYkN1VEVBaHlFTGRrdEIwSmFhMGNlckpoSGxEVGotTDJMY0dtU1BoYWJyajZPNEo2cWdrRjhYR2VFNW0zc0pvWlpsS0p6Q2cwTktlNWE1a25GOGRwZXlpZ0w4YXZ4UzFxUm9UR1BwdmhGZWU3WVJPd3RvUnQ3anZPZHl3aDBXREh4a1hyTjIyeXg0OVFoMGEwVXhpaWhDXzIxSnZqcg?oc=5)
 

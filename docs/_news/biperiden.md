@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 
 ## Noticias relacionadas (50)
 
+### [Farmacias privadas alistan plan para evitar desabasto de medicinas controladas y psiquiátricas - UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTejNLeW5teHN5ZmxNTV93ZHRkQ3dLUXU2RXRQRS0zT0VFTWxBVXE1V3VHNl9jc29ma3NzWHFXdHZoVU80aDA5NmJFZW8wRXRxZ3lDUWlqR0M4Qk5NSl9OVDBiV05qZE5kcXVpUUtfQ2MySWVSZ1dCVGk0Vjl5dTVfOWJRNDkyRmZYaDVCLVpZSzlKVjNR?oc=5)
+
+---
+
 ### [Castilla-La Mancha sitúa la prevención y los hábitos saludables en el centro de su nuevo Plan de Salud 2030](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
 
 2026-12-23 <span class="news-indication-tag">PLAN</span>
@@ -542,16 +552,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNjdPNmRJV
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [La Patria](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlN2NUQ4ZHRZZ2NLbUtQREhmR2VxaEhGUDNrTUx0VUlURFJKdUIxZ0lxMlkybUtRUUZpWVh0WDIyZk00UE8yUkdLRnpLMlpaakZiWUV4UWhiT05vOWRDQW1yR2tjRXdOZ0FiWHZlZWswZVFrTlVDZ0JwNEJSNzJNZ0ltVlZsUjFpT1VNRmVvR052Tzc4MWdkYmhCRlFJM1dBaV9iSkZMUUs2RllJSmM3SkI2QUhNa2hQUk5rS1liVG8?oc=5)
-
----
-
-### [El director de Ferrari F1 marca el plan para Lewis Hamilton y Charles Leclerc en 2027: "Trabajar en conjunto" - Car and Driver](https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkxrbVpQbG1mWmdNQk9TU3FLYUloU2tRbl8xN1huWEVPbktiUGxJU3B6OXo3YXZ4cEo2ZkRRT19WbXBQM0FYYXoteWpXcXBRbVlIMFVWX0VJSHNoSGxTbUxrcVBMdnlrQ2JHdGdwaVBQWW9WR19yUWJZb2ZNOXUza3ViVGdxSGRfZ2pGT3B1bGVieXNpNjhqVko3OEpvYUxjaTdPVkJra01rME1jVGZQbkp5LUdJWU45TkMtT2RVYw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Car and Driver](https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkxrbVpQbG1mWmdNQk9TU3FLYUloU2tRbl8xN1huWEVPbktiUGxJU3B6OXo3YXZ4cEo2ZkRRT19WbXBQM0FYYXoteWpXcXBRbVlIMFVWX0VJSHNoSGxTbUxrcVBMdnlrQ2JHdGdwaVBQWW9WR19yUWJZb2ZNOXUza3ViVGdxSGRfZ2pGT3B1bGVieXNpNjhqVko3OEpvYUxjaTdPVkJra01rME1jVGZQbkp5LUdJWU45TkMtT2RVYw?oc=5)
 
 ---
 

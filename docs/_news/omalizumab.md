@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omalizumab?">
-<strong>Omalizumab</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
+<strong>Omalizumab</strong> tiene actualmente <strong>11 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Aumentan hasta 30% las consultas por enfermedades respiratorias como influenza, COVID, bronquitis y neumonía - Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [Expreso Querétaro](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnZyVGh5ckN3ZUJFT0MzNWlYbF91bXBLa1A1NkNNRHFCR254ZVRLNjJVWFl3ZHFmM0N2T2kzUk9BaUEyN2lLRXUtdWVWQ05OdjdUVzEwQjUwVjh1UlR1cjVzUmxENV9VcHpHSVVrODRwNHctekZJWHpSbGJBMDJFWnB4QllPVk5NQWpkblFwRUNLbDVLY3dFUDljcC1sZHdtanVJQWNLYmdYdEcwRnJvSjdFUmdtTkFzOTB1SzNFMUlBOVhMX3ZwSVJ2d1ROcS1pYms5MnBIeUVfTWk0ZHNZ?oc=5)
+
+---
+
+### [Adolfo Remartínez, farmacéutico, advierte: "Un champú que lleva demasiado tiempo abierto puede provocar dermatitis o picor en el pelo"](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
+
+Fuente: [Cosmopolitan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
 
 ---
 

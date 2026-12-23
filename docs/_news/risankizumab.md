@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Risankizumab. 10 indicaciones predichas."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Risankizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Risankizumab?">
-<strong>Risankizumab</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Risankizumab</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Risankizumab con las
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Adolfo Remartínez, farmacéutico, advierte: "Un champú que lleva demasiado tiempo abierto puede provocar dermatitis o picor en el pelo"](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dermatitis</span>
+
+<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L2)</span>
+
+Fuente: [Cosmopolitan](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
+
+---
 
 ### [Los pacientes con un buen control de la dermatitis atópica consumen menos recursos sanitarios - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYW5GUkczaTZRcm9JaWpsWkVhbWE3dFhzZGVaU3VzWUVHTWxXT2VxcWFkbmtMYnJzUXJ0cFpIMGloZ2x2UGRpVzhTc3ZFTHZpQm40WnBkSXNqRW8zYldlTHpYZnRDMHEtTHB1a2dkc0cwTXpadlNJQ2NkenpGb1dQZ0NTUGhseV9YdW81d3d5MmdReVF5N2tFM2dCUDJWNjU2OXYyUWFiYTZ3NUU1aGFZV3gzQ0hIQlFxSVJ5UnNDY0E4QdIBvAFBVV95cUxQNEdmbVdiNk9HWG9NbGl3RGRKRU9vQXlpYkN1VEVBaHlFTGRrdEIwSmFhMGNlckpoSGxEVGotTDJMY0dtU1BoYWJyajZPNEo2cWdrRjhYR2VFNW0zc0pvWlpsS0p6Q2cwTktlNWE1a25GOGRwZXlpZ0w4YXZ4UzFxUm9UR1BwdmhGZWU3WVJPd3RvUnQ3anZPZHl3aDBXREh4a1hyTjIyeXg0OVFoMGEwVXhpaWhDXzIxSnZqcg?oc=5)
 
