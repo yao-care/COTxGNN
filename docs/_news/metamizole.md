@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Metamizole
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 
 ## Noticias relacionadas (50)
 
+### [Pautas para reducir las crisis de migraña durante las fiestas navideñas - IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1VNXy1WM1k3U094NUtjYUVTQ0dCRXJNYTFaWjI3c1A0eUlGaVRvTmZkeDdIV3VLTm14UGpUQmJUcWtnOWtkQ0I5YTBpUzJMcGxVY1VDSktFWXItaEtGRmE3UVpsM0hSS28wS1hUeVhMOFRCWDB2SzRzaDhJaWJ1N2VqVWFhcG1lYTk4T2ViQ0ZYS04teWRWdjZ3c2hVeGFzMHVkZENEQl9Rbl9DX2NNanp6M0dTNGNKclVpQmLSAbsBQVVfeXFMUExMa3pEV3hMVy12TXEzczJfLUxVMXp6T3VXbENocDVhLU1YejN3Y3F0SENaZElnV0F4NHNmNEZtaHBheWtKeXl5QVQ0QWZCQ0NSaEhvNUlQNWJKbTA1NHRpanFoN2x5eFpCb0Jfc2VfZXhvWUlUbXRUdGlYSWZLS19iZU0zUXVxOVN6aE13SDZKVDJtaU04bFdqRlI2X25UZjF4dEVvcmltc3ZBcEpLMkRuMEluMGtxaUlOYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWU9nV1VNXy1WM1k3U094NUtjYUVTQ0dCRXJNYTFaWjI3c1A0eUlGaVRvTmZkeDdIV3VLTm14UGpUQmJUcWtnOWtkQ0I5YTBpUzJMcGxVY1VDSktFWXItaEtGRmE3UVpsM0hSS28wS1hUeVhMOFRCWDB2SzRzaDhJaWJ1N2VqVWFhcG1lYTk4T2ViQ0ZYS04teWRWdjZ3c2hVeGFzMHVkZENEQl9Rbl9DX2NNanp6M0dTNGNKclVpQmLSAbsBQVVfeXFMUExMa3pEV3hMVy12TXEzczJfLUxVMXp6T3VXbENocDVhLU1YejN3Y3F0SENaZElnV0F4NHNmNEZtaHBheWtKeXl5QVQ0QWZCQ0NSaEhvNUlQNWJKbTA1NHRpanFoN2x5eFpCb0Jfc2VfZXhvWUlUbXRUdGlYSWZLS19iZU0zUXVxOVN6aE13SDZKVDJtaU04bFdqRlI2X25UZjF4dEVvcmltc3ZBcEpLMkRuMEluMGtxaUlOYw?oc=5)
+
+---
+
+### [Dra. Elena Riva, neuróloga: "A partir de cuatro ataques de migraña al mes hay que valorar un tratamiento preventivo" - La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTXlEb0o1MUd3azA5Z25iX3JqTGlyd0xESjhheFBhYkJMcVQ4NTkzYkpvbmtvTHJXSEFIaGJlbkZvX013Z1U2UFNYSXh0VklhcjFYLTVVLWxERFlUS3VybVhrM1RvM3pKRHNTZWdwQU4wamRCeUctUllMc093M1QwMGZOV3UwTTE1eDhmWk44MUZzRzZIZlR6SVdKVFQtejdzZkpidVBtVmgtMnFKdFF1TGhpV1ktd01jbjRYVVNma3hEVE56MGdlUzNWa2c3cE5xSnF2TDNnTmVNLUg2a1VIUHhJUXB0NVpsR25hS0ZUczFHOTQzU3BZ0gGLAkFVX3lxTFBibnBwNXZXMUU5Ni1CeFJGLW5FVHZsd3h4OXFqZThyTjY4OGtIdTdYQmhUamdBZ1h3aktDbm9BeGdjamlpT3dOUDl3ekp0VmVtaFppNlNsWEhuazNjbHF2cFd6OXVKWW1MSThGYzFlRmVKUnJoRVdjQTcxYWZHZDVJakhJU3BCVVJqeEV0TXprYXRDZE1ZNC1SOVZQUUtJYVY5cm1JQUFZMmsxNEFvakZhV05PN3ROTFV0ajJaMUNpMkhDbV9YcXZLSXQ4VjJfUXdkSG9sUko0YkZDc01EOWhQZWF5c3RmSjdSOXl0Tmp5d2lPUDdnd2piLXhtaml3LXcwVVhaNUpEMS1JWQ?oc=5)
+
+---
+
 ### [CR deporta extranjeros vinculados con narcotráfico y “gota a gota” - Diario Extra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNekZhTUhYa3lwbVlKYXZiZU5vMnhMSk9STFkzUUNpT3JjMzQyLVlWZ25zS1FTNWVuMHowcjVRN0NIUGVJNHFuSk1ZandFOTNhTFkyaDZ4M2JLSG1XdVUyZXNPamtzTnpjRDc2TkMwSC0tS3lXbk1XamtmN1JxVzRLUThnSkNaMVM4QlF2OXZqaFUtenJObVdCZ29yeGZ0NjBSMFhkaVpjdmxJaE1jVXc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">Gota</span>
@@ -60,6 +80,16 @@ Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMirgFBVV95cUxNekZh
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUlhhbTdUM0w2RVk1V3l5Vi1DNnRwM05RZE5sZFlRX24xTnlGY3J2N3JFZWFrR0M1cWg1WTBnNHFPMnFGSFdrTkx4aERlQlctd2VxOU43QzZqYUZDSTVBTFRtUmZpc0JzbVlaZ0JweEJJQ0oyRlE4ZFZiTXFoM0Z4blpiQ1ZwWmpTT1k0aW9td04zbWJWY1pEZ1lrMkVmSmFGZmV0T1hwVk9KZHNHMEZHVE5HekVSY1VrLXowWjFvbzhWT3RfMjZDUi1zX2VBWDJWNU5QM3RJSVAxUEIzZ0V4a0VfZi1hVnpfUlg0aHM4cTcyREI50gGIAkFVX3lxTE1LeDZOdjhRVDFqVEFzLTlyRTh0U01tQU5TdmJZV0VKemJOZGhoeWdJMkdYZzkwX0tzMk1JYWdQQ2FjM0E5VkFKY3NPVlZUOThXVFBaOTJYWEU0RVd0U0dEQzBYTjVjazNYSHRQRU1DOFM2Wkw4V1ZqZEltSXJqV1lrWU01UkZLMm1LZzR3YnF6YW1ZakVTS0tMTEpKa0cwZG5zQ2lSZGtVMllpQS1FOHBROXgtejk2alNjWWNaVTFiQ25McFJZMGh6YWVGUDNsQm9hbjVvMW1uVWJsT2UyYW1lclhFb3FBZnFkVGQtTkdVbHdjNlNoVXpFRjJnLWlaZjBLc24tS3JGcg?oc=5)
+
+---
+
+### [Solo en Lidl, la máscara para la migraña con temperatura flexible frío y calor localizado con doble acción por solo 7,99 euros - Computer Hoy](https://news.google.com/rss/articles/CBMigwJBVV95cUxQNnZCTWw0eUNOa3Zvb29pX1FwNFhucGQwS2taLUlMVUN2bG1pN0VQc2FuYzhUUUw0Y3ZhSU13ME5uVmZrQTRvd0hJMEJfV1dSbnBHYzdkaVcyb2pGS0lEY3diT3dsNlc5bTdkR1B2RHVyODZaNEF3OGRZWEtmNnQtU3VOQ0pUTU9SQ21LYnJHMWw3SzhFVjNsSFE3bkNuc083VXdwazVjX2NmTDRqSTRqVU9KNEZvNkhkOHpLU3hUb1ZwOWtDSEViU1BDWGQ0RXZhM0h1cWNIZEhHNnJQdmcxOGs3aEE1NGFGQTNPT3ZyOE14UXpCbng3X1RGN3dPN1Fhdk9N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Computer Hoy](https://news.google.com/rss/articles/CBMigwJBVV95cUxQNnZCTWw0eUNOa3Zvb29pX1FwNFhucGQwS2taLUlMVUN2bG1pN0VQc2FuYzhUUUw0Y3ZhSU13ME5uVmZrQTRvd0hJMEJfV1dSbnBHYzdkaVcyb2pGS0lEY3diT3dsNlc5bTdkR1B2RHVyODZaNEF3OGRZWEtmNnQtU3VOQ0pUTU9SQ21LYnJHMWw3SzhFVjNsSFE3bkNuc083VXdwazVjX2NmTDRqSTRqVU9KNEZvNkhkOHpLU3hUb1ZwOWtDSEViU1BDWGQ0RXZhM0h1cWNIZEhHNnJQdmcxOGs3aEE1NGFGQTNPT3ZyOE14UXpCbng3X1RGN3dPN1Fhdk9N?oc=5)
 
 ---
 
@@ -103,6 +133,16 @@ Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMif0FVX3lxTE45T1U1Q
 
 ---
 
+### [Parkinson y migraña: los avances en neurología apuntan a tratamientos más personalizados y a preservar la autonomía](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTZZZDBLYzJMb2JFQWMxZlpGaUhucVhYWHdVLTItWS1qZTJzZHRzRzhSekZobEN3d2k5aW9OLVl5dFdMSnc1ZXpQVGFGallodVpNQkNNbjJIdnBUZ0daRkllZkdsZ2p1dGwwOXQ3anZ2aDkzb2FEN2Uwb3dLRDFDckU5QmxuTjA4bEtBeWJPaW50ZkRHdEhsbGN0dnJSSFR5aXpvTTgyS3l0a2pxZF9mV3BKb0pDX2JPMGMwUGVxdkFPdXZnSHhsZEVCcGlkeUJ6NEV0MkZkUHNSU0NI?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Paralelo32](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQTZZZDBLYzJMb2JFQWMxZlpGaUhucVhYWHdVLTItWS1qZTJzZHRzRzhSekZobEN3d2k5aW9OLVl5dFdMSnc1ZXpQVGFGallodVpNQkNNbjJIdnBUZ0daRkllZkdsZ2p1dGwwOXQ3anZ2aDkzb2FEN2Uwb3dLRDFDckU5QmxuTjA4bEtBeWJPaW50ZkRHdEhsbGN0dnJSSFR5aXpvTTgyS3l0a2pxZF9mV3BKb0pDX2JPMGMwUGVxdkFPdXZnSHhsZEVCcGlkeUJ6NEV0MkZkUHNSU0NI?oc=5)
+
+---
+
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 
 2026-12-21 <span class="news-indication-tag">migraña</span>
@@ -110,6 +150,16 @@ Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMif0FVX3lxTE45T1U1Q
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
+
+---
+
+### [Un neurólogo y un paciente desmontan los mitos de la migraña: "Considerarla un dolor de cabeza es como decir que una neumonía es un ataque de tos"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMimwJBVV95cUxOcWJaVVBKc
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [https://www.aztecamichoacan.com/](https://news.google.com/rss/articles/CBMivgFBVV95cUxOSUN6YzZFN01PbGtNS2RuOVItY3hKMGhrYkJBMGExSVdYRmtYUlBrUFJsN2kwNE1Ba3EyWjR1TGhjN2tWX1VLcGEwYzdlSG5YR3QzR0tkS211aWJ0MVFodHVwTnFhVGp3SjZCU3E4c1ZvNmo0MHd3NXEyTVl4b1dLeWxoRDA2Zm9Qek1jVjRNb3g1S0NiR1ZtVU5QWlNKeTJrdmtHNzFjcUdGMUw3dk4xTzFkRGtrSWxvaERlUFZ3?oc=5)
-
----
-
-### [MEIC alerta sobre los riesgos de los prestamos informales “gota a gota”](https://news.google.com/rss/articles/CBMidEFVX3lxTE14blhYSHBmQ2thMFZyOHhMdlR1bkRLNlhpZW54Y2JhN1Faa0QzRDhzQnpHaWNzY0NoUEtvb3E2MnBBV19BeThfT0JvUzEyV0pNaThrNHRPNFB2SWJwNGdtUlVmNWRHMDl4Ym1FODJTTk5tTnlY?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [aDiarioCR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE14blhYSHBmQ2thMFZyOHhMdlR1bkRLNlhpZW54Y2JhN1Faa0QzRDhzQnpHaWNzY0NoUEtvb3E2MnBBV19BeThfT0JvUzEyV0pNaThrNHRPNFB2SWJwNGdtUlVmNWRHMDl4Ym1FODJTTk5tTnlY?oc=5)
-
----
-
-### [Préstamos “gota a gota” podrían agravar las dificultades económicas durante la cuesta de enero - CRC 891](https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGdJZHNva0ZiUjFXZThWeGREdE5VRHc3a1hvdVNneG5QVldqTnkybl9PV1czU0VnNWdFbUdEUGVTaGlLbDhja05XQ1ZwdzBvc1Byd2FZM2J1MDEzd1JJeWRqNVB1ZWxzRzl0TlBERnc4djl6elZLdDlNeUtTV2g4ZnFGcXdTQnd4ZVEycFp5TG1RaGtRZ0tRd29qY1d4X1JlWmctSlBDUldiLWxNb1lfMEZxRW5wT1RaMDhnWUU0TjBEUUhUTDBpQ3ZPRTU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [CRC 891](https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGdJZHNva0ZiUjFXZThWeGREdE5VRHc3a1hvdVNneG5QVldqTnkybl9PV1czU0VnNWdFbUdEUGVTaGlLbDhja05XQ1ZwdzBvc1Byd2FZM2J1MDEzd1JJeWRqNVB1ZWxzRzl0TlBERnc4djl6elZLdDlNeUtTV2g4ZnFGcXdTQnd4ZVEycFp5TG1RaGtRZ0tRd29qY1d4X1JlWmctSlBDUldiLWxNb1lfMEZxRW5wT1RaMDhnWUU0TjBEUUhUTDBpQ3ZPRTU?oc=5)
-
----
-
-### [Economía alerta sobre riesgos de préstamos gota a gota ante la cuesta de enero](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmtBYWhvbE93WFdGSDJ6NXZVei0xWGpJN3o1UzRsZXhVYkFteUFtVVZvdWRud3JGdmcteWRlSnZLWnY0SFNwTWR5Y2Zyajd5dmlLMThVM0FtZ1ZnVVZhcWRVeC1tSngydXJlUFlQSFAxZHdPcFlWSHVCd285WUp5ZlpJRWY5Qng4U2ZnOW9iVmxmUHZSVEJlQlhxdUpRM1pTdHVmU3dTdWZzYXlDdDNoLUFIR3pabENOdzhucmUwVQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Teletica](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmtBYWhvbE93WFdGSDJ6NXZVei0xWGpJN3o1UzRsZXhVYkFteUFtVVZvdWRud3JGdmcteWRlSnZLWnY0SFNwTWR5Y2Zyajd5dmlLMThVM0FtZ1ZnVVZhcWRVeC1tSngydXJlUFlQSFAxZHdPcFlWSHVCd285WUp5ZlpJRWY5Qng4U2ZnOW9iVmxmUHZSVEJlQlhxdUpRM1pTdHVmU3dTdWZzYXlDdDNoLUFIR3pabENOdzhucmUwVQ?oc=5) · [Teletica](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFdzc0JDRTYxUWF0a1hpRjVIdmxDbDhKWVN0Zms0LV9sYklYcFg4RnlYaklQNE1IN21fRUF3N2VlQzdrOGtoT2FIVC1EWDNMYklDWFN2X0d2cWlPc2Q5Z1FRVTFXVEMzdjBHUlZNclEtU3pMc2t1M0FjaDRtREhBT2oyVld0b0pmMGhlSklHQkhFc0FiZ3V0SXRqSmc3QkFmSFlnd3pDNF9xaGRPemRuNUh3?oc=5)
-
----
-
-### [Quiénes son los 3 hombres de Ford negra que intimidan en Bogotá; hablan de supuestos 'gota a gota'](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJKWi11OXBDZ05TUXp4MGNoaUZCQ2lVZlYtQTh3aDlLR2ZyNVh0bEhzN1dtRnRZbWtEbDFfNk1YT19wcDlKZXE3emN6emIySWZxeTlweW0tV0psc19UZ2tFVk9TQTM1cWtTay1XMDZUSVRMWFcxYk9iYzUwMWdSY0R0R2gtUFBza2QyZEltXzBOLUnSAZgBQVVfeXFMTzlsQS00OU9HQUlFNEtuV3NXdFh6UVFqdjR5SkktVkROSlRpRzh1VTZrZ3VmWjhkZ3diMTJTeURCRU5UbUdBRkQ4UWFtQzdnalNLaGJVdmZTeW96MDA4RDI0OUhhYVZBV0V3aDhNNl9oZ3B0T0NDZnVkTTBpVFcteTRQMHdLWnNubTRiWU83LXJwamh1ZU5tQmc?oc=5)
-
-2026-12-11 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Pulzo](https://news.google.com/rss/articles/CBMikwFBVV95cUxNSDJKWi11OXBDZ05TUXp4MGNoaUZCQ2lVZlYtQTh3aDlLR2ZyNVh0bEhzN1dtRnRZbWtEbDFfNk1YT19wcDlKZXE3emN6emIySWZxeTlweW0tV0psc19UZ2tFVk9TQTM1cWtTay1XMDZUSVRMWFcxYk9iYzUwMWdSY0R0R2gtUFBza2QyZEltXzBOLUnSAZgBQVVfeXFMTzlsQS00OU9HQUlFNEtuV3NXdFh6UVFqdjR5SkktVkROSlRpRzh1VTZrZ3VmWjhkZ3diMTJTeURCRU5UbUdBRkQ4UWFtQzdnalNLaGJVdmZTeW96MDA4RDI0OUhhYVZBV0V3aDhNNl9oZ3B0T0NDZnVkTTBpVFcteTRQMHdLWnNubTRiWU83LXJwamh1ZU5tQmc?oc=5)
-
----
-
-### [Yusef: “Mengíbar fue la gota que colmó el vaso por el desgaste de los viajes” - Melilla Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPalNXX3lrYmhMZzZ4WHdPVVBmbXVMYkp0SnZ0bDY5YjQ4SjBxcGhpZ08yYVNnakNTUVlfUC1BREJESTZxem5BdlFDRVY1Q3BtbzFJNHBOZFFidDBUTzJFdlNXc3MzWjQwUmxZNWFzNWtpYzhhZ0V2VVJIWUpCUTdaSTlpWnFIVGdTSmp5ai11Ri00VXBPN1ZfNWJWNGRseUJUbm5n0gGjAUFVX3lxTE9qU1dfeWtiaExnNnhYd09VUGZtdUxiSnRKdnRsNjliNDhKMHFwaGlnTzJhU2dqQ1NRWV9QLUFEQkRJNnF6bkF2UUNFVjVDcG1vMUk0cE5kUWJ0MFRPMkV2U1dzczNaNDBSbFk1YXM1a2ljOGFnRXZVUkhZSkJRN1pJOWlacUhUZ1NKanlqLXVGLTRVcE83Vl81YlY0ZGx5QlRubmc?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Melilla Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxPalNXX3lrYmhMZzZ4WHdPVVBmbXVMYkp0SnZ0bDY5YjQ4SjBxcGhpZ08yYVNnakNTUVlfUC1BREJESTZxem5BdlFDRVY1Q3BtbzFJNHBOZFFidDBUTzJFdlNXc3MzWjQwUmxZNWFzNWtpYzhhZ0V2VVJIWUpCUTdaSTlpWnFIVGdTSmp5ai11Ri00VXBPN1ZfNWJWNGRseUJUbm5n0gGjAUFVX3lxTE9qU1dfeWtiaExnNnhYd09VUGZtdUxiSnRKdnRsNjliNDhKMHFwaGlnTzJhU2dqQ1NRWV9QLUFEQkRJNnF6bkF2UUNFVjVDcG1vMUk0cE5kUWJ0MFRPMkV2U1dzczNaNDBSbFk1YXM1a2ljOGFnRXZVUkhZSkJRN1pJOWlacUhUZ1NKanlqLXVGLTRVcE83Vl81YlY0ZGx5QlRubmc?oc=5)
 
 ---
 

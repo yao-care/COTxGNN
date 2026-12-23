@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metadona. 7 indicaciones predichas."
 permalink: /news/metadona/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Metadona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metadona?">
-<strong>Metadona</strong> tiene actualmente <strong>24 noticias</strong> y 7 indicaciones predichas.
+<strong>Metadona</strong> tiene actualmente <strong>26 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <p><a href="{{ '/drugs/metadona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (26)
+
+### [Cuatro pequeños cuidados para disfrutar de la Navidad sin dolor de cabeza - 20 Minutos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWV6UThmWkZpVGtheVZSanlfOTVCU3ZhS01hRVg0YkJVLVEweFhvbVpFTjFOMTVCOFpmRENuYVAtZzVTaWhVS2lieGk0TlAtMGljbGJhNS1jYXBTZnluVFpPMDI3M2tRaEVBNmFvT2hpYnhJNHhJTnY5QkJzQXlsUG9nUXNMRHFKcXdR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWV6UThmWkZpVGtheVZSanlfOTVCU3ZhS01hRVg0YkJVLVEweFhvbVpFTjFOMTVCOFpmRENuYVAtZzVTaWhVS2lieGk0TlAtMGljbGJhNS1jYXBTZnluVFpPMDI3M2tRaEVBNmFvT2hpYnhJNHhJTnY5QkJzQXlsUG9nUXNMRHFKcXdR?oc=5)
+
+---
 
 ### [Más allá de un catarro: cómo el virus respiratorio sincitial (VRS) descompensa a los mayores de 60 años](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGkyYmRkbjdvdkFFekN4NTVoQ3k4c3ptbTFTS3VXZGEtck5Od29DNTRDTEI4MnhsZ0E4NUlRNjQ0bmJ0ZHlHeU44UU9WaWZ4eGtROE83c2VqYWZMVUFsY1NIdHRzRGZaa3Y0WmtuUUk0VURIS2lMU1lncFByRDZ0cWRpelVOVGRYbFRnQkxEMTZ4TV9sTkJKanJFcEJwT2d0YWNfYXAtUW5sajJTZlRVWU9RZjBLU01aX1HSAb8BQVVfeXFMTXp5ZkNCZVdvMDg4dlQ0WUZDc2kyQkFiWlRCN21HU1U3NTBoamh1el93V3BGd0RlY3BqVXJueG9sY0daZ3NJdW9YMzhZSFpuc1pYNlFtTEhsNDRqWThaNGp1UTlZQlpEVWpqZkU0SEpIRFZuRjQxNUdPWEwwV0FhdWs0TTNmX1dUTEdEVmpvclh3T3ktMU5DVkFxd1ZxaXBnRUYzUXNYT0s2RnNHd3ZnemtXZUhXajQ0TW4wT2cyUjA?oc=5)
 
@@ -48,6 +58,16 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <span class="news-basis">Relación: “catarro” → indicación predicha «common cold» (L5)</span>
 
 Fuente: [OkDiario](https://news.google.com/rss/articles/CBMiugFBVV95cUxOMGkyYmRkbjdvdkFFekN4NTVoQ3k4c3ptbTFTS3VXZGEtck5Od29DNTRDTEI4MnhsZ0E4NUlRNjQ0bmJ0ZHlHeU44UU9WaWZ4eGtROE83c2VqYWZMVUFsY1NIdHRzRGZaa3Y0WmtuUUk0VURIS2lMU1lncFByRDZ0cWRpelVOVGRYbFRnQkxEMTZ4TV9sTkJKanJFcEJwT2d0YWNfYXAtUW5sajJTZlRVWU9RZjBLU01aX1HSAb8BQVVfeXFMTXp5ZkNCZVdvMDg4dlQ0WUZDc2kyQkFiWlRCN21HU1U3NTBoamh1el93V3BGd0RlY3BqVXJueG9sY0daZ3NJdW9YMzhZSFpuc1pYNlFtTEhsNDRqWThaNGp1UTlZQlpEVWpqZkU0SEpIRFZuRjQxNUdPWEwwV0FhdWs0TTNmX1dUTEdEVmpvclh3T3ktMU5DVkFxd1ZxaXBnRUYzUXNYT0s2RnNHd3ZnemtXZUhXajQ0TW4wT2cyUjA?oc=5)
+
+---
+
+### [Un neurólogo y un paciente desmontan los mitos de la migraña: "Considerarla un dolor de cabeza es como decir que una neumonía es un ataque de tos"](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «headache disorder» (L5)</span>
+
+Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
 
 ---
 

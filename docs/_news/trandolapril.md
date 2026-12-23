@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>15 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>16 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMizgFBVV95cUxPODRCVE0wdHJUS2JsWUN4dlhxOXA0ZDNLckZVUVJha1I3dFVHY0dTOU1tYUtNT29fTTI5Y1BSRm43YkMxR3h5Y1h6MkJaMnUtVGlFSVNnLXlaSmNBNHE2TVJnQWxCSjdhRkxNcEZnUzZyQ2w2R2l3RXhwR2FZXzUzNElrZXBPdFA0X2MzWFctMzhPZWlFcldXSktjTnpRVlFycWNMU2VWOTRpby1vZlhQWUFHQ2xQbmNtQ1FMblVJTTVKaFZzZm0wTkxxRG9sZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiopatía</span>
+
+<span class="news-basis">Relación: “cardiopatía” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizgFBVV95cUxPODRCVE0wdHJUS2JsWUN4dlhxOXA0ZDNLckZVUVJha1I3dFVHY0dTOU1tYUtNT29fTTI5Y1BSRm43YkMxR3h5Y1h6MkJaMnUtVGlFSVNnLXlaSmNBNHE2TVJnQWxCSjdhRkxNcEZnUzZyQ2w2R2l3RXhwR2FZXzUzNElrZXBPdFA0X2MzWFctMzhPZWlFcldXSktjTnpRVlFycWNMU2VWOTRpby1vZlhQWUFHQ2xQbmNtQ1FMblVJTTVKaFZzZm0wTkxxRG9sZw?oc=5)
+
+---
 
 ### [Mayo Clinic destaca avances en la detección temprana y el tratamiento de la insuficiencia cardíaca - Diario de Salud](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkhNUFJ5WHZWYV9uUEp1cjlCeXhVQVNSN2hvU05FZEQ1NHN4YldwbmJKcGdRYnoyYUdxbG1uaGlTRkZHT1dNbUVTTGdxaFZzQXVNYkxtMHJHbVN6ZFhBbUstaUVTVnBJRnBJbG9GcDdOSTI5SUNrdHpueEoxRDl1UmFLbkdOUk5mWGpZU2hxdnA1ME14eUhmVGhMclk4RmY1V1FDZ0lMZk55Z3JZeGpKUWJjY0Z2TWVuNHFUOVJTQmtQTlBlR2VUakhMNThNcDUwUzdWb0I1Z01JNG8?oc=5)
 

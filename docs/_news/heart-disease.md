@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre insuficiencia cardíaca (heart disease)"
+title: "Noticias sobre cardiopatía (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 15 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cardiopatía (heart disease). 16 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
-# Noticias sobre insuficiencia cardíaca (heart disease)
+# Noticias sobre cardiopatía (heart disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia cardíaca (heart disease)?">
-<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>15 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre cardiopatía (heart disease)?">
+<strong>cardiopatía (heart disease)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «insuficiencia cardíaca» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «cardiopatía» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia cardía
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMizgFBVV95cUxPODRCVE0wdHJUS2JsWUN4dlhxOXA0ZDNLckZVUVJha1I3dFVHY0dTOU1tYUtNT29fTTI5Y1BSRm43YkMxR3h5Y1h6MkJaMnUtVGlFSVNnLXlaSmNBNHE2TVJnQWxCSjdhRkxNcEZnUzZyQ2w2R2l3RXhwR2FZXzUzNElrZXBPdFA0X2MzWFctMzhPZWlFcldXSktjTnpRVlFycWNMU2VWOTRpby1vZlhQWUFHQ2xQbmNtQ1FMblVJTTVKaFZzZm0wTkxxRG9sZw?oc=5)
+
+2026-12-22
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizgFBVV95cUxPODRCVE0wdHJUS2JsWUN4dlhxOXA0ZDNLckZVUVJha1I3dFVHY0dTOU1tYUtNT29fTTI5Y1BSRm43YkMxR3h5Y1h6MkJaMnUtVGlFSVNnLXlaSmNBNHE2TVJnQWxCSjdhRkxNcEZnUzZyQ2w2R2l3RXhwR2FZXzUzNElrZXBPdFA0X2MzWFctMzhPZWlFcldXSktjTnpRVlFycWNMU2VWOTRpby1vZlhQWUFHQ2xQbmNtQ1FMblVJTTVKaFZzZm0wTkxxRG9sZw?oc=5)
+
+---
 
 ### [Mayo Clinic destaca avances en la detección temprana y el tratamiento de la insuficiencia cardíaca - Diario de Salud](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMkhNUFJ5WHZWYV9uUEp1cjlCeXhVQVNSN2hvU05FZEQ1NHN4YldwbmJKcGdRYnoyYUdxbG1uaGlTRkZHT1dNbUVTTGdxaFZzQXVNYkxtMHJHbVN6ZFhBbUstaUVTVnBJRnBJbG9GcDdOSTI5SUNrdHpueEoxRDl1UmFLbkdOUk5mWGpZU2hxdnA1ME14eUhmVGhMclk4RmY1V1FDZ0lMZk55Z3JZeGpKUWJjY0Z2TWVuNHFUOVJTQmtQTlBlR2VUakhMNThNcDUwUzdWb0I1Z01JNG8?oc=5)
 

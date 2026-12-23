@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre metástasis (metastatic neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre metástasis (metastatic neoplasm). 16 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre metástasis (metastatic neoplasm). 21 noticias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre metástasis (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre metástasis (metastatic neoplasm)?">
-<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
+<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>21 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ Esta página reúne las últimas noticias de salud sobre «metástasis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (21)
+
+### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
+
+2026-12-23
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
+
+---
+
+### [Investigan por qué las metástasis óseas son tan dolorosas y sugieren una estrategia para el dolor](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnJZNUc4c29KSFBtMjFWbG16cWo3UWczUjBMajRMUF9sVGJ3aVhpa3VIMHV0a3dEVDRUUHk4LW1IbzhtQVZYYnZtMVZRcDMtY25XZnJvckJwVWxPVEdhempSZDFJZ3FucnFBckZCSmN5cTFqWnlRUDhOcU1xWmpTRTVvbnZHaHZ1U0g3V0g0VDFqanNHMXVJUVczaWRLMlYzaV95OWNQNGgzQWtZOXR1OUVHZ3R2aHYzNjNHbUpyNmlybWJYQ0trckNFTjlSWUdIZmJNY1lXUU9qRTdoMXc?oc=5)
+
+2026-12-23
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnJZNUc4c29KSFBtMjFWbG16cWo3UWczUjBMajRMUF9sVGJ3aVhpa3VIMHV0a3dEVDRUUHk4LW1IbzhtQVZYYnZtMVZRcDMtY25XZnJvckJwVWxPVEdhempSZDFJZ3FucnFBckZCSmN5cTFqWnlRUDhOcU1xWmpTRTVvbnZHaHZ1U0g3V0g0VDFqanNHMXVJUVczaWRLMlYzaV95OWNQNGgzQWtZOXR1OUVHZ3R2aHYzNjNHbUpyNmlybWJYQ0trckNFTjlSWUdIZmJNY1lXUU9qRTdoMXc?oc=5)
+
+---
+
+### [Biosensores de grafeno para frenar la metástasis - La Voz de Galicia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGstbTN6ci1nWVBVVjZYeDh2WnJUQU1VYk5Td2xYTmpjWmRDaFM5czRoVVU5bVkyQlZxd2VyTmlaQXZMTXlIT1M0eU9lWUFxVHV1Yzc1c2U0QmJpeUFvZlVQeS16b21jN3lHS3RZSG9tUzY3X2lENU1FdUZwM1FLRy1ielRFVFRZeHpDWm1FUk1xUHlySTlIcGNxWjFnbVJhUDFKR0RXVVBQNUtQUEVtN255X1RXbUc3SmdlQmpYdU0?oc=5)
+
+2026-12-23
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGstbTN6ci1nWVBVVjZYeDh2WnJUQU1VYk5Td2xYTmpjWmRDaFM5czRoVVU5bVkyQlZxd2VyTmlaQXZMTXlIT1M0eU9lWUFxVHV1Yzc1c2U0QmJpeUFvZlVQeS16b21jN3lHS3RZSG9tUzY3X2lENU1FdUZwM1FLRy1ielRFVFRZeHpDWm1FUk1xUHlySTlIcGNxWjFnbVJhUDFKR0RXVVBQNUtQUEVtN255X1RXbUc3SmdlQmpYdU0?oc=5)
+
+---
+
+### ["Metástasis: La vida florece": la apuesta teatral de Nileny Dippton para comenzar el 2027 - El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTI4WTQ3WWZndDUwUnQ5WkRScHg3TW8xeV9sZzBFMHFkbndfanhiSkxvX1NNTDAwREJrdTdhM0kzM0YxbVVqSVlkamhxbk94WGo0dmVBTlYzVHBlaGR3d1NVNURiSEVGaEEwMkoza0JOUlIxME5rM1JmQ3gtaS00dmJmYVBEQVNTdXBZUjh2TGhXSVlUbjVSaHFjSzJ2aWJWM3p2Ql9HVWgxSEZmMEZUbFBMRXBIOVpZd3ZGT2xQODRtMklFVWRCNTFaV2NVU2czMVAyVNIB2gFBVV95cUxNaGo3Q3J5SlVLNlJEeVV2b01hRTlpVllremg1U2FXdWZwNF90TDEtTi01S0NNNEZWUjZTX1lJQmNPdWp0dHlQUl9iSTVRckJMZjdFekcyR1Qwc2pNeFpyR01YRTQwQVBqQmlrbVM3VDZmWFNLNG1hSkxvZHFWNGRQSHQyUm1NeWhUVExIaGJEc2h4bExHZVJxeEN1ZnM4Q3ptMHNuOTViX3RSUEMwZ2VGT3l1RGNpUURDbk9fX3p5Y0pWSmJhM1R2RzV0TGFraVptUlZuaWxpM1JpQQ?oc=5)
+
+2026-12-22
+
+Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTI4WTQ3WWZndDUwUnQ5WkRScHg3TW8xeV9sZzBFMHFkbndfanhiSkxvX1NNTDAwREJrdTdhM0kzM0YxbVVqSVlkamhxbk94WGo0dmVBTlYzVHBlaGR3d1NVNURiSEVGaEEwMkoza0JOUlIxME5rM1JmQ3gtaS00dmJmYVBEQVNTdXBZUjh2TGhXSVlUbjVSaHFjSzJ2aWJWM3p2Ql9HVWgxSEZmMEZUbFBMRXBIOVpZd3ZGT2xQODRtMklFVWRCNTFaV2NVU2czMVAyVNIB2gFBVV95cUxNaGo3Q3J5SlVLNlJEeVV2b01hRTlpVllremg1U2FXdWZwNF90TDEtTi01S0NNNEZWUjZTX1lJQmNPdWp0dHlQUl9iSTVRckJMZjdFekcyR1Qwc2pNeFpyR01YRTQwQVBqQmlrbVM3VDZmWFNLNG1hSkxvZHFWNGRQSHQyUm1NeWhUVExIaGJEc2h4bExHZVJxeEN1ZnM4Q3ptMHNuOTViX3RSUEMwZ2VGT3l1RGNpUURDbk9fX3p5Y0pWSmJhM1R2RzV0TGFraVptUlZuaWxpM1JpQQ?oc=5)
+
+---
+
+### [Datos clave: El diseño de NEO212 de NTHI obtiene el visto bueno; la empresa planea un ensayo y la FDA recomienda un protocolo separado para metástasis](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OU1RqdjFyQ0VXdDdsMzNtRmJjeEZmY0pjSks1cHNkdVlUQl9TUzZremxNdmJ5WXpESHlFdWtJN25KODJEdnJ5R25GM1lZVE9aS2FXcnZwMHUtX0M4eGtRXzJCUEpKT2tHc0l1eg?oc=5)
+
+2026-12-22
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OU1RqdjFyQ0VXdDdsMzNtRmJjeEZmY0pjSks1cHNkdVlUQl9TUzZremxNdmJ5WXpESHlFdWtJN25KODJEdnJ5R25GM1lZVE9aS2FXcnZwMHUtX0M4eGtRXzJCUEpKT2tHc0l1eg?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjOFl5QlVpdC0yYmIxMDJWQThiZXFTQ1F0b2hVWm9MbV91VXEzR3pmbkd2TFpOTk04R3UtUm5LcGFNY3dXTTJSUmhOOEVWdTJBbER1cXpVUzA1QUV1WUN0cWhaUXdScjlsTm45MElR?oc=5)
+
+---
 
 ### [Antonio Morano esperó casi ocho meses antes del diagnóstico de cáncer con metástasis: "Esto está pasando más de lo que creemos" - Huelva Información](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3ZZR0Q2RjRvWUdoRE50ekd4Wnk5cnRFQ1VQNWcwLS1meFpRZDFMb1lQN1BCMy1TRE1WOGFtMXBkZWgtRW9NbmVxQkNxS25kaFYyWVJlelNsVkxSaEdqRGVsMFkzUXdhM3NIMm9UQ2x0dWpTY3NvQWpBbjluOGJoMTBUWGNXdEtDSWJsLTRpOEwxTWRpQ3pWU1VLa3hNVXRNeHMxY3hjZ9IBrAFBVV95cUxQNjVITTB2aklpWWNaMzZSMHFmYnMwclRuREd3TEpQWm82WWk5SmRrODFBRWNhZ1JLcVBBUjN0Tm4wRU9RTy00WWNNY3JxSGN3SzloQ3hiNnAtWV9pQUlYWlJIekpWRVJPa3I4NC1wUzdhY2hIaWQ1NFdFMm9qZW5iNDdYXzlxVDRQM1BoYklXTG9JU3lHQ1E2MEE3blVyRDdpZFlpTmZia2lNMWhz?oc=5)
 

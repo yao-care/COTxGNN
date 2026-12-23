@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía (cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 12 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 14 noticias, 2 medicamentos relacionados."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre miocardiopatía (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
-<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>12 noticias</strong> y 2 medicamentos relacionados.
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y e
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (14)
+
+### [Aficamten mejora la miocardiopatía hipertrófica no obstructiva en un ensayo - Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
+
+2026-12-22
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
+
+---
+
+### [Corazón de atleta o miocardiopatía: la zona gris y qué imagen pedir](https://news.google.com/rss/articles/CBMivAFBVV95cUxOYk94ZXRKUHc1TlNielZsazVMSzMzYkJuWWh5S2RkMTRpTktyWnQ2bzhOM0Vxd2xDMW1HREpxaklsb09sU0VGYVE0SEFTX21QUE85NkI3ZFFSSDYxcldNa1VJd29XdTNETEQ3Nll2aldBT2VDVmxrcnh4cmNTbkpDREwyR2wyczEtNE9tejk3b2N5ZGg4Z0xneUQ0M0lTbE52UUFFNDRIaUJxVnFGNkxxbHhiM1Y5LUYtVzlKcQ?oc=5)
+
+2026-12-22
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMivAFBVV95cUxOYk94ZXRKUHc1TlNielZsazVMSzMzYkJuWWh5S2RkMTRpTktyWnQ2bzhOM0Vxd2xDMW1HREpxaklsb09sU0VGYVE0SEFTX21QUE85NkI3ZFFSSDYxcldNa1VJd29XdTNETEQ3Nll2aldBT2VDVmxrcnh4cmNTbkpDREwyR2wyczEtNE9tejk3b2N5ZGg4Z0xneUQ0M0lTbE52UUFFNDRIaUJxVnFGNkxxbHhiM1Y5LUYtVzlKcQ?oc=5)
+
+---
 
 ### [Un niño superó una miocardiopatía con un corazón artificial y hoy juega al fútbol - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWMxVUx2LXNIUzRqU1B0b3U4c2xJeVpEeHlBeXNDTU5hTHQ3eFoyTVRnMV9SNWw0NURDU2lzXzB6ZEhOVkd5cE9KTGpXaGtHN0ROZG5NclEwUmNIQWVCSDJvcFF3NjJUM1RJRG9hQTZHTWl2a0VIaEpfTVJEdENqWnE2ank3cWVaVEIxbTNGOWFhNy1BcUU0REFwOTFaOTJWRHhvWW55Nll1WVJwMl9taUtfWnZhZTV4ekpGRFhwaG5xU3dOWmFSUtIBzgFBVV95cUxNblVzcGFMcm1tdG5ZY2NxZng2cWJOTmFrSzY4VnhXdzhLdEZPMF9fSVh1eF9Za19EZnBOLS16YVY1enZJaVo5Y2pYRHdLX3ZNbXNqdmoxNjhtczlyamVoSlZqQ1g1R292U1p6UzBOZ1pGWUZiOHg0UXd5eDdySXRlZjhsUk9wNnJ3aU1iZW5jOF9JU1dwVlNBWkoxTmx6eHpwOEpzTFp6S3pydnpWc213R0hoZkNPS2JkbGtZM2t0X0E5a0pzTHlDTXhSUXFHZw?oc=5)
 

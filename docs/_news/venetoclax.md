@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>28 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>33 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (33)
+
+### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
+
+---
+
+### [Investigan por qué las metástasis óseas son tan dolorosas y sugieren una estrategia para el dolor](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnJZNUc4c29KSFBtMjFWbG16cWo3UWczUjBMajRMUF9sVGJ3aVhpa3VIMHV0a3dEVDRUUHk4LW1IbzhtQVZYYnZtMVZRcDMtY25XZnJvckJwVWxPVEdhempSZDFJZ3FucnFBckZCSmN5cTFqWnlRUDhOcU1xWmpTRTVvbnZHaHZ1U0g3V0g0VDFqanNHMXVJUVczaWRLMlYzaV95OWNQNGgzQWtZOXR1OUVHZ3R2aHYzNjNHbUpyNmlybWJYQ0trckNFTjlSWUdIZmJNY1lXUU9qRTdoMXc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnJZNUc4c29KSFBtMjFWbG16cWo3UWczUjBMajRMUF9sVGJ3aVhpa3VIMHV0a3dEVDRUUHk4LW1IbzhtQVZYYnZtMVZRcDMtY25XZnJvckJwVWxPVEdhempSZDFJZ3FucnFBckZCSmN5cTFqWnlRUDhOcU1xWmpTRTVvbnZHaHZ1U0g3V0g0VDFqanNHMXVJUVczaWRLMlYzaV95OWNQNGgzQWtZOXR1OUVHZ3R2aHYzNjNHbUpyNmlybWJYQ0trckNFTjlSWUdIZmJNY1lXUU9qRTdoMXc?oc=5)
+
+---
+
+### [Biosensores de grafeno para frenar la metástasis - La Voz de Galicia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGstbTN6ci1nWVBVVjZYeDh2WnJUQU1VYk5Td2xYTmpjWmRDaFM5czRoVVU5bVkyQlZxd2VyTmlaQXZMTXlIT1M0eU9lWUFxVHV1Yzc1c2U0QmJpeUFvZlVQeS16b21jN3lHS3RZSG9tUzY3X2lENU1FdUZwM1FLRy1ielRFVFRZeHpDWm1FUk1xUHlySTlIcGNxWjFnbVJhUDFKR0RXVVBQNUtQUEVtN255X1RXbUc3SmdlQmpYdU0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGstbTN6ci1nWVBVVjZYeDh2WnJUQU1VYk5Td2xYTmpjWmRDaFM5czRoVVU5bVkyQlZxd2VyTmlaQXZMTXlIT1M0eU9lWUFxVHV1Yzc1c2U0QmJpeUFvZlVQeS16b21jN3lHS3RZSG9tUzY3X2lENU1FdUZwM1FLRy1ielRFVFRZeHpDWm1FUk1xUHlySTlIcGNxWjFnbVJhUDFKR0RXVVBQNUtQUEVtN255X1RXbUc3SmdlQmpYdU0?oc=5)
+
+---
 
 ### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
 
@@ -47,6 +77,26 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <span class="news-basis">Relación: “leucemia mieloide crónica” → indicación predicha «chronic myelogenous leukemia, BCR-ABL1 positive» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
+
+---
+
+### ["Metástasis: La vida florece": la apuesta teatral de Nileny Dippton para comenzar el 2027 - El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTI4WTQ3WWZndDUwUnQ5WkRScHg3TW8xeV9sZzBFMHFkbndfanhiSkxvX1NNTDAwREJrdTdhM0kzM0YxbVVqSVlkamhxbk94WGo0dmVBTlYzVHBlaGR3d1NVNURiSEVGaEEwMkoza0JOUlIxME5rM1JmQ3gtaS00dmJmYVBEQVNTdXBZUjh2TGhXSVlUbjVSaHFjSzJ2aWJWM3p2Ql9HVWgxSEZmMEZUbFBMRXBIOVpZd3ZGT2xQODRtMklFVWRCNTFaV2NVU2czMVAyVNIB2gFBVV95cUxNaGo3Q3J5SlVLNlJEeVV2b01hRTlpVllremg1U2FXdWZwNF90TDEtTi01S0NNNEZWUjZTX1lJQmNPdWp0dHlQUl9iSTVRckJMZjdFekcyR1Qwc2pNeFpyR01YRTQwQVBqQmlrbVM3VDZmWFNLNG1hSkxvZHFWNGRQSHQyUm1NeWhUVExIaGJEc2h4bExHZVJxeEN1ZnM4Q3ptMHNuOTViX3RSUEMwZ2VGT3l1RGNpUURDbk9fX3p5Y0pWSmJhM1R2RzV0TGFraVptUlZuaWxpM1JpQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTI4WTQ3WWZndDUwUnQ5WkRScHg3TW8xeV9sZzBFMHFkbndfanhiSkxvX1NNTDAwREJrdTdhM0kzM0YxbVVqSVlkamhxbk94WGo0dmVBTlYzVHBlaGR3d1NVNURiSEVGaEEwMkoza0JOUlIxME5rM1JmQ3gtaS00dmJmYVBEQVNTdXBZUjh2TGhXSVlUbjVSaHFjSzJ2aWJWM3p2Ql9HVWgxSEZmMEZUbFBMRXBIOVpZd3ZGT2xQODRtMklFVWRCNTFaV2NVU2czMVAyVNIB2gFBVV95cUxNaGo3Q3J5SlVLNlJEeVV2b01hRTlpVllremg1U2FXdWZwNF90TDEtTi01S0NNNEZWUjZTX1lJQmNPdWp0dHlQUl9iSTVRckJMZjdFekcyR1Qwc2pNeFpyR01YRTQwQVBqQmlrbVM3VDZmWFNLNG1hSkxvZHFWNGRQSHQyUm1NeWhUVExIaGJEc2h4bExHZVJxeEN1ZnM4Q3ptMHNuOTViX3RSUEMwZ2VGT3l1RGNpUURDbk9fX3p5Y0pWSmJhM1R2RzV0TGFraVptUlZuaWxpM1JpQQ?oc=5)
+
+---
+
+### [Datos clave: El diseño de NEO212 de NTHI obtiene el visto bueno; la empresa planea un ensayo y la FDA recomienda un protocolo separado para metástasis](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OU1RqdjFyQ0VXdDdsMzNtRmJjeEZmY0pjSks1cHNkdVlUQl9TUzZremxNdmJ5WXpESHlFdWtJN25KODJEdnJ5R25GM1lZVE9aS2FXcnZwMHUtX0M4eGtRXzJCUEpKT2tHc0l1eg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OU1RqdjFyQ0VXdDdsMzNtRmJjeEZmY0pjSks1cHNkdVlUQl9TUzZremxNdmJ5WXpESHlFdWtJN25KODJEdnJ5R25GM1lZVE9aS2FXcnZwMHUtX0M4eGtRXzJCUEpKT2tHc0l1eg?oc=5) · [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBjOFl5QlVpdC0yYmIxMDJWQThiZXFTQ1F0b2hVWm9MbV91VXEzR3pmbkd2TFpOTk04R3UtUm5LcGFNY3dXTTJSUmhOOEVWdTJBbER1cXpVUzA1QUV1WUN0cWhaUXdScjlsTm45MElR?oc=5)
 
 ---
 

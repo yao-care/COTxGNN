@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melancolía (melancholia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melancolía (melancholia). 9 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melancolía (melancholia). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre melancolía (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melancolía (melancholia)?">
-<strong>melancolía (melancholia)</strong> tiene actualmente <strong>9 noticias</strong> y 1 medicamentos relacionados.
+<strong>melancolía (melancholia)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «melancolía» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (11)
+
+### [José Mauricio: la melancolía capitalina y el milagro de la seda en el olvido - Burladero TV](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPREtVUDRQMW1LZFBfS1A5TzAzRzlFVWhHcjZMVjRhRlZvelRRYVlBNWlRNHdOMTM4OTB2dFljV1FFOU5kbHJwNWItNXRHRUdtVkpyVW0yRklKbXRNbEVYSEFEeEdtNUpvNW5YRUVHZkxxUXNsMkE5SlQtSExYeGdYQndtcXdlNlEwRWVleVlEeVBfNXZlS0laTlNhZXlpbk1XbVJqODVCazdsNUdORklEVjd6NmYzVjdfZVZEd08zSjlzRW5UNE1pdzlsVWlxLVFDVmw4S3VhdU1rZll4TkJTLTNaMnc0NWFu?oc=5)
+
+2026-12-23
+
+Fuente: [Burladero TV](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPREtVUDRQMW1LZFBfS1A5TzAzRzlFVWhHcjZMVjRhRlZvelRRYVlBNWlRNHdOMTM4OTB2dFljV1FFOU5kbHJwNWItNXRHRUdtVkpyVW0yRklKbXRNbEVYSEFEeEdtNUpvNW5YRUVHZkxxUXNsMkE5SlQtSExYeGdYQndtcXdlNlEwRWVleVlEeVBfNXZlS0laTlNhZXlpbk1XbVJqODVCazdsNUdORklEVjd6NmYzVjdfZVZEd08zSjlzRW5UNE1pdzlsVWlxLVFDVmw4S3VhdU1rZll4TkJTLTNaMnc0NWFu?oc=5)
+
+---
+
+### [Moreno: Mariel Fernández en Cuba, entre la melancolía de la Revolución, Silvio Rodríguez y la resistencia frente al más fuerte - Diario Anticipos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOb2d0NmVDdnI4U0FKemF6WlRhMEJLNGt4MWFlNHBjaE9QQmJ3bGs4UnNLbURKSVBULTlSTk9NSXQtdXc4c0NpWnE3U0tKYlNBc3NnUEZIOUtLZ1c4WTc5SW92QjV6bUpCUjNrTTZ0bk5fWnVKRW5LM0QyOFhaUm1XSncwdm11QmozelhZazJNaHZtM1dkbmZLcWhjLW1iU0JGVjVPazZMT1Z1Q2FmOHNBSlFBc0tCbnlHVnJ4Qkg2SXQwNjFOMWZUSUJEZlZid3l6dUhVdWFRTHRyNk5aQzY3WUUxZ09WVzVRTnQ3b1ZOSzN1OW45c1E?oc=5)
+
+2026-12-22
+
+Fuente: [Diario Anticipos](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOb2d0NmVDdnI4U0FKemF6WlRhMEJLNGt4MWFlNHBjaE9QQmJ3bGs4UnNLbURKSVBULTlSTk9NSXQtdXc4c0NpWnE3U0tKYlNBc3NnUEZIOUtLZ1c4WTc5SW92QjV6bUpCUjNrTTZ0bk5fWnVKRW5LM0QyOFhaUm1XSncwdm11QmozelhZazJNaHZtM1dkbmZLcWhjLW1iU0JGVjVPazZMT1Z1Q2FmOHNBSlFBc0tCbnlHVnJ4Qkg2SXQwNjFOMWZUSUJEZlZid3l6dUhVdWFRTHRyNk5aQzY3WUUxZ09WVzVRTnQ3b1ZOSzN1OW45c1E?oc=5)
+
+---
 
 ### [Carmen Lomana, sobre las ausencias en Navidad: "No te puedes quedar colgado de la melancolía. Tengo familia, hay niños pequeños e intentaremos ser felices"](https://news.google.com/rss/articles/CBMijAJBVV95cUxOamlIV2RmMnVSeGJFYlhvTmxPYkk5MU9fX1BEemJ3V0JGYlJ5QnhkSVpHZEpSWlpZM1hUZ0FzQWRXMWMzdVVTQnh5UlMtVk5wbjhrSWt6WWxuMEpNb2lYbFZ6MDU0Vkl1VVc3WU9hNkVwMkc0SVdhaE50elZ0eVNJVnJiN3EzVW9sWHNlWVRMbldpTTQ2Uy1ZT3NxZmpNTmRfcmNPT1M1Mk1jMGNZTzFuSHJpdmlFc21VeDVwcmtJMktzSDFRNXl0eEwyTWNfbHE3UUhKU2RIUkh1bHNsaXQ1NE1KUFRodF83QU45QXdNUUZwRGFqU3VtT0k2SlAwQTJWbTY2WjZUYkRZck4y?oc=5)
 
