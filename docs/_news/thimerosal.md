@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thimerosal. 10 indicaciones predichas."
 permalink: /news/thimerosal/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Thimerosal
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thimerosal?">
-<strong>Thimerosal</strong> tiene actualmente <strong>22 noticias</strong> y 10 indicaciones predichas.
+<strong>Thimerosal</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Thimerosal con las �
 <p><a href="{{ '/drugs/thimerosal/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (24)
+
+### [Alopecia: lo que no cabe en la foto del antes y el después - La Razón](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5)
+
+---
 
 ### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
 
@@ -51,6 +61,16 @@ Esta página combina las indicaciones predichas por IA para Thimerosal con las �
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
+
+### [Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Telva](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
 
 ---
 

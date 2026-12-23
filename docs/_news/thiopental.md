@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiopental. 8 indicaciones predichas."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>25 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>27 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
+
+### [Exactriz infantil de Nickelodeon admite que dejó Hollywood por su adicción a las drogas - Diario El País Honduras](https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGd1X1ZNRklEWlRib2ptSHI5OTJuaUhGSXJYbUZxT1VIZkNYVXZEZlFick9mRnZRbFUxbGVFbENYNWxyWHNkV0xMZndMeGhRWEItNW9PcjlLX3lHTTcwV1Z6UWN5UXlFZ3pYSHBpdmtWVlp2Mmxsbk9GNmh5UnFfSDUwckhfV1BubmgzYWpWbkNmX2h5M0VjVUlXS0Q0ZXh0QzdPZkNKR3lVUG9OY2Zn?oc=5)
+
+2026-12-22 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Diario El País Honduras](https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGd1X1ZNRklEWlRib2ptSHI5OTJuaUhGSXJYbUZxT1VIZkNYVXZEZlFick9mRnZRbFUxbGVFbENYNWxyWHNkV0xMZndMeGhRWEItNW9PcjlLX3lHTTcwV1Z6UWN5UXlFZ3pYSHBpdmtWVlp2Mmxsbk9GNmh5UnFfSDUwckhfV1BubmgzYWpWbkNmX2h5M0VjVUlXS0Q0ZXh0QzdPZkNKR3lVUG9OY2Zn?oc=5) · [Infobae](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTjhTRGhrUF9SZjhhdVV5SHJFYkQ1clE3MVdiSkR5LTNrSFNQSG1TbGlpMmZTeHU4NGxCR2JzSkgxRmlGOWRuY2F1ZDJMMWFRNm5KMTVXcy1EWllKQ0Z4dzNHWDRYVkRzTmVBLURYSi1HVlk4QXM0eUNRRlVHTTh5UXRTdl9nYWQwOENFa0ZzUzJwN3FoVzZVQUhtZ2hRd1lKRy1VM3AybFo2TVE2Y0MtNlVWaU4tUjFhRHdEcHFhTHZFVW93X19CM0R2SEQ0WUx1VkVuMzVB0gHwAUFVX3lxTE84NkhkYUZyVHVZbEpXMEpJU3d5WGU4eVVva1k5eDBHNXdTd29KVVlIQ3Jqa3VtVUI5clZaZTc2QW1WMldQTXBuVWpxSjVHQTA4Tjc2eDRqQTAxU2RHQ1BnR2dXaDFHcFMydEYzSEpqVVdoQmJRcFg5T1lySlpTUmdNV0czSmE5U2JjTWZoUkhKaTlIRk43TmtqbVBuZW1BSXRFdkF2cUt1dUZralZTNzFKRlVsTVpQNjlrbUtpZ3U5STN4LThYMUJUOWxaTktfQVZDaW1jeFlHcEE1VVE2VF84a2NCbjJubHE2S3l0QTAwSA?oc=5)
+
+---
+
+### [¿Tratar la adicción a las drogas con vapers de cocaína? Eso van a intentar](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1MtRTBCTFM5MURWV0stTGZfd0xwcmVUdlBkMXhycjMxTVFnZDhOUndBSE85RTRyS0FlbGpRVUN1amhheWZWSHFOT2d6dFg2bXNDSWJwcUpZV0ZWMmxnRUZmN3NEVEJfNURFVlFmZVhiWWY1TTBBNENlZzVqNkpndkZBUHBWX2VwUy15VmxmdExBLXkyQkxKbXVGUGxvX3phcTdLTXJnTHlySms?oc=5)
+
+2026-12-22 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [Softonic](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1MtRTBCTFM5MURWV0stTGZfd0xwcmVUdlBkMXhycjMxTVFnZDhOUndBSE85RTRyS0FlbGpRVUN1amhheWZWSHFOT2d6dFg2bXNDSWJwcUpZV0ZWMmxnRUZmN3NEVEJfNURFVlFmZVhiWWY1TTBBNENlZzVqNkpndkZBUHBWX2VwUy15VmxmdExBLXkyQkxKbXVGUGxvX3phcTdLTXJnTHlySms?oc=5)
+
+---
 
 ### [La farmacia hospitalaria personaliza la atención a los pacientes con migraña con el modelo CMO - El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUpQcVFNY2VGWVQ2R0tGZmRjam9NZkxGUlJBVmRIUGoxdjE4NTFjZ29BdkNaZ0RGdTJwZ2I3emM5S1dXYjVXMWR2d1A0RzVNSk9vRGlvbUhzZTktZjhmZkZGNHUtREVkaDhFeExqRVVxZ2tzT0Voc2FxaGIzNWc5MWZKWHk4emlPMk5xSmlaS1FOUnpJeWNfdk9rUTljMGs?oc=5)
 

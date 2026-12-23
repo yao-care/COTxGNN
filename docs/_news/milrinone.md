@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Milrinone. 9 indicaciones predichas."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Milrinone
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 
 ## Noticias relacionadas (50)
 
+### [Alopecia: lo que no cabe en la foto del antes y el después - La Razón](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDVueV9tWkdDNkEwc3A3THRvU0JrRnBzZ09CaVVYOGpETTRpZ3RjMzJScjdENW9tV0ctekhaS28xZzR6emJEdnFrVy01RUhXdm9KSWtlSW8wWkptWFB0SU5tV0JvcEFtV29TcWN1NTdNeXpqMXdfUTVqTHo0UHFTdm00MWpDLXFfUnIxdVZIWDlDZkRudzJQalJPZ1VJQTjSAbMBQVVfeXFMT1p1MmxPdDN0NGFxcFRnaGlTRWFhbXc1dUtuX3JnaHh4ZUVYVEZQVlp3UVI3UlBFNm1HTERCZFpKRWpjRGxQTjhnd052aUpwMmp1R0tIT29DNS1KaFJDbjNjZ25wbVBRaW9iY25kWGxwUlFmV2hiN2RIX0VibGJVTm5ZZEJzQVE4VFotYlhpQTJ5OEVpTjhEYlMtbS1YeFlrOGhUWjdsajFhWWlwSEZYMzJIUEE?oc=5)
+
+---
+
 ### [Científicos chinos desarrollan un peine electrónico que podría ayudar a combatir la calvicie](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
 
 2026-12-21 <span class="news-indication-tag">calvicie</span>
@@ -50,6 +60,16 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PostaMx](https://news.google.com/rss/articles/CBMizgFBVV95cUxQbnd5RE15MVZYWFc5bUJOZHZaSDNac0o3YkhLMF9kMGp0VFJFSU9QbWFXWjFOUXRQUDc2SkhCRlBpejBhVUtQM3ZrY09kX1BIcXZRVnRVQm5McVU5ZDl0VXBXWXRhUlN2OWVVZVZzd2hWektxVnZTTnJDS2E4MDJVZ0JULVVhamVzU2FIWVdhM2s1cWctaTVvT3hLa0k4Q0dwS0xKX0NWbEFDZ2pTc0lXanVjcW95MHNDZ2h4UHdoNkdFajJyaHZIdlhRUnV1d9IB0wFBVV95cUxNMFNmTFZaVnEzd2F3UF84WThYNUU5UGx2UnFubnE2UkFoT05RV3BWaC1aUlVPNFBBY09tQXhUQzZneV9keVpyTHZuMG9ackh1dE45M2tGVEVjOG9pV05EbWp6SURoTlVleEpQd0xRcEd1VXItblBKN3BRSHZ1d0dkR3RxTmIwbE96SzFIYlZySXJ1ejE0MkNtdE9ZSi1NVWh1TzhsRG9PQWNlQjh0alRWanJ3QW80R19TRERZaG9yeXVFcWwwLXlLQi1zQS1NdDItMFlv?oc=5)
+
+---
+
+### [Dr. Marco Romagnoli: «En la alopecia, la genética marca el riesgo, pero no el resultado final»](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Telva](https://news.google.com/rss/articles/CBMie0FVX3lxTE00SDJCX0g5N1BiOW1iT2NIcnpoSll6ZWVkTHpXSl9Ea0hmME80ZnRQdHdHVHk5NFl3WGNwWnhnWmhVVU1SWGlrXy1HSVJhY1FmdFlSeTV1ZVFOZFNZczVKRXBiYlR4aFc0MzJLZnhhM3Y3RW0tcE1WNTRKRdIBe0FVX3lxTE9JajE3MXowdmtaUzVscE5oVVNxQXlkQmdOMU12SUVSYlFabXNiOEM0ejVNOUFBVnRRRXBjSWtfVVR2VkUtNWgzLUNndjZZMkpuWlNZaFF5OXowRndkTGxnaG91SFp0OW5QTnlKOXhsbjBtVWRpSFAzQWw2QQ?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEdDd25ybUNpNmktbkVpdlc3cEtMQUY1M1U2d1BrMEJMSGtlRmg0VEx4aU40ZmtrUXZmdHZJb1d5MGRQNzNCSUF1TkJWRk5TRmxaa2ZXeFNGeWtvUzhkMGsyQjZvMk91Y2NyLU5RNC00T3FtcFh2cXRhd1NkVFlPZHAyYzh5dGJ3U0JvLWR4Z3ExcEY3am5UOVNuYlNsV2ZlM1hSTThGeHd6S1pmZVRiLWw4NXVWaWpPRDNXR0dqaUlaRGZLN0FGUWhteXZfSjR1elZz0gHuAUFVX3lxTE45aWh0cnYyUmpxV1pYbC1wdDlFcTlnaVR3bkVmYTItdVpuM2lQVnhzY0VRTktQcGUwTE1hVkxPZVRKc1NYNk9RV2tlOFRKNno0cFVWWVFMYWNMaFFnT0NHdlVqSWo1QVoxOERtSFJ2NFFrdUtSQ2xhZVExcFhFSWVZM1R4VmtnRG9tNnIwRWEzbDlGbmM1d2k4dzQ1djZDbFFsWkhqQUwyNF9zek1vdzZwSkUtblU1QldyTUd5QXdJemxYTGJvVmZUNnBSc3ZvSVFGaWdnQWFkTFRCLVljM0xKaXhZcl9TVFlrUmhHR2c?oc=5)
-
----
-
-### [¿El gel causa calvicie o reseca el cabello? 4 Mitos y verdades sobre su uso - Diario del Sur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVREN2t2bHZyT0lCdnBpX29RMnQ0c1V4NGpMOE5oVC1KRHJETzlxWkVDU29vNkJoMjdxY0FRVzl4aTZoWmI0eWZ1RlhaRGc2N01OYmU2WHlnazlEbncxVGRBcm1uVV9mUDFlVjFEeWxjeFpnbE84aGk1d3RZektMNy05Zm1fMWlpY3BjelZMWi1NWFAtZ2RiVmJNM2l1cnpDNGNwOTQ4bGRtZGhKT0luSHVEakc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Diario del Sur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVREN2t2bHZyT0lCdnBpX29RMnQ0c1V4NGpMOE5oVC1KRHJETzlxWkVDU29vNkJoMjdxY0FRVzl4aTZoWmI0eWZ1RlhaRGc2N01OYmU2WHlnazlEbncxVGRBcm1uVV9mUDFlVjFEeWxjeFpnbE84aGk1d3RZektMNy05Zm1fMWlpY3BjelZMWi1NWFAtZ2RiVmJNM2l1cnpDNGNwOTQ4bGRtZGhKT0luSHVEakc?oc=5)
-
----
-
-### [Dolor de cabeza: los síntomas que no se deben pasar por alto y representan una urgencia](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
 
 ---
 

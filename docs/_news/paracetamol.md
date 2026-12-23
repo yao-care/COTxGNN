@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Paracetamol. 0 indicaciones predichas."
 permalink: /news/paracetamol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Noticias sobre Paracetamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Paracetamol?">
-<strong>Paracetamol</strong> tiene actualmente <strong>1 noticias</strong> y 0 indicaciones predichas.
+<strong>Paracetamol</strong> tiene actualmente <strong>2 noticias</strong> y 0 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,19 @@ Esta página combina las indicaciones predichas por IA para Paracetamol con las 
 <p><a href="{{ '/drugs/paracetamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [🔴🔵En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.
+
+🌐Más información en: https://www.exitosanoticias.pe](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbXFMdkVOakNpTHlrT3dib25zQjN2Q1poRjhweGxtS3ptVFQ5NGZnTENwTm9xM3QzZVFpTW5aYzBtc2x5aTZKUThrUjJEOURlUVByLVFubG5lSUg1NkI5MzBBQzZ1el9hTkw0OGotTHMtbl9uNkppWnQ5MkZWNEZuanF1d2VrMnNfbUJ6bnhiVmtjYTRfUDJGUm8wOEVXaDJxd3dJRXlXX21GNkZkLXJaT1hEUlBuSjV0NzlKN083eVBldmg2emtUMXdEQm1jOEs5MGNZd0ZDTTN3M25EYkpyNExPQ3MyalNwOU9odHljenVGWDRXRy1N?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Paracetamol</span>
+
+<span class="news-basis">Relación: “paracetamol” → la noticia menciona este medicamento</span>
+
+Fuente: [Facebook](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbXFMdkVOakNpTHlrT3dib25zQjN2Q1poRjhweGxtS3ptVFQ5NGZnTENwTm9xM3QzZVFpTW5aYzBtc2x5aTZKUThrUjJEOURlUVByLVFubG5lSUg1NkI5MzBBQzZ1el9hTkw0OGotTHMtbl9uNkppWnQ5MkZWNEZuanF1d2VrMnNfbUJ6bnhiVmtjYTRfUDJGUm8wOEVXaDJxd3dJRXlXX21GNkZkLXJaT1hEUlBuSjV0NzlKN083eVBldmg2emtUMXdEQm1jOEs5MGNZd0ZDTTN3M25EYkpyNExPQ3MyalNwOU9odHljenVGWDRXRy1N?oc=5)
+
+---
 
 ### [🔴🔵En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.
 
