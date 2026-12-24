@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carfilzomib. 5 indicaciones predichas."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carfilzomib?">
-<strong>Carfilzomib</strong> tiene actualmente <strong>3 noticias</strong> y 5 indicaciones predichas.
+<strong>Carfilzomib</strong> tiene actualmente <strong>4 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Carfilzomib con las 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Relación entre el color del iris y el melanoma uveal](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTzd5VlRlZ0pubFdIcmVMVEVFRlVybE1LM2gyVE9VZ0U2YTNXREdfbWN5bHltbG1SLXVMcDFfZEExTV80NjE2TDNGaU5mdElfR0owckhtQ1FUUHFvNjRIRWExczJRS3lQcnRmY181a1hGY055VjR4ODNSM3hTbDJNVDNyVTItTFNwb051bTd2SXVlSVA3YWhZ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [laGacetaOnline](https://news.google.com/rss/articles/CBMilwFBVV95cUxNTzd5VlRlZ0pubFdIcmVMVEVFRlVybE1LM2gyVE9VZ0U2YTNXREdfbWN5bHltbG1SLXVMcDFfZEExTV80NjE2TDNGaU5mdElfR0owckhtQ1FUUHFvNjRIRWExczJRS3lQcnRmY181a1hGY055VjR4ODNSM3hTbDJNVDNyVTItTFNwb051bTd2SXVlSVA3YWhZ?oc=5)
+
+---
 
 ### [Una vacuna personalizada contra el cáncer redujo un 42% las recaídas del melanoma y podría aprobarse en 2027 - Diario Neuquino](https://news.google.com/rss/articles/CBMi1AFBVV95cUxORm1BaFNGeUJvOGZaVVpNUTl5SXgtVk9LMmxfcm1ieWVrU3M2aXp6bmdyVWNiS01vRGFJMENSYjczU2NRUEJsUmpWT2tMeHVKSmtEZnk5bFItMnFoWDQ4R012RG8zSmdMZzk1RGtyMkZDNXUwU0djaHhaclhoOE9YNTRJYVU3MVRDM2JyTG04MkN0b0gyZldQbldnNjlrX0k0M1BLMEpIbzRFRjRBblZtS0hxRHRlaHVvLXdIOFJxYUtpRE9sY0VQb2drbG5mOG10X29qRA?oc=5)
 

@@ -193,6 +193,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOV
 
 ---
 
+### [Cada día es una nueva aventura para Nico después del cáncer - St. Jude Children's Research Hospital](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzdYV2w4a1hJVWM1WW52N01BYWVhVmVLQTJXVURuVWgyVWwyTTRFSDNDVUI3V0V5cUViQnR0bmVjUzR5dzBlUzNFN2dpSC1DVVVSc2l6ZjRmVEZxOTkyQThQZ2F2UUQwV2VrcFV0V1ZfWWxpYWdnd1JzdlJYZXAtLVo5LUVjRFIwdkd4NUEzVGhESDNDODZ4YkxEWnpkUjZfTlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
+
+Fuente: [St. Jude Children's Research Hospital](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzdYV2w4a1hJVWM1WW52N01BYWVhVmVLQTJXVURuVWgyVWwyTTRFSDNDVUI3V0V5cUViQnR0bmVjUzR5dzBlUzNFN2dpSC1DVVVSc2l6ZjRmVEZxOTkyQThQZ2F2UUQwV2VrcFV0V1ZfWWxpYWdnd1JzdlJYZXAtLVo5LUVjRFIwdkd4NUEzVGhESDNDODZ4YkxEWnpkUjZfTlE?oc=5)
+
+---
+
 ### [Cáncer: una dieta rica en omega-3 podría mejorar la respuesta ante la inmunoterapia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFdtNW9DdUhMOVdQYXBXWS1vYTFTTHEzNHh4Qk84cVRwWTA3eUtSOFV0dURiRVc2LUZLaWNqWHdseF9uM2RDbDdfc2dma1FCVEoxdTVCWEJyTW0wbDBNS2RBYXRNTFEtNDdyR0x1NXdJMDZ2V1hCaWlzSE50NUNDdVo0VnVQX3pvcHYxSG1Jb3dubXdOX1pnMGxuTU02c01yMXlfVWRLa3lJUVhzMFltaUdNbkdiclNTaWs4Wk5RdkZLWFBrWWxsUXdPa3PSAecBQVVfeXFMT3JWRENmenJJeTRwWXhPODZkakM2OV9GTFFVc3V1NTktM0FZZnNVQzZ1Y0F0YnpqeXBuWWhOWUROeVpWM3k0WDJDQkltWFRRaDFQS3llRkRuUzJGVlFWWmxpN0NyTXNCUzY5X3l6TGxPNlg4RnFKYUxLX0k2VG9hMGlxV3lrOGE1QnZhLWl6OENHWnItNi00RnA3ZU55LS1sdHBqT3lxZ3QyM3VYRlJVWEJueUw2RXhERHJkVWtHNzhrcmNpTjR3MV94NVdZX3k1SUE4VUVCNVViZnVGRm9NeHZQdXdyYXVj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -530,16 +540,6 @@ Fuente: [La Razón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWRhaGx
 <span class="news-basis">Relación: “neoplasia” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTE9lTTZOMGJ3Q0dXdm5VX1NrZy14TGZDMnFvenpfTklhdWVnM0RmbzF3UDA4OXIzVm9HOG94aVFFUHBPemRhcUx5YXRIQ0pDbG5WcmZYV2RKLUJ1NUVKcEJyMVIzT0dCbFFiV2tGMlNvUlVGM1FTMmMxeXlvWUlUTlo2RUpONFpGQmhaRlhnSHBkaGVpNlJwUXoxYw?oc=5)
-
----
-
-### [Carta al Director: Déficit de especialistas en oncología](https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1I1REJDZEZCQklIaVFUNXJCTmtXYnpRelZ5d3R3R0VuOGduSFRrV3hXcW1ZSDNkZUhCQktwMW8xR0hVc2JoczVIemQteGswZGFfSVpDdEZBWmdnVzE2YlNsc1lPcGxVbTIwMVJQM0t6RTVIRFp5VFE4NDdNWm01NV94QjJUUW16N291YzB3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
-
-Fuente: [Hora12](https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1I1REJDZEZCQklIaVFUNXJCTmtXYnpRelZ5d3R3R0VuOGduSFRrV3hXcW1ZSDNkZUhCQktwMW8xR0hVc2JoczVIemQteGswZGFfSVpDdEZBWmdnVzE2YlNsc1lPcGxVbTIwMVJQM0t6RTVIRFp5VFE4NDdNWm01NV94QjJUUW16N291YzB3?oc=5)
 
 ---
 

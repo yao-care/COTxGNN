@@ -188,6 +188,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOV
 
 ---
 
+### [Cada día es una nueva aventura para Nico después del cáncer - St. Jude Children's Research Hospital](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzdYV2w4a1hJVWM1WW52N01BYWVhVmVLQTJXVURuVWgyVWwyTTRFSDNDVUI3V0V5cUViQnR0bmVjUzR5dzBlUzNFN2dpSC1DVVVSc2l6ZjRmVEZxOTkyQThQZ2F2UUQwV2VrcFV0V1ZfWWxpYWdnd1JzdlJYZXAtLVo5LUVjRFIwdkd4NUEzVGhESDNDODZ4YkxEWnpkUjZfTlE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [St. Jude Children's Research Hospital](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzdYV2w4a1hJVWM1WW52N01BYWVhVmVLQTJXVURuVWgyVWwyTTRFSDNDVUI3V0V5cUViQnR0bmVjUzR5dzBlUzNFN2dpSC1DVVVSc2l6ZjRmVEZxOTkyQThQZ2F2UUQwV2VrcFV0V1ZfWWxpYWdnd1JzdlJYZXAtLVo5LUVjRFIwdkd4NUEzVGhESDNDODZ4YkxEWnpkUjZfTlE?oc=5)
+
+---
+
 ### [Cáncer: una dieta rica en omega-3 podría mejorar la respuesta ante la inmunoterapia](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFdtNW9DdUhMOVdQYXBXWS1vYTFTTHEzNHh4Qk84cVRwWTA3eUtSOFV0dURiRVc2LUZLaWNqWHdseF9uM2RDbDdfc2dma1FCVEoxdTVCWEJyTW0wbDBNS2RBYXRNTFEtNDdyR0x1NXdJMDZ2V1hCaWlzSE50NUNDdVo0VnVQX3pvcHYxSG1Jb3dubXdOX1pnMGxuTU02c01yMXlfVWRLa3lJUVhzMFltaUdNbkdiclNTaWs4Wk5RdkZLWFBrWWxsUXdPa3PSAecBQVVfeXFMT3JWRENmenJJeTRwWXhPODZkakM2OV9GTFFVc3V1NTktM0FZZnNVQzZ1Y0F0YnpqeXBuWWhOWUROeVpWM3k0WDJDQkltWFRRaDFQS3llRkRuUzJGVlFWWmxpN0NyTXNCUzY5X3l6TGxPNlg4RnFKYUxLX0k2VG9hMGlxV3lrOGE1QnZhLWl6OENHWnItNi00RnA3ZU55LS1sdHBqT3lxZ3QyM3VYRlJVWEJueUw2RXhERHJkVWtHNzhrcmNpTjR3MV94NVdZX3k1SUE4VUVCNVViZnVGRm9NeHZQdXdyYXVj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1Mnhfa
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmlheFpRcTZKa0lid2Nwb1Y3TXU2LW1IbDFFSFBZM3RWUzBHXzdxNUpqV1F1Wl9TQXFwbFcwSmJfdFJFZncxWTFCRkZlX1VoLVduMzBzdXhkSFZod2VzNllWWDJlWERlQUE2UG43SW43czY5d0NFSk1lWEM1aVNlVmZLcWNaT3luRUx1NE9nWW5nVUdlNTBrb19qckQtN201OF9pMUt4N0RGQVRaeVdGTmRDNXQ3ZGxxZ2FST3hlVDRZdlVxSzIyX0dzUmdmZw?oc=5)
-
----
-
-### [SunRock Biopharma pone en marcha un proyecto preclínico para estudiar SRB123 en cáncer de pulmón - Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
 
 ---
 
