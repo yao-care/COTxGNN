@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
+title: "Noticias sobre EPOC (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 21 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre EPOC (obstructive lung disease). 27 noticias, 3 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
-# Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)
+# Noticias sobre EPOC (obstructive lung disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
-<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>21 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
+<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>27 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar obstructiva crónica» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,55 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar o
 </ul>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (27)
+
+### [Reducir las crisis en EPOC para disminuir la huella medioambiental - La Razón](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHZ5TmlNSVZiS3Vob1cwd1pJam5ZelB3NWlrYXJvODdHcnBJeG9qSzZJTjYyZlBudng3cXZRRkJQMFhBMVhoSFh3YXpSdU1BVEl1X25hU0d4MWNTU2JHMlRjOC1mNDJMOU1zTjEwV1VPWDVPRVZLYkFzMERVZjBIMlNnUHZNYkFuSU9lMmY1SjZib3BRVHBVRFpLck5PQnZDMzY1M1NjMXE0N2R3MGZDeHJHZDlLbHN6cXfSAc4BQVVfeXFMT3pPSVoyLUFqbTMyVVVXX3ZuZzVwVUZlcHBHcWJIVnotZnRUaFdMZXQ2amRLMnc2SE9zbXJTenFnM3BDWllLTVlxYmF6N3A4cUhZZmF0XzZxd3lMTjJld2xRSG1YNXNYUGFMYmQ1R0ItblVuajJ4ZTdvcVRQVWxCb015RGZfUlBTem9Zc2MzeVVZMGVUYzhnV1dUUU9VdVJMQ0VzQWF6U3hod19IWl9mUkJPVDFBamNfUXI4YzFDeVItU0ZGNFRpdjFEMG8tM0E?oc=5)
+
+2026-12-23
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHZ5TmlNSVZiS3Vob1cwd1pJam5ZelB3NWlrYXJvODdHcnBJeG9qSzZJTjYyZlBudng3cXZRRkJQMFhBMVhoSFh3YXpSdU1BVEl1X25hU0d4MWNTU2JHMlRjOC1mNDJMOU1zTjEwV1VPWDVPRVZLYkFzMERVZjBIMlNnUHZNYkFuSU9lMmY1SjZib3BRVHBVRFpLck5PQnZDMzY1M1NjMXE0N2R3MGZDeHJHZDlLbHN6cXfSAc4BQVVfeXFMT3pPSVoyLUFqbTMyVVVXX3ZuZzVwVUZlcHBHcWJIVnotZnRUaFdMZXQ2amRLMnc2SE9zbXJTenFnM3BDWllLTVlxYmF6N3A4cUhZZmF0XzZxd3lMTjJld2xRSG1YNXNYUGFMYmQ1R0ItblVuajJ4ZTdvcVRQVWxCb015RGZfUlBTem9Zc2MzeVVZMGVUYzhnV1dUUU9VdVJMQ0VzQWF6U3hod19IWl9mUkJPVDFBamNfUXI4YzFDeVItU0ZGNFRpdjFEMG8tM0E?oc=5)
+
+---
+
+### [SEPAR alerta de los factores navideños que pueden agravar el asma y la EPOC - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+2026-12-23
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXBmbVFXNGx0bDRDMFkwWllPOFAzUnhhb3ZVWTNHUGNlVkt4ZGlBRG5MYjNWMFFIMUhiTjdUaFBfSkhSMThya21KZFFNb3dtS29Qd0NSYnNram9GZ2pMaS1OT1lKeUtsR21kajgzYkIwTTlraTUyWTctQThZdnZmODhlWVBWeThzbGVNVm5KelNJblA0RmVTNzBiZnBuZjJtWE1GWEZ6dDRLQW94eVg5VzdrVXo4TTUtXzVzYS1fVnlqUdIBvAFBVV95cUxNRGdiLTBScllqUW1RcjBLMWFPdW1kamI3emJXdVNaU204Z3VXejJhNlJDdzRrRzJFUTcycGZBbHFIVGZ4NnozaGRwM2dJV3Y4dzNCa1Nscm1HSjRNQkk4R2F5N3kyVElHeWRkbTJFbktabjJVN0FXSmpEbUZhSnRWeTdJNzR1cEdLb2JybUdKRTJ2NVBkLVpFTlB5TVVZVTljMHdLNFdPT1FFdTlWTEF5d1RYb1BhMWhmbHNpVQ?oc=5)
+
+---
+
+### [Celebraciones y el frío: recomendaciones para evitar una agudización del asma o la EPOC](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRGRhUGhQZ0I2TlZYaGZsZGdzWDRRbkk4MFJOVkZTNjBsOGZyVGxaX1ZNZmVnWnpjN3poSmRjUFVwMU1TbjBmSmc3N2poVlpnaFEzeXhKeW5WeC1aQmU4UlgzcHUwXzFqdU9HbklCNkR5SzB1YnVZNlRMSUQ4RWhZdFY5N1liM3FGYTFyMmx3S1FZZFpTYks5MVotWnF5ZFMwUGxRa01QcnB2dHJWdjdBYm1CWUYtQmlHOXdCaEszbUZjN0hYUUVETjU1MlRNbXM?oc=5)
+
+2026-12-23
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMizwFBVV95cUxPRGRhUGhQZ0I2TlZYaGZsZGdzWDRRbkk4MFJOVkZTNjBsOGZyVGxaX1ZNZmVnWnpjN3poSmRjUFVwMU1TbjBmSmc3N2poVlpnaFEzeXhKeW5WeC1aQmU4UlgzcHUwXzFqdU9HbklCNkR5SzB1YnVZNlRMSUQ4RWhZdFY5N1liM3FGYTFyMmx3S1FZZFpTYks5MVotWnF5ZFMwUGxRa01QcnB2dHJWdjdBYm1CWUYtQmlHOXdCaEszbUZjN0hYUUVETjU1MlRNbXM?oc=5)
+
+---
+
+### [La chimenea navideña: Un reto añadido al asma y a la EPOC](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaXYtOFA4bXVjdXY2bFBSdkN1d3BQN2hzT01VNDA0YmMxcm1LMWRSMWJib3QzeDZESENxbk9qMFMwM2lldElhd0pabDJtQ3BqX3VlWFBZUVgybHBXTmNMMy1LSzdHWjFaaXJpOEV3cnAxRHBfclNzaFpHSHl4TlRVX1dZTEhrLXgtbDFnQkh4TDljMWRpSGpFRS1fRWVZMGJaQmJQSldqZWFjRnc?oc=5)
+
+2026-12-23
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaXYtOFA4bXVjdXY2bFBSdkN1d3BQN2hzT01VNDA0YmMxcm1LMWRSMWJib3QzeDZESENxbk9qMFMwM2lldElhd0pabDJtQ3BqX3VlWFBZUVgybHBXTmNMMy1LSzdHWjFaaXJpOEV3cnAxRHBfclNzaFpHSHl4TlRVX1dZTEhrLXgtbDFnQkh4TDljMWRpSGpFRS1fRWVZMGJaQmJQSldqZWFjRnc?oc=5)
+
+---
+
+### [EPOC e insuficiencia cardiaca: cómo saber de dónde viene la falta de aire](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUXNFTVA1VlR4Ui1oNmRMZXBhV1ZMRTNMLS14WTFaZzdJZjR4ZEJoSnBKNmNZeDZTSm53R3Q0WmlkRmZ4cmE2QzN6MzN3enlnMU9fOWFwWThmWWJzZzkxdmJRTjczWVdMUjlZdVpzN2VSTjF3dDNLT2tXbnNselpuTkNDclpvQzVyTHc?oc=5)
+
+2026-12-22
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiigFBVV95cUxQUXNFTVA1VlR4Ui1oNmRMZXBhV1ZMRTNMLS14WTFaZzdJZjR4ZEJoSnBKNmNZeDZTSm53R3Q0WmlkRmZ4cmE2QzN6MzN3enlnMU9fOWFwWThmWWJzZzkxdmJRTjczWVdMUjlZdVpzN2VSTjF3dDNLT2tXbnNselpuTkNDclpvQzVyTHc?oc=5)
+
+---
+
+### [Tema relacionado con enfermedad EPOC en El Tiempo MX](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTY2M2OVc4SENkWkthdTZTWHF1Q2ZjNm5ua1ZpVW1PZkRjR1NMV3pKODVmbV84QnQxU0hlTmpvdmhGXzl6UXFtRG56YTE0X2hhM1hneTZ4cmZzbms?oc=5)
+
+2026-12-21
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTY2M2OVc4SENkWkthdTZTWHF1Q2ZjNm5ua1ZpVW1PZkRjR1NMV3pKODVmbV84QnQxU0hlTmpvdmhGXzl6UXFtRG56YTE0X2hhM1hneTZ4cmZzbms?oc=5)
+
+---
 
 ### [En condiciones de frío intenso, las personas con enfermedad pulmonar obstructiva crónica (EPOC) se enfrentan al riesgo de insuficiencia respiratoria y muerte.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0ljT2Q5X0hXUGU5TFVQT1BPcGJiTUp2MU0tcnk4NDdMVkpqaHQ5Vk42WXN2Mzc3Z0hiNkhhcGRtcWUwSjZxV3VPODVfTjhKWU5taVZGTzhIYVJUX2ZyVWtkSDZyXy01cWFBOUxVVVpremVMNFVlTko5ZEVXRjZPTlVqUVdzSC1yS0tFNThTd09XUDh0dEFERFV5d29EWExpdA?oc=5)
 

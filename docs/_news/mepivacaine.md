@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Mepivacaine. 2 indicaciones predichas."
 permalink: /news/mepivacaine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Mepivacaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Mepivacaine?">
-<strong>Mepivacaine</strong> tiene actualmente <strong>4 noticias</strong> y 2 indicaciones predichas.
+<strong>Mepivacaine</strong> tiene actualmente <strong>5 noticias</strong> y 2 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Esta página combina las indicaciones predichas por IA para Mepivacaine con las 
 <p><a href="{{ '/drugs/mepivacaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Kenny Avilés recibe el alta médica tras una exitosa y compleja cirugía por úlcera péptica perforada - El Diario de Sonora](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUJTYTkwNnp5VU9vUEd1Wm5WY0U3eHV3UWZ6VTFRYUNEaVVQaDAycGVWOXQ1N29mYS1jNWpxZzlPaTlNX19SRjg1bG5zNlVuT0NubkJxdkFpLTZqLXA1SjlVYmlxaXlCNFh3a1dBTjdNTjdRcDZ0YjY1d1lURUMyam5HLUczWDhUMVZEVFZpNWdNdTJSeXludk14d3BTb2dmZF9jYzVZdGtOcnRncEs4UC10TndiX1RuNVVnTC16YmhkdGJvTURfQWdjbW5hZ0RQdUhwcS1iS2lqQQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">úlcera péptica</span>
+
+<span class="news-basis">Relación: “úlcera péptica” → indicación predicha «peptic ulcer disease» (L5)</span>
+
+Fuente: [El Diario de Sonora](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdUJTYTkwNnp5VU9vUEd1Wm5WY0U3eHV3UWZ6VTFRYUNEaVVQaDAycGVWOXQ1N29mYS1jNWpxZzlPaTlNX19SRjg1bG5zNlVuT0NubkJxdkFpLTZqLXA1SjlVYmlxaXlCNFh3a1dBTjdNTjdRcDZ0YjY1d1lURUMyam5HLUczWDhUMVZEVFZpNWdNdTJSeXludk14d3BTb2dmZF9jYzVZdGtOcnRncEs4UC10TndiX1RuNVVnTC16YmhkdGJvTURfQWdjbW5hZ0RQdUhwcS1iS2lqQQ?oc=5)
+
+---
 
 ### [Estos medicamentos pueden causar úlcera péptica. Un doctor cuenta cómo prevenir esta enfermedad](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUIwR053R3gzdWRSdllHNlVhYzl2bHlFVy1BaW1icFZjb2ZyTzlvQ0sxTHNuR1dPWmZvUGRyc0NQNWdCYklsWldpYjRtQThFc2xhWHNJYk9leGk0cXMyVVZleEZzTGY2NkkxS0doa0N6OGxNUTdMMHFKMTdTZkNydGpHZ3FRdmRHWm5sckJHV1NjaG9LRkNONU5mQ0NZQzE0S1BZeTRvNlFnR2pHdmQwa29jUVlOZEQweU94cWtXZU8xcVhlRjNvSU9CcmJGaXI3YlVVR0JKSUloblFuejVDc0UwMy04TFh4eFQwVHFvV0g?oc=5)
 

@@ -398,6 +398,16 @@ Fuente: [Simply Wall St](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQk
 
 ---
 
+### [El Hospital K utiliza por primera vez el ICG para reconstruir la lengua de un paciente con cáncer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
+
+---
+
 ### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV9
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
-
----
-
-### [El fármaco gallego que busca combatir el cáncer de pulmón cuando ya hay metástasis - La Razón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWRhaGxUbElUTzh5VmtYNlRFblNHNnVNZnlTc0xaYkVGeUttVERDTTA5TkpSc1NNYzlWREl6aElXVENLSlZxQUVKTnd0RmpnYWlmaTI5enRnV0g4VkJ4U3pLRzdzc3FvekF2bnh3T1o2WTVqdnU5czI0S1dLNGRTZU1xM1NRUmswd1RleXZ2aUo1VURWa1FIS3laaVRBeVJGQkdyQmxsTWNWcGpVRmpvcnQ5UWgzYWpNM3RzM1paUHFTWHhUOWFHbGdsdGJNM0R2dDFUUVd30gHqAUFVX3lxTE1hRmRackRTa0lnSzZldWtQc1hoMVpvMjhKV21kRFlOd05QV3FTYnhWazZhVG5pWTZDU0w3VExXMlU0ZU9oZ3lCdnVjckVMZjFwdVdsWGxFOFV5YXZzSjFrc1JaSEEyYjVJaFBpZUgxLU5FTWY4N25jemhHcG40dDhQVTBfUkRXclpXblp1Z3pwV05tUGkyRUEwMVRXV2lkbUZxVkc0dExqWHVxX25SUTJlNkpob2tGMWEwQ3ZVUjNIbkpMZWhyLThlR3JFLW9RWW03dWJiUk5pY3hrVktTRXJLTFdMd18tOWFmdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [La Razón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWRhaGxUbElUTzh5VmtYNlRFblNHNnVNZnlTc0xaYkVGeUttVERDTTA5TkpSc1NNYzlWREl6aElXVENLSlZxQUVKTnd0RmpnYWlmaTI5enRnV0g4VkJ4U3pLRzdzc3FvekF2bnh3T1o2WTVqdnU5czI0S1dLNGRTZU1xM1NRUmswd1RleXZ2aUo1VURWa1FIS3laaVRBeVJGQkdyQmxsTWNWcGpVRmpvcnQ5UWgzYWpNM3RzM1paUHFTWHhUOWFHbGdsdGJNM0R2dDFUUVd30gHqAUFVX3lxTE1hRmRackRTa0lnSzZldWtQc1hoMVpvMjhKV21kRFlOd05QV3FTYnhWazZhVG5pWTZDU0w3VExXMlU0ZU9oZ3lCdnVjckVMZjFwdVdsWGxFOFV5YXZzSjFrc1JaSEEyYjVJaFBpZUgxLU5FTWY4N25jemhHcG40dDhQVTBfUkRXclpXblp1Z3pwV05tUGkyRUEwMVRXV2lkbUZxVkc0dExqWHVxX25SUTJlNkpob2tGMWEwQ3ZVUjNIbkpMZWhyLThlR3JFLW9RWW03dWJiUk5pY3hrVktTRXJLTFdMd18tOWFmdw?oc=5)
 
 ---
 

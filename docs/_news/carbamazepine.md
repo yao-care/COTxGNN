@@ -377,6 +377,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd291Qn
 
 ---
 
+### [El Hospital K utiliza por primera vez el ICG para reconstruir la lengua de un paciente con cáncer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
+
+---
+
 ### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -524,16 +534,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTE9lTT
 <span class="news-basis">Relación: “oncología” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
 
 Fuente: [Hora12](https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1I1REJDZEZCQklIaVFUNXJCTmtXYnpRelZ5d3R3R0VuOGduSFRrV3hXcW1ZSDNkZUhCQktwMW8xR0hVc2JoczVIemQteGswZGFfSVpDdEZBWmdnVzE2YlNsc1lPcGxVbTIwMVJQM0t6RTVIRFp5VFE4NDdNWm01NV94QjJUUW16N291YzB3?oc=5)
-
----
-
-### [Éxito de la inmunoterapia en el cáncer de mama triple negativo - Il Mattino](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3d5Q21OdnFtbWxEMUtHVWlWRWEtNmRfak0yRGUzSGdabGhBd3MxNWt2WjRmdlV4R2dCWEhmSl82VUw1bFl2RExMcjlaODFwM3Z6cWhHZExXb1FUd0RkZkJScndNVlg2c0lodEJ2aTRBejNVYWVaVjdSZXZLcnNSZzQtY1dpVjZuWURyM29aMmtPQkFsQVRCTlhPTlc4Q05TalVBclo3QVFocG_SAasBQVVfeXFMTmN3eUNtTnZxbW1sRDFLR1VpVkVhLTZkX2pNMkRlM0hnWmxoQXdzMTVrdlo0ZnZVeEdnQlhIZkpfNlVMNWxZdkRMTHI5WjgxcDN2enFoR2RMV29RVHdEZGZCUnJ3TVZYNnNJaHRCdmk0QXozVWFlWlY3UmV2S3JzUmc0LWNXaVY2bllEcjNvWjJrT0JBbEFUQk5YT05XOENOU2pVQXJaN0FRaHBv?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Neoplasia del nervio trigémino (trigeminal nerve neoplasm)» (L4)</span>
-
-Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3d5Q21OdnFtbWxEMUtHVWlWRWEtNmRfak0yRGUzSGdabGhBd3MxNWt2WjRmdlV4R2dCWEhmSl82VUw1bFl2RExMcjlaODFwM3Z6cWhHZExXb1FUd0RkZkJScndNVlg2c0lodEJ2aTRBejNVYWVaVjdSZXZLcnNSZzQtY1dpVjZuWURyM29aMmtPQkFsQVRCTlhPTlc4Q05TalVBclo3QVFocG_SAasBQVVfeXFMTmN3eUNtTnZxbW1sRDFLR1VpVkVhLTZkX2pNMkRlM0hnWmxoQXdzMTVrdlo0ZnZVeEdnQlhIZkpfNlVMNWxZdkRMTHI5WjgxcDN2enFoR2RMV29RVHdEZGZCUnJ3TVZYNnNJaHRCdmk0QXozVWFlWlY3UmV2S3JzUmc0LWNXaVY2bllEcjNvWjJrT0JBbEFUQk5YT05XOENOU2pVQXJaN0FRaHBv?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 15 noticias, 15 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 17 noticias, 15 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>15 noticias</strong> y 15 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>17 noticias</strong> y 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,23 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (17)
+
+### [Almirall vende Azelex, una crema para el acné, por 30 millones de dólares - MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5)
+
+2026-12-24
+
+Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixgFBVV95cUxNREoyWEk4Q1ZzWlllR19zYTRUcDNMY21iT0xySTQ1V3oxcEhObHZaUVhaOVdXX25WUUw2amhtYmNLZFBieDVnWnVBemZpTDZrOGJMdVFyaXBkTHdGWXdHeXJPS21NZHFUODI3QzFTc0FrZmtaLVNVOE52NW1zcC1udVpnUkMwb2VTQV90cGtDS2VXWE1Ubm9vVjRFUlBERnA0SFk1dE9NenpRZmxJcHRPU3VFR1QzWmlTMkVFeF9nQXAtb3U1elE?oc=5) · [Bolsamania](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5)
+
+---
+
+### [Acné juvenil: salud pública y acceso a tratamiento - Periodismo Público](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTVEa0NaNUhoR0ZZMWkzWEdyemF5Q0hsdXM3bUR5a1RYeUJvQlBxLWxmTWRuMGo5U2RYUXhzS2QyOUYzcHFLM2trSW0yRVlRVnU0bkZQbHhJelpiZ0Nac2hHSmItdG83clJyaFhMMlc2N3FxRVg1cXVRRzliOXktaHRaaU8yZw?oc=5)
+
+2026-12-21
+
+Fuente: [Periodismo Público](https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTVEa0NaNUhoR0ZZMWkzWEdyemF5Q0hsdXM3bUR5a1RYeUJvQlBxLWxmTWRuMGo5U2RYUXhzS2QyOUYzcHFLM2trSW0yRVlRVnU0bkZQbHhJelpiZ0Nac2hHSmItdG83clJyaFhMMlc2N3FxRVg1cXVRRzliOXktaHRaaU8yZw?oc=5)
+
+---
 
 ### [Rostro hinchado, acné y piel seca: cómo cuidar tu rostro durante las fiestas de Navidad](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQklrUHJ4dURaamJOMElJNW50b3BuUzNhNFRtSkVzejI2U0ZyMEEtRlpqcnlYN1dLYW9LTFBMM0EyZ1I5a1FXbjJ3ZFdoS0hHcDh0WFhfbHpTRmpJZ1hhUkJ4WFQwVDFNTGhySFdQQjY4V3FjOFJWNS1LOTYyX0FUZWRYaXEyTDZvREVlMFhJTkZkYkFsT1dacno3X05XTmRZVzZXWHB0OWVocWtpSUZpTjVTNnZ3eDVPd21GSA?oc=5)
 
