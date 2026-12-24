@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **arteriosclerosis intracr
 | Nueva Indicación Predicha | Arteriosclerosis intracraneal |
 | Puntaje de Predicción TxGNN | 0.9997 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 20) |
-| Número de Registros Sanitarios | 20 (vigentes: 12) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 12) |
+| Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
 ---
@@ -97,7 +97,7 @@ Debe señalarse que la evidencia es indirecta para ticagrelor: el ensayo de Fase
 | 20148906 | TICAGREL90 | TABLETA RECUBIERTA | TICAGRELOR | Vigente |
 | 20163351 | TIARE® TABLETAS 90 MG | TABLETA RECUBIERTA | TICAGRELOR | Vigente |
 
-Se muestran 5 de 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
 

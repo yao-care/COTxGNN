@@ -50,8 +50,8 @@ El modelo TxGNN predice que podría ser útil para **blastoma pulmonar (pulmonar
 | Nueva Indicación Predicha | Blastoma pulmonar (pulmonary blastoma) |
 | Puntaje de Predicción TxGNN | 0.9945 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 12) |
-| Número de Registros Sanitarios | 12 (vigentes: 9) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 13) |
+| Número de Registros Sanitarios | 13 (vigentes: 10) |
 | Decisión Recomendada | Hold |
 
 ## Por qué es Razonable esta Predicción?
@@ -70,7 +70,7 @@ Actualmente no hay literatura relacionada disponible.
 
 ## Información de Mercado en Colombia
 
-El metotrexato tiene 12 registros sanitarios de producto único: 9 vigentes y 3 sin comercialización. Los principales son:
+El metotrexato tiene 13 registros sanitarios de producto único: 10 vigentes y 3 sin comercialización. Los principales son:
 
 <!-- licenses:begin -->
 
@@ -82,7 +82,7 @@ El metotrexato tiene 12 registros sanitarios de producto único: 9 vigentes y 3 
 | 20062852 | METOTREXATO TABLETAS X 2.5 MG | TABLETA | METROTEXATE | Vigente |
 | 20116869 | METREXATO | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | METROTEXATE | Vigente |
 
-Se muestran 5 de 12 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 13 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

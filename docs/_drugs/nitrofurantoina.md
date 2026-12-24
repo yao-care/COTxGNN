@@ -51,8 +51,8 @@ La predicción debe considerarse con mucha cautela.
 | Nueva Indicación Predicha | Artritis reumatoide (rheumatoid arthritis) |
 | Puntaje de Predicción TxGNN | 0.9989 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 5) |
+| Número de Registros Sanitarios | 5 (vigentes: 5) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -92,8 +92,10 @@ Ninguno de los estudios evalúa la nitrofurantoína como tratamiento de la artri
 | 19985876 | NITROFURANTOINA 100MG TABLETAS | TABLETA | AMINOÁCIDOS ESENCIALES | Vigente |
 | 20017424 | NITROFURANTOINA 100 MG | CAPSULA DURA | NITROFURANTOINA | Vigente |
 | 20097896 | NITROFURANTOINA 100 MG TABLETAS | TABLETA | NITROFURANTOINA | Vigente |
+| 20297574 | NITROFURANTOINA 100 MG CÁPSULAS | CAPSULA DURA | NITROFURANTOINA | Vigente |
+| 20297934 | NITROFURANTOINA 50 MG CÁPSULAS | CAPSULA DURA | NITROFURANTOINA | Vigente |
 
-Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 5 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectiva para **enfermedad fibroquístic
 | Nueva Indicación Predicha | Enfermedad fibroquística de la mama (breast fibrocystic disease) |
 | Puntaje de Predicción TxGNN | 0.9998 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 15) |
-| Número de Registros Sanitarios | 15 (vigentes: 10) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 17) |
+| Número de Registros Sanitarios | 17 (vigentes: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -92,7 +92,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 19942690 | PROGENDO®200 MG | CAPSULA BLANDA | PROGESTERONA | Vigente |
 | 19946206 | GESLUTIN- PNM ® 200MG CAPSULAS BLANDAS | CAPSULA BLANDA | PROGESTERONA | Vigente |
 
-Se muestran 5 de 15 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 17 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

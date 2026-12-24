@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos** y solo hay literatura indirecta (p
 | Nueva Indicación Predicha | Trastorno de migraña (migraine disorder) |
 | Puntaje de Predicción TxGNN | 0.9956 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 6 de 6) |
-| Número de Registros Sanitarios | 6 (vigentes: 6) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 7) |
+| Número de Registros Sanitarios | 7 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -94,7 +94,7 @@ Ningún estudio citado evalúa directamente la atropina como tratamiento de la m
 | 20028845 | ATROPINA SULFATO SOLUCION INYECTABLE 1MG/ML | SOLUCION INYECTABLE | ATROPINA | Vigente |
 | 20240762 | ALLEANCE OFTENO® | SOLUCION OFTALMICA | ATROPINA | Vigente |
 
-Se muestran 5 de 6 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

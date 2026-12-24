@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **conjuntivitis rosácea (
 | Nueva Indicación Predicha | Conjuntivitis rosácea (rosacea conjunctivitis) |
 | Puntaje de Predicción TxGNN | 0,9920 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 12) |
-| Número de Registros Sanitarios | 12 (vigentes: 11) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 13) |
+| Número de Registros Sanitarios | 13 (vigentes: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -81,7 +81,7 @@ Actualmente no hay literatura relacionada disponible.
 | 19955895 | DIFENHIDRAMINA CLORHIDRATO JARABE | JARABE | DIFENHIDRAMINA | Vigente |
 | 19962547 | DIFENHIDRAMINA HCL SOLUCION INYECTABLE 10 MG/ ML | SOLUCION INYECTABLE | DIFENHIDRAMINA | Vigente |
 
-Se muestran 5 de 12 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 13 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

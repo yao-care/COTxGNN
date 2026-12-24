@@ -51,8 +51,8 @@ Esta dirección cuenta con **0 ensayos clínicos** y **5 publicaciones** (3 revi
 | Nueva Indicación Predicha | Enfermedad de la cavidad nasal (nasal cavity disease) |
 | Puntaje de Predicción TxGNN | 0.9977 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 18 de 20) |
-| Número de Registros Sanitarios | 20 (vigentes: 18) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 18) |
+| Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -89,7 +89,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 20007214 | MEDIGRIP® | CAPSULA DURA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
 | 20010576 | OXI ZITRO® | CAPSULA DURA | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | Vigente |
 
-Se muestran 5 de 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
 

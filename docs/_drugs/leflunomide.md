@@ -52,8 +52,8 @@ La predicción se basa únicamente en el modelo, y existen argumentos biológico
 | Nueva Indicación Predicha | Síndrome de braquidactilia-sindactilia |
 | Puntaje de Predicción TxGNN | 0.9993 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 6) |
-| Número de Registros Sanitarios | 6 (vigentes: 4) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 7) |
+| Número de Registros Sanitarios | 7 (vigentes: 5) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -98,9 +98,9 @@ Actualmente no hay literatura relacionada disponible.
 | 20127508 | ZORATOMIN® 20 MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | LEFLUNOMIDE | Vigente |
 | 20152814 | LEFLUNOMIDA 20 MG TABLETA RECUBIERTA | TABLETA RECUBIERTA | LEFLUNOMIDE | Vigente |
 | 230658 | ARAVA® TABLETAS RECUBIERTAS 20 MG. | TABLETA RECUBIERTA | LEFLUNOMIDE | Vigente |
-| 19963299 | INFLAXEN 100 MG | CAPSULA BLANDA | LEFLUNOMIDE | Temp. no comerc - Vigente |
+| 20103196 | LERADA® 20MG | TABLETA CUBIERTA CON PELICULA | LEFLUNOMIDE | Vigente |
 
-Se muestran 5 de 6 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

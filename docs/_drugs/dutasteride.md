@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **hipertricosis universal 
 | Nueva Indicación Predicha | Hipertricosis universal congénita tipo Ambras |
 | Puntaje de Predicción TxGNN | 1.0000 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 14 de 16) |
-| Número de Registros Sanitarios | 16 (vigentes: 14) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 15 de 17) |
+| Número de Registros Sanitarios | 17 (vigentes: 15) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -103,7 +103,7 @@ Como referencia, la octava predicción (alopecia areata difusa) tiene una única
 | 20128081 | DUTASVITAE® 0.5 MG CÁPSULAS BLANDAS | CAPSULA BLANDA | DUTASTERIDA | Vigente |
 | 20129379 | DUTAZ® 0.5 MG | CAPSULA BLANDA | DUTASTERIDA | Vigente |
 
-Se muestran 5 de 16 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 17 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

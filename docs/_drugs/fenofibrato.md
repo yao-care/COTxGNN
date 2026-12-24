@@ -50,8 +50,8 @@ El modelo TxGNN predice que podría ser efectivo para la **deficiencia de la pro
 | Nueva Indicación Predicha | Deficiencia de la proteína de transferencia de ésteres de colesterol (cholesterol-ester transfer protein deficiency) |
 | Puntaje de Predicción TxGNN | 0.9961 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -83,8 +83,9 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 20024180 | NORTRICOL 200 CAPSULAS | CAPSULA DURA | FENOFIBRATO | Vigente |
 | 20057142 | FENOLIP® 200 MG CAPSULA | CAPSULA DURA | FENOFIBRATO | Vigente |
 | 20114242 | PRAVAFEN® CAPSULAS | CAPSULA DURA | PRAVASTATINA Y FENOFIBRATO | Vigente |
+| 20018001 | FENOFIB ® 200 MG | CAPSULA DURA | FENOFIBRATO | Vigente |
 
-Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

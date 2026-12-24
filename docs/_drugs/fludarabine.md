@@ -56,8 +56,8 @@ Fludarabina es un análogo de purinas (antimetabolito) con registros sanitarios 
 | Nueva Indicación Predicha | Mieloma de células plasmáticas (plasma cell myeloma) |
 | Puntaje de Predicción TxGNN | 0.9982 |
 | Nivel de Evidencia | L1 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
-| Número de Registros Sanitarios | 2 (vigentes: 2) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ---
@@ -116,8 +116,10 @@ Se muestran los ensayos más relevantes de los 27 compilados (hasta 10).
 |---------|------|------|------|------|
 | 20026268 | FLUDARABINA 50 MG INYECTABLE | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | FLUDARABINA | Vigente |
 | 203335 | FLUDARA® | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | FLUDARABINA | Vigente |
+| 20012774 | FLUDARABINA FOSFATO POLVO LIOFILIZADOPARA RECONSTITUIR A SOLUCION INYECTABLE50 MG/ VIAL | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | FLUDARABINA | Vigente |
+| 20083483 | FLUDARABINA | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | FLUDARABINA | En tramite renov |
 
-Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

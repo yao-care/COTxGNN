@@ -51,8 +51,8 @@ Por ello, la predicción carece de respaldo directo real.
 | Nueva Indicación Predicha | Osteoartritis (osteoarthritis) |
 | Puntaje de Predicción TxGNN | 0.9986 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 8 de 10) |
-| Número de Registros Sanitarios | 10 (vigentes: 8) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 11) |
+| Número de Registros Sanitarios | 11 (vigentes: 9) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -95,7 +95,7 @@ Ninguno de los estudios siguientes evalúa la daptomicina como tratamiento de la
 | 20215198 | DATOCIN® 500 MG POLVO LIOFILIZADO | POLVO LIOFILIZADO | DAPTOMICINA | Vigente |
 | 20216871 | DAPTOMICINA 0.5G POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCIÓN INYECTABLE O SOLUCIÓN PAR… | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | DAPTOMICINA | Vigente |
 
-Se muestran 5 de 10 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 11 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

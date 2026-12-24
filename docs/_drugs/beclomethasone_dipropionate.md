@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **eccema atópico**, pero 
 | Nueva Indicación Predicha | Eccema atópico |
 | Puntaje de Predicción TxGNN | 0,9941 |
 | Nivel de Evidencia | L3 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 14 de 16) |
-| Número de Registros Sanitarios | 16 (vigentes: 14) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 15 de 17) |
+| Número de Registros Sanitarios | 17 (vigentes: 15) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -103,7 +103,7 @@ Ninguna publicación es un ensayo controlado aleatorizado. Se listan por relevan
 | 19992494 | ECLOSYNT® | AEROSOLES | BECLOMETASONA | Vigente |
 | 19992495 | ECLOSYNT-NAS | AEROSOLES | BECLOMETASONA | Vigente |
 
-Se muestran 5 de 16 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 17 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 
@@ -132,7 +132,7 @@ Para advertencias y contraindicaciones oficiales, consultar el prospecto.
 **Decisión: Hold**
 
 **Justificación:**
-El puntaje del modelo es alto y el mecanismo de clase es plausible, pero no hay ensayos clínicos y la literatura es indirecta, de baja calidad o centrada en seguridad. Además, el medicamento está comercializado con 14 registros colombianos vigentes, pero ninguno corresponde a una formulación dérmica. Se trata de un uso de clase ya conocido, no de una indicación nueva respaldada por evidencia propia.
+El puntaje del modelo es alto y el mecanismo de clase es plausible, pero no hay ensayos clínicos y la literatura es indirecta, de baja calidad o centrada en seguridad. Además, el medicamento está comercializado con 15 registros colombianos vigentes, pero ninguno corresponde a una formulación dérmica. Se trata de un uso de clase ya conocido, no de una indicación nueva respaldada por evidencia propia.
 
 **Para avanzar se necesita:**
 - Obtener y revisar el prospecto de INVIMA (advertencias y contraindicaciones), ya que su ausencia impide completar el tamizaje de seguridad.

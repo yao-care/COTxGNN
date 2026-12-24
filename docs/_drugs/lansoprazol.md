@@ -51,8 +51,8 @@ pero actualmente no hay ensayos clínicos ni publicaciones que respalden esta di
 | Nueva Indicación Predicha | Obstrucción duodenal (duodenal obstruction) |
 | Puntaje de Predicción TxGNN | 0.9968 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 6 de 7) |
-| Número de Registros Sanitarios | 7 (vigentes: 6) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 8) |
+| Número de Registros Sanitarios | 8 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ## Por qué es Razonable esta Predicción?
@@ -83,11 +83,11 @@ Actualmente no hay literatura relacionada disponible.
 | 20172406 | DIZMOPRAZ® CAPSULAS. MICROGRANULOS CON CUBIERTA ENTÉRICA | CAPSULA DURA | LANSOPRAZOL | Vigente |
 | 19939607 | REFLUYET® | CAPSULA DURA | LANSOPRAZOL | Vigente |
 
-Se muestran 5 de 7 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 8 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 
-Hay 6 registros sanitarios vigentes; la tabla muestra los 5 principales.
+Hay 7 registros sanitarios vigentes; la tabla muestra los 5 principales.
 
 ## Consideraciones de Seguridad
 

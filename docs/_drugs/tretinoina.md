@@ -50,8 +50,8 @@ El modelo TxGNN predice que podría ser efectiva para **nodulosis reumatoide (rh
 | Nueva Indicación Predicha | nodulosis reumatoide (rheumatoid nodulosis) |
 | Puntaje de Predicción TxGNN | 0.9984 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -79,8 +79,9 @@ Actualmente no hay literatura relacionada disponible para nodulosis reumatoide.
 | 19931579 | TRI-LUMA® CREMA | CREMA TOPICA | COMBINACIONES DE CORTICOSTEROIDES | Vigente |
 | 19950832 | FOLISTER HAIR LOTION | SOLUCION TOPICA | TETRINOINA COMBINACIONES | Vigente |
 | 27207 | VESANOID® 10 MG. | CAPSULA BLANDA | TRETINOIN | Vigente |
+| 19951437 | FOLISTER COMPLEX HAIR LOTION (R) | SOLUCION TOPICA | TETRINOINA COMBINACIONES | Vigente |
 
-Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

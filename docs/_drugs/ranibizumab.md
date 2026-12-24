@@ -52,8 +52,8 @@ con **20 publicaciones** identificadas (incluidos ensayos aleatorizados y análi
 | Nueva Indicación Predicha | Tetanic cataract |
 | Puntaje de Predicción TxGNN | 0.9999 |
 | Nivel de Evidencia | L5 (provisional: se basa en los títulos de la literatura, sin ensayos registrados; debe verificarse) |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 1) |
-| Número de Registros Sanitarios | 1 (vigentes: 1) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
+| Número de Registros Sanitarios | 2 (vigentes: 2) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ---
@@ -98,8 +98,9 @@ Actualmente no hay ensayos clínicos relacionados registrados para esta indicaci
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 19977793 | LUCENTIS® 10 MG /ML SOLUCION INYECTABLE | SOLUCION INYECTABLE | RANIBIZUMAB | Vigente |
+| 20275238 | RANIVISIO® | SOLUCION INYECTABLE | RANIBIZUMAB | Vigente |
 
-Se muestra el único registro sanitario de este principio activo en los datos del INVIMA, Código Único de Medicamentos.
+Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

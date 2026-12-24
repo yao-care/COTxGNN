@@ -57,8 +57,8 @@ El modelo TxGNN predice que podría ser efectivo para **esotropía**, pero **no 
 | Nueva Indicación Predicha | Esotropía |
 | Puntaje de Predicción TxGNN | 0.9938 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
-| Número de Registros Sanitarios | 2 (vigentes: 2) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
+| Número de Registros Sanitarios | 3 (vigentes: 3) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -93,8 +93,9 @@ Actualmente no hay literatura relacionada disponible.
 |---------|------|------|------|------|
 | 20039088 | EYLIA® SOLUCIÓN PARA INYECCIÓN INTRAVÍTREA | SOLUCION INYECTABLE | AFLIBERCEPT | Vigente |
 | 20269865 | EYLIA ® 8MG SOLUCIÓN PARA INYECCIÓN INTRAVÍTREA | SOLUCION INYECTABLE | AFLIBERCEPT | Vigente |
+| 20292368 | PAVBLU® 40MG/ML | SOLUCION INYECTABLE | AFLIBERCEPT | Vigente |
 
-Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

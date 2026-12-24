@@ -51,8 +51,8 @@ pero **no hay ensayos clínicos ni publicaciones** que respalden esta dirección
 | Nueva Indicación Predicha | Hipertricosis universal congénita tipo Ambras (Ambras type hypertrichosis universalis congenita) |
 | Puntaje de Predicción TxGNN | 0.9999 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 8) |
-| Número de Registros Sanitarios | 8 (vigentes: 7) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 10) |
+| Número de Registros Sanitarios | 10 (vigentes: 9) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -83,7 +83,7 @@ Actualmente no hay literatura relacionada disponible.
 | 20062982 | OPPTEST5 MG TABLETAS RECUBIERTAS | TABLETA RECUBIERTA | FINASTERIDA | Vigente |
 | 20135117 | BINFIN® 5.0 MG TABLETA RECUBIERTA | TABLETA RECUBIERTA | FINASTERIDE | Vigente |
 
-Se muestran 5 de 8 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 10 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

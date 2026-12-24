@@ -56,8 +56,8 @@ Oxcarbazepina es un antiepiléptico derivado de la carbamazepina. El modelo TxGN
 | Nueva Indicación Predicha | Restless legs syndrome |
 | Puntaje de Prediccion TxGNN | 0.9989 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 5) |
-| Número de Registros Sanitarios | 5 (vigentes: 5) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 6 de 6) |
+| Número de Registros Sanitarios | 6 (vigentes: 6) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -107,7 +107,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 19961607 | OXCARBAZEPINA 300 MG | TABLETA CUBIERTA CON PELICULA | OXCARBAZEPINA | Vigente |
 | 20007957 | OXCARBAZEPINA 600 MG | TABLETA RECUBIERTA | OXCARBAZEPINA | Vigente |
 
-Se muestran los 5 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 6 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

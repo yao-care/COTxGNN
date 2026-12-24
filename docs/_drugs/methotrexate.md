@@ -58,8 +58,8 @@ Entre las demás predicciones, las que cuentan con más soporte son el **rabdomi
 | Nueva Indicación Predicha | Pulmonary blastoma |
 | Puntaje de Predicción TxGNN | 0.9945 |
 | Nivel de Evidencia | L5 (solo predicción del modelo) |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 12) |
-| Número de Registros Sanitarios | 12 (vigentes: 9) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 10 de 13) |
+| Número de Registros Sanitarios | 13 (vigentes: 10) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -104,7 +104,7 @@ Actualmente no hay literatura relacionada disponible para blastoma pulmonar.
 | 20062852 | METOTREXATO TABLETAS X 2.5 MG | TABLETA | METROTEXATE | Vigente |
 | 20116869 | METREXATO | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | METROTEXATE | Vigente |
 
-Se muestran 5 de 12 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 13 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

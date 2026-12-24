@@ -38,7 +38,7 @@ Nivel de evidencia: **L5** | Indicaciones predichas: **9**
 
 ## Resumen en Una Frase
 
-Tretinoína (ácido retinoico todo-trans) se registró en Colombia en formulaciones tópicas (loción capilar, crema) y en cápsulas blandas (Vesanoid®). Actualmente está comercializada y cuenta con 3 registros vigentes.
+Tretinoína (ácido retinoico todo-trans) se registró en Colombia en formulaciones tópicas (loción capilar, crema) y en cápsulas blandas (Vesanoid®). Actualmente está comercializada y cuenta con 4 registros vigentes.
 El modelo TxGNN predice que podría ser efectivo para **nódulos reumatoides (rheumatoid nodulosis)**, con una puntuación alta pero **sin ensayos clínicos y sin publicaciones relevantes** que respalden esta dirección.
 
 ---
@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **nódulos reumatoides (rh
 | Nueva Indicación Predicha | Nódulos reumatoides (rheumatoid nodulosis) |
 | Puntaje de Predicción TxGNN | 0.9984 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -88,8 +88,9 @@ Actualmente no hay literatura relacionada disponible para nódulos reumatoides.
 | 19931579 | TRI-LUMA® CREMA | CREMA TOPICA | COMBINACIONES DE CORTICOSTEROIDES | Vigente |
 | 19950832 | FOLISTER HAIR LOTION | SOLUCION TOPICA | TETRINOINA COMBINACIONES | Vigente |
 | 27207 | VESANOID® 10 MG. | CAPSULA BLANDA | TRETINOIN | Vigente |
+| 19951437 | FOLISTER COMPLEX HAIR LOTION (R) | SOLUCION TOPICA | TETRINOINA COMBINACIONES | Vigente |
 
-Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 
@@ -134,7 +135,7 @@ La predicción se basa únicamente en el modelo (nivel L5): no hay ensayos clín
 - Obtener el prospecto oficial de INVIMA para completar la revisión de advertencias y contraindicaciones (brecha de datos bloqueante).
 - Completar los datos del mecanismo de acción desde DrugBank y analizar el vínculo mecanístico y la similitud con la indicación original.
 - Realizar una revisión sistemática de literatura preclínica sobre retinoides en inflamación reumatoide y nódulos reumatoides.
-- Evaluar la compatibilidad de vía de administración (actualmente pendiente) y la situación regulatoria, dado que el medicamento está comercializado y cuenta con 3 registros vigentes.
+- Evaluar la compatibilidad de vía de administración (actualmente pendiente) y la situación regulatoria, dado que el medicamento está comercializado y cuenta con 4 registros vigentes.
 - Realizar una evaluación de seguridad específica, dado el perfil teratogénico de los retinoides sistémicos y la lista extensa de contraindicaciones del grafo de conocimiento.
 
 <!-- review:begin log -->

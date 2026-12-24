@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **infarto de miocardio pos
 | Nueva Indicación Predicha | Pulmonary hypertension owing to lung disease and/or hypoxia |
 | Puntaje de Predicción TxGNN | 0.9989 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 2) |
-| Número de Registros Sanitarios | 2 (vigentes: 2) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -99,8 +99,10 @@ Actualmente no hay literatura relacionada disponible para infarto de miocardio p
 |---------|------|------|------|------|
 | 19951978 | LISIPRIL® 5 | TABLETA | LISINOPRIL | Vigente |
 | 37168 | LISIPRIL® TABLETAS | TABLETA | LISINOPRIL | Vigente |
+| 20267305 | ALISINORM PLUS®10MG/5MG | TABLETA | LISINOPRIL Y AMLODIPINO | Vigente |
+| 20267306 | ALISINORM PLUS® 20MG/5MG | TABLETA | LISINOPRIL Y AMLODIPINO | Vigente |
 
-Se muestran los 2 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 
@@ -145,7 +147,7 @@ La predicción para infarto de miocardio posterolateral es solo del modelo (nive
 - Aclarar la indicación aprobada real del producto, ya que el registro solo indica el nombre del principio activo.
 - Revisar la evidencia clínica general de los IECA en infarto de miocardio y evaluar si la subclasificación (posterolateral) aporta algo distinto.
 - Considerar priorizar el cor pulmonale crónico, que tiene la mayor evidencia entre las candidatas (L3), verificando el diseño de los estudios disponibles.
-- Verificar la situación de comercialización: el medicamento está comercializado y cuenta con 2 licencias vigentes de 2; un reposicionamiento debería evaluarse en el marco de los registros existentes.
+- Verificar la situación de comercialización: el medicamento está comercializado y cuenta con 4 licencias vigentes de 4; un reposicionamiento debería evaluarse en el marco de los registros existentes.
 
 <!-- review:begin log -->
 

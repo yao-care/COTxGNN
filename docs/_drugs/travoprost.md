@@ -51,8 +51,8 @@ El modelo TxGNN predice que podría ser efectivo para **calcifilaxis visceral**,
 | Nueva Indicación Predicha | Visceral calciphylaxis |
 | Puntaje de Predicción TxGNN | 1.0000 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 4) |
-| Número de Registros Sanitarios | 4 (vigentes: 2) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 5) |
+| Número de Registros Sanitarios | 5 (vigentes: 3) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -108,10 +108,11 @@ Como contexto, la literatura asociada a otras predicciones se centra en el uso o
 |---------|------|------|------|------|
 | 19950508 | GLAUCOPROST SOLUCION OFTALMICA | SOLUCION OFTALMICA | TRAVOPROST | Vigente |
 | 20236408 | BRISTRIO® | SOLUCION OFTALMICA | TRAVOPROST | Vigente |
+| 20087524 | BIOFOCUS® | SOLUCION OFTALMICA | TIMOLOL COMBINACIONES | En tramite renov |
 | 20087519 | FOCUS® | SOLUCION OFTALMICA | TRAVOPROST | Temp. no comerc - Vigente |
 | 20219978 | GLAUCOPROST SOLUCIÓN OFTÁLMICA ESTÉRIL | SOLUCION OFTALMICA | TRAVOPROST | Temp. no comerc - Vigente |
 
-Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 5 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

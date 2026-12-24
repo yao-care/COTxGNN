@@ -58,8 +58,8 @@ pero actualmente solo hay **2 publicaciones** (series y reportes de caso, sobre 
 | Nueva Indicación Predicha | Febrile infection-related epilepsy syndrome |
 | Puntaje de Predicción TxGNN | 0.9982 |
 | Nivel de Evidencia | L4 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 8) |
-| Número de Registros Sanitarios | 8 (vigentes: 5) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 7 de 10) |
+| Número de Registros Sanitarios | 10 (vigentes: 7) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -101,7 +101,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 20295419 | CLOBAZAM 10 MG TABLETAS | TABLETA | CLOBAZAM | Vigente |
 | 20295442 | CLOBAZAM 20 MG TABLETAS | TABLETA | CLOBAZAM | Vigente |
 
-Se muestran 5 de 8 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 10 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

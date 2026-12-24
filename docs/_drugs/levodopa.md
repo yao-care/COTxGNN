@@ -52,8 +52,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | Encefalitis subaguda de Rasmussen |
 | Puntaje de Predicción TxGNN | 0.9906 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 13 de 15) |
-| Número de Registros Sanitarios | 15 (vigentes: 13) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 14 de 16) |
+| Número de Registros Sanitarios | 16 (vigentes: 14) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -92,7 +92,7 @@ Actualmente no hay literatura relacionada disponible.
 | 19951171 | STALEVO ® 150MG/37.5MG/200MG TABLETAS RECUBIERTAS CON PELICULA | TABLETA CUBIERTA CON PELICULA | LEVODOPA E INHIBIDOR DE DECARBOXILASA | Vigente |
 | 19995528 | STALEVO® COMPRIMIDOSCON CUBIERTAPELICULAR 200/50/200 MG | TABLETA RECUBIERTA | LEVODOPA INHIBIDOR DE DECARBOXILASA E INHIBIDOR COMT | Vigente |
 
-Se muestran 5 de 15 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 16 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

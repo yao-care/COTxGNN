@@ -57,8 +57,8 @@ El modelo TxGNN predice que podría ser efectivo para **liposarcoma**, con **1 e
 | Nueva Indicación Predicha | Liposarcoma |
 | Puntaje de Predicción TxGNN | 0.9983 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 1) |
-| Número de Registros Sanitarios | 1 (vigentes: 1) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 4) |
 | Decisión Recomendada | Hold |
 
 > **Nota:** La evaluación de liposarcoma se clasifica como pregunta de investigación. Entre las predicciones del modelo, la indicación con mayor respaldo clínico es el carcinoma renal (ver más abajo), pero corresponde a un uso ya establecido y no a un reposicionamiento genuino.
@@ -98,8 +98,11 @@ Sin embargo, la evidencia directa específica para liposarcoma es limitada. El e
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 20172869 | CABOMETYX 40 MG | TABLETA RECUBIERTA | CABOZANTINIB | Vigente |
+| 20261656 | CEBACTAM® 60 MG TABLETA RECUBIERTA | TABLETA RECUBIERTA | CABOZANTINIB | Vigente |
+| 20261739 | CEBACTAM® 40 MG TABLETA RECUBIERTA | TABLETA RECUBIERTA | CABOZANTINIB | Vigente |
+| 20262880 | CEBACTAM® 20 MG TABLETA RECUBIERTA | TABLETA RECUBIERTA | CABOZANTINIB | Vigente |
 
-Se muestra el único registro sanitario de este principio activo en los datos del INVIMA, Código Único de Medicamentos.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

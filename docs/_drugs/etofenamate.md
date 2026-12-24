@@ -55,8 +55,8 @@ El modelo TxGNN predice que podría ser efectivo para **espondilitis anquilosant
 | Nueva Indicación Predicha | Espondilitis anquilosante |
 | Puntaje de Prediccion TxGNN | 1.0000 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 1 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 1) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 2 de 5) |
+| Número de Registros Sanitarios | 5 (vigentes: 2) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -84,10 +84,12 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | Registro Sanitario | Nombre del Producto | Forma Farmacéutica | Descripción ATC | Estado |
 |---------|------|------|------|------|
 | 20069025 | ETOFENAMATO 1G/2ML | SOLUCION INYECTABLE | ETOFENAMATO | Vigente |
+| 20089329 | TOFEDOL ®1G/ 2 ML SOLUCION INYECTABLE | SOLUCION INYECTABLE | ETOFENAMATO | Vigente |
 | 19923329 | RHEUMON ® FORTE GEL | GEL TOPICO | ETOFENAMATO | Temp. no comerc - Vigente |
 | 35987 | RHEUMON® GEL | GEL TOPICO | ETOFENAMATO | Temp. no comerc - Vigente |
+| 20164530 | ETOFENAMATO 1G/2ML SOLUCION INYECTABLE | SOLUCION INYECTABLE | ETOFENAMATO | Temp. no comerc - Vigente |
 
-Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 5 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

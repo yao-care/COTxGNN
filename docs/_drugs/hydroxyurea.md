@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser efectivo para **carcinoma de mama femeni
 | Nueva Indicación Predicha | Carcinoma de mama femenino (female breast carcinoma) |
 | Puntaje de Predicción TxGNN | 0.9997 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 3) |
-| Número de Registros Sanitarios | 3 (vigentes: 3) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 3 de 4) |
+| Número de Registros Sanitarios | 4 (vigentes: 3) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -88,8 +88,9 @@ Ninguna publicación es un ensayo clínico que estudie directamente la hidroxiur
 | 20257687 | HIDROXIUREA 500 MG CAPSULA DURA | CAPSULA DURA | HIDROXICARBAMIDA | Vigente |
 | 42034 | HYDREA CAPSULAS 500 MG | CAPSULA DURA | HIDROXICARBAMIDA | Vigente |
 | 20328675 | SPDROX-C® 500 MG CÁPSULA DURA | CAPSULA DURA | HIDROXICARBAMIDA | Vigente |
+| 19901625 | HYDROXYUREA 500 MG CAPSULAS | CAPSULA DURA | HIDROXICARBAMIDA | Temp. no comerc - Vigente |
 
-Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

@@ -49,8 +49,8 @@ El modelo TxGNN predice que podría ser útil para el **Sarcoma de Ewing (Ewing 
 | Nueva Indicación Predicha | Sarcoma de Ewing (Ewing sarcoma) |
 | Puntaje de Predicción TxGNN | 0.9990 |
 | Nivel de Evidencia | L2 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 8 de 13) |
-| Número de Registros Sanitarios | 13 (vigentes: 8) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 9 de 14) |
+| Número de Registros Sanitarios | 14 (vigentes: 9) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -101,7 +101,7 @@ Hay que tener cautela. Los estudios de fase 2 son pequeños y muestran una activ
 | 20064412 | DOCETAXEL 20 MG/ML | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | DOCETAXEL | Vigente |
 | 20064460 | DOCETAXEL 80MG/4ML | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | DOCETAXEL | Vigente |
 
-Se muestran 5 de 13 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 14 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

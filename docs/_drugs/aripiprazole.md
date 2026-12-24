@@ -50,8 +50,8 @@ Aripiprazol es un antipsicótico atípico, registrado en Colombia bajo el nombre
 | Nueva Indicación Predicha | Gaze palsy, familial horizontal, with progressive scoliosis |
 | Puntaje de Predicción TxGNN | 0.9960 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 18) |
-| Número de Registros Sanitarios | 18 (vigentes: 11) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 19) |
+| Número de Registros Sanitarios | 19 (vigentes: 12) |
 | Decisión Recomendada | Proceed with Guardrails |
 
 ---
@@ -124,7 +124,7 @@ Nota: una de las publicaciones recuperadas (PMID 38669232, metaanálisis sobre a
 | 20091370 | ILIMIT® | SOLUCION ORAL | ARIPIPRAZOL | Vigente |
 | 20094480 | PRAZENTOL® 15 MG TABLETAS | TABLETA | ARIPIPRAZOL | Vigente |
 
-Se muestran 5 de 18 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 19 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

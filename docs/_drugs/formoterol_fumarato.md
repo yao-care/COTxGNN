@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos ni publicaciones** que respalden est
 | Nueva Indicación Predicha | malformación respiratoria (respiratory malformation) |
 | Puntaje de Predicción TxGNN | 0.9992 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 11) |
-| Número de Registros Sanitarios | 11 (vigentes: 11) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 12) |
+| Número de Registros Sanitarios | 12 (vigentes: 12) |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -85,7 +85,7 @@ Los 11 registros sanitarios están vigentes y corresponden a productos de asocia
 | 20017162 | SYMBICORT RAPIHALER® 80/4.5 MCG / INHALACIÓN | SUSPENSION PARA INHALACION | FORMOTEROL Y BUDENOSINA | Vigente |
 | 20028694 | SYMBICORT RAPIHALER® 160/4.5 MCG/INHALACION | SUSPENSION PARA INHALACION | FORMOTEROL Y BUDENOSINA | Vigente |
 
-Se muestran 5 de 11 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 12 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 

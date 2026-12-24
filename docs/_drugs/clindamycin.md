@@ -52,8 +52,8 @@ pero **no hay ensayos clínicos ni publicaciones** que respalden esta indicació
 | Nueva Indicación Predicha | Queratoconjuntivitis epitelial punteada |
 | Puntaje de Predicción TxGNN | 0.9997 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 11 de 11) |
-| Número de Registros Sanitarios | 11 (vigentes: 11) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 12 de 12) |
+| Número de Registros Sanitarios | 12 (vigentes: 12) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -94,7 +94,7 @@ Como referencia, la segunda indicación predicha (queratitis por exposición, pu
 | 20014120 | VAGYLIN | CREMA VAGINAL | CLINDAMICINA | Vigente |
 | 20023727 | VALERIS®FORTE OVULOVAGINAL | OVULO | CLOTRIMAZOL | Vigente |
 
-Se muestran 5 de 11 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de 12 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 
@@ -114,7 +114,7 @@ Para advertencias y contraindicaciones del prospecto, consultar el prospecto del
 **Decisión: Hold**
 
 **Justificación:**
-La predicción carece de ensayos clínicos y literatura de apoyo, y el mecanismo antibacteriano de la clindamicina no se relaciona claramente con una queratopatía mayormente no infecciosa. Además, el medicamento está comercializado en Colombia y cuenta con 11 registros sanitarios vigentes.
+La predicción carece de ensayos clínicos y literatura de apoyo, y el mecanismo antibacteriano de la clindamicina no se relaciona claramente con una queratopatía mayormente no infecciosa. Además, el medicamento está comercializado en Colombia y cuenta con 12 registros sanitarios vigentes.
 
 **Para avanzar se necesita:**
 - Datos del mecanismo de acción de la clindamicina y análisis de su relevancia para la superficie ocular

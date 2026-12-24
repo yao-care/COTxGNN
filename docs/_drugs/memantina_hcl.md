@@ -51,8 +51,8 @@ pero actualmente **no hay ensayos clínicos** y solo hay **2 publicaciones** rec
 | Nueva Indicación Predicha | Hipertensión pulmonar (pulmonary hypertension) |
 | Puntaje de Predicción TxGNN | 0.9954 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 15 de 20) |
-| Número de Registros Sanitarios | 20 (vigentes: 15) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: al menos 15) |
+| Número de Registros Sanitarios | al menos 20 |
 | Decisión Recomendada | Hold |
 
 ## ¿Por qué es Razonable esta Predicción?
@@ -86,7 +86,7 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | 20008985 | EBIXA® 20 MG | TABLETA CUBIERTA CON PELICULA | MEMANTINA | Vigente |
 | 20008987 | EBIXA® 10 MG | TABLETA CUBIERTA CON PELICULA | MEMANTINA | Vigente |
 
-Se muestran 5 de 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
 

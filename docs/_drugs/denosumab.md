@@ -52,8 +52,8 @@ pero actualmente hay **0 ensayos clínicos** y **0 publicaciones** que respalden
 | Nueva Indicación Predicha | Retinopatía diabética no proliferativa grave |
 | Puntaje de Predicción TxGNN | 0.9963 |
 | Nivel de Evidencia | L5 |
-| Estado de Mercado en Colombia | Comercializado (registros vigentes: 4 de 4) |
-| Número de Registros Sanitarios | 4 (vigentes: 4) |
+| Estado de Mercado en Colombia | Comercializado (registros vigentes: 5 de 5) |
+| Número de Registros Sanitarios | 5 (vigentes: 5) |
 | Decisión Recomendada | Hold |
 
 ---
@@ -97,8 +97,9 @@ Para la segunda predicción, **retinopatía diabética** (puntaje TxGNN 0.9923),
 | 20052945 | XGEVA® 120 MG/1.7 ML | SOLUCION INYECTABLE | DENOSUMAB | Vigente |
 | 20286909 | CLONOMAB® | SOLUCION INYECTABLE | DENOSUMAB | Vigente |
 | 20286937 | ASUMLEA® DENOSUMAB 60 MG/ML SOLUCIÓN INYECTABLE | SOLUCION INYECTABLE | DENOSUMAB | Vigente |
+| 20287591 | DNOCLAST® | SOLUCION INYECTABLE | DENOSUMAB | Vigente |
 
-Se muestran los 4 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
+Se muestran los 5 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
 
