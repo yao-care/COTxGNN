@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Prasugrel
@@ -43,13 +43,13 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 
 ## Noticias relacionadas (50)
 
-### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
 
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
-Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+Fuente: [Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
 ---
 
@@ -60,6 +60,16 @@ Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGhybkpBTmlaNXh5Ylh6WDIxcmJXSGR2aTZjYWdNc0N5YmV3QXZjMUp0a29tbHo3elI5Um44WkFyU2s2a01BbWI5MGdZMVBCdVVtaTFDeUM4d3ZXM3VIVUhvYWM1ZDRUU3BvcWxGeXI2cVY2Y1FMU0RyaDdwWjdCYURQRm9PbFphYjNZUjdEcmVaZGF4MHpPYmxyblRpdGMxRzVnT2ZjTUlndzBQR21YZQ?oc=5)
+
+---
+
+### [Ejercicio físico y relajación muscular: nuevas evidencias sobre sus beneficios en la migraña](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [dolordecabeza.net](https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWVsdmRMM0VOZWU1eEFCN2xLdk11M2dWQ0ZGR08wSE1valBPWFhEQ3BZT0x2VFduTVFmRmk5UGRXUV9KMWFkaC0zbXVGcEJMSUxvaU1CZUFnamwwYlZCdTFuc3o1VDBCRzdGMms4Tlh2Slg4RkY0YldTLXJycENFQ1hIVFpySDF5X0pyVDVwSHdKQ2ZLLXg2VUFwTW80Y3JJVEZQUUd6QmFNR2ZfSDZIM3l3UTZEVm55MlVrcENMcw?oc=5)
 
 ---
 
@@ -150,6 +160,16 @@ Fuente: [Diario Vox](https://news.google.com/rss/articles/CBMia0FVX3lxTE5mOVNjRG
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Computer Hoy](https://news.google.com/rss/articles/CBMigwJBVV95cUxQNnZCTWw0eUNOa3Zvb29pX1FwNFhucGQwS2taLUlMVUN2bG1pN0VQc2FuYzhUUUw0Y3ZhSU13ME5uVmZrQTRvd0hJMEJfV1dSbnBHYzdkaVcyb2pGS0lEY3diT3dsNlc5bTdkR1B2RHVyODZaNEF3OGRZWEtmNnQtU3VOQ0pUTU9SQ21LYnJHMWw3SzhFVjNsSFE3bkNuc083VXdwazVjX2NmTDRqSTRqVU9KNEZvNkhkOHpLU3hUb1ZwOWtDSEViU1BDWGQ0RXZhM0h1cWNIZEhHNnJQdmcxOGs3aEE1NGFGQTNPT3ZyOE14UXpCbng3X1RGN3dPN1Fhdk9N?oc=5)
+
+---
+
+### [Nuevos avances contra el Parkinson y la migraña - El Sureño](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFNpUHAtUkFnWGVENklESHN4YjNYS0pqaDZyU0F2NTZwazdSb1RadE9uUXBCZ19tY2czVHppQnVJWHBDYldGVWJLVkRlUHM0dUswZFlJWkxrTXh6U0V0NVFrWnpJZXVMWk5KOGdybjI3aUN6SUJYalF2a2JNMklTTg?oc=5)
+
+2026-12-22 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Sureño](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFNpUHAtUkFnWGVENklESHN4YjNYS0pqaDZyU0F2NTZwazdSb1RadE9uUXBCZ19tY2czVHppQnVJWHBDYldGVWJLVkRlUHM0dUswZFlJWkxrTXh6U0V0NVFrWnpJZXVMWk5KOGdybjI3aUN6SUJYalF2a2JNMklTTg?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93R2p
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGY0SUpwSXdwWHVfM3VLWWthc3dWalRkX2Q0OUtCQ3I3MTdNNzZBdU5OS2ZCUXhqX0wxX3NmQnpiR3B6c3o3SlQ0TVlFNVZfVVI2ODAyWlVsaE1nSzhxalRCR21oYUhCMW9mNWxiWS10bjdRdV9fdVRrWW9VQXJ1aDUwS29FSExaSUZ2UXl3V2dKdldIZUFRTWJpV3kzbEJmcDBJRDNoelRNMmFibmZoVDhoN1lpaFZ6WFJCQ0pwT2p1VnRXNWVYU3lqWFJ6ZlQ5WENUd2pKUTBwd9IB0wFBVV95cUxOV0VEbVJDTTNXYUttNFR4clhjb01FWEpwOU5sQzNCR2tRMTh1Zkd5bXIzLThtc0FzU2pzMnRSX3FiQVl5TkpGeTVuUDhRWjlfUGlGTEdBbUg0dnZWbUlhMXJ3Q1dzMFg5d3JxbTF0dVlWakVLWHc0TzFvQU9pT1V1bW5KLVZ3ZktaZmdlLW5EMDd3Q1NvcHd3MWtlOF9rMllBWXdtaWtrM1Q1YUVIak82MlBKSDR2MzZLY3NEWU1SLThrU3ZUYWZtbk9NSkc4SHp2Z2dz?oc=5)
-
----
-
-### [(Video) Partidazo en el Parque: la Lepra venció 4-3 a Aldosivi y lidera la anual - Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUNUazdFMHh4TVpiSzBBVHliM2pFdlR6ZTlvN09QZjBfRlBncnBNd3M2LWRoSEVhLVhIRlVPV0pBaUg5U2M1My1qeHJaRGFBSkJMRFN1MTZ5blRDejlqT0o3YXgtWUhCcFZldkJ6cmg2bjgwVU5jVWV0a2h4Rm44R1EtV1NTY04zR2p3OG1fUU5CWUpOTGNPOE9NYmRmWkNfel9XWVB0SDEzdWZHeEQ0U9IBtgFBVV95cUxNU29Fc29SUVQ3T1JZdVI1d2xUcktFN2Z5WVpyODRiMnpjVk0tWWdoVjBiMzFGZWcyc2NmcUJWU2FmZjFQeVk0cFJJNEdWcE1GQ0J6ZXlFSnBPbzNLdG5UVkFuU2hqNC1QNFVEem5qUUlPZVBPTGVVWnNpVmljNWFfYUp1XzBOVzZjTGkyNmdKT0xrMjFWSUZwaE44VHlpVENCWE5ZLWhQX0hvclZNUFNUQkRqdHU0dw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Diario Mendoza](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUNUazdFMHh4TVpiSzBBVHliM2pFdlR6ZTlvN09QZjBfRlBncnBNd3M2LWRoSEVhLVhIRlVPV0pBaUg5U2M1My1qeHJaRGFBSkJMRFN1MTZ5blRDejlqT0o3YXgtWUhCcFZldkJ6cmg2bjgwVU5jVWV0a2h4Rm44R1EtV1NTY04zR2p3OG1fUU5CWUpOTGNPOE9NYmRmWkNfel9XWVB0SDEzdWZHeEQ0U9IBtgFBVV95cUxNU29Fc29SUVQ3T1JZdVI1d2xUcktFN2Z5WVpyODRiMnpjVk0tWWdoVjBiMzFGZWcyc2NmcUJWU2FmZjFQeVk0cFJJNEdWcE1GQ0J6ZXlFSnBPbzNLdG5UVkFuU2hqNC1QNFVEem5qUUlPZVBPTGVVWnNpVmljNWFfYUp1XzBOVzZjTGkyNmdKT0xrMjFWSUZwaE44VHlpVENCWE5ZLWhQX0hvclZNUFNUQkRqdHU0dw?oc=5)
-
----
-
-### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 
 ---
 

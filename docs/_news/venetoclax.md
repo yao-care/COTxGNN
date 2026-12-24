@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>34 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>36 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (34)
+## Noticias relacionadas (36)
+
+### [Miguel Ángel del Pozo, investigador: "El cáncer no inventa nuevos mecanismos, secuestra los que ya existen, al hacerlo, estos procesos se convierten en vías que facilitan la invasión tumoral y la metástasis"](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTm11OXkzMlFULVU4NjA1NGRmRzRDSXJqbmNvUHBGUHV5T28yVFZ0YjBCSDV1ZENwS3pjSFhmYW0yT0VFVGVmYXY2UUJUMTNJUGZzaHRxTG9NOXEybzhWcFVpQ2pxMVB3cWZkR2ExQS1fSjVKclJmTENRNi02MlVKSi12REJIai1TSXJhd1VOMGpxU0pDSkFWUXhEMno4OEdrRVA5cW8wMTZxbGp3R3R5U2w3Y3RhWUZJb1pqTnZWYkFhS0xaM3Z5UUwyb0NOMlJ3clh0U3Y4b0ZjWkVFazUtU3Nya0FiaVpMbTBkeTdkNmZrSEU4NjlsalV4cU5IMzAzZ09KWTM1ZkdVX0ZwazlPaGI1RnhKanNjanN1eWtEWjF6ZjNHb1lrbGJwNWg5NnQweVYxcHBmYVNNNmk3RzBhMHA0dE5QdGpIcGNlek1QVVZnR2dSVU9qd0hzR0tCQ0VTam9JbXR6aVFaM0NYRHQw0gH0AkFVX3lxTE0wVTAzY3BnaGYxUlZkNTdqSFNnUFFwN0h2c2NnY01QTWNHRXpoSTFzLWhIb2stRlhYSmZ4ZGNZSjZCN05XakRGT01SaC12MGtDSkdFMWwyZDB1cnZJd0Q3a0dWV0IzVXpWZWJUMXFrXy1Tb01UNkRlalU2SG9HOW5BNGFhYUVJOTNOV0Q5ZUxFQU4xRTlHZ1R1QlRrTldvOUdkZkRUeWFoWmxxVHpPMjNPNHZUcDRRMGtzYWYtdXcwVl9pZ1pVUEw3OTY2R1lpWnlELV9BVF9lcDRTeUxUSjlxYzdJWi1KS0NJVnlSM3dLcENDbF90T3JuTXB5SnVDMzVEcHVFdzRLUm1mdnlNYmQyTWRkY0NRMUxUZEdyNVBiTldFdmNkWUpFNFYxaXcwamFUM1hwdG1Oam1SaHZ0ckVVYjZJZnBEQXFRQXE2QmRJb2tXNmtONTVodEtGWS1YNS1rNjhmVmZSTk5ockpTbTVYc0lyYQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTm11OXkzMlFULVU4NjA1NGRmRzRDSXJqbmNvUHBGUHV5T28yVFZ0YjBCSDV1ZENwS3pjSFhmYW0yT0VFVGVmYXY2UUJUMTNJUGZzaHRxTG9NOXEybzhWcFVpQ2pxMVB3cWZkR2ExQS1fSjVKclJmTENRNi02MlVKSi12REJIai1TSXJhd1VOMGpxU0pDSkFWUXhEMno4OEdrRVA5cW8wMTZxbGp3R3R5U2w3Y3RhWUZJb1pqTnZWYkFhS0xaM3Z5UUwyb0NOMlJ3clh0U3Y4b0ZjWkVFazUtU3Nya0FiaVpMbTBkeTdkNmZrSEU4NjlsalV4cU5IMzAzZ09KWTM1ZkdVX0ZwazlPaGI1RnhKanNjanN1eWtEWjF6ZjNHb1lrbGJwNWg5NnQweVYxcHBmYVNNNmk3RzBhMHA0dE5QdGpIcGNlek1QVVZnR2dSVU9qd0hzR0tCQ0VTam9JbXR6aVFaM0NYRHQw0gH0AkFVX3lxTE0wVTAzY3BnaGYxUlZkNTdqSFNnUFFwN0h2c2NnY01QTWNHRXpoSTFzLWhIb2stRlhYSmZ4ZGNZSjZCN05XakRGT01SaC12MGtDSkdFMWwyZDB1cnZJd0Q3a0dWV0IzVXpWZWJUMXFrXy1Tb01UNkRlalU2SG9HOW5BNGFhYUVJOTNOV0Q5ZUxFQU4xRTlHZ1R1QlRrTldvOUdkZkRUeWFoWmxxVHpPMjNPNHZUcDRRMGtzYWYtdXcwVl9pZ1pVUEw3OTY2R1lpWnlELV9BVF9lcDRTeUxUSjlxYzdJWi1KS0NJVnlSM3dLcENDbF90T3JuTXB5SnVDMzVEcHVFdzRLUm1mdnlNYmQyTWRkY0NRMUxUZEdyNVBiTldFdmNkWUpFNFYxaXcwamFUM1hwdG1Oam1SaHZ0ckVVYjZJZnBEQXFRQXE2QmRJb2tXNmtONTVodEtGWS1YNS1rNjhmVmZSTk5ockpTbTVYc0lyYQ?oc=5)
+
+---
+
+### [Muere Marta Lloret, la escritora con cáncer de endometrio con metástasis, a los 45 años: "Partió en paz"](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2F4aU0wUDIzQks2MU9oYm5kdkFsVGh5bDE5M3ZUbHMzYUxHdVBzaC1YT3RaOE5ROV9McmJyeU9YdTlXSVZON3ZtRzFVVnBRdktTYXJVQmlaXzlCZFZwdWdkUmZ1TlF5bUtGenJLLVF4VWM0dUdhM19lSElWWnB5czZFdDZaUW1yb0E1T2g0ZnpWM1pSZFR1X0p1ZGgzVGFGMl9zdEZpeUxDNXZkN2h1TDZOOTJDdzlfeEcxM3JuMTM0SmVmcUNNd0N6U1YtemhhVmJibG1R?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Divinity](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2F4aU0wUDIzQks2MU9oYm5kdkFsVGh5bDE5M3ZUbHMzYUxHdVBzaC1YT3RaOE5ROV9McmJyeU9YdTlXSVZON3ZtRzFVVnBRdktTYXJVQmlaXzlCZFZwdWdkUmZ1TlF5bUtGenJLLVF4VWM0dUdhM19lSElWWnB5czZFdDZaUW1yb0E1T2g0ZnpWM1pSZFR1X0p1ZGgzVGFGMl9zdEZpeUxDNXZkN2h1TDZOOTJDdzlfeEcxM3JuMTM0SmVmcUNNd0N6U1YtemhhVmJibG1R?oc=5)
+
+---
 
 ### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
 

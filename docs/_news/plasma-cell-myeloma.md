@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 25 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 26 noticias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>25 noticias</strong> y 1 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>26 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
 
 ### [Sin perder de vista la "diana": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple - Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
 
 2026-12-23
 
 Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
+
+---
+
+### [Talquetamab + teclistamab, con un beneficio en supervivencia del 91% en mieloma múltiple](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW9GanZ0aXdWanRjc0xzUGZJcmF4Q1R2a1U0WDBIS0I4ZmRiR21VakJSWml3VDJDNUpCVks5MlJEZVVaZUNnMDBLYWtNc3dmX3NUaWdCdE4wdFo0Y1hYOW9KdVFEVHJ0VDgzR01hRkVPSVV1eUZGSU9kRnFKekd0RDlsejRmYkt5Vml3bjlRT1pLcHpjSkZLb1VlczR1RXczaTFYbGlDTTRoYTZ0OFJR?oc=5)
+
+2026-12-23
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW9GanZ0aXdWanRjc0xzUGZJcmF4Q1R2a1U0WDBIS0I4ZmRiR21VakJSWml3VDJDNUpCVks5MlJEZVVaZUNnMDBLYWtNc3dmX3NUaWdCdE4wdFo0Y1hYOW9KdVFEVHJ0VDgzR01hRkVPSVV1eUZGSU9kRnFKekd0RDlsejRmYkt5Vml3bjlRT1pLcHpjSkZLb1VlczR1RXczaTFYbGlDTTRoYTZ0OFJR?oc=5)
 
 ---
 

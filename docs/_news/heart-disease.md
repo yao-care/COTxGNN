@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cardiopatía (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cardiopatía (heart disease). 16 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cardiopatía (heart disease). 17 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre cardiopatía (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cardiopatía (heart disease)?">
-<strong>cardiopatía (heart disease)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
+<strong>cardiopatía (heart disease)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cardiopatía» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGR4RTFpbjdWRE9iVzJPTkNtc0g4bTVBTkg1djVqNXA0MGZKV0d1M25YNlpsTE9WSXdFMTRkcmdPOE84dktyUVpxYzd2NGx2YlpHOGh2QVhsSjB4YWRhV1FWUVF3dklCWkZXSlVqc0ZIOHZiX19yWVZJMEJQMndYdUV6c01ic2I1YUdOZUl6ekE1S0hDaU02RUVaNGVsOV9nZFRESFlnMFdMSnMzSGRDMEJjdkQ0SC1DRjlpNDlDQUJoZWNXb05UcnFKam5paTU3cFZMa0pR?oc=5)
+
+2026-12-22
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGR4RTFpbjdWRE9iVzJPTkNtc0g4bTVBTkg1djVqNXA0MGZKV0d1M25YNlpsTE9WSXdFMTRkcmdPOE84dktyUVpxYzd2NGx2YlpHOGh2QVhsSjB4YWRhV1FWUVF3dklCWkZXSlVqc0ZIOHZiX19yWVZJMEJQMndYdUV6c01ic2I1YUdOZUl6ekE1S0hDaU02RUVaNGVsOV9nZFRESFlnMFdMSnMzSGRDMEJjdkQ0SC1DRjlpNDlDQUJoZWNXb05UcnFKam5paTU3cFZMa0pR?oc=5)
+
+---
 
 ### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMizgFBVV95cUxPODRCVE0wdHJUS2JsWUN4dlhxOXA0ZDNLckZVUVJha1I3dFVHY0dTOU1tYUtNT29fTTI5Y1BSRm43YkMxR3h5Y1h6MkJaMnUtVGlFSVNnLXlaSmNBNHE2TVJnQWxCSjdhRkxNcEZnUzZyQ2w2R2l3RXhwR2FZXzUzNElrZXBPdFA0X2MzWFctMzhPZWlFcldXSktjTnpRVlFycWNMU2VWOTRpby1vZlhQWUFHQ2xQbmNtQ1FMblVJTTVKaFZzZm0wTkxxRG9sZw?oc=5)
 

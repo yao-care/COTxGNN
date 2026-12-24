@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>16 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>17 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGR4RTFpbjdWRE9iVzJPTkNtc0g4bTVBTkg1djVqNXA0MGZKV0d1M25YNlpsTE9WSXdFMTRkcmdPOE84dktyUVpxYzd2NGx2YlpHOGh2QVhsSjB4YWRhV1FWUVF3dklCWkZXSlVqc0ZIOHZiX19yWVZJMEJQMndYdUV6c01ic2I1YUdOZUl6ekE1S0hDaU02RUVaNGVsOV9nZFRESFlnMFdMSnMzSGRDMEJjdkQ0SC1DRjlpNDlDQUJoZWNXb05UcnFKam5paTU3cFZMa0pR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cardiopatía</span>
+
+<span class="news-basis">Relación: “cardiopatía” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGR4RTFpbjdWRE9iVzJPTkNtc0g4bTVBTkg1djVqNXA0MGZKV0d1M25YNlpsTE9WSXdFMTRkcmdPOE84dktyUVpxYzd2NGx2YlpHOGh2QVhsSjB4YWRhV1FWUVF3dklCWkZXSlVqc0ZIOHZiX19yWVZJMEJQMndYdUV6c01ic2I1YUdOZUl6ekE1S0hDaU02RUVaNGVsOV9nZFRESFlnMFdMSnMzSGRDMEJjdkQ0SC1DRjlpNDlDQUJoZWNXb05UcnFKam5paTU3cFZMa0pR?oc=5)
+
+---
 
 ### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMizgFBVV95cUxPODRCVE0wdHJUS2JsWUN4dlhxOXA0ZDNLckZVUVJha1I3dFVHY0dTOU1tYUtNT29fTTI5Y1BSRm43YkMxR3h5Y1h6MkJaMnUtVGlFSVNnLXlaSmNBNHE2TVJnQWxCSjdhRkxNcEZnUzZyQ2w2R2l3RXhwR2FZXzUzNElrZXBPdFA0X2MzWFctMzhPZWlFcldXSktjTnpRVlFycWNMU2VWOTRpby1vZlhQWUFHQ2xQbmNtQ1FMblVJTTVKaFZzZm0wTkxxRG9sZw?oc=5)
 

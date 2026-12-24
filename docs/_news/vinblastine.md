@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Vinblastine. 10 indicaciones predichas."
 permalink: /news/vinblastine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Vinblastine
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Vinblastine con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Cansancio después del cáncer: cuándo puede ser el corazón](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
+
+---
+
+### [Cáncer y trombosis: por qué se forman trombos y cómo se tratan](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmFFMkkyU0tWWS02bWtvMU9HUDN4SUpLVDJ3NjNhTC15YzkxWk41NHVKMGNzT2g3OF9jamRMWE55bk4xbC0zblJKeFN0ZldLYUFzOHcxOFB0RUVlaGJYX0lKV1hhUGtGeWtudGx0c1g5RnhHeTF3Yng4ZERiejQ1WQ?oc=5)
+
+---
 
 ### [Acción de Relmada sube tras solicitud IND para cáncer de vejiga - Investing.com México - Finanzas, Bolsa y Forex](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUN0RWVDaDBfODhkQ3lUQldTUGppT0xldHdzMEp3MFRaTTltelZ0elh2SnZxRnEzY3BNSUxOY28wc0hweFAzS1hLdFZ5NWZ5U1Q3WWJ1V2E2VWZJY3VMZFloZzVQTjh0c3IzUlpJZnBBRmcwQ2dpRm9kRGJsUWpSb1pyZkZIb2VLbUxldmNtT0htVi11MlhwUkdaOXZ3aldGeWFKRGFQQ3lQV25laTN3cEU4eXFkVk5kR1c4?oc=5)
 
@@ -84,6 +104,46 @@ Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMiiAFBVV95
 
 ---
 
+### [Miguel Ángel del Pozo, investigador: "El cáncer no inventa nuevos mecanismos, secuestra los que ya existen, al hacerlo, estos procesos se convierten en vías que facilitan la invasión tumoral y la metástasis"](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTm11OXkzMlFULVU4NjA1NGRmRzRDSXJqbmNvUHBGUHV5T28yVFZ0YjBCSDV1ZENwS3pjSFhmYW0yT0VFVGVmYXY2UUJUMTNJUGZzaHRxTG9NOXEybzhWcFVpQ2pxMVB3cWZkR2ExQS1fSjVKclJmTENRNi02MlVKSi12REJIai1TSXJhd1VOMGpxU0pDSkFWUXhEMno4OEdrRVA5cW8wMTZxbGp3R3R5U2w3Y3RhWUZJb1pqTnZWYkFhS0xaM3Z5UUwyb0NOMlJ3clh0U3Y4b0ZjWkVFazUtU3Nya0FiaVpMbTBkeTdkNmZrSEU4NjlsalV4cU5IMzAzZ09KWTM1ZkdVX0ZwazlPaGI1RnhKanNjanN1eWtEWjF6ZjNHb1lrbGJwNWg5NnQweVYxcHBmYVNNNmk3RzBhMHA0dE5QdGpIcGNlek1QVVZnR2dSVU9qd0hzR0tCQ0VTam9JbXR6aVFaM0NYRHQw0gH0AkFVX3lxTE0wVTAzY3BnaGYxUlZkNTdqSFNnUFFwN0h2c2NnY01QTWNHRXpoSTFzLWhIb2stRlhYSmZ4ZGNZSjZCN05XakRGT01SaC12MGtDSkdFMWwyZDB1cnZJd0Q3a0dWV0IzVXpWZWJUMXFrXy1Tb01UNkRlalU2SG9HOW5BNGFhYUVJOTNOV0Q5ZUxFQU4xRTlHZ1R1QlRrTldvOUdkZkRUeWFoWmxxVHpPMjNPNHZUcDRRMGtzYWYtdXcwVl9pZ1pVUEw3OTY2R1lpWnlELV9BVF9lcDRTeUxUSjlxYzdJWi1KS0NJVnlSM3dLcENDbF90T3JuTXB5SnVDMzVEcHVFdzRLUm1mdnlNYmQyTWRkY0NRMUxUZEdyNVBiTldFdmNkWUpFNFYxaXcwamFUM1hwdG1Oam1SaHZ0ckVVYjZJZnBEQXFRQXE2QmRJb2tXNmtONTVodEtGWS1YNS1rNjhmVmZSTk5ockpTbTVYc0lyYQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [COPE](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTm11OXkzMlFULVU4NjA1NGRmRzRDSXJqbmNvUHBGUHV5T28yVFZ0YjBCSDV1ZENwS3pjSFhmYW0yT0VFVGVmYXY2UUJUMTNJUGZzaHRxTG9NOXEybzhWcFVpQ2pxMVB3cWZkR2ExQS1fSjVKclJmTENRNi02MlVKSi12REJIai1TSXJhd1VOMGpxU0pDSkFWUXhEMno4OEdrRVA5cW8wMTZxbGp3R3R5U2w3Y3RhWUZJb1pqTnZWYkFhS0xaM3Z5UUwyb0NOMlJ3clh0U3Y4b0ZjWkVFazUtU3Nya0FiaVpMbTBkeTdkNmZrSEU4NjlsalV4cU5IMzAzZ09KWTM1ZkdVX0ZwazlPaGI1RnhKanNjanN1eWtEWjF6ZjNHb1lrbGJwNWg5NnQweVYxcHBmYVNNNmk3RzBhMHA0dE5QdGpIcGNlek1QVVZnR2dSVU9qd0hzR0tCQ0VTam9JbXR6aVFaM0NYRHQw0gH0AkFVX3lxTE0wVTAzY3BnaGYxUlZkNTdqSFNnUFFwN0h2c2NnY01QTWNHRXpoSTFzLWhIb2stRlhYSmZ4ZGNZSjZCN05XakRGT01SaC12MGtDSkdFMWwyZDB1cnZJd0Q3a0dWV0IzVXpWZWJUMXFrXy1Tb01UNkRlalU2SG9HOW5BNGFhYUVJOTNOV0Q5ZUxFQU4xRTlHZ1R1QlRrTldvOUdkZkRUeWFoWmxxVHpPMjNPNHZUcDRRMGtzYWYtdXcwVl9pZ1pVUEw3OTY2R1lpWnlELV9BVF9lcDRTeUxUSjlxYzdJWi1KS0NJVnlSM3dLcENDbF90T3JuTXB5SnVDMzVEcHVFdzRLUm1mdnlNYmQyTWRkY0NRMUxUZEdyNVBiTldFdmNkWUpFNFYxaXcwamFUM1hwdG1Oam1SaHZ0ckVVYjZJZnBEQXFRQXE2QmRJb2tXNmtONTVodEtGWS1YNS1rNjhmVmZSTk5ockpTbTVYc0lyYQ?oc=5)
+
+---
+
+### [Marta Lloret fallece a los 45 años por cáncer metastásico](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MNjhzZzVUOWdXMjV6dVVQSzZNRERqOEJCdTJ1VFVHYnZGRHM5emJjdzJpcHZwTEVPLXRHWTlzOWw1Y0hFVnNHbGdfeUZUTWpudFNRZEQ0aE9Idl9yYkN6MDhrR0h3eDFaM2xOSXFqVlZuRzlmOHk2OGdQYw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MNjhzZzVUOWdXMjV6dVVQSzZNRERqOEJCdTJ1VFVHYnZGRHM5emJjdzJpcHZwTEVPLXRHWTlzOWw1Y0hFVnNHbGdfeUZUTWpudFNRZEQ0aE9Idl9yYkN6MDhrR0h3eDFaM2xOSXFqVlZuRzlmOHk2OGdQYw?oc=5)
+
+---
+
+### [Un índice inmunológico permite estimar el riesgo de recaída metastásica en cáncer colorrectal - IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmw5bzB6U0FLQmZfX2tQd0tSMjFtcm5VZE9oUGJSU2toX09pWEppVTVJZVFkcW9FRGc1cXZ3aVZDSnFSWTR6WkFTR0xXWlIzRG5iVVp4SGxOTmp3V0hEdTd5ZkxXRXVKUVVEX005ZlpEODlYN3FDQzBjU0laTFBFdUZXNVA0bTNja05BbFh4UmtQbGFKMFZEQ1FTWEhRNHVzdXdyekN3aWNrN2FvWUc0dGlCVDEtZ3l5b2gtaWxn0gG4AUFVX3lxTE44VWdwenEwM3JHUVg3ZV85YkFSakFDektFZTBEZ3g1QjZxZ2VaeHpvb2FHUXpHR1VOLU1nUU5VLWxGcmxnRTZOQ0tXRWMzRE5HbVNBZ1pEOWd3amo4YTYxRjdUZzFLOWlodFl1Q0tMMGFmTmlXRGhHLUFTcVpEM0FpWF9sWFVIQVdjMGF0SjdEUFk4MV91RTE0YVlXZDZqaVFkNmk1QlExYkRtRTZIOGE3S0laSGZyYVY?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmw5bzB6U0FLQmZfX2tQd0tSMjFtcm5VZE9oUGJSU2toX09pWEppVTVJZVFkcW9FRGc1cXZ3aVZDSnFSWTR6WkFTR0xXWlIzRG5iVVp4SGxOTmp3V0hEdTd5ZkxXRXVKUVVEX005ZlpEODlYN3FDQzBjU0laTFBFdUZXNVA0bTNja05BbFh4UmtQbGFKMFZEQ1FTWEhRNHVzdXdyekN3aWNrN2FvWUc0dGlCVDEtZ3l5b2gtaWxn0gG4AUFVX3lxTE44VWdwenEwM3JHUVg3ZV85YkFSakFDektFZTBEZ3g1QjZxZ2VaeHpvb2FHUXpHR1VOLU1nUU5VLWxGcmxnRTZOQ0tXRWMzRE5HbVNBZ1pEOWd3amo4YTYxRjdUZzFLOWlodFl1Q0tMMGFmTmlXRGhHLUFTcVpEM0FpWF9sWFVIQVdjMGF0SjdEUFk4MV91RTE0YVlXZDZqaVFkNmk1QlExYkRtRTZIOGE3S0laSGZyYVY?oc=5)
+
+---
+
+### [Muere Marta Lloret, la escritora con cáncer de endometrio con metástasis, a los 45 años: "Partió en paz"](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2F4aU0wUDIzQks2MU9oYm5kdkFsVGh5bDE5M3ZUbHMzYUxHdVBzaC1YT3RaOE5ROV9McmJyeU9YdTlXSVZON3ZtRzFVVnBRdktTYXJVQmlaXzlCZFZwdWdkUmZ1TlF5bUtGenJLLVF4VWM0dUdhM19lSElWWnB5czZFdDZaUW1yb0E1T2g0ZnpWM1pSZFR1X0p1ZGgzVGFGMl9zdEZpeUxDNXZkN2h1TDZOOTJDdzlfeEcxM3JuMTM0SmVmcUNNd0N6U1YtemhhVmJibG1R?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [Divinity](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2F4aU0wUDIzQks2MU9oYm5kdkFsVGh5bDE5M3ZUbHMzYUxHdVBzaC1YT3RaOE5ROV9McmJyeU9YdTlXSVZON3ZtRzFVVnBRdktTYXJVQmlaXzlCZFZwdWdkUmZ1TlF5bUtGenJLLVF4VWM0dUdhM19lSElWWnB5czZFdDZaUW1yb0E1T2g0ZnpWM1pSZFR1X0p1ZGgzVGFGMl9zdEZpeUxDNXZkN2h1TDZOOTJDdzlfeEcxM3JuMTM0SmVmcUNNd0N6U1YtemhhVmJibG1R?oc=5)
+
+---
+
 ### [Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata - El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cáncer</span>
@@ -111,6 +171,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJT
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fuente: [Diario Huarpe](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5)
+
+---
+
+### [Gilead sube tras visto bueno en EU por terapia contra el cáncer - El Economista](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjVFdWxPMU5fNW9iVDBiSFVOdVVHN0tRQUZLUmEyZDI1SUpQVDN6RHEtaVdjTnFMcGpMSW13M2h3Mkg1S1B3a1pqcHYtdVhiQjUzRHotLUJRYlVFQ2JpbkFxejR4cGszM2VsNkpTai1tUVNoUGphZTJYRzVPNnFBaWVGRTJGdklDem03Z21iRXJmeldPdHJzWVJxaVltMGFpM3BXV29n0gGrAUFVX3lxTE9wdnUzSUlkMnA5c2o1enJ4cDlsN0ZIc3hiWDVVTkx4ZjBCcUpla1Uta3dUa0N4ZjVRM3RDT1Y5S3BwQTR6d0pJamg4cWllRmFzdFRVYTU1VXhjbHhoRFpmVDJvbEhlWU5HS2JRamlhY1lCenA1ck5keWdIdkxmUjlBLXRtc1FiSno2dVNnNmVYTjc5d0hLemdoeXRPdThTM1NBZzlrQ05DQmd0QQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRjVFdWxPMU5fNW9iVDBiSFVOdVVHN0tRQUZLUmEyZDI1SUpQVDN6RHEtaVdjTnFMcGpMSW13M2h3Mkg1S1B3a1pqcHYtdVhiQjUzRHotLUJRYlVFQ2JpbkFxejR4cGszM2VsNkpTai1tUVNoUGphZTJYRzVPNnFBaWVGRTJGdklDem03Z21iRXJmeldPdHJzWVJxaVltMGFpM3BXV29n0gGrAUFVX3lxTE9wdnUzSUlkMnA5c2o1enJ4cDlsN0ZIc3hiWDVVTkx4ZjBCcUpla1Uta3dUa0N4ZjVRM3RDT1Y5S3BwQTR6d0pJamg4cWllRmFzdFRVYTU1VXhjbHhoRFpmVDJvbEhlWU5HS2JRamlhY1lCenA1ck5keWdIdkxmUjlBLXRtc1FiSno2dVNnNmVYTjc5d0hLemdoeXRPdThTM1NBZzlrQ05DQmd0QQ?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ Fuente: [Hora12](https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1I1REJDZE
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
 
 Fuente: [Il Mattino](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3d5Q21OdnFtbWxEMUtHVWlWRWEtNmRfak0yRGUzSGdabGhBd3MxNWt2WjRmdlV4R2dCWEhmSl82VUw1bFl2RExMcjlaODFwM3Z6cWhHZExXb1FUd0RkZkJScndNVlg2c0lodEJ2aTRBejNVYWVaVjdSZXZLcnNSZzQtY1dpVjZuWURyM29aMmtPQkFsQVRCTlhPTlc4Q05TalVBclo3QVFocG_SAasBQVVfeXFMTmN3eUNtTnZxbW1sRDFLR1VpVkVhLTZkX2pNMkRlM0hnWmxoQXdzMTVrdlo0ZnZVeEdnQlhIZkpfNlVMNWxZdkRMTHI5WjgxcDN2enFoR2RMV29RVHdEZGZCUnJ3TVZYNnNJaHRCdmk0QXozVWFlWlY3UmV2S3JzUmc0LWNXaVY2bllEcjNvWjJrT0JBbEFUQk5YT05XOENOU2pVQXJaN0FRaHBv?oc=5)
-
----
-
-### [Un proyecto para fortalecer las habilidades interpersonales en Oncología, Premio Enfermera Innova - Noticias de Navarra](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVlRNnprdjduQTRFaVZlU3l5cURfSnJxTm9UM29sY0RuTnQyWnc2WTdDNm9Yd0hYV0pSRkJ3RVdSYmZPdUVWLXJ1UjFRYzM1cGNjRzZBa3Y3YUY4OV9pTDFwcDlUbU5XME82TnByeW9PSkFFbi1wcWExTnhEaHBodDFzTnhXSlN5dTB3OXJEUmNLTjQ4czBpdkNwVVhYZ2FiWlVlN21aVlZfd1EyRWRXM21PQ3FrSm9wTFhObl9LRmp2cXc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">oncología</span>
-
-<span class="news-basis">Relación: “oncología” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVlRNnprdjduQTRFaVZlU3l5cURfSnJxTm9UM29sY0RuTnQyWnc2WTdDNm9Yd0hYV0pSRkJ3RVdSYmZPdUVWLXJ1UjFRYzM1cGNjRzZBa3Y3YUY4OV9pTDFwcDlUbU5XME82TnByeW9PSkFFbi1wcWExTnhEaHBodDFzTnhXSlN5dTB3OXJEUmNLTjQ4czBpdkNwVVhYZ2FiWlVlN21aVlZfd1EyRWRXM21PQ3FrSm9wTFhObl9LRmp2cXc?oc=5)
-
----
-
-### [Vall d'Hebron elabora un mapa de puntos débiles del cáncer para avanzar nuevas terapias](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMzVoYXdBRXZnU091Y3MtbF9zMEZfVzdCUWZiNTR0ZjRrbExYR1NiNUh3TVZkX21BbTBPR3NLcTJYVi1wcG9lWlFqWnVndjlMTDFVVFVlNWVVUkJhc1FBVXp4a1MtM3BJZXlLUTB1TU5CRjZOd1gxUElWMmtKQ2JtQXE0LXoxVlN2SEJIYVFCVW9DelVsV1hZb0c3VdIBoAFBVV95cUxQaFRTOHBLX2QxeXlxa0stNkxONU9iWDhXQlY2NWxwVGVHRVhEeklubllnZ2RhR3FmQUJ4dlFCVWpiaktDSnM3UEhrUlUwRXpSOGJnNTA0bUF3S3UxTFJzTWxRcUJKRlBKOGpmSi01di1ZYmxBdGdLTExGMHVUU1hEenVVek5sanB4SU5HUDlIdWxFSHIxalN4bktZVXYzdlQ5?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMzVoYXdBRXZnU091Y3MtbF9zMEZfVzdCUWZiNTR0ZjRrbExYR1NiNUh3TVZkX21BbTBPR3NLcTJYVi1wcG9lWlFqWnVndjlMTDFVVFVlNWVVUkJhc1FBVXp4a1MtM3BJZXlLUTB1TU5CRjZOd1gxUElWMmtKQ2JtQXE0LXoxVlN2SEJIYVFCVW9DelVsV1hZb0c3VdIBoAFBVV95cUxQaFRTOHBLX2QxeXlxa0stNkxONU9iWDhXQlY2NWxwVGVHRVhEeklubllnZ2RhR3FmQUJ4dlFCVWpiaktDSnM3UEhrUlUwRXpSOGJnNTA0bUF3S3UxTFJzTWxRcUJKRlBKOGpmSi01di1ZYmxBdGdLTExGMHVUU1hEenVVek5sanB4SU5HUDlIdWxFSHIxalN4bktZVXYzdlQ5?oc=5)
-
----
-
-### [Avances notables en el tratamiento del cáncer para 2026](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPVVVyWWdSNE5jV2ZQd19UdkRPNHN6R1pCZGFOTngyQUxTWFFtX0JqMnR4aTFOZ0VLRlQxaG1xdlFkbVQwSXpGOS1hclktOFlEelp5d2lYcjI2VmxUcVRjck9nRjlHZE9vdjFXYzJCYWFaTWlYTzlUUVIwT1lzMDBQUFk2ZGI1clUxNkE?oc=5)
-
----
-
-### [El VHIO traza un mapa de puntos débiles del cáncer para orientar nuevas terapias antitumorales - Gaceta Médica](https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMimgFBVV95cUxOU28wem5EWjdkYV9ZRkFiWldLczRFOEdQVG4yZHFRNmZPX2QwMHBFdTdQY1E3eHlQb2pSODVYVlhZckhWajdEazllSVBSaG1oVlltZ1NJcG84UkxweFhSRmdnalQtTElOYmgwY1dmQTRiNTVLSk1qMDR1NThWbDJnOEY1OFBOWTFiRzRDRXBtdXZiX2lkRHNCelFn?oc=5)
-
----
-
-### [Se ha descubierto en Estados Unidos un grupo poco común de casos de cáncer de hueso en niños.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEpSS3pGTGswU0F5dlVuUFg0clZORDc3d2xHQmdwUEFNVTV4MDlFdHZ5aXRzVHhyWk0wQ083VG1JaVJyWVhiLV9BbnBkYlRpZ3h3aEpmeXp4R0ZhRDVSODlmeERSNHZfOVRiQ3dVNDk1VGt2bExqRE5aZm5mdTFhc201OHdvdw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNEpSS3pGTGswU0F5dlVuUFg0clZORDc3d2xHQmdwUEFNVTV4MDlFdHZ5aXRzVHhyWk0wQ083VG1JaVJyWVhiLV9BbnBkYlRpZ3h3aEpmeXp4R0ZhRDVSODlmeERSNHZfOVRiQ3dVNDk1VGt2bExqRE5aZm5mdTFhc201OHdvdw?oc=5)
-
----
-
-### [Eduardo Velay, profesor de niños con cáncer: "Incluso cuando saben que no hay esperanza, quieren venir a clase"](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [Telecinco](https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlRxdHhhVTNRc25faERMODlJZXQ4QlZ6Q3pwNUFib3JjZFZzbnZrVm9EeGM4NElVV3J0UE9jRHozLWlVY2J6U3dFSmM1X2VkVDhNTERqY2JlcV9HYUQ4LTdBTnp3M2pQdktveEhwYVBlZ3M2LXQtcTQ1X3RjZFpZVVJ4dmhRREZIV0J1Zmt6d0MtSDhYTG1xZ3ROVzhWWVhmNGc0WUYyeUJmejFoQXFUYzF2WU1jbXJzWWc?oc=5)
-
----
-
-### [Cáncer de mama: la IA podría evaluar en 24 horas el pronóstico y la respuesta al tratamiento - 65 y más](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmlVT09hLTJmTGQzUEN4a0l6N0h1VnE3QzN5M2ZYQ282WkdPdXVYdEtaLVJFMzBpQk96NGlibUZTdmdVRHFOVG1CTGhaenZ4ekdnMzBWMWRsbDl1QlZDbzQxc3RDY253LUxheko2TlFTRWN3MjBab3BiU0NwRWRUTzRvc1JTbXVSTV8tSGJmeDRWbDFEQUpWV2VqZ25YRGVHbmkydE1EZHBUNWQtUnhBSWZ4dVZHUzM1ckE?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L4)</span>
-
-Fuente: [65 y más](https://news.google.com/rss/articles/CBMiugFBVV95cUxPWmlVT09hLTJmTGQzUEN4a0l6N0h1VnE3QzN5M2ZYQ282WkdPdXVYdEtaLVJFMzBpQk96NGlibUZTdmdVRHFOVG1CTGhaenZ4ekdnMzBWMWRsbDl1QlZDbzQxc3RDY253LUxheko2TlFTRWN3MjBab3BiU0NwRWRUTzRvc1JTbXVSTV8tSGJmeDRWbDFEQUpWV2VqZ25YRGVHbmkydE1EZHBUNWQtUnhBSWZ4dVZHUzM1ckE?oc=5)
 
 ---
 
