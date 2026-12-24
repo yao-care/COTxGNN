@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Clofarabina con las 
 
 ## Noticias relacionadas (50)
 
+### [10 avances científicos previstos para 2026: desde la revolución de la IA en matemáticas hasta los tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+---
+
 ### [Cansancio después del cáncer: cuándo puede ser el corazón](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkViVEl
 <span class="news-basis">Relación: “tumor” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
-
----
-
-### [Ernexa presenta solicitud IND para terapia celular contra el cáncer de ovario - Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmlheFpRcTZKa0lid2Nwb1Y3TXU2LW1IbDFFSFBZM3RWUzBHXzdxNUpqV1F1Wl9TQXFwbFcwSmJfdFJFZncxWTFCRkZlX1VoLVduMzBzdXhkSFZod2VzNllWWDJlWERlQUE2UG43SW43czY5d0NFSk1lWEM1aVNlVmZLcWNaT3luRUx1NE9nWW5nVUdlNTBrb19qckQtN201OF9pMUt4N0RGQVRaeVdGTmRDNXQ3ZGxxZ2FST3hlVDRZdlVxSzIyX0dzUmdmZw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmlheFpRcTZKa0lid2Nwb1Y3TXU2LW1IbDFFSFBZM3RWUzBHXzdxNUpqV1F1Wl9TQXFwbFcwSmJfdFJFZncxWTFCRkZlX1VoLVduMzBzdXhkSFZod2VzNllWWDJlWERlQUE2UG43SW43czY5d0NFSk1lWEM1aVNlVmZLcWNaT3luRUx1NE9nWW5nVUdlNTBrb19qckQtN201OF9pMUt4N0RGQVRaeVdGTmRDNXQ3ZGxxZ2FST3hlVDRZdlVxSzIyX0dzUmdmZw?oc=5)
 
 ---
 

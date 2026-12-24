@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis B (hepatitis b virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 4 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 6 noticias, 2 medicamentos relacionados."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
+<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis B» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+2026-12-24
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+---
+
+### [Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+2026-12-19
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+---
 
 ### [Tras interrumpir su medicación antiviral contra la hepatitis B hace más de 20 años y empezar a beber alcohol con regularidad, el hombre descubrió que tenía cáncer de hígado.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
 

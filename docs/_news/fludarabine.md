@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [10 avances científicos previstos para 2026: desde la revolución de la IA en matemáticas hasta los tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+---
+
 ### [Cansancio después del cáncer: cuándo puede ser el corazón](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjZob0N3
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNbzFySVdqa2RkNWh6UGcweFFsV0g1RzhWMlI1dVFZajFsYmZUWDByWm9vMUNBQUhDdWRTVTJUS2o2SDhzX2loWjktOGRacFlkamFveWdNalhodUlVLVVhemMwbTdudE45eXh2aG1ZTEhSZGZWMkRTdXVLaU1jb1drc3F6bXEwbXg0cy0ycWJzZ2xTaXpoV3ZDckhZdktlVU12UTRUcU1aUExfdFNlZ08yYjVhY29SN1p5Sm1uVDgwbEE5SnYwbkxmUmZGNVhxbEd2ZVdWb0pocmdiX1ZBczYyb2ZrR1pBdVl0ZlhGaE82QU80dGU3LXY5bUtWWEo1R2E2WVFDYjZVRzQwVV9kbEF6R1ZRSXNqamZySmc3d2RpU1NkOFdOcGRwMm14MFloYTZkSGxub2lZNVlIM192M3JDbVVLTktuazFRdGplOWlHUDFnOUFGMzlfdjJuTljSAdwCQVVfeXFMTW8xcklXamtkZDVoelBnMHhRbFdINUc4VjJSNXVRWWoxbGJmVFgwclpvbzFDQUFIQ3VkU1UyVEtqNkg4c19paFo5LThkWnBZZGphb3lnTWpYaHVJVS1VYXpjMG03bnROOXl4dmhtWUxIUmRmVjJEU3V1S2lNY29Xa3Nxem1xMG14NHMtMnFic2dsU2l6aFd2Q3JIWXZLZVVNdlE0VHFNWlBMX3RTZWdPMmI1YWNvUjdaeUptblQ4MGxBOUp2MG5MZlJmRjVYcWxHdmVXVm9KaHJnYl9WQXM2Mm9ma0daQXVZdGZYRmhPNkFPNHRlNy12OW1LVlhKNUdhNllRQ2I2VUc0MFVfZGxBekdWUUlzampmckpnN3dkaVNTZDhXTnBkcDJteDBZaGE2ZEhsbm9pWTVZSDNfdjNyQ21VS05LbmsxUXRqZTlpR1AxZzlBRjM5X3Yybk5Y?oc=5)
-
----
-
-### [Biomarcadores inflamatorios reflejan la agresividad y el pronóstico del cáncer oral - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
 
 ---
 

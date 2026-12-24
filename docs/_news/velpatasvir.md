@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Velpatasvir. 10 indicaciones predichas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
+
+---
+
+### [Muchas personas necesitan trasplantes de hígado porque subestiman los riesgos de la hepatitis B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVFBEakc4VTJnckQ3RFlScVBweVljaGkyLWhPclBNTVh5ZFVaSjZ2YkVNSWNpRjhfT0lzZUZHamtjc29val9qd1o4SDVQYVhtblZGMUdIQmtpUGl6QXNEaThLSDhXdEFHUGFxazZMYVYzWVZjeHZMTzMzSDFGMVVoY3A?oc=5)
+
+---
 
 ### [Tras interrumpir su medicación antiviral contra la hepatitis B hace más de 20 años y empezar a beber alcohol con regularidad, el hombre descubrió que tenía cáncer de hígado.](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
 

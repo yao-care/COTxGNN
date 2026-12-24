@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Pruebas de factor VIII podrían pasar por alto riesgo hemorrágico en mujeres con variantes de hemofilia A - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFFnSE5XNDV2M1E0YVhSOHRoRnpZVTFfRFUtSW55MXBzZmVGa3pQWDJWUGxCN2EyS2xqNXVLQ2NrVEljcElpcU11SDJMRmNyT0IyVWpiUXJ1NkVpUmM5OUJYUmF0VVZtUzdmcHhCekJRS1JER3RNYy1fMkpOYm9RVEFQbVRBWWxYNFdKVU5YaFZCOEQ0dXp0bDU3bDlVSXBKeXBGMGJEMlQxeTF0bzAwSmZIc0JJUkM3WWNMTU9kWUs2Q25oQTE5MGcyLVVjOWFGWWsxd18yZFNMMlRud0Zpamk5T1NRRG1ObHVNTmxlcnh3YzNQMnR0R9IBggJBVV95cUxPUDlWQXI3OFRfazVnQ29FV1lWZmtyRkJaOWh0UG9BeUVuSG1ubVRzN0lyNFdHa0hVM0tNcHAzZUowaGRrZVpjUnpTbzhBZFVrUTZDQ2poZ3pkUm80YXIzb2xpa3NVNi0wcDNVWEVBQnVwaXRnNWpMc0RvcjNoWXRRYms1UkNZdWwxWS1heE5ON092d2N6bnE1S1BUbGdKVkw4eEhlbkNaZVhTWHlwWk5iVjFWNnVsYWhCbnVOS3ZwcFNTSjRvcldlTGZ0QnV2ckxocWxJNDlTMHBkUi1YdjZGdFhqaVZ4VEx4UEtPRkJoV0VCX3JQSmxyNFRGZUp5cDFGV0E?oc=5)
+
+2026-12-21
+
+Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFFnSE5XNDV2M1E0YVhSOHRoRnpZVTFfRFUtSW55MXBzZmVGa3pQWDJWUGxCN2EyS2xqNXVLQ2NrVEljcElpcU11SDJMRmNyT0IyVWpiUXJ1NkVpUmM5OUJYUmF0VVZtUzdmcHhCekJRS1JER3RNYy1fMkpOYm9RVEFQbVRBWWxYNFdKVU5YaFZCOEQ0dXp0bDU3bDlVSXBKeXBGMGJEMlQxeTF0bzAwSmZIc0JJUkM3WWNMTU9kWUs2Q25oQTE5MGcyLVVjOWFGWWsxd18yZFNMMlRud0Zpamk5T1NRRG1ObHVNTmxlcnh3YzNQMnR0R9IBggJBVV95cUxPUDlWQXI3OFRfazVnQ29FV1lWZmtyRkJaOWh0UG9BeUVuSG1ubVRzN0lyNFdHa0hVM0tNcHAzZUowaGRrZVpjUnpTbzhBZFVrUTZDQ2poZ3pkUm80YXIzb2xpa3NVNi0wcDNVWEVBQnVwaXRnNWpMc0RvcjNoWXRRYms1UkNZdWwxWS1heE5ON092d2N6bnE1S1BUbGdKVkw4eEhlbkNaZVhTWHlwWk5iVjFWNnVsYWhCbnVOS3ZwcFNTSjRvcldlTGZ0QnV2ckxocWxJNDlTMHBkUi1YdjZGdFhqaVZ4VEx4UEtPRkJoV0VCX3JQSmxyNFRGZUp5cDFGV0E?oc=5)
+
+---
+
+### [SALUD: La Asociación Andaluza de Hemofilia, galardonada por su proyecto de golf adaptado - Canal Sur](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjNCODlTT1ZaNjQzQktsdVFyVnBGMXcyckQ4UFk3UG5yNWM5Y2F5RmJHWUl5VU5yTkJmZzctWF9MemxaZDNBeWlwWUN2a3hPWFVPeTFyT0UtUkUxX3FYbm1BTzd5dk1YYmFjWF9PckZHX294X1VpeXQ0ejV1UW9tUlFBN3NUWUVjbkhCTHBVOTlWc2Y1QUNkdHduV09ZY0V5d0NWOE9CYlpTMGNu?oc=5)
+
+2026-12-19
+
+Fuente: [Canal Sur](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjNCODlTT1ZaNjQzQktsdVFyVnBGMXcyckQ4UFk3UG5yNWM5Y2F5RmJHWUl5VU5yTkJmZzctWF9MemxaZDNBeWlwWUN2a3hPWFVPeTFyT0UtUkUxX3FYbm1BTzd5dk1YYmFjWF9PckZHX294X1VpeXQ0ejV1UW9tUlFBN3NUWUVjbkhCTHBVOTlWc2Y1QUNkdHduV09ZY0V5d0NWOE9CYlpTMGNu?oc=5)
+
+---
 
 ### [Salud anuncia incorporación de nuevos medicamentos para pacientes con hemofilia y enfermedades raras - Proceso Digital](https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXFRV0lrRVFMU25NRHQzNExCczJ3S0VLTlpXVXAxR2hjUUdJMUdDZnBzUkhPX2U3b3NwaWRLQ3dHRFdRMUdtQ2s3LTVTRnEwNHBxbkt6eENtVl9YVTgzRFhCMjgzQk5HRVlWOXhnZGFHZEh5WGh6cEpkUmEzMVN6Sks4Ui1Wa25GY1JrWUN2T1NIZGdPUGlGdjUtNTNKVTVwbzJxazA0bzJ0bUJSVmE0ZnpmVENqVzhuNnQtTQ?oc=5)
 

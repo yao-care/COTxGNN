@@ -154,6 +154,18 @@
       "count": 1
     }
   ],
+  "/drugs/alanina/": [
+    {
+      "url": "/news/alanina/",
+      "title": "Noticias sobre Alanina",
+      "count": 2
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre gastroparesia (gastroparesis)",
+      "count": 2
+    }
+  ],
   "/drugs/alverine/": [
     {
       "url": "/news/alverine/",
@@ -253,12 +265,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Noticias sobre Amlodipine",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/amoxicilina/": [
@@ -823,12 +835,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Noticias sobre Caplacizumab",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/carbamazepine/": [
@@ -1072,6 +1084,13 @@
       "url": "/news/rhabdomyosarcoma/",
       "title": "Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)",
       "count": 2
+    }
+  ],
+  "/drugs/claritromicina/": [
+    {
+      "url": "/news/claritromicina/",
+      "title": "Noticias sobre Claritromicina",
+      "count": 1
     }
   ],
   "/drugs/clenbuterol/": [
@@ -1794,12 +1813,12 @@
     {
       "url": "/news/entecavir/",
       "title": "Noticias sobre Entecavir",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1829,6 +1848,13 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 24
+    }
+  ],
+  "/drugs/espironolactona/": [
+    {
+      "url": "/news/espironolactona/",
+      "title": "Noticias sobre Espironolactona",
+      "count": 1
     }
   ],
   "/drugs/ethambutol/": [
@@ -2205,6 +2231,11 @@
     {
       "url": "/news/histidina/",
       "title": "Noticias sobre Histidina",
+      "count": 4
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre gastroparesia (gastroparesis)",
       "count": 2
     },
     {
@@ -2309,7 +2340,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 37
+      "count": 38
     },
     {
       "url": "/news/headache-disorder/",
@@ -2319,7 +2350,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/indometacina/": [
@@ -2430,6 +2461,18 @@
     {
       "url": "/news/tourette-syndrome/",
       "title": "Noticias sobre Tourette (tourette syndrome)",
+      "count": 2
+    }
+  ],
+  "/drugs/isoleucina/": [
+    {
+      "url": "/news/isoleucina/",
+      "title": "Noticias sobre Isoleucina",
+      "count": 2
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre gastroparesia (gastroparesis)",
       "count": 2
     }
   ],
@@ -2929,12 +2972,12 @@
     {
       "url": "/news/metocarbamol/",
       "title": "Noticias sobre Metocarbamol",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3061,6 +3104,30 @@
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
       "count": 23
+    }
+  ],
+  "/drugs/miltefosina/": [
+    {
+      "url": "/news/miltefosina/",
+      "title": "Noticias sobre Miltefosina",
+      "count": 2
+    },
+    {
+      "url": "/news/echinococcus-granulosus-infectious-disease/",
+      "title": "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/miltefosine/": [
+    {
+      "url": "/news/miltefosine/",
+      "title": "Noticias sobre Miltefosine",
+      "count": 2
+    },
+    {
+      "url": "/news/echinococcus-granulosus-infectious-disease/",
+      "title": "Noticias sobre hidatidosis (echinococcus granulosus infectious disease)",
+      "count": 2
     }
   ],
   "/drugs/minoxidil/": [
@@ -3712,17 +3779,17 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 34
+      "count": 35
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 15
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
       "count": 15
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 14
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -3773,12 +3840,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Noticias sobre Ramipril",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/ranitidine/": [
@@ -4062,12 +4129,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/common-cold/",
@@ -4147,17 +4214,17 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Noticias sobre Sofosbuvir",
-      "count": 11
+      "count": 21
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
-      "count": 6
+      "count": 14
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4234,17 +4301,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 36
+      "count": 40
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/teprotumumab/": [
@@ -4516,6 +4583,18 @@
       "count": 1
     }
   ],
+  "/drugs/treonina/": [
+    {
+      "url": "/news/treonina/",
+      "title": "Noticias sobre Treonina",
+      "count": 2
+    },
+    {
+      "url": "/news/gastroparesis/",
+      "title": "Noticias sobre gastroparesia (gastroparesis)",
+      "count": 2
+    }
+  ],
   "/drugs/tretinoin/": [
     {
       "url": "/news/tretinoin/",
@@ -4628,12 +4707,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Noticias sobre Velpatasvir",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",

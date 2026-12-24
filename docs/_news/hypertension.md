@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 25 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 27 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>25 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYldpMUNMSVlGdGNYdGNBM21JZnVVcTk0T3Z3ckdRTVVWNjMtMzU1eHduOHEwa25COVFDemlDRUluTUJiM3hrUEk3VlhxUHJGczQ4RWc5anBoSEpVWWFyZ002ZGNkSmRqQ01ySFBtekc4RzdoR0YxMHVDLTcxYV9nS25uU3dlYVlLejY0NnM1LVl1S0wwYjVESUVJR3d3MTNkVU9nQ0JlOU1QTFU?oc=5)
+
+2026-12-24
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYldpMUNMSVlGdGNYdGNBM21JZnVVcTk0T3Z3ckdRTVVWNjMtMzU1eHduOHEwa25COVFDemlDRUluTUJiM3hrUEk3VlhxUHJGczQ4RWc5anBoSEpVWWFyZ002ZGNkSmRqQ01ySFBtekc4RzdoR0YxMHVDLTcxYV9nS25uU3dlYVlLejY0NnM1LVl1S0wwYjVESUVJR3d3MTNkVU9nQ0JlOU1QTFU?oc=5)
+
+---
+
+### [Caso interactivo: 154/92 mmHg con tres antihipertensivos, hipertensión resistente y el cuarto fármaco](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmRsWWV6ZndFZDdvS2VXdzhHQm0wV2JhemV1QVlxZlBpOGRubnVTdG01ODlBUTV6LVYzNzJsM1JlSUE4aS1TbkR4eFhTNXI1QW5CbDJuRjNkeVVDamtVRnhMZkFZLXg5d09HUEJJWFFQaWoyc0lrQ0NRV1c3MWdqbmpiSW10MUdRT0UySUpPc1N3YVBwQmZGWWtlLUlwaFRXLW4ySnN1ck5WbjVHOGl2SG9PT01CY0g1SXRESkFoMFZuWmdXM2N5a2pSYjlxUF9XRkk5UGhTRWZWblVJN1VBaE1udk8zZzlIb0VsZHFqV2g?oc=5)
+
+2026-12-24
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmRsWWV6ZndFZDdvS2VXdzhHQm0wV2JhemV1QVlxZlBpOGRubnVTdG01ODlBUTV6LVYzNzJsM1JlSUE4aS1TbkR4eFhTNXI1QW5CbDJuRjNkeVVDamtVRnhMZkFZLXg5d09HUEJJWFFQaWoyc0lrQ0NRV1c3MWdqbmpiSW10MUdRT0UySUpPc1N3YVBwQmZGWWtlLUlwaFRXLW4ySnN1ck5WbjVHOGl2SG9PT01CY0g1SXRESkFoMFZuWmdXM2N5a2pSYjlxUF9XRkk5UGhTRWZWblVJN1VBaE1udk8zZzlIb0VsZHFqV2g?oc=5)
+
+---
 
 ### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
 

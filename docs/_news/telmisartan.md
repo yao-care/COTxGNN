@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>36 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (40)
+
+### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYldpMUNMSVlGdGNYdGNBM21JZnVVcTk0T3Z3ckdRTVVWNjMtMzU1eHduOHEwa25COVFDemlDRUluTUJiM3hrUEk3VlhxUHJGczQ4RWc5anBoSEpVWWFyZ002ZGNkSmRqQ01ySFBtekc4RzdoR0YxMHVDLTcxYV9nS25uU3dlYVlLejY0NnM1LVl1S0wwYjVESUVJR3d3MTNkVU9nQ0JlOU1QTFU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYldpMUNMSVlGdGNYdGNBM21JZnVVcTk0T3Z3ckdRTVVWNjMtMzU1eHduOHEwa25COVFDemlDRUluTUJiM3hrUEk3VlhxUHJGczQ4RWc5anBoSEpVWWFyZ002ZGNkSmRqQ01ySFBtekc4RzdoR0YxMHVDLTcxYV9nS25uU3dlYVlLejY0NnM1LVl1S0wwYjVESUVJR3d3MTNkVU9nQ0JlOU1QTFU?oc=5)
+
+---
+
+### [Caso interactivo: 154/92 mmHg con tres antihipertensivos, hipertensión resistente y el cuarto fármaco](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmRsWWV6ZndFZDdvS2VXdzhHQm0wV2JhemV1QVlxZlBpOGRubnVTdG01ODlBUTV6LVYzNzJsM1JlSUE4aS1TbkR4eFhTNXI1QW5CbDJuRjNkeVVDamtVRnhMZkFZLXg5d09HUEJJWFFQaWoyc0lrQ0NRV1c3MWdqbmpiSW10MUdRT0UySUpPc1N3YVBwQmZGWWtlLUlwaFRXLW4ySnN1ck5WbjVHOGl2SG9PT01CY0g1SXRESkFoMFZuWmdXM2N5a2pSYjlxUF9XRkk5UGhTRWZWblVJN1VBaE1udk8zZzlIb0VsZHFqV2g?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmRsWWV6ZndFZDdvS2VXdzhHQm0wV2JhemV1QVlxZlBpOGRubnVTdG01ODlBUTV6LVYzNzJsM1JlSUE4aS1TbkR4eFhTNXI1QW5CbDJuRjNkeVVDamtVRnhMZkFZLXg5d09HUEJJWFFQaWoyc0lrQ0NRV1c3MWdqbmpiSW10MUdRT0UySUpPc1N3YVBwQmZGWWtlLUlwaFRXLW4ySnN1ck5WbjVHOGl2SG9PT01CY0g1SXRESkFoMFZuWmdXM2N5a2pSYjlxUF9XRkk5UGhTRWZWblVJN1VBaE1udk8zZzlIb0VsZHFqV2g?oc=5)
+
+---
 
 ### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
 
@@ -70,6 +90,26 @@ Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cU
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFhVQ1VxQ0NrQmhOZHEtSFR2OHp6N1ZtTlBMZTRBTVV4TlVfWGctN3hMU2E3cXdFTy1heG1rTEhWTTBtLUhpTmVjUmktZ2YxUmw3b3pDTjJjQzVLTGFNT0dZWEs0NklfVmwza0plUDAtN2xRR1hSZVJzUThZcGhSZUZTTXZ5aW1EV3ZuMEtCc3ExeC1mWW82MUtSbnpTblRBTnpzaDRBWHUwNDhRZnVKZy10Q2I0ckxhSjFnaklkZ3VjWHhZWGMw0gHMAUFVX3lxTE9CSjhtR0JZc21YZ1JpWGtQZVU3Z1J3bU5hdUpKNVJ0YlpCSlgzTGwzbEt6MnJ1ZHl2T0xJZmVvaF9jcDdBNXY1RVNtX19xejZ2OFNfMFc3YWQ4MHo0V2NPQ2t3QkItdDM5QTFCeFNoQVE4b2hFTzd6WXRVOUZaYnp1Ml9qcDFRM3RmR1VHZjg1bWo2YTFBU3piQjVmRExOdlliUjNUZENqZm9Ia1RNWk16c2lqc0NpelVGeWVTeXcxei1VWkQtLUE0cnhHTw?oc=5)
+
+---
+
+### [Derrapó en su motocicleta por el pavimento mojado y sufrió una hemorragia cerebral - Contacto Hoy](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Contacto Hoy](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG4wT3lNM0pkTmRSU01YWVpSdlNwcTcydEFRdEpMLU5sbTJzY0R2U1I5RUxWa053eEg1X29HRzlPSHBHOVhCb1diUkJSQ3hYNEttUlFtSGFFZm1oQ2tzLWZ5M2NZaDFaTDYxZnZNWkZ3eTZxV25VU29YbF9wLVVLb05XU2NXNHJfalBod0cxc3ZZcXBJQjJGM0ktZTZfZnFUVnlvUm9WbldJSVlqbzhSaDZ3WEJzVWNOdmc?oc=5)
+
+---
+
+### [Muere mexicano bajo custodia de ICE por hemorragia cerebral; SRE exige aclarar las circunstancias - Radio Fórmula](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">hemorragia cerebral</span>
+
+<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
+
+Fuente: [Radio Fórmula](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGZiQjQzTkFOQ3h6UjdGUXJoNVdvdDFvTEhoRmNBUWVCMzh1QWktb1lxZDM4RXJZYnFCWTBGVWp6aWNNU1ppLUpqbEJoUDN3cjFmSmV1TERUYXVHamQ1VVFITVlzeDRmUHFhRzlnblphSFpzUUpEOWVlQ1BYbmdvVm5RY1V2TTg1dDA5LXl6YkQxbjJwMEFNWlFWLWZuc2FoTmZ5eHBHYjZibjZMWElBNDNkYXlLcVNMMTJ6cHp1Yzdjd1A4QWtYLVpNaVh2VDZOMVBkak4yRExmUkJmUFNERWx6cXN1b0t5WW1ObdIB8gFBVV95cUxQbXh4SW9GZXQ4V2RlckpaaVB3LUI2VVh6QWNnSzdUZldBcHJ3c01KZU96NEhyV1dwamhMYURIVzl0T0N1UWlFa2J5ai1hOEwwUEFYd3pzNUNLZTUwckNOYlJEVnpmUVZZWWZ2R213alpIWmw1aHNaeThWY2hPVndmRTN3WWVIS0d0WUFKUlVadnEzWjdIYWxUY2ZMenQzUjZRYXhSTTVya01qLWdaUHQwZGdCY2NXRE43NzRiSThfWHpvOGNZZTBLVUxMNWF2MGpaUC1CamphQ0ZSM3FMdFlPX2laMWQxZUwxbzU2WHRNbndqZw?oc=5)
 
 ---
 

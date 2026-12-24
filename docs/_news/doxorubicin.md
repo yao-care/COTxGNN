@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Doxorubicin con las 
 
 ## Noticias relacionadas (50)
 
+### [10 avances científicos previstos para 2026: desde la revolución de la IA en matemáticas hasta los tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
+
+---
+
 ### [Cansancio después del cáncer: cuándo puede ser el corazón](https://news.google.com/rss/articles/CBMikwFBVV95cUxQN25mR0xrV21ReXlaRjg4Vld1dHJnSmROQVcxc0QyTHhvT0JaSUd4SnAxVUdHSWVDSGNnMllNakNPZGdoUktBMXUzaWlPS3MtNDhLNU1lakdfWXhLTWEzVmhzRXVXRjU1cWlITnh2Uzg1dElpZk94MkxRRVpwNzZ2YzVOSFVCTUdaUFBKcU1SWGR1bnM?oc=5)
 
 2026-12-23 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV9
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVWRhaGxUbElUTzh5VmtYNlRFblNHNnVNZnlTc0xaYkVGeUttVERDTTA5TkpSc1NNYzlWREl6aElXVENLSlZxQUVKTnd0RmpnYWlmaTI5enRnV0g4VkJ4U3pLRzdzc3FvekF2bnh3T1o2WTVqdnU5czI0S1dLNGRTZU1xM1NRUmswd1RleXZ2aUo1VURWa1FIS3laaVRBeVJGQkdyQmxsTWNWcGpVRmpvcnQ5UWgzYWpNM3RzM1paUHFTWHhUOWFHbGdsdGJNM0R2dDFUUVd30gHqAUFVX3lxTE1hRmRackRTa0lnSzZldWtQc1hoMVpvMjhKV21kRFlOd05QV3FTYnhWazZhVG5pWTZDU0w3VExXMlU0ZU9oZ3lCdnVjckVMZjFwdVdsWGxFOFV5YXZzSjFrc1JaSEEyYjVJaFBpZUgxLU5FTWY4N25jemhHcG40dDhQVTBfUkRXclpXblp1Z3pwV05tUGkyRUEwMVRXV2lkbUZxVkc0dExqWHVxX25SUTJlNkpob2tGMWEwQ3ZVUjNIbkpMZWhyLThlR3JFLW9RWW03dWJiUk5pY3hrVktTRXJLTFdMd18tOWFmdw?oc=5)
-
----
-
-### [Se descubrió una neoplasia maligna mediastínica poco frecuente durante un episodio de dolor torácico persistente.](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTE9lTTZOMGJ3Q0dXdm5VX1NrZy14TGZDMnFvenpfTklhdWVnM0RmbzF3UDA4OXIzVm9HOG94aVFFUHBPemRhcUx5YXRIQ0pDbG5WcmZYV2RKLUJ1NUVKcEJyMVIzT0dCbFFiV2tGMlNvUlVGM1FTMmMxeXlvWUlUTlo2RUpONFpGQmhaRlhnSHBkaGVpNlJwUXoxYw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">neoplasia</span>
-
-<span class="news-basis">Relación: “neoplasia” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPTE9lTTZOMGJ3Q0dXdm5VX1NrZy14TGZDMnFvenpfTklhdWVnM0RmbzF3UDA4OXIzVm9HOG94aVFFUHBPemRhcUx5YXRIQ0pDbG5WcmZYV2RKLUJ1NUVKcEJyMVIzT0dCbFFiV2tGMlNvUlVGM1FTMmMxeXlvWUlUTlo2RUpONFpGQmhaRlhnSHBkaGVpNlJwUXoxYw?oc=5)
 
 ---
 
