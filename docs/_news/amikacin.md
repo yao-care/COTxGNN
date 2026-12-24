@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amikacin. 10 indicaciones predichas."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amikacin?">
-<strong>Amikacin</strong> tiene actualmente <strong>45 noticias</strong> y 10 indicaciones predichas.
+<strong>Amikacin</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,97 @@ Esta página combina las indicaciones predichas por IA para Amikacin con las úl
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (50)
+
+### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
+
+---
+
+### [Salmonela resistente a antibióticos: detectan bacteria en carne molida de 27 capitales de México](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWdOYlZXRjdOY1M3Qjl6MlZDdlV6X2toLWtXX3gtamdoWnNOZTE1T0xjQV9NR2Z2MDRJX3hPUnVCSVp5TnlZb2c3dldrTFZfSXdRS0xJeVU4UzgzQjFyMjctSnduZjlVT3BKXzVBNmJKM3FmVEg4TC1NenhiX05FZnM0QjlwemMyVzVVZUswTHjSAZABQVVfeXFMUGZFal9zdUdlRy1ReVFfWm5IZ3gxMVMzWTdEd2dWbXM5WEtaUmp4R3ZHTlV2bFkzZFE4Nng3TWIycFAxSjZnM3RLZVA4aUhva2ZGNWt5LUxYN2pOc3lSdXo5Y0REX2FRZFVfN3lucDRvVkgzTmFEWk9IQmdzRkExVTlHQ2xWSlU1RVpGMTZrRFF2?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Milenio](https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWdOYlZXRjdOY1M3Qjl6MlZDdlV6X2toLWtXX3gtamdoWnNOZTE1T0xjQV9NR2Z2MDRJX3hPUnVCSVp5TnlZb2c3dldrTFZfSXdRS0xJeVU4UzgzQjFyMjctSnduZjlVT3BKXzVBNmJKM3FmVEg4TC1NenhiX05FZnM0QjlwemMyVzVVZUswTHjSAZABQVVfeXFMUGZFal9zdUdlRy1ReVFfWm5IZ3gxMVMzWTdEd2dWbXM5WEtaUmp4R3ZHTlV2bFkzZFE4Nng3TWIycFAxSjZnM3RLZVA4aUhva2ZGNWt5LUxYN2pOc3lSdXo5Y0REX2FRZFVfN3lucDRvVkgzTmFEWk9IQmdzRkExVTlHQ2xWSlU1RVpGMTZrRFF2?oc=5)
+
+---
+
+### [¡De la carnicería a tu cocina! Esto se sabe de la salmonela](https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3p5ZF9OT2NYb3Z5cjl3QU9fZVNmRFUweWpNMzhwU0hHUGhpQ1BmRFV5N1lITDFveXZCTnNRNUJtWjBqa1ZOZGRRN1FGN1VJYTllcl9NVFBDYkdad2RNVDRZbXJEZHFCLXJsNnpzVXF6OXFlMEJkWHlPMGtRS0tNRldSa3BNOGE5cXdrSkRNVmJ0b0JiVllkQzR4N1VxOUXSAZ8BQVVfeXFMUDdkRGZ2VVFUU3JvMFg3Z250UXNqR0dfY3FFb2EyMk5reFpYNkpTY1JlVGVvTkJSYmhBSERZeHBhRW5Ma1pqc0lEUDV4VjRJblZheEpGQ2VfSmZMNVd2Q18wVW9jZUZla2JabGJsQmxpRzNmbzFkRnR1VE54d21iV2tld29GVVVsb3AzSEg1VEdUdlRfYlVTbkV1TG1ZR05v?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Milenio](https://news.google.com/rss/articles/CBMinwFBVV95cUxPa3p5ZF9OT2NYb3Z5cjl3QU9fZVNmRFUweWpNMzhwU0hHUGhpQ1BmRFV5N1lITDFveXZCTnNRNUJtWjBqa1ZOZGRRN1FGN1VJYTllcl9NVFBDYkdad2RNVDRZbXJEZHFCLXJsNnpzVXF6OXFlMEJkWHlPMGtRS0tNRldSa3BNOGE5cXdrSkRNVmJ0b0JiVllkQzR4N1VxOUXSAZ8BQVVfeXFMUDdkRGZ2VVFUU3JvMFg3Z250UXNqR0dfY3FFb2EyMk5reFpYNkpTY1JlVGVvTkJSYmhBSERZeHBhRW5Ma1pqc0lEUDV4VjRJblZheEpGQ2VfSmZMNVd2Q18wVW9jZUZla2JabGJsQmxpRzNmbzFkRnR1VE54d21iV2tld29GVVVsb3AzSEg1VEdUdlRfYlVTbkV1TG1ZR05v?oc=5)
+
+---
+
+### [Salmonela en carne molida: UNAM e INSP detectan bacteria en CdMx y 26 capitales del país](https://news.google.com/rss/articles/CBMingFBVV95cUxOb3dQZTRvdXluSURTaG05WndsTG9DNlI4UGFZSldUc3dkSEljWUdzZS1VMkN0YnE4Tll0YmpsYVJTTWZMQzJWSlRxZHp5NE1pZGlEc1Z3ZW52eDZfc2JpQ0VMTVlPLV9veHY2ZUQ4R0k0VnItQ0xORVVOVXpCVmYyTjNvSFpyQ3FtdW5iS0FJbkNHTFJ0a2NndTNMcmQ3d9IBngFBVV95cUxPZmtzdnlRandIM2tLcndwaUN3QTVRTGlwc1ZrVGdLdFpWOVNRQzJScHlKcVZaeHZ1b0c0ZmtpZG43b1R1VHJodS02bUdiM2UtUFVYN2RhZDUtYnJVcHA5a2puY0x6NURPQlRWOFpZalVEdXBpazFtaG9vd0NfV243N1hZcUxNUkNVdUlMZ1IyMGc2cFJqd2J5Mlk3WHg0UQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Telediario](https://news.google.com/rss/articles/CBMingFBVV95cUxOb3dQZTRvdXluSURTaG05WndsTG9DNlI4UGFZSldUc3dkSEljWUdzZS1VMkN0YnE4Tll0YmpsYVJTTWZMQzJWSlRxZHp5NE1pZGlEc1Z3ZW52eDZfc2JpQ0VMTVlPLV9veHY2ZUQ4R0k0VnItQ0xORVVOVXpCVmYyTjNvSFpyQ3FtdW5iS0FJbkNHTFJ0a2NndTNMcmQ3d9IBngFBVV95cUxPZmtzdnlRandIM2tLcndwaUN3QTVRTGlwc1ZrVGdLdFpWOVNRQzJScHlKcVZaeHZ1b0c0ZmtpZG43b1R1VHJodS02bUdiM2UtUFVYN2RhZDUtYnJVcHA5a2puY0x6NURPQlRWOFpZalVEdXBpazFtaG9vd0NfV243N1hZcUxNUkNVdUlMZ1IyMGc2cFJqd2J5Mlk3WHg0UQ?oc=5)
+
+---
+
+### [Detectan salmonela en casi tres de cada 10 muestras de carne molida en México; alertan por riesgo en cenas navideñas - El Buen Tono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkEwd2ZIWGJRaHhrcUZMXzNGcUF0RUVTRzVCM0o4VXBvUVNvZjNZZF9JdnZpUWJob3BrOWJVeWdHVXdSTlhvcUlIS2g4a0l6alNoRjI0X2ZHZjJqNGRROGhQX0kydV9SVXJvQUZ2OUpTYUxRdGxBcUV2Q3NoQ1YyaXJraEN6aVgzcWlGVlVOR01TZHNMc05NeVVZaUJaelhsaG9yWGl4MmJ2QlNwbzNOTVI1S0h3bXk4eTFTR3VBeERFYlBiX2cyck9TVGthdUhXemJuMGhoV3pKX1loUUpn?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [El Buen Tono](https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkEwd2ZIWGJRaHhrcUZMXzNGcUF0RUVTRzVCM0o4VXBvUVNvZjNZZF9JdnZpUWJob3BrOWJVeWdHVXdSTlhvcUlIS2g4a0l6alNoRjI0X2ZHZjJqNGRROGhQX0kydV9SVXJvQUZ2OUpTYUxRdGxBcUV2Q3NoQ1YyaXJraEN6aVgzcWlGVlVOR01TZHNMc05NeVVZaUJaelhsaG9yWGl4MmJ2QlNwbzNOTVI1S0h3bXk4eTFTR3VBeERFYlBiX2cyck9TVGthdUhXemJuMGhoV3pKX1loUUpn?oc=5)
+
+---
+
+### [Carne molida en México tiene salmonela en 30% de las muestras; estudio detecta resistencia a antibióticos - El Imparcial](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdE93YWhpeFJwcENvZnFES1h3MTFkOFR6SjNwakVUZUJESzZfd01nVXJhSC1tNHpBQnJzdmV4cVdSbmQ0MlI0cUFCUEtkZjVXX25oclc2SzNwdHVWS25iZXp6RWg4bGxENE9pdlRqNl90YUs2MDFVMVFjOGh1UURqamhiYy02UWF0MFJuSldhYVJzUGZBVXdIM0V0U2U1YmRMX1dwbG14WDMyQ2xoODVUQ3FfVWo2UTNhMDBlRmRFSWpONnlXOEFDU2tXdnU4RHhFT2I5YWtSTU9jSzZyQ0d4N29WUmvSAf8BQVVfeXFMUFF0UmRKeHlwcl9KTG5EeFk0VHNOMUV6bVJpSXgxQmJEQkhjVl8xRGt1NGR6ZDhnRGhwSjRKWFN1czFoU01VNjhyUUJEMUEzTUZCaU1yemhOWlZYcE9xazV1M242MzRDUzFkN0ZaVGo4U2tycjc1MUxoU0h3NjV1T1g5dFkxRUhORFlNa2d1YVpobm5jM3l2MFRwTkVndUh2MXJJdFRGZm0waTN6YmZROXhZQWRVVVBadWhNOWU3akxFZ0stRkNMb3ZKYTVFbU5PbzhxVUExTThsZVM5VlNqUHJPbndmTE9hZXk5WFFma3E0cDIzak1zaGN6WldEY0ZR?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [El Imparcial](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdE93YWhpeFJwcENvZnFES1h3MTFkOFR6SjNwakVUZUJESzZfd01nVXJhSC1tNHpBQnJzdmV4cVdSbmQ0MlI0cUFCUEtkZjVXX25oclc2SzNwdHVWS25iZXp6RWg4bGxENE9pdlRqNl90YUs2MDFVMVFjOGh1UURqamhiYy02UWF0MFJuSldhYVJzUGZBVXdIM0V0U2U1YmRMX1dwbG14WDMyQ2xoODVUQ3FfVWo2UTNhMDBlRmRFSWpONnlXOEFDU2tXdnU4RHhFT2I5YWtSTU9jSzZyQ0d4N29WUmvSAf8BQVVfeXFMUFF0UmRKeHlwcl9KTG5EeFk0VHNOMUV6bVJpSXgxQmJEQkhjVl8xRGt1NGR6ZDhnRGhwSjRKWFN1czFoU01VNjhyUUJEMUEzTUZCaU1yemhOWlZYcE9xazV1M242MzRDUzFkN0ZaVGo4U2tycjc1MUxoU0h3NjV1T1g5dFkxRUhORFlNa2d1YVpobm5jM3l2MFRwTkVndUh2MXJJdFRGZm0waTN6YmZROXhZQWRVVVBadWhNOWU3akxFZ0stRkNMb3ZKYTVFbU5PbzhxVUExTThsZVM5VlNqUHJPbndmTE9hZXk5WFFma3E0cDIzak1zaGN6WldEY0ZR?oc=5)
+
+---
+
+### [Detectan salmonela en carne molida de México - Periódico Sol Quintana Roo](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVXlKUUxzbm1PeFplT1ZqbHlGR2dJNHo5Q0lGb3kzUWxJNXctRHM0VGx1dk5OTWVJNXFDRTZfb1Vfd255Nkc2VVVpTUowbnlrakMtUXlEbW54Mlc4WDJSSlFQbUcxd0NudS1GTHJCX1hfTmhyTUxrTTF6a9IBgwFBVV95cUxNaXZGeGw5Unp4c3JtZmE4cHdSZUlDYjhSdEs2TXdaNnhZMlRmZVFQVDFUMndPSU5sVUt4X0kxYlc2TkdESERCdmxISUh3a3l6VnM0eVAybzY1UWUwYk5SdFVUMlBKenI3eWRYYUc2NFJlV0RmWF9mNllDcl9TVFd0eU9vRQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Periódico Sol Quintana Roo](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vVXlKUUxzbm1PeFplT1ZqbHlGR2dJNHo5Q0lGb3kzUWxJNXctRHM0VGx1dk5OTWVJNXFDRTZfb1Vfd255Nkc2VVVpTUowbnlrakMtUXlEbW54Mlc4WDJSSlFQbUcxd0NudS1GTHJCX1hfTmhyTUxrTTF6a9IBgwFBVV95cUxNaXZGeGw5Unp4c3JtZmE4cHdSZUlDYjhSdEs2TXdaNnhZMlRmZVFQVDFUMndPSU5sVUt4X0kxYlc2TkdESERCdmxISUh3a3l6VnM0eVAybzY1UWUwYk5SdFVUMlBKenI3eWRYYUc2NFJlV0RmWF9mNllDcl9TVFd0eU9vRQ?oc=5)
+
+---
+
+### [223 millones y salmonelosis: ¿qué falla en la licitación de comidas escolares en Kiev?](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1FLY2Mxb3ZadnNKTjVJX2VmOUJrRTgwbXd5VGdOVUNuX0ZmUmdoeFA5NmtPR0I1R0xsbWxHTzlCaXI4OTNkbE1LVS1BSmF6Q2NQYjRQUEpKOHNJUWtPVXFrZnI0emdpQlA4U0tmOGMzb2J2ekJzTVdZMGM0VEFIOGpCN2Q5NE93R3RRTi1Td2c2RGRWM0s3dzNSVTU0RHJBcE5UWGh3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">salmonelosis</span>
+
+<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Kyiv1](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1FLY2Mxb3ZadnNKTjVJX2VmOUJrRTgwbXd5VGdOVUNuX0ZmUmdoeFA5NmtPR0I1R0xsbWxHTzlCaXI4OTNkbE1LVS1BSmF6Q2NQYjRQUEpKOHNJUWtPVXFrZnI0emdpQlA4U0tmOGMzb2J2ekJzTVdZMGM0VEFIOGpCN2Q5NE93R3RRTi1Td2c2RGRWM0s3dzNSVTU0RHJBcE5UWGh3?oc=5)
+
+---
+
+### [Mango precortado sería el origen de un brote mortal de salmonela - Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+2026-12-23 <span class="news-indication-tag">salmonela</span>
+
+<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
+
+Fuente: [Sur Noticias](https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmQwR3BWcVM5MTNYaEtnM1JNYkZMX2Z5MHdRVjkzWGhKc3ROZVZqeXpSZzJtSW9mRnZCZ0pFeC1WVDMzSkxXSDZycWZyZ2pUZWQzMnkwWVNfRDVyNWJGZ1plZTJhc19IVUpMNTJjQThMalNra2hBdl9fMFRKUEplb3IyNVVjVmlXeE5ZSnpEVTdMTmlCQ05aa0wyT0k?oc=5)
+
+---
 
 ### [La Junta habilita ayudas contra la salmonelosis - Diario de Castilla y León](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWZBUFdCeUNrX3ZrU0xNcjZ6NUdMak9WT3U2TlZiQjk4SlBOZ1VxcHE0Vjl1NFl6LXZUTU8zN2dhMXVHcURaSHdFZUd6NG5zMGFZdWpMOEkzakN4VVQ0R3NKOUp4WmRycTZZVlNINkYtUGJKdkV3WTBOWW90SDlCT2dZd3FHWnEyankzX093ZzVqcVUzbHQza0JRRGJHV3BZTG1aUU01TdIBrAFBVV95cUxQeHVxejRGWnVvbXdndmFBX1RjMTNIR3hZbGp0b2tHRVI2NDNZX2czTDg5d0dJZHhQZWo1TjVVMjQxb2luUVJKcjIyR2w1UlJTaFJGX1FUU3dJdl81WTRUWXpYam5MZWlBRGdWWjR2Sl9RR3kxU3hTTlpWTVdQRjNJN0JHR0t1aFJqV0hTTkZrc3dhTTh3cmF4X3pTRTBRTnpSeU01NDcybFQ4NnBT?oc=5)
 
@@ -451,46 +541,6 @@ Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUh
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
-
----
-
-### [Autoridades costarricenses detectan salmonela en el 60% de las unidades de un lote de pollo congelado](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1FQSVlKX1VLTFd6dC1nRlBDdjIwODlYNEY4SE9QWGVOYy1mcDRBblRGcmF3OVh1dzdicFZzOERfYjU5OUdEalJpaEJ1aE9WWmZaS2lvSUI1WW9YR1ptRGJhX2hNQTE5NDRnTU9EVlZWS192V0w0anROSVU5Vy1HeFh4X3F0WHdSNjZ6Vkdkek84OTl1TEx1MF8yTHhmeFpJekNjckduSzRraDlGOHBpSlNEMjVUdjNFZzBURE5EeURBM3ZRMjhKZnFDbVROS1ZTYWlaQXFEa01fTjhpaE9TSNIB-wFBVV95cUxQTmUtVXA1bVZhekFTUHFmaFNuZW9GZlJzdTRwNTJtcXhaaWNBd1BUZHJjX2UtMjlGM0EyeGJSLWFfczhZOUpPdDRzZkVkSTV0dks3UThLZ0VJODRtaEppNGg2VHdNeUlXVGdPSjdQN0NaUGdCN0Zuek50bTZESVl2Ri1EX2RwdWNzQkNjSGp6NTA1UFBUZ0xIcV9IdGRTcWhiTnd6UjFLV1VYTVRPOHNBRzdTNUxsbzROcWlMSDk2T0Q1LUprMFE4Ujd0bnFFWDB1WHp3aGZ0bXIxSkYyaDhVdEltLTNQZkN6bi03VThhRGliaW1lUFZiTkN3UQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1FQSVlKX1VLTFd6dC1nRlBDdjIwODlYNEY4SE9QWGVOYy1mcDRBblRGcmF3OVh1dzdicFZzOERfYjU5OUdEalJpaEJ1aE9WWmZaS2lvSUI1WW9YR1ptRGJhX2hNQTE5NDRnTU9EVlZWS192V0w0anROSVU5Vy1HeFh4X3F0WHdSNjZ6Vkdkek84OTl1TEx1MF8yTHhmeFpJekNjckduSzRraDlGOHBpSlNEMjVUdjNFZzBURE5EeURBM3ZRMjhKZnFDbVROS1ZTYWlaQXFEa01fTjhpaE9TSNIB-wFBVV95cUxQTmUtVXA1bVZhekFTUHFmaFNuZW9GZlJzdTRwNTJtcXhaaWNBd1BUZHJjX2UtMjlGM0EyeGJSLWFfczhZOUpPdDRzZkVkSTV0dks3UThLZ0VJODRtaEppNGg2VHdNeUlXVGdPSjdQN0NaUGdCN0Zuek50bTZESVl2Ri1EX2RwdWNzQkNjSGp6NTA1UFBUZ0xIcV9IdGRTcWhiTnd6UjFLV1VYTVRPOHNBRzdTNUxsbzROcWlMSDk2T0Q1LUprMFE4Ujd0bnFFWDB1WHp3aGZ0bXIxSkYyaDhVdEltLTNQZkN6bi03VThhRGliaW1lUFZiTkN3UQ?oc=5)
-
----
-
-### [Investigan si existe salmonela en melones](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFRNSksxVjdtLXpiWXNQUXVDS3lHa25wX2JFcXh2MlRNd3NndV9iclh5TDdILVJRWEFZdmV1VnhaRzRxcGxhU04yTndCU0hFZFlQLXh2RWd1UEpob29Gc0hKcE8wS0g2ZTd6WTVIUkF3dmJ4WkprSGh0LXFuM1FuYmpLRzVoREpCZWxCbGp3?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTFRNSksxVjdtLXpiWXNQUXVDS3lHa25wX2JFcXh2MlRNd3NndV9iclh5TDdILVJRWEFZdmV1VnhaRzRxcGxhU04yTndCU0hFZFlQLXh2RWd1UEpob29Gc0hKcE8wS0g2ZTd6WTVIUkF3dmJ4WkprSGh0LXFuM1FuYmpLRzVoREpCZWxCbGp3?oc=5)
-
----
-
-### [Salud alerta por presencia de salmonela en pollo empanizado | FOTO - Telediario Costa Rica](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWi0zS1Nyc2V0T285Wk9EbDg5Y1hqZjZhbng0QmowUHpjdUt5YzIxZGVseEltRzFaeVJhNWpfZ2xnS3pRbHZkVHloMHYyRlY4WDYteFVTRlhKOHNQblQzQngwYXg3TWE5dWVDOGM3VFgyNldyUzR2ZS1ST2pGbkRub2cyUnZDMEtVQ0JPSnRrTWtvdlHSAZMBQVVfeXFMTnVEVFU3TGI5dFVhVGh3OFc3RHJBbnc1Y0xHTG0tYURkTGVzVUxtTEx5LXlZdWNEZ1NOSzJmRW9tRWJWUHpoak91NDhwazZrSGZSY0IzSFVqS0RaaWlSQlg1WENGTmlKZU9fY1Fjc3V5MEVOMzlWTFpRR2YxRzI3RnFSamlVQkpKUENDRzNVQk1GSnFF?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Telediario Costa Rica](https://news.google.com/rss/articles/CBMikwFBVV95cUxOWi0zS1Nyc2V0T285Wk9EbDg5Y1hqZjZhbng0QmowUHpjdUt5YzIxZGVseEltRzFaeVJhNWpfZ2xnS3pRbHZkVHloMHYyRlY4WDYteFVTRlhKOHNQblQzQngwYXg3TWE5dWVDOGM3VFgyNldyUzR2ZS1ST2pGbkRub2cyUnZDMEtVQ0JPSnRrTWtvdlHSAZMBQVVfeXFMTnVEVFU3TGI5dFVhVGh3OFc3RHJBbnc1Y0xHTG0tYURkTGVzVUxtTEx5LXlZdWNEZ1NOSzJmRW9tRWJWUHpoak91NDhwazZrSGZSY0IzSFVqS0RaaWlSQlg1WENGTmlKZU9fY1Fjc3V5MEVOMzlWTFpRR2YxRzI3RnFSamlVQkpKUENDRzNVQk1GSnFF?oc=5)
-
----
-
-### [Salud detecta salmonela en este pollo empanizado y ordena retiro de lote - CR Hoy](https://news.google.com/rss/articles/CBMipAFBVV95cUxQajZqNjRNWHB2ZDc4dVJwdGt3cERRVzNQVlBUZ3pkVGxzZi03bEgxYWNPWW5XVzdkZllhY2o3MHZQSEN3QnI3d01iV3E5YjFVMURjaUMtRGN3VTBtdENXOUY0NGwtMUFyT2UzZ0lVLTdSZUtRNW45RTZTWDE1SnA0VzZrcVM3M1piTVRBNTJyeGhDUnBJRFoxdnhUdGVoYktLMlFVeQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [CR Hoy](https://news.google.com/rss/articles/CBMipAFBVV95cUxQajZqNjRNWHB2ZDc4dVJwdGt3cERRVzNQVlBUZ3pkVGxzZi03bEgxYWNPWW5XVzdkZllhY2o3MHZQSEN3QnI3d01iV3E5YjFVMURjaUMtRGN3VTBtdENXOUY0NGwtMUFyT2UzZ0lVLTdSZUtRNW45RTZTWDE1SnA0VzZrcVM3M1piTVRBNTJyeGhDUnBJRFoxdnhUdGVoYktLMlFVeQ?oc=5)
 
 ---
 

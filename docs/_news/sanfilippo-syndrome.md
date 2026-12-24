@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre síndrome de Sanfilippo (sanfilippo syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre síndrome de Sanfilippo (sanfilippo syndrome). 3 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre síndrome de Sanfilippo (sanfilippo syndrome). 4 noticias, 1 medicamentos relacionados."
 permalink: /news/sanfilippo-syndrome/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre síndrome de Sanfilippo (sanfilippo syndrome)?">
-<strong>síndrome de Sanfilippo (sanfilippo syndrome)</strong> tiene actualmente <strong>3 noticias</strong> y 1 medicamentos relacionados.
+<strong>síndrome de Sanfilippo (sanfilippo syndrome)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «síndrome de Sanfilip
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
 
 ### [Villancicosca dedica su XIX edición a Cristian, adolescente con síndrome de Sanfilippo](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM2phRDFQOVFQQzU3dldLY2g5a3FZaS1mVzBERHN2ZTBheXRjNk1PQVNNMlRqWnQxWW9kQmxtWXNfZGV1SXVlbXZjMU1BcTJFM0NjMTd3Rk1XX21ZVGF4OWpvTDN3VDhaYkxod3RxSzl4YXNsaDZMMm9aaXNJd0dXalQ1M1JkNUQ2eGJQdzlDODZ6VEo1TEdhVGdncWpMWDlxUjN3OENFZ3hRcU16V1E?oc=5)
 
 2026-12-22
 
 Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxQM2phRDFQOVFQQzU3dldLY2g5a3FZaS1mVzBERHN2ZTBheXRjNk1PQVNNMlRqWnQxWW9kQmxtWXNfZGV1SXVlbXZjMU1BcTJFM0NjMTd3Rk1XX21ZVGF4OWpvTDN3VDhaYkxod3RxSzl4YXNsaDZMMm9aaXNJd0dXalQ1M1JkNUQ2eGJQdzlDODZ6VEo1TEdhVGdncWpMWDlxUjN3OENFZ3hRcU16V1E?oc=5)
+
+---
+
+### [La San Silvestre de Villena cumple 20 años y correrá por Luca, un niño con síndrome de Sanfilippo C: «Todos seremos Luca»](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1VXS2RRTGRMU0ppaFRTM1JubkpFc0oxVWQ4WGVLMFZtbzlOc1ZCYTFqS1U4ckFidWpXR1p2NC1kYTA3aEViSFJaRWwxRnByaV9OYTFKVzYzcVFtUXhPbDM2dnpvMDZyVVR5WUduTGpvUlJQaE1NaWdTQnZfdDROWGV5QVJfNW83TUxMZVM0a1BuNVZkaWFOalJ4OVZXbzQ?oc=5)
+
+2026-12-22
+
+Fuente: [Tododisca](https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1VXS2RRTGRMU0ppaFRTM1JubkpFc0oxVWQ4WGVLMFZtbzlOc1ZCYTFqS1U4ckFidWpXR1p2NC1kYTA3aEViSFJaRWwxRnByaV9OYTFKVzYzcVFtUXhPbDM2dnpvMDZyVVR5WUduTGpvUlJQaE1NaWdTQnZfdDROWGV5QVJfNW83TUxMZVM0a1BuNVZkaWFOalJ4OVZXbzQ?oc=5)
 
 ---
 

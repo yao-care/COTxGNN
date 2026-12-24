@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 35 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 37 noticias, 2 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>35 noticias</strong> y 2 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>37 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (37)
+
+### [Salud para todos: Diferencia entre el VIH y el SIDA en el marco del Día Mundial del SIDA - La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
+
+2026-12-24
+
+Fuente: [La Jornada Morelos](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFVwZS01c1UteGJPOUcyRE12aW80WHNpOFlCS1NWaGpXLVFBeVU3MFNvR284amhXQ08zS1JXNlM2cXh4Y2t2X2dmbzlvbFFVYUZmU3BTRTJidkw3MDBJRUdla2JybTQ0Tk9ldmtIVGtsRnBOVkd1VGpWcTJnODcyWDhpSFJsem1HeFRIaVZucUdzclZQOE53NkJBRGZDcERXa0lBLWg1dlJsSzFXWjRrMHNqbUJSX1J3UUVJMWdQTmhfU1J1TWVZ?oc=5)
+
+---
+
+### [UNAB y Hospital Barros Luco conmemoraron Día Mundial del Sida - Noticias UNAB](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTg0ZXY0SWxqNFRydi1rekdjd3BJX2lfc3VzczVneEhvYkswMVVTQ0UwWnZKejVNeklRSUFwWnotM2VQRVhIR1VFOEpmTzBBMkJhM002dDJYZXNtaEU3bXoyQi1GZEJSMU9GLU12MVRnTk1nVWd3bmtYTWpfYjB0WmJqRklZQnZzaG1mVHcydVZSYUJFb1l3R1hIRXNVTjNvOGE0VnVRWk5MaXR6SHdKd01NeXQtLV9tUi0xeWxOVFdfTjZmMUxzMmR1Zi1RRDc1WlNzUng3RQ?oc=5)
+
+2026-12-23
+
+Fuente: [Noticias UNAB](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQTg0ZXY0SWxqNFRydi1rekdjd3BJX2lfc3VzczVneEhvYkswMVVTQ0UwWnZKejVNeklRSUFwWnotM2VQRVhIR1VFOEpmTzBBMkJhM002dDJYZXNtaEU3bXoyQi1GZEJSMU9GLU12MVRnTk1nVWd3bmtYTWpfYjB0WmJqRklZQnZzaG1mVHcydVZSYUJFb1l3R1hIRXNVTjNvOGE0VnVRWk5MaXR6SHdKd01NeXQtLV9tUi0xeWxOVFdfTjZmMUxzMmR1Zi1RRDc1WlNzUng3RQ?oc=5)
+
+---
 
 ### [Celecoxib refuerza la eficacia antidepresiva del escitalopram en pacientes con sida - IM Médico](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXk4RmFES2JNc29FeEc3ejAta0FPelJnSnZtNjZudFM4dlZsVGNoR3ZQWG1rekVteldGMGRYYk1NNkRoZ1NzS2FnY0VPVnBkTGUyTTFkQWc4b1haVlA3bExXdm9Xb3g0SHBHNEVROHItMjFiNUJ0cWxxUlVDTFBsS25ENmM0enVMQlcxTm01LWpNaHByZ3BFclg2ZUh4V1lxRmE3Q1pGYTlmSnZDbENnZWlfZTVqRTdfTjBkUG9wS2RrN03SAb4BQVVfeXFMTk5OSlJDRjRseEhHZ1lzS3NQdGo1a011T3N1ZW4xUllVekFZUWFyS19Ba1BmOXNkc0wtVDRXLXM4Z2NUSWVFWVZQU3FxRlJSaVJkSk5LbGhRc09XYmVqTVNpRG1oSnVkbU1LUl9vTDdac0k0RHBqZEttRGhYeDBoZmxpaWVTellvbXFpRnRDVkNvX0RYYmZtN0V4REh2WHo3bnZKdGI1ZzRvaGpRcjIwTElwQjltdlI3RUF6VjN2QQ?oc=5)
 

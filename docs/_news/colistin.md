@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Colistin. 10 indicaciones predichas."
 permalink: /news/colistin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 ---
 
 # Noticias sobre Colistin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Colistin?">
-<strong>Colistin</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Colistin</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Colistin con las úl
 <p><a href="{{ '/drugs/colistin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (6)
+
+### [HRA incorpora nueva técnica quirúrgica para la sinusitis crónica](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
+
+2026-12-24 <span class="news-indication-tag">sinusitis crónica</span> <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis crónica” → indicación predicha «chronic rhinosinusitis» (L5); “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Jornada](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
+
+---
+
+### [Sinusitis persistente que no responde al tratamiento: ¿Cuándo es necesaria la cirugía?](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
+
+2026-12-23 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnVfRnY3d1h6bDVFQUU0QWZ2cThGeFZDaFhFN1JnYmdMLUExdXdsTjd3NnZaYmZ2cE82N0V3cnBod09WZ0hmdG9CZkxDa0xsbkswZ3Yya2N3LWpNS2pJTEdpVmJDSERTdDZaOGRvZzFuTnNreXVqN3dhSXFDcS03Wk1ucmh3blRQTnFHdlkwdlVlOUU?oc=5)
+
+---
 
 ### [Nuevos tratamientos buscan mejorar el control del asma grave y la sinusitis crónica - El Nacional - El diario de los lectores influyentes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVTRQMVdUNzFNWFoxVFBpb2xwcFo0Zi1nMWZCejA0bFdiaC10YV95ZkNBc1NVaXBGUGtfTjdlb2lkZndMb3h0emY2VzA0Sms4WWIxU0pIdm5XV09tVm9DbmJzYlBtcnlHMERjd2QwQ01WUV9zRnhLVXh0aUFHcjVvTVZRNEw5Q1QtQW02b0g0emdBaWd5M0JZaFJkZ0hBT05XQUM5NE9pU2ZVYjFiNzVqU0R4RzN0d9IBuwFBVV95cUxQcG04OFlZTzhtVEhWZHBEU09qYU9INzk3dGNYZ045VHhuVGx5bVByLWJOdFduOXU4LWpYSXBmT01PMWxlaHFRLU41TlNsc3JzQ01wT1RhUWdfaXhXOEZlamNwYVdkSnFUVjhYT3M3Mmp6MTlON190UUFQTkdNYUpzY19OUXZYYlhqNDBNeDR5MzRsek8yMHRkUEhjdW9NRlk3dTBRRl9oZGFCa0FuMkF5bzVZRmJoNTdyeUgw?oc=5)
 

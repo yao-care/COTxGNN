@@ -214,12 +214,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 44
+      "title": "Noticias sobre salmonela (salmonellosis)",
+      "count": 50
     },
     {
       "url": "/news/typhoid-fever/",
@@ -289,7 +289,7 @@
     {
       "url": "/news/ampicillin/",
       "title": "Noticias sobre Ampicillin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/conjunctivitis/",
@@ -299,7 +299,7 @@
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -1014,8 +1014,8 @@
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 44
+      "title": "Noticias sobre salmonela (salmonellosis)",
+      "count": 50
     },
     {
       "url": "/news/bronchitis/",
@@ -1025,17 +1025,17 @@
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
+      "count": 5
+    },
+    {
+      "url": "/news/chronic-rhinosinusitis/",
+      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
       "count": 3
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 3
-    },
-    {
-      "url": "/news/chronic-rhinosinusitis/",
-      "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 2
     }
   ],
   "/drugs/ciprofloxacin/": [
@@ -1305,17 +1305,17 @@
     {
       "url": "/news/colistin/",
       "title": "Noticias sobre Colistin",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cyclopentolate/": [
@@ -2272,22 +2272,22 @@
     {
       "url": "/news/imipenem/",
       "title": "Noticias sobre Imipenem",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/salmonellosis/",
-      "title": "Noticias sobre salmonelosis (salmonellosis)",
-      "count": 44
+      "title": "Noticias sobre salmonela (salmonellosis)",
+      "count": 50
     },
     {
       "url": "/news/sinusitis/",
       "title": "Noticias sobre sinusitis",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/chronic-rhinosinusitis/",
       "title": "Noticias sobre sinusitis crónica (chronic rhinosinusitis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/typhoid-fever/",
@@ -2340,7 +2340,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 38
+      "count": 39
     },
     {
       "url": "/news/headache-disorder/",
@@ -2349,8 +2349,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 15
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 16
     }
   ],
   "/drugs/indometacina/": [
@@ -2588,12 +2588,12 @@
     {
       "url": "/news/laronidase/",
       "title": "Noticias sobre Laronidase",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/sanfilippo-syndrome/",
       "title": "Noticias sobre síndrome de Sanfilippo (sanfilippo syndrome)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/larotrectinib/": [
@@ -2972,12 +2972,12 @@
     {
       "url": "/news/metocarbamol/",
       "title": "Noticias sobre Metocarbamol",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 15
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 16
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3779,12 +3779,12 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 15
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 16
     },
     {
       "url": "/news/fibromyalgia/",
@@ -4129,12 +4129,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 15
+      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
+      "count": 16
     },
     {
       "url": "/news/common-cold/",
@@ -4459,12 +4459,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 35
+      "count": 37
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -4476,12 +4476,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 36
+      "count": 38
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 35
+      "count": 37
     },
     {
       "url": "/news/vulvar-neoplasm/",
