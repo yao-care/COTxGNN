@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexmedetomidine. 5 indicaciones predichas."
 permalink: /news/dexmedetomidine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Dexmedetomidine
@@ -38,6 +38,36 @@ Esta página combina las indicaciones predichas por IA para Dexmedetomidine con 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
 
 ### [Jake Paul convierte su pelea navideña en un dolor de cabeza financiero de un millón de dólares para Floyd Mayweather - marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
 
@@ -506,36 +536,6 @@ Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
-
----
-
-### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
----
-
-### [¿Dolor de cabeza? Conoce las señales de alarma para buscar ayuda médica urgente](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
-2026-12-04 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
 
 ---
 

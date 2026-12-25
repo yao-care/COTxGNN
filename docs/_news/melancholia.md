@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melancolía (melancholia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melancolía (melancholia). 11 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melancolía (melancholia). 12 noticias, 1 medicamentos relacionados."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre melancolía (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melancolía (melancholia)?">
-<strong>melancolía (melancholia)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
+<strong>melancolía (melancholia)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «melancolía» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (12)
+
+### [La melancolía anticiclónica existe y tiene nombre: cómo el tiempo nublado afecta el humor de forma comprobada](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGFZZmY4cXA2Mlg1YnVlZWRqQ0xpS2YzcFJzYVE5RXZ6djNnOWc5Z2stVUFrSjJheVl6UmFFLW1FeFZ3U2lsd2NpLWN6MUNKdEgzTU40YUFrUnlEMGktamFyTjlMbkoyUXpqbHZNbUhYdi1lVGlGREdJOUhJdmhDajB6STBYbDZTUTV2ODFVRFQweEQ0X0hiSzJFdTZ0aG4tSkJuaE84V1hfUEF0TXFMNEFIYTJYUzAwOU5VbTNCU3o0dUNvbV9ldWRSdFJ5ZmgwVkQ3NnRZQjZYM1F2M3JvYmdyNi1Rc1I2cXVKbFl4NNIBigJBVV95cUxOazhyUXVUVjNlckNxOTViLTVUd3Z1QUMyY3RlMU0tVDhNTXZ4b2VpLTRyRnVLa3R0TTY4My1pMGVOVllyUXhLRXFtcFd0UnRpanVjZVB6RVpFcEZKaURFbmV6MFVacTQwSy12Q2QxTDZMSGVyd3lFdjdrZ1FDSUNyWmxlYnJxVndZOTdVZkpaaGdlSGdUSzM0MVkyRjI3OUlLQWk0Qm1uR3ZKZXl6Rm9ibzFZRHV1RlJDM0I3VDlsT0xSbEpQWEwxZ290ZnV5SUVsdlI1UHlFU1Fvd3VZYUhraEFqVW50SFlESnpwYVNIZUZHSS1vZi1mUmFfb2xYcXdPT1Q4aU15V216Zw?oc=5)
+
+2026-12-25
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGFZZmY4cXA2Mlg1YnVlZWRqQ0xpS2YzcFJzYVE5RXZ6djNnOWc5Z2stVUFrSjJheVl6UmFFLW1FeFZ3U2lsd2NpLWN6MUNKdEgzTU40YUFrUnlEMGktamFyTjlMbkoyUXpqbHZNbUhYdi1lVGlGREdJOUhJdmhDajB6STBYbDZTUTV2ODFVRFQweEQ0X0hiSzJFdTZ0aG4tSkJuaE84V1hfUEF0TXFMNEFIYTJYUzAwOU5VbTNCU3o0dUNvbV9ldWRSdFJ5ZmgwVkQ3NnRZQjZYM1F2M3JvYmdyNi1Rc1I2cXVKbFl4NNIBigJBVV95cUxOazhyUXVUVjNlckNxOTViLTVUd3Z1QUMyY3RlMU0tVDhNTXZ4b2VpLTRyRnVLa3R0TTY4My1pMGVOVllyUXhLRXFtcFd0UnRpanVjZVB6RVpFcEZKaURFbmV6MFVacTQwSy12Q2QxTDZMSGVyd3lFdjdrZ1FDSUNyWmxlYnJxVndZOTdVZkpaaGdlSGdUSzM0MVkyRjI3OUlLQWk0Qm1uR3ZKZXl6Rm9ibzFZRHV1RlJDM0I3VDlsT0xSbEpQWEwxZ290ZnV5SUVsdlI1UHlFU1Fvd3VZYUhraEFqVW50SFlESnpwYVNIZUZHSS1vZi1mUmFfb2xYcXdPT1Q4aU15V216Zw?oc=5)
+
+---
 
 ### [José Mauricio: la melancolía capitalina y el milagro de la seda en el olvido - Burladero TV](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPREtVUDRQMW1LZFBfS1A5TzAzRzlFVWhHcjZMVjRhRlZvelRRYVlBNWlRNHdOMTM4OTB2dFljV1FFOU5kbHJwNWItNXRHRUdtVkpyVW0yRklKbXRNbEVYSEFEeEdtNUpvNW5YRUVHZkxxUXNsMkE5SlQtSExYeGdYQndtcXdlNlEwRWVleVlEeVBfNXZlS0laTlNhZXlpbk1XbVJqODVCazdsNUdORklEVjd6NmYzVjdfZVZEd08zSjlzRW5UNE1pdzlsVWlxLVFDVmw4S3VhdU1rZll4TkJTLTNaMnc0NWFu?oc=5)
 

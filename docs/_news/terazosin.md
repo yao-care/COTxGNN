@@ -44,6 +44,36 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 
 ## Noticias relacionadas (50)
 
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
+
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
@@ -511,36 +541,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
-
----
-
-### [La promesa turca contra la calvicie que encendió las alarmas del Ministerio de Salud de Panamá](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEdDd25ybUNpNmktbkVpdlc3cEtMQUY1M1U2d1BrMEJMSGtlRmg0VEx4aU40ZmtrUXZmdHZJb1d5MGRQNzNCSUF1TkJWRk5TRmxaa2ZXeFNGeWtvUzhkMGsyQjZvMk91Y2NyLU5RNC00T3FtcFh2cXRhd1NkVFlPZHAyYzh5dGJ3U0JvLWR4Z3ExcEY3am5UOVNuYlNsV2ZlM1hSTThGeHd6S1pmZVRiLWw4NXVWaWpPRDNXR0dqaUlaRGZLN0FGUWhteXZfSjR1elZz0gHuAUFVX3lxTE45aWh0cnYyUmpxV1pYbC1wdDlFcTlnaVR3bkVmYTItdVpuM2lQVnhzY0VRTktQcGUwTE1hVkxPZVRKc1NYNk9RV2tlOFRKNno0cFVWWVFMYWNMaFFnT0NHdlVqSWo1QVoxOERtSFJ2NFFrdUtSQ2xhZVExcFhFSWVZM1R4VmtnRG9tNnIwRWEzbDlGbmM1d2k4dzQ1djZDbFFsWkhqQUwyNF9zek1vdzZwSkUtblU1QldyTUd5QXdJemxYTGJvVmZUNnBSc3ZvSVFGaWdnQWFkTFRCLVljM0xKaXhZcl9TVFlrUmhHR2c?oc=5)
-
-2026-12-05 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEdDd25ybUNpNmktbkVpdlc3cEtMQUY1M1U2d1BrMEJMSGtlRmg0VEx4aU40ZmtrUXZmdHZJb1d5MGRQNzNCSUF1TkJWRk5TRmxaa2ZXeFNGeWtvUzhkMGsyQjZvMk91Y2NyLU5RNC00T3FtcFh2cXRhd1NkVFlPZHAyYzh5dGJ3U0JvLWR4Z3ExcEY3am5UOVNuYlNsV2ZlM1hSTThGeHd6S1pmZVRiLWw4NXVWaWpPRDNXR0dqaUlaRGZLN0FGUWhteXZfSjR1elZz0gHuAUFVX3lxTE45aWh0cnYyUmpxV1pYbC1wdDlFcTlnaVR3bkVmYTItdVpuM2lQVnhzY0VRTktQcGUwTE1hVkxPZVRKc1NYNk9RV2tlOFRKNno0cFVWWVFMYWNMaFFnT0NHdlVqSWo1QVoxOERtSFJ2NFFrdUtSQ2xhZVExcFhFSWVZM1R4VmtnRG9tNnIwRWEzbDlGbmM1d2k4dzQ1djZDbFFsWkhqQUwyNF9zek1vdzZwSkUtblU1QldyTUd5QXdJemxYTGJvVmZUNnBSc3ZvSVFGaWdnQWFkTFRCLVljM0xKaXhZcl9TVFlrUmhHR2c?oc=5)
-
----
-
-### [¿El gel causa calvicie o reseca el cabello? 4 Mitos y verdades sobre su uso - Diario del Sur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVREN2t2bHZyT0lCdnBpX29RMnQ0c1V4NGpMOE5oVC1KRHJETzlxWkVDU29vNkJoMjdxY0FRVzl4aTZoWmI0eWZ1RlhaRGc2N01OYmU2WHlnazlEbncxVGRBcm1uVV9mUDFlVjFEeWxjeFpnbE84aGk1d3RZektMNy05Zm1fMWlpY3BjelZMWi1NWFAtZ2RiVmJNM2l1cnpDNGNwOTQ4bGRtZGhKT0luSHVEakc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Diario del Sur](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMVREN2t2bHZyT0lCdnBpX29RMnQ0c1V4NGpMOE5oVC1KRHJETzlxWkVDU29vNkJoMjdxY0FRVzl4aTZoWmI0eWZ1RlhaRGc2N01OYmU2WHlnazlEbncxVGRBcm1uVV9mUDFlVjFEeWxjeFpnbE84aGk1d3RZektMNy05Zm1fMWlpY3BjelZMWi1NWFAtZ2RiVmJNM2l1cnpDNGNwOTQ4bGRtZGhKT0luSHVEakc?oc=5)
-
----
-
-### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
 
 ---
 

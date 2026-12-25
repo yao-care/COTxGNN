@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 29 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 30 noticias, 1 medicamentos relacionados."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre cáncer de vejiga (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de vejiga (urinary bladder carcinoma)?">
-<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>29 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>30 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de vejiga» y
 </ul>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
 
 ### [Acción de Relmada sube tras solicitud IND para cáncer de vejiga - Investing.com México - Finanzas, Bolsa y Forex](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUN0RWVDaDBfODhkQ3lUQldTUGppT0xldHdzMEp3MFRaTTltelZ0elh2SnZxRnEzY3BNSUxOY28wc0hweFAzS1hLdFZ5NWZ5U1Q3WWJ1V2E2VWZJY3VMZFloZzVQTjh0c3IzUlpJZnBBRmcwQ2dpRm9kRGJsUWpSb1pyZkZIb2VLbUxldmNtT0htVi11MlhwUkdaOXZ3aldGeWFKRGFQQ3lQV25laTN3cEU4eXFkVk5kR1c4?oc=5)
 
@@ -53,6 +53,14 @@ Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi0gFBVV9
 2026-12-23
 
 Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2tTU2cwZVYzWmw2YWwzVUFVS0I2SjRLMGRlNkxaWlVSQUt0QmItLTdrSmxEQS1XcG44eFlQelZvdEszZDVydjNsTkxfOXhjQnhNMXp6YzM3SEhVMWh4cUhtZFRONEZZUVZieG54MVhVbGxnU0RueUtSWmVUWEstN0NEWDhBd0RxVXdiMVZLWGNjOFoyMG9Qa2h3ZUh4N2pMbWZBMHd4VWg2M2NNZkF3dFNzQ3ZlcjkxOW5KUTh3N0JTMnRrTTltM1ZkcWdPelk2?oc=5)
+
+---
+
+### [Datos clave: Moderna obtiene revisión para tratamiento del melanoma, registra resultados positivos de fase 3 y presenta novedades sobre cáncer de vejiga, mieloma y la UE](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqLXVqV3c4QUdlT1JZdHd0XzhRSUZKc1ZRd1d2RXNZNGxHbGU3cGgtNC02YWFzQnpfOFVVWGxpWWJYamdzTXg4SzRzVTdQOWU2Q3lteWpkb04zMWlvRllnbF9FUUh6SmViNGlR?oc=5)
+
+2026-12-23
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqLXVqV3c4QUdlT1JZdHd0XzhRSUZKc1ZRd1d2RXNZNGxHbGU3cGgtNC02YWFzQnpfOFVVWGxpWWJYamdzTXg4SzRzVTdQOWU2Q3lteWpkb04zMWlvRllnbF9FUUh6SmViNGlR?oc=5)
 
 ---
 

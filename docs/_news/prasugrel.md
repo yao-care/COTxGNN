@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Prasugrel
@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
 
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
@@ -510,36 +540,6 @@ Fuente: [Mendoza Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXlM
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRUZVTENvX1p2Smd5Y2tseE5ZVHNqSjBNLW9TeXZEdkRaQXlDeFRuV3FveE9aT2cwOVJZUk9IejJndk95LWFKSmM1OFliOTM0amZrWUxUZ9IBUEFVX3lxTE5CVEY5bVE2Wi1fcnRoWDhZYUsxTWRhRHp0bnh5RlhVdThuekxQVndMMnJwUFktek1RNEVLV1ZVS1B2aVNzaXR0aE9oWngtVi1y?oc=5)
-
----
-
-### [La lepra en Argentina: mitos, contagio y tratamiento actual - Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1c3d28xc1ZoNnBEcnlUcFMxanVZZnQ0cXdRWnJmQmxUR1U3Q2JXQmxoRVBmQkFENmZGQXI4MVludW9HemtCdDVvT0szWWEwZFFaYXZtN3lGRjBVa2NocUJqU0QyUkdwRTNlUDhKVE8yamwxTEQwbjFlSFltcEtNcExGRndkaWZLNE5YZ0Fjd1hfVTg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Radio Buenos Aires AM 1350](https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1c3d28xc1ZoNnBEcnlUcFMxanVZZnQ0cXdRWnJmQmxUR1U3Q2JXQmxoRVBmQkFENmZGQXI4MVludW9HemtCdDVvT0szWWEwZFFaYXZtN3lGRjBVa2NocUJqU0QyUkdwRTNlUDhKVE8yamwxTEQwbjFlSFltcEtNcExGRndkaWZLNE5YZ0Fjd1hfVTg?oc=5)
-
----
-
-### [Copa Libertadores: la Lepra se esperanza con la chance grande de entrar a la fase de grupos - Mendoza Today](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93R2plRmZWRUlMbHF4YTFDYjVVNktUeFc4ejBWRGt2RVE5cUtna0tZaVNEb0loMHVhMk1fUmQtMXFZQjhURThXZjI2MGViMHVGYlBoSmN4T3ZxV2F2bmfSAVdBVV95cUxQeU1XR0lyU1dQZWlGZXhVWVc4UVJfZjFvTmJ4c0hTV1JEYXNoRW83a1EtNG4zUllFUk1ITVd6Ni04YjJ6WE9LVDFPemJrT0JIUGl4ZjFQR2c?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93R2plRmZWRUlMbHF4YTFDYjVVNktUeFc4ejBWRGt2RVE5cUtna0tZaVNEb0loMHVhMk1fUmQtMXFZQjhURThXZjI2MGViMHVGYlBoSmN4T3ZxV2F2bmfSAVdBVV95cUxQeU1XR0lyU1dQZWlGZXhVWVc4UVJfZjFvTmJ4c0hTV1JEYXNoRW83a1EtNG4zUllFUk1ITVd6Ni04YjJ6WE9LVDFPemJrT0JIUGl4ZjFQR2c?oc=5)
-
----
-
-### [Atlas tocó la puerta de la Lepra: la oferta formal por Matías Fernández, figura de Independiente Rivadavia - Mendoza Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGY0SUpwSXdwWHVfM3VLWWthc3dWalRkX2Q0OUtCQ3I3MTdNNzZBdU5OS2ZCUXhqX0wxX3NmQnpiR3B6c3o3SlQ0TVlFNVZfVVI2ODAyWlVsaE1nSzhxalRCR21oYUhCMW9mNWxiWS10bjdRdV9fdVRrWW9VQXJ1aDUwS29FSExaSUZ2UXl3V2dKdldIZUFRTWJpV3kzbEJmcDBJRDNoelRNMmFibmZoVDhoN1lpaFZ6WFJCQ0pwT2p1VnRXNWVYU3lqWFJ6ZlQ5WENUd2pKUTBwd9IB0wFBVV95cUxOV0VEbVJDTTNXYUttNFR4clhjb01FWEpwOU5sQzNCR2tRMTh1Zkd5bXIzLThtc0FzU2pzMnRSX3FiQVl5TkpGeTVuUDhRWjlfUGlGTEdBbUg0dnZWbUlhMXJ3Q1dzMFg5d3JxbTF0dVlWakVLWHc0TzFvQU9pT1V1bW5KLVZ3ZktaZmdlLW5EMDd3Q1NvcHd3MWtlOF9rMllBWXdtaWtrM1Q1YUVIak82MlBKSDR2MzZLY3NEWU1SLThrU3ZUYWZtbk9NSkc4SHp2Z2dz?oc=5)
-
-2026-12-08 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGY0SUpwSXdwWHVfM3VLWWthc3dWalRkX2Q0OUtCQ3I3MTdNNzZBdU5OS2ZCUXhqX0wxX3NmQnpiR3B6c3o3SlQ0TVlFNVZfVVI2ODAyWlVsaE1nSzhxalRCR21oYUhCMW9mNWxiWS10bjdRdV9fdVRrWW9VQXJ1aDUwS29FSExaSUZ2UXl3V2dKdldIZUFRTWJpV3kzbEJmcDBJRDNoelRNMmFibmZoVDhoN1lpaFZ6WFJCQ0pwT2p1VnRXNWVYU3lqWFJ6ZlQ5WENUd2pKUTBwd9IB0wFBVV95cUxOV0VEbVJDTTNXYUttNFR4clhjb01FWEpwOU5sQzNCR2tRMTh1Zkd5bXIzLThtc0FzU2pzMnRSX3FiQVl5TkpGeTVuUDhRWjlfUGlGTEdBbUg0dnZWbUlhMXJ3Q1dzMFg5d3JxbTF0dVlWakVLWHc0TzFvQU9pT1V1bW5KLVZ3ZktaZmdlLW5EMDd3Q1NvcHd3MWtlOF9rMllBWXdtaWtrM1Q1YUVIak82MlBKSDR2MzZLY3NEWU1SLThrU3ZUYWZtbk9NSkc4SHp2Z2dz?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 26 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 27 noticias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>26 noticias</strong> y 1 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [La FDA da aprobación acelerada a Zenddmya para el mieloma múltiple tras tres líneas de tratamiento](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dUpnSkE4TXVOVkx3a1RyYUxlLVlqNm9wVWQ5b19ZOVoyRS1ZTXRSSXF0OHhhUmxLX1RJR0t4S0k1RUFUWkJmQ2NrY2dCY19OeGs0ZndDVlBtV3ZCeElXUlpR?oc=5)
+
+2026-12-24
+
+Fuente: [https://fomoera.com/](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15dUpnSkE4TXVOVkx3a1RyYUxlLVlqNm9wVWQ5b19ZOVoyRS1ZTXRSSXF0OHhhUmxLX1RJR0t4S0k1RUFUWkJmQ2NrY2dCY19OeGs0ZndDVlBtV3ZCeElXUlpR?oc=5)
+
+---
 
 ### [Sin perder de vista la "diana": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple - Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
 

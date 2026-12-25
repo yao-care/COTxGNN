@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Alverine
@@ -42,6 +42,46 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La melancolía anticiclónica existe y tiene nombre: cómo el tiempo nublado afecta el humor de forma comprobada](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGFZZmY4cXA2Mlg1YnVlZWRqQ0xpS2YzcFJzYVE5RXZ6djNnOWc5Z2stVUFrSjJheVl6UmFFLW1FeFZ3U2lsd2NpLWN6MUNKdEgzTU40YUFrUnlEMGktamFyTjlMbkoyUXpqbHZNbUhYdi1lVGlGREdJOUhJdmhDajB6STBYbDZTUTV2ODFVRFQweEQ0X0hiSzJFdTZ0aG4tSkJuaE84V1hfUEF0TXFMNEFIYTJYUzAwOU5VbTNCU3o0dUNvbV9ldWRSdFJ5ZmgwVkQ3NnRZQjZYM1F2M3JvYmdyNi1Rc1I2cXVKbFl4NNIBigJBVV95cUxOazhyUXVUVjNlckNxOTViLTVUd3Z1QUMyY3RlMU0tVDhNTXZ4b2VpLTRyRnVLa3R0TTY4My1pMGVOVllyUXhLRXFtcFd0UnRpanVjZVB6RVpFcEZKaURFbmV6MFVacTQwSy12Q2QxTDZMSGVyd3lFdjdrZ1FDSUNyWmxlYnJxVndZOTdVZkpaaGdlSGdUSzM0MVkyRjI3OUlLQWk0Qm1uR3ZKZXl6Rm9ibzFZRHV1RlJDM0I3VDlsT0xSbEpQWEwxZ290ZnV5SUVsdlI1UHlFU1Fvd3VZYUhraEFqVW50SFlESnpwYVNIZUZHSS1vZi1mUmFfb2xYcXdPT1Q4aU15V216Zw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGFZZmY4cXA2Mlg1YnVlZWRqQ0xpS2YzcFJzYVE5RXZ6djNnOWc5Z2stVUFrSjJheVl6UmFFLW1FeFZ3U2lsd2NpLWN6MUNKdEgzTU40YUFrUnlEMGktamFyTjlMbkoyUXpqbHZNbUhYdi1lVGlGREdJOUhJdmhDajB6STBYbDZTUTV2ODFVRFQweEQ0X0hiSzJFdTZ0aG4tSkJuaE84V1hfUEF0TXFMNEFIYTJYUzAwOU5VbTNCU3o0dUNvbV9ldWRSdFJ5ZmgwVkQ3NnRZQjZYM1F2M3JvYmdyNi1Rc1I2cXVKbFl4NNIBigJBVV95cUxOazhyUXVUVjNlckNxOTViLTVUd3Z1QUMyY3RlMU0tVDhNTXZ4b2VpLTRyRnVLa3R0TTY4My1pMGVOVllyUXhLRXFtcFd0UnRpanVjZVB6RVpFcEZKaURFbmV6MFVacTQwSy12Q2QxTDZMSGVyd3lFdjdrZ1FDSUNyWmxlYnJxVndZOTdVZkpaaGdlSGdUSzM0MVkyRjI3OUlLQWk0Qm1uR3ZKZXl6Rm9ibzFZRHV1RlJDM0I3VDlsT0xSbEpQWEwxZ290ZnV5SUVsdlI1UHlFU1Fvd3VZYUhraEFqVW50SFlESnpwYVNIZUZHSS1vZi1mUmFfb2xYcXdPT1Q4aU15V216Zw?oc=5)
+
+---
+
+### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+2026-12-25 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
+
+---
+
+### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [Herramienta digital para identificar migraña](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
 
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
@@ -500,46 +540,6 @@ Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTd
 <span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
 
 Fuente: [Metaltrip](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmozRWl5SF9XNWVwTl91bl9TSFlxU0hYYXdDUFFFS2VZWVdQUWlOTHY1WFpRN1NDSWZ3TjAtMzFCVV9MYk5JOHI3NVRPb1dDbGxNbnh4bHZZWENHVlBKUUZWSFlpOHVURWxtdzdnYzNEN0tVMUtzQmhUYjI2T09sZklSYm1QRngyRXE5blpPanFCTEtZX3VTWHo2RWh5WUd6VFl1UFdwLWFxMzd3MHA4QlJRdUtjV1hBSUY5dzdXSXNDU1R4cnFEOVFnN1plN2s2NUY4dlpDMDZhLWFUVlgyN2QwUDhKckE?oc=5)
-
----
-
-### [El poso de tristeza y melancolía de Conchita en 'Madurar' y el símil con el goteo que hace surco en el alma cuando dejamos de priorizarnos - Cadena 100](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc25mNVE1bWJPUXBydEZyZ2lSMm9tYUdNeS1pWThJaFN1aThUSWRkTDh3NTM2QmJWdkkzQzlSQ0dGb2hkTjVmVnF0WGpIWktDbTM2X2oxY0c5RzRJbGFiaWtzTXJ4OS1JMlp6alpGQzVLTjNNSHFieDUwY195VE4xaHJHQ0NCTGJBQWtnOUtPMUxmcHp4bWxSOHpOVS1ZM0pVZ0RZbHBZMjBYQU1qVncwWDJtMFNrdTdJUm5sTlJWOU84MDQ5aEFxZ0JGQW1FZjg2dFNtYWJCSlZSMjA2YlI0Q9IB5gFBVV95cUxOYk91SjJqaFBaTVNCWlpBXzYwYzFmb0pvdGFKak9kdjNLd3pGUk8tN3ZvTHpBSUV2bHV0WWhnS2Nlb0pfeEtBOGlXS3hZeWFtOHlfVy1XVDhqcHV5eVJ6VW5sd0h3cFlwV1pqM0tUTktTMXBZQUVWem9VZlhXRGhKbjQzQnFsUmUzUmhVcXZLcTctUzdzZ0UwRmlwLXA2WU80bG5TNE1oaklHWDE5NExDLTU4ZXU0X3p5VUZxQ1d4SER3ZWhwbEFQWC0xckhxN2RlT1NVeDlhcm0wYjU3NWIxODQwa253UQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [Cadena 100](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc25mNVE1bWJPUXBydEZyZ2lSMm9tYUdNeS1pWThJaFN1aThUSWRkTDh3NTM2QmJWdkkzQzlSQ0dGb2hkTjVmVnF0WGpIWktDbTM2X2oxY0c5RzRJbGFiaWtzTXJ4OS1JMlp6alpGQzVLTjNNSHFieDUwY195VE4xaHJHQ0NCTGJBQWtnOUtPMUxmcHp4bWxSOHpOVS1ZM0pVZ0RZbHBZMjBYQU1qVncwWDJtMFNrdTdJUm5sTlJWOU84MDQ5aEFxZ0JGQW1FZjg2dFNtYWJCSlZSMjA2YlI0Q9IB5gFBVV95cUxOYk91SjJqaFBaTVNCWlpBXzYwYzFmb0pvdGFKak9kdjNLd3pGUk8tN3ZvTHpBSUV2bHV0WWhnS2Nlb0pfeEtBOGlXS3hZeWFtOHlfVy1XVDhqcHV5eVJ6VW5sd0h3cFlwV1pqM0tUTktTMXBZQUVWem9VZlhXRGhKbjQzQnFsUmUzUmhVcXZLcTctUzdzZ0UwRmlwLXA2WU80bG5TNE1oaklHWDE5NExDLTU4ZXU0X3p5VUZxQ1d4SER3ZWhwbEFQWC0xckhxN2RlT1NVeDlhcm0wYjU3NWIxODQwa253UQ?oc=5)
-
----
-
-### [Colombia registró 1,4 millones de atenciones por migraña en 2024 - HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMingFBVV95cUxPSUZMMk1mYkllaXl5V0xINzF1NGxLZTlPbUx2ODFCdjFWSDhQWHZRWDdnZVUtVm54WXRMTEZLZFlWRWNJZGdpbU8yNnBXcjU3OV9HUHlkMGhzVGZtNVFNeFN2Znd0XzNYbm5jVnI2eTF6MFFYOFNSVjFVOHVMOHRwWDVSSWM4ak5VNHZGUGd3RHFCR0dPZVk2aXBfb1BOZw?oc=5)
-
----
-
-### [Melancolía de Constantinopla - La Vanguardia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFJ1NmZ0c3hLcXp4aGs5dkNyYzc5TXF3NmRvcHB2MkxHREdQcWtqTzRiaEhHODhLWmx5NW9TYktFMW9yNktUSDhDRGwxSlFucUMyb0xNOXNwRTZ2bGp3eHloQk9vUEdQcFIwaEl1aEdMaFQ1Q2dhNUUxR2ZWU1p0WUxQUkdrNDBhNzlQTzR30gGTAUFVX3lxTE9aTlBaT1pjczNlME5CZi1JQ3dXOUU2YlVBb1Rqc213MlBwZWI4UXl2MzhKb2ROQUJDSU9kOVFRYlBPQ3FFT2ZMQlh4ckd5NWVCUjNrQXJNbUliRlBrdGRvRkQ0TzdRYnJ4Zk82YnJqVGh1ZDRQNk5RUDhrTEdsYmtaX3Z1OHNvMU9ZOGVMSHFwQkpJRQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMijgFBVV95cUxQeFJ1NmZ0c3hLcXp4aGs5dkNyYzc5TXF3NmRvcHB2MkxHREdQcWtqTzRiaEhHODhLWmx5NW9TYktFMW9yNktUSDhDRGwxSlFucUMyb0xNOXNwRTZ2bGp3eHloQk9vUEdQcFIwaEl1aEdMaFQ1Q2dhNUUxR2ZWU1p0WUxQUkdrNDBhNzlQTzR30gGTAUFVX3lxTE9aTlBaT1pjczNlME5CZi1JQ3dXOUU2YlVBb1Rqc213MlBwZWI4UXl2MzhKb2ROQUJDSU9kOVFRYlBPQ3FFT2ZMQlh4ckd5NWVCUjNrQXJNbUliRlBrdGRvRkQ0TzdRYnJ4Zk82YnJqVGh1ZDRQNk5RUDhrTEdsYmtaX3Z1OHNvMU9ZOGVMSHFwQkpJRQ?oc=5)
-
----
-
-### [La melancolía de una derrota y la obligación de seguir - Diario Sabemos](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEtiUGU1YXUtbUxJNXF1eXg2N2hfOFM4VmpqM2MxSjF5b2ZVWXVGWDhhbElPVzFZOTN1ZzRwV3lVeExyY2I5V0tWcjRiejAwWjFGWWxxUjF0OVRnSkZOSmpPSURwQkdEZUlza0tKbXcybFkwTzBlUVNObTI1dnFVZVlDVXpaak44MHpvRGhCcVU?oc=5)
-
-2026-12-03 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [Diario Sabemos](https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEtiUGU1YXUtbUxJNXF1eXg2N2hfOFM4VmpqM2MxSjF5b2ZVWXVGWDhhbElPVzFZOTN1ZzRwV3lVeExyY2I5V0tWcjRiejAwWjFGWWxxUjF0OVRnSkZOSmpPSURwQkdEZUlza0tKbXcybFkwTzBlUVNObTI1dnFVZVlDVXpaak44MHpvRGhCcVU?oc=5)
 
 ---
 

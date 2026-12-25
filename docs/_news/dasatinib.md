@@ -43,6 +43,46 @@ Esta página combina las indicaciones predichas por IA para Dasatinib con las ú
 
 ## Noticias relacionadas (50)
 
+### [Un atlas de 2,5 millones de células tumorales podría anticipar el riesgo de metástasis en pacientes con cáncer de pulmón](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUI3bVR1Q2VscUxxQWswcVI4dktCNjFSWEcxOGc1M1prQlZwcV90b3M0STFlTzdDWExxUDlQQlZGdUJmVHpYaTdJa05KWUpMcFN1QkhWZHQwUHZYVkN0blRNYW9NZERpVGxTOTJjLXU2c2tsa1VaWHpDeDhjZjVhNDhLS0xzZWtCenlKRWJkWEQ4QW1TRmhoZGRGNklJQnZ0bW9mb1VoSzdXbHpYdGk4TzZpWmxiQzFBaVd1Q0hTWmh4YzRFSzNHd051NVpUZ0JJejFCa0hTVlFQTVVCT0tWbVVaeUxDbkRvQVJRWTdhVmItcTdFUWFSTVJUNWZSd9IBmAJBVV95cUxOV05IdWNJR3JQbHpYS2REVHJrVmM5R3piRlZvUGlZVWlMVnFfckZhNXhTQlFrV1lRMmJFOUdCZ0ZkYmZUbkFCUnVZZ2h5S0ZNODJTeE9YVThIU2dqZW02UU52dEhNWTI4Z25IX2xrN0Y1NjB1endzUmZpVzNVclh2bC1iMGhjQ01nTXhsd3RTdVowN2V0YzJ3SXZtOUZGVmxERE93WXhvUGFLeFRfRlNIYmF3YVZGd212OWpHTl9mc1VfZmJQTTFHRWxZYjdOaW50UHI4RG5sXzVTV0ZhSlJxM24zbUhfUktFbUtybWxSSGxicHdyd0k0U0hEd2tYMzV4eUtRT2JaSHhxMEg1cWplR0t6MGxuY0Jr?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUI3bVR1Q2VscUxxQWswcVI4dktCNjFSWEcxOGc1M1prQlZwcV90b3M0STFlTzdDWExxUDlQQlZGdUJmVHpYaTdJa05KWUpMcFN1QkhWZHQwUHZYVkN0blRNYW9NZERpVGxTOTJjLXU2c2tsa1VaWHpDeDhjZjVhNDhLS0xzZWtCenlKRWJkWEQ4QW1TRmhoZGRGNklJQnZ0bW9mb1VoSzdXbHpYdGk4TzZpWmxiQzFBaVd1Q0hTWmh4YzRFSzNHd051NVpUZ0JJejFCa0hTVlFQTVVCT0tWbVVaeUxDbkRvQVJRWTdhVmItcTdFUWFSTVJUNWZSd9IBmAJBVV95cUxOV05IdWNJR3JQbHpYS2REVHJrVmM5R3piRlZvUGlZVWlMVnFfckZhNXhTQlFrV1lRMmJFOUdCZ0ZkYmZUbkFCUnVZZ2h5S0ZNODJTeE9YVThIU2dqZW02UU52dEhNWTI4Z25IX2xrN0Y1NjB1endzUmZpVzNVclh2bC1iMGhjQ01nTXhsd3RTdVowN2V0YzJ3SXZtOUZGVmxERE93WXhvUGFLeFRfRlNIYmF3YVZGd212OWpHTl9mc1VfZmJQTTFHRWxZYjdOaW50UHI4RG5sXzVTV0ZhSlJxM24zbUhfUktFbUtybWxSSGxicHdyd0k0U0hEd2tYMzV4eUtRT2JaSHhxMEg1cWplR0t6MGxuY0Jr?oc=5)
+
+---
+
+### [Miriam González crea un laboratorio virtual de IA para investigar su cáncer - Jetss Latam](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnA5Wk9XVEkxUi1hYm12LUtjdWEyOFVuaTFZckVLejJJeDFqUzdWZ2oycVkwbk9OSk5weV9HM0RvcVJIME5Va091WjBadnFWVk9DQVY1bnRON0lwOEJRU1dtYWNpUkg5UlNnUzRISDhDOEM2akxDSlRQU1RYaWNDTFJJY3poZlBQUkJMNnBGODdIMnl5RU9Cak1oRDhyb2h0c3lrWXJOWTdEc1Jv?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Jetss Latam](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnA5Wk9XVEkxUi1hYm12LUtjdWEyOFVuaTFZckVLejJJeDFqUzdWZ2oycVkwbk9OSk5weV9HM0RvcVJIME5Va091WjBadnFWVk9DQVY1bnRON0lwOEJRU1dtYWNpUkg5UlNnUzRISDhDOEM2akxDSlRQU1RYaWNDTFJJY3poZlBQUkJMNnBGODdIMnl5RU9Cak1oRDhyb2h0c3lrWXJOWTdEc1Jv?oc=5)
+
+---
+
+### [Miriam González, la ingeniera que investiga su cáncer con IA: "Más que más fuerte, me ha hecho más hábil"](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjhzMXdzTXd1VUdRWlNQOG1CaG5EV3pyNC0tWkYyVGM0aWhZazRudERIZDdTbFlHQVEwY1l0b0REYlp5dFZ5MmlkUEszMzRSdkV1Y2FlNWYtdzhRamRYTUZQS082Mm83ZWo3TFRzVlhxbHBkMFZ6OHZsZzNMVDkzenBCU2VwbTNMNG9FVmtEQmlJdlM1YkZKclV6ZlNlMGgtdXRSTDlGZkpuS2FYd3ZpZTNoX0lSNWZ6dW8w?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [RTVE.es](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjhzMXdzTXd1VUdRWlNQOG1CaG5EV3pyNC0tWkYyVGM0aWhZazRudERIZDdTbFlHQVEwY1l0b0REYlp5dFZ5MmlkUEszMzRSdkV1Y2FlNWYtdzhRamRYTUZQS082Mm83ZWo3TFRzVlhxbHBkMFZ6OHZsZzNMVDkzenBCU2VwbTNMNG9FVmtEQmlJdlM1YkZKclV6ZlNlMGgtdXRSTDlGZkpuS2FYd3ZpZTNoX0lSNWZ6dW8w?oc=5)
+
+---
+
+### [Tras presentar heces con sangre, a un joven de 17 años se le diagnosticó cáncer de recto.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPREFVbzI5LUUzUmNFRHNWX1l5WEhXUWZUbWJCVVExX3RFd3hCRGpncHRCTXd6UzZodWRCRzd3NmFLLTctVmJEVnBGVEx3WnU2WFlrdmxKdnlnV3lWMG82dWRZZXhGaGh0OG9ETHk5UHlFZDFKblZ0blJoS1V2RlJjRTc3ZEljUXRtWlRwTW1sRXQzNW8?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPREFVbzI5LUUzUmNFRHNWX1l5WEhXUWZUbWJCVVExX3RFd3hCRGpncHRCTXd6UzZodWRCRzd3NmFLLTctVmJEVnBGVEx3WnU2WFlrdmxKdnlnV3lWMG82dWRZZXhGaGh0OG9ETHk5UHlFZDFKblZ0blJoS1V2RlJjRTc3ZEljUXRtWlRwTW1sRXQzNW8?oc=5)
+
+---
+
 ### [10 avances científicos previstos para 2026: desde la revolución de la IA en matemáticas hasta los tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVU3TFhINVBBeFc1akpka3JPcENVTmJ6MnE5M2ZESWg2MEozSzlsTGJEMUxVa0Q4OFlXM2s3alFiSy1WUVJIUTF3YXk5aFpDRXNZODVub1YybEV5ZzY1eU96RzI3Wl9UMTU4bjJfNUZKemJUbkhVclc5X3pJVkVRSFZvc0pvXzJJcEljR1BWX0VrRXdiU1Nod2dSTmpXNnJhdzA5UlBkNzdYbjFIbzQyelZxc20?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
@@ -180,6 +220,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJT
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Diario Huarpe](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5)
+
+---
+
+### [Datos clave: Moderna obtiene revisión para tratamiento del melanoma, registra resultados positivos de fase 3 y presenta novedades sobre cáncer de vejiga, mieloma y la UE](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqLXVqV3c4QUdlT1JZdHd0XzhRSUZKc1ZRd1d2RXNZNGxHbGU3cGgtNC02YWFzQnpfOFVVWGxpWWJYamdzTXg4SzRzVTdQOWU2Q3lteWpkb04zMWlvRllnbF9FUUh6SmViNGlR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqLXVqV3c4QUdlT1JZdHd0XzhRSUZKc1ZRd1d2RXNZNGxHbGU3cGgtNC02YWFzQnpfOFVVWGxpWWJYamdzTXg4SzRzVTdQOWU2Q3lteWpkb04zMWlvRllnbF9FUUh6SmViNGlR?oc=5)
 
 ---
 
@@ -490,56 +540,6 @@ Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjZob0N3
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNbzFySVdqa2RkNWh6UGcweFFsV0g1RzhWMlI1dVFZajFsYmZUWDByWm9vMUNBQUhDdWRTVTJUS2o2SDhzX2loWjktOGRacFlkamFveWdNalhodUlVLVVhemMwbTdudE45eXh2aG1ZTEhSZGZWMkRTdXVLaU1jb1drc3F6bXEwbXg0cy0ycWJzZ2xTaXpoV3ZDckhZdktlVU12UTRUcU1aUExfdFNlZ08yYjVhY29SN1p5Sm1uVDgwbEE5SnYwbkxmUmZGNVhxbEd2ZVdWb0pocmdiX1ZBczYyb2ZrR1pBdVl0ZlhGaE82QU80dGU3LXY5bUtWWEo1R2E2WVFDYjZVRzQwVV9kbEF6R1ZRSXNqamZySmc3d2RpU1NkOFdOcGRwMm14MFloYTZkSGxub2lZNVlIM192M3JDbVVLTktuazFRdGplOWlHUDFnOUFGMzlfdjJuTljSAdwCQVVfeXFMTW8xcklXamtkZDVoelBnMHhRbFdINUc4VjJSNXVRWWoxbGJmVFgwclpvbzFDQUFIQ3VkU1UyVEtqNkg4c19paFo5LThkWnBZZGphb3lnTWpYaHVJVS1VYXpjMG03bnROOXl4dmhtWUxIUmRmVjJEU3V1S2lNY29Xa3Nxem1xMG14NHMtMnFic2dsU2l6aFd2Q3JIWXZLZVVNdlE0VHFNWlBMX3RTZWdPMmI1YWNvUjdaeUptblQ4MGxBOUp2MG5MZlJmRjVYcWxHdmVXVm9KaHJnYl9WQXM2Mm9ma0daQXVZdGZYRmhPNkFPNHRlNy12OW1LVlhKNUdhNllRQ2I2VUc0MFVfZGxBekdWUUlzampmckpnN3dkaVNTZDhXTnBkcDJteDBZaGE2ZEhsbm9pWTVZSDNfdjNyQ21VS05LbmsxUXRqZTlpR1AxZzlBRjM5X3Yybk5Y?oc=5)
-
----
-
-### [Biomarcadores inflamatorios reflejan la agresividad y el pronóstico del cáncer oral - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU210VnV4cDBzWHlyT0Rtbk42R1ZfZXBGS1RnLVNxWDhVaUhHZzJIQ0w1dnJwSEM2b201X1M0ZTdYakJMWFdGOUpFVnZNX2J6a1RrcWpLa0d6S2tCd2ROMktpTzM3MGozbW1PdXRURVVPOTMyWUl1RTJwMWRXMzEycWNSRVpjU29RbUdvZjlwMkhIRzMyZTJ6a0pqc3FPMmFvaDZvSEtscjRQSHlTVnRyN0VPTmxjZmZUeC1fSnVqQzBvQdIBvAFBVV95cUxQS1VFMUptQ3cxOVRfMGZCSGJpSGtrTVFkazNoTWM0UEFfRkZvdFJUYTZqbjI0M0twaWlBdlh1OWwzOWRodUM0OHdQbVpvSllNZ1RlZG9fYzlnWG5RdWZMRWlaOXo1OWgxdjJCSXJKSWU1N0hUTHBzVU15VzlTeW5Xck1XN195TURYeHd4b3A3UW1RVEhEVkxrVnp6dWxNbWVpenNPNmdNRzJNRWdIQTJ4bzk3ZmUtb3c4V0lLdQ?oc=5)
-
----
-
-### [El Arnau de Vilanova deniega la quimioterapia a un paciente con cáncer que se acaba curando en la sanidad privada - La Ciutat](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkViVEloT1l0cmNnRkJxbTFnVm9DbVB5VVgzQzdzbzJjenNLWnMwOFU2aVk5YUo0SkY4cWktRmUzSkRFS2Vab3daQXFTcE5FV3Q2Y05pYnFmTEJIMl9PaEJzUVlwV3FSZTF3TnZGLXJkTm8tdTlXNEdCaXI3N3VjMzBVdU5SM3pmdHk5SUplNlZjdE9mSjJjRGxMSE5QckpOMW1vOVVHdlYwaS0xOGRRb3NKbE11eE9wc2VYZFdRZVR6SmlXOGJPUFh4Y1FmcTR3aDg2cl9kU3d0My1PWklNaTdyb9IB6AFBVV95cUxNT0o2REdLdXVTbkdiekc0UlhQc25FNkpYbEx4WDdCYXBVWkwzR3ZQOFM2SzZDSzBFdkg2eFlGNXp0RzQxZUpwQXNxLWM3Mmp2VDBUN3hWaW1MMVR3WEI3Rk5rOUFXWkQ5M2dEdXNEYmt5M0JvdGw0MkpPUkJBX0hKd0JRUHpJUmJlZGQ2MXFES2FRX1Q3UmVmUV90WWw3SFM1V0UtdVFwRElfR3pJM1FxQlJfaGZ5YXhUMTNaZHhfc3MzZk9acG9hU2VGejFOaFVPWGRLYXI4dm4yVmRwSUR4bkctUGdCWm1W?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [La Ciutat](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSkViVEloT1l0cmNnRkJxbTFnVm9DbVB5VVgzQzdzbzJjenNLWnMwOFU2aVk5YUo0SkY4cWktRmUzSkRFS2Vab3daQXFTcE5FV3Q2Y05pYnFmTEJIMl9PaEJzUVlwV3FSZTF3TnZGLXJkTm8tdTlXNEdCaXI3N3VjMzBVdU5SM3pmdHk5SUplNlZjdE9mSjJjRGxMSE5QckpOMW1vOVVHdlYwaS0xOGRRb3NKbE11eE9wc2VYZFdRZVR6SmlXOGJPUFh4Y1FmcTR3aDg2cl9kU3d0My1PWklNaTdyb9IB6AFBVV95cUxNT0o2REdLdXVTbkdiekc0UlhQc25FNkpYbEx4WDdCYXBVWkwzR3ZQOFM2SzZDSzBFdkg2eFlGNXp0RzQxZUpwQXNxLWM3Mmp2VDBUN3hWaW1MMVR3WEI3Rk5rOUFXWkQ5M2dEdXNEYmt5M0JvdGw0MkpPUkJBX0hKd0JRUHpJUmJlZGQ2MXFES2FRX1Q3UmVmUV90WWw3SFM1V0UtdVFwRElfR3pJM1FxQlJfaGZ5YXhUMTNaZHhfc3MzZk9acG9hU2VGejFOaFVPWGRLYXI4dm4yVmRwSUR4bkctUGdCWm1W?oc=5)
-
----
-
-### [Descubren que un medicamento aprobado para trastornos digestivos debilita células de un tumor cerebral agresivo](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1MnhfaE9yUUZydmxQR3JJVlZVN2ljdXVGamM5LVFqZ3dPTUM3S2ZTczNqVkVtS3ZOaWctenY0ZW1UNFJ2VGhaaFlKOXdpVHRSUVRTYjNacjJiLXdIYS1oLWt3RU9seS0zX0RnSXJsMnl3UFVJNWlmcTdQenV3bUlYRTl2UWJVZnJfeUFDT0hpSzFGalIycXZxTENBak5zRjA4NkM4Y2ZRSXZWYnVORVhXcHVKeGNfRDNZYnJ1elkzM0tTR0hrZUEteTVhbmJzVzBlTml3?oc=5)
-
----
-
-### [Ernexa presenta solicitud IND para terapia celular contra el cáncer de ovario - Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmlheFpRcTZKa0lid2Nwb1Y3TXU2LW1IbDFFSFBZM3RWUzBHXzdxNUpqV1F1Wl9TQXFwbFcwSmJfdFJFZncxWTFCRkZlX1VoLVduMzBzdXhkSFZod2VzNllWWDJlWERlQUE2UG43SW43czY5d0NFSk1lWEM1aVNlVmZLcWNaT3luRUx1NE9nWW5nVUdlNTBrb19qckQtN201OF9pMUt4N0RGQVRaeVdGTmRDNXQ3ZGxxZ2FST3hlVDRZdlVxSzIyX0dzUmdmZw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmlheFpRcTZKa0lid2Nwb1Y3TXU2LW1IbDFFSFBZM3RWUzBHXzdxNUpqV1F1Wl9TQXFwbFcwSmJfdFJFZncxWTFCRkZlX1VoLVduMzBzdXhkSFZod2VzNllWWDJlWERlQUE2UG43SW43czY5d0NFSk1lWEM1aVNlVmZLcWNaT3luRUx1NE9nWW5nVUdlNTBrb19qckQtN201OF9pMUt4N0RGQVRaeVdGTmRDNXQ3ZGxxZ2FST3hlVDRZdlVxSzIyX0dzUmdmZw?oc=5)
-
----
-
-### [SunRock Biopharma pone en marcha un proyecto preclínico para estudiar SRB123 en cáncer de pulmón - Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
 
 ---
 

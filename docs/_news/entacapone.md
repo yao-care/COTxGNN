@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entacapone. 10 indicaciones predichas."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Entacapone
@@ -151,6 +151,16 @@ Fuente: [UDG TV](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVBWSmxTej
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [ABC](https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1lEQWNmVzdkMEdETE1Uc3hYMFNvVEM3VU5SMF9STTRrdllOUDVsZ3JtWWM2dGMwTjN3Q1BISGQ3cl9hbG9IdmRDX1JjODRKeWpQQVlOZF90N1Y2U3IzVVRhS0hwTHd0a2tXc055NXFKYVExVmpHYUJwYllLSWt6dnFSTEw1aE11WVE3b0RCNEQzTkVyZ2JaTTJzUkxjc3AyTkJxQ2ZFSGUzZEZmOHhRbG16Vl9aRml4THk5S2s3NDh6dWRZQUFV0gHMAUFVX3lxTE53REF1VXI4NFBpZHRjY3J5V2kwdzU3V0Z0R0hEZ2h1NmprNjJGQlIxOV82dU9xbHRLOUhqZVZBRDRhQ3VVMmdKT014SmpWTjlDc09ncGRFT2FJVzFxNmlWb3dqYjJzRk1EY3hVSnlyUU03U1hPQm5KMHE1OWZLYjRyaHpJRy13VE5jWk9XakUxcElnY0RnVVJYdEZ6Ny1CbnlKLWhmTi11Z1BRNTNfQUs2c3Q2VmptdlFzcUFCaTV2SVQyYUZ5ZzR6X0ltUQ?oc=5)
+
+---
+
+### [El plan del SES estima 10.400 nuevos casos cardiovasculares y cerebrovasculares al año en Extremadura - La Portada de Extremadura](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWGJCblNmQTVuNnRIVXhzNU5qTVMyWWJjbVgxeW1jSVNaN3Jad1NndmI5cmZMQS1lQU44TmFIWjNzZWNxcjlPeUEwUEMzVFI3aVBfV19IOVc5d2haUDBSU0xGNml2NHNPV0dJRHc2dXpDT2VCMkFXMVVHUVRaaEdES0hPcnFXYVlldVpIR29hZTdzNTRjWFdMXzl2a2V3bTM1cE12dnlsWnY2ZlJNcUx1TEEtMGZCMlFYTEQ5VVh4S0txRGFTcEthRl9KUk9admNyUUNHeHA5UzRFSm44ZjhNUW9Sa0ZFd0tmZUhSUlVyVUs2elpYWldOaUtR?oc=5)
+
+2026-12-23 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [La Portada de Extremadura](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWGJCblNmQTVuNnRIVXhzNU5qTVMyWWJjbVgxeW1jSVNaN3Jad1NndmI5cmZMQS1lQU44TmFIWjNzZWNxcjlPeUEwUEMzVFI3aVBfV19IOVc5d2haUDBSU0xGNml2NHNPV0dJRHc2dXpDT2VCMkFXMVVHUVRaaEdES0hPcnFXYVlldVpIR29hZTdzNTRjWFdMXzl2a2V3bTM1cE12dnlsWnY2ZlJNcUx1TEEtMGZCMlFYTEQ5VVh4S0txRGFTcEthRl9KUk9admNyUUNHeHA5UzRFSm44ZjhNUW9Sa0ZFd0tmZUhSUlVyVUs2elpYWldOaUtR?oc=5)
 
 ---
 
@@ -542,16 +552,6 @@ Fuente: [Car and Driver](https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [Bloomberg Línea](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUFCTDVQd3RaQ1J4LUlvbEo4b19SVkZyUGZkSnZRYWlLM2F1QTFpU3BPcm5VaDZSVkQ0YzVnRFBqMkZJaHI4ajdzc2hQUnJzMHR5djFVVU1CaHBwRzladGF4T3VQc3FiUGxkRUM3LWhfVmpaNjRXNlVZeWUwYkhtcUt3RDBscmc3bEJndk5BZzNJVzZWWkZjWjNBVDdaZmlMSDdKUGJXV1pZMXN3czN2UXBtTEhoeld5N2dvZUpqOU_SAdQBQVVfeXFMUF90aVZWRl8tbDczM3V4REdybVNhZzM1Q0wtNWlNUDhRdGFIczJmdWJ4NFY2S3ZPZkpKX25DR2dEOEZkcFFiZDJuS2hxSW1yR0pKcjlFYzNLekRMMkN1QVhJRjVlM0gtODZiWG5pU0Z1UDROWGZmTEp4Q1p0TlJHbDNXblIwUDhCSVNuc3M1UzBJZmhRTXQ4Ni1GVTdHeWdGYWswMkhkZDlqeEVVUlhIRk9kYjdkNmFwOXNieTVDOU9ZMUgwRDltU0dKWTlMVnJHOU44OWI?oc=5)
-
----
-
-### [El plan de Nicolás Cruz para que Colombia Tech conecte todo el año al ecosistema de Latinoamérica - Forbes Colombia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHNHMXZMYm45V3E0bUlvdG9Hd2hvM1VGN2JLOGRzYVhzNVFzUlBseUVIVkhRSUgtVTA0ZXV2YVZMemQwTHhOYUh2VmI0M0o1YVZOR25UV3R0a0pGTmRDYU1TU0k0bW8wUGVTamtrUkxWU3NnZm5ybTZKNmNJZnZHZVk4NUxKbUQ0MFZXdncwc2ViaFlhZ3h1d2l1YlZ5cmY3RFF6a2hYSHlhOXE5d1psTjYxY2h2OVdoNzNScnlmXzh4WDJIN2twamVyX3FaZWpnV052cA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Fuente: [Forbes Colombia](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaHNHMXZMYm45V3E0bUlvdG9Hd2hvM1VGN2JLOGRzYVhzNVFzUlBseUVIVkhRSUgtVTA0ZXV2YVZMemQwTHhOYUh2VmI0M0o1YVZOR25UV3R0a0pGTmRDYU1TU0k0bW8wUGVTamtrUkxWU3NnZm5ybTZKNmNJZnZHZVk4NUxKbUQ0MFZXdncwc2ViaFlhZ3h1d2l1YlZ5cmY3RFF6a2hYSHlhOXE5d1psTjYxY2h2OVdoNzNScnlmXzh4WDJIN2twamVyX3FaZWpnV052cA?oc=5)
 
 ---
 
