@@ -94,6 +94,34 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-glicina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Glicina los datos contienen 20 registro(s): 19 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | EMULSION INYECTABLE | 9 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 6 |
+| Forma farmacéutica | SOLUCION ESTERIL PARA IRRIGACION | 2 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 2 |
+| Titular del registro | LABORATORIOS BAXTER S.A. | 6 |
+| Titular del registro | FRESENIUS KABI DEUTSCHLAND GMBH | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN A.G. | 2 |
+| Titular del registro | FRESENIUS KABI AB | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 2 |
+| Titular del registro | FRESENIUS KABIDEUTSCHLAND GMBH | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | AMINOACIDOS | 8 |
+| Descripción ATC | COMBINACIONES | 8 |
+| Descripción ATC | GLICINA | 2 |
+| Descripción ATC | ACETILCISTEINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-glicina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -110,6 +138,19 @@ La predicción no cuenta con ningún estudio que evalúe directamente la glicina
 - Estudios preclínicos o clínicos que evalúen la glicina en enfermedades de la cavidad nasal
 - Definir si existiría una formulación y una vía de administración nasal viables, ya que no hay una registrada localmente
 - Información de seguridad del prospecto autorizado por INVIMA (advertencias y contraindicaciones)
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

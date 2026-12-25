@@ -85,6 +85,24 @@ Se muestran los 3 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-prednicarbato-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Prednicarbato los datos contienen 3 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | EMULSIÓN | 1 |
+| Forma farmacéutica | CREMA TOPICA | 1 |
+| Titular del registro | EUROETIKA SAS | 1 |
+| Titular del registro | FERRER INTERNACIONAL S.A. | 1 |
+| Descripción ATC | PREDNICARBATO | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-prednicarbato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad. En los datos compilados para este informe no se encontraron interacciones farmacológicas registradas.
@@ -106,12 +124,13 @@ La predicción no cuenta con ningún ensayo clínico ni publicación que estudie
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200386 (prednicarbate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200386) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200386 (prednicarbate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200386) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

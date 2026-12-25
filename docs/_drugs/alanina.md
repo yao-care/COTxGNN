@@ -93,6 +93,33 @@ Se muestran 5 de 19 registros sanitarios de este principio activo en los datos d
 
 El estado de mercado de la alanina en Colombia es **comercializado**. Los productos se presentan como soluciones inyectables, emulsiones inyectables y soluciones concentradas para infusión.
 
+<!-- review:begin co-lf-20261225-alanina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Alanina los datos contienen 19 registro(s): 17 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 8 |
+| Forma farmacéutica | EMULSION INYECTABLE | 7 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 2 |
+| Titular del registro | LABORATORIOS BAXTER S.A. | 7 |
+| Titular del registro | FRESENIUS KABI DEUTSCHLAND GMBH | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN A.G. | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 2 |
+| Titular del registro | FRESENIUS KABIDEUTSCHLAND GMBH | 1 |
+| Titular del registro | B BRAUN MELSUNGEN AG | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | AMINOACIDOS | 10 |
+| Descripción ATC | COMBINACIONES | 5 |
+| Descripción ATC | ACETILCISTEINA | 1 |
+| Descripción ATC | EMULSIONES LIPIDAS | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 17 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-alanina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -109,6 +136,19 @@ La predicción se apoya solo en el modelo, sin ensayos clínicos ni estudios que
 - Completar los datos de mecanismo de acción desde una fuente farmacológica de referencia.
 - Realizar una búsqueda bibliográfica dirigida a la alanina y la gastroparesia, con estudios preclínicos o clínicos que evalúen esta relación.
 - Evaluar la compatibilidad de vías de administración y formas farmacéuticas, ya que los productos locales son de uso parenteral.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 17 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

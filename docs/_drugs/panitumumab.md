@@ -75,6 +75,20 @@ El puntaje alto de TxGNN (0.9913) es solo una predicción del modelo, sin respal
 
 ---
 
+<!-- review:begin co-lt-20261225-panitumumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Panitumumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06252649](https://clinicaltrials.gov/study/NCT06252649) | Study of Sotorasib, Panitumumab and FOLFIRI Versus FOLFIRI With or Without Bevacizumab-awwb in Treatment-naïve Participants With Metastatic Colorectal… | Phase 3 | Recruiting | 450 | Servicios de Salud Ips Suramericana Sas - Ips Sura Industriales · Institucion Prestadora de Servicios de Salud Sociedad Médica Rionegro SA Somer SA · Instituto Nacional de Cancerologia y 3 centro(s) más | 2024-07-17 – 2032-04-25 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-panitumumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -100,6 +114,22 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 | Protección en Manejo | Consultar las advertencias y precauciones del prospecto |
 
 ---
+
+<!-- review:begin co-lf-20261225-panitumumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Panitumumab los datos contienen 1 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 1 |
+| Titular del registro | AMGEN EUROPE B.V. | 1 |
+| Descripción ATC | PANITUMUMAB | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-panitumumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -142,6 +172,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y actualmente está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "y el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Vectibix (panitumumab) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

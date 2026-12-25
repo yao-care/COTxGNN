@@ -70,6 +70,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-emicizumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Emicizumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03191799](https://clinicaltrials.gov/study/NCT03191799) | A Study to Evaluate the Safety and Tolerability of Prophylactic Emicizumab in Hemophilia A Patients With Inhibitors | Phase 3 | Completed | 195 | Centro de Atención e Investigación Médica CAIMED S.A.S · Hospital Pablo Tobon Uribe | 2017-09-05 – 2020-11-19 |
+| [NCT06998524](https://clinicaltrials.gov/study/NCT06998524) | A Study to Assess the Efficacy and Safety of Emicizumab in Participants With Type 3 Von Willebrand Disease | Phase 3 | Recruiting | 75 | IPS SURA Industriales Medellín | 2025-06-27 – 2029-09-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-emicizumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -88,6 +103,23 @@ Se muestran los 2 registros sanitarios de este principio activo en los datos del
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista de registros puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra del total. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-emicizumab-1 -->
+
+<!-- review:begin co-lf-20261225-emicizumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Emicizumab los datos contienen 2 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Titular del registro | F. HOFFMANN - LA ROCHE LTD. | 1 |
+| Titular del registro | F.HOFFMANN- LA ROCHE | 1 |
+| Descripción ATC | EMICIZUMAB | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-emicizumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,6 +153,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

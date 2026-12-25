@@ -107,6 +107,28 @@ Se muestran 5 de 8 registros sanitarios de este principio activo en los datos de
 
 ---
 
+<!-- review:begin co-lf-20261225-phenytoin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Phenytoin los datos contienen 8 registro(s): 6 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 4 |
+| Forma farmacéutica | CAPSULA DURA | 2 |
+| Titular del registro | LABORATORIOS PISA S.A. DE C.V. | 1 |
+| Titular del registro | VITALIS S.A.C.I. | 1 |
+| Titular del registro | LABORATORIO BIOSANO S.A. | 1 |
+| Titular del registro | LABORATORIOS BLASKOV SAS | 1 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 1 |
+| Titular del registro | ASPEN COLOMBIANA S.A.S. | 1 |
+| Descripción ATC | FENITOINA | 6 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 6 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-phenytoin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (no provienen del prospecto): síndrome de QT largo (incluido el familiar), torsades de pointes, insuficiencia y enfermedad hepática, encefalopatía y coma hepático, enfermedad renal, porfiria (incluida la hereditaria), enfermedad de la vesícula biliar, trombocitopenia, neutropenia, agranulocitosis, hiperglucemia, diabetes mellitus y cetoacidosis diabética, lupus eritematoso sistémico, trastornos hipotensivos, trastornos de ansiedad y neuróticos, trastorno distímico, abuso o dependencia de sustancias, apnea del sueño y síndromes de hipoventilación.
@@ -147,6 +169,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Aclarar la situación regulatoria: no hay registro vigente de fenitoína inyectable en los datos compilados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-12 | Número de registros vigentes: 1 → 6 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Extended Phenytoin Sodium (phenytoin sodium) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=363cd347-d25e-42b9-9ce7-30642f3cb353) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 6 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

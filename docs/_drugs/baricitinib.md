@@ -64,6 +64,23 @@ La única base de apoyo es la puntuación elevada del modelo. Sin ensayos, liter
 
 *Nota: otra predicción del modelo (rango 2) es el síndrome de braquidactilia-sindactilia (puntuación 0,9994). Tampoco tiene ensayos ni literatura, y no se identificó un vínculo mecanístico entre la inhibición de JAK1/JAK2 y esta malformación congénita de las extremidades. También se clasifica como L5 y Hold.*
 
+<!-- review:begin co-lt-20261225-baricitinib-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Baricitinib como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Universidad de La Sabana | 2016-04-11 – 2029-02 |
+| [NCT07543458](https://clinicaltrials.gov/study/NCT07543458) | Treatments for Moderate and Severe Dengue | Phase 3 | Not Yet Recruiting | 8800 | Centro de Atención y Diagnóstico de Enfermedades Infecciosas · FOSCAL · Fundación Valle del Lili y 1 centro(s) más | 2027-03-01 – 2031-07-31 |
+| [NCT03843125](https://clinicaltrials.gov/study/NCT03843125) | A Study of Baricitinib in Participants With Systemic Lupus Erythematosus (SLE) | Phase 3 | Terminated | 1147 | HPTU-El Hospital con alma Pablo Tobon Uribe · Clinica de la Costa · Circaribe SAS y 4 centro(s) más | 2019-09-09 – 2022-04-01 |
+| [NCT03616964](https://clinicaltrials.gov/study/NCT03616964) | A Study of Baricitinib in Participants With Systemic Lupus Erythematosus (SLE-BRAVE II) | Phase 3 | Completed | 778 | HPTU-El Hospital con alma Pablo Tobon Uribe · Circaribe SAS · Clinica de la Costa y 5 centro(s) más | 2018-08-02 – 2021-10-20 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-baricitinib-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -75,6 +92,22 @@ La única base de apoyo es la puntuación elevada del modelo. Sin ensayos, liter
 Se muestra el único registro sanitario de este principio activo en los datos del INVIMA, Código Único de Medicamentos.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-baricitinib-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Baricitinib los datos contienen 1 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 1 |
+| Titular del registro | ELI LILLY AND COMPANY | 1 |
+| Descripción ATC | BARICITINIB | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-baricitinib-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,6 +154,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria (registro cancelado) y la indicación aprobada original" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Olumiant (baricitinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -69,6 +69,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-fludrocortisone-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Fludrocortisone como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06136650](https://clinicaltrials.gov/study/NCT06136650) | A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Po… | Phase 3 | Recruiting | 1314 | Los Cobos Medical Center ( Site 0336) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia-Center Investigator ( Site 0326) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0327) y 4 centro(s) más | 2023-12-18 – 2030-12-02 |
+| [NCT06136624](https://clinicaltrials.gov/study/NCT06136624) | Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003) | Phase 3 | Recruiting | 1310 | Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia-Center Investigator ( Site 0501) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0502) · IMAT S.A.S ( Site 0504) y 3 centro(s) más | 2023-12-31 – 2030-03-29 |
+| [NCT06353386](https://clinicaltrials.gov/study/NCT06353386) | Substudy 01A: Safety and Efficacy of Opevesostat (MK-5684)-Based Treatment Combinations or Opevesostat Alone in Participants With Metastatic Castratio… | Phase 1/2 | Active Not Recruiting | 220 | FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0406) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 0402) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0400) y 2 centro(s) más | 2024-05-20 – 2029-01-15 |
+| [NCT05440851](https://clinicaltrials.gov/study/NCT05440851) | Platform of Randomized Adaptive Clinical Trials in Critical Illness | N/A | Recruiting | 6250 | Clínica Universidad de La Sabana | 2023-04-30 – 2027-03-31 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-fludrocortisone-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -82,6 +99,23 @@ Actualmente no hay literatura relacionada disponible.
 Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-fludrocortisone-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Fludrocortisone los datos contienen 3 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 2 |
+| Titular del registro | VESALIUS PHARMA S.A.S. | 1 |
+| Titular del registro | MERCK S.A. | 1 |
+| Descripción ATC | FLUDROCORTISONA | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-fludrocortisone-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -101,6 +135,20 @@ La predicción se basa solo en el modelo computacional, sin ensayos clínicos, l
 - Datos del mecanismo de acción y análisis de su relación con la fisiopatología del linfoma cutáneo
 - Prospecto de INVIMA con advertencias y contraindicaciones para el cribado de seguridad
 - Evaluación de compatibilidad de la vía de administración
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

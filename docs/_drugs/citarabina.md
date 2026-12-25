@@ -83,6 +83,21 @@ Ninguna publicación estudia directamente el carcinoma pulmonar de células pequ
 | [1360876](https://pubmed.ncbi.nlm.nih.gov/1360876/) | 1992 | Estudio in vitro | Cancer Chemother Pharmacol | Patrón de sensibilidad a doxorrubicina en líneas celulares de cáncer de pulmón de células pequeñas |
 | [28223673](https://pubmed.ncbi.nlm.nih.gov/28223673/) | 2017 | Reporte de caso | Gan to Kagaku Ryoho | Carcinomatosis meníngea y carcinoma pulmonar de células pequeñas tratados con enfoque multidisciplinario |
 
+<!-- review:begin co-lt-20261225-citarabina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Citarabina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | Hospital Pablo Tobon Uribe · Clinica Imbanaco | 2024-02-15 – 2028-05-29 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | Sociedad de Oncologia y Hematologia del Cesar · Clinica Imbanaco S.A.S | 2015-02-16 – 2024-06-28 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-citarabina-1 -->
+
 ## Información de Mercado en Colombia
 
 Todos son productos de citarabina como único principio activo.
@@ -111,6 +126,26 @@ Se muestran 5 de 12 registros sanitarios de este principio activo en los datos d
 | Items de Monitoreo | Hemograma con diferencial, función hepática y renal |
 | Protección en Manejo | Debe seguir las normas de manejo de fármacos citotóxicos |
 
+<!-- review:begin co-lf-20261225-citarabina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Citarabina los datos contienen 12 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Titular del registro | AL PHARMA S.A.S | 2 |
+| Titular del registro | ROPSOHN THERAPEUTICS S.A.S. | 1 |
+| Titular del registro | AL PHARMA S.A.S. | 1 |
+| Descripción ATC | CITARABINA | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-citarabina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -132,12 +167,14 @@ No hay ensayos clínicos ni estudios que analicen directamente el carcinoma pulm
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=277597b0-7d85-40a3-a34a-70c6a883fc6d) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=277597b0-7d85-40a3-a34a-70c6a883fc6d) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

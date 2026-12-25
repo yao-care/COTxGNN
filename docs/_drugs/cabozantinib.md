@@ -91,6 +91,22 @@ Sin embargo, la evidencia directa específica para liposarcoma es limitada. El e
 
 ---
 
+<!-- review:begin co-lt-20261225-cabozantinib-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Cabozantinib como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03755791](https://clinicaltrials.gov/study/NCT03755791) | Study of Cabozantinib in Combination With Atezolizumab Versus Sorafenib in Participants With Advanced Hepatocellular Carcinoma (HCC) Who Have Not Rece… | Phase 3 | Active Not Recruiting | 837 | Exelixis Clinical Site #130 | 2018-06-10 – 2026-07-31 |
+| [NCT04586231](https://clinicaltrials.gov/study/NCT04586231) | A Study of Belzutifan (MK-6482) in Combination With Lenvatinib Versus Cabozantinib for Treatment of Renal Cell Carcinoma (MK-6482-011) | Phase 3 | Active Not Recruiting | 747 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0505) · Sociedad De Oncologia Y Hematologia Del Cesar-Oncology ( Site 0508) · Instituto Nacional de Cancerología-Clinical Oncology ( Site 0500) y 1 centro(s) más | 2021-02-25 – 2027-02-11 |
+| [NCT07293351](https://clinicaltrials.gov/study/NCT07293351) | A Study to Evaluate the Safety, Tolerability, and Efficacy of Pumitamig Alone or in Combination With Other Agents in Participants With Advanced Renal… | Phase 1/2 | Recruiting | 474 | Local Institution - 0052 | 2026-03-26 – 2031-11-26 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-cabozantinib-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -119,6 +135,23 @@ Se muestran los 4 registros sanitarios de este principio activo en los datos del
 | Protección en Manejo | Consultar las advertencias y precauciones del prospecto |
 
 ---
+
+<!-- review:begin co-lf-20261225-cabozantinib-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Cabozantinib los datos contienen 4 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 4 |
+| Titular del registro | PROCAPS S.A. | 3 |
+| Titular del registro | IPSEN PHARMA | 1 |
+| Descripción ATC | CABOZANTINIB | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-cabozantinib-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -173,6 +206,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-01 | «Cabozantinib es un inhibidor oral de múltiples cinasas que s…» → «Cabozantinib es un inhibidor oral de múltiples cinasas que s…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

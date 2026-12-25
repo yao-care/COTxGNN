@@ -68,6 +68,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-etanercept-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Etanercept como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | Centro Integral de Reumatologia REUMALAB S.A.S. · Centro de Investigacion en Reumatologia y Especialidades Medicas S.A.S, CIREEM S.A.S · Centro de Investigaciones Clinica del Country y 2 centro(s) más | 2014-03-14 – 2020-07-22 |
+| [NCT00565409](https://clinicaltrials.gov/study/NCT00565409) | Study Comparing Etanercept in Combination With Methotrexate in Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 834 | Pfizer Investigational Site | 2008-03 – 2011-05 |
+| [NCT00245960](https://clinicaltrials.gov/study/NCT00245960) | Study Evaluating Etanercept on Skin and Joint Disease in Psoriatic Arthritis | Phase 4 | Completed | 752 | Centro Integral de Reumatologia del Caribe S.A.S · Centro Medico de la Sabana | 2005-12-27 – 2008-03-29 |
+| [NCT01578850](https://clinicaltrials.gov/study/NCT01578850) | Study Conducted in Subjects With Rheumatoid Arthritis Who Have Moderate to Severe Disease Activity Despite Methotrexate Therapy With or Without Other… | Phase 4 | Completed | 491 | Hospital Pablo Tobon Uribe (HPTU) · Centro Integral de reumatolo[Gerencia / Representante Legal] · Fundacion Instituto de Reumatologia Fernando Chalem | 2012-07 – 2015-03 |
+| [NCT00848354](https://clinicaltrials.gov/study/NCT00848354) | Open-Label Study Comparing Etanercept to Conventional Disease Modifying Antirheumatic Drug (DMARD) Therapy | Phase 4 | Completed | 429 | Reumalab · Centro de Reumatologia y Ortopedia · IPS Centro Integral de Rematología del Caribe S.A.S CIRCARIBE S.A.S Sede 1 y 8 centro(s) más | 2009-06 – 2013-04 |
+| [NCT02509026](https://clinicaltrials.gov/study/NCT02509026) | Etanercept Withdrawal And Retreament Study In Subjects With Nr-ax SpA | Phase 4 | Completed | 210 | Centro Integral de Reumatologia Reumalab S.A.S. · Hospital Pablo Tobon Uribe · Preventive Care SAS | 2015-09-24 – 2019-09-06 |
+| [NCT01358578](https://clinicaltrials.gov/study/NCT01358578) | Safety and Efficacy of Secukinumab Compared to Etanercept in Subjects With Moderate to Severe, Chronic Plaque-Type Psoriasis | Phase 3 | Completed | 1306 | Novartis Investigative Site | 2011-06 – 2013-07 |
+| [NCT01241591](https://clinicaltrials.gov/study/NCT01241591) | A Phase 3, Multi Site, Randomized, Double Blind, Placebo Controlled Study Of The Efficacy And Safety Comparing CP- 690,550 And Etanercept In Subjects… | Phase 3 | Completed | 1101 | Reumalab S.A.S. · Centro Integral de Reumatología del Caribe Circaribe S.A · Centro de Investigacion Clinica de la Universidad del Rosario y 2 centro(s) más | 2010-11 – 2013-01 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 170016 · Investigational Site Number 170040 · Investigational Site Number 170001 y 3 centro(s) más | 2013-04 – 2015-01 |
+| [NCT01258738](https://clinicaltrials.gov/study/NCT01258738) | Study Comparing Etanercept (ETN) Against a Placebo for Etanercept on a Background Nonsteroidal Anti Inflammatory Drug (NSAIDs) in the Treatment of Ear… | Phase 3 | Completed | 225 | Preventive Care Ltda. · Ips Medicity S.A.S · Servimed Sas | 2011-02 – 2014-10 |
+| [NCT02471144](https://clinicaltrials.gov/study/NCT02471144) | Pediatric Study in Children and Adolescents With Severe Plaque Psoriasis | Phase 3 | Completed | 162 | Novartis Investigative Site | 2015-09-29 – 2023-03-30 |
+| [NCT00962741](https://clinicaltrials.gov/study/NCT00962741) | Study Evaluating Etanercept in 3 Subtypes of Childhood Arthritis | Phase 3 | Completed | 127 | Pfizer Investigational Site | 2009-09 – 2013-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 14 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-etanercept-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -83,6 +108,25 @@ Actualmente no hay literatura relacionada disponible.
 Se muestran 5 de 6 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-etanercept-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Etanercept los datos contienen 6 registro(s): 5 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 4 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Titular del registro | PFIZER S.A.S. | 2 |
+| Titular del registro | RTM HEALTHCARE PRIVATE LIMITED | 2 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 1 |
+| Descripción ATC | ETANERCEPT | 5 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 5 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-etanercept-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -112,11 +156,13 @@ No existen ensayos clínicos ni publicaciones que estudien directamente la hiper
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Enbrel (etanercept) prescribing information, Immunex Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 5 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

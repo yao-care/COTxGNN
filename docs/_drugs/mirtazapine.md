@@ -99,6 +99,30 @@ Se muestran 5 de 10 registros sanitarios de este principio activo en los datos d
 
 ---
 
+<!-- review:begin co-lf-20261225-mirtazapine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Mirtazapine los datos contienen 10 registro(s): 9 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 6 |
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | TABLETA ORODISPERSABLE | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | MONTE VERDE S.A. | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 1 |
+| Titular del registro | SANDOZ GMBH | 1 |
+| Titular del registro | HUMAX PHARMACEUTICAL S.A. | 1 |
+| Titular del registro | ALTADIS FARMACÉUTICA S.A | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | MIRTAZAPINA | 9 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 9 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-mirtazapine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo según el grafo de conocimiento (no provienen del prospecto):** el grafo de conocimiento asocia la mirtazapina con las siguientes condiciones:
@@ -151,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Los cuatro registros son de monofármaco y están cancelados; actualmente no hay productos vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, no hay registros sanitarios vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Remeronsoltab (mirtazapine) prescribing information, Organon LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98ad1917-a094-44f5-a28f-a64a8cfcd887) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 9 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

@@ -70,6 +70,22 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-irbesartan-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Irbesartan como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00708344](https://clinicaltrials.gov/study/NCT00708344) | ACTUAL: Efficacy and Safety of Irbesartan/Hydrochlorothiazide Combination | Phase 4 | Completed | 832 | Sanofi-Aventis Administrative Office | 2008-06 – 2009-07 |
+| [NCT00957554](https://clinicaltrials.gov/study/NCT00957554) | Irbesartan/Amlodipine in Hypertensive Patients Uncontrolled on Irbesartan 150 mg Monotherapy | Phase 3 | Completed | 435 | Sanofi-Aventis Investigational Site Number 17001 · Sanofi-Aventis Investigational Site Number 17002 · Sanofi-Aventis Investigational Site Number 17003 | 2009-07 – 2010-09 |
+| [NCT00956644](https://clinicaltrials.gov/study/NCT00956644) | Irbesartan/Amlodipine in Hypertensive Patients Uncontrolled on Amlodipine 5 mg Monotherapy | Phase 3 | Completed | 406 | Sanofi-Aventis Investigational Site Number 17003 · Sanofi-Aventis Investigational Site Number 17004 · Sanofi-Aventis Investigational Site Number 17002 | 2009-07 – 2010-08 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-irbesartan-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -91,6 +107,33 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista de registros puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra y que los datos de este informe solo incluyen parte de los registros. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-irbesartan-1 -->
+
+<!-- review:begin co-lf-20261225-irbesartan-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Irbesartan los datos contienen 20 registro(s): 19 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 9 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 8 |
+| Forma farmacéutica | COMPRIMIDO | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 4 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 3 |
+| Titular del registro | CLOSTER PHARMA S.A.S. | 3 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 2 |
+| Titular del registro | SANOFI AVENTIS DE COLOMBIA S.A | 2 |
+| Titular del registro | SANOFI-AVENTIS DE COLOMBIA S.A. | 2 |
+| Titular del registro | otros 2 valor(es) | 3 |
+| Descripción ATC | IRBESARTAN | 7 |
+| Descripción ATC | IRBESARTAN Y DIURETICOS | 7 |
+| Descripción ATC | IRBESARTAN Y AMLODIPINO | 5 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-irbesartan-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -122,6 +165,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

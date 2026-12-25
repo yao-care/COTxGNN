@@ -88,6 +88,24 @@ Todas las publicaciones identificadas son de apoyo indirecto: revisiones sobre v
 | [38350491](https://pubmed.ncbi.nlm.nih.gov/38350491/) | 2025 | Observacional | Nutrition Reviews | Estado de micronutrientes en niños con desnutrición grave (evidencia indirecta) |
 | [16183151](https://pubmed.ncbi.nlm.nih.gov/16183151/) | 2006 | Preclínico (ratas) | Int J Cardiol | El ácido fólico reduce la expresión de VCAM-1 en aorta de ratas con hiperhomocisteinemia |
 
+<!-- review:begin co-lt-20261225-folic_acid-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Folic Acid como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01061736](https://clinicaltrials.gov/study/NCT01061736) | Evaluation of Sarilumab (SAR153191/REGN88) on Top of Methotrexate in Rheumatoid Arthritis Patients | Phase 2/3 | Completed | 1675 | Investigational Site Number 170004 · Investigational Site Number 170001 · Investigational Site Number 170003 y 5 centro(s) más | 2010-03 – 2013-10 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT01917032](https://clinicaltrials.gov/study/NCT01917032) | Effect of Home-fortification With Sprinkles in Hematologic and Nutritional Status in Preschool Children in Medellín | Phase 3 | Unknown | 100 | Fundación de Atención a la Niñez (FAN) | 2013-09 – 2013-12 |
+| [NCT02833350](https://clinicaltrials.gov/study/NCT02833350) | Safety and Efficacy Study of GDC-0853 Compared With Placebo and Adalimumab in Participants With Rheumatoid Arthritis (RA) | Phase 2 | Completed | 578 | Centro de Reumatologia y Ortopedia · Centro de Investigacion en Reumatologia y Especialdades Medicas SAS. CIREEM · Riesgo de Fractura S.A. y 3 centro(s) más | 2016-09-09 – 2018-07-02 |
+| [NCT01217814](https://clinicaltrials.gov/study/NCT01217814) | Effect of SAR153191 (REGN88) With Methotrexate in Patients With Active Rheumatoid Arthritis Who Failed TNF-α Blockers | Phase 2 | Terminated | 16 | Investigational Site Number 170004 · Investigational Site Number 170005 · Investigational Site Number 170007 | 2010-11 – 2011-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-folic_acid-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -103,6 +121,37 @@ Todas las publicaciones identificadas son de apoyo indirecto: revisiones sobre v
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-folic_acid-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Folic Acid los datos contienen 20 registro(s): 15 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA BLANDA | 6 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 4 |
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | SOLUCION ORAL | 1 |
+| Forma farmacéutica | CÁPSULA BLANDA DE GELATINA CON CUBIERTA ENTÉRICA | 1 |
+| Titular del registro | PROCAPS S.A. | 5 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S. | 3 |
+| Titular del registro | FARMA DE COLOMBIA S.A.S. | 2 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 1 |
+| Titular del registro | SANDOZ CANADA INC. | 1 |
+| Titular del registro | COLMED LTDA | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | MULTIVITAMINAS MAS HIERRO | 4 |
+| Descripción ATC | FOLICO ACIDO | 3 |
+| Descripción ATC | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | 2 |
+| Descripción ATC | COMBINACIONES | 1 |
+| Descripción ATC | otros 5 valor(es) | 5 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 15 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-folic_acid-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -149,6 +198,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que no hay producto vigente en Colombia" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Quiofic (folic acid) prescribing information, Solubiomix, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b868b314-591d-458b-be82-2bcd0b73cce1) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 15 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

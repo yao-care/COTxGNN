@@ -82,6 +82,23 @@ La única evidencia directa es un estudio piloto abierto, pequeño y sin grupo c
 | [20959960](https://pubmed.ncbi.nlm.nih.gov/20959960/) | 2011 | Revisión | Osteoporos Int | Efectos óseos sistémicos de los biológicos en artritis reumatoide y espondilitis anquilosante |
 | [39963138](https://pubmed.ncbi.nlm.nih.gov/39963138/) | 2025 | Revisión | Front Immunol | Riesgo de tuberculosis y tamizaje en artritis autoinmune crónica tratada con inmunosupresores biológicos |
 
+<!-- review:begin co-lt-20261225-abatacept-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Abatacept como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02504268](https://clinicaltrials.gov/study/NCT02504268) | Effects of Abatacept in Patients With Early Rheumatoid Arthritis | Phase 3 | Completed | 994 | Centro de Investigacion en Reumatologia y Especialidades Medicas S.A.S · Fundacion Instituto de Reumatologia Fernando Chalem · Clinica de Artritis Temprana y 1 centro(s) más | 2015-09-03 – 2020-03-19 |
+| [NCT01714817](https://clinicaltrials.gov/study/NCT01714817) | Efficacy and Safety Study of Abatacept to Treat Lupus Nephritis | Phase 3 | Terminated | 695 | Riesgo De Fractura S.A. Cayre Ips · Servimed E.U · Clinica De La Costa y 3 centro(s) más | 2013-01-22 – 2018-05-30 |
+| [NCT01350804](https://clinicaltrials.gov/study/NCT01350804) | Efficacy at 24 Weeks and Safety, Tolerability and Long Term Efficacy of Secukinumab (AIN457) in Patients With Active Rheumatoid Arthritis (RA) and an… | Phase 3 | Completed | 551 | Novartis Investigative Site | 2011-09 – 2015-02 |
+| [NCT01860976](https://clinicaltrials.gov/study/NCT01860976) | Efficacy and Safety of Subcutaneous Abatacept in Adults With Active Psoriatic Arthritis | Phase 3 | Completed | 489 | Riesgo De Fractura · Servimed E.U · Clinica de Artritis Temprana | 2013-06-17 – 2020-06-30 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-abatacept-1 -->
+
 ## Información de Mercado en Colombia
 
 Según los registros locales, el producto se encuentra comercializado.
@@ -102,6 +119,24 @@ Se muestran los 2 registros sanitarios de este principio activo en los datos del
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista de registros puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra del total. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-abatacept-1 -->
+
+<!-- review:begin co-lf-20261225-abatacept-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Abatacept los datos contienen 2 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Titular del registro | BRISTOL MYERS SQUIBB DE COLOMBIA S.A. | 1 |
+| Titular del registro | BRISTOL MYERS SQUIBB DE COLOMBIA S.A | 1 |
+| Descripción ATC | ABATACEPT | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-abatacept-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -131,6 +166,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

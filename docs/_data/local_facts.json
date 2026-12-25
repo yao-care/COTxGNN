@@ -21,13 +21,14 @@
   "items_current": 3051
  },
  "reviews": {
-  "records": 2074,
-  "pages": 747,
-  "public_pages_with_records": 720,
+  "records": 3281,
+  "pages": 850,
+  "public_pages_with_records": 823,
   "by_action": {
    "annotate": 6,
    "correct": 1257,
-   "mechanism": 811
+   "mechanism": 811,
+   "section": 1207
   }
  },
  "fhir": {
@@ -41,7 +42,7 @@
    "l": "L1",
    "lt": 20,
    "lv": 20,
-   "r": 3,
+   "r": 5,
    "i": "seborrheic dermatitis"
   },
   {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 20,
    "lv": 18,
-   "r": 0,
+   "r": 1,
    "i": "síndrome de la cauda equina"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 17,
-   "r": 0,
+   "r": 1,
    "i": "Gastroparesia"
   },
   {
@@ -68,7 +69,7 @@
    "l": "L5",
    "lt": 19,
    "lv": 17,
-   "r": 5,
+   "r": 6,
    "i": "rosacea conjunctivitis"
   },
   {
@@ -77,7 +78,7 @@
    "l": "L3",
    "lt": 19,
    "lv": 17,
-   "r": 0,
+   "r": 1,
    "i": "Síndrome de piernas inquietas"
   },
   {
@@ -86,7 +87,7 @@
    "l": "L2",
    "lt": 16,
    "lv": 16,
-   "r": 3,
+   "r": 5,
    "i": "Ewing sarcoma"
   },
   {
@@ -95,7 +96,7 @@
    "l": "L5",
    "lt": 17,
    "lv": 16,
-   "r": 1,
+   "r": 3,
    "i": "Artritis bacteriana"
   },
   {
@@ -104,7 +105,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 4,
+   "r": 6,
    "i": "gastroduodenitis"
   }
  ],
@@ -160,7 +161,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 4,
+   "r": 5,
    "i": "Mastocitosis sistémica indolente"
   },
   {
@@ -169,7 +170,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 4,
+   "r": 5,
    "i": "Tricotilomanía"
   }
  ],
@@ -181,7 +182,7 @@
    "l": "L5",
    "lt": 0,
    "lv": 19,
-   "r": 9,
+   "r": 10,
    "i": "nasal cavity disease"
   },
   {
@@ -190,17 +191,8 @@
    "l": "L5",
    "lt": 0,
    "lv": 19,
-   "r": 7,
+   "r": 9,
    "i": "alopecia mucinosa"
-  },
-  {
-   "t": "Trifluoperazine",
-   "u": "/drugs/trifluoperazine/",
-   "l": "L5",
-   "lt": 2,
-   "lv": 2,
-   "r": 7,
-   "i": "manic bipolar affective disorder"
   },
   {
    "t": "Cysteine",
@@ -208,17 +200,8 @@
    "l": "L4",
    "lt": 3,
    "lv": 2,
-   "r": 6,
+   "r": 8,
    "i": "dry eye syndrome"
-  },
-  {
-   "t": "Lactic Acid",
-   "u": "/drugs/lactic-acid/",
-   "l": "L5",
-   "lt": 3,
-   "lv": 3,
-   "r": 6,
-   "i": "atypical coarctation of aorta"
   },
   {
    "t": "Medroxyprogesterone Acetate",
@@ -226,8 +209,26 @@
    "l": "L3",
    "lt": 7,
    "lv": 4,
-   "r": 6,
+   "r": 8,
    "i": "Enfermedad fibroquística de la mama"
+  },
+  {
+   "t": "Octreotide",
+   "u": "/drugs/octreotide/",
+   "l": "L5",
+   "lt": 2,
+   "lv": 2,
+   "r": 8,
+   "i": "vulvar inverted follicular keratosis"
+  },
+  {
+   "t": "Paclitaxel",
+   "u": "/drugs/paclitaxel/",
+   "l": "L5",
+   "lt": 0,
+   "lv": 16,
+   "r": 8,
+   "i": "parameningeal embryonal rhabdomyosarcoma"
   }
  ],
  "example": {
@@ -236,202 +237,172 @@
   "l": "L1",
   "lt": 20,
   "lv": 20,
-  "r": 3,
+  "r": 5,
   "i": "seborrheic dermatitis"
  },
  "recent_reviews": [
   {
-   "t": "Trifluoperazine",
-   "u": "/drugs/trifluoperazine/",
-   "s": "description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Talc",
-   "u": "/drugs/talc/",
-   "s": "note: El registro sanitario colombiano asociad",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Rutin",
-   "u": "/drugs/rutin/",
-   "s": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Lactic Acid",
-   "u": "/drugs/lactic-acid/",
-   "s": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "note: El ácido glutámico es un aminoácido que",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dexpanthenol",
-   "u": "/drugs/dexpanthenol/",
-   "s": "note: Dexpanthenol es un provitamina del ácido",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dexibuprofen",
-   "u": "/drugs/dexibuprofen/",
-   "s": "description: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Cysteine",
-   "u": "/drugs/cysteine/",
-   "s": "note: La cisteína es un aminoácido, cuya indic",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Citric Acid",
-   "u": "/drugs/citric-acid/",
-   "s": "description: «ELECTROLITOS COMBINACIONES» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Cholecalciferol",
-   "u": "/drugs/cholecalciferol/",
-   "s": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Chlorpheniramine",
-   "u": "/drugs/chlorpheniramine/",
-   "s": "description: «PARACETAMOL COMBINACIONES EXCLUYENDO SIC» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Biotin",
-   "u": "/drugs/biotin/",
-   "s": "note: La biotina (vitamina B7) se registró en",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aspartic Acid",
-   "u": "/drugs/aspartic-acid/",
-   "s": "note: El ácido aspártico se comercializó en Co",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Arginina",
-   "u": "/drugs/arginina/",
-   "s": "description: «AMINOACIDOS» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Clotrimazole",
-   "u": "/drugs/clotrimazole/",
-   "s": "Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Ziprasidone",
    "u": "/drugs/ziprasidone/",
-   "s": "„no hay registros vigentes“ → eliminado",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Warfarin",
    "u": "/drugs/warfarin/",
-   "s": "„comercializada, 1 registro vigente de 1“ → figura en los datos del INVIMA",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Colombia: 7 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Ensayos registrados en Colombia: 5 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vitamin A",
+   "u": "/drugs/vitamin-a/",
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristine",
+   "u": "/drugs/vincristine/",
+   "s": "Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vincristina Sulfato",
+   "u": "/drugs/vincristina-sulfato/",
+   "s": "Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vinblastine",
+   "u": "/drugs/vinblastine/",
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptina",
+   "u": "/drugs/vildagliptina/",
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vilanterol",
+   "u": "/drugs/vilanterol/",
+   "s": "Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
    "t": "Venetoclax",
    "u": "/drugs/venetoclax/",
-   "s": "„comercializado, 1 registro vigente de 1“ → figura en los datos del INVIMA (ver Resumen rápido y tabla)",
-   "d": "2026-12-01"
+   "s": "Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tropicamide",
-   "u": "/drugs/tropicamide/",
-   "s": "„comercializado con 4 registros vigentes“ → figura en los datos del INVIMA en forma oftálmica",
-   "d": "2026-12-01"
+   "t": "Valsartan",
+   "u": "/drugs/valsartan/",
+   "s": "Ensayos registrados en Colombia: 7 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Tafenoquine",
-   "u": "/drugs/tafenoquine/",
-   "s": "„dado que no hay registro vigente“ → viabilidad regulatoria en Colombia",
-   "d": "2026-12-01"
+   "t": "Valproic Acid",
+   "u": "/drugs/valproic-acid/",
+   "s": "Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Sulfacetamide",
-   "u": "/drugs/sulfacetamide/",
-   "s": "„comercializada como solución oftálmica al 10%“ → figura en los datos del INVIMA",
-   "d": "2026-12-01"
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Rufinamide",
-   "u": "/drugs/rufinamide/",
-   "s": "„1 registro vigente de 1 … comercializado“ → eliminado",
-   "d": "2026-12-01"
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   },
   {
-   "t": "Ravulizumab",
-   "u": "/drugs/ravulizumab/",
-   "s": "„comercializado como Ultomiris®“ → figura en los datos del INVIMA como Ultomiris®",
-   "d": "2026-12-01"
+   "t": "Triptorelin",
+   "u": "/drugs/triptorelin/",
+   "s": "Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treprostinil",
+   "u": "/drugs/treprostinil/",
+   "s": "Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trastuzumab Emtansine",
+   "u": "/drugs/trastuzumab-emtansine/",
+   "s": "Ensayos registrados en Colombia: 5 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Trastuzumab",
+   "u": "/drugs/trastuzumab/",
+   "s": "Ensayos registrados en Colombia: 11 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tranexamic Acid",
+   "u": "/drugs/tranexamic-acid/",
+   "s": "Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Topotecan",
+   "u": "/drugs/topotecan/",
+   "s": "Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tocilizumab",
+   "u": "/drugs/tocilizumab/",
+   "s": "Ensayos registrados en Colombia: 8 (seleccionados de ClinicalTrials.gov por el país del centro de…",
+   "d": "2026-12-25"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Trifluoperazine",
-   "u": "/drugs/trifluoperazine/",
-   "s": "description: «AMITRIPTILINA Y SICOLEPTICOS» → «TRIFLUOPERAZINA»",
+   "t": "Clomipramine",
+   "u": "/drugs/clomipramine/",
+   "s": "„dado que no hay registro vigente“ → vía regulatoria en Colombia (ver Resumen rápido y tabla)",
    "d": "2026-12-01"
   },
   {
-   "t": "Talc",
-   "u": "/drugs/talc/",
-   "s": "note: El registro sanitario colombiano asociad",
+   "t": "Ganirelix",
+   "u": "/drugs/ganirelix/",
+   "s": "«Además, el único registro sanitario en Colombia está cancelado.» → «Además, su único registro sanitario en…",
    "d": "2026-12-01"
   },
   {
-   "t": "Rutin",
-   "u": "/drugs/rutin/",
-   "s": "description: «Multivitaminas y otros minerales, inclui» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Lactic Acid",
-   "u": "/drugs/lactic-acid/",
-   "s": "description: «Paracetamol, combinaciones excluyendo si» → «No consta en los datos locales»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "note: El ácido glutámico es un aminoácido que",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dexpanthenol",
-   "u": "/drugs/dexpanthenol/",
-   "s": "note: Dexpanthenol es un provitamina del ácido",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Dexibuprofen",
-   "u": "/drugs/dexibuprofen/",
-   "s": "description: «IBUPROFEN COMBINACIONES» → «DEXIBUPROFENO»",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Cysteine",
-   "u": "/drugs/cysteine/",
-   "s": "note: La cisteína es un aminoácido, cuya indic",
+   "t": "Ethambutol",
+   "u": "/drugs/ethambutol/",
+   "s": "«el producto local tiene su único registro cancelado» → «sus registros sanitarios locales figuran como…",
    "d": "2026-12-01"
   }
  ],

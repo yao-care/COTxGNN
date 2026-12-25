@@ -84,6 +84,21 @@ Actualmente no hay ensayos clínicos relacionados registrados para esta indicaci
 
 ---
 
+<!-- review:begin co-lt-20261225-desvenlafaxine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Desvenlafaxine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00887224](https://clinicaltrials.gov/study/NCT00887224) | Relapse Prevention Study Of Desvenlafaxine Succinate Sustained Release In Outpatients With Major Depressive Disorder | Phase 3 | Completed | 874 | Pfizer Investigational Site | 2009-06 – 2011-03 |
+| [NCT00406640](https://clinicaltrials.gov/study/NCT00406640) | Study Evaluating Desvenlafaxine Succinate Sustained Release (DVS SR) vs. Escitalopram in Postmenopausal Women | Phase 3 | Completed | 595 | Barranquilla · Bogotá · Bucamaranga | 2006-12 – 2008-10 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-desvenlafaxine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -101,6 +116,25 @@ Se muestran 5 de 9 registros sanitarios de este principio activo en los datos de
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-desvenlafaxine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Desvenlafaxine los datos contienen 9 registro(s): 6 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 6 |
+| Titular del registro | PFIZER S.A.S. | 2 |
+| Titular del registro | MOMENTA FARMACEUTICA S.A.S. | 2 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 1 |
+| Titular del registro | TORRENT PHARMACEUTICALS LIMITED | 1 |
+| Descripción ATC | DESVENLAFAXINA | 6 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 6 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-desvenlafaxine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -152,6 +186,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Evaluar la situación regulatoria (registro cancelado) y la disponibilidad real del producto en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 6 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

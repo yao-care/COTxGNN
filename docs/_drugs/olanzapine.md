@@ -86,6 +86,22 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ---
 
+<!-- review:begin co-lt-20261225-olanzapine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Olanzapine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00391222](https://clinicaltrials.gov/study/NCT00391222) | A Study to Evaluate the Efficacy and Safety of Risperidone for the Prevention of Mood Episodes in the Treatment of Patients With Bipolar I Disorder | Phase 3 | Completed | 585 | Barranquilla Atlantico · Bello Antioquia · Bogotá y 3 centro(s) más | 2006-11 – 2009-04 |
+| [NCT00615433](https://clinicaltrials.gov/study/NCT00615433) | Lurasidone HCl A Phase 3 Study of Patients With Acute Schizophrenia | Phase 3 | Completed | 478 | Instituto Colombiano del Sistema Nervioso Clinica Montserrat · CIPNA Centro de Investigaciones y Proyectos en Neurociencias · Centro de Investigacion y Atencion para la Salud Mental y 2 centro(s) más | 2008-01 – 2010-01 |
+| [NCT05303064](https://clinicaltrials.gov/study/NCT05303064) | Study to Evaluate Weight Gain as Assessed by Change in BMI Z-score in Pediatric Subjects With Schizophrenia or Bipolar I Disorder | Phase 3 | Recruiting | 220 | Alkermes Investigator Site | 2022-06-30 – 2027-12 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-olanzapine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -103,6 +119,31 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-olanzapine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Olanzapine los datos contienen 20 registro(s): 17 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 9 |
+| Forma farmacéutica | TABLETA DISPERSABLE | 4 |
+| Forma farmacéutica | TABLETA | 3 |
+| Forma farmacéutica | POLVO LIOFILIZADO | 1 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 4 |
+| Titular del registro | EUROFARMA COLOMBIAS.A.S | 2 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | LABORATORIOS RICHMOND S.A.C.I.F. | 2 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | OLANZAPINA | 17 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 17 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-olanzapine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -149,6 +190,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 17 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

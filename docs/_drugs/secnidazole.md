@@ -85,6 +85,20 @@ Actualmente no hay literatura relacionada disponible.
 
 ---
 
+<!-- review:begin co-lt-20261225-secnidazole-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Secnidazole como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02111629](https://clinicaltrials.gov/study/NCT02111629) | Safety and Clinical and Microbiological Efficacy of the Combination of Fluconazole and Secnidazole for the Treatment of Symptomatic Vaginal Discharge | Phase 3 | Completed | 118 | Hospital de Engativá | 2012-05 – 2013-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-secnidazole-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -102,6 +116,32 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-secnidazole-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Secnidazole los datos contienen 20 registro(s): 17 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 12 |
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | POLVO PARA RECONSTITUIR A SUSPENSION ORAL | 2 |
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Titular del registro | INVERSIONES COMERFAR LTDA. | 2 |
+| Titular del registro | FARMACOOP | 2 |
+| Titular del registro | BIOCHEM FARMACEUTICA DE COLOMBIAS.A. | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | PROCAPS S.A. | 1 |
+| Titular del registro | COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS - COOPIDROGAS | 1 |
+| Titular del registro | otros 9 valor(es) | 9 |
+| Descripción ATC | SECNIDAZOL | 16 |
+| Descripción ATC | FLUCONAZOL | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 17 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-secnidazole-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -156,6 +196,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Solosec (secnidazole) prescribing information, Evofem Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa) |
 | 2026-11-25 | Combinaciones registradas corregidas: con fluconazol o itraconazol (no derivados imidazólicos) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 17 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

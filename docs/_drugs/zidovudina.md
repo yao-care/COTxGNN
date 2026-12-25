@@ -104,6 +104,22 @@ Se muestran 5 de 6 registros sanitarios de este principio activo en los datos de
 
 Zidovudina figura como **comercializada** en Colombia, con dos registros vigentes de producto de un solo principio activo. Los demás registros de la lista local no están comercializados actualmente. El detalle de cada registro lo añade el sistema a partir de los datos regulatorios.
 
+<!-- review:begin co-lf-20261225-zidovudina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Zidovudina los datos contienen 6 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Titular del registro | GLAXOSMITHKLINE COLOMBIA S.A | 1 |
+| Descripción ATC | ZIDOVUDINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-zidovudina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -121,6 +137,19 @@ Consultar el prospecto para información de seguridad.
 - Una revisión de los estudios en gatos para confirmar diseño, dosis y resultados, incluida la toxicidad hematológica descrita en el modelo felino.
 - Un análisis de la vía regulatoria y de las formas farmacéuticas disponibles para uso veterinario.
 - Ensayos clínicos controlados en gatos con infección natural que confirmen eficacia y seguridad.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

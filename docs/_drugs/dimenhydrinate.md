@@ -94,6 +94,30 @@ Se muestran 5 de 13 registros sanitarios de este principio activo en los datos d
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-dimenhydrinate-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Dimenhydrinate los datos contienen 13 registro(s): 12 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 11 |
+| Forma farmacéutica | SOLUCION ORAL | 1 |
+| Titular del registro | LABORATORIOS ECAR S.A. | 2 |
+| Titular del registro | HALEON COLOMBIA S.A.S. | 1 |
+| Titular del registro | LABORATORIO INTERNACIONAL DE COLOMBIA S.A.S - LABINCO S.A.S | 1 |
+| Titular del registro | KENVUE COLOMBIA S.A. | 1 |
+| Titular del registro | PATMAR S.A | 1 |
+| Titular del registro | LABQUIFAR LTDA. | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | DIMENHIDRINATO | 9 |
+| Descripción ATC | DIFENHIDRAMINA | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 12 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-dimenhydrinate-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no provienen del prospecto)**: el grafo de conocimiento TxGNN (PrimeKG) asocia el fármaco con contraindicación en las siguientes condiciones:
@@ -145,6 +169,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «Además, existen alternativas preferidas (antihistamínicos de…» → «Además, existen alternativas preferidas (antihistamínicos de…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: dimenhydrinate prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bc71539e-1a33-4709-8a24-c2894e8dbc1c) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 12 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

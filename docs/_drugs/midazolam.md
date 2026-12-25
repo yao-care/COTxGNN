@@ -89,6 +89,22 @@ Además, el midazolam por vía oral fue estudiado y usado históricamente como h
 
 ---
 
+<!-- review:begin co-lt-20261225-midazolam-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Midazolam como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02136641](https://clinicaltrials.gov/study/NCT02136641) | Study of Comparison of the Effectiveness of Three Diagrams for Sedation in Spinal Anesthesia | Phase 4 | Completed | 75 | Universidad de Cartagena | 2011-06 – 2012-06 |
+| [NCT01602640](https://clinicaltrials.gov/study/NCT01602640) | Comparison of Morphine and Fentanyl/Midazolam in Intensive Care Unit | N/A | Completed | 90 | Clinica de los Andes IPS | 2009-01 – 2012-03 |
+| [NCT01734954](https://clinicaltrials.gov/study/NCT01734954) | Comparison of Two Techniques of Sciatic Nerve Block With Levobupivacaine 0.5% in Orthopedic Surgery | N/A | Unknown | 66 | Hospital Pablo Tobón Uribe · Clínica CES | 2013-04 – 2013-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-midazolam-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -106,6 +122,28 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-midazolam-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Midazolam los datos contienen 20 registro(s): 17 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 17 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 2 |
+| Titular del registro | LABORATORIO BIOSANO S.A. | 2 |
+| Titular del registro | VITALIS S.A.C.I. | 2 |
+| Titular del registro | LABORATORIOS SANDERSON S.A. | 1 |
+| Titular del registro | LABORATORIOS BLASKOV SAS | 1 |
+| Titular del registro | LABORATORIOS MEDIFARMA S.A.S | 1 |
+| Titular del registro | otros 8 valor(es) | 8 |
+| Descripción ATC | MIDAZOLAM | 17 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 17 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-midazolam-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -153,6 +191,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «Existe plausibilidad mecanística y estudios históricos de mi…» → «Existe plausibilidad mecanística y estudios históricos de mi…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «Definir la viabilidad regulatoria y comercial, dado que no h…» → «Definir la viabilidad regulatoria y comercial, dado que no s…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 17 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

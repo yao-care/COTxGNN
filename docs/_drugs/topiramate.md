@@ -129,6 +129,27 @@ Conviene verificar si existen otros productos de topiramato (por ejemplo, genér
 
 ---
 
+<!-- review:begin co-lf-20261225-topiramate-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Topiramate los datos contienen 9 registro(s): 7 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 4 |
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Forma farmacéutica | TABLETA | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | JANSSEN CILAG S.A. | 3 |
+| Titular del registro | MONTE VERDE S.A. | 3 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 1 |
+| Descripción ATC | TOPIRAMATO | 7 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 7 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-topiramate-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas / farmacología de dianas:** topiramato interactúa con las anhidrasas carbónicas 1, 4, 7 y 12 (4 interacciones registradas, sin nivel de severidad asignado).
@@ -173,6 +194,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Trokendi Xr (topiramate) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2dc7957e-a3e5-46bb-aa66-f3250f872f5e) |
 | 2026-11-25 | «su único registro sanitario en Colombia (TOPAMAC® 100 mg tabletas)…» → «el registro sanitario de TOPAMAC® 100 mg tabletas en Colombia figura» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 7 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

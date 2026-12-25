@@ -74,6 +74,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [30088446](https://pubmed.ncbi.nlm.nih.gov/30088446/) | 2018 | Revisión | Current Drug Targets | Describe las interacciones moleculares de distintos esteroides en la producción de sebo y su relevancia en el acné. |
 | [7825629](https://pubmed.ncbi.nlm.nih.gov/7825629/) | 1995 | Revisión | The American Journal of Medicine | Explica la androgenicidad de los progestágenos derivados de la 19-nortestosterona, grupo al que pertenece levonorgestrel. |
 
+<!-- review:begin co-lt-20261225-levonorgestrel-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Levonorgestrel como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02599077](https://clinicaltrials.gov/study/NCT02599077) | Impact vs. Dienogest: A Combined Oral Contraceptive in the Size of Endometriomas | Phase 2/3 | Suspended | 50 | Fundación Santa Fe de Bogota | 2015-11 – 2018-11 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-levonorgestrel-1 -->
+
 ## Información de Mercado en Colombia
 
 Hay registros sanitarios vigentes.
@@ -103,6 +117,34 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra y que los datos de este informe solo incluyen parte de los registros. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-levonorgestrel-1 -->
+
+<!-- review:begin co-lf-20261225-levonorgestrel-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Levonorgestrel los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 7 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 4 |
+| Forma farmacéutica | TABLETA CUBIERTA (GRAGEA) | 3 |
+| Forma farmacéutica | IMPLANTES Y SISTEMAS INTRAUTERINOS E INTRAOCULARES | 2 |
+| Forma farmacéutica | IMPLANTE | 2 |
+| Forma farmacéutica | COMPRIMIDO | 1 |
+| Titular del registro | LABORATORIO FRANCO COLOMBIANO - LAFRANCOL S.A.S. | 4 |
+| Titular del registro | BAYER A.G. | 3 |
+| Titular del registro | ASOCIACIÓN PROFAMILIA | 3 |
+| Titular del registro | FAES FARMA COLOMBIA S.A.S. | 2 |
+| Titular del registro | GEDEON RICHTERPLC | 1 |
+| Titular del registro | GEDEON RITCHTER PLC. | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | LEVONORGESTREL | 14 |
+| Descripción ATC | LEVONORGESTREL Y ETINILESTRADIOL | 5 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-levonorgestrel-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -140,6 +182,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "La lista puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: Skyla (levonorgestrel) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9f44ff35-e052-49cd-a1c2-0bfd87d49309) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

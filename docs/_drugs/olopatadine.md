@@ -98,6 +98,30 @@ Se muestran 5 de 19 registros sanitarios de este principio activo en los datos d
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-olopatadine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Olopatadine los datos contienen 19 registro(s): 17 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION OFTALMICA | 16 |
+| Forma farmacéutica | SUSPENSION NASAL | 1 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 2 |
+| Titular del registro | ESPECIALIDADES OFTALMOLOGICAS S.A. | 2 |
+| Titular del registro | LABORATORIOS INCOBRA S.A. | 2 |
+| Titular del registro | PRODUCTORA DE CAPSULAS DE GELATINA S.A.. PROCAPS S.A. | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | otros 8 valor(es) | 8 |
+| Descripción ATC | OLOPATADINA | 16 |
+| Descripción ATC | MOMETASONA. COMBINACIONES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 17 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-olopatadine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no según prospecto):** enfermedad de las vías respiratorias inferiores, enfermedad de los senos paranasales, enfermedad de la cavidad nasal y enfermedad de las vías respiratorias superiores. Estas relaciones provienen de la base de conocimiento TxGNN y deben verificarse con fuentes oficiales.
@@ -139,6 +163,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-12 | Número de registros vigentes: 8 → 17 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
 | 2026-11-25 | Eliminado: «o la necesidad de un nuevo registro» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 17 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

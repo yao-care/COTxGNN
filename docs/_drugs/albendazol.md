@@ -95,6 +95,20 @@ Ninguna publicación aborda directamente la coenurosis. Se priorizan las revisio
 | [29884714](https://pubmed.ncbi.nlm.nih.gov/29884714/) | 2018 | Reporte de caso | BMJ Case Reports | Cisticercosis orbitaria |
 | [32032029](https://pubmed.ncbi.nlm.nih.gov/32032029/) | 2019 | Reporte de caso | J Infect Dev Ctries | Neurocisticercosis no detectada durante más de dos décadas |
 
+<!-- review:begin co-lt-20261225-albendazol-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Albendazol como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00133458](https://clinicaltrials.gov/study/NCT00133458) | RCT ALB for SA Cysticercosis | Phase 3 | Withdrawn | 0 | Instituto Neurologico de Antioquia | 2007-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-albendazol-1 -->
+
 ## Información de Mercado en Colombia
 
 Los datos compilados muestran al menos 20 registros sanitarios vigentes de producto de un solo principio activo; la lista puede ser parcial. Los cinco principales:
@@ -113,6 +127,30 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-albendazol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Albendazol los datos contienen 20 registro(s): 20 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SUSPENSION ORAL | 12 |
+| Forma farmacéutica | TABLETA | 6 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 2 |
+| Titular del registro | AMERICAN GENERICS S.A.S. | 2 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 2 |
+| Titular del registro | PENTACOOP S.A. | 2 |
+| Titular del registro | N.T.I. NEW TRADE INTERNATIONAL S.A.S. | 2 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S. | 1 |
+| Titular del registro | COOPERATIVA MULTIACTIVA DE PRODUCCIÓN DISTRIBUCIÓN. COMERCIALIZACIÓN Y SERVICIOS FARMACOOP -FARMACOOP- | 1 |
+| Titular del registro | otros 10 valor(es) | 10 |
+| Descripción ATC | ALBENDAZOL | 20 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 20 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-albendazol-1 -->
+
 ## Conclusión y Próximos Pasos
 
 **Decisión: Hold**
@@ -130,12 +168,14 @@ Ningún estudio citado evalúa directamente la coenurosis, por lo que el nivel d
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Albenza (albendazole) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1977a867-0ee1-44c0-8da3-fe59c48699f5) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 20 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -146,6 +146,26 @@ Aunque no es un antineoplásico clásico, la azatioprina es un antimetabolito de
 
 ---
 
+<!-- review:begin co-lf-20261225-azathioprine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Azathioprine los datos contienen 4 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 2 |
+| Titular del registro | RPG LIFE SCIENCES LIMITED | 1 |
+| Titular del registro | ALKEM LABORATORIES LIMITED | 1 |
+| Titular del registro | CLINICOS Y HOSPITALARIOS DE COLOMBIA S.A.S. | 1 |
+| Titular del registro | ASPEN LABS S.A. DEC.V.. MEXICO | 1 |
+| Descripción ATC | AZATIOPRINA | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-azathioprine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Condiciones asociadas a contraindicación o riesgo (grafo de conocimiento, no texto del prospecto):** pancreatitis, trombocitopenia, anemia (incluida la macrocítica), insuficiencia renal, enfermedades infecciosas (fúngicas y dermatofitosis), linfoma (incluido linfoma primario del sistema nervioso central, linfosarcoma y linfoma hepatoesplénico de células T), trombosis de la vena hepática y síndrome de Budd-Chiari.
@@ -198,6 +218,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes (renovar o tramitar un nuevo registro)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542) |
 | 2026-12-01 | „comercializado, 4 registros vigentes de 4“ → figura en los datos del INVIMA (ver Resumen rápido y tabla) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

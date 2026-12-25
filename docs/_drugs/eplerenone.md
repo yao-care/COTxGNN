@@ -102,6 +102,24 @@ Se muestran 5 de 6 registros sanitarios de este principio activo en los datos de
 
 <!-- review:end co-lic-20261124b-eplerenone-1 -->
 
+<!-- review:begin co-lf-20261225-eplerenone-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Eplerenone los datos contienen 6 registro(s): 6 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 6 |
+| Titular del registro | ASPEN COLOMBIANA S.A.S | 2 |
+| Titular del registro | MSN LABORATORIES PRIVATE LIMITED | 2 |
+| Titular del registro | ANNORA PHARMA PRIVATE LIMITED | 2 |
+| Descripción ATC | EPLERENONA | 6 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 6 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-eplerenone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas**: se identificaron 108 interacciones. Entre las de nivel mayor figuran aprepitant, claritromicina, clotrimazol, cloruro de potasio, citrato de potasio y bicarbonato de potasio. Hay además numerosas interacciones de nivel moderado, entre ellas corticosteroides (hidrocortisona, dexametasona, prednisona, betametasona, budesonida, triamcinolona), ácido acetilsalicílico, bupropión, inhibidores de SGLT2 (canagliflozina, dapagliflozina, empagliflozina), miconazol, dronabinol y nabilona.
@@ -129,6 +147,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 6 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

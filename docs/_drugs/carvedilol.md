@@ -94,6 +94,29 @@ Se muestran 5 de 20 registros sanitarios de este principio activo en los datos d
 
 El fármaco figura como comercializado en Colombia. Los registros sanitarios corresponden a productos de un solo principio activo, en forma de tableta y tableta recubierta de administración oral.
 
+<!-- review:begin co-lf-20261225-carvedilol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Carvedilol los datos contienen 20 registro(s): 13 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 10 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 3 |
+| Titular del registro | GENFAR S.A. | 3 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 2 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 2 |
+| Titular del registro | MEMPHIS PRODUCTS S.A. | 2 |
+| Titular del registro | LABORATORIOS LA SANTE S.A. | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | CARVEDILOL | 13 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 13 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-carvedilol-1 -->
+
 ## Consideraciones de Seguridad
 
 **Interacciones Farmacológicas** (de 100 interacciones identificadas, se destacan las siguientes):
@@ -125,6 +148,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Es posible que la lista de registros disponible esté incompleta." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 13 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

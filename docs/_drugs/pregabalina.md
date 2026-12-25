@@ -80,6 +80,29 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Ninguna de estas publicaciones estudia directamente la tendinitis tratada con pregabalina.
 
+<!-- review:begin co-lt-20261225-pregabalina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Pregabalina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00156078](https://clinicaltrials.gov/study/NCT00156078) | A Study To Evaluate Pregabalin In Patients With Painful Diabetic Peripheral Neuropathy (DPN) | Phase 4 | Completed | 450 | Pfizer Investigational Site | 2005-01 – 2007-05 |
+| [NCT01838044](https://clinicaltrials.gov/study/NCT01838044) | Efficacy and Safety Study of Celecoxib and Pregabalin Compared With Celecoxib Monotherapy, in Patients With Chronic Low Back Pain Having a Neuropathic… | Phase 4 | Terminated | 180 | Fundacion Cardiovascular de Colombia - Instituto del Corazon Floridablanca · Centro Medico Imbanaco C.M.I (Sede 01 and Sede 02) / Sede 12 Centro Medico Imbanaco de Cali S.A. | 2013-10 – 2015-06 |
+| [NCT00407511](https://clinicaltrials.gov/study/NCT00407511) | Pregabalin Treatment Of Peripheral Neuropathic Pain Associated With Diabetic Peripheral NeP (DPN), Postherpetic Neuralgia (PHN), HIV-related NeP (HIV)… | Phase 4 | Completed | 121 | Pfizer Investigational Site | 2007-01 – 2008-07 |
+| [NCT02187471](https://clinicaltrials.gov/study/NCT02187471) | Treatment of Pain Associated With Fibromyalgia | Phase 3 | Completed | 1301 | Barranquilla · Bogotá | 2015-01-16 – 2017-01-12 |
+| [NCT01270828](https://clinicaltrials.gov/study/NCT01270828) | Safety And Efficacy Study Of Once Daily Controlled Release Pregabalin In The Treatment Of Patients With Postherpetic Neuralgia | Phase 3 | Completed | 806 | Reumalab S.A.S · Centro de Investigacion y Atencion Para la Salud Mental S.A. - CESAME · Fundacion Cardiovascular de Colombia | 2011-03 – 2014-11 |
+| [NCT00280059](https://clinicaltrials.gov/study/NCT00280059) | Study Of The Safety And Efficacy Of Lyrica In The Treatment Of Newly Diagnosed Partial Epilepsy | Phase 3 | Completed | 660 | Pfizer Investigational Site | 2006-08 – 2010-04 |
+| [NCT00537238](https://clinicaltrials.gov/study/NCT00537238) | Pregabalin Versus Levetiracetam In Partial Seizures | Phase 3 | Completed | 509 | Pfizer Investigational Site | 2007-10 – 2012-05 |
+| [NCT01049217](https://clinicaltrials.gov/study/NCT01049217) | Pregabalin Versus Placebo In The Treatment Of Neuropathic Pain Associated With HIV Neuropathy | Phase 3 | Terminated | 377 | Asistencia Cientifica de Alta Complejidad · Centro Instituto de Investigaciones Fundación Universitaria Sanitas · Riesgo de Fractura S.A y 1 centro(s) más | 2010-04 – 2012-05 |
+| [NCT00407745](https://clinicaltrials.gov/study/NCT00407745) | A 17-Week Trial To Assess Pregabalin For The Treatment Of Nerve Pain Due To Spinal Cord Injury | Phase 3 | Completed | 220 | Pfizer Investigational Site | 2007-01 – 2011-02 |
+| [NCT01145417](https://clinicaltrials.gov/study/NCT01145417) | Pregabalin Trial In HIV Neuropathic Pain | Phase 3 | Terminated | 217 | Riesgo de Fractura S.A. · Asistencia Cientifica de Alta Complejidad | 2010-07 – 2012-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 10 registros; la tabla muestra 10, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-pregabalina-1 -->
+
 ## Información de Mercado en Colombia
 
 Pregabalina está comercializada en Colombia. Los datos compilados muestran al menos 20 registros sanitarios (la lista puede ser parcial), de los cuales 19 están vigentes y 1 cancelado, todos de producto de un solo principio activo.
@@ -98,6 +121,29 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-pregabalina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Pregabalina los datos contienen 20 registro(s): 19 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 18 |
+| Forma farmacéutica | SOLUCION ORAL | 1 |
+| Titular del registro | ASPEN COLOMBIANA S.A.S | 5 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 3 |
+| Titular del registro | LABORATORIOS LEGRAND S.A. | 3 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | ASPEN COLOMBIANA S.A.S. | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | PREGABALINA | 19 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-pregabalina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -114,6 +160,20 @@ No existe ningún ensayo clínico ni estudio que evalúe directamente pregabalin
 - Datos detallados del mecanismo de acción y de su relación con la inflamación o reparación del tendón
 - Advertencias y contraindicaciones del prospecto aprobado por INVIMA
 - Definir si el objetivo sería solo el alivio sintomático del dolor y con qué desenlaces se medirá
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 10 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -78,6 +78,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [1332622](https://pubmed.ncbi.nlm.nih.gov/1332622/) | 1992 | Revisión | Gan To Kagaku Ryoho | Gemcitabina y DMDC, análogos de la citarabina. Señala que muchos tumores sólidos son poco sensibles a la citarabina. |
 | [1360876](https://pubmed.ncbi.nlm.nih.gov/1360876/) | 1992 | Estudio in vitro | Cancer Chemother Pharmacol | Patrones de sensibilidad de líneas celulares de cáncer pulmonar de células pequeñas a doxorrubicina. La relevancia para la citarabina es baja. |
 
+<!-- review:begin co-lt-20261225-cytarabine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Cytarabine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06230224](https://clinicaltrials.gov/study/NCT06230224) | A Trial to Learn How Effective and Safe Odronextamab is Compared to Standard of Care for Adult Participants With Previously Treated Aggressive B-cell… | Phase 3 | Active Not Recruiting | 216 | Hospital Pablo Tobon Uribe · Clinica Imbanaco | 2024-02-15 – 2028-05-29 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | Sociedad de Oncologia y Hematologia del Cesar · Clinica Imbanaco S.A.S | 2015-02-16 – 2024-06-28 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-cytarabine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -109,6 +124,26 @@ Se muestran 5 de 12 registros sanitarios de este principio activo en los datos d
 | Clasificación de Emetogenicidad | Baja a moderada, mayor con dosis altas |
 | Items de Monitoreo | Hemograma con diferencial y plaquetas, función hepática y renal, toxicidad neurológica y mucositis |
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
+
+<!-- review:begin co-lf-20261225-cytarabine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Cytarabine los datos contienen 12 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Titular del registro | AL PHARMA S.A.S | 2 |
+| Titular del registro | ROPSOHN THERAPEUTICS S.A.S. | 1 |
+| Titular del registro | AL PHARMA S.A.S. | 1 |
+| Descripción ATC | CITARABINA | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-cytarabine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -142,6 +177,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=277597b0-7d85-40a3-a34a-70c6a883fc6d) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=277597b0-7d85-40a3-a34a-70c6a883fc6d) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

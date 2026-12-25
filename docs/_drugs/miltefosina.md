@@ -71,6 +71,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-miltefosina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Miltefosina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01462500](https://clinicaltrials.gov/study/NCT01462500) | Pharmacokinetics of Miltefosine in Children and Adults | Phase 4 | Completed | 60 | Corporación Centro Internacional de entrenamiento e Investigaciónes Médicas | 2011-10 – 2015-12 |
+| [NCT00471705](https://clinicaltrials.gov/study/NCT00471705) | Efficacy and Safety of Miltefosine or Thermotherapy for Cutaneous Leishmaniasis in Colombia. | Phase 3 | Completed | 437 | Program for Research and Control in Tropical Diseases - PECET | 2006-06 – 2009-12 |
+| [NCT02687971](https://clinicaltrials.gov/study/NCT02687971) | Thermotherapy + a Short Course of Miltefosine for the Treatment of Uncomplicated Cutaneous Leishmaniasis in the New World¨ | Phase 2 | Completed | 130 | Programa de Estudios y Control de Enfermedades Tropicales (PECET), Universidad de Antioquia | 2016-12 – 2019-09-10 |
+| [NCT07149753](https://clinicaltrials.gov/study/NCT07149753) | Pilot Study: Miltefosine Gel (G-MTF) in Patients With Cutaneous Leishmaniasis | Phase 1 | Not Yet Recruiting | 15 | Calle 158 No. 20-95 Cañaveral | 2026-01-01 – 2026-08-30 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-miltefosina-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -84,6 +101,23 @@ Actualmente no hay literatura relacionada disponible.
 Se muestran los 3 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-miltefosina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Miltefosina los datos contienen 3 registro(s): 3 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 3 |
+| Titular del registro | GENYX S.A.S. | 2 |
+| Titular del registro | MACLEODS PHARMACEUTICALS LIMITED | 1 |
+| Descripción ATC | MILTEFOSINA | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 3 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-miltefosina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -106,12 +140,14 @@ La predicción se apoya solo en el modelo TxGNN, sin ensayos clínicos ni litera
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Impavido (miltefosine) prescribing information, Profounda, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcb387ac-2e90-4f5e-94b2-d3635190678e) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Impavido (miltefosine) prescribing information, Profounda, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcb387ac-2e90-4f5e-94b2-d3635190678e) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 3 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -71,6 +71,26 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-amoxicilina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Amoxicilina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00656747](https://clinicaltrials.gov/study/NCT00656747) | Moxifloxacin Versus Amoxicillin Clavulanic Acid in Treatment of Acute Exacerbation of Chronic Bronchitis | Phase 4 | Completed | 1372 | Cali · Bogotá · Bucaramanga y 1 centro(s) más | 2008-03 – 2010-12 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Universidad de La Sabana | 2016-04-11 – 2029-02 |
+| [NCT00719420](https://clinicaltrials.gov/study/NCT00719420) | Clarithromycin, Amoxicillin, and Metronidazole Based Regimens to Treat Helicobacter Pylori Infections in Colombia | Phase 3 | Completed | 151 | Universidad del Valle | 2006-04 – 2007-02 |
+| [NCT01110382](https://clinicaltrials.gov/study/NCT01110382) | A Safety and Tolerability Study of Doripenem Compared With Meropenem in Children Hospitalized With Complicated Intra-abdominal Infections | Phase 3 | Terminated | 41 | Bogotá · Floridablanca | 2010-12 – 2013-09 |
+| [NCT01110408](https://clinicaltrials.gov/study/NCT01110408) | A Safety and Tolerability Study of Doripenem Compared With Cefepime in Children Hospitalized With Complicated Urinary Tract Infections | Phase 3 | Terminated | 41 | Bogotá · Cali · Floridablanca y 1 centro(s) más | 2010-12 – 2013-06 |
+| [NCT01110421](https://clinicaltrials.gov/study/NCT01110421) | A Safety and Tolerability Study of Doripenem Compared With Cefepime in Hospitalized Children With Bacterial Pneumonia | Phase 3 | Terminated | 7 | Bogotá · Cali · Medellín | 2010-12 – 2012-03 |
+| [NCT03354338](https://clinicaltrials.gov/study/NCT03354338) | Amoxicillin to Prevent Bacteria and Inflammatory Biomarkers After Intensive Periodontal Therapy | Phase 2 | Unknown | 90 | Luis Antonio Noriega Frontado | 2017-09-21 – 2018-07-31 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 7 registros; la tabla muestra 7, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-amoxicilina-1 -->
+
 ## Información de Mercado en Colombia
 
 Hay registros sanitarios vigentes; se listan los principales (hasta 5):
@@ -88,6 +108,33 @@ Hay registros sanitarios vigentes; se listan los principales (hasta 5):
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-amoxicilina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Amoxicilina los datos contienen 20 registro(s): 18 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 8 |
+| Forma farmacéutica | POLVO PARA RECONSTITUIR A SUSPENSION ORAL | 4 |
+| Forma farmacéutica | CAPSULA DURA | 4 |
+| Forma farmacéutica | TABLETA | 1 |
+| Forma farmacéutica | POLVO PARA RECONSTITUIR A SOLUCION ORAL | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 3 |
+| Titular del registro | VEROS HEALTH S.A.S. | 2 |
+| Titular del registro | AUROBINDO PHARMA LIMITED | 1 |
+| Titular del registro | IPCA LABORATORIES LIMITED SUCURSAL COLOMBIA | 1 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 1 |
+| Titular del registro | FAES FARMA COLOMBIA S.A.S. | 1 |
+| Titular del registro | otros 9 valor(es) | 9 |
+| Descripción ATC | AMOXICILINA Y BETA-LACTAMASA INHIBIDOR | 12 |
+| Descripción ATC | AMOXICILINA | 6 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-amoxicilina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -109,11 +156,13 @@ No existe ningún ensayo clínico ni publicación que estudie esta enfermedad co
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: amoxicillin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98e9274c-c02e-44d9-8cc5-17536ef03a77) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 7 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -124,6 +124,35 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-ketoconazole-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Ketoconazole los datos contienen 20 registro(s): 18 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 5 |
+| Forma farmacéutica | CREMA TOPICA | 4 |
+| Forma farmacéutica | EMULSION (CHAMPOO) | 4 |
+| Forma farmacéutica | OVULO | 3 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 1 |
+| Forma farmacéutica | CAPSULA BLANDA | 1 |
+| Titular del registro | FARMA DE COLOMBIA S.A.S | 1 |
+| Titular del registro | LABORATORIOS FARMANAL LTDA. | 1 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACÉUTICO S.A.S LABORATORIOS LAPROFF S.A.S | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 1 |
+| Titular del registro | ANGLOPHARMA S.A. | 1 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICAS.A. | 1 |
+| Titular del registro | otros 12 valor(es) | 12 |
+| Descripción ATC | KETOCONAZOL | 12 |
+| Descripción ATC | CLINDAMICINA COMBINACIONES | 4 |
+| Descripción ATC | DEXAMETASONA Y ANTIBIOTICOS | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-ketoconazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (relaciones fármaco-enfermedad de TxGNN, no texto de prospecto): síndrome de QT largo (incluido el familiar), torsades de pointes, enfermedad hepática, enfermedad de la vesícula biliar, insuficiencia adrenocortical (enfermedad de Addison), atrofia cutánea, telangiectasia (incluida la telangiectasia hemorrágica hereditaria), enfermedad capilar, enfermedad vascular periférica (claudicación intermitente, enfermedad arterial periférica) y aclorhidria.
@@ -167,6 +196,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "los tres registros colombianos están cancelados y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

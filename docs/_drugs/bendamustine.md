@@ -106,6 +106,23 @@ Se listan los ensayos más relevantes (de un total de 44 identificados para esta
 | [40975105](https://pubmed.ncbi.nlm.nih.gov/40975105/) | 2025 | Fase 2 | Lancet Haematol | R-BAC seguido de venetoclax en pacientes mayores con LCM de alto riesgo |
 | [41132246](https://pubmed.ncbi.nlm.nih.gov/41132246/) | 2025 | Guía | HemaSphere | Guías EHA-EU MCL Network para el diagnóstico y tratamiento del LCM |
 
+<!-- review:begin co-lt-20261225-bendamustine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Bendamustine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01724021](https://clinicaltrials.gov/study/NCT01724021) | A Study of Participant Preference With Subcutaneous Versus Intravenous MabThera/Rituxan in Participants With CD20+ Diffuse Large B-Cell Lymphoma or CD… | Phase 3 | Completed | 743 | Montería | 2012-12 – 2015-01 |
+| [NCT01611090](https://clinicaltrials.gov/study/NCT01611090) | A Study of Ibrutinib in Combination With Bendamustine and Rituximab in Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia or Small Lymp… | Phase 3 | Completed | 578 | Bogotá · Floridablanca | 2012-09-19 – 2019-01-23 |
+| [NCT05624554](https://clinicaltrials.gov/study/NCT05624554) | A Study of Nemtabrutinib vs Chemoimmunotherapy for Participants With Previously Untreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL… | Phase 3 | Active Not Recruiting | 300 | Clini Salud ( Site 1700) · Fundacion Colombiana de Cancerología Clinica Vida ( Site 1707) · Sociedad De Oncologia Y Hematologia Del Cesar-Oncology ( Site 1704) y 1 centro(s) más | 2023-03-16 – 2031-03-17 |
+| [NCT05139017](https://clinicaltrials.gov/study/NCT05139017) | A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lympho… | Phase 2/3 | Recruiting | 290 | Hospital Pablo Tobon Uribe ( Site 0804) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0801) · Instituto Médico de Alta Tecnologia S.A.S ( Site 0803) y 2 centro(s) más | 2022-01-14 – 2027-09-24 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-bendamustine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -131,6 +148,30 @@ Se muestran 5 de 18 registros sanitarios de este principio activo en los datos d
 | Clasificación de Emetogenicidad | Consultar las advertencias y precauciones del prospecto |
 | Items de Monitoreo | Hemograma con diferencial, función hepática y renal |
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
+
+<!-- review:begin co-lf-20261225-bendamustine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Bendamustine los datos contienen 18 registro(s): 11 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 9 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 1 |
+| Forma farmacéutica | POLVO LIOFILIZADO | 1 |
+| Titular del registro | HETERO LABS LIMITED | 1 |
+| Titular del registro | XINETIX PHARMA S.A.S. | 1 |
+| Titular del registro | AL PHARMA S.A.S. | 1 |
+| Titular del registro | MYLANLABORATORIES LIMITED | 1 |
+| Titular del registro | MYLAN LABORATORIES LTD | 1 |
+| Titular del registro | LABORATORIO KEMEX S.A | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | BENDAMUSTINE | 11 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 11 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-bendamustine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -179,6 +220,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Aclarar la situación regulatoria: el registro 20154170 está cancelado y no hay registro vigente en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Vivimusta (bendamustine hydrochloride) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bf0e08b3-50ab-48e0-a52b-89c04787a75f) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 11 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

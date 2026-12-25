@@ -93,6 +93,28 @@ Varios estudios de Fase 2 combinaron oxaliplatino con gemcitabina, raltitrexed, 
 
 ---
 
+<!-- review:begin co-lt-20261225-oxaliplatin-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Oxaliplatin como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02872116](https://clinicaltrials.gov/study/NCT02872116) | Efficacy Study of Nivolumab Plus Ipilimumab or Nivolumab Plus Chemotherapy Against Chemotherapy in Stomach Cancer or Stomach/Esophagus Junction Cancer | Phase 3 | Completed | 2031 | Local Institution - 0025 · Local Institution - 0022 · Local Institution - 0024 | 2016-10-12 – 2024-06-06 |
+| [NCT03675737](https://clinicaltrials.gov/study/NCT03675737) | Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma (… | Phase 3 | Completed | 1579 | Instituto Nacional de Cancerologia E.S.E ( Site 0605) · Sociedad de Oncología Y Hematología del Cesar S.A.S. ( Site 0608) · Oncomedica S.A. ( Site 0606) y 1 centro(s) más | 2018-11-08 – 2025-03-03 |
+| [NCT04662710](https://clinicaltrials.gov/study/NCT04662710) | Efficacy and Safety of Lenvatinib (E7080/MK-7902) Plus Pembrolizumab (MK-3475) Plus Chemotherapy in Participants With Advanced/Metastatic Gastroesopha… | Phase 3 | Completed | 895 | Clinica de la Costa S.A.S. ( Site 0502) · Clinica Colsanitas S.A. Sede Clinica Universitaria Colombia ( Site 0501) · Sociedad de Oncología Y Hematología del Cesar S.A.S. ( Site 0508) y 3 centro(s) más | 2020-12-30 – 2026-03-30 |
+| [NCT03504397](https://clinicaltrials.gov/study/NCT03504397) | A Study to Compare Zolbetuximab (IMAB362) and Chemotherapy With Placebo and Chemotherapy in Adults With Gastric Cancer. | Phase 3 | Active Not Recruiting | 565 | Site CO57006 · Site CO57009 · Site CO57007 y 3 centro(s) más | 2018-06-21 – 2027-03-31 |
+| [NCT06997497](https://clinicaltrials.gov/study/NCT06997497) | A Clinical Study of Calderasib (MK-1084) With Targeted Therapy and Chemotherapy in People With Colorectal Cancer (MK-1084-012/KANDLELIT-012) | Phase 3 | Recruiting | 477 | Hospital Universitario San Ignacio ( Site 0254) · IMAT S.A.S ( Site 0252) · Oncologos Del Occidente ( Site 0255) | 2025-07-16 – 2030-10-27 |
+| [NCT02545504](https://clinicaltrials.gov/study/NCT02545504) | Andecaliximab With mFOLFOX6 as First Line Treatment for Advanced Gastric or Gastroesophageal Junction Adenocarcinoma | Phase 3 | Completed | 432 | Oncomedica S.A · Dundacion Oftalmologica de Santander Clinica Ardila Lulle La Foscal · Hospital Pablo Tobon Uribe y 1 centro(s) más | 2015-10-13 – 2019-05-15 |
+| [NCT05139017](https://clinicaltrials.gov/study/NCT05139017) | A Study of Zilovertamab Vedotin (MK-2140) in Combination With Standard of Care in Participants With Relapsed or Refractory Diffuse Large B-Cell Lympho… | Phase 2/3 | Recruiting | 290 | Hospital Pablo Tobon Uribe ( Site 0804) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0801) · Instituto Médico de Alta Tecnologia S.A.S ( Site 0803) y 2 centro(s) más | 2022-01-14 – 2027-09-24 |
+| [NCT05007106](https://clinicaltrials.gov/study/NCT05007106) | MK-7684A With or Without Other Anticancer Therapies in Participants With Selected Solid Tumors (MK-7684A-005) (KEYVIBE-005) | Phase 2 | Completed | 611 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 1422) · Clinica de la Costa S.A.S. ( Site 1421) · Instituto Nacional de Cancerología-Clinical Oncology ( Site 1425) y 2 centro(s) más | 2021-09-16 – 2025-08-05 |
+| [NCT00611507](https://clinicaltrials.gov/study/NCT00611507) | A Phase II Study of Oxaliplatin in Association With 5FU and Folinic Acid in the Treatment of Subjects With Non-Surgical or Advanced Metastatic Gastric… | Phase 2 | Completed | 21 | Sanofi-Aventis | 2002-11 – 2004-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-oxaliplatin-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -122,6 +144,31 @@ Se muestran 5 de 15 registros sanitarios de este principio activo en los datos d
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
 
 ---
+
+<!-- review:begin co-lf-20261225-oxaliplatin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Oxaliplatin los datos contienen 15 registro(s): 11 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 5 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 3 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Forma farmacéutica | SOLUCIÓN PARA INFUSIÓN | 1 |
+| Titular del registro | FRESENIUS KABI ONCOLOGY LIMITED | 2 |
+| Titular del registro | SEVEN PHARMA COLOMBIA S.A.S. | 2 |
+| Titular del registro | HETERO LABS LIMITED | 2 |
+| Titular del registro | SP ACCURE LABS PVT. LTD. | 2 |
+| Titular del registro | BLAU FARMACÉUTICA COLOMBIA S.A.S. | 1 |
+| Titular del registro | AL PHARMA S.A.S. | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | OXALIPLATINO | 11 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 11 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-oxaliplatin-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -165,6 +212,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Aclarar la situación regulatoria: no hay registro vigente en Colombia, por lo que se requeriría un nuevo registro o una vía de importación" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-12 | Número de registros vigentes: 4 → 8 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: oxaliplatin prescribing information, Gland Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6f89dc3-a594-4b5b-8728-272e20c1ecb5) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 11 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -94,6 +94,30 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- review:end co-lic-20261124b-sertraline-1 -->
 
+<!-- review:begin co-lf-20261225-sertraline-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Sertraline los datos contienen 20 registro(s): 20 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 18 |
+| Forma farmacéutica | TABLETA | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | IPCA LABORATORIES LIMITED | 2 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 2 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 1 |
+| Titular del registro | PENTACOOP S.A. | 1 |
+| Titular del registro | TECNOQUIMICAS | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | otros 12 valor(es) | 12 |
+| Descripción ATC | SERTRALINA | 20 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 20 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-sertraline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades con contraindicación o precaución registrada en bases de datos de relaciones fármaco-enfermedad**: epilepsia, trastorno bipolar, trastorno afectivo mayor, enfermedad hepática, enfermedad de la vesícula biliar, trastornos de la coagulación, síndrome neuroléptico maligno, síndrome de secreción inadecuada de ADH, síndrome nefrogénico de antidiuresis inadecuada y síndrome serotoninérgico. Esta información no proviene del texto del prospecto.
@@ -125,6 +149,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria local (registro cancelado) y valorar si otros registros de sertralina vigentes permitirían el acceso" | Ya no aparece tras regenerar el informe (2026-11-12: el informe se regeneró en noviembre de 2026 y ya no contiene esta afirmación; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zoloft (sertraline hydrochloride) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fda754f6-d0f3-4dce-a17a-927d64f912f7) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 20 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

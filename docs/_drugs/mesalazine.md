@@ -82,6 +82,20 @@ Actualmente no hay literatura relacionada disponible.
 
 <!-- review:end co-lic-20261105-mesalazine-1 -->
 
+<!-- review:begin co-lt-20261225-mesalazine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Mesalazine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01124149](https://clinicaltrials.gov/study/NCT01124149) | Ability to Maintain or Achieve Clinical and Endoscopic Remission With MMX Mesalamine Once Daily in Adults With Ulcerative Colitis | Phase 4 | Completed | 759 | Hospital pablo Tobon uribe · Promotora medica las Americas S.A. · Ugasend S.A. y 1 centro(s) más | 2010-06-29 – 2012-12-07 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-mesalazine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -97,6 +111,32 @@ Actualmente no hay literatura relacionada disponible.
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-mesalazine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Mesalazine los datos contienen 20 registro(s): 13 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | GRANULOS | 5 |
+| Forma farmacéutica | SUPOSITORIO | 2 |
+| Forma farmacéutica | SUSPENSION PARA ADMINISTRAR POR VIA RECTAL | 2 |
+| Forma farmacéutica | TABLETA CON RECUBRIMIENTO ENTÉRICO | 2 |
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 1 |
+| Forma farmacéutica | TABLETA CON CUBIERTA ENTERICA CON PELICULA | 1 |
+| Titular del registro | FERRING INTERNATIONAL CENTER S.A. | 4 |
+| Titular del registro | DR. FALK PHARMA GMBH. | 3 |
+| Titular del registro | DR. FALK PHARMA GMBH | 2 |
+| Titular del registro | LABORATORIO INTERNACIONAL DE COLOMBIA S.A.S - LABINCO S.A.S | 2 |
+| Titular del registro | FARMASER S.A.S. | 1 |
+| Titular del registro | LABORATORIOS ECAR LTDA. | 1 |
+| Descripción ATC | MESALAZINA | 13 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 13 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-mesalazine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -144,6 +184,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que los cuatro registros están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "que en Colombia contó con registros sanitarios bajo el nombre del principio activo" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lialda (mesalamine) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3098a080-be86-4265-9818-7fc4beab77b7) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 13 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

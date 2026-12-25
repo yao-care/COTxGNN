@@ -69,6 +69,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible para esta enfermedad.
 
+<!-- review:begin co-lt-20261225-miltefosine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Miltefosine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01462500](https://clinicaltrials.gov/study/NCT01462500) | Pharmacokinetics of Miltefosine in Children and Adults | Phase 4 | Completed | 60 | Corporación Centro Internacional de entrenamiento e Investigaciónes Médicas | 2011-10 – 2015-12 |
+| [NCT00471705](https://clinicaltrials.gov/study/NCT00471705) | Efficacy and Safety of Miltefosine or Thermotherapy for Cutaneous Leishmaniasis in Colombia. | Phase 3 | Completed | 437 | Program for Research and Control in Tropical Diseases - PECET | 2006-06 – 2009-12 |
+| [NCT02687971](https://clinicaltrials.gov/study/NCT02687971) | Thermotherapy + a Short Course of Miltefosine for the Treatment of Uncomplicated Cutaneous Leishmaniasis in the New World¨ | Phase 2 | Completed | 130 | Programa de Estudios y Control de Enfermedades Tropicales (PECET), Universidad de Antioquia | 2016-12 – 2019-09-10 |
+| [NCT07149753](https://clinicaltrials.gov/study/NCT07149753) | Pilot Study: Miltefosine Gel (G-MTF) in Patients With Cutaneous Leishmaniasis | Phase 1 | Not Yet Recruiting | 15 | Calle 158 No. 20-95 Cañaveral | 2026-01-01 – 2026-08-30 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-miltefosine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -103,6 +120,23 @@ Los registros de la tabla son de producto de un solo principio activo; entre los
 
 La miltefosina también tiene usos descritos en oncología (uso tópico en metástasis cutáneas de cáncer de mama y designación huérfana en la UE para linfoma cutáneo de células T), por lo que se incluye esta sección.
 
+<!-- review:begin co-lf-20261225-miltefosine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Miltefosine los datos contienen 3 registro(s): 3 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 3 |
+| Titular del registro | GENYX S.A.S. | 2 |
+| Titular del registro | MACLEODS PHARMACEUTICALS LIMITED | 1 |
+| Descripción ATC | MILTEFOSINA | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 3 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-miltefosine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones registradas en el grafo de conocimiento** (relaciones del grafo de conocimiento TxGNN/PrimeKG, no texto de prospecto): síndrome de Sjögren-Larsson y eritrodermia ictiosiforme congénita.
@@ -134,6 +168,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Impavido (miltefosine) prescribing information, Profounda, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bcb387ac-2e90-4f5e-94b2-d3635190678e) |
 | 2026-12-01 | «Ambos registros son de producto de un solo principio activo, están vig…» → «Todos los registros son de producto de un solo principio activo y está…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 3 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -103,6 +103,31 @@ Se muestran 5 de 13 registros sanitarios de este principio activo en los datos d
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-cyclobenzaprine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Cyclobenzaprine los datos contienen 13 registro(s): 10 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 7 |
+| Forma farmacéutica | CAPSULA BLANDA | 2 |
+| Forma farmacéutica | CAPSULA DE LIBERACION PROLONGADA | 1 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 2 |
+| Titular del registro | GENFAR S.A. | 2 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S. | 1 |
+| Titular del registro | ADIUM SAS | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | CICLOBENZAPRINA | 6 |
+| Descripción ATC | CICLOBENZAPRINA CLORHIDRATO + CLONIXINATO DE LISINA | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 10 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-cyclobenzaprine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no provienen del prospecto):** insuficiencia hepática, glaucoma (incluido glaucoma de ángulo abierto), paro cardíaco súbito, enfermedad del sistema de conducción cardíaca, bloqueo auriculoventricular y bloqueo cardíaco, hipertiroidismo (enfermedad de Graves, tirotoxicosis).
@@ -149,6 +174,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "y ambos registros sanitarios en Colombia están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes (nuevo registro o reactivación)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 10 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

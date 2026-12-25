@@ -80,6 +80,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [15564466](https://pubmed.ncbi.nlm.nih.gov/15564466/) | 2004 | Estudio in vitro | J Virol | Caracterización de la quimera SIV-VIH que expresa la transcriptasa inversa del VIH-1 |
 | [15040537](https://pubmed.ncbi.nlm.nih.gov/15040537/) | 2004 | Estudio in vitro | Antivir Ther | Sensibilidad de VIH-2, SIV y SHIV a distintos compuestos anti-VIH-1 |
 
+<!-- review:begin co-lt-20261225-efavirenz-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Efavirenz como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01489046](https://clinicaltrials.gov/study/NCT01489046) | Safety, Efficacy and Dose-response Study of BMS-986001 in Subjects With HIV-1 Infection Who Are Treatment-naive | Phase 2 | Terminated | 297 | Local Institution | 2011-02 – 2014-07 |
+| [NCT00364793](https://clinicaltrials.gov/study/NCT00364793) | Safety, Tolerability and Pharmacokinetics of Efavirenz in HIV-Infected Children | Phase 1/2 | Completed | 56 | Local Institution | 2007-02 – 2013-07 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-efavirenz-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -101,6 +116,30 @@ Se muestran 5 de 18 registros sanitarios de este principio activo en los datos d
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista puede ser parcial. Los tres productos son combinaciones de dosis fija, por lo que sus registros no describen la situación regulatoria de efavirenz como principio activo único." Eliminado: afirmaba que los tres productos registrados son combinaciones de dosis fija; según los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) también figuran productos de efavirenz como único principio activo (por ejemplo EFAVIRENZ 600 MG, registro 20021554, y ESTIVA® 600 MG, 20063470). También se eliminó la advertencia de lista parcial. Las cifras actuales están en el Resumen rápido y en la tabla de Información de Mercado en Colombia. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-efavirenz-1 -->
+
+<!-- review:begin co-lf-20261225-efavirenz-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Efavirenz los datos contienen 18 registro(s): 8 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 7 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | HETERO LABS LIMITED | 2 |
+| Titular del registro | LABORATORIOS LEGRAND S.A. | 1 |
+| Titular del registro | AUROBINDO PHARMA LIMITED UNIT VII | 1 |
+| Titular del registro | CIPLA LTD | 1 |
+| Titular del registro | SALUS PHARMA LABS S.A.S. | 1 |
+| Titular del registro | THE LABS S.A.S. | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | EFAVIRENZ. TENOFOVIR DISOPROXIL Y EMTRICITABINA | 6 |
+| Descripción ATC | EFAVIRENZ | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 8 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-efavirenz-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -131,6 +170,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
 | 2026-11-24 | Eliminado: "Los tres productos son combinaciones de dosis fija…" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 8 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

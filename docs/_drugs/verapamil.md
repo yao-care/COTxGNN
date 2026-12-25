@@ -103,6 +103,27 @@ Se muestran los 5 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-verapamil-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Verapamil los datos contienen 5 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 2 |
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA (GRAGEA) | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | LABORATORIO FRANCO COLOMBIANO LAFRANCOL S.A.S. | 1 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 1 |
+| Descripción ATC | VERAPAMIL | 3 |
+| Descripción ATC | TRANDOLAPRIL Y BLOQUEADORES DE CANALES DEL CALCIO | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-verapamil-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones sugeridas por el grafo de conocimiento** (no provienen del prospecto): bloqueo auriculoventricular, insuficiencia cardíaca, estenosis aórtica, cardiomiopatía hipertrófica, taquicardia ventricular, trastornos hipotensivos, miastenia gravis, enfermedad renal, enfermedad hepática, neutropenia/agranulocitosis y angioedema (incluido el inducido por bloqueadores del sistema renina-angiotensina-aldosterona; parte de ellas se relaciona con el componente trandolapril de la combinación).
@@ -150,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y el producto registrado en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que el único registro identificado está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: verapamil hydrochloride prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c7a54ee0-80c0-4c7e-a6a3-cb60142f860c) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

@@ -84,6 +84,22 @@ La tabla muestra las publicaciones más relevantes. Ninguna estudia específicam
 | [26908949](https://pubmed.ncbi.nlm.nih.gov/26908949/) | 2016 | ECA (cierre de FOP, no es un fármaco) | European Heart Journal | Ensayo PRIMA sobre cierre percutáneo de FOP en migraña con aura refractaria al tratamiento médico. |
 | [15966922](https://pubmed.ncbi.nlm.nih.gov/15966922/) | 2005 | Serie de casos | J Interv Cardiol | Migraña intensa tras cierre de comunicación interauricular, con alivio rápido tras 300 mg de clopidogrel. |
 
+<!-- review:begin co-lt-20261225-clopidogrel_bisulfato-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Clopidogrel Bisulfato como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00699998](https://clinicaltrials.gov/study/NCT00699998) | A Comparison of Prasugrel and Clopidogrel in Acute Coronary Syndrome Subjects | Phase 3 | Completed | 9326 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-06 – 2012-04 |
+| [NCT02298088](https://clinicaltrials.gov/study/NCT02298088) | Ticagrelor in Patients With ST Elevation Myocardial Infarction Treated With Pharmacological Thrombolysis | Phase 3 | Completed | 3799 | Foundation Cardiomet Cequin · Centro de Diagnostico Cardiologico Ltda | 2015-08 – 2019-01 |
+| [NCT02164864](https://clinicaltrials.gov/study/NCT02164864) | Evaluation of Dual Therapy With Dabigatran vs. Triple Therapy With Warfarin in Patients With AF That Undergo a PCI With Stenting (REDUAL-PCI) | Phase 3 | Completed | 2725 | Fundación Clínica Abood Shaio · Fundación Santa Fe de Bogotá · Centro Médico Imbanaco de Cali S.A. y 3 centro(s) más | 2014-07-22 – 2017-06-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-clopidogrel_bisulfato-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -101,6 +117,30 @@ Se muestran 5 de 11 registros sanitarios de este principio activo en los datos d
 <!-- licenses:end -->
 
 Según los registros sanitarios locales, el fármaco está **comercializado** en Colombia. Todos son formas orales sólidas (tableta, tableta recubierta o tableta cubierta con película).
+
+<!-- review:begin co-lf-20261225-clopidogrel_bisulfato-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Clopidogrel Bisulfato los datos contienen 11 registro(s): 10 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 7 |
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 1 |
+| Titular del registro | AMERICAN GENERICS S.A.S. | 1 |
+| Titular del registro | MEMPHIS PRODUCTS S.A. | 1 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 1 |
+| Titular del registro | GENFAR S.A | 1 |
+| Titular del registro | COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS - COOPIDROGAS | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | CLOPIDOGREL | 10 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 10 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-clopidogrel_bisulfato-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,12 +163,14 @@ Ninguna publicación ni ensayo analiza directamente la migraña con aura del tro
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 10 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

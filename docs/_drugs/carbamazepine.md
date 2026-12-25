@@ -116,6 +116,26 @@ Se muestran los 5 registros sanitarios de este principio activo en los datos del
 
 ---
 
+<!-- review:begin co-lf-20261225-carbamazepine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Carbamazepine los datos contienen 5 registro(s): 4 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 2 |
+| Forma farmacéutica | TABLETA | 1 |
+| Forma farmacéutica | SUSPENSION ORAL | 1 |
+| Titular del registro | NOVARTIS PHARMA AG | 2 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S. | 1 |
+| Titular del registro | LABORATORIOS BUSSIÉ S.A. | 1 |
+| Descripción ATC | CARBAMAZEPINA | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-carbamazepine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (según relaciones del grafo de conocimiento, no texto del prospecto):** trastornos hematológicos (neutropenia, agranulocitosis, pancitopenia, trombocitopenia, anemia), enfermedad hepática y de la vesícula biliar, enfermedad renal y función renal alterada, trastornos de la conducción cardíaca (bloqueo auriculoventricular), enfermedad coronaria, hipertensión, glaucoma e hipertensión ocular, y síndrome de secreción inadecuada de ADH.
@@ -163,6 +183,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Ambos registros pertenecen a Novartis Pharma AG y están cancelados; no hay registros vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que los dos registros están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tegretol (carbamazepine) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8d409411-aa9f-4f3a-a52c-fbcb0c3ec053) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

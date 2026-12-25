@@ -124,6 +124,30 @@ Se muestran 5 de 7 registros sanitarios de este principio activo en los datos de
 
 ---
 
+<!-- review:begin co-lf-20261225-melphalan-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Melphalan los datos contienen 7 registro(s): 7 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 4 |
+| Forma farmacéutica | POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | POLVO LIOFILIZADO | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | ASPEN LABS S.A. DE C.V.. MEXICO | 2 |
+| Titular del registro | AL PHARMA S.A.S. | 1 |
+| Titular del registro | HB HUMAN BIOSCIENCE S.A.S. | 1 |
+| Titular del registro | ADVANCE SCIENTIFIC DE COLOMBIA S.A.S. | 1 |
+| Titular del registro | HETERO LABS LIMITED | 1 |
+| Titular del registro | HEALTH NET S.A.S | 1 |
+| Descripción ATC | MELPHALAN | 7 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 7 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-melphalan-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Condiciones con relación de contraindicación en el grafo de conocimiento** (no provienen del texto del prospecto): enfermedad renal, trombocitopenia, anemia (incluida la macrocítica y la hemolítica), leucopenia, agranulocitosis, neutropenia (incluidas varias formas congénitas), enfermedad pulmonar intersticial, fibrosis pulmonar, lesión hepática inducida por fármacos y vasculitis.
@@ -175,6 +199,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Se muestran 5 de los 7 registros; los otros dos (Myelkilan® y Melfaseven®) también están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "hoy no hay ningún registro sanitario vigente en Colombia y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 7 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

@@ -69,6 +69,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [30055152](https://pubmed.ncbi.nlm.nih.gov/30055152/) | 2018 | Reporte de brote | American Journal of Ophthalmology | Brote de queratoconjuntivitis microsporidial asociado a contaminación del agua en piscinas en Taiwán; no evalúa levofloxacino |
 
+<!-- review:begin co-lt-20261225-levofloxacin-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Levofloxacin como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Universidad de La Sabana | 2016-04-11 – 2029-02 |
+| [NCT01978938](https://clinicaltrials.gov/study/NCT01978938) | Efficacy and Safety Study of Eravacycline Compared With Levofloxacin in Complicated Urinary Tract Infections | Phase 3 | Completed | 908 | Fundacion Cardiomet · De la Costa Clinic. Ltd. Research Centre | 2014-10-06 – 2015-08-21 |
+| [NCT00431678](https://clinicaltrials.gov/study/NCT00431678) | Efficacy and Safety of Sequential IV/PO Moxifloxacin in Comparison to IV Levofloxacin Plus IV Ceftriaxone Followed by PO Levofloxacin, in the Treatmen… | Phase 3 | Completed | 738 | Bogotá · Bucaramanga | 2004-01 – 2005-07 |
+| [NCT01345929](https://clinicaltrials.gov/study/NCT01345929) | Study Comparing the Safety and Efficacy of Intravenous CXA-201 and Intravenous Levofloxacin in Complicated Urinary Tract Infection, Including Pyelonep… | Phase 3 | Completed | 558 | Cali · Armenia · Barranquilla y 1 centro(s) más | 2011-06-20 – 2013-09-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-levofloxacin-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -90,6 +107,31 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 > **Corrección de revisión (2026-11-24)**: Texto original: "Es posible que esta lista de registros sea parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra y que los datos de este informe solo incluyen parte de los registros. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-levofloxacin-1 -->
+
+<!-- review:begin co-lf-20261225-levofloxacin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Levofloxacin los datos contienen 20 registro(s): 18 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 14 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 3 |
+| Forma farmacéutica | SOLUCION OFTALMICA | 1 |
+| Titular del registro | LABORATORIOS LEGRAND S.A. | 2 |
+| Titular del registro | MONTE VERDE S.A. | 1 |
+| Titular del registro | SANDOZ GMBH | 1 |
+| Titular del registro | LABORATORIO MONTE VERDE S.A. | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 1 |
+| Titular del registro | otros 11 valor(es) | 11 |
+| Descripción ATC | LEVOFLOXACINA | 17 |
+| Descripción ATC | LEVOFLOXACINO | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-levofloxacin-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -123,6 +165,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Eliminado: "Es posible que esta lista de registros sea parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: levofloxacin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=794d69ae-5e24-49c5-a9ba-096e9128e8ca) |
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: levofloxacin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=794d69ae-5e24-49c5-a9ba-096e9128e8ca) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

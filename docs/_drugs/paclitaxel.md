@@ -110,6 +110,31 @@ Se listan los ensayos más relevantes (priorizando Fase 3 y Fase 2 con paclitaxe
 
 ---
 
+<!-- review:begin co-lt-20261225-paclitaxel-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Paclitaxel como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Fundacion Cardioinfantil · Inst. Nacional de Cancerologia · Hospital Pablo Tobon Uribe y 1 centro(s) más | 2011-11-08 – 2024-11-28 |
+| [NCT02477826](https://clinicaltrials.gov/study/NCT02477826) | An Investigational Immuno-therapy Trial of Nivolumab, or Nivolumab Plus Ipilimumab, or Nivolumab Plus Platinum-doublet Chemotherapy, Compared to Plati… | Phase 3 | Completed | 2747 | Local Institution - 0273 · Local Institution - 0237 · Local Institution - 0238 y 1 centro(s) más | 2015-08-05 – 2024-10-25 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Promotora Médica Las Américas S.A. ( Site 6302) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 6311) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 6309) y 3 centro(s) más | 2025-06-30 – 2034-12-29 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Oncomedica S.A. | 2014-01-31 – 2021-06-04 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Biomelab S A S ( Site 2900) · Instituto Nacional de Cancerologia E.S.E ( Site 2910) · Clinica Colsanitas S.A. Sede Clinica Universitaria Colombia ( Site 2912) y 4 centro(s) más | 2018-12-18 – 2026-06-16 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0506) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0507) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0501) y 2 centro(s) más | 2024-04-14 – 2032-06-11 |
+| [NCT01285609](https://clinicaltrials.gov/study/NCT01285609) | Phase 3 Trial in Squamous Non Small Cell Lung Cancer Subjects Comparing Ipilimumab Versus Placebo in Addition to Paclitaxel and Carboplatin | Phase 3 | Completed | 1289 | Local Institution | 2011-01-16 – 2017-08-22 |
+| [NCT03725059](https://clinicaltrials.gov/study/NCT03725059) | Study of Pembrolizumab (MK-3475) Versus Placebo in Combination With Neoadjuvant Chemotherapy & Adjuvant Endocrine Therapy in the Treatment of Early-St… | Phase 3 | Active Not Recruiting | 1240 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0405) · Rodrigo Botero SAS ( Site 0407) · Clinica de la Costa S.A.S. ( Site 0400) y 4 centro(s) más | 2018-12-27 – 2031-01-24 |
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | Administradora Country S.A. · Fundación Oftalmológica de Santander - FOSCAL · Hospital Pablo Tobón Uribe y 1 centro(s) más | 2015-10-29 – 2024-01-29 |
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Oncomedica S.A. ( Site 0404) · Oncologos del Occidente S.A. ( Site 0405) · Hospital Universitario San Ignacio ( Site 0401) y 3 centro(s) más | 2017-03-07 – 2025-10-14 |
+| [NCT06952504](https://clinicaltrials.gov/study/NCT06952504) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) Versus Pembrolizumab Alone as Treatment in Participan… | Phase 3 | Recruiting | 1123 | Promotora Médica las Américas S.A ( Site 0904) · Fundacion Colombiana de Cancerología Clinica Vida ( Site 0905) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0902) y 1 centro(s) más | 2025-05-22 – 2032-05-24 |
+| [NCT01120184](https://clinicaltrials.gov/study/NCT01120184) | A Study of Trastuzumab Emtansine (T-DM1) Plus Pertuzumab/Pertuzumab Placebo Versus Trastuzumab [Herceptin] Plus a Taxane in Participants With Metastat… | Phase 3 | Completed | 1095 | Clinica del Country · Instituto Colombiano Para El Avance De La Medicina: Icamedic · Centro Medico Imbanaco y 1 centro(s) más | 2010-07-31 – 2016-09-16 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 45 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-paclitaxel-1 -->
+
 ## Información de Mercado en Colombia
 
 Existen registros sanitarios vigentes; el medicamento se encuentra comercializado.
@@ -147,6 +172,31 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
 
 ---
+
+<!-- review:begin co-lf-20261225-paclitaxel-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Paclitaxel los datos contienen 20 registro(s): 16 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 13 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | POLVO ESTERIL PARA RECONSTITUIR A SUSPENSIONINYECTABLE | 1 |
+| Forma farmacéutica | POLVO LIOFILIZADO | 1 |
+| Titular del registro | BLAU FARMACEUTICA COLOMBIA S.A.S | 2 |
+| Titular del registro | FRESENIUS KABI ONCOLOGY LTD. | 2 |
+| Titular del registro | VENUS REMEDIES LIMITED | 2 |
+| Titular del registro | GRUPO UNIPHARM S.A. Y/O LABORATORIOS UNI S.A. | 2 |
+| Titular del registro | ROPSOHN THERAPEUTICS S.A.S. | 2 |
+| Titular del registro | FRESENIUS KABI ONCOLOGY LIMITED. PLATA 1 BADDI | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | PACLITAXEL | 16 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 16 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-paclitaxel-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -197,6 +247,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | Eliminado: «15» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «Verificar si existen registros vigentes o reactivar/renovar un…» → «Verificar la situación de los registros sanitarios ante INVIMA» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | forma: también polvo para reconstituir | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 16 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

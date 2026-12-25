@@ -84,6 +84,29 @@ Actualmente no hay ensayos clínicos relacionados registrados para artritis reum
 
 ---
 
+<!-- review:begin co-lt-20261225-rivaroxaban-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Rivaroxaban como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01776424](https://clinicaltrials.gov/study/NCT01776424) | Rivaroxaban for the Prevention of Major Cardiovascular Events in Coronary or Peripheral Artery Disease | Phase 3 | Completed | 27395 | Barranquilla · Manizales · Cartagena y 9 centro(s) más | 2013-02-28 – 2021-06-15 |
+| [NCT00809965](https://clinicaltrials.gov/study/NCT00809965) | An Efficacy and Safety Study for Rivaroxaban in Patients With Acute Coronary Syndrome | Phase 3 | Completed | 15526 | Armenia · Barranquilla · Bogotá Dc y 5 centro(s) más | 2008-11 – 2011-09 |
+| [NCT00403767](https://clinicaltrials.gov/study/NCT00403767) | An Efficacy and Safety Study of Rivaroxaban With Warfarin for the Prevention of Stroke and Non-Central Nervous System Systemic Embolism in Patients Wi… | Phase 3 | Completed | 14269 | Barranquilla · Barranquilla Atlántico Atlanti · Bogota D C y 8 centro(s) más | 2006-12 – 2010-09 |
+| [NCT02111564](https://clinicaltrials.gov/study/NCT02111564) | A Study of Rivaroxaban (JNJ-39039039) on the Venous Thromboembolic Risk in Post-Hospital Discharge Patients | Phase 3 | Completed | 12024 | Armenia · Barranquilla · Bogotá y 5 centro(s) más | 2014-01-07 – 2018-05-03 |
+| [NCT00571649](https://clinicaltrials.gov/study/NCT00571649) | Venous Thromboembolic Event (VTE) Prophylaxis in Medically Ill Patients | Phase 3 | Completed | 8101 | Medellín · Bogotá · Cali | 2007-12 – 2010-11 |
+| [NCT04324463](https://clinicaltrials.gov/study/NCT04324463) | Anti-Coronavirus Therapies to Prevent Progression of Coronavirus Disease 2019 (COVID-19) Trial | Phase 3 | Completed | 6667 | Biomelab SAS · Clinica de la Costa LTDA · Instituto de Neumologico del Oriente | 2020-04-21 – 2022-12-30 |
+| [NCT00329628](https://clinicaltrials.gov/study/NCT00329628) | Rivaroxaban (10mg) Given Once Daily in Patients Undergoing Total Hip Replacement Compared to Enoxaparin | Phase 3 | Completed | 4541 | Bogotá | 2006-02 – 2007-03 |
+| [NCT00361894](https://clinicaltrials.gov/study/NCT00361894) | Regulation of Coagulation in Orthopedic Surgery to Prevent Deep Vein Thrombosis (DVT) and Pulmonary Embolism (PE). A Study of BAY 59-7939 in the Preve… | Phase 3 | Completed | 2531 | Bogotá · Cali · Medellín | 2006-02 – 2007-01 |
+| [NCT00332020](https://clinicaltrials.gov/study/NCT00332020) | Regulation of Coagulation in Orthopedic Surgery to Prevent DVT and PE, a Controlled, Double-blind, Randomized Study of BAY 59-7939 in the Extended Pre… | Phase 3 | Completed | 2457 | Barranquilla · Bogotá · Cali y 1 centro(s) más | 2006-02 – 2007-06 |
+| [NCT00839163](https://clinicaltrials.gov/study/NCT00839163) | Oral Direct Factor Xa Inhibitor BAY59-7939 in Patients With Acute Symptomatic Proximal Deep Vein Thrombosis(ODIXa-DVT) | Phase 2 | Completed | 613 | Barranquilla · Bogotá · Medellín | 2004-03 – 2005-10 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 10 registros; la tabla muestra 10, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-rivaroxaban-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -101,6 +124,30 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-rivaroxaban-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Rivaroxaban los datos contienen 20 registro(s): 18 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 14 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 3 |
+| Forma farmacéutica | TABLETA | 1 |
+| Titular del registro | BAYER A.G. | 4 |
+| Titular del registro | DR. REDDYS LABORATORIES LIMITED | 2 |
+| Titular del registro | GENFAR S.A | 2 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 2 |
+| Titular del registro | CLINICOS Y HOSPITALARIOS DE COLOMBIA S.A. | 2 |
+| Titular del registro | DR. REDDY´SLABORATORIES LIMITED | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | RIVAROXABAN | 18 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-rivaroxaban-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -162,6 +209,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "no hay registros sanitarios vigentes en Colombia y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 10 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -116,6 +116,30 @@ Se muestran 5 de 11 registros sanitarios de este principio activo en los datos d
 
 ---
 
+<!-- review:begin co-lf-20261225-trazodone-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Trazodone los datos contienen 11 registro(s): 9 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 5 |
+| Forma farmacéutica | TABLETA | 3 |
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | GENFAR S.A | 1 |
+| Titular del registro | AZIENDE CHIMICHE RIUNITE ANGELLINI FRANCESCO A.C.R.A.F. S.P.A | 1 |
+| Titular del registro | LABORATORIOS BUSSIÉ S.A. | 1 |
+| Titular del registro | LABORATORIOS RICHMOND COLOMBIA S.A.S. | 1 |
+| Titular del registro | LABORATORIO FRANCO COLOMBIANO - LAFRANCOL S.A.S. | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | TRAZODONA | 9 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 9 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-trazodone-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Posibles contraindicaciones o enfermedades de riesgo (según el grafo de conocimiento, no según el prospecto):** atrofia multisistémica, síndrome de taquicardia ortostática postural, hipotensión ortostática, síndrome de QT largo (incluido el familiar), torsades de pointes, deficiencia de potasio, hiperplasia prostática benigna, trastornos de la coagulación, enfermedad cardíaca y cardiovascular, priapismo, síndrome de secreción inapropiada de ADH y síndrome nefrogénico de antidiuresis inapropiada.
@@ -168,6 +192,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "no hay registros sanitarios vigentes en Colombia, y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "ya que los dos registros están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trazodone hydrochloride prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5e861818-6e7b-fe6d-e063-6294a90a7768) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 9 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

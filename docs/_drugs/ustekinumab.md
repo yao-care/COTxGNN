@@ -97,6 +97,22 @@ Los datos clínicos en dermatitis atópica muestran resultados inconsistentes y 
 
 ---
 
+<!-- review:begin co-lt-20261225-ustekinumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ustekinumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03466411](https://clinicaltrials.gov/study/NCT03466411) | A Study of the Efficacy and Safety of Guselkumab in Participants With Moderately to Severely Active Crohn's Disease | Phase 2/3 | Active Not Recruiting | 1409 | Medplus Medicina Prepagada S.A. · Clinica de la Mujer · Endocare Ltda. y 2 centro(s) más | 2018-04-13 – 2028-01-28 |
+| [NCT03517722](https://clinicaltrials.gov/study/NCT03517722) | A Study of Ustekinumab in Participants With Active Systemic Lupus Erythematosus | Phase 3 | Terminated | 516 | Centro de Investigación en Reumatología y especialidades médicas S.A.S. - CIREEM S.A.S. · IPS Medicity SAS · Servimed S A S y 3 centro(s) más | 2018-04-16 – 2020-11-05 |
+| [NCT01645280](https://clinicaltrials.gov/study/NCT01645280) | A Study of the Effectiveness and Safety of Ustekinumab (STELARA) and CNTO 1959 Administered Under the Skin of Patients With Active Rheumatoid Arthriti… | Phase 2 | Completed | 274 | Bogotá · Bucaramanga · Cali y 2 centro(s) más | 2012-08 – 2014-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-ustekinumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -111,6 +127,23 @@ Se muestran los 2 registros sanitarios de este principio activo en los datos del
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-ustekinumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Ustekinumab los datos contienen 2 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Titular del registro | JANSSEN CILAG S.A. | 1 |
+| Titular del registro | PHARMALAB PHL LABORATORIOS S.A.S | 1 |
+| Descripción ATC | USTEKINUMAB | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-ustekinumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -160,6 +193,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "en Colombia no hay registros vigentes de ustekinumab, y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "y aclarar por qué están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

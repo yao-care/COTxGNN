@@ -93,6 +93,28 @@ Por lo tanto, el puntaje alto de TxGNN y la cobertura en guías clínicas respal
 
 ---
 
+<!-- review:begin co-lt-20261225-lurasidone-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Lurasidone como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00868959](https://clinicaltrials.gov/study/NCT00868959) | Lurasidone - A 24-week Extension Study of Patients With Bipolar I Depression | Phase 3 | Completed | 817 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA Investigations · E.S.E. Hospital Mental de Antioquia · Centro de Investigacion y Atencion para la Salud Mental y 1 centro(s) más | 2009-04 – 2013-02 |
+| [NCT01914393](https://clinicaltrials.gov/study/NCT01914393) | Pediatric Open-Label Extension Study | Phase 3 | Completed | 702 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA · E.S.E. Hospital Mental de Antioquia · Centro de Investigaciones del Sistema Nervioso Limitada - Grupo CISNE Ltda | 2013-09-30 – 2018-10-17 |
+| [NCT00615433](https://clinicaltrials.gov/study/NCT00615433) | Lurasidone HCl A Phase 3 Study of Patients With Acute Schizophrenia | Phase 3 | Completed | 478 | Instituto Colombiano del Sistema Nervioso Clinica Montserrat · CIPNA Centro de Investigaciones y Proyectos en Neurociencias · Centro de Investigacion y Atencion para la Salud Mental y 2 centro(s) más | 2008-01 – 2010-01 |
+| [NCT01821378](https://clinicaltrials.gov/study/NCT01821378) | Lurasidone Low-Dose - High-Dose Study Study | Phase 3 | Completed | 412 | E.S.E. Hospital Mental de Antioquia · Centro de Investigaciones del Sistema Nervioso Limitada - Grupo CISNE Ltda · Instituto Colombiano del Sistema Nervioso - Clinica Montserrat | 2013-05 – 2014-06 |
+| [NCT01284517](https://clinicaltrials.gov/study/NCT01284517) | Lurasidone HCI - A 6-week Phase 3 Study of Patients With Bipolar I Depression | Phase 3 | Completed | 356 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA · Centro de Investigacion y Atencion para la Salud Mental · CISNE - UIC Campo Abierto y 1 centro(s) más | 2010-11 – 2012-08 |
+| [NCT02046369](https://clinicaltrials.gov/study/NCT02046369) | Lurasidone Pediatric Bipolar Study | Phase 3 | Completed | 350 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA · Centro de Investigaciones del Sistema Nervioso Limitada - Grupo CISNE Ltda | 2014-03 – 2016-10 |
+| [NCT01911429](https://clinicaltrials.gov/study/NCT01911429) | Pediatric Schizophrenia Efficacy and Safety Study | Phase 3 | Completed | 327 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA · E.S.E. Hospital Mental de Antioquia · Centro de Investigaciones del Sistema Nervioso Limitada - Grupo CISNE Ltda | 2013-08 – 2015-12 |
+| [NCT00789698](https://clinicaltrials.gov/study/NCT00789698) | Lurasidone HCl - A Long Term Phase 3 Study of Patients With Chronic Schizophrenia | Phase 3 | Completed | 240 | CIPNA Centro de Investigaciones y Proyectos en Neurociencias · Centro de Investigacion y Atencion para la Salud Mental · Centro de Investigaciones y Proyectos en Neurociencias CIPNA y 3 centro(s) más | 2008-12 – 2011-07 |
+| [NCT01485640](https://clinicaltrials.gov/study/NCT01485640) | Lurasidone Extended Use Study | Phase 3 | Completed | 162 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA Investigations · E.S.E. Hospital Mental de Antioquia · CISNE - UIC Campo Abierto | 2011-06 – 2014-02 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-lurasidone-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -110,6 +132,30 @@ Se muestran 5 de 16 registros sanitarios de este principio activo en los datos d
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-lurasidone-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Lurasidone los datos contienen 16 registro(s): 13 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 11 |
+| Forma farmacéutica | COMPRIMIDO | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | NOVAMED S.A.S. | 3 |
+| Titular del registro | ALTADIS FARMACEUTICA S.A.S. | 3 |
+| Titular del registro | HUMAX PHARMACEUTICAL S.A. | 3 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 1 |
+| Titular del registro | MSN LABORATORIES PRIVATE LIMITED | 1 |
+| Titular del registro | MONTE VERDE S.A. | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | LURASIDONA | 13 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 13 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-lurasidone-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -156,6 +202,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria (registros cancelados) y las vías de acceso en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "los tres registros sanitarios en Colombia están cancelados y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 13 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -95,6 +95,22 @@ Se muestran las publicaciones más relevantes, priorizando revisiones sistemáti
 | [9363117](https://pubmed.ncbi.nlm.nih.gov/9363117/) | 1996 | Revisión | Curr Opin Pulm Med | Tratamiento de urgencia del asma; la epinefrina subcutánea puede ser útil si la respuesta a beta-agonistas es incompleta |
 | [11940264](https://pubmed.ncbi.nlm.nih.gov/11940264/) | 2002 | Revisión | Crit Care | Revisión clínica del asma grave |
 
+<!-- review:begin co-lt-20261225-adrenalina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Adrenalina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04166890](https://clinicaltrials.gov/study/NCT04166890) | Comparison of the Efficacy and Safety of Two Homologous Active Principles for Local Dental Anesthesia | Phase 4 | Completed | 179 | University of Antioquia | 2018-09-04 – 2020-03-30 |
+| [NCT06648265](https://clinicaltrials.gov/study/NCT06648265) | EFFECTS OF TRANEXAMIC ACID IN TUMESCENT SOLUTION FOR LIPOSUCTION PROCEDURES | Phase 4 | Completed | 78 | Clinica Dhara | 2022-01-20 – 2024-06-13 |
+| [NCT03950700](https://clinicaltrials.gov/study/NCT03950700) | Bupivacaine in the Treatment of Postoperative Pain of Impacted Third Molar Extraction | Phase 4 | Completed | 40 | CES University | 2019-06-01 – 2020-01-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-adrenalina-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -110,6 +126,31 @@ Se muestran las publicaciones más relevantes, priorizando revisiones sistemáti
 Se muestran 5 de 15 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-adrenalina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Adrenalina los datos contienen 15 registro(s): 12 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 12 |
+| Titular del registro | PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICANEW STETIC S.A. | 5 |
+| Titular del registro | PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICA NEW STETIC S.A. | 2 |
+| Titular del registro | LABORATORIOS SANDERSON S.A. | 1 |
+| Titular del registro | SPECIALITES SEPTODONT S.A.S | 1 |
+| Titular del registro | LABORATORIO BIOSANO S.A. | 1 |
+| Titular del registro | LABORATORIOS RYAN DE COLOMBIA S.A.S | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | EPINEFRINA | 5 |
+| Descripción ATC | LIDOCAINA COMBINACIONES | 4 |
+| Descripción ATC | ARTICAINA COMBINACIONES | 2 |
+| Descripción ATC | MEPIVACAINA COMBINACIONES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 12 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-adrenalina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -129,6 +170,20 @@ Hay ensayos de Fase 3 completados que estudian directamente epinefrina en asma y
 - Obtener datos detallados del mecanismo de acción desde fuentes farmacológicas
 - Definir la vía de administración y la formulación (las licencias locales son inyectables; los estudios de asma usan formas inhaladas)
 - Plan de monitoreo de seguridad cardiovascular, especialmente en poblaciones pediátricas
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 12 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

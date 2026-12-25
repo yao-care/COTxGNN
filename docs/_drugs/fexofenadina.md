@@ -76,6 +76,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-fexofenadina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Fexofenadina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01940393](https://clinicaltrials.gov/study/NCT01940393) | Evaluation of the Inhibitory Effect of 5 Anti-Histamines in Urticaria | Phase 4 | Completed | 150 | Medellin | 2013-08 – 2014-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-fexofenadina-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -99,6 +113,31 @@ Se comercializa en las siguientes formas farmacéuticas, todas por vía oral:
 - Suspensión oral
 - Tabletas
 
+<!-- review:begin co-lf-20261225-fexofenadina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Fexofenadina los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 14 |
+| Forma farmacéutica | SUSPENSION ORAL | 4 |
+| Forma farmacéutica | TABLETA | 1 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 3 |
+| Titular del registro | OPELLA HEALTHCARE COLOMBIA S.A.S | 2 |
+| Titular del registro | PROCAPS S.A. | 2 |
+| Titular del registro | FARMACOL CHINOIN S.A.S. | 2 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 2 |
+| Titular del registro | AMERICAN GENERICS S.A.S. | 2 |
+| Titular del registro | otros 4 valor(es) | 6 |
+| Descripción ATC | FEXOFENADINA | 18 |
+| Descripción ATC | FENILEFRINA COMBINACIONES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-fexofenadina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -115,6 +154,20 @@ La predicción se apoya solo en el puntaje del modelo (nivel L5). No hay ensayos
 - Estudios preclínicos o clínicos que evalúen directamente la fexofenadina en conjuntivitis rosácea.
 - Las advertencias y contraindicaciones del prospecto, para poder realizar el análisis de seguridad.
 - Un análisis de viabilidad de la vía de administración para uso ocular, ya que las presentaciones locales son solo orales.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

@@ -77,6 +77,28 @@ Esto da una justificación biológica plausible, pero la señal clínica provien
 | [41991999](https://pubmed.ncbi.nlm.nih.gov/41991999/) | 2026 | Preclínico | Oncogene | El inhibidor de XPO1 KPT-330 afecta la viabilidad del liposarcoma desdiferenciado; no específico de everolimus |
 | [29848686](https://pubmed.ncbi.nlm.nih.gov/29848686/) | 2018 | Preclínico | Anticancer Research | Actividad antitumoral de eribulina en combinación con otros agentes; no específico de everolimus |
 
+<!-- review:begin co-lt-20261225-everolimus-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Everolimus como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04195750](https://clinicaltrials.gov/study/NCT04195750) | A Study of Belzutifan (MK-6482) Versus Everolimus in Participants With Advanced Renal Cell Carcinoma (MK-6482-005) | Phase 3 | Active Not Recruiting | 755 | Fundacion Centro de Investigacion Clinica CIC ( Site 1703) · Administradora Country SA - Clinica del Country ( Site 1701) · Clinica Colsanitas S.A. Sede Clinica Universitaria Colombia ( Site 1702) y 2 centro(s) más | 2020-02-27 – 2026-11-11 |
+| [NCT00790036](https://clinicaltrials.gov/study/NCT00790036) | Phase III Study of RAD001 Adjuvant Therapy in Poor Risk Patients With Diffuse Large B-Cell Lymphoma (DLBCL) of RAD001 Versus Matching Placebo After Pa… | Phase 3 | Completed | 742 | Novartis Investigative Site | 2009-07-24 – 2016-06-15 |
+| [NCT00622869](https://clinicaltrials.gov/study/NCT00622869) | Efficacy and Safety of Concentration-controlled Everolimus to Eliminate or to Reduce Tacrolimus Compared to Tacrolimus in de Novo Liver Transplant Rec… | Phase 3 | Completed | 719 | Novartis Investigative Site | 2008-01 – 2012-04 |
+| [NCT00876395](https://clinicaltrials.gov/study/NCT00876395) | Everolimus in Combination With Trastuzumab and Paclitaxel in the Treatment of HER2 Positive Locally Advanced or Metastatic Breast Cancer | Phase 3 | Completed | 719 | Novartis Investigative Site | 2009-09-10 – 2017-10-23 |
+| [NCT01524783](https://clinicaltrials.gov/study/NCT01524783) | Everolimus Plus Best Supportive Care vs Placebo Plus Best Supportive Care in the Treatment of Patients With Advanced Neuroendocrine Tumors (GI or Lung… | Phase 3 | Completed | 302 | Novartis Investigative Site | 2012-03-30 – 2020-08-07 |
+| [NCT01150097](https://clinicaltrials.gov/study/NCT01150097) | Extension Study to Evaluate the Long-term Efficacy and Safety of Everolimus in Liver Transplant Recipients | Phase 3 | Completed | 284 | Novartis Investigative Site | 2010-03-31 – 2013-05-03 |
+| [NCT02962414](https://clinicaltrials.gov/study/NCT02962414) | Roll-over Study to Collect and Assess Long-term Safety of Everolimus in Patients With TSC and Refractory Seizures Who Have Completed the EXIST-3 Study… | Phase 3 | Active Not Recruiting | 206 | Novartis Investigative Site | 2017-08-23 – 2027-02-26 |
+| [NCT00820911](https://clinicaltrials.gov/study/NCT00820911) | Efficacy and Safety of AEB071 Versus Cyclosporine in de Novo Renal Transplant Recipients | Phase 2 | Completed | 175 | Novartis Investigative Site | 2008-09 – 2012-07 |
+| [NCT06428396](https://clinicaltrials.gov/study/NCT06428396) | Study of Belzutifan (MK-6482) Plus Fulvestrant for ER+/HER2- Metastatic Breast Cancer (MK-6482-029/LITESPARK-029) | Phase 2 | Active Not Recruiting | 120 | IMAT S.A.S ( Site 1205) · Oncologos Del Occidente ( Site 1200) · Fundacion Valle del Lili ( Site 1204) | 2024-11-27 – 2028-12-25 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-everolimus-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -103,6 +125,28 @@ Se muestran 5 de 10 registros sanitarios de este principio activo en los datos d
 | Items de Monitoreo | Hemograma con diferencial, función hepática y renal, glucosa y perfil lipídico |
 | Protección en Manejo | Consultar las advertencias y precauciones del prospecto |
 
+<!-- review:begin co-lf-20261225-everolimus-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Everolimus los datos contienen 10 registro(s): 10 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 9 |
+| Forma farmacéutica | TABLETA DE LIBERACIÓN MODIFICADA | 1 |
+| Titular del registro | LABORATORIOS LEGRAND S.A. | 3 |
+| Titular del registro | NOVARTISPHARMAA.G. | 2 |
+| Titular del registro | DR. REDDY´S LABORATORIES LIMITED | 2 |
+| Titular del registro | NOVARTIS PHARMA A.G | 1 |
+| Titular del registro | NOVARTIS PHARMA A.G. | 1 |
+| Titular del registro | ALKEM LABORATORIES LIMITED | 1 |
+| Descripción ATC | EVEROLIMUS | 10 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 10 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-everolimus-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Condiciones de riesgo registradas para everolimus** (no provienen del texto del prospecto): insuficiencia hepática, enfermedad renal, trombocitopenia, hiperglucemia, diabetes mellitus, neutropenia, hiperlipidemia, hipertrigliceridemia, anemia, enfermedad pulmonar intersticial, leucopenia, estomatitis, derrame pericárdico e insuficiencia cardíaca congestiva, entre otras.
@@ -128,11 +172,13 @@ La predicción tiene un puntaje TxGNN muy alto, pero la evidencia clínica se li
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 10 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

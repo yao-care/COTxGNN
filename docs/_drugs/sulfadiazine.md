@@ -107,6 +107,22 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 
 ---
 
+<!-- review:begin co-lf-20261225-sulfadiazine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Sulfadiazine los datos contienen 1 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 1 |
+| Titular del registro | LIMINAL THERAPEUTICS S.A.S. | 1 |
+| Descripción ATC | SULFADIAZINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-sulfadiazine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (según el grafo de conocimiento TxGNN, no según prospecto)**: porfiria (hereditaria y de metabolismo de porfirinas), enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, enfermedades hematológicas (trombocitopenia, neutropenia, agranulocitosis, leucopenia, anemia aplásica idiopática y aplásica, anemia macrocítica, anemia por deficiencia de ácido fólico), deficiencia de G6PD, asma (intrínseca y alérgica), acetilación lenta, obstrucción de las vías urinarias, piouréter, enfermedad por depósito de glucógeno, cistinuria, galactosemia y sobreinfección.
@@ -152,6 +168,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Evaluar la viabilidad comercial dado el registro cancelado y la ausencia de ventaja sobre el tratamiento estándar" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: sulfadiazine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6032d6f7-cbce-4e5d-841c-a1e24b616f91) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

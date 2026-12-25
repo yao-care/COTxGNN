@@ -86,6 +86,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ---
 
+<!-- review:begin co-lt-20261225-palbociclib-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Palbociclib como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06065748](https://clinicaltrials.gov/study/NCT06065748) | A Study to Evaluate Efficacy and Safety of Giredestrant Compared With Fulvestrant (Plus a CDK4/6 Inhibitor), in Participants With ER-Positive, HER2-Ne… | Phase 3 | Active Not Recruiting | 1050 | Fundación CTIC - Centro de Tratamiento e Investigación sobre Cáncer Luis Carlos Sarmiento Angulo · IPS Salud SURA Chipichape Cali · Oncomedica S.A. y 1 centro(s) más | 2023-12-11 – 2029-02-12 |
+| [NCT02600923](https://clinicaltrials.gov/study/NCT02600923) | Palbociclib Plus Letrozole For Postmenopausal Women With HR(+) HER2(-) Advanced Breast Cancer For Whom Letrozole Is Deemed Appropriate | Phase 3 | Completed | 131 | Instituto de Cancerologia S.A. · Administradora Country · Oncology Center y 3 centro(s) más | 2016-04-15 – 2019-05-28 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-palbociclib-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -115,6 +130,29 @@ Se muestran 5 de 13 registros sanitarios de este principio activo en los datos d
 | Protección en Manejo | Consultar las advertencias y precauciones del prospecto |
 
 ---
+
+<!-- review:begin co-lf-20261225-palbociclib-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Palbociclib los datos contienen 13 registro(s): 13 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 10 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 2 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 1 |
+| Titular del registro | PFIZER S.A.S. | 4 |
+| Titular del registro | LABORATORIO LKM S.A. | 3 |
+| Titular del registro | CIPLA LIMITED | 3 |
+| Titular del registro | HETERO LABS LIMITED | 1 |
+| Titular del registro | DR. REDDY´S LABORATORIES LIMITED. FTO-SEZ | 1 |
+| Titular del registro | DR. REDDY´S LABORATORIES LIMITED | 1 |
+| Descripción ATC | PALBOCICLIB | 13 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 13 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-palbociclib-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -165,6 +203,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-12 | Número de registros vigentes: 4 → 8 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 13 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

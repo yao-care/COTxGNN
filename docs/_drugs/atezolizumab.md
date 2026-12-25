@@ -79,6 +79,28 @@ Actualmente no hay literatura relacionada disponible.
 
 ---
 
+<!-- review:begin co-lt-20261225-atezolizumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Atezolizumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03285763](https://clinicaltrials.gov/study/NCT03285763) | A Study of Atezolizumab (Tecentriq) to Investigate Long-term Safety and Efficacy in Previously-treated Participants With Locally Advanced or Metastati… | Phase 4 | Completed | 619 | Organizacion Sanitas Internacional | 2017-10-25 – 2022-04-07 |
+| [NCT02928406](https://clinicaltrials.gov/study/NCT02928406) | A Study of Atezolizumab in Locally Advanced or Metastatic Urothelial or Non-Urothelial Carcinoma of the Urinary Tract | Phase 3 | Completed | 1004 | Clinica del Country | 2016-11-30 – 2022-12-12 |
+| [NCT02425891](https://clinicaltrials.gov/study/NCT02425891) | A Study of Atezolizumab in Combination With Nab-Paclitaxel Compared With Placebo With Nab-Paclitaxel for Participants With Previously Untreated Metast… | Phase 3 | Completed | 902 | Clinica del Country · Oncomedica S.A. | 2015-06-23 – 2021-08-31 |
+| [NCT03755791](https://clinicaltrials.gov/study/NCT03755791) | Study of Cabozantinib in Combination With Atezolizumab Versus Sorafenib in Participants With Advanced Hepatocellular Carcinoma (HCC) Who Have Not Rece… | Phase 3 | Active Not Recruiting | 837 | Exelixis Clinical Site #130 | 2018-06-10 – 2026-07-31 |
+| [NCT04660344](https://clinicaltrials.gov/study/NCT04660344) | A Study of Atezolizumab Versus Placebo as Adjuvant Therapy in Participants With High-risk Muscle-invasive Bladder Cancer (MIBC) Who Are ctDNA Positive… | Phase 3 | Completed | 761 | Clinica del Country · Instituto Cancerología Medellin · Oncomedica S.A. | 2021-05-03 – 2026-10-01 |
+| [NCT03191786](https://clinicaltrials.gov/study/NCT03191786) | A Study of Atezolizumab Compared With a Single-Agent Chemotherapy in Treatment Naïve Participants With Locally Advanced or Recurrent or Metastatic Non… | Phase 3 | Completed | 453 | Fundacion Cardioinfantil · Fundación Centro de Investigación Clínica CIC · Oncomedica S.A. y 1 centro(s) más | 2017-09-11 – 2023-10-25 |
+| [NCT04177108](https://clinicaltrials.gov/study/NCT04177108) | A Study of Ipatasertib in Combination With Atezolizumab and Paclitaxel as a Treatment for Participants With Locally Advanced or Metastatic Triple-Nega… | Phase 3 | Completed | 242 | Clinica del Country · Oncólogos de Occidente | 2019-11-25 – 2023-02-28 |
+| [NCT04740918](https://clinicaltrials.gov/study/NCT04740918) | A Study of Trastuzumab Emtansine in Combination With Atezolizumab or Placebo as a Treatment for Participants With Human Epidermal Growth Factor 2 (HER… | Phase 3 | Terminated | 96 | Clinica Vida · Oncomedica S.A. | 2021-06-07 – 2024-06-19 |
+| [NCT03498521](https://clinicaltrials.gov/study/NCT03498521) | A Phase II Randomized Study Comparing the Efficacy and Safety of Targeted Therapy or Cancer Immunotherapy Versus Platinum-Based Chemotherapy in Patien… | Phase 2 | Completed | 529 | Clinica del Country · Inst. Nacional de Cancerologia · Oncomedica S.A. | 2018-07-10 – 2024-11-07 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-atezolizumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -114,6 +136,22 @@ Titular: F. Hoffmann-La Roche Ltd. Producto de un solo principio activo; el esta
 
 ---
 
+<!-- review:begin co-lf-20261225-atezolizumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Atezolizumab los datos contienen 2 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Titular del registro | F. HOFFMANN - LA ROCHE LTD. | 2 |
+| Descripción ATC | ATEZOLIZUMAB | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-atezolizumab-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se identificaron 75 interacciones en la base consultada. Estas son algunas de las principales:
@@ -148,6 +186,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-01 | „Estado: vigente“ → estado en la tabla anterior | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

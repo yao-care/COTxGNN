@@ -79,6 +79,21 @@ Actualmente no hay literatura relacionada disponible.
 
 ---
 
+<!-- review:begin co-lt-20261225-ziprasidone-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ziprasidone como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00257192](https://clinicaltrials.gov/study/NCT00257192) | Safety And Efficacy Of Ziprasidone In Adolescents With Schizophrenia | Phase 3 | Terminated | 284 | Pfizer Investigational Site | 2006-04 – 2009-03 |
+| [NCT00265382](https://clinicaltrials.gov/study/NCT00265382) | Safety And Tolerability Of Ziprasidone In Adolescents With Schizophrenia | Phase 3 | Terminated | 221 | Pfizer Investigational Site | 2006-06 – 2009-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-ziprasidone-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -161,6 +176,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-01 | «el único registro sanitario en Colombia está cancelado y» → «su único registro sanitario en Colombia figura como temporalmente no…» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | «ya que el único registro está cancelado» → «ya que su único registro figura como temporalmente no comercializado» | Corregido (revisado el 2026-12-01; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „no hay registros vigentes“ → eliminado | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

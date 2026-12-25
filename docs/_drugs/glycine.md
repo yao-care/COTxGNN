@@ -121,6 +121,34 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-glycine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Glycine los datos contienen 20 registro(s): 19 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | EMULSION INYECTABLE | 9 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 6 |
+| Forma farmacéutica | SOLUCION ESTERIL PARA IRRIGACION | 2 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 2 |
+| Titular del registro | LABORATORIOS BAXTER S.A. | 6 |
+| Titular del registro | FRESENIUS KABI DEUTSCHLAND GMBH | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN A.G. | 2 |
+| Titular del registro | FRESENIUS KABI AB | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 2 |
+| Titular del registro | FRESENIUS KABIDEUTSCHLAND GMBH | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | AMINOACIDOS | 8 |
+| Descripción ATC | COMBINACIONES | 8 |
+| Descripción ATC | GLICINA | 2 |
+| Descripción ATC | ACETILCISTEINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-glycine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones segun el grafo de conocimiento (TxGNN/PrimeKG, no provienen del prospecto)**: enfermedad renal (incluida enfermedad renal cronica, insuficiencia renal cronica y terminal), nefrolitiasis, nefrocalcinosis, nefropatia aguda por uratos, hipercalcemia (incluida la hipercalcemia humoral de neoplasias), hiperparatiroidismo, osteitis fibrosa, sarcoidosis, hiperfosfatemia y trastornos del metabolismo del fosforo, enfermedad cardiaca y cardiovascular, fibrilacion ventricular, intoxicacion digitalica, arteriosclerosis obliterante, hipervitaminosis, estrenimiento, lesiones oseas metastasicas liticas, piouréter, fenilcetonuria y otros trastornos del metabolismo de la fenilalanina.
@@ -177,6 +205,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-01 | description: indicación original «Emulsiones lipidas» → aminoácidos; irrigación | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
 | 2026-12-01 | indicación original en el razonamiento: no solo emulsiones lipídicas | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
 | 2026-12-01 | título: «De Emulsiones Lipidas» → «De la Nutrición Parenteral» | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

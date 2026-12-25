@@ -81,6 +81,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [38649034](https://pubmed.ncbi.nlm.nih.gov/38649034/) | 2024 | Estudio farmacocinético | Int J Antimicrob Agents | Penetración tisular pulmonar de meropenem y vancomicina en un modelo de lesión pulmonar |
 | [39681779](https://pubmed.ncbi.nlm.nih.gov/39681779/) | 2025 | Estudio farmacocinético | Clin Pharmacokinet | Farmacocinética poblacional de meropenem en adultos de distintas edades |
 
+<!-- review:begin co-lt-20261225-meropenem-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Meropenem como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03891433](https://clinicaltrials.gov/study/NCT03891433) | Piperacillin/Tazobactam Versus Carbapenems in Non-bacteremic UTI Due to -ESBL-producing Enterobacteriaceae | Phase 4 | Suspended | 198 | Universidad del Norte´s Hospital | 2019-04-01 – 2026-04-01 |
+| [NCT00318994](https://clinicaltrials.gov/study/NCT00318994) | Evaluation of Pancreatic Tissue Penetration of Meronem® in the Prophylaxis of Septic Complications in Severe Pancreatitis | Phase 4 | Completed | 6 | Research Site | 2002-02 – 2007-05 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Universidad de La Sabana | 2016-04-11 – 2029-02 |
+| [NCT01110382](https://clinicaltrials.gov/study/NCT01110382) | A Safety and Tolerability Study of Doripenem Compared With Meropenem in Children Hospitalized With Complicated Intra-abdominal Infections | Phase 3 | Terminated | 41 | Bogotá · Floridablanca | 2010-12 – 2013-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-meropenem-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -96,6 +113,29 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 Se muestran 5 de 17 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-meropenem-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Meropenem los datos contienen 17 registro(s): 16 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE | 14 |
+| Forma farmacéutica | POLVO PARA SOLUCIÓN INYECTABLE | 2 |
+| Titular del registro | VICARFARMACEUTICA S.A. | 2 |
+| Titular del registro | FRESENIUS KABI DEUTSCHLAND GMBH | 2 |
+| Titular del registro | ANTIBIOTICOS DA COLOMBIA SAS | 2 |
+| Titular del registro | NORSTRAY & NUART S.A.S. | 2 |
+| Titular del registro | VITALIS S.A.C.I. | 1 |
+| Titular del registro | FARMALOGICA S.A. | 1 |
+| Titular del registro | otros 6 valor(es) | 6 |
+| Descripción ATC | MEROPENEM | 16 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 16 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-meropenem-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -121,11 +161,13 @@ La predicción tiene un puntaje alto (0,9992) y plausibilidad mecanística, pero
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-22 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Ya no aparece tras regenerar el informe (2026-12-22: Informe regenerado el 2026-12-22; la frase original ya no figura en la página.; antes: Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente) | [DailyMed: meropenem prescribing information, Savior Lifetec Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=31dd2160-7dbd-51fa-e054-00144ff88e88) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 16 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

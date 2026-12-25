@@ -74,6 +74,22 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [33500723](https://pubmed.ncbi.nlm.nih.gov/33500723/) | 2021 | Preclínico/Mecanístico | Theranostics | La activación del receptor NMDA regula la sensibilidad a la insulina y el metabolismo lipídico; la hipertensión pulmonar se menciona solo como contexto. |
 | [41739394](https://pubmed.ncbi.nlm.nih.gov/41739394/) | 2026 | Fase 1 (farmacocinética/seguridad) | Clinical Drug Investigation | Seguridad, tolerabilidad y farmacocinética de MN-08 (derivado nitrato de memantina, compuesto distinto) en voluntarios sanos chinos. |
 
+<!-- review:begin co-lt-20261225-memantina_hcl-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Memantina Hcl como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01592786](https://clinicaltrials.gov/study/NCT01592786) | An Open-Label Safety Study of Memantine in Pediatric Patients With Autism, Asperger's Disorder, or Pervasive Developmental Disorder Not Otherwise Spec… | Phase 2 | Completed | 906 | Forest Investigative Site 227 · Forest Investigative Site 228 · Forest Investigative Site 226 | 2012-06 – 2013-08 |
+| [NCT01592773](https://clinicaltrials.gov/study/NCT01592773) | Safety Study of Memantine in Pediatric Patients With Autism, Asperger's Disorder or Pervasive Developmental Disorder Not Otherwise Specified (PDD-NOS) | Phase 2 | Terminated | 747 | Forest Investigative Site 228 · Forest Investigative Site 227 · Forest Investigative Site 226 | 2012-10 – 2014-03 |
+| [NCT01592747](https://clinicaltrials.gov/study/NCT01592747) | Withdrawal Study of Memantine in Pediatric Patients With Autism, Asperger's Disorder, or Pervasive Developmental Disorder Not Otherwise Specified Prev… | Phase 2 | Completed | 479 | Forest Investigative Site 228 · Forest Investigative Site 226 | 2012-09 – 2013-10 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-memantina_hcl-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -91,6 +107,29 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 Se muestran los 5 primeros registros de la lista; el texto de indicación en los registros locales solo contiene el nombre del principio activo.
+
+<!-- review:begin co-lf-20261225-memantina_hcl-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Memantina Hcl los datos contienen 20 registro(s): 15 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 13 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 2 |
+| Titular del registro | ALTADIS FARMACEUTICA S.A.S. | 3 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 2 |
+| Titular del registro | LUNDBECK COLOMBIA S.A.S. | 2 |
+| Titular del registro | SALUS PHARMA LABS S.A.S. | 2 |
+| Titular del registro | LABORATORIOS BUSSIÉ S.A. | 1 |
+| Titular del registro | otros 3 valor(es) | 3 |
+| Descripción ATC | MEMANTINA | 15 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 15 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-memantina_hcl-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -113,12 +152,14 @@ La predicción tiene un puntaje TxGNN muy alto, pero no existen ensayos clínico
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 15 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

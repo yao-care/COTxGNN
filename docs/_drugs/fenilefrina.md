@@ -77,6 +77,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [37184554](https://pubmed.ncbi.nlm.nih.gov/37184554/) | 2023 | Revisión | Vestnik otorinolaringologii | Diagnóstico diferencial de enfermedades crónicas de la cavidad nasal tras cirugía y antibioticoterapia tópica, incluido Polydexa con fenilefrina |
 | [7378007](https://pubmed.ncbi.nlm.nih.gov/7378007/) | 1980 | Reporte de caso | Archives of ophthalmology | Toxicidad por cocaína intranasal durante dacriocistorrinostomía; un paciente tuvo además una reacción a fenilefrina intranasal |
 
+<!-- review:begin co-lt-20261225-fenilefrina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Fenilefrina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02979405](https://clinicaltrials.gov/study/NCT02979405) | Effectiveness of Phenylefrine in Prevention of Hypotension During Spinal Anesthesia for Cesarean Delivery | Phase 4 | Completed | 140 | Clinic materno infaltil San Luis | 2017-01-17 – 2017-02-21 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-fenilefrina-1 -->
+
 ## Información de Mercado en Colombia
 
 Los registros sanitarios que figuran a continuación son una lista parcial (hay al menos 20 registros y la lista puede estar incompleta).
@@ -95,6 +109,38 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-fenilefrina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Fenilefrina los datos contienen 20 registro(s): 15 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 4 |
+| Forma farmacéutica | JARABE | 4 |
+| Forma farmacéutica | CAPSULA DURA | 2 |
+| Forma farmacéutica | SOLUCION OFTALMICA | 2 |
+| Forma farmacéutica | GRANULOS | 1 |
+| Forma farmacéutica | SUSPENSION OFTALMICA | 1 |
+| Forma farmacéutica | SOLUCION ORAL | 1 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 2 |
+| Titular del registro | EUROFARMA COLOMBIAS.A.S | 1 |
+| Titular del registro | HALEON COLOMBIA S.A.S | 1 |
+| Titular del registro | NOVAMED S.A.S. | 1 |
+| Titular del registro | BAYER S.A. | 1 |
+| Titular del registro | GENFAR S.A | 1 |
+| Titular del registro | otros 8 valor(es) | 8 |
+| Descripción ATC | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | 8 |
+| Descripción ATC | PSEUDOEFEDRINA COMBINACIONES | 1 |
+| Descripción ATC | PREDNISOLONA Y MIDRI TICOS | 1 |
+| Descripción ATC | IBUPROFEN COMBINACIONES | 1 |
+| Descripción ATC | otros 4 valor(es) | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 15 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-fenilefrina-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -111,6 +157,20 @@ No hay ensayos clínicos ni estudios controlados que evalúen directamente la fe
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones tomadas de los prospectos aprobados por INVIMA
 - Definir qué afección nasal concreta se busca tratar y con qué vía de administración
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 15 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

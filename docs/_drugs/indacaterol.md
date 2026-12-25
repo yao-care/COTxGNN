@@ -85,6 +85,28 @@ Actualmente no hay literatura relacionada disponible.
 
 ---
 
+<!-- review:begin co-lt-20261225-indacaterol-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Indacaterol como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01555138](https://clinicaltrials.gov/study/NCT01555138) | Comparison of Indacaterol 150 mcg Once Daily (o.d.) With Salmeterol/Fluticasone Propionate 50 mcg/500 mcg Twice Daily (b.i.d.) | Phase 4 | Completed | 581 | Novartis Investigative Site | 2012-02 – 2014-02 |
+| [NCT00845728](https://clinicaltrials.gov/study/NCT00845728) | Exacerbation Study | Phase 3 | Completed | 3439 | Novartis Investigative Site | 2009-03 – 2012-07 |
+| [NCT00393458](https://clinicaltrials.gov/study/NCT00393458) | Efficacy, Safety, and Tolerability of Once Daily Indacaterol in Chronic Obstructive Pulmonary Disease (COPD) Using Formoterol Twice Daily as Active Co… | Phase 3 | Completed | 1732 | Novartis Investigator Site · Novartis | 2006-10 – 2008-07 |
+| [NCT00900731](https://clinicaltrials.gov/study/NCT00900731) | A Study to Compare the Lung Effect of Indacaterol and Tiotropium in Chronic Obstructive Pulmonary Disease (COPD) | Phase 3 | Completed | 1598 | Novartis Investigator Site | 2009-06 – 2010-03 |
+| [NCT00877383](https://clinicaltrials.gov/study/NCT00877383) | Efficacy and Safety of Indacaterol Plus Tiotropium Versus Tiotropium Alone in Patients With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 1142 | Novartis Investigative Site · Novartis Investigator Site | 2009-04 – 2010-02 |
+| [NCT00846586](https://clinicaltrials.gov/study/NCT00846586) | Efficacy and Safety of Indacaterol Plus Tiotropium Versus Tiotropium Alone in Patients With Chronic Obstructive Pulmonary Disease | Phase 3 | Completed | 1134 | Novartis Investigative Site · Novartis Investigator Site | 2009-03 – 2010-03 |
+| [NCT00567996](https://clinicaltrials.gov/study/NCT00567996) | Efficacy and Safety of Indacaterol in Patients With Chronic Obstructive Pulmonary Disease (COPD) Using Salmeterol as Active Control | Phase 3 | Completed | 1002 | Novartis Investigator site | 2007-11 |
+| [NCT01712516](https://clinicaltrials.gov/study/NCT01712516) | A 12-week Treatment, Multi-center, Randomized, Double-blind, Parallel-group, Placebo and Active Controlled Study to Assess the Efficacy, Safety, and T… | Phase 3 | Completed | 1001 | Novartis Investigative Site | 2012-12 – 2014-02 |
+| [NCT02892019](https://clinicaltrials.gov/study/NCT02892019) | Efficacy and Safety of Indacaterol Acetate Delivered Via the Concept1 Inhalation Device in Children Greater or Equal to 6 and Less Than 12 Years of Ag… | Phase 2 | Completed | 79 | Novartis Investigative Site | 2017-04-18 – 2019-07-17 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-indacaterol-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -100,6 +122,22 @@ Se muestran los 3 registros sanitarios de este principio activo en los datos del
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-indacaterol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Indacaterol los datos contienen 3 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Titular del registro | NOVARTISPHARMAA.G. | 1 |
+| Descripción ATC | INDACATEROL Y BROMURO DE GLICOPIRRONIO | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-indacaterol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -150,6 +188,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Ambos registros pertenecen a Novartis Pharma AG y están cancelados, por lo que no hay un producto vigente en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Además, no hay producto vigente en Colombia" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

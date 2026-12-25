@@ -84,6 +84,20 @@ Ninguna publicación estudia directamente la malformación respiratoria como enf
 | [11813927](https://pubmed.ncbi.nlm.nih.gov/11813927/) | 2001 | Serie de casos | Cardiol Young | Terbutalina en bloqueo cardíaco completo fetal; no es respiratorio. |
 | [9628312](https://pubmed.ncbi.nlm.nih.gov/9628312/) | 1998 | Reporte de caso | Acta Paediatr | Anomalías múltiples y parálisis hipocalémica con alivio sintomático parcial con terbutalina. |
 
+<!-- review:begin co-lt-20261225-terbutalina_sulfato-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Terbutalina Sulfato como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02224157](https://clinicaltrials.gov/study/NCT02224157) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma | Phase 3 | Completed | 4215 | Research Site | 2014-11-28 – 2017-08-16 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-terbutalina_sulfato-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -100,6 +114,26 @@ Se muestran 5 de 8 registros sanitarios de este principio activo en los datos de
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-terbutalina_sulfato-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Terbutalina Sulfato los datos contienen 8 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | JARABE | 3 |
+| Forma farmacéutica | SOLUCION PARA NEBULIZACION | 1 |
+| Titular del registro | ROPSOHN THERAPEUTICS S.A.S. | 2 |
+| Titular del registro | LABORATORIOS BEST S.A. | 1 |
+| Titular del registro | ROPSOHN THERAPEUTICS SAS | 1 |
+| Descripción ATC | TERBUTALINA COMBINACIONES | 2 |
+| Descripción ATC | TERBUTALINA | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-terbutalina_sulfato-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -115,6 +149,20 @@ No existe ningún estudio que evalúe directamente la terbutalina en malformaci�
 - Estudios clínicos o de cohortes que evalúen la terbutalina en pacientes con malformación respiratoria
 - Datos del mecanismo de acción y de las advertencias y contraindicaciones del prospecto de INVIMA
 - Definir si existe un subgrupo con broncoespasmo reversible en el que el beneficio sintomático sea plausible
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

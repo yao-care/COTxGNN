@@ -88,6 +88,32 @@ Se muestran 5 de 9 registros sanitarios de este principio activo en los datos de
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-vitamina_e-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Vitamina E los datos contienen 9 registro(s): 8 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA BLANDA | 5 |
+| Forma farmacéutica | EMULSION INYECTABLE | 2 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Titular del registro | FRESENIUS KABI AB | 2 |
+| Titular del registro | SANDOZ CANADA INC. | 1 |
+| Titular del registro | GOODN NATURAL MANUFACTURING CORP. | 1 |
+| Titular del registro | BAYER A.G. | 1 |
+| Titular del registro | HEALTHY AMERICA COLOMBIA S.A.S. | 1 |
+| Titular del registro | PROCAPS S.A. | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | TOCOFEROL (VIT E) | 4 |
+| Descripción ATC | COMBINACIONES | 3 |
+| Descripción ATC | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 8 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-vitamina_e-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -103,6 +129,19 @@ La predicción se apoya solo en el modelo: no hay ensayos clínicos y la única 
 - Datos del mecanismo de acción de la vitamina E
 - Información de seguridad del prospecto (advertencias y contraindicaciones)
 - Estudios clínicos o de mecanismo que evalúen directamente la vitamina E en trastornos congénitos del metabolismo de la bilirrubina
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 8 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

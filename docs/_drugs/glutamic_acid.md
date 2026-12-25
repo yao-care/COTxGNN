@@ -122,6 +122,31 @@ Se muestran 5 de 15 registros sanitarios de este principio activo en los datos d
 
 ---
 
+<!-- review:begin co-lf-20261225-glutamic_acid-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Glutamic Acid los datos contienen 15 registro(s): 12 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | EMULSION INYECTABLE | 8 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 2 |
+| Titular del registro | LABORATORIOS BAXTER S.A. | 6 |
+| Titular del registro | B. BRAUN MELSUNGEN A.G. | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 2 |
+| Titular del registro | B BRAUN MELSUNGEN AG | 1 |
+| Titular del registro | B. BRAUN MEDICAL S.A. | 1 |
+| Descripción ATC | COMBINACIONES | 6 |
+| Descripción ATC | AMINOACIDOS | 4 |
+| Descripción ATC | ACETILCISTEINA | 1 |
+| Descripción ATC | EMULSIONES LIPIDAS | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 12 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-glutamic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no del prospecto):** el grafo de conocimiento asocia el fármaco con contraindicación en enfermedad renal (incluida la insuficiencia renal crónica y terminal), nefrolitiasis, hipercalcemia, hiperparatiroidismo, sarcoidosis, enfermedad cardiovascular, fenilcetonuria y trastornos del metabolismo de la fenilalanina, entre otras. Estas relaciones provienen de una base de conocimiento computacional y no de texto de prospecto, por lo que deben verificarse.
@@ -170,6 +195,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-12-01 | Indicación Original: «Aminoácidos» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | description: «Aminoácidos» → «No consta en los datos locales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | note: El ácido glutámico es un aminoácido que | Nota añadida | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 12 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

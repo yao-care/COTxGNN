@@ -89,6 +89,26 @@ La señal es limitada: las cohortes son pequeñas, las tasas de respuesta public
 
 ---
 
+<!-- review:begin co-lt-20261225-sunitinib-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Sunitinib como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02231749](https://clinicaltrials.gov/study/NCT02231749) | Nivolumab Combined With Ipilimumab Versus Sunitinib in Previously Untreated Advanced or Metastatic Renal Cell Carcinoma (CheckMate 214) | Phase 3 | Completed | 1096 | Local Institution - 0080 · Local Institution - 0162 · Local Institution - 0081 | 2014-10-16 – 2025-03-21 |
+| [NCT00457392](https://clinicaltrials.gov/study/NCT00457392) | A Study In Patients With Non-Small Cell Lung Cancer To Test If Erlotinib Plus SU011248 Is Better Than Erlotinib Alone | Phase 3 | Completed | 960 | Pfizer Investigational Site | 2007-07 – 2012-12 |
+| [NCT00457691](https://clinicaltrials.gov/study/NCT00457691) | Study Of FOLFIRI Chemotherapy With Or Without Sunitinib In Patients With Metastatic Colorectal Cancer | Phase 3 | Completed | 768 | Pfizer Investigational Site | 2007-06 – 2010-03 |
+| [NCT00375674](https://clinicaltrials.gov/study/NCT00375674) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib Versus Placebo For TheTreatment Of Patients At High Risk Of Recurrent Renal Cell Cancer | Phase 3 | Completed | 674 | Instituto Nacional de Cancerologia - ESE | 2007-08-01 – 2017-09-07 |
+| [NCT00393939](https://clinicaltrials.gov/study/NCT00393939) | Study Of Sunitinib In Combination With Docetaxel Vs Docetaxel In Patients With Advanced Breast Cancer | Phase 3 | Completed | 594 | Pfizer Investigational Site | 2007-02 – 2011-07 |
+| [NCT00373113](https://clinicaltrials.gov/study/NCT00373113) | A Clinical Trial Comparing Efficacy And Safety Of Sunitinib And Capecitabine | Phase 3 | Terminated | 482 | Pfizer Investigational Site | 2006-11 – 2011-06 |
+| [NCT00428220](https://clinicaltrials.gov/study/NCT00428220) | A Continuation Study Using Sunitinib Malate For Patients Leaving Treatment On A Previous Sunitinib Study. | N/A | Completed | 223 | Fundacion Centro de Investigacion Clinica CIC · Hospital Universitario San Vicente de Paul · Clinica Astorga | 2007-07 – 2014-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 7 registros; la tabla muestra 7, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-sunitinib-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -124,6 +144,28 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 | Protección en Manejo | Consultar las advertencias y precauciones del prospecto |
 
 ---
+
+<!-- review:begin co-lf-20261225-sunitinib-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Sunitinib los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 19 |
+| Titular del registro | HB HUMAN BIOSCIENCE S.A.S. | 4 |
+| Titular del registro | PFIZER S.A.S. | 3 |
+| Titular del registro | GALENICUM HEALTH COLOMBIA S.A.S. | 3 |
+| Titular del registro | LABORATORIOS LEGRAND S.A. | 3 |
+| Titular del registro | DR. REDDY´S LABORATORIES LIMITED | 3 |
+| Titular del registro | EUGIA PHARMA SPECIALITIES LIMITED | 2 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | SUNITINIB | 19 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-sunitinib-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -176,6 +218,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-10-31 | Eliminado: "Obtener el prospecto de INVIMA con advertencias y contraindicaciones, y verificar la situación regulatoria (registros cancelados)" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "los cuatro registros colombianos están cancelados y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-24 | Eliminado: "Los cuatro registros pertenecen a HB Human Bioscience S.A.S." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 7 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

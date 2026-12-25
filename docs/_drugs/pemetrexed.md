@@ -97,6 +97,31 @@ Una limitación importante: no existe un ensayo de Fase 3 específico para mesot
 
 ---
 
+<!-- review:begin co-lt-20261225-pemetrexed-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Pemetrexed como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02477826](https://clinicaltrials.gov/study/NCT02477826) | An Investigational Immuno-therapy Trial of Nivolumab, or Nivolumab Plus Ipilimumab, or Nivolumab Plus Platinum-doublet Chemotherapy, Compared to Plati… | Phase 3 | Completed | 2747 | Local Institution - 0273 · Local Institution - 0237 · Local Institution - 0238 y 1 centro(s) más | 2015-08-05 – 2024-10-25 |
+| [NCT02576574](https://clinicaltrials.gov/study/NCT02576574) | Avelumab in First-line NSCLC (JAVELIN Lung 100) | Phase 3 | Completed | 1214 | Administradora Country S.A. · Fundación Oftalmológica de Santander - FOSCAL · Hospital Pablo Tobón Uribe y 1 centro(s) más | 2015-10-29 – 2024-01-29 |
+| [NCT03976323](https://clinicaltrials.gov/study/NCT03976323) | Study of Pembrolizumab With Maintenance Olaparib or Maintenance Pemetrexed in First-line (1L) Metastatic Nonsquamous Non-Small-Cell Lung Cancer (NSCLC… | Phase 3 | Completed | 1003 | Fundacion Colombiana de Cancerologia Clinica Vida ( Site 0604) · Clinica de la Costa S.A.S. ( Site 0608) · Administradora Country S.A. ( Site 0603) y 1 centro(s) más | 2019-06-28 – 2026-01-30 |
+| [NCT06561386](https://clinicaltrials.gov/study/NCT06561386) | A Study to Compare the Efficacy of Nivolumab and Relatlimab Plus Chemotherapy vs Pembrolizumab Plus Chemotherapy for Stage IV/Recurrent Non-squamous N… | Phase 3 | Recruiting | 1000 | Instituto de Cancerología · Local Institution - 0418 · Hospital Universitario San Ignacio y 3 centro(s) más | 2024-10-07 – 2032-08-04 |
+| [NCT05226598](https://clinicaltrials.gov/study/NCT05226598) | Study of Pembrolizumab/Vibostolimab Coformulation (MK-7684A) in Combination With Chemotherapy Versus Pembrolizumab Plus Chemotherapy in Participants W… | Phase 3 | Terminated | 739 | Fundación Colombiana de Cancerología Clínica Vida ( Site 0603) · Administradora Country S.A. - Clinica del Country ( Site 0601) · Sociedad De Oncologia Y Hematologia Del Cesar ( Site 0606) y 2 centro(s) más | 2022-03-24 – 2026-01-09 |
+| [NCT00806819](https://clinicaltrials.gov/study/NCT00806819) | Lume Lung 2 : BIBF 1120 Plus Pemetrexed Compared to Placebo Plus Pemetrexed in 2nd Line Nonsquamous NSCLC | Phase 3 | Completed | 718 | Boehringer Ingelheim Investigational Site | 2008-12 – 2015-12 |
+| [NCT03088540](https://clinicaltrials.gov/study/NCT03088540) | Study of REGN 2810 Compared to Platinum-Based Chemotherapies in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC) | Phase 3 | Completed | 712 | Clinical Study Site | 2017-05-29 – 2025-04-18 |
+| [NCT00418886](https://clinicaltrials.gov/study/NCT00418886) | Efficacy Study Comparing ZD6474 in Combination With Pemetrexed and Pemetrexed Alone in 2nd Line NSCLC Patients | Phase 3 | Completed | 698 | Research Site | 2007-01 – 2023-02-14 |
+| [NCT06459180](https://clinicaltrials.gov/study/NCT06459180) | A Study to Compare Sacituzumab Tirumotecan (MK-2870) Monotherapy Versus Treatment of Physician's Choice as Second-line Treatment for Participants With… | Phase 3 | Active Not Recruiting | 686 | FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0403) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0401) · Instituto Nacional De Cancerologia-Oncología Clínica ( Site 0404) y 3 centro(s) más | 2024-07-24 – 2028-06-15 |
+| [NCT06623422](https://clinicaltrials.gov/study/NCT06623422) | A Study of Pembrolizumab (MK-3475) With or Without Intismeran Autogene (V940) in Participants With Non-small Cell Lung Cancer (V940-009/INTerpath-009) | Phase 3 | Recruiting | 680 | FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 2603) · Hospital Universitario San Ignacio ( Site 2610) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 2604) y 3 centro(s) más | 2024-10-21 – 2038-01-26 |
+| [NCT07190248](https://clinicaltrials.gov/study/NCT07190248) | A Clinical Study of Calderasib (MK-1084) and Other Treatments for Participants With Non-Small Cell Lung Cancer (MK-1084-007/KANDLELIT-007) | Phase 3 | Recruiting | 675 | Promotora Médica Las Américas S.A. ( Site 0608) · Hospital Universitario San Ignacio ( Site 0604) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 0607) | 2025-10-08 – 2032-08-06 |
+| [NCT03631199](https://clinicaltrials.gov/study/NCT03631199) | Study of Efficacy and Safety of Pembrolizumab Plus Platinum-based Doublet Chemotherapy With or Without Canakinumab in Previously Untreated Locally Adv… | Phase 3 | Terminated | 673 | Novartis Investigative Site | 2018-12-21 – 2026-01-26 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 19 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-pemetrexed-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -126,6 +151,27 @@ Se muestran 5 de 7 registros sanitarios de este principio activo en los datos de
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
 
 ---
+
+<!-- review:begin co-lf-20261225-pemetrexed-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Pemetrexed los datos contienen 7 registro(s): 6 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | POLVO LIOFILIZADO | 3 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 3 |
+| Titular del registro | HETERO LABS LIMITED | 2 |
+| Titular del registro | SUN PHARMACEUTICAL INDUSTRIES LTD. | 1 |
+| Titular del registro | HB HUMAN BIOSCIENCE S.A.S. | 1 |
+| Titular del registro | AL PHARMA S.A.S. | 1 |
+| Titular del registro | EUGIA PHARMA SPECIALITIES LIMITED | 1 |
+| Descripción ATC | PEMETREXED | 6 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 6 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-pemetrexed-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -194,6 +240,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Actualmente no hay registros vigentes en Colombia; los dos registros existentes están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "y las dos licencias colombianas están canceladas" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 6 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -90,6 +90,35 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-betametasona-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Betametasona los datos contienen 20 registro(s): 18 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CREMA TOPICA | 9 |
+| Forma farmacéutica | SUSPENSION INYECTABLE | 4 |
+| Forma farmacéutica | SOLUCION OTICA | 3 |
+| Forma farmacéutica | CREMAS. GELES. UNGUENTOS Y PASTAS | 1 |
+| Forma farmacéutica | SOLUCION OFTALMICA | 1 |
+| Titular del registro | COLMED LTDA | 2 |
+| Titular del registro | L.G. PHARMA CIA LTDA. | 2 |
+| Titular del registro | LABORATORIOS RYAN DE COLOMBIA S.A.S | 1 |
+| Titular del registro | PROCAPS S.A. | 1 |
+| Titular del registro | LABQUIFAR LTDA. | 1 |
+| Titular del registro | BDFARMA S.A.S. | 1 |
+| Titular del registro | otros 10 valor(es) | 10 |
+| Descripción ATC | BETAMETASONA Y ANTIBIOTICOS | 8 |
+| Descripción ATC | BETAMETASONA | 7 |
+| Descripción ATC | BETAMETASONA Y ANTIINFECCIOSOS | 2 |
+| Descripción ATC | NEOMICINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-betametasona-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -111,11 +140,12 @@ La predicción se apoya solo en una serie de casos de 1964 que no evalúa la bet
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sernivo (betamethasone dipropionate) prescribing information, Primus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b1b3d1b0-da9b-11eb-ad76-0800200c9a66) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

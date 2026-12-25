@@ -103,6 +103,33 @@ Se muestran 5 de 16 registros sanitarios de este principio activo en los datos d
 
 ---
 
+<!-- review:begin co-lf-20261225-tinidazole-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Tinidazole los datos contienen 16 registro(s): 13 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 7 |
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | SUSPENSION ORAL | 2 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Forma farmacéutica | OVULO | 1 |
+| Titular del registro | QUIMICA PATRIC LTDA. | 3 |
+| Titular del registro | PENTACOOP S.A. | 2 |
+| Titular del registro | MEMPHIS PRODUCTS S.A. | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | FARMACOOP | 1 |
+| Titular del registro | PATMAR S.A. | 1 |
+| Titular del registro | otros 3 valor(es) | 3 |
+| Descripción ATC | TINIDAZOL | 12 |
+| Descripción ATC | COMBINACIONES DE IMIDAZOL DERIVADOS | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 13 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-tinidazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o precauciones señaladas por el grafo de conocimiento** (no provienen del texto del prospecto): epilepsia, neutropenia, agranulocitosis, enfermedad del sistema nervioso periférico y neuropatía periférica.
@@ -153,6 +180,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-12 | Número de registros vigentes: 4 → 12 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tindazole (tinidazole) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=45fa3ebd-52da-4987-82a1-4a64f99785a7) |
 | 2026-11-25 | Eliminado: «Además, no existen registros sanitarios vigentes en Colombia.» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 13 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

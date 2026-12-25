@@ -94,6 +94,27 @@ Se muestran 5 de 6 registros sanitarios de este principio activo en los datos de
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-guaifenesin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Guaifenesin los datos contienen 6 registro(s): 5 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | JARABE | 5 |
+| Titular del registro | PROCTER & GAMBLE COLOMBIA LTDA | 2 |
+| Titular del registro | COMERCIALIZADORA MONSERRATH S.A.S. | 1 |
+| Titular del registro | COMERCIALIZADORA RUECAM S.A.S. | 1 |
+| Titular del registro | BIOQUIMICO PHARMAS.A. | 1 |
+| Descripción ATC | GUAIFENESINA | 2 |
+| Descripción ATC | COMBINACIONES | 2 |
+| Descripción ATC | TOS SUPRESORES Y EXPECTORANTES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 5 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-guaifenesin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento (no provienen del prospecto):** hipertensión, insuficiencia y enfermedad hepática, cirrosis, epilepsia, insomnio, EPOC, úlcera gástrica y péptica, trastornos de ansiedad, trastorno neurótico, trastorno distímico, porfiria, enfermedad renal, pancreatitis, enfermedad de la vesícula biliar, trombocitopenia, insuficiencia suprarrenal (enfermedad de Addison), hipotiroidismo, enfermedad inflamatoria intestinal y trastornos psicóticos. Estas asociaciones son relaciones del modelo y requieren verificación con el prospecto, ya que algunas pueden reflejar productos combinados.
@@ -148,6 +169,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que no hay registros vigentes" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL980 (guaifenesin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL980) |
 | 2026-11-25 | «administración (solo se registró forma en jarabe)» → «administración» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 5 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

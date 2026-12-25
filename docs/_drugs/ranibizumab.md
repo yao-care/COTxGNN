@@ -91,6 +91,27 @@ Actualmente no hay ensayos clínicos relacionados registrados para esta indicaci
 
 ---
 
+<!-- review:begin co-lt-20261225-ranibizumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ranibizumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00637377](https://clinicaltrials.gov/study/NCT00637377) | Vascular Endothelial Growth Factor (VEGF) Trap-Eye: Investigation of Efficacy and Safety in Wet Age-Related Macular Degeneration (AMD) | Phase 3 | Completed | 1240 | Medellín · Bogotá · Cali | 2008-04 – 2011-08 |
+| [NCT06957080](https://clinicaltrials.gov/study/NCT06957080) | A Study of 2 Doses of Remigromig (EYE103) Compared With Ranibizumab (0.5 mg) in Participants With DME | Phase 2/3 | Active Not Recruiting | 1054 | Barranquilla, Colombia · Bogata, Colombia · Cali, Colombia y 2 centro(s) más | 2025-04-16 – 2028-01-11 |
+| [NCT04757610](https://clinicaltrials.gov/study/NCT04757610) | OPT-302 With Ranibizumab in Neovascular Age-related Macular Degeneration (nAMD) | Phase 3 | Terminated | 986 | ShORe Investigational Site | 2021-03-12 – 2025-03-31 |
+| [NCT06571045](https://clinicaltrials.gov/study/NCT06571045) | A Study to Evaluate the Efficacy and Safety of 2 Doses of Remigromig (EYE103) Compared With Ranibizumab (0.5 mg) in Participants With DME | Phase 2/3 | Active Not Recruiting | 984 | Medellin, Colombia · Barranquilla, Colombia · Bogota, Columbia y 1 centro(s) más | 2024-08-07 – 2027-08-14 |
+| [NCT02462928](https://clinicaltrials.gov/study/NCT02462928) | A Safety and Efficacy Study of Abicipar Pegol in Participants With Neovascular Age-related Macular Degeneration | Phase 3 | Completed | 939 | Centro Medico Imbanaco · Fundacion Oftalmologica Nacional - FUNDONAL | 2015-06-25 – 2019-06-19 |
+| [NCT01780935](https://clinicaltrials.gov/study/NCT01780935) | Efficacy and Safety of Two Treatment Regimens of 0.5 mg Ranibizumab Intravitreal Injections Guided by Functional and/or Anatomical Criteria, in Patien… | Phase 3 | Completed | 671 | Novartis Investigative Site | 2013-06-03 – 2015-07-09 |
+| [NCT01940900](https://clinicaltrials.gov/study/NCT01940900) | A Phase 3 Safety and Efficacy Study of Fovista® (E10030) Intravitreous Administration in Combination With Lucentis® Compared to Lucentis® Monotherapy | Phase 3 | Terminated | 627 | Bogotá · Cali · Medellín | 2013-08 – 2016-12 |
+| [NCT02222207](https://clinicaltrials.gov/study/NCT02222207) | Regorafenib Eye Drops: Investigation of Efficacy and Safety in Neovascular Age Related Macular Degeneration | Phase 2 | Terminated | 52 | Bogotá | 2014-10 – 2015-06 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 8 registros; la tabla muestra 8, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-ranibizumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -105,6 +126,23 @@ Se muestran los 2 registros sanitarios de este principio activo en los datos del
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-ranibizumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Ranibizumab los datos contienen 2 registro(s): 2 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Titular del registro | NOVARTIS PHARMA AG | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 1 |
+| Descripción ATC | RANIBIZUMAB | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 2 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-ranibizumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -154,6 +192,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-10-31 | Eliminado: "Aclarar la situación regulatoria en Colombia (registro cancelado) y la disponibilidad de otros productos con ranibizumab" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «Sin embargo, no hay ensayos registrados en los datos, el úni…» → «Sin embargo, no hay ensayos registrados en los datos y falta…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 2 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 8 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,23 @@ Ninguna de las publicaciones recuperadas estudia directamente la malformación r
 | [37691104](https://pubmed.ncbi.nlm.nih.gov/37691104/) | 2023 | Serie de casos | J Med Case Rep | Enfermedad de vías aéreas pequeñas en síndrome post-COVID-19 |
 | [41686546](https://pubmed.ncbi.nlm.nih.gov/41686546/) | 2026 | Reporte de caso | Medicine | Micosis broncopulmonar alérgica por Schizophyllum commune tras cirugía de cáncer de pulmón |
 
+<!-- review:begin co-lt-20261225-formoterol-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Formoterol como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02224157](https://clinicaltrials.gov/study/NCT02224157) | A Clinical Study to Evaluate Symbicort Turbuhaler Used 'as Needed' in Adults and Adolescents With Asthma | Phase 3 | Completed | 4215 | Research Site | 2014-11-28 – 2017-08-16 |
+| [NCT00393458](https://clinicaltrials.gov/study/NCT00393458) | Efficacy, Safety, and Tolerability of Once Daily Indacaterol in Chronic Obstructive Pulmonary Disease (COPD) Using Formoterol Twice Daily as Active Co… | Phase 3 | Completed | 1732 | Novartis Investigator Site · Novartis | 2006-10 – 2008-07 |
+| [NCT00419744](https://clinicaltrials.gov/study/NCT00419744) | A Comparison of SYMBICORT® pMDI With Formoterol Turbuhaler® in Subjects With COPD | Phase 3 | Completed | 1200 | Research Site | 2007-01 – 2009-08 |
+| [NCT00746330](https://clinicaltrials.gov/study/NCT00746330) | Single Dose Study of the Effect of Formoterol Fumarate in Combination With Mometasone Furoate Inhaled Via a Pressurized Metered Dose Inhaler (pMDI) in… | Phase 2 | Completed | 32 | Novartis Investigative Site | 2008-08 – 2009-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-formoterol-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -102,6 +119,34 @@ Se muestran 5 de 12 registros sanitarios de este principio activo en los datos d
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista de registros puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra del total. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-formoterol-1 -->
+
+<!-- review:begin co-lf-20261225-formoterol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Formoterol los datos contienen 12 registro(s): 12 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SUSPENSION PARA INHALACION | 6 |
+| Forma farmacéutica | POLVO PARA INHALACION | 2 |
+| Forma farmacéutica | AEROSOLES | 2 |
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Forma farmacéutica | SOLUCION PARA INHALACION | 1 |
+| Titular del registro | ASTRAZENECA COLOMBIA S.A.S | 2 |
+| Titular del registro | GLENMARK PHARMACEUTICALS COLOMBIA S.A.S. | 2 |
+| Titular del registro | CIPLA LIMITED | 2 |
+| Titular del registro | NOVAMED S.A.S. | 1 |
+| Titular del registro | LABORATORIOS CHALVER DE COLOMBIA S.A.S. | 1 |
+| Titular del registro | CHIESI FAMACEUTICI S.P.A. | 1 |
+| Titular del registro | otros 3 valor(es) | 3 |
+| Descripción ATC | FORMOTEROL Y BUDENOSINA | 9 |
+| Descripción ATC | FORMOTEROL +BECLOMETASONA | 2 |
+| Descripción ATC | FORMOTEROL. BROMURO DE GLICOPIRRONIO Y BUDESONIDA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 12 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-formoterol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -129,6 +174,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Formoterol Fumarate Inhalation Solution (formoterol fumarate dihydrate) prescribing information, Ritedose Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d9bf685-8886-4865-834b-2748af124b79) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 12 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -108,6 +108,25 @@ Se muestran los 3 registros sanitarios de este principio activo en los datos del
 
 La dapsona figura como **Comercializada** en Colombia, con registros sanitarios vigentes de productos de un solo principio activo. Hay presentaciones orales (tableta y tableta cubierta con película) y una presentación tópica en gel. Para la indicación predicha, que es una infección pulmonar, solo las presentaciones orales serían relevantes.
 
+<!-- review:begin co-lf-20261225-dapsona-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Dapsona los datos contienen 3 registro(s): 3 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Forma farmacéutica | GEL TOPICO | 1 |
+| Titular del registro | LIMINAL THERAPEUTICS S.A.S. | 2 |
+| Titular del registro | LABORATORIO FRANCO COLOMBIANO - LAFRANCOL S.A.S. | 1 |
+| Descripción ATC | DAPSONA | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 3 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-dapsona-1 -->
+
 ## Consideraciones de Seguridad
 
 Los datos compilados no incluyen advertencias ni contraindicaciones de prospecto, por lo que debe consultarse el prospecto autorizado. No se encontraron interacciones farmacológicas registradas. La literatura recopilada describe estas señales de seguridad asociadas a la dapsona:
@@ -130,6 +149,19 @@ Hay cuatro ensayos de Fase 3 completados que estudian directamente la neumonía 
 - Revisar los resultados de los ensayos de Fase 3, ya que los datos compilados no los incluyen.
 - Definir un plan de monitoreo de metahemoglobinemia, hemograma y función hepática, con atención al tamizaje de HLA-B*1301 y a la deficiencia de G6PD.
 - Verificar la compatibilidad de la vía de administración (oral) con la indicación propuesta.
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 3 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

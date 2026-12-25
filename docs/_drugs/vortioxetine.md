@@ -119,6 +119,24 @@ Estas publicaciones respaldan la eficacia de vortioxetina en depresión mayor, n
 
 ---
 
+<!-- review:begin co-lt-20261225-vortioxetine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Vortioxetine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02709746](https://clinicaltrials.gov/study/NCT02709746) | Active Reference (Fluoxetine) Fixed-dose Study of Vortioxetine in Paediatric Patients Aged 12 to 17 Years With Major Depressive Disorder (MDD) | Phase 3 | Completed | 784 | CO1003 · CO1001 · CO1004 y 1 centro(s) más | 2016-05 – 2019-07-30 |
+| [NCT02709655](https://clinicaltrials.gov/study/NCT02709655) | Active Reference (Fluoxetine) Fixed-dose Study of Vortioxetine in Paediatric Participants Aged 7 to 11 Years With Major Depressive Disorder (MDD) | Phase 3 | Completed | 683 | E.S.E. Hospital Mental de Antioquia HOMO · Centro de Investigaciones y Proyectos en Neurociencias CIPNA LTDA IPS. · Centro de investigaciones del Sistema Nervioso SAS Grupo CISNE SAS y 1 centro(s) más | 2016-05-18 – 2022-01-21 |
+| [NCT02871297](https://clinicaltrials.gov/study/NCT02871297) | Long-term, Open-label, Flexible-dose, Extension Study of Vortioxetine in Child and Adolescent Participants With Major Depressive Disorder (MDD) From 7… | Phase 3 | Terminated | 662 | E.S.E. Hospital Mental de Antioquia HOMO · Centro de Investigaciones y Proyectos en Neurociencias CIPNA LTDA IPS. · Centro de investigaciones del Sistema Nervioso SAS Grupo CISNE SAS y 1 centro(s) más | 2016-08-17 – 2022-04-19 |
+| [NCT00788034](https://clinicaltrials.gov/study/NCT00788034) | Relapse-prevention Study With Lu AA21004 (Vortioxetine) in Patients With Generalized Anxiety Disorder | Phase 3 | Completed | 459 | CO003 · CO001 · CO005 y 4 centro(s) más | 2008-10 – 2010-07 |
+| [NCT05014919](https://clinicaltrials.gov/study/NCT05014919) | Vortioxetine to Prevent Return of Symptoms in Children With Depression | Phase 3 | Terminated | 35 | Centro de Investigaciones y Proyectos en Neurociencias CIPNA LTDA IPS. · Centro de investigaciones del Sistema Nervioso SAS Grupo CISNE SAS · Psynapsis Salud Mental S.A. | 2021-08-10 – 2022-04-28 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-vortioxetine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -136,6 +154,27 @@ Se muestran 5 de 12 registros sanitarios de este principio activo en los datos d
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-vortioxetine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Vortioxetine los datos contienen 12 registro(s): 12 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 12 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 3 |
+| Titular del registro | MSN LABORATORIES PRIVATE LIMITED | 3 |
+| Titular del registro | EXELTIS S. A.S. | 3 |
+| Titular del registro | LUNDBECK COLOMBIA SAS | 1 |
+| Titular del registro | LUNDBECK COLOMBIA S.A.S. | 1 |
+| Titular del registro | ALTADIS FARMACEUTICA S.A.S. | 1 |
+| Descripción ATC | VORTIOXETINA | 12 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 12 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-vortioxetine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -194,6 +233,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Trintellix (vortioxetine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bd0107e5-1cb9-4b40-a6af-fa65fcbe6b4e) |
 | 2026-11-25 | «Aclarar el motivo de la cancelación del registro 20215225 y evaluar si…» → «Evaluar la vía regulatoria en Colombia para la nueva indicación» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 12 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

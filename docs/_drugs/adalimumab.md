@@ -70,6 +70,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-adalimumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Adalimumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) | Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis | Phase 4 | Completed | 4372 | Centro Integral de Reumatologia REUMALAB S.A.S. · Centro de Investigacion en Reumatologia y Especialidades Medicas S.A.S, CIREEM S.A.S · Centro de Investigaciones Clinica del Country y 2 centro(s) más | 2014-03-14 – 2020-07-22 |
+| [NCT02814175](https://clinicaltrials.gov/study/NCT02814175) | A Study of Subjects With Psoriatic Arthritis to Investigate the Effectiveness of Adalimumab Introduction Compared With Methotrexate Dose Escalation (C… | Phase 4 | Completed | 246 | Centro de Investigacion en Reumatologia y Especialidades Medicas- CIREEM SAS /ID# 151954 · Riesgo de Fractura S.A - CAYRE /ID# 153817 · San Vicente Fundacion /Id# 171324 | 2016-08-05 – 2020-03-19 |
+| [NCT02808975](https://clinicaltrials.gov/study/NCT02808975) | Safety and Efficacy of Adalimumab (Humira) for Hidradenitis Suppurativa (HS) Peri-Surgically | Phase 4 | Completed | 206 | Fundacion Valle Del Lili /ID# 151565 · Hospital Pablo Tobon Uribe /ID# 152693 | 2016-07-18 – 2019-10-16 |
+| [NCT03104400](https://clinicaltrials.gov/study/NCT03104400) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Participants With Psoriatic Arthritis Who Have an Inadequate Response to at L… | Phase 3 | Completed | 1705 | Centro de Investigacion en Reumatologia CIREEM /ID# 166030 · Fundacion Centro de Investigac /Id# 168201 · Ctr Int de Reum del Caribe SAS /ID# 164051 y 2 centro(s) más | 2017-04-27 – 2024-09-09 |
+| [NCT02760407](https://clinicaltrials.gov/study/NCT02760407) | Evaluation of the Efficacy and Safety of Two Dosing Regimens of Olokizumab (OKZ), Compared to Placebo and Adalimumab, in Subjects With Rheumatoid Arth… | Phase 3 | Completed | 1648 | Centro de Investigacion Medico · Centro de Investigacion en Reumatologia y Especialidades Medicas SAS. CIREEM · Fundacion Instituto de Reumatologia Fernando Chalem y 2 centro(s) más | 2016-06-06 – 2019-11-05 |
+| [NCT02629159](https://clinicaltrials.gov/study/NCT02629159) | A Study Comparing Upadacitinib (ABT-494) to Placebo and to Adalimumab in Adults With Rheumatoid Arthritis Who Are on a Stable Dose of Methotrexate and… | Phase 3 | Active Not Recruiting | 1629 | Centro de Investigacion en Reumatologia y Especialidades Medicas- CIREEM SAS /ID# 142898 · Ctr Int de Reum del Caribe SAS /ID# 142894 · Fund Inst de Reum F. Chalem /ID# 149847 y 3 centro(s) más | 2015-12-01 – 2027-09-30 |
+| [NCT03259074](https://clinicaltrials.gov/study/NCT03259074) | Effect of Secukinumab on Radiographic Progression in Ankylosing Spondylitis as Compared to GP2017 (Adalimumab Biosimilar) | Phase 3 | Completed | 859 | Novartis Investigative Site | 2017-11-30 – 2021-11-29 |
+| [NCT01764997](https://clinicaltrials.gov/study/NCT01764997) | An Evaluation of Sarilumab Plus Methotrexate Compared to Etanercept Plus Methotrexate in RA Patients Not Responding to Adalimumab Plus Methotrexate | Phase 3 | Terminated | 776 | Investigational Site Number 170016 · Investigational Site Number 170040 · Investigational Site Number 170001 y 3 centro(s) más | 2013-04 – 2015-01 |
+| [NCT02497469](https://clinicaltrials.gov/study/NCT02497469) | An Efficacy and Safety Study of Vedolizumab Intravenous (IV) Compared to Adalimumab Subcutaneous (SC) in Participants With Ulcerative Colitis | Phase 3 | Completed | 771 | Fundacion Oftalmologica de Santander - FOSCAL · Instituto de Coloproctologia ICO S.A.S. | 2015-06-29 – 2019-01-18 |
+| [NCT02480153](https://clinicaltrials.gov/study/NCT02480153) | A Study Of PF-06410293 (Adalimumab-Pfizer) And Adalimumab (Humira®) In Combination With Methotrexate In Subjects With Active Rheumatoid Arthritis (REF… | Phase 3 | Completed | 597 | Fundacion Instituto de Reumatologia Fernando Chalem | 2015-06-25 – 2017-12-06 |
+| [NCT02019472](https://clinicaltrials.gov/study/NCT02019472) | A Study Comparing Sirukumab (CNTO 136) Monotherapy With Adalimumab (HUMIRA®) Monotherapy in the Treatment of Active Rheumatoid Arthritis | Phase 3 | Completed | 559 | Barranquilla · Bogotá · Bucaramanga | 2014-04-04 – 2016-08-17 |
+| [NCT05814627](https://clinicaltrials.gov/study/NCT05814627) | Study to Assess Change in Disease Activity and Adverse Events of Oral Upadacitinib Compared to Subcutaneous Adalimumab in Adult Participants With Mode… | Phase 3 | Completed | 487 | Hospital Pablo Tobón Uribe /ID# 253371 · Centro Integral de Reumatología del Caribe SAS - Circaribe SAS /ID# 252587 · Centro de Investigacion en Reumatologia y especialidades Medicas S.A.S- CIREEM /ID# 252586 y 2 centro(s) más | 2023-06-15 – 2026-07-15 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 14 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-adalimumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -91,6 +116,28 @@ Se muestran 5 de 11 registros sanitarios de este principio activo en los datos d
 > **Corrección de revisión (2026-11-24)**: Texto original: "La lista de registros puede ser parcial." Eliminado: advertía que la lista de registros podría ser parcial. La tabla de Información de Mercado en Colombia se genera a partir de los datos del INVIMA (Código Único de Medicamentos, datos al 2026-11-23) e indica cuántos registros muestra del total. Fuente: [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json).
 
 <!-- review:end co-lic-20261124b-adalimumab-1 -->
+
+<!-- review:begin co-lf-20261225-adalimumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Adalimumab los datos contienen 11 registro(s): 11 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 11 |
+| Titular del registro | ABBVIE S.A.S. | 1 |
+| Titular del registro | AMGEN MANUFACTURING LIMITED LLC | 1 |
+| Titular del registro | PFIZER S.A.S. | 1 |
+| Titular del registro | SANDOZ GMBH. KUNDI-AUSTRIA | 1 |
+| Titular del registro | FRESENIUS KABIDEUTSCHLAND GMBH | 1 |
+| Titular del registro | HETERO BIOPHARMA LIMITED | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | ADALIMUMAB | 11 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 11 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-adalimumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -124,6 +171,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 11 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

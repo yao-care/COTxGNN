@@ -73,6 +73,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [35304167](https://pubmed.ncbi.nlm.nih.gov/35304167/) | 2022 | Comentario/Carta | Journal of the American Academy of Dermatology | Comentario sobre un estudio retrospectivo de 35 pacientes que evaluó bicalutamida para la hipertricosis inducida por minoxidil en alopecia de patrón femenino; sin resumen disponible |
 
+<!-- review:begin co-lt-20261225-bicalutamida-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Bicalutamida como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03678025](https://clinicaltrials.gov/study/NCT03678025) | Standard Systemic Therapy With or Without Definitive Treatment in Treating Participants With Metastatic Prostate Cancer | Phase 3 | Recruiting | 1273 | Instituto Nacional De Cancerologia | 2018-09-24 – 2036-10-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-bicalutamida-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -99,6 +113,30 @@ Se muestran 5 de 8 registros sanitarios de este principio activo en los datos de
 | Items de Monitoreo | Consultar las advertencias y precauciones del prospecto |
 | Protección en Manejo | Consultar las advertencias y precauciones del prospecto |
 
+<!-- review:begin co-lf-20261225-bicalutamida-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Bicalutamida los datos contienen 8 registro(s): 7 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 3 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 2 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 2 |
+| Titular del registro | HB HUMAN BIOSCIENCE S.A.S. | 1 |
+| Titular del registro | HETERO LABS LIMITEDUNIT | 1 |
+| Titular del registro | HETERO LABS LIMITED | 1 |
+| Titular del registro | ASOFARMA DE MEXICO S.A. DE C.V. | 1 |
+| Titular del registro | ASOFARMA DE MÉXICO S. A. DE C.V | 1 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | BICALUTAMIDA | 7 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 7 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-bicalutamida-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -120,11 +158,13 @@ La predicción de hipertricosis cuenta únicamente con un comentario editorial i
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Casodex (bicalutamide) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dfee4fe7-8478-4a3e-925d-00be3cd0ab67) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 7 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

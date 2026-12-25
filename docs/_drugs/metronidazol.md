@@ -83,6 +83,23 @@ Ninguna publicación estudia directamente el metronidazol en neumocistosis. Se l
 | [16496064](https://pubmed.ncbi.nlm.nih.gov/16496064/) | 2005 | Reporte de caso | Journal of the Formosan Medical Association | Perforación de colon por citomegalovirus y amebiasis en un paciente con SIDA; sin relación con neumocistosis |
 | [42178576](https://pubmed.ncbi.nlm.nih.gov/42178576/) | 2026 | Reporte de caso | Journal of Medical Case Reports | Absceso cerebeloso por *Streptococcus intermedius* y sarcoidosis; fuera de tema |
 
+<!-- review:begin co-lt-20261225-metronidazol-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Metronidazol como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00805558](https://clinicaltrials.gov/study/NCT00805558) | Comparison of Moxifloxacin With Ciprofloxacin/Metronidazole on Patients With Chronic Periodontitis | Phase 4 | Completed | 76 | Faculta Nacional de Salud Publica Universidad de Antioquia | 2009-02 – 2010-04 |
+| [NCT00719420](https://clinicaltrials.gov/study/NCT00719420) | Clarithromycin, Amoxicillin, and Metronidazole Based Regimens to Treat Helicobacter Pylori Infections in Colombia | Phase 3 | Completed | 151 | Universidad del Valle | 2006-04 – 2007-02 |
+| [NCT02236403](https://clinicaltrials.gov/study/NCT02236403) | Treatment of Demodex Blepharitis With Ivermectin Gel 0.1% Plus Metronidazole 1% | Phase 3 | Completed | 60 | Hospital de Engativa | 2014-10 – 2015-01 |
+| [NCT03917134](https://clinicaltrials.gov/study/NCT03917134) | Prevention of Vaginal Cellulitis or Vaginal Cuff Abscess After Laparoscopic Hysterectomy | N/A | Unknown | 600 | Clinica del prado · Clínica comfamiliar pereira | 2019-05-01 – 2020-01-30 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-metronidazol-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -100,6 +117,37 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 La lista de registros puede ser parcial: hay al menos 20 registros sanitarios y 18 de los listados están vigentes.
+
+<!-- review:begin co-lf-20261225-metronidazol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Metronidazol los datos contienen 20 registro(s): 18 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 4 |
+| Forma farmacéutica | OVULO | 4 |
+| Forma farmacéutica | CAPSULA DURA | 4 |
+| Forma farmacéutica | CREMA VAGINAL | 2 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 1 |
+| Titular del registro | PATMAR S.A. | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | COLMED LTDA | 1 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S | 1 |
+| Titular del registro | LABORATORIOS BUSSIE S.A | 1 |
+| Titular del registro | LABORATORIOS BAGO DE COLOMBIA S.A.S. | 1 |
+| Titular del registro | otros 11 valor(es) | 11 |
+| Descripción ATC | METRONIDAZOL | 10 |
+| Descripción ATC | COMBINACIONES DE IMIDAZOL DERIVADOS | 5 |
+| Descripción ATC | NISTATINA COMBINACIONES | 2 |
+| Descripción ATC | NIFUROXAZIDA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-metronidazol-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -122,12 +170,14 @@ La predicción no cuenta con ensayos clínicos ni con estudios que evalúen el m
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: metronidazole prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49360d6f-c8b3-420e-af75-154cf7b05255) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -105,6 +105,31 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-codeine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Codeine los datos contienen 20 registro(s): 14 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 12 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 2 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 2 |
+| Titular del registro | NOVAMED S.A.S. | 1 |
+| Titular del registro | C.I. FARMACAPSULAS S.A.S. | 1 |
+| Titular del registro | SALUS PHARMA LABS S.A.S. | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | CODEINA Y PARACETAMOL | 6 |
+| Descripción ATC | CODEINA COMBINACIONES EXCL. SICOLEPTICOS | 5 |
+| Descripción ATC | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 14 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-codeine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas en el grafo de conocimiento** (relaciones fármaco-enfermedad del modelo, no texto de prospecto):
@@ -159,6 +184,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "El único producto registrado en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: codeine sulfate prescribing information, Lannett Company, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5819bdf7-300e-45b8-8f3a-447b53656293) |
 | 2026-12-01 | «un producto (ALGIMIDE)» → varios productos, en su mayoría con paracetamol | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 14 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

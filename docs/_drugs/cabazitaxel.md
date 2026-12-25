@@ -81,6 +81,20 @@ Actualmente no hay ensayos clínicos relacionados registrados en los datos compi
 | [30521787](https://pubmed.ncbi.nlm.nih.gov/30521787/) | 2019 | Preclínico | Chem Phys Lipids | Liposferas con cabazitaxel y timoquinona como combinación sinérgica |
 | [33360926](https://pubmed.ncbi.nlm.nih.gov/33360926/) | 2021 | Preclínico | Colloids Surf B | Vehículos lipídicos nanoestructurados con cabazitaxel frente a líneas celulares de mama |
 
+<!-- review:begin co-lt-20261225-cabazitaxel-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Cabazitaxel como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06353386](https://clinicaltrials.gov/study/NCT06353386) | Substudy 01A: Safety and Efficacy of Opevesostat (MK-5684)-Based Treatment Combinations or Opevesostat Alone in Participants With Metastatic Castratio… | Phase 1/2 | Active Not Recruiting | 220 | FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0406) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 0402) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0400) y 2 centro(s) más | 2024-05-20 – 2029-01-15 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-cabazitaxel-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -113,6 +127,30 @@ Se muestran 5 de 7 registros sanitarios de este principio activo en los datos de
 | Items de Monitoreo | Hemograma con diferencial, función hepática y renal, bilirrubina |
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
 
+<!-- review:begin co-lf-20261225-cabazitaxel-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Cabazitaxel los datos contienen 7 registro(s): 7 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 4 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 2 |
+| Forma farmacéutica | SOLUCIÓN PARA INFUSIÓN | 1 |
+| Titular del registro | SANOFI-AVENTIS DE COLOMBIA S.A. | 1 |
+| Titular del registro | DR. REDDYS LABORATORIES LIMITED | 1 |
+| Titular del registro | MSN LABORATORIES PRIVATE LIMITED | 1 |
+| Titular del registro | HETERO LABS LIMITED | 1 |
+| Titular del registro | HB HUMAN BIOSCIENCE S.A.S. | 1 |
+| Titular del registro | ADVANOV PHARMA PVT. LTD | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | CABAZITAXEL | 7 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 7 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-cabazitaxel-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 100 interacciones. Entre las de mayor gravedad figuran deferiprona y lexidronam de samario (153Sm) (Mayor). Entre las moderadas están aprepitant, claritromicina, clotrimazol, metronidazol, miconazol, rosuvastatina, simvastatina, ticagrelor, cobicistat y deferasirox. Varias reflejan la vía metabólica CYP3A4.
@@ -142,6 +180,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
 | 2026-11-24 | Eliminado: "Se registran 5 registros sanitarios (la lista puede ser parcial)." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 7 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

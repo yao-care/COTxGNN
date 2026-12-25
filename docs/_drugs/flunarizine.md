@@ -85,6 +85,26 @@ Se muestran los 4 registros sanitarios de este principio activo en los datos del
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-flunarizine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Flunarizine los datos contienen 4 registro(s): 4 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 3 |
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Titular del registro | PENTACOOP S.A. | 1 |
+| Titular del registro | PATMAR S.A. | 1 |
+| Titular del registro | MEMPHIS PRODUCTS S.A. | 1 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Descripción ATC | FLUNARIZINA | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 4 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-flunarizine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones farmacológicas:** se registraron 4 entradas de farmacología, correspondientes a interacciones con dianas y no con otros fármacos: receptor de dopamina D2 y canales de calcio Cav3.1, Cav3.2 y Cav3.3. Se recomienda revisar posibles interacciones con depresores del sistema nervioso central y con otros antimigrañosos.
@@ -93,6 +113,18 @@ Se muestran los 4 registros sanitarios de este principio activo en los datos del
 No se dispone de advertencias ni contraindicaciones del prospecto aprobado; consultar el prospecto para esa información.
 
 ---
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 4 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

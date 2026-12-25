@@ -71,6 +71,26 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 |------|-----|------|------|---------|
 | [24368192](https://pubmed.ncbi.nlm.nih.gov/24368192/) | 2014 | Preclínico/Revisión | Pharmacological Research | Avosentán (antagonista de endotelina) protege contra la nefropatía hipertensiva en ratas transgénicas con dosis que no causan retención de líquidos. No evalúa valsartán directamente. |
 
+<!-- review:begin co-lt-20261225-valsartan-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Valsartan como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04023227](https://clinicaltrials.gov/study/NCT04023227) | Efficacy and Safety of Sacubitril/Valsartan Compared With Enalapril on Morbidity, Mortality, and NT-proBNP Change in Patients With CCC | Phase 4 | Completed | 922 | Novartis Investigative Site | 2019-12-10 – 2025-03-31 |
+| [NCT00097786](https://clinicaltrials.gov/study/NCT00097786) | Long-term Study of Nateglinide+Valsartan to Prevent or Delay Type II Diabetes Mellitus and Cardiovascular Complications | Phase 3 | Completed | 9306 | Investigative Site | 2002-01 – 2009-10 |
+| [NCT02924727](https://clinicaltrials.gov/study/NCT02924727) | Prospective ARNI vs ACE Inhibitor Trial to DetermIne Superiority in Reducing Heart Failure Events After MI | Phase 3 | Completed | 5669 | Novartis Investigative Site | 2016-12-09 – 2021-02-26 |
+| [NCT01920711](https://clinicaltrials.gov/study/NCT01920711) | Efficacy and Safety of LCZ696 Compared to Valsartan, on Morbidity and Mortality in Heart Failure Patients With Preserved Ejection Fraction | Phase 3 | Completed | 4822 | Novartis Investigative Site | 2014-07-18 – 2019-06-07 |
+| [NCT03066804](https://clinicaltrials.gov/study/NCT03066804) | A Randomized, Double-blind Controlled Study Comparing LCZ696 to Medical Therapy for Comorbidities in HFpEF Patients | Phase 3 | Completed | 2572 | Novartis Investigative Site | 2017-08-22 – 2019-10-28 |
+| [NCT01365481](https://clinicaltrials.gov/study/NCT01365481) | Safety and Tolerability of Valsartan in Children 6 to 17 Years of Age | Phase 3 | Completed | 150 | Novartis Investigative Site | 2011-08 – 2015-09 |
+| [NCT01850160](https://clinicaltrials.gov/study/NCT01850160) | Efficacy/Safety Study of Valsartan and Chlorthalidone Conjugate Treatment Compared to Simple Treatment for Hypertension | Phase 3 | Completed | 124 | MedPlus · Centro de Diagnostico Cardiologico · Fundacion Cardiomet Cequin | 2013-04 – 2015-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 7 registros; la tabla muestra 7, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-valsartan-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -86,6 +106,33 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-valsartan-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Valsartan los datos contienen 20 registro(s): 15 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 10 |
+| Forma farmacéutica | CAPSULA DURA | 3 |
+| Forma farmacéutica | TABLETA CON RECUBRIMIENTO ENTÉRICO | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | NOVARTIS PHARMA A.G. | 3 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 2 |
+| Titular del registro | NOVARTISPHARMAA.G. | 2 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 1 |
+| Titular del registro | GENFAR S.A | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | VALSARTAN | 8 |
+| Descripción ATC | VALSARTAN Y DIURETICOS | 4 |
+| Descripción ATC | VALSARTÁN Y AMLODIPINO | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 15 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-valsartan-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -130,6 +177,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Diovan (valsartan) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213) |
 | 2026-12-01 | „confirmar si existe algún producto vigente“ → confirmar el estado actual; Resumen rápido y tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 15 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 7 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,20 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [39567876](https://pubmed.ncbi.nlm.nih.gov/39567876/) | 2025 | Reporte de caso (inferido del título) | The Annals of Otology, Rhinology, and Laryngology | Tratamiento empírico con ceftazidima y cefazolina en el síndrome de Gradenigo pediátrico, una complicación rara de la otitis media aguda. Al ser una combinación, el efecto no puede atribuirse solo a la cefazolina. |
 | [3742953](https://pubmed.ncbi.nlm.nih.gov/3742953/) | 1986 | Reporte de caso y revisión | Clinical Pharmacy | Trata sobre el manejo del síndrome de Stevens-Johnson en una niña que había tenido otitis media. El fragmento disponible no muestra relación con la eficacia de la cefazolina. |
 
+<!-- review:begin co-lt-20261225-cefazolina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Cefazolina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00108433](https://clinicaltrials.gov/study/NCT00108433) | Linezolid in the Treatment of Hemodialysis Patients With Catheter-Related Gram-Positive Bloodstream Infections | Phase 3 | Terminated | 61 | Pfizer Investigational Site | 2005-09 – 2006-09 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-cefazolina-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -97,6 +111,28 @@ Se muestran 5 de 8 registros sanitarios de este principio activo en los datos de
 <!-- licenses:end -->
 
 La cefazolina está comercializada en Colombia como producto de un solo principio activo, con registros vigentes. La forma farmacéutica es polvo estéril para reconstituir a solución inyectable.
+
+<!-- review:begin co-lf-20261225-cefazolina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Cefazolina los datos contienen 8 registro(s): 8 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | POLVO ESTERIL PARA RECONSTITUIR A SOLUCION INYECTABLE | 8 |
+| Titular del registro | NCPC HEBEI HUANIM PHARMACEUTICAL CO LTD | 1 |
+| Titular del registro | BIOSELECT S.A.C.I. | 1 |
+| Titular del registro | ANTIBIOTICOS DA COLOMBIA S.A.S | 1 |
+| Titular del registro | FARMALOGICA S.A. | 1 |
+| Titular del registro | NORSTRAY NUART S.A.S | 1 |
+| Titular del registro | VICARFARMACEUTICA S.A. | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | CEFAZOLINA | 8 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 8 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-cefazolina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -120,12 +156,14 @@ El puntaje del modelo es alto, pero no hay ensayos clínicos ni estudios que eva
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Cefazolin (cefazolin sodium) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91a8d13-99a0-4d87-88dc-71cbd37922b4) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 8 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

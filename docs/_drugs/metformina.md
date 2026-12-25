@@ -71,6 +71,31 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-metformina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Metformina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01528254](https://clinicaltrials.gov/study/NCT01528254) | VERIFY:A Study to Compare Combination Regimen With Vildagliptin & Metformin Versus Metformin in Treatment-naïve Patients With Type 2 Diabetes Mellitus | Phase 4 | Completed | 2004 | Novartis Investigative Site | 2012-03-30 – 2019-04-04 |
+| [NCT00751114](https://clinicaltrials.gov/study/NCT00751114) | Evaluation of Insulin Glargine Versus Sitagliptin in Insulin-naive Patients | Phase 4 | Completed | 515 | Sanofi-Aventis Administrative Office | 2008-11 – 2011-07 |
+| [NCT02007278](https://clinicaltrials.gov/study/NCT02007278) | Glycemic Excursions in Type 2 Diabetic Patients With Vildagliptin and Metformin Versus Vildagliptin and Glimepiride | Phase 4 | Completed | 40 | Novartis Investigative Site | 2014-01-03 – 2016-02-22 |
+| [NCT01106677](https://clinicaltrials.gov/study/NCT01106677) | The CANTATA-D Trial (CANagliflozin Treatment and Trial Analysis - DPP-4 Inhibitor Comparator Trial) | Phase 3 | Completed | 1284 | Barranquilla · Bogotá · Medellín | 2010-05 – 2012-05 |
+| [NCT00707031](https://clinicaltrials.gov/study/NCT00707031) | GLP-1 Receptor Agonist Lixisenatide Versus Exenatide in Patients With Type 2 Diabetes for Glycemic Control and Safety Evaluation, on Top of Metformin | Phase 3 | Completed | 639 | Sanofi-Aventis Administrative Office | 2008-06 – 2010-11 |
+| [NCT01459809](https://clinicaltrials.gov/study/NCT01459809) | Efficacy and Safety Comparison of Metformin/Glimepiride Combination Versus Each Compound Alone in New Diagnosed Type 2 Diabetes Patients | Phase 3 | Completed | 538 | Investigational Site Number 17003 · Investigational Site Number 170001 | 2012-02 – 2014-01 |
+| [NCT00570739](https://clinicaltrials.gov/study/NCT00570739) | Effects of Metformin Hydrochloride (HCl) in Combination With Colesevelam HCl, Compared to Metformin HCl Alone, in Patients With Type 2 Diabetes Mellit… | Phase 3 | Completed | 502 | Barranquilla · Bogota · Bucaramanga | 2007-11 – 2009-05 |
+| [NCT00763451](https://clinicaltrials.gov/study/NCT00763451) | GLP-1 Receptor Agonist Lixisenatide in Patients With Type 2 Diabetes for Glycemic Control and Safety Evaluation, on Top of Metformin | Phase 3 | Completed | 484 | Sanofi-Aventis Administrative Office | 2008-09 – 2011-01 |
+| [NCT00975286](https://clinicaltrials.gov/study/NCT00975286) | 24-week Treatment With Lixisenatide in Type 2 Diabetes Insufficiently Controlled With Metformin and Insulin Glargine | Phase 3 | Completed | 446 | Sanofi-Aventis Investigational Site Number 170204 · Sanofi-Aventis Investigational Site Number 170201 · Sanofi-Aventis Investigational Site Number 170202 | 2009-10 – 2011-08 |
+| [NCT00960076](https://clinicaltrials.gov/study/NCT00960076) | An 18 Week Efficacy and Safety Study of Saxagliptin and Metformin XR Combination in Subjects With Type 2 Diabetes | Phase 3 | Completed | 282 | Research Site | 2009-08 – 2010-10 |
+| [NCT03429543](https://clinicaltrials.gov/study/NCT03429543) | Diabetes Study of Linagliptin and Empagliflozin in Children and Adolescents (DINAMO)TM | Phase 3 | Completed | 175 | Centro de Diabetes Cardiovascular IPS · Dexa-Diab IPS | 2018-03-20 – 2023-05-31 |
+| [NCT04029480](https://clinicaltrials.gov/study/NCT04029480) | Ertugliflozin Type 2 Diabetes Mellitus (T2DM) Pediatric Study (MK-8835/PF-04971729) (MK-8835-059) | Phase 3 | Completed | 166 | Centro De Diabetes Cardiovascular IPS Ltda ( Site 0101) · MedPlus Medicina Prepagada S.A. ( Site 0102) | 2019-10-08 – 2025-04-11 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 14 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-metformina-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -88,6 +113,34 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 Metformina figura como **comercializada** en Colombia. Las presentaciones son tabletas orales: recubiertas, cubiertas con película, de liberación prolongada y simples.
+
+<!-- review:begin co-lf-20261225-metformina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Metformina los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 7 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 6 |
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 5 |
+| Forma farmacéutica | TABLETA | 1 |
+| Titular del registro | MERCK S.A. | 5 |
+| Titular del registro | SANOFI-AVENTIS DE COLOMBIA S.A. | 3 |
+| Titular del registro | LABORATORIOS SILANES S.A. DE C.V. | 3 |
+| Titular del registro | MERCK SHARP & DOHME LLC | 2 |
+| Titular del registro | ANGLOPHARMA S.A. | 1 |
+| Titular del registro | COLMED LTDA | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | METFORMINA | 8 |
+| Descripción ATC | METFORMINA Y SULFONILUREAS | 7 |
+| Descripción ATC | METFORMINA / VILDAGLIPTINA | 3 |
+| Descripción ATC | METFORMINA Y SITAGLIPTINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-metformina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -110,12 +163,14 @@ La predicción se basa solo en el modelo (nivel L5), sin ensayos clínicos ni pu
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Metformin Hydrochloride Extended Release (metformin hydrochloride) prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=14f3091c-f243-4364-b433-727c7d4ef8d5) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

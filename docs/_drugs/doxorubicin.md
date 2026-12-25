@@ -94,6 +94,31 @@ Se muestran los ensayos más relevantes (hasta 10). Los que no tienen valoració
 | [1833556](https://pubmed.ncbi.nlm.nih.gov/1833556/) | 1991 | Análisis de intensidad de dosis | J Natl Cancer Inst | Influencia de la intensidad de dosis de doxorrubicina en la respuesta y el desenlace en sarcoma de Ewing y osteosarcoma |
 | [30231396](https://pubmed.ncbi.nlm.nih.gov/30231396/) | 2018 | Revisión | ASCO Educ Book | Predicción y prevención de la cardiotoxicidad por antraciclinas |
 
+<!-- review:begin co-lt-20261225-doxorubicin-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Doxorubicin como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01358877](https://clinicaltrials.gov/study/NCT01358877) | A Study of Pertuzumab in Addition to Chemotherapy and Trastuzumab as Adjuvant Therapy in Participants With Human Epidermal Growth Receptor 2 (HER2)-Po… | Phase 3 | Completed | 4804 | Fundacion Cardioinfantil · Inst. Nacional de Cancerologia · Hospital Pablo Tobon Uribe y 1 centro(s) más | 2011-11-08 – 2024-11-28 |
+| [NCT00312208](https://clinicaltrials.gov/study/NCT00312208) | Docetaxel in Breast Cancer | Phase 3 | Completed | 3299 | Sanofi-Aventis | 2001-11 – 2013-10 |
+| [NCT00021255](https://clinicaltrials.gov/study/NCT00021255) | Combination Chemotherapy With or Without Trastuzumab in Treating Women With Breast Cancer | Phase 3 | Completed | 3222 | Sanofi-Aventis Administrative Office | 2001-04 – 2014-12 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Promotora Médica Las Américas S.A. ( Site 6302) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 6311) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 6309) y 3 centro(s) más | 2025-06-30 – 2034-12-29 |
+| [NCT01966471](https://clinicaltrials.gov/study/NCT01966471) | A Study of Trastuzumab Emtansine (Kadcyla) Plus Pertuzumab (Perjeta) Following Anthracyclines in Comparison With Trastuzumab (Herceptin) Plus Pertuzum… | Phase 3 | Completed | 1846 | Oncomedica S.A. | 2014-01-31 – 2021-06-04 |
+| [NCT01287741](https://clinicaltrials.gov/study/NCT01287741) | A Study of Obinutuzumab in Combination With CHOP Chemotherapy Versus Rituximab With CHOP in Participants With CD20-Positive Diffuse Large B-Cell Lymph… | Phase 3 | Terminated | 1418 | Fundacion Cardioinfantil · Organizacion Sanitas Internacional · FOSCAL | 2011-07-26 – 2018-01-31 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0506) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0507) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0501) y 2 centro(s) más | 2024-04-14 – 2032-06-11 |
+| [NCT03725059](https://clinicaltrials.gov/study/NCT03725059) | Study of Pembrolizumab (MK-3475) Versus Placebo in Combination With Neoadjuvant Chemotherapy & Adjuvant Endocrine Therapy in the Treatment of Early-St… | Phase 3 | Active Not Recruiting | 1240 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0405) · Rodrigo Botero SAS ( Site 0407) · Clinica de la Costa S.A.S. ( Site 0400) y 4 centro(s) más | 2018-12-27 – 2031-01-24 |
+| [NCT03036488](https://clinicaltrials.gov/study/NCT03036488) | Study of Pembrolizumab (MK-3475) Plus Chemotherapy vs Placebo Plus Chemotherapy as Neoadjuvant Therapy and Pembrolizumab vs Placebo as Adjuvant Therap… | Phase 3 | Completed | 1174 | Oncomedica S.A. ( Site 0404) · Oncologos del Occidente S.A. ( Site 0405) · Hospital Universitario San Ignacio ( Site 0401) y 3 centro(s) más | 2017-03-07 – 2025-10-14 |
+| [NCT06717347](https://clinicaltrials.gov/study/NCT06717347) | A Study to Evaluate Zilovertamab Vedotin (MK-2140) Combination With Rituximab Plus Cyclophosphamide, Doxorubicin, and Prednisone (R-CHP) Versus Rituxi… | Phase 3 | Recruiting | 1046 | Hospital Pablo Tobon Uribe ( Site 0604) · Hospital Universitario San Ignacio ( Site 0607) · IMAT S.A.S ( Site 0603) y 2 centro(s) más | 2025-01-27 – 2032-03-29 |
+| [NCT07060807](https://clinicaltrials.gov/study/NCT07060807) | A Clinical Study of Patritumab Deruxtecan to Treat Breast Cancer (MK-1022-016) | Phase 3 | Recruiting | 1000 | Promotora Médica Las Américas S.A. ( Site 0503) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0502) · Instituto Nacional De Cancerologia ( Site 0504) y 2 centro(s) más | 2025-07-21 – 2033-07-14 |
+| [NCT04824092](https://clinicaltrials.gov/study/NCT04824092) | Tafasitamab + Lenalidomide + R-CHOP Versus R-CHOP in Newly Diagnosed High-intermediate and High Risk DLBCL Patients | Phase 3 | Active Not Recruiting | 899 | MorphoSys Research Site | 2021-05-11 – 2027-11-01 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 19 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-doxorubicin-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -126,6 +151,30 @@ Se muestran 5 de 14 registros sanitarios de este principio activo en los datos d
 | Items de Monitoreo | Hemograma con diferencial, función hepática y renal, función cardíaca (fracción de eyección), dosis acumulada |
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
 
+<!-- review:begin co-lf-20261225-doxorubicin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Doxorubicin los datos contienen 14 registro(s): 9 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 4 |
+| Forma farmacéutica | SUSPENSION INYECTABLE | 3 |
+| Forma farmacéutica | POLVO LIOFILIZADO PARA RECONSTITUIR A SOLUCION INYECTABLE | 2 |
+| Titular del registro | FARMACEUTICA PARAGUAYA S.A. | 1 |
+| Titular del registro | AL PHARMA S.A.S | 1 |
+| Titular del registro | FRESENIUS KABI ONCOLOGY LIMITED | 1 |
+| Titular del registro | BLAU FARMACÉUTICA COLOMBIA S.A.S. | 1 |
+| Titular del registro | VEROS HEALTH S.A.S. | 1 |
+| Titular del registro | SEVEN PHARMA COLOMBIA S.A.S. | 1 |
+| Titular del registro | otros 3 valor(es) | 3 |
+| Descripción ATC | DOXORUBICINA | 9 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 9 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-doxorubicin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registraron 665 interacciones. Entre las de nivel mayor figuran dolasetrón, cisaprida y papaverina. Hay muchas de nivel moderado, entre ellas ondansetrón, granisetrón, palonosetrón, aprepitant, dexametasona, claritromicina, levofloxacino y famotidina.
@@ -155,6 +204,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Los datos pueden ser parciales." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 9 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

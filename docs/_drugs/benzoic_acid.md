@@ -101,6 +101,31 @@ Se muestran los 5 registros sanitarios de este principio activo en los datos del
 
 ---
 
+<!-- review:begin co-lf-20261225-benzoic_acid-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Benzoic Acid los datos contienen 5 registro(s): 5 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION TOPICA | 4 |
+| Forma farmacéutica | UNGUENTO TOPICO | 1 |
+| Titular del registro | LABORATORIOS INCOBRA S.A. | 1 |
+| Titular del registro | INVERSIONES COMERFAR LTDA. | 1 |
+| Titular del registro | FD SAN JORGE S.A.S | 1 |
+| Titular del registro | COOPERATIVA MULTIACTIVA DE PRODUCCIÓN DISTRIBUCIÓN. COMERCIALIZACIÓN Y SERVICIOS FARMACOOP -FARMACOOP- | 1 |
+| Titular del registro | TECNOFAR TQ S.A.S | 1 |
+| Descripción ATC | ACIDO SALICILICO. ACIDO BENZOICO | 1 |
+| Descripción ATC | VARIAS COMBINACIONES | 1 |
+| Descripción ATC | AMINOBENZOICO ACIDO | 1 |
+| Descripción ATC | ÄCIDO SALICILICO. ÁCIDO BENZOICO. RESORCINOL | 1 |
+| Descripción ATC | otros 1 valor(es) | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 5 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-benzoic_acid-1 -->
+
 ## Consideraciones de Seguridad
 
 No se dispone de advertencias ni contraindicaciones de prospecto ni de interacciones farmacológicas registradas. Consultar el prospecto para información de seguridad.
@@ -146,6 +171,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "los registros sanitarios en Colombia están cancelados y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 5 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

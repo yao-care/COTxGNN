@@ -111,6 +111,36 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-clotrimazole-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Clotrimazole los datos contienen 20 registro(s): 20 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CREMA TOPICA | 9 |
+| Forma farmacéutica | CREMA VAGINAL | 5 |
+| Forma farmacéutica | OVULO | 2 |
+| Forma farmacéutica | SOLUCION TOPICA | 2 |
+| Forma farmacéutica | TABLETA VAGINAL | 1 |
+| Forma farmacéutica | CAPSULA BLANDA | 1 |
+| Titular del registro | GENFAR S.A | 2 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 2 |
+| Titular del registro | ANGLOPHARMA S.A. | 2 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S. | 2 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S | 1 |
+| Titular del registro | GENFAR S.A. | 1 |
+| Titular del registro | otros 10 valor(es) | 10 |
+| Descripción ATC | CLOTRIMAZOL | 16 |
+| Descripción ATC | BETAMETASONA Y ANTIBIOTICOS | 2 |
+| Descripción ATC | COMBINACIONES DE IMIDAZOL DERIVADOS | 1 |
+| Descripción ATC | DEXAMETASONA Y ANTIBIOTICOS | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 20 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-clotrimazole-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (relaciones fármaco-enfermedad de la base TxGNN/PrimeKG, no texto de prospecto): insuficiencia suprarrenal, enfermedad de Addison, atrofia cutánea, telangiectasia, enfermedad capilar, telangiectasia hemorrágica hereditaria, enfermedad vascular periférica, claudicación intermitente y enfermedad arterial periférica. Varias de estas señales probablemente se relacionan con los corticoides presentes en productos combinados y deben verificarse antes de sacar conclusiones.
@@ -160,6 +190,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "dado que los registros están cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: clotrimazole prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=980736aa-751a-4642-ab85-a309435fd02f) |
 | 2026-12-01 | Indicación Original: MOMETASONE y MUPIROCINA eran la ATC de un solo producto combinado | Corregido | [INVIMA Código Único de Medicamentos (datos.gov.co; datos de 2026-03 y estado vigente), campo descripcionatc](https://www.datos.gov.co/Salud-y-Protecci-n-Social/C-digo-nico-de-Medicamentos-Vigentes/i7cb-raxc) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 20 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

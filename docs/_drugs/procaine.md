@@ -103,6 +103,29 @@ Se muestran 5 de 7 registros sanitarios de este principio activo en los datos de
 
 ---
 
+<!-- review:begin co-lf-20261225-procaine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Procaine los datos contienen 7 registro(s): 7 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 6 |
+| Forma farmacéutica | CAPSULA BLANDA | 1 |
+| Titular del registro | DENOVA PHARMACEUTICAL SAS | 2 |
+| Titular del registro | PROCAPS S.A. | 1 |
+| Titular del registro | MAGNOFARMA S.A.S. | 1 |
+| Titular del registro | PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICANEW STETIC S.A. | 1 |
+| Titular del registro | ARMESSO SAS | 1 |
+| Titular del registro | HOMEOPATIA Y VIDA PHARMALAB S.A.S | 1 |
+| Descripción ATC | PROCAINA | 6 |
+| Descripción ATC | MULTIVITAMINAS MAS HIERRO | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 7 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-procaine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones señaladas por el grafo de conocimiento (no provienen del prospecto):** síndrome de QT largo (incluida la forma familiar), torsades de pointes, bloqueo auriculoventricular, enfermedad cardiovascular y cardíaca, enfermedad renal, enfermedad hepática, enfermedad de la vesícula biliar, trombocitopenia, lupus eritematoso sistémico, deficiencia de potasio, trastornos hipotensivos, miastenia gravis y enfermedad de la unión neuromuscular, deficiencia de butirilcolinesterasa, agranulocitosis y neutropenias (incluidas formas congénitas), colitis por *Clostridium difficile* y enterocolitis necrosante perinatal.
@@ -152,6 +175,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «Además, no existen ensayos clínicos, el único registro sanit…» → «Además, no existen ensayos clínicos y faltan datos de seguri…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "Verificar la situación regulatoria: no hay registros vigentes en Colombia, por lo que cualquier uso requeriría un nuevo registro o una vía a" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [ChEMBL CHEMBL1200841 (procaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200841) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 7 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

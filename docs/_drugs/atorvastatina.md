@@ -95,6 +95,22 @@ Se muestran 10 de las 20 publicaciones, priorizando ensayos aleatorizados.
 | [32028327](https://pubmed.ncbi.nlm.nih.gov/32028327/) | 2020 | Ensayo farmacocinético | AIDS | La edad no modifica la magnitud de las interacciones entre atorvastatina y darunavir potenciado en personas mayores de 55 años con VIH |
 | [10449305](https://pubmed.ncbi.nlm.nih.gov/10449305/) | 1999 | Estudio clínico | AIDS | Uso de atorvastatina en la hiperlipidemia asociada a inhibidores de proteasa |
 
+<!-- review:begin co-lt-20261225-atorvastatina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Atorvastatina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00645151](https://clinicaltrials.gov/study/NCT00645151) | A Study Of The Efficacy Of Atorvastatin In Lowering Cholesterol In Latin American Patients With High Cholesterol | Phase 4 | Completed | 512 | Pfizer Investigational Site | 2004-04 – 2005-02 |
+| [NCT02662569](https://clinicaltrials.gov/study/NCT02662569) | Safety and Efficacy of Evolocumab in Combination With Statin Therapy in Adults With Diabetes and Hyperlipidemia or Mixed Dyslipidemia | Phase 3 | Completed | 986 | Research Site | 2016-04-14 – 2017-12-06 |
+| [NCT03127631](https://clinicaltrials.gov/study/NCT03127631) | A Study for Cardiovascular and Lifestyle Risk Factors in Prostate Cancer Patients | N/A | Active Not Recruiting | 5000 | Hospital Universitario San Ignacio · FOSCAL · Fundacio Valle de Lili | 2015-10-21 – 2026-12-31 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-atorvastatina-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -118,6 +134,31 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- review:end co-lic-20261124b-atorvastatina-1 -->
 
 Atorvastatina figura como **comercializada** en Colombia. Las presentaciones son orales: tabletas, tabletas recubiertas y tabletas cubiertas con película.
+
+<!-- review:begin co-lf-20261225-atorvastatina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Atorvastatina los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 12 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 5 |
+| Forma farmacéutica | TABLETA | 2 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 3 |
+| Titular del registro | ASPEN COLOMBIANA S.A.S | 2 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 2 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 2 |
+| Titular del registro | LABORATORIOS MK S.A.S. | 1 |
+| Titular del registro | PROCAPS S.A. | 1 |
+| Titular del registro | otros 8 valor(es) | 8 |
+| Descripción ATC | ATORVASTATIN | 16 |
+| Descripción ATC | ATORVASTATINA Y EZETIMIBE | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-atorvastatina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -151,6 +192,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y el registro regulatorio colombiano muestra 0 licencias" | Ya no aparece tras regenerar el informe (2026-11-16: el informe se regeneró en noviembre de 2026 y ya no contiene esta afirmación; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Lipitor (atorvastatin calcium) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a60cc18b-0631-4cf0-b021-9f52224ece65) |
 | 2026-11-24 | Eliminado: "La lista de registros puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

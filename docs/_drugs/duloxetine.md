@@ -121,6 +121,31 @@ Se muestran 5 de 11 registros sanitarios de este principio activo en los datos d
 
 ---
 
+<!-- review:begin co-lf-20261225-duloxetine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Duloxetine los datos contienen 11 registro(s): 10 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 4 |
+| Forma farmacéutica | CAPSULA CON CUBIERTA ENTERICA | 4 |
+| Forma farmacéutica | TABLETA CON CUBIERTA ENTERICA CON PELICULA | 1 |
+| Forma farmacéutica | TABLETA DE LIBERACION RETARDADA | 1 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S. | 2 |
+| Titular del registro | LABORATORIOS BUSSIÉ S.A. | 2 |
+| Titular del registro | HETERO LABS LIMITED | 2 |
+| Titular del registro | LABORATORIOS LEGRAND S.A. | 1 |
+| Titular del registro | ALKEM LABORATORIES LTD | 1 |
+| Titular del registro | MOMENTA FARMACEUTICA S.A.S. | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | DULOXETINA | 10 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 10 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-duloxetine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones y condiciones de riesgo (según el grafo de conocimiento, no el prospecto):** hipertensión, hipotensión ortostática, atrofia multisistémica, síndrome de taquicardia postural ortostática, epilepsia, trastorno bipolar y trastornos afectivos mayores, enfermedad hepática (cirrosis, hígado graso, hepatitis), enfermedad de la vesícula biliar, hiperglucemia, abuso/dependencia de sustancias, trastornos de la coagulación, glaucoma de ángulo cerrado, síndrome neuroléptico maligno, síndrome de secreción inadecuada de ADH (incluida la forma nefrogénica) y síndrome serotoninérgico.
@@ -162,6 +187,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, los dos registros sanitarios colombianos están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-12 | Número de registros vigentes: 2 → 10 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 10 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

@@ -94,6 +94,34 @@ Se muestran 5 de 19 registros sanitarios de este principio activo en los datos d
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-triptofano-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Triptofano los datos contienen 19 registro(s): 17 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 7 |
+| Forma farmacéutica | EMULSION INYECTABLE | 6 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 2 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 1 |
+| Titular del registro | LABORATORIOS BAXTER S.A. | 6 |
+| Titular del registro | FRESENIUS KABI DEUTSCHLAND GMBH | 3 |
+| Titular del registro | B. BRAUN MELSUNGEN A.G. | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 2 |
+| Titular del registro | RPG LIFE SCIENCES LIMITED | 1 |
+| Titular del registro | FRESENIUS KABI AB | 1 |
+| Titular del registro | otros 2 valor(es) | 2 |
+| Descripción ATC | AMINOACIDOS | 11 |
+| Descripción ATC | COMBINACIONES | 5 |
+| Descripción ATC | AMINOÁCIDOS ESENCIALES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 17 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-triptofano-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Calidad del producto**: el brote de síndrome de eosinofilia-mialgia de 1989-1990 se asoció con L-triptófano contaminado, por lo que la calidad y la pureza del producto son una salvaguarda crítica.
@@ -113,6 +141,19 @@ Aunque el puntaje de TxGNN es alto (0,9972) y existen dos estudios clínicos his
 - Advertencias y contraindicaciones del prospecto de INVIMA
 - Ensayos controlados modernos que evalúen triptófano en síndrome de piernas inquietas
 - Plan de control de calidad y pureza del producto, y de seguridad para el uso concomitante con fármacos serotoninérgicos
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 17 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

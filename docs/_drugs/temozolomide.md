@@ -73,6 +73,21 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 | [42760727](https://pubmed.ncbi.nlm.nih.gov/42760727/) | 2026 | Reporte de caso | Medicine | Carcinoma NUT nasal con respuestas repetidas a tratamiento multimodal con radioterapia; no estudia directamente la neoplasia de la cauda equina |
 | [18706663](https://pubmed.ncbi.nlm.nih.gov/18706663/) | 2009 | Reporte de caso | Neuro-Chirurgie | Criptococosis neuromeníngea atípica en un niño inmunocomprometido tratado por glioma pontino; no evalúa eficacia en esta indicación |
 
+<!-- review:begin co-lt-20261225-temozolomide-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Temozolomide como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01480479](https://clinicaltrials.gov/study/NCT01480479) | Phase III Study of Rindopepimut/GM-CSF in Patients With Newly Diagnosed Glioblastoma | Phase 3 | Completed | 745 | Fundacion Santa Fe | 2011-11 – 2016-11 |
+| [NCT02573324](https://clinicaltrials.gov/study/NCT02573324) | A Study of ABT-414 in Participants With Newly Diagnosed Glioblastoma (GBM) With Epidermal Growth Factor Receptor (EGFR) Amplification | Phase 3 | Completed | 691 | Hospital Pablo Tobon Uribe /ID# 143780 · Administradora del Country_S.A-Clinica Del Country /ID# 143881 · Instituto Medico de Alta Tecnologia Oncomédica S.A /ID# 147223 y 2 centro(s) más | 2015-01-04 – 2022-04-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-temozolomide-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -105,6 +120,28 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 | Items de Monitoreo | Hemograma completo con diferencial, función hepática y renal |
 | Protección en Manejo | Debe seguir las regulaciones de manejo de fármacos citotóxicos |
 
+<!-- review:begin co-lf-20261225-temozolomide-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Temozolomide los datos contienen 20 registro(s): 14 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 14 |
+| Titular del registro | MERCK SHARP & DOHME LLC | 2 |
+| Titular del registro | MONTE VERDE S.A. | 2 |
+| Titular del registro | SUN PHARMACEUTICAL INDUSTRIES LTD. | 2 |
+| Titular del registro | EUROFARMA COLOMBIA S.A.S. | 2 |
+| Titular del registro | ASOFARMA S.A.I Y C. | 1 |
+| Titular del registro | SUN PHARMACEUTICALS INSDUSTRIES LIMITED | 1 |
+| Titular del registro | otros 4 valor(es) | 4 |
+| Descripción ATC | TEMOZOLOMIDA | 14 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 14 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-temozolomide-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Relaciones de contraindicación registradas en el grafo de conocimiento** (no provienen del texto del prospecto): insuficiencia hepática, trombocitopenia, neutropenia, agranulocitosis, anemia, anemia macrocítica, neumocistosis, pancitopenia, linfopenia, síndrome mielodisplásico, anemia aplásica idiopática y anemia aplásica.
@@ -135,6 +172,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Temodar (temozolomide) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046a9011-3911-4d3f-a15f-fbb56d5aad56) |
 | 2026-11-24 | Eliminado: "La lista puede ser parcial." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 14 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

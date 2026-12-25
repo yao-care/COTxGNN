@@ -91,6 +91,32 @@ Se muestran 5 de 12 registros sanitarios de este principio activo en los datos d
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-norfloxacin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Norfloxacin los datos contienen 12 registro(s): 11 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 6 |
+| Forma farmacéutica | TABLETA | 2 |
+| Forma farmacéutica | CAPSULA DURA | 2 |
+| Forma farmacéutica | TABLETA CUBIERTA (GRAGEA) | 1 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 1 |
+| Titular del registro | FARMACOOP | 1 |
+| Titular del registro | PENTACOOP S.A.. | 1 |
+| Titular del registro | LABORATORIOS BEST S.A. | 1 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 1 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S. | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | NORFLOXACINA | 10 |
+| Descripción ATC | NORFLOXACINO | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 11 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-norfloxacin-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no provienen del prospecto):** síndrome de QT largo (incluido el familiar) y torsades de pointes; insuficiencia hepática, cirrosis y enfermedad hepática o de la vesícula biliar; enfermedad renal; epilepsia; trastornos de ansiedad, psicóticos y otros trastornos mentales; diabetes mellitus y cetoacidosis diabética; neuropatía periférica; tendinitis y otras afecciones del tejido conectivo; rabdomiólisis; trombocitopenia; anemia; deficiencia de potasio.
@@ -129,6 +155,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "el fármaco no tiene registros vigentes en Colombia y" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-12 | Número de registros vigentes: 4 → 11 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la base de datos ChEMBL | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente (revisado el 2026-11-20; la versión anterior se guarda en el registro) | [ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 11 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

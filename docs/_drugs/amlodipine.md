@@ -103,6 +103,25 @@ Publicaciones más relevantes de la indicación con mayor evidencia (hemorragia 
 
 ---
 
+<!-- review:begin co-lt-20261225-amlodipine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Amlodipine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00739973](https://clinicaltrials.gov/study/NCT00739973) | Study to Evaluate the Efficacy and Safety of Aliskiren Alone and in Combination With Amlodipine in Essential Hypertension | Phase 3 | Completed | 2694 | Investigative Site | 2008-09 – 2009-05 |
+| [NCT01259297](https://clinicaltrials.gov/study/NCT01259297) | A Randomized Controlled Trial of Aliskiren in the Prevention of Major Cardiovascular Events in Elderly People | Phase 3 | Terminated | 2336 | Novartis Investigative Site | 2011-01 – 2012-11 |
+| [NCT00957554](https://clinicaltrials.gov/study/NCT00957554) | Irbesartan/Amlodipine in Hypertensive Patients Uncontrolled on Irbesartan 150 mg Monotherapy | Phase 3 | Completed | 435 | Sanofi-Aventis Investigational Site Number 17001 · Sanofi-Aventis Investigational Site Number 17002 · Sanofi-Aventis Investigational Site Number 17003 | 2009-07 – 2010-09 |
+| [NCT00956644](https://clinicaltrials.gov/study/NCT00956644) | Irbesartan/Amlodipine in Hypertensive Patients Uncontrolled on Amlodipine 5 mg Monotherapy | Phase 3 | Completed | 406 | Sanofi-Aventis Investigational Site Number 17003 · Sanofi-Aventis Investigational Site Number 17004 · Sanofi-Aventis Investigational Site Number 17002 | 2009-07 – 2010-08 |
+| [NCT01365481](https://clinicaltrials.gov/study/NCT01365481) | Safety and Tolerability of Valsartan in Children 6 to 17 Years of Age | Phase 3 | Completed | 150 | Novartis Investigative Site | 2011-08 – 2015-09 |
+| [NCT01692301](https://clinicaltrials.gov/study/NCT01692301) | Study of the Safety and Efficacy of LCZ696 on Arterial Stiffness in Elderly Patients With Hypertension | Phase 2 | Completed | 454 | Novartis Investigative Site | 2012-12 – 2015-04 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 6 registros; la tabla muestra 6, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-amlodipine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -120,6 +139,36 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-amlodipine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Amlodipine los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 11 |
+| Forma farmacéutica | CAPSULA DURA | 3 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 3 |
+| Forma farmacéutica | CAPSULA BLANDA | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | LABORATORIO FRANCO COLOMBIANO - LAFRANCOL S.A.S. | 2 |
+| Titular del registro | MEMPHIS PRODUCTS S.A. | 2 |
+| Titular del registro | NOVARTIS PHARMA AG | 2 |
+| Titular del registro | MEGALABS COLOMBIA S.A.S | 2 |
+| Titular del registro | LES LABORATOIRES SERVIER | 2 |
+| Titular del registro | ASPEN COLOMBIANA S.A.S | 1 |
+| Titular del registro | otros 8 valor(es) | 8 |
+| Descripción ATC | AMLODIPINO | 8 |
+| Descripción ATC | LOSARTAN Y AMLODIPINO | 3 |
+| Descripción ATC | HIDROCLOROTIAZIDA Y AGENTES AHORRADORES DE POTASIO | 2 |
+| Descripción ATC | VALSARTÁN Y AMLODIPINO | 2 |
+| Descripción ATC | otros 2 valor(es) | 4 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-amlodipine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -170,6 +219,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «Aclarar la situación regulatoria local, ya que ambos registr…» → «Aclarar la situación regulatoria local.…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-11-25 | Composición de los registros sanitarios corregida: amlodipino solo y en combinación (no solo con valsartán) | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 6 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

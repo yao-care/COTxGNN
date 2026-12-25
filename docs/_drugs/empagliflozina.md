@@ -71,6 +71,27 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-empagliflozina-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Empagliflozina como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT07064473](https://clinicaltrials.gov/study/NCT07064473) | EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Card… | Phase 3 | Recruiting | 11800 | Cardiomet CEQUIN S.A.S · Clinica de la Costa Ltda. · IPS Centro Cientifico-Asistencial S.A.S y 6 centro(s) más | 2025-07-22 – 2029-12-21 |
+| [NCT01131676](https://clinicaltrials.gov/study/NCT01131676) | BI 10773 (Empagliflozin) Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients (EMPA-REG OUTCOME). | Phase 3 | Completed | 7064 | 1245.25.57010 Boehringer Ingelheim Investigational Site · 1245.25.57004 Boehringer Ingelheim Investigational Site · 1245.25.57001 Boehringer Ingelheim Investigational Site y 4 centro(s) más | 2010-07 – 2015-04 |
+| [NCT06424288](https://clinicaltrials.gov/study/NCT06424288) | A Study to Test Whether Vicadrostat in Combination With Empagliflozin Helps People With Heart Failure | Phase 3 | Recruiting | 6712 | Cardiomet CEQUIN S.A.S · IPS Centro Cientifico-Asistencial S.A.S · Corazon IPS S.A.S. y 9 centro(s) más | 2024-06-17 – 2028-05-22 |
+| [NCT03057951](https://clinicaltrials.gov/study/NCT03057951) | EMPagliflozin outcomE tRial in Patients With chrOnic heaRt Failure With Preserved Ejection Fraction (EMPEROR-Preserved) | Phase 3 | Completed | 5988 | Corazon IPS S.A.S. · Centro de Reumatologia y Ortopedia SAS, Barranquilla · IPS Centro Cientifico Asistencia y 10 centro(s) más | 2017-03-02 – 2021-04-26 |
+| [NCT06935370](https://clinicaltrials.gov/study/NCT06935370) | A Study to Test Whether Vicadrostat (BI 690517) in Combination With Empagliflozin Helps People With Heart Failure and a Weak Pumping Function of the L… | Phase 3 | Recruiting | 4200 | Cardiomet CEQUIN S.A.S · Centro de Investigacion Medico Asistencial S.A.S · Corazon IPS S.A.S. y 7 centro(s) más | 2025-05-20 – 2029-02-22 |
+| [NCT01167881](https://clinicaltrials.gov/study/NCT01167881) | Efficacy and Safety of Empagliflozin (BI 10773) With Metformin in Patients With Type 2 Diabetes | Phase 3 | Completed | 1549 | 1245.28.57007 Boehringer Ingelheim Investigational Site · 1245.28.57003 Boehringer Ingelheim Investigational Site · 1245.28.57005 Boehringer Ingelheim Investigational Site y 1 centro(s) más | 2010-08 – 2015-08 |
+| [NCT01422876](https://clinicaltrials.gov/study/NCT01422876) | Efficacy and Safety of Empagliflozin (BI 10773) / Linagliptin (BI 1356) Fixed Dose Combination in Treatment naïve and Metformin Treated Type 2 Diabete… | Phase 3 | Completed | 1405 | 1275.1.57004 Boehringer Ingelheim Investigational Site · 1275.1.57002 Boehringer Ingelheim Investigational Site · 1275.1.57005 Boehringer Ingelheim Investigational Site y 1 centro(s) más | 2011-08 – 2013-09 |
+| [NCT03429543](https://clinicaltrials.gov/study/NCT03429543) | Diabetes Study of Linagliptin and Empagliflozin in Children and Adolescents (DINAMO)TM | Phase 3 | Completed | 175 | Centro de Diabetes Cardiovascular IPS · Dexa-Diab IPS | 2018-03-20 – 2023-05-31 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 8 registros; la tabla muestra 8, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-empagliflozina-1 -->
+
 ## Información de Mercado en Colombia
 
 Los registros incluyen productos de un solo componente y combinaciones con metformina o linagliptina.
@@ -88,6 +109,32 @@ Los registros incluyen productos de un solo componente y combinaciones con metfo
 Se muestran 5 de 13 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-empagliflozina-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Empagliflozina los datos contienen 13 registro(s): 11 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 9 |
+| Forma farmacéutica | TABLETA CON RECUBRIMIENTO ENTÉRICO | 1 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 1 |
+| Titular del registro | BOEHRINGER INGELHEIM INTERNATIONAL GMBH | 3 |
+| Titular del registro | BOEHRINGER INGELHEIM INTERNATIONALGMBH | 2 |
+| Titular del registro | DR. REDDY´S LABORATORIES LIMITED | 2 |
+| Titular del registro | BOEHRINGER INGELHEIM INTERNACIONALGMBH | 1 |
+| Titular del registro | ANNORA PHARMA PRIVATE LIMITED | 1 |
+| Titular del registro | GENFAR S.A | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | EMPAGLIFLOZINA | 7 |
+| Descripción ATC | METFORMINA Y EMPAGLIFLOZINA | 2 |
+| Descripción ATC | EMPAGLIFLOZINA / LINAGLIPTINA | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 11 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-empagliflozina-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -109,12 +156,14 @@ La predicción no tiene ensayos clínicos ni publicaciones que estudien directam
 
 ## Registro de revisión
 
-A continuación, el registro de verificación de esta página. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial); las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron. La frase que indicaba que no había datos sobre el mecanismo de acción se sustituyó por un extracto de la información de prescripción oficial o de la base de datos citada (con traducción no oficial).
 
 | Fecha de revisión | Elemento | Acción | Fuente |
 |------|------|------|------|
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jardiance (empagliflozin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075) |
 | 2026-12-21 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Jardiance (empagliflozin) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5777b8a8-ada6-4950-8548-43a1de11f075) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 11 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 8 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

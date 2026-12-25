@@ -91,6 +91,20 @@ Ninguna publicación es un ensayo controlado aleatorizado. Se listan por relevan
 
 ---
 
+<!-- review:begin co-lt-20261225-beclomethasone_dipropionate-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Beclomethasone Dipropionate como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01333800](https://clinicaltrials.gov/study/NCT01333800) | Cost-effectiveness Study of Beclomethasone Versus Ciclesonide as Controller Medications in Pediatric Asthma | Phase 4 | Completed | 94 | Hospital San Rafael | 2010-07 – 2010-12 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 1 registros; la tabla muestra 1, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-beclomethasone_dipropionate-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -116,6 +130,33 @@ Todas las presentaciones registradas son inhaladas o nasales; ninguna es de uso 
 <!-- review:end co-lic-20261105-beclomethasone_dipropionate-1 -->
 
 ---
+
+<!-- review:begin co-lf-20261225-beclomethasone_dipropionate-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Beclomethasone Dipropionate los datos contienen 17 registro(s): 15 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | AEROSOLES | 7 |
+| Forma farmacéutica | SOLUCION PARA INHALACION | 5 |
+| Forma farmacéutica | SUSPENSION PARA INHALACION | 1 |
+| Forma farmacéutica | POLVO PARA INHALACION | 1 |
+| Forma farmacéutica | SUSPENSION NASAL | 1 |
+| Titular del registro | FAES FARMA COLOMBIA S.A.S. | 3 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | LABORATORIOS CHALVER DE COLOMBIA S.A.S. | 1 |
+| Titular del registro | CIPLA LIMITED | 1 |
+| Titular del registro | FAES FARMA CHILE. SALUD Y NUTRICIÓN LTDA (FAES FARMA CHILE LTDA) | 1 |
+| Titular del registro | FAES FARMA CHILE. SALUD Y NUTRICION LTDA | 1 |
+| Titular del registro | otros 6 valor(es) | 6 |
+| Descripción ATC | BECLOMETASONA | 14 |
+| Descripción ATC | FORMOTEROL +BECLOMETASONA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 15 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-beclomethasone_dipropionate-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -159,6 +200,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "no existe actualmente un registro vigente ni dérmico" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-12 | Número de registros vigentes: 5 → 14 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Qnasl (beclomethasone dipropionate) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b8d8e84-b5d2-4e56-97ec-4f72971465c5) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 15 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 1 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

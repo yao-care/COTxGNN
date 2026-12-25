@@ -85,6 +85,31 @@ Actualmente no hay literatura relacionada disponible para fibromatosis gingival.
 
 ---
 
+<!-- review:begin co-lt-20261225-pembrolizumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Pembrolizumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03486873](https://clinicaltrials.gov/study/NCT03486873) | Long-term Safety and Efficacy Extension Study for Participants With Advanced Tumors Who Are Currently on Treatment or in Follow-up in a Pembrolizumab… | Phase 3 | Recruiting | 3500 | Promotora Médica Las Américas S.A. ( Site 2702) · Fundacion Colombiana de Cancerología Clinica Vida ( Site 2707) · Clinica de la Costa S.A.S. ( Site 2705) y 7 centro(s) más | 2018-08-21 – 2043-08-04 |
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | Promotora Médica Las Américas S.A. ( Site 6302) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 6311) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia ( Site 6309) y 3 centro(s) más | 2025-06-30 – 2034-12-29 |
+| [NCT05239728](https://clinicaltrials.gov/study/NCT05239728) | A Study of Belzutifan (MK-6482) Plus Pembrolizumab (MK-3475) Versus Placebo Plus Pembrolizumab in Participants With Clear Cell Renal Cell Carcinoma Po… | Phase 3 | Active Not Recruiting | 1841 | Clinica de la Costa S.A.S. ( Site 0506) · Administradora Country S.A. - Clinica del Country ( Site 0504) · Sociedad De Oncologia Y Hematologia Del Cesar-Oncology ( Site 0505) y 1 centro(s) más | 2022-03-15 – 2029-09-28 |
+| [NCT04736706](https://clinicaltrials.gov/study/NCT04736706) | A Study of Pembrolizumab (MK-3475) in Combination With Belzutifan (MK-6482) and Lenvatinib (MK-7902), or Pembrolizumab/Quavonlimab (MK-1308A) in Combi… | Phase 3 | Active Not Recruiting | 1688 | Instituto de Cancerología S.A Clínica de las Americas (ICCLA) ( Site 0500) · Clinica de la Costa S.A.S. ( Site 0502) · Administradora Country SA - Clinica del Country ( Site 0504) y 4 centro(s) más | 2021-04-14 – 2027-04-22 |
+| [NCT05665595](https://clinicaltrials.gov/study/NCT05665595) | A Study of Adjuvant Pembrolizumab/Vibostolimab (MK-7684A) Versus Pembrolizumab for Resected High-Risk Melanoma in Participants With High-Risk Stage II… | Phase 3 | Terminated | 1594 | Instituto de Cancerología ( Site 0356) · Fundación Colombiana de Cancerología Clínica Vida ( Site 0355) · Clinica Colsanitas S.A, Sede Clínica Universitaria Colombia-Center Investigator ( Site 0358) y 2 centro(s) más | 2023-01-19 – 2025-09-24 |
+| [NCT03675737](https://clinicaltrials.gov/study/NCT03675737) | Pembrolizumab (MK-3475) Plus Chemotherapy Versus Placebo Plus Chemotherapy in Participants Gastric or Gastroesophageal Junction (GEJ) Adenocarcinoma (… | Phase 3 | Completed | 1579 | Instituto Nacional de Cancerologia E.S.E ( Site 0605) · Sociedad de Oncología Y Hematología del Cesar S.A.S. ( Site 0608) · Oncomedica S.A. ( Site 0606) y 1 centro(s) más | 2018-11-08 – 2025-03-03 |
+| [NCT06393374](https://clinicaltrials.gov/study/NCT06393374) | Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012) | Phase 3 | Recruiting | 1530 | Clinica Somer ( Site 3704) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 3700) · Instituto Nacional De Cancerologia ( Site 3701) y 1 centro(s) más | 2024-06-24 – 2037-12-14 |
+| [NCT03711032](https://clinicaltrials.gov/study/NCT03711032) | Efficacy and Safety of Pembrolizumab (MK-3475) in Combination With Bacillus Calmette-Guerin (BCG) in High-Risk Non-Muscle Invasive Bladder Cancer (HR… | Phase 3 | Active Not Recruiting | 1397 | Instituto de Cancerología-Oncology ( Site 1609) · Fundación Hospital San Vicente de Paúl - Rionegro - Centros Especializados o de Centros Especializad ( Site 1606) · Administradora Country S.A. - Clinica del Country ( Site 1607) y 5 centro(s) más | 2018-12-24 – 2034-11-20 |
+| [NCT03740165](https://clinicaltrials.gov/study/NCT03740165) | Study of Chemotherapy With Pembrolizumab (MK-3475) Followed by Maintenance With Olaparib (MK-7339) for the First-Line Treatment of Women With BRCA Non… | Phase 3 | Completed | 1367 | Biomelab S A S ( Site 2900) · Instituto Nacional de Cancerologia E.S.E ( Site 2910) · Clinica Colsanitas S.A. Sede Clinica Universitaria Colombia ( Site 2912) y 4 centro(s) más | 2018-12-18 – 2026-06-16 |
+| [NCT06312176](https://clinicaltrials.gov/study/NCT06312176) | A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice… | Phase 3 | Active Not Recruiting | 1320 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0506) · FUNDACION CTIC CENTRO DE TRATAMIENTO E INVESTIGACION SOBRE CANCER LUIS CARLOS SARMIENTO ANGULO ( Site 0507) · Sociedad De Oncología y Hematología Del Cesar SAS-Oncology ( Site 0501) y 2 centro(s) más | 2024-04-14 – 2032-06-11 |
+| [NCT04191096](https://clinicaltrials.gov/study/NCT04191096) | Efficacy and Safety of Pembrolizumab (MK-3475) Plus Enzalutamide Plus Androgen Deprivation Therapy (ADT) Versus Placebo Plus Enzalutamide Plus ADT in… | Phase 3 | Terminated | 1251 | Clinica de la Costa S.A.S. ( Site 2504) · Administradora Country SA - Clinica del Country ( Site 2507) · Instituto Nacional de Cancerologia E.S.E ( Site 2506) y 2 centro(s) más | 2020-02-12 – 2026-04-08 |
+| [NCT03834493](https://clinicaltrials.gov/study/NCT03834493) | Study of Pembrolizumab (MK-3475) Plus Enzalutamide Versus Placebo Plus Enzalutamide in Participants With Metastatic Castration-resistant Prostate Canc… | Phase 3 | Terminated | 1244 | Hospital Pablo Tobon Uribe ( Site 1066) · Biomelab S A S ( Site 1067) · Clinica de la Costa S.A.S. ( Site 1073) y 5 centro(s) más | 2019-07-28 – 2026-06-08 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 68 registros; la tabla muestra 12, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-pembrolizumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -110,6 +135,22 @@ Se muestra el único registro sanitario de este principio activo en los datos de
 | Protección en Manejo | Consultar el prospecto y las normas institucionales de manejo de medicamentos oncológicos |
 
 ---
+
+<!-- review:begin co-lf-20261225-pembrolizumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Pembrolizumab los datos contienen 1 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Titular del registro | MERCK SHARP & DOHME CORP. | 1 |
+| Descripción ATC | PEMBROLIZUMAB | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-pembrolizumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -154,6 +195,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-05 | Eliminado: "Además, el único registro sanitario en Colombia está cancelado" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „comercializado como KEYTRUDA®“ → KEYTRUDA® en los datos del INVIMA | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 12 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

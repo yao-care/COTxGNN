@@ -104,6 +104,29 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-oxymetazoline-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Oxymetazoline los datos contienen 20 registro(s): 20 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCIONNASAL | 19 |
+| Forma farmacéutica | SOLUCION OFTALMICA | 1 |
+| Titular del registro | LABORATORIOS INCOBRA S.A. | 2 |
+| Titular del registro | LABORATORIOS LA SANTÉ S.A. | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | COOPERATIVA NACIONAL DE DROGUISTAS DETALLISTAS - COOPIDROGAS | 2 |
+| Titular del registro | BIOFLUIDOS & FARMA S.A.S. | 2 |
+| Titular del registro | VITALIS S.A.C.I. | 2 |
+| Titular del registro | otros 8 valor(es) | 8 |
+| Descripción ATC | OXIMETAZOLINA | 20 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 20 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-oxymetazoline-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Enfermedades asociadas a contraindicación (según el grafo de conocimiento, no el prospecto):**
@@ -167,6 +190,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «Además, no hay ensayos clínicos, la literatura es mayormente…» → «Además, no hay ensayos clínicos y la literatura es mayorment…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Rhofade (oxymetazoline hydrochloride) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34298db6-647d-480d-88a8-dc53258a5164) |
 | 2026-11-25 | Eliminado: «motivo de la cancelación de los registros y si existe algún producto…» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 20 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

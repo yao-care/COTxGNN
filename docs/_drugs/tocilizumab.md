@@ -95,6 +95,27 @@ Sin embargo, el registro clínico es desfavorable. Los dos ensayos de Fase 3 con
 
 ---
 
+<!-- review:begin co-lt-20261225-tocilizumab-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Tocilizumab como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Universidad de La Sabana | 2016-04-11 – 2029-02 |
+| [NCT01194414](https://clinicaltrials.gov/study/NCT01194414) | A Study to Compare Subcutaneous Versus Intravenous Administration of RoActemra/Actemra (Tocilizumab) in Participants With Moderate to Severe Active Rh… | Phase 3 | Completed | 1262 | Barranquilla · Bogotá | 2010-09 – 2013-08 |
+| [NCT01007435](https://clinicaltrials.gov/study/NCT01007435) | A Study of Tocilizumab as Monotherapy and in Combination With Methotrexate Versus Methotrexate in Patients With Early Moderate to Severe Rheumatoid Ar… | Phase 3 | Completed | 1162 | Riesgo De Fractura; Rheumatology · Hospital Pablo Tobon Uribe · Reumalab Sas; Rheumatology | 2009-10-31 – 2014-01-28 |
+| [NCT01232569](https://clinicaltrials.gov/study/NCT01232569) | A Study of RoActemra/Actemra (Tocilizumab) Given Subcutaneously in Combination With Traditional DMARDs in Patients With Moderate to Severe Active Rheu… | Phase 3 | Completed | 656 | Bogotá · Chia-cundinamarca · Medellín | 2011-03 – 2013-11 |
+| [NCT00754572](https://clinicaltrials.gov/study/NCT00754572) | A Study to Assess the Effect of Tocilizumab Plus Methotrexate on Safety and Signs and Symptoms in Patients With Moderate to Severe Active Rheumatoid A… | Phase 3 | Completed | 418 | Barranquilla · Bogotá · Bucaramanga y 3 centro(s) más | 2009-02 – 2012-10 |
+| [NCT02011334](https://clinicaltrials.gov/study/NCT02011334) | A Study Assessing the Safety and Efficacy of Subcutaneous RoActemra/Actemra Alone or in Combination With Non-biologic Antirheumatics in Rhuematoid Art… | Phase 3 | Completed | 285 | Bogota D.C. · Bucaramanga · Medellín | 2014-07 – 2016-10 |
+| [NCT07709000](https://clinicaltrials.gov/study/NCT07709000) | A Clinical Trial of MK-1045 in People With B-cell Cancer (MK-1045-006) | Phase 2 | Recruiting | 60 | Hospital Pablo Tobon Uribe ( Site 0601) · Los Cobos Medical Center ( Site 0607) | 2026-10-14 – 2033-11-16 |
+| [NCT05835986](https://clinicaltrials.gov/study/NCT05835986) | A First-in-Human Study to Investigate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of RO7507062 in Participants With Systemic Lupus… | Phase 1 | Active Not Recruiting | 70 | Clinica De La Costa · Hospital Pablo Tobon Uribe | 2023-12-18 – 2027-11-30 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 8 registros; la tabla muestra 8, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-tocilizumab-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -118,6 +139,22 @@ Los tres registros pertenecen a F. Hoffmann-La Roche Ltd.
 <!-- review:end co-lic-20261105-tocilizumab-1 -->
 
 ---
+
+<!-- review:begin co-lf-20261225-tocilizumab-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Tocilizumab los datos contienen 3 registro(s): 3 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 3 |
+| Titular del registro | F. HOFFMANN - LA ROCHE LTD | 3 |
+| Descripción ATC | TOCILIZUMAB | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 3 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-tocilizumab-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -177,6 +214,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, los registros sanitarios en Colombia están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "dado que los tres registros están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 3 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 8 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

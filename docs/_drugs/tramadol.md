@@ -100,6 +100,37 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-tramadol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Tramadol los datos contienen 20 registro(s): 19 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 5 |
+| Forma farmacéutica | SOLUCION ORAL | 4 |
+| Forma farmacéutica | TABLETA RECUBIERTA | 3 |
+| Forma farmacéutica | CAPSULA DURA | 2 |
+| Forma farmacéutica | CAPSULA BLANDA | 2 |
+| Forma farmacéutica | JARABE | 1 |
+| Forma farmacéutica | TABLETA | 1 |
+| Forma farmacéutica | TABLETA DE LIBERACION PROLONGADA | 1 |
+| Titular del registro | GRUNENTHAL GMBH | 4 |
+| Titular del registro | GENFAR S.A. | 2 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 2 |
+| Titular del registro | PROCAPS S.A. | 2 |
+| Titular del registro | TECNOQUIMICAS S.A. | 2 |
+| Titular del registro | COLMED LTDA | 2 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | TRAMADOL | 13 |
+| Descripción ATC | PARACETAMOL COMBINACIONES EXCLUYENDO SICOLEPTICOS | 5 |
+| Descripción ATC | TRAMADOL COMBINACIONES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-tramadol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento (no provienen del prospecto):** hipertensión, insuficiencia hepática, enfermedad hepática y cirrosis, epilepsia, trastornos de ansiedad, abuso de sustancias y dependencia, síndrome de abstinencia (incluido el alcohólico), insuficiencia respiratoria, intoxicación por paracetamol, síndrome serotoninérgico, hipertensión intracraneal y pseudotumor cerebral, diabetes y cetoacidosis diabética, hiperlipidemia, enfermedad de la vesícula biliar, síndrome de Wernicke-Korsakoff, e infecciones del sistema nervioso central.
@@ -146,6 +177,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "Además, el fármaco no tiene registros sanitarios vigentes en Colombia" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "ya que los 3 registros están cancelados" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Tramadol Hydrochloride Extended-Release (tramadol hydrochloride) prescribing information, Trigen Laboratories, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0bc7218-3fd0-4646-96f4-25355fc84aa9) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

@@ -99,6 +99,33 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-ambroxol-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Ambroxol los datos contienen 20 registro(s): 18 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | JARABE | 13 |
+| Forma farmacéutica | SOLUCION ORAL | 4 |
+| Forma farmacéutica | SOLUCION PARA INHALACION | 1 |
+| Titular del registro | NOVAMED S.A.S. | 4 |
+| Titular del registro | TECNOFAR TQ S.A.S | 2 |
+| Titular del registro | COLMED LTDA | 2 |
+| Titular del registro | LABORATORIO PROFESIONAL FARMACEUTICO S.A.S. - LABORATORIOS LAPROFF S.A.S. | 2 |
+| Titular del registro | OPELLA HEALTHCARE COLOMBIA S.A.S | 2 |
+| Titular del registro | OPELLA HEALTHCARE COLOMBIA SAS | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | AMBROXOL | 12 |
+| Descripción ATC | SALBUTAMOL Y OTROS FARMACOS PARA ENFERMEDAD OBSTRUCTIVA DE LA VIA AEREA | 3 |
+| Descripción ATC | COMBINACIONES | 2 |
+| Descripción ATC | CLENBUTEROL | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-ambroxol-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: Se registró una interacción de tipo farmacológico con la glucosilceramidasa beta (GBA1). El ambroxol actúa como chaperona de la enzima GCase: a pH neutro (por ejemplo, en líquido cefalorraquídeo sin células) inhibe su actividad, mientras que dentro de las células y sus lisosomas ácidos aumenta la actividad intracelular de la enzima al elevar la masa de enzima que llega al lisosoma. No se especificó un nivel de gravedad.
@@ -155,6 +182,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-24 | Número de registros sanitarios corregido (sin cifra fija; ver Resumen rápido) | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «(motivo de las cancelaciones y viabilidad de un nuevo registro)» → «(motivo de las cancelaciones)» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | formas registradas: también solución para inhalación | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

@@ -93,6 +93,24 @@ Los diseños detallados y los resultados de estos ensayos no están en los datos
 
 ---
 
+<!-- review:begin co-lt-20261225-tacrolimus-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Tacrolimus como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT00938860](https://clinicaltrials.gov/study/NCT00938860) | Sustained Virological Response (SVR) to Antiviral Treatment of Liver Transplant Recipients With Recurrent Hepatitis C | Phase 4 | Completed | 92 | Novartis Investigative Site | 2009-09 – 2013-05 |
+| [NCT00622869](https://clinicaltrials.gov/study/NCT00622869) | Efficacy and Safety of Concentration-controlled Everolimus to Eliminate or to Reduce Tacrolimus Compared to Tacrolimus in de Novo Liver Transplant Rec… | Phase 3 | Completed | 719 | Novartis Investigative Site | 2008-01 – 2012-04 |
+| [NCT01820572](https://clinicaltrials.gov/study/NCT01820572) | A Study in Maintenance Kidney Transplant Recipients Following Conversion to Nulojix® (Belatacept)-Based | Phase 3 | Completed | 446 | Local Institution | 2013-03-27 – 2019-10-24 |
+| [NCT01150097](https://clinicaltrials.gov/study/NCT01150097) | Extension Study to Evaluate the Long-term Efficacy and Safety of Everolimus in Liver Transplant Recipients | Phase 3 | Completed | 284 | Novartis Investigative Site | 2010-03-31 – 2013-05-03 |
+| [NCT01064791](https://clinicaltrials.gov/study/NCT01064791) | Efficacy, Safety, Tolerability, and Pharmacokinetics of Sotrastaurin Combined With Tacrolimus vs. a Mycophenolic Acid-tacrolimus Regimen in Renal Tran… | Phase 2 | Completed | 298 | Novartis Investigative Site | 2009-12 – 2012-08 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 5 registros; la tabla muestra 5, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-tacrolimus-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -110,6 +128,31 @@ Se muestran 5 de 20 registros sanitarios de este principio activo en los datos d
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-tacrolimus-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Tacrolimus los datos contienen 20 registro(s): 20 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 10 |
+| Forma farmacéutica | CAPSULA DE LIBERACION PROLONGADA | 7 |
+| Forma farmacéutica | UNGUENTO TOPICO | 2 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Titular del registro | ASTELLAS PHARMA US. INC. | 7 |
+| Titular del registro | SANDOZ GMBH | 4 |
+| Titular del registro | AVALON PHARMACEUTICAL S.A | 3 |
+| Titular del registro | PROCAPS S.A. | 2 |
+| Titular del registro | VEROS HEALTH S.A.S. | 2 |
+| Titular del registro | ALKEM LABORATORIES LIMITED | 1 |
+| Titular del registro | otros 1 valor(es) | 1 |
+| Descripción ATC | TACROLIMUS | 20 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 20 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-tacrolimus-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -155,6 +198,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-05 | Eliminado: "y en Colombia no hay registros vigentes de tacrolimus tópico" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "ya que los registros colombianos identificados son orales y están cancelados" | Corregido (revisado el 2026-11-24; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 20 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 5 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

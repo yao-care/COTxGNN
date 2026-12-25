@@ -83,6 +83,22 @@ Ningún estudio citado prueba la goserelina como tratamiento de la amenorrea en 
 | [12734855](https://pubmed.ncbi.nlm.nih.gov/12734855/) | 2003 | Revisión | Br J Surg | Métodos de ablación ovárica como tratamiento adyuvante en cáncer de mama |
 | [26951320](https://pubmed.ncbi.nlm.nih.gov/26951320/) | 2016 | Revisión | J Clin Oncol | Utilidad de monitorizar el estradiol durante la supresión ovárica |
 
+<!-- review:begin co-lt-20261225-goserelin-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Goserelin como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03678025](https://clinicaltrials.gov/study/NCT03678025) | Standard Systemic Therapy With or Without Definitive Treatment in Treating Participants With Metastatic Prostate Cancer | Phase 3 | Recruiting | 1273 | Instituto Nacional De Cancerologia | 2018-09-24 – 2036-10-01 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+| [NCT03822468](https://clinicaltrials.gov/study/NCT03822468) | Study of 2 Ribociclib Doses in Combination With Aromatase Inhibitors in Women With HR+, HER2- Advanced Breast Cancer | Phase 2 | Completed | 376 | Novartis Investigative Site | 2019-06-11 – 2024-08-30 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 3 registros; la tabla muestra 3, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-goserelin-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -94,6 +110,22 @@ Ningún estudio citado prueba la goserelina como tratamiento de la amenorrea en 
 Se muestra el único registro sanitario de este principio activo en los datos del INVIMA, Código Único de Medicamentos.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-goserelin-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Goserelin los datos contienen 1 registro(s): 1 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | IMPLANTE | 1 |
+| Titular del registro | ASTRAZENECA COLOMBIA S.A.S. | 1 |
+| Descripción ATC | GOSERELINA | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 1 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-goserelin-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -114,6 +146,19 @@ Ningún estudio evalúa la goserelina como tratamiento de la amenorrea. La ameno
 - Estudios que evalúen directamente la goserelina para la indicación definida
 - Datos del mecanismo de acción y del prospecto aprobado en Colombia (advertencias y contraindicaciones)
 - Plan de monitoreo de seguridad, en particular de las interacciones con antidiabéticos y con dolasetrón
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 1 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 3 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

@@ -79,6 +79,28 @@ Se muestran 5 de 13 registros sanitarios de este principio activo en los datos d
 
 <!-- licenses:end -->
 
+<!-- review:begin co-lf-20261225-haloperidol_micronizado-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Haloperidol Micronizado los datos contienen 13 registro(s): 9 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA | 3 |
+| Forma farmacéutica | SOLUCION ORAL | 3 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 3 |
+| Titular del registro | HUMAX PHARMACEUTICAL S.A. | 3 |
+| Titular del registro | ACTIFARMA S.A. | 2 |
+| Titular del registro | LABORATORIOS SIEGFRIED S.A.S. | 2 |
+| Titular del registro | LABORATORIOS RYAN DE COLOMBIA S.A.S | 1 |
+| Titular del registro | LABORATORIO BIOSANO S.A. | 1 |
+| Descripción ATC | HALOPERIDOL | 9 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 9 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-haloperidol_micronizado-1 -->
+
 ## Consideraciones de Seguridad
 
 Consultar el prospecto para información de seguridad.
@@ -95,6 +117,19 @@ La predicción no cuenta con ensayos clínicos, literatura ni un vínculo mecan�
 - Estudios preclínicos que evalúen el efecto en modelos de este trastorno
 - Información de seguridad del prospecto (advertencias y contraindicaciones) de INVIMA
 - Evaluación de la compatibilidad de vías de administración
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 9 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+
+<!-- review:end log -->
+
 ## Descargo de responsabilidad
 
 Este contenido es solo con fines de investigación y no constituye asesoramiento médico.

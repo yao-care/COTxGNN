@@ -79,6 +79,23 @@ Actualmente no hay literatura relacionada disponible.
 
 ---
 
+<!-- review:begin co-lt-20261225-fentanyl-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Fentanyl como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT02136641](https://clinicaltrials.gov/study/NCT02136641) | Study of Comparison of the Effectiveness of Three Diagrams for Sedation in Spinal Anesthesia | Phase 4 | Completed | 75 | Universidad de Cartagena | 2011-06 – 2012-06 |
+| [NCT02145975](https://clinicaltrials.gov/study/NCT02145975) | Efficacy of Fentanyl to Reduce the Time of Severe Postoperative Pain Relief Compared to Morphine | Phase 3 | Completed | 60 | Antioquia University | 2014-01 – 2014-05 |
+| [NCT02510287](https://clinicaltrials.gov/study/NCT02510287) | A Comparison of Epidural Analgesia: Continuous Infusion Versus Programmed Intermittent Boluses | N/A | Completed | 128 | Hospital Universitario Fundación Santa Fe | 2015-07 – 2016-05 |
+| [NCT01602640](https://clinicaltrials.gov/study/NCT01602640) | Comparison of Morphine and Fentanyl/Midazolam in Intensive Care Unit | N/A | Completed | 90 | Clinica de los Andes IPS | 2009-01 – 2012-03 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-fentanyl-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -96,6 +113,27 @@ Se muestran 5 de 8 registros sanitarios de este principio activo en los datos de
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-fentanyl-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Fentanyl los datos contienen 8 registro(s): 7 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 7 |
+| Titular del registro | LABORATORIO BIOSANO S.A. | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 1 |
+| Titular del registro | LABORATORIOS BLASKOV LTDA. | 1 |
+| Titular del registro | VITALIS S.A. C.I. (PLANTA 6) | 1 |
+| Titular del registro | FEPARVI S.A.S. | 1 |
+| Titular del registro | LABORATORIOS MEDIFARMA S.A.S | 1 |
+| Descripción ATC | FENTANYL | 7 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 7 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-fentanyl-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -145,6 +183,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-12 | Número de registros vigentes: 3 → 6 | Ya no aparece tras una corrección del programa (2026-11-24: el número de registros sanitarios de esta frase lo actualiza ahora un programa según los datos del INVIMA (scripts/rewrite_license_counts.py), por lo que esta corrección puntual ya no se muestra; antes: Corregido) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: fentanyl citrate prescribing information, Phlow Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=58dcd3f7-e3d8-4929-a186-8f680a51ff11) |
 | 2026-11-25 | «con 6 registros vigentes» → «con registros vigentes» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 7 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

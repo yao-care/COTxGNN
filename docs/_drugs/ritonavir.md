@@ -103,6 +103,28 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 ---
 
+<!-- review:begin co-lt-20261225-ritonavir-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Ritonavir como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT03017872](https://clinicaltrials.gov/study/NCT03017872) | Dolutegravir and Darunavir Evaluation in Adults Failing Therapy | Phase 4 | Unknown | 831 | ASISTENCIA Cientifica De Alta Complejidad S.A.S. | 2017-11-23 – 2023-10-31 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | Universidad de La Sabana | 2016-04-11 – 2029-02 |
+| [NCT05047601](https://clinicaltrials.gov/study/NCT05047601) | A Study of a Potential Oral Treatment to Prevent COVID-19 in Adults Who Are Exposed to Household Member(s) With a Confirmed Symptomatic COVID-19 Infec… | Phase 2/3 | Completed | 2954 | Clinica de la Costa LTDA. · Caimed S.A.S. · Cireem Sas | 2021-09-09 – 2022-04-12 |
+| [NCT04960202](https://clinicaltrials.gov/study/NCT04960202) | EPIC-HR: Study of Oral PF-07321332/Ritonavir Compared With Placebo in Nonhospitalized High Risk Adults With COVID-19 | Phase 2/3 | Completed | 2091 | Fundacion Cardiomet Cequin | 2021-07-16 – 2022-04-25 |
+| [NCT05011513](https://clinicaltrials.gov/study/NCT05011513) | Evaluation of Protease Inhibition for COVID-19 in Standard-Risk Patients (EPIC-SR). | Phase 2/3 | Terminated | 1440 | Fundacion Centro de Investigacion Clinica CIC · Centro de Investigacion en Reumatologia y Especialidades Medicas S.A.S, CIREEM S.A.S · Fundacion Cardiomet Cequin | 2021-08-25 – 2022-07-25 |
+| [NCT01003990](https://clinicaltrials.gov/study/NCT01003990) | Roll-Over Protocol To Provide Atv And/Or Truvada For Extended Access | Phase 3 | Completed | 710 | Local Institution | 2002-10 – 2016-02 |
+| [NCT01384734](https://clinicaltrials.gov/study/NCT01384734) | HIV Attachment Inhibitor to Treat Human Immunodeficiency Virus 1 (HIV-1) Infections | Phase 2 | Completed | 254 | GSK Investigational Site | 2011-07-26 – 2017-05-12 |
+| [NCT02386098](https://clinicaltrials.gov/study/NCT02386098) | Strategy-confirming Study of BMS-955176 to Treat HIV-1 Infected Treatment-experienced Adults | Phase 2 | Terminated | 86 | GSK Investigational Site | 2015-07-08 – 2017-06-07 |
+| [NCT04390152](https://clinicaltrials.gov/study/NCT04390152) | Safety and Efficacy of Intravenous Wharton's Jelly Derived Mesenchymal Stem Cells in Acute Respiratory Distress Syndrome Due to COVID 19 | Phase 1/2 | Terminated | 6 | Clinical Somer · BioXcellerator | 2020-01-13 – 2022-03-03 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 9 registros; la tabla muestra 9, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-ritonavir-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -120,6 +142,37 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin co-lf-20261225-ritonavir-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Ritonavir los datos contienen 20 registro(s): 15 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | TABLETA RECUBIERTA | 9 |
+| Forma farmacéutica | TABLETA CUBIERTA CON PELICULA | 2 |
+| Forma farmacéutica | CAPSULA BLANDA | 1 |
+| Forma farmacéutica | COMPRIMIDO | 1 |
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Forma farmacéutica | GRANULOS | 1 |
+| Titular del registro | THE LABS S.A.S. | 3 |
+| Titular del registro | LABORATORIOS RICHMOND S.A.C.I.F. | 2 |
+| Titular del registro | MYLAN LABORATORIES LIMITED | 2 |
+| Titular del registro | CIPLA LIMITED | 1 |
+| Titular del registro | HETERO LABS LIMITEDUNIT | 1 |
+| Titular del registro | AUROBINDO PHARMA LTD | 1 |
+| Titular del registro | otros 5 valor(es) | 5 |
+| Descripción ATC | RITONAVIR | 4 |
+| Descripción ATC | ATAZANAVIR+RITONAVIR | 4 |
+| Descripción ATC | DARUNAVIR + RITONAVIR | 2 |
+| Descripción ATC | LOPINAVIR Y RITONAVIR | 2 |
+| Descripción ATC | otros 3 valor(es) | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 15 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-ritonavir-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -176,6 +229,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | Composición de los registros sanitarios corregida: ritonavir solo y en combinación con lopinavir, atazanavir o darunavir | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | Composición de los registros sanitarios corregida: ritonavir solo y en combinación con lopinavir, atazanavir o darunavir | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | „comercializado con 14 registros vigentes“ → figura en los datos del INVIMA; estado en el Resumen rápido y la tabla | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 15 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 9 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -79,6 +79,21 @@ Ninguna publicación es un ensayo clínico que estudie directamente la hidroxiur
 | [30159181](https://pubmed.ncbi.nlm.nih.gov/30159181/) | 2018 | Reporte de caso | Case Rep Hematol | Paciente con cáncer de mama y trombocitemia esencial: desafíos terapéuticos |
 | [27504932](https://pubmed.ncbi.nlm.nih.gov/27504932/) | 2017 | Preclínico | J Cell Physiol | Quimiorresistencia de células de pulmón y mama bajo privación prolongada de suero |
 
+<!-- review:begin co-lt-20261225-hydroxyurea-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Hydroxyurea como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT06456346](https://clinicaltrials.gov/study/NCT06456346) | Bomedemstat vs Hydroxyurea for Essential Thrombocythemia (MK-3543-007) | Phase 3 | Active Not Recruiting | 300 | Fundacion Colombiana de Cancerología Clinica Vida ( Site 0164) · Los Cobos Medical Center ( Site 0165) · IMAT S.A.S ( Site 0162) | 2024-07-16 – 2028-03-25 |
+| [NCT01848925](https://clinicaltrials.gov/study/NCT01848925) | Study of SANGUINATE™ Versus Hydroxyurea in Sickle Cell Disease (SCD) Patients | Phase 1 | Completed | 24 | Fundacion BIOS · Fundacion Reina Isabel · Hospital Pablo TobinUribe | 2013-05 – 2014-08 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-hydroxyurea-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -104,6 +119,24 @@ Se muestran los 4 registros sanitarios de este principio activo en los datos del
 | Items de Monitoreo | Hemograma con diferencial, función hepática y renal |
 | Protección en Manejo | Seguir las regulaciones de manejo de fármacos citotóxicos |
 
+<!-- review:begin co-lf-20261225-hydroxyurea-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Hydroxyurea los datos contienen 4 registro(s): 3 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA DURA | 3 |
+| Titular del registro | BLAU FARMACÉUTICA COLOMBIA S.A.S. | 1 |
+| Titular del registro | CHEPLAPHARM ARZNEIMITTEL GMBH | 1 |
+| Titular del registro | ASPIGEN INC | 1 |
+| Descripción ATC | HIDROXICARBAMIDA | 3 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 3 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-hydroxyurea-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Interacciones Farmacológicas**: se registran 309 interacciones. Entre las consultadas figuran levofloxacino (menor) y otros fármacos como doxiciclina, anfotericina B, hidrocortisona, ácido acetilsalicílico, metformina, prednisona y simvastatina, cuyo nivel de gravedad no está clasificado. Se recomienda revisar cada combinación.
@@ -122,6 +155,19 @@ No hay ensayos clínicos registrados ni estudios clínicos específicos en cánc
 - Datos detallados del mecanismo de acción
 - Advertencias y contraindicaciones del prospecto
 - Evaluación de la relación riesgo-beneficio frente a los tratamientos estándar de cáncer de mama, dada la mielosupresión esperada
+
+<!-- review:begin log -->
+
+## Registro de revisión
+
+A continuación figura el registro de revisión de esta página: afirmaciones contrastadas con los datos oficiales que usa este sitio (INVIMA, Código Único de Medicamentos). Las correcciones se limitan a afirmaciones factuales básicas; las predicciones del modelo, los niveles de evidencia y las conclusiones no se reescribieron.
+
+| Fecha de revisión | Elemento | Acción | Fuente |
+|------|------|------|------|
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 3 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+
+<!-- review:end log -->
 
 ## Descargo de responsabilidad
 

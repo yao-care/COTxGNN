@@ -110,6 +110,32 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-trimethoprim-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Trimethoprim los datos contienen 20 registro(s): 20 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SUSPENSION ORAL | 8 |
+| Forma farmacéutica | TABLETA | 7 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 4 |
+| Forma farmacéutica | UNGUENTO OFTALMICO | 1 |
+| Titular del registro | LABORATORIOS ECAR S.A. | 3 |
+| Titular del registro | INVERSIONES COMERFAR LTDA. | 2 |
+| Titular del registro | COLOMBIANA DE SUMINISTROS MEDICOS HOSPITALARIOS LTDA - COLMED LTDA | 1 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICAS.A. | 1 |
+| Titular del registro | BIOQUIFAR PHARMACEUTICA S.A. | 1 |
+| Titular del registro | PENTACOOP S.A. | 1 |
+| Titular del registro | otros 11 valor(es) | 11 |
+| Descripción ATC | SULFAMETOXAZOL Y TRIMETOPRIM | 19 |
+| Descripción ATC | ANTIBIOTICOS DIFERENTES COMBINACIONES | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 20 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-trimethoprim-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones o condiciones de riesgo asociadas al fármaco** (según relaciones fármaco-enfermedad del grafo de conocimiento, no según el prospecto):
@@ -167,6 +193,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-19 | Frase «no se dispone de datos del mecanismo de acción» sustituida por un extracto de la ficha técnica de EE. UU. | Frase sobre la falta de datos del mecanismo de acción sustituida por un extracto con fuente | [DailyMed: trimethoprim prescribing information, SQUARE PHARMACEUTICALS PLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53ccf1b-315f-4454-824e-f69769908597) |
 | 2026-11-25 | «administración, ya que en Colombia solo se registró la forma oral» → «administración» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | formas: no solo tabletas orales | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 20 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

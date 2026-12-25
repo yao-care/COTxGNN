@@ -106,6 +106,33 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 
 ---
 
+<!-- review:begin co-lf-20261225-serine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Serine los datos contienen 20 registro(s): 19 vigente(s) y 1 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | EMULSION INYECTABLE | 10 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 7 |
+| Forma farmacéutica | SOLUCIÓN CONCENTRADA PARA INFUSIÓN | 2 |
+| Titular del registro | LABORATORIOS BAXTER S.A. | 7 |
+| Titular del registro | FRESENIUS KABI DEUTSCHLAND GMBH | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN A.G. | 2 |
+| Titular del registro | FRESENIUS KABI AB | 2 |
+| Titular del registro | B. BRAUN MELSUNGEN AG | 2 |
+| Titular del registro | FRESENIUS KABIDEUTSCHLAND GMBH | 1 |
+| Titular del registro | otros 3 valor(es) | 3 |
+| Descripción ATC | AMINOACIDOS | 9 |
+| Descripción ATC | COMBINACIONES | 8 |
+| Descripción ATC | ACETILCISTEINA | 1 |
+| Descripción ATC | EMULSIONES LIPIDAS | 1 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 19 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-serine-1 -->
+
 ## Consideraciones de Seguridad
 
 - **Contraindicaciones según el grafo de conocimiento** (relaciones fármaco-enfermedad del grafo PrimeKG, no provenientes del prospecto): epilepsia, trastornos de ansiedad y otros trastornos mentales (neuróticos, psicóticos, esquizoafectivos, distimia), abuso/dependencia de sustancias, enfermedad renal (incluida enfermedad renal crónica y terminal, nefrolitiasis, nefrocalcinosis, nefropatía aguda por uratos), diabetes mellitus y cetoacidosis diabética, hipercalcemia (incluida la de origen maligno), trastornos del metabolismo del fósforo, sarcoidosis, enfermedad cardíaca y cardiovascular, fibrilación ventricular, intoxicación digitálica, déficit de vitamina B12 y anemia megaloblástica. Estas señales deben verificarse y no sustituyen la información del prospecto.
@@ -145,6 +172,7 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-25 | Eliminado: "cuyo registro está cancelado" | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-05 | Eliminado: "el único registro sanitario en Colombia está cancelado y" | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 19 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
 
 <!-- review:end log -->
 

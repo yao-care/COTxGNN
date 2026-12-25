@@ -68,6 +68,23 @@ Actualmente no hay ensayos clínicos relacionados registrados.
 
 Actualmente no hay literatura relacionada disponible.
 
+<!-- review:begin co-lt-20261225-lidocaine-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Lidocaine como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT04017013](https://clinicaltrials.gov/study/NCT04017013) | Therapeutic Efficacy of Intravenous Lidocaine Infusion Compared With Epidural Analgesia for Postoperative Pain Control in Adult Patients Undergoing Ma… | Phase 4 | Completed | 210 | Antioquias Univervesity Health Institution | 2020-03-01 – 2022-09-05 |
+| [NCT01250184](https://clinicaltrials.gov/study/NCT01250184) | Treatment of Myofascial Pain Syndrome With Lidocaine Injection and Physical Therapy. | Phase 4 | Completed | 127 | Clinica de Las Américas · Ips Universitaria | 2009-05 – 2011-09 |
+| [NCT06648265](https://clinicaltrials.gov/study/NCT06648265) | EFFECTS OF TRANEXAMIC ACID IN TUMESCENT SOLUTION FOR LIPOSUCTION PROCEDURES | Phase 4 | Completed | 78 | Clinica Dhara | 2022-01-20 – 2024-06-13 |
+| [NCT02510287](https://clinicaltrials.gov/study/NCT02510287) | A Comparison of Epidural Analgesia: Continuous Infusion Versus Programmed Intermittent Boluses | N/A | Completed | 128 | Hospital Universitario Fundación Santa Fe | 2015-07 – 2016-05 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 4 registros; la tabla muestra 4, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-lidocaine-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -91,6 +108,40 @@ Se muestran 5 de al menos 20 registros sanitarios de este principio activo en lo
 <!-- review:end co-lic-20261124b-lidocaine-1 -->
 
 El texto del registro es una denominación del principio activo, no una indicación clínica detallada. Ninguno de estos registros incluye la queratoconjuntivitis epitelial punteada ni otra indicación ocular, y ninguno corresponde a una presentación oftálmica.
+
+<!-- review:begin co-lf-20261225-lidocaine-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Lidocaine los datos contienen 20 registro(s): 18 vigente(s) y 0 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | SOLUCION INYECTABLE | 7 |
+| Forma farmacéutica | CREMA TOPICA | 2 |
+| Forma farmacéutica | SOLUCION BUCAL | 2 |
+| Forma farmacéutica | UNGUENTO TOPICO | 2 |
+| Forma farmacéutica | JALEA | 1 |
+| Forma farmacéutica | TRANSDERMICOS | 1 |
+| Forma farmacéutica | SOLUCION OTICA | 1 |
+| Forma farmacéutica | GEL TOPICO | 1 |
+| Forma farmacéutica | otros 1 valor(es) | 1 |
+| Titular del registro | PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICANEW STETIC S.A. | 2 |
+| Titular del registro | PROCAPS S.A. | 2 |
+| Titular del registro | PRODUCTORA Y COMERCIALIZADORA ODONTOLOGICA NEW STETIC S.A. | 1 |
+| Titular del registro | PROCLIN PHARMA S.A. | 1 |
+| Titular del registro | GRÜNENTHAL GMBH | 1 |
+| Titular del registro | LABORATORIOS BLASKOV SAS | 1 |
+| Titular del registro | otros 10 valor(es) | 10 |
+| Descripción ATC | LIDOCAINA COMBINACIONES | 7 |
+| Descripción ATC | LIDOCAINA | 7 |
+| Descripción ATC | TIAMINA (VIT B1) | 1 |
+| Descripción ATC | DEXAMETASONA | 1 |
+| Descripción ATC | otros 2 valor(es) | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 18 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-lidocaine-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -129,6 +180,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 |------|------|------|------|
 | 2026-11-24 | Eliminado: "Se listan los 3 registros disponibles; puede haber más registros no incluidos." | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «son supositorio, ungüento y crema» → «incluyen formas inyectables, tópicas, bucales, óticas y rectales» | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 18 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 4 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

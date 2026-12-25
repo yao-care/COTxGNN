@@ -95,6 +95,21 @@ Para la indicación principal no hay literatura disponible. Las publicaciones m�
 | [24419474](https://pubmed.ncbi.nlm.nih.gov/24419474/) | 2014 | Revisión | Hautarzt | Retinoides en dermatofarmacología y regulación de la proliferación celular |
 | [39233460](https://pubmed.ncbi.nlm.nih.gov/39233460/) | 2024 | Revisión | Skin Res Technol | Cosmecéuticos en fotoenvejecimiento |
 
+<!-- review:begin co-lt-20261225-vitamin_a-1 -->
+
+## Ensayos Clínicos Registrados en Colombia
+
+Esta tabla recoge los ensayos clínicos de tipo intervencional registrados en ClinicalTrials.gov que indican Vitamin A como intervención y que tienen al menos un centro de investigación en Colombia. Se diferencia de la sección «Evidencia de Ensayos Clínicos» de esta página, que trata los ensayos de las indicaciones predichas por el modelo sin filtrar por país; esta tabla responde a otra pregunta: si este medicamento tiene ensayos registrados en Colombia. Los títulos de los ensayos y los nombres de los centros se copian del registro original y no se traducen. El registro de un ensayo no es prueba de que el medicamento funcione para esa indicación y no modifica el nivel de evidencia ni las recomendaciones de esta página.
+
+| Número de registro | Título del ensayo | Fase | Estado | Participantes | Centros de investigación en Colombia | Periodo |
+|------|------|------|------|------|------|------|
+| [NCT01917032](https://clinicaltrials.gov/study/NCT01917032) | Effect of Home-fortification With Sprinkles in Hematologic and Nutritional Status in Preschool Children in Medellín | Phase 3 | Unknown | 100 | Fundación de Atención a la Niñez (FAN) | 2013-09 – 2013-12 |
+| [NCT07860060](https://clinicaltrials.gov/study/NCT07860060) | Effect of Consuming Vitamin A-fortified Sugar on Serum Retinol Levels in Children | N/A | Completed | 76 | Banco de Alimentos de Cali | 2025-07-25 – 2025-12-16 |
+
+Fuente: ClinicalTrials.gov (filtro AREA[LocationCountry]Colombia AND AREA[StudyType]INTERVENTIONAL). Se encontraron 2 registros; la tabla muestra 2, ordenados por fase y número de participantes. Consultado el 2026-12-25
+
+<!-- review:end co-lt-20261225-vitamin_a-1 -->
+
 ## Información de Mercado en Colombia
 
 <!-- licenses:begin -->
@@ -110,6 +125,37 @@ Para la indicación principal no hay literatura disponible. Las publicaciones m�
 Se muestran 5 de al menos 20 registros sanitarios de este principio activo en los datos del INVIMA, Código Único de Medicamentos; primero los vigentes. Los datos de este informe solo incluyen parte de los registros.
 
 <!-- licenses:end -->
+
+<!-- review:begin co-lf-20261225-vitamin_a-1 -->
+
+## Resumen de Hechos del Registro Sanitario en Colombia
+
+Esta tabla la genera un programa a partir de los registros sanitarios del INVIMA que se usan en este informe. Para Vitamin A los datos contienen 20 registro(s): 16 vigente(s) y 2 cancelado(s). Las cifras de la tabla cuentan solo los registros vigentes y los valores de la columna «Valor» se copian del texto original del INVIMA, sin traducir.
+
+| Categoría | Valor (texto original del INVIMA) | Registros vigentes |
+|------|------|------|
+| Forma farmacéutica | CAPSULA BLANDA | 9 |
+| Forma farmacéutica | EMULSION INYECTABLE | 2 |
+| Forma farmacéutica | CÁPSULA BLANDA DE GELATINA CON CUBIERTA ENTÉRICA | 2 |
+| Forma farmacéutica | SOLUCION INYECTABLE | 1 |
+| Forma farmacéutica | SOLUCION ORAL | 1 |
+| Forma farmacéutica | CAPSULA DURA | 1 |
+| Titular del registro | PROCAPS S.A. | 5 |
+| Titular del registro | COLMED LTDA | 3 |
+| Titular del registro | FRESENIUS KABI AB | 2 |
+| Titular del registro | SANDOZ CANADA INC. | 1 |
+| Titular del registro | BAYER A.G. | 1 |
+| Titular del registro | C.I FARMACAPSULAS S.A.S. | 1 |
+| Titular del registro | otros 3 valor(es) | 3 |
+| Descripción ATC | RETINOL ( VIT A) | 4 |
+| Descripción ATC | MULTIVITAMINAS Y OTROS MINERALES INCL COMBINACIONES | 4 |
+| Descripción ATC | COMBINACIONES | 3 |
+| Descripción ATC | MULTIVITAMINAS MAS HIERRO | 3 |
+| Descripción ATC | otros 2 valor(es) | 2 |
+
+Fuente: registros sanitarios del INVIMA según los datos usados en este informe; recuento sobre 16 registro(s) vigente(s) en Colombia. El programa recalcula la tabla cada vez que cambian los datos de registro. Consultado el 2026-12-25
+
+<!-- review:end co-lf-20261225-vitamin_a-1 -->
 
 ## Consideraciones de Seguridad
 
@@ -154,6 +200,8 @@ A continuación figura el registro de revisión de esta página: afirmaciones co
 | 2026-11-25 | «La candidata con más respaldo (enfermedad perinatal, en la p…» → «La candidata con más respaldo (enfermedad perinatal, en la p…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-11-25 | «Evaluar la situación regulatoria, dado que no hay registros …» → «Evaluar la situación regulatoria y el perfil de seguridad en…» | Corregido (revisado el 2026-11-25; la versión anterior se guarda en el registro) | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
 | 2026-12-01 | formas de vitamina A: no solo cápsulas | Corregido | [INVIMA: Código Único de Medicamentos (datos.gov.co)](https://www.datos.gov.co/resource/i7cb-raxc.json) |
+| 2026-12-25 | Resumen de hechos del registro sanitario en Colombia (recuento sobre 16 registro(s) vigente(s)) | Sección con fuente añadida | [INVIMA — Consulta de Registros Sanitarios (CUM)](https://www.invima.gov.co/consultas-registros-y-documentos-asociados) |
+| 2026-12-25 | Ensayos registrados en Colombia: 2 (seleccionados de ClinicalTrials.gov por el país del centro de investigación) | Sección con fuente añadida | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
