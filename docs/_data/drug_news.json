@@ -412,12 +412,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Noticias sobre Atosiban",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/axitinib/": [
@@ -577,12 +577,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Noticias sobre Bimatoprost",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -818,7 +818,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1532,12 +1532,12 @@
     {
       "url": "/news/diazoxide/",
       "title": "Noticias sobre Diazoxide",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/diclofenac/": [
@@ -1597,12 +1597,29 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Noticias sobre Dihydrocodeine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 23
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre Urticaria por frío (cold urticaria)",
+      "count": 1
+    }
+  ],
+  "/drugs/dimenhydrinate/": [
+    {
+      "url": "/news/dimenhydrinate/",
+      "title": "Noticias sobre Dimenhydrinate",
+      "count": 1
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre Urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/dobutamine/": [
@@ -1617,13 +1634,13 @@
       "count": 30
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
-    },
-    {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
+      "count": 25
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 23
     }
   ],
@@ -1648,12 +1665,12 @@
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1670,12 +1687,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 28
+      "count": 30
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/respiratory-failure/",
@@ -2207,7 +2224,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2340,7 +2357,7 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 39
+      "count": 43
     },
     {
       "url": "/news/headache-disorder/",
@@ -2349,8 +2366,8 @@
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 16
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 20
     }
   ],
   "/drugs/indometacina/": [
@@ -2381,12 +2398,12 @@
     {
       "url": "/news/inotersen/",
       "title": "Noticias sobre Inotersen",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/appendicitis/",
       "title": "Noticias sobre apendicitis (appendicitis)",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/peritonitis/",
@@ -2427,24 +2444,24 @@
     {
       "url": "/news/iopromida/",
       "title": "Noticias sobre Iopromida",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/ioversol/": [
     {
       "url": "/news/ioversol/",
       "title": "Noticias sobre Ioversol",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/isoflurano/": [
@@ -2747,12 +2764,12 @@
     {
       "url": "/news/lubiprostone/",
       "title": "Noticias sobre Lubiprostone",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2812,12 +2829,17 @@
     {
       "url": "/news/meclizine/",
       "title": "Noticias sobre Meclizine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/common-cold/",
       "title": "Noticias sobre catarro (common cold)",
       "count": 4
+    },
+    {
+      "url": "/news/cold-urticaria/",
+      "title": "Noticias sobre Urticaria por frío (cold urticaria)",
+      "count": 1
     }
   ],
   "/drugs/meperidine/": [
@@ -2972,12 +2994,12 @@
     {
       "url": "/news/metocarbamol/",
       "title": "Noticias sobre Metocarbamol",
-      "count": 33
+      "count": 37
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 16
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 20
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3096,13 +3118,13 @@
       "count": 30
     },
     {
-      "url": "/news/headache-disorder/",
-      "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
-    },
-    {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
+      "count": 25
+    },
+    {
+      "url": "/news/headache-disorder/",
+      "title": "Noticias sobre dolor de cabeza (headache disorder)",
       "count": 23
     }
   ],
@@ -3209,12 +3231,12 @@
     {
       "url": "/news/naphazoline/",
       "title": "Noticias sobre Naphazoline",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/natalizumab/": [
@@ -3419,7 +3441,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3779,12 +3801,12 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 36
+      "count": 40
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 16
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 20
     },
     {
       "url": "/news/fibromyalgia/",
@@ -4129,12 +4151,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/anaphylaxis/",
-      "title": "Noticias sobre shock anafiláctico (anaphylaxis)",
-      "count": 16
+      "title": "Noticias sobre anafilaxia (anaphylaxis)",
+      "count": 20
     },
     {
       "url": "/news/common-cold/",
@@ -4277,12 +4299,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "Noticias sobre Tamsulosin",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/tapentadol/": [
@@ -4345,7 +4367,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/terconazole/": [
@@ -4391,12 +4413,12 @@
     {
       "url": "/news/thimerosal/",
       "title": "Noticias sobre Thimerosal",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/alopecia/",
       "title": "Noticias sobre calvicie (alopecia)",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/potassium-deficiency-disease/",

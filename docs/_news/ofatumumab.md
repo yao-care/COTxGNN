@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ofatumumab. 4 indicaciones predichas."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Ofatumumab
@@ -438,6 +438,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd291Qn
 
 ---
 
+### [58 días para un diagnóstico de cáncer tras ir a Urgencias - El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
+
+---
+
 ### [El Hospital K utiliza por primera vez el ICG para reconstruir la lengua de un paciente con cáncer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYjZob0N3
 <span class="news-basis">Relación: “Linfoma folicular” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdi1iUFpINmZIVnk4MHAyQ3dLaUxSYTllUnBmaFNkdEo1bndUdTExamNOc2Z2UWZVWGlfWVc4YmFqc3lNMkVOa1k0aU9NaVp0ZGlic3RTYUhXSjJweHBRUE13UmxvNmZrdG0wYUJpYVRkcXFYN0RBbWJ2YnJYOTF5NXFJWU9aUUpteDIzZ0E2STJzWEZab3FBdEhrSlZ5eUdVdWY1c0Jub0ViM3Q3b0lUWV90Q3FJcTI0ZU1uRWNWMVN0UdIBvAFBVV95cUxQSm82VjNKbmx1QVdvSlVDT1BqNWo1eERnaHRjWFVBNFFlNUROV0Rqak56dGRqM0lkdjhzbjB1b0xoLVBzRVJxc1lOdmRTOC1INTd5ZFZQSUJMVkdhUzdXQXhQX3NGVzU3bXpYTlJfSFJPeWJURzVjamVpUkJPSFc4czRYRXVOUDlZc3FPY1JsVkR3NlMtSTBMWnNobnIwS1pIcmwwRkg4NXVvekpRSkJFQUFSNm9pOWJDNDVUYQ?oc=5)
-
----
-
-### [La biotecnológica SunRock y el Instituto de Investigación Sanitaria Galicia Sur se alían para desarrollar un nuevo fármaco contra el cáncer de pulmón metastásico - La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNbzFySVdqa2RkNWh6UGcweFFsV0g1RzhWMlI1dVFZajFsYmZUWDByWm9vMUNBQUhDdWRTVTJUS2o2SDhzX2loWjktOGRacFlkamFveWdNalhodUlVLVVhemMwbTdudE45eXh2aG1ZTEhSZGZWMkRTdXVLaU1jb1drc3F6bXEwbXg0cy0ycWJzZ2xTaXpoV3ZDckhZdktlVU12UTRUcU1aUExfdFNlZ08yYjVhY29SN1p5Sm1uVDgwbEE5SnYwbkxmUmZGNVhxbEd2ZVdWb0pocmdiX1ZBczYyb2ZrR1pBdVl0ZlhGaE82QU80dGU3LXY5bUtWWEo1R2E2WVFDYjZVRzQwVV9kbEF6R1ZRSXNqamZySmc3d2RpU1NkOFdOcGRwMm14MFloYTZkSGxub2lZNVlIM192M3JDbVVLTktuazFRdGplOWlHUDFnOUFGMzlfdjJuTljSAdwCQVVfeXFMTW8xcklXamtkZDVoelBnMHhRbFdINUc4VjJSNXVRWWoxbGJmVFgwclpvbzFDQUFIQ3VkU1UyVEtqNkg4c19paFo5LThkWnBZZGphb3lnTWpYaHVJVS1VYXpjMG03bnROOXl4dmhtWUxIUmRmVjJEU3V1S2lNY29Xa3Nxem1xMG14NHMtMnFic2dsU2l6aFd2Q3JIWXZLZVVNdlE0VHFNWlBMX3RTZWdPMmI1YWNvUjdaeUptblQ4MGxBOUp2MG5MZlJmRjVYcWxHdmVXVm9KaHJnYl9WQXM2Mm9ma0daQXVZdGZYRmhPNkFPNHRlNy12OW1LVlhKNUdhNllRQ2I2VUc0MFVfZGxBekdWUUlzampmckpnN3dkaVNTZDhXTnBkcDJteDBZaGE2ZEhsbm9pWTVZSDNfdjNyQ21VS05LbmsxUXRqZTlpR1AxZzlBRjM5X3Yybk5Y?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi3AJBVV95cUxNbzFySVdqa2RkNWh6UGcweFFsV0g1RzhWMlI1dVFZajFsYmZUWDByWm9vMUNBQUhDdWRTVTJUS2o2SDhzX2loWjktOGRacFlkamFveWdNalhodUlVLVVhemMwbTdudE45eXh2aG1ZTEhSZGZWMkRTdXVLaU1jb1drc3F6bXEwbXg0cy0ycWJzZ2xTaXpoV3ZDckhZdktlVU12UTRUcU1aUExfdFNlZ08yYjVhY29SN1p5Sm1uVDgwbEE5SnYwbkxmUmZGNVhxbEd2ZVdWb0pocmdiX1ZBczYyb2ZrR1pBdVl0ZlhGaE82QU80dGU3LXY5bUtWWEo1R2E2WVFDYjZVRzQwVV9kbEF6R1ZRSXNqamZySmc3d2RpU1NkOFdOcGRwMm14MFloYTZkSGxub2lZNVlIM192M3JDbVVLTktuazFRdGplOWlHUDFnOUFGMzlfdjJuTljSAdwCQVVfeXFMTW8xcklXamtkZDVoelBnMHhRbFdINUc4VjJSNXVRWWoxbGJmVFgwclpvbzFDQUFIQ3VkU1UyVEtqNkg4c19paFo5LThkWnBZZGphb3lnTWpYaHVJVS1VYXpjMG03bnROOXl4dmhtWUxIUmRmVjJEU3V1S2lNY29Xa3Nxem1xMG14NHMtMnFic2dsU2l6aFd2Q3JIWXZLZVVNdlE0VHFNWlBMX3RTZWdPMmI1YWNvUjdaeUptblQ4MGxBOUp2MG5MZlJmRjVYcWxHdmVXVm9KaHJnYl9WQXM2Mm9ma0daQXVZdGZYRmhPNkFPNHRlNy12OW1LVlhKNUdhNllRQ2I2VUc0MFVfZGxBekdWUUlzampmckpnN3dkaVNTZDhXTnBkcDJteDBZaGE2ZEhsbm9pWTVZSDNfdjNyQ21VS05LbmsxUXRqZTlpR1AxZzlBRjM5X3Yybk5Y?oc=5)
 
 ---
 

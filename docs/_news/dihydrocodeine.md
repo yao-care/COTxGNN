@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dihydrocodeine. 8 indicaciones predichas."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Dihydrocodeine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> tiene actualmente <strong>23 noticias</strong> y 8 indicaciones predichas.
+<strong>Dihydrocodeine</strong> tiene actualmente <strong>24 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Dihydrocodeine con l
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
+
+### [Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Urticaria por frío</span>
+
+<span class="news-basis">Relación: “Urticaria por frío” → indicación predicha «Urticaria por frío (cold urticaria)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
+
+---
 
 ### [Jake Paul convierte su pelea navideña en un dolor de cabeza financiero de un millón de dólares para Floyd Mayweather - marca usa](https://news.google.com/rss/articles/CBMizgFBVV95cUxPN1o3V1FqZlZYSmQtRnJxUEtNaUdEU1AyZEZXODNpQ2ctS0dIdVZrOTZZWkg5by1lZ0tPcjFaRXBUcjY0dnhWWFhhaFRad3JyaDExVnYwS0piaG5qX0pKSHhra2RHUkQ0cGdqNHd4QUlBTmpBT1pJeXJSbWFlbmxobWswREJtWktIdElCNnEycndQLWszVlBJMnhyRFA5YlFmSDdWZ2pMQkRCZ1JzYzVkV0Vvc00zVThjSk1JRHdoTW0tSU4td0FfcGFQbUtPQdIB0wFBVV95cUxPMXlOY2w3R0s3dGttMjhJS0cwYjZqSnE3T2JZdnhQX0JWOWR0RnNxckx1MGVxX1VEUGpSLVhueGU5NHJKQi1sVmtwZ1p1N180ZE1vTlFkZUU4ekF3WUtPUDNYQmhlZXhldTNnUUFwaXdGTkIxZ2xvQVJ0dG8wWXMzbTJBRldIUExjV1ZYMllDM29qeW85cXM0NnR0ei1OdWRyVVFCN3o4cERxalgxd0xMMlMtQkVaa0lEWl9Xd3ZrZHBZVTJUbnRUamN3bHBtTjFWQzBV?oc=5)
 

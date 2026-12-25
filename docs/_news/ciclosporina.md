@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ciclosporina. 7 indicaciones predichas."
 permalink: /news/ciclosporina/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Ciclosporina
@@ -51,7 +51,7 @@ Fuente: [El Norte de Castilla](https://news.google.com/rss/articles/CBMi8AFBVV95
 
 ---
 
-### [El Clínico de Valladolid lidera un estudio sobre 'stents' que han revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5)
+### [El Clínico de Valladolid lidera un estudio sobre 'stents' que ha revolucionado el abordaje del aneurisma cerebral - El Norte de Castilla](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMmNlMHJZb2lvY3ZraDJmTW1aaVRNcl9hd3RtYkVyX0NnUGtNa1QxRkdmc09NNjh4VU4tWlpzQXhvR0VISjU0MnBCS0VBQkZpVVBfbmVYMldoWHN3WjJQc1ZnLUVaMUhiMEQ0MlBDOW5HTlZ2d2I2TkhGT0lBc05lNy1EZWdZc1VTS0ZyWkFLUWJtelZQYlNBaUhuS3FRYVJoa2tYbF80dkRSMEl5LVdQMk91dFU0OW9YUGVwcnJUaHp3YU1iaGRoQ3BVcDBBQjlBeTFSdG9YNl90WDRBMUt6WmQwYy1fN2dI0gHuAUFVX3lxTFBHSy1MS2dRSW1hUDRmYURoYmxvVTFJQkZIZDA2VXhKUzlDN1ljd2VUakhGb0NpMl9aemJVWFREbWpsWmVaZE1ydGhXNmU1MVdEM3FzUUFMdW90ZFdLMWhJMWZuUEgzcFRZQ2NCTU5NTndIdU8zNzBLdXpXakNXRVJyYl9VLTNOQmpnNlBVeDdHTk4wdGRRaGVQWHBuN2docEtOZ0xPUnFfVjBwbHBONUlmQ0xjYVU3QTh4QnVOLUtXMWxiaUFlNlhVWWVjd1RiaURuWlQxM0tCMmZtYkdhalZ3VE5jQnZaLTVUNlBidmc?oc=5)
 
 2026-12-21 <span class="news-indication-tag">aneurisma cerebral</span>
 

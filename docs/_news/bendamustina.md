@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bendamustina. 10 indicaciones predichas."
 permalink: /news/bendamustina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Bendamustina
@@ -414,6 +414,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd291Qn
 
 ---
 
+### [58 días para un diagnóstico de cáncer tras ir a Urgencias - El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
+
+---
+
 ### [El Hospital K utiliza por primera vez el ICG para reconstruir la lengua de un paciente con cáncer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [CONICET](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFo1Mnhfa
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMizgFBVV95cUxOVmlheFpRcTZKa0lid2Nwb1Y3TXU2LW1IbDFFSFBZM3RWUzBHXzdxNUpqV1F1Wl9TQXFwbFcwSmJfdFJFZncxWTFCRkZlX1VoLVduMzBzdXhkSFZod2VzNllWWDJlWERlQUE2UG43SW43czY5d0NFSk1lWEM1aVNlVmZLcWNaT3luRUx1NE9nWW5nVUdlNTBrb19qckQtN201OF9pMUt4N0RGQVRaeVdGTmRDNXQ3ZGxxZ2FST3hlVDRZdlVxSzIyX0dzUmdmZw?oc=5)
-
----
-
-### [SunRock Biopharma pone en marcha un proyecto preclínico para estudiar SRB123 en cáncer de pulmón - Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1JwazBJT1FTMkRrYU5SWWVHOGotb3NRa1l6aTlQUlNCemNJcmFEN1RvWU9TR1FPN29GZ2dfQlZTM1A0bUhKeXBTUjNUSVU1RkdJTW8xZUpPT3pKbmJLVU1IQl9VMTFuVldnaExwVFBkV3FXc3UxdUxXbVN2WEVKZTNBaWRQWnZOYVhJeEN3UVFMaE1VMEhTMEFjYmZRMnNVWkhscUEzM0VWT0ttT0NQZ2FtZDhhMUMyRzlBMw?oc=5)
 
 ---
 

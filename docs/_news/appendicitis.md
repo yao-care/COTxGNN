@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre apendicitis (appendicitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre apendicitis (appendicitis). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre apendicitis (appendicitis). 10 noticias, 1 medicamentos relacionados."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre apendicitis (appendicitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre apendicitis (appendicitis)?">
-<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «apendicitis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Ala Jaza es intervenido por apendicitis; se encuentra estable y en proceso de recuperación - El Nuevo Diario](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUQ4cDhkVmdZMGxKTGtMcDN4ZWlaN2lOdTVJSWYxaDdQQXE2SXIybDl2cWQ5YkQ1eG9qTml4NVVjSFV4SlUyaWhibzktdXV4R1pBQWc1WGFjVDdiZ3cwdlJsbllCOFdTalhvRUlBSktuUnNGUGFUdEFvcXhXYW1ma2Y1OU5LU1FDdE5sYmhDc3ZEUmQtVTdtbDZDbGMyQm56dXUtQjJaR2dqMEpOQzdHUDc5TFN5REJ4b0pV?oc=5)
+
+2026-12-24
+
+Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUQ4cDhkVmdZMGxKTGtMcDN4ZWlaN2lOdTVJSWYxaDdQQXE2SXIybDl2cWQ5YkQ1eG9qTml4NVVjSFV4SlUyaWhibzktdXV4R1pBQWc1WGFjVDdiZ3cwdlJsbllCOFdTalhvRUlBSktuUnNGUGFUdEFvcXhXYW1ma2Y1OU5LU1FDdE5sYmhDc3ZEUmQtVTdtbDZDbGMyQm56dXUtQjJaR2dqMEpOQzdHUDc5TFN5REJ4b0pV?oc=5)
+
+---
+
+### [Ahmed Touba (Le Havre), operado de apendicitis: cuatro semanas fuera - Tu Futbolero](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2N2Yi1IM29tRlNES1lzUlpwd01vcXZ6VXhlTFE2YldLNUZ4WnBkUmI3dHRoVjR5RXdSUUwxSElhRGhXb3MxckFwNjFCVHpuOGRucE05TzEwbnhseG5KcHAxdFZRY0xBM0o1SHdVQ3F2ZnMzZVlMckRDaE5ubFE1WVZjUTAwUDVUZDdsdkM3ZldEUHplaEw3dlp1b0kxbDdYamhnZkJuVkw?oc=5)
+
+2026-12-24
+
+Fuente: [Tu Futbolero](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2N2Yi1IM29tRlNES1lzUlpwd01vcXZ6VXhlTFE2YldLNUZ4WnBkUmI3dHRoVjR5RXdSUUwxSElhRGhXb3MxckFwNjFCVHpuOGRucE05TzEwbnhseG5KcHAxdFZRY0xBM0o1SHdVQ3F2ZnMzZVlMckRDaE5ubFE1WVZjUTAwUDVUZDdsdkM3ZldEUHplaEw3dlp1b0kxbDdYamhnZkJuVkw?oc=5)
+
+---
 
 ### [Casadei, de baja dos meses por apendicitis con el Annecy - Tu Futbolero](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUNMUHVyNF9VbEtZaEtlSkdGZDRtbnBONjhJYWNfaFc0WTJjaHY3aFFDdkNWbmx4RHREN2swdnVXRlBoeUZydGZNWTdYQy1WdWUtUzJfangyM2tpV05hOGdRcFF6SlZvZGEySFRWRXhTUDE1aENLSDRsUDNUUW5LanpoOHJJU3dyMzhfRXdwZXZKZHlxdTVHMGVFTjN1NnJubkE?oc=5)
 

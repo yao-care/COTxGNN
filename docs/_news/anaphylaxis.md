@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre shock anafiláctico (anaphylaxis)"
+title: "Noticias sobre anafilaxia (anaphylaxis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre shock anafiláctico (anaphylaxis). 16 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre anafilaxia (anaphylaxis). 20 noticias, 5 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
-# Noticias sobre shock anafiláctico (anaphylaxis)
+# Noticias sobre anafilaxia (anaphylaxis)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre shock anafiláctico (anaphylaxis)?">
-<strong>shock anafiláctico (anaphylaxis)</strong> tiene actualmente <strong>16 noticias</strong> y 5 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre anafilaxia (anaphylaxis)?">
+<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>20 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «shock anafiláctico» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «anafilaxia» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -33,13 +33,45 @@ Esta página reúne las últimas noticias de salud sobre «shock anafiláctico»
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (20)
+
+### [Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
+
+2026-12-24
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
+
+---
 
 ### [El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
 
 2026-12-23
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUUZzekJmOGdFNXVsbnN5N1haVzRVemROTmtqYkNKbnFtbU1vdU95MC13SS1rdEtiNk1fbC1wUkY0Nk53NC1nSzJ2UG1Nel9kdmlKcERsRmJlT0hVM2pLY09tQThOVmpzeXdVR09FS09udWFicTFLVnE2Z3lnRkYwRjlIVUlBRmRUZ0MxY3JpRXQ2NzNCNXVyUFc0NlA2dw?oc=5)
+
+---
+
+### [Una investigación española identifica una nueva vía para reducir la gravedad de la anafilaxia - Somos Pacientes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3lkazlwQ2JqLU9UT2JZZENoeUVsbWtUckRzQXlRb2tjSlE5cEQ2TTFWTGNmWlV0X0RSUEJ5ZkwzclNDUEJBdTJwNi10TVVqYzh2TTY1U3pQdU9LbmYyTElxXy0wX1YyWVFOVGdqcU9UVlRoaUc5TU5mSDZDQmZfSEY1Y0JpQ3p4My02Vi1GOU5Edk5CZHFQUksxOGIwcnFMb2lMUU1qTUdCUXQ2OTNrLU5ycDdBQQ?oc=5)
+
+2026-12-23
+
+Fuente: [Somos Pacientes](https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3lkazlwQ2JqLU9UT2JZZENoeUVsbWtUckRzQXlRb2tjSlE5cEQ2TTFWTGNmWlV0X0RSUEJ5ZkwzclNDUEJBdTJwNi10TVVqYzh2TTY1U3pQdU9LbmYyTElxXy0wX1YyWVFOVGdqcU9UVlRoaUc5TU5mSDZDQmZfSEY1Y0JpQ3p4My02Vi1GOU5Edk5CZHFQUksxOGIwcnFMb2lMUU1qTUdCUXQ2OTNrLU5ycDdBQQ?oc=5)
+
+---
+
+### [AEPNAA pide más escuelas seguras frente a la anafilaxia en 2027 - Ifomo Noticias 24h](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMlV6SFAtajdaUS10SHRTZmY0bUJEYTdlTzRSRU9saXRyakVBREI2SDJLLUFjM29Sd08xWXdyVkRtck1CNzVua0R0Ml9FQ3dmdDI3V2hRcmZUSUFqVnM2SU5zYll6ZTEzd08zbTdQc3NrcF9NcGxXbVFJS1RxcndxNXVwOXZNMTA4eGpBS3d3dl9iQnhuUktCREpWWmM2NjlieGktYWJNOHJCZTlyeTZIX055ZEdqbEZBY1h0Z1FxWmlMNU8yWHY5ZDZJU0RRczE1MlNLNXFSaHliV0t0ZFM3dDdKTjBKeUVHX1HSAe8BQVVfeXFMUGxHVFdzbzUyNzc4YTBEa1pZZjRKcVJ3YjVtZUoyNmtucE1GT3JNbXFPQUNlUWZSMFF0b3BEdFMxQWRLSlhhbHQ5ZEl1UlZ2MlE4dkxOUHFyWnZwc2xzVTZhYzVaSHZ5aGNaaGRPYUtJLUpQM3Rad2dmaG1lbW9GTjVZVENCVDZXcm1Bb2dkQ0pwTUNhTWJibkRXUFFkakt3MnN6QkV3TGJpd24zTGkxX3BmdWVXd2tKRC1UdXVfeVBPWUxFcVhVLTBqeXplRXJ2VUlUWGgtTmJ5Z1VZRXlNU1pPY1BKSXRjamVGMzZlTDA?oc=5)
+
+2026-12-22
+
+Fuente: [Ifomo Noticias 24h](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMlV6SFAtajdaUS10SHRTZmY0bUJEYTdlTzRSRU9saXRyakVBREI2SDJLLUFjM29Sd08xWXdyVkRtck1CNzVua0R0Ml9FQ3dmdDI3V2hRcmZUSUFqVnM2SU5zYll6ZTEzd08zbTdQc3NrcF9NcGxXbVFJS1RxcndxNXVwOXZNMTA4eGpBS3d3dl9iQnhuUktCREpWWmM2NjlieGktYWJNOHJCZTlyeTZIX055ZEdqbEZBY1h0Z1FxWmlMNU8yWHY5ZDZJU0RRczE1MlNLNXFSaHliV0t0ZFM3dDdKTjBKeUVHX1HSAe8BQVVfeXFMUGxHVFdzbzUyNzc4YTBEa1pZZjRKcVJ3YjVtZUoyNmtucE1GT3JNbXFPQUNlUWZSMFF0b3BEdFMxQWRLSlhhbHQ5ZEl1UlZ2MlE4dkxOUHFyWnZwc2xzVTZhYzVaSHZ5aGNaaGRPYUtJLUpQM3Rad2dmaG1lbW9GTjVZVENCVDZXcm1Bb2dkQ0pwTUNhTWJibkRXUFFkakt3MnN6QkV3TGJpd24zTGkxX3BmdWVXd2tKRC1UdXVfeVBPWUxFcVhVLTBqeXplRXJ2VUlUWGgtTmJ5Z1VZRXlNU1pPY1BKSXRjamVGMzZlTDA?oc=5)
+
+---
+
+### [AEPNAA busca que más comunidades aprueben medidas escolares frente a la anafilaxia en 2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5)
+
+2026-12-22
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODF3QWVjcDk1VnhSNEw5NGNMUEpHNmswTkxkMEZMQzFRS3dHUDdqR0hRZDZUTk1CSEU1enlWUmpOUEdfQlVLbF9QMHUwck9YeTZJdHRLdzAxaEt3ZWhhdDRuVExENkJFMlBYVUVHV1FuOHktcEN0MFhIZThXZ2hKRVF1MkdPYWVPMTRqVENscE5aSjRnSWQ1azhNcDVDaVJrMnpLa0pmYVFaNTFqdWF1ajVoLUNmU2RqUFU2N2s4em5wQdIBxwFBVV95cUxPQVEyX2N3bDQtMVFUOU5BMjExbXM1U2U3TUxvTFctd2gwVlBnOVJwbnFneUVnd3BBXzl5VkF3RHVjS0pORkN5cVZTLVh0X2J6bFZPZE1IcmFsSTZ4YzNWNUNoTjJZbm1JYUpXRlVfNkhoRnlXU2lpc0JtZUNSNlFJcS1VUjMwSkpuNV9ja0xoVWNYZmNROElnbV9nVjZES29pN1lpQkpleVJNODRuNXltdGJBWDJkQnFiZnYyckJNRFB3V21QVXBB?oc=5)
 
 ---
 
