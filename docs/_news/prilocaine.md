@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Prilocaine?">
-<strong>Prilocaine</strong> tiene actualmente <strong>44 noticias</strong> y 10 indicaciones predichas.
+<strong>Prilocaine</strong> tiene actualmente <strong>45 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Prilocaine con las �
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (44)
+## Noticias relacionadas (45)
 
 ### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
 
@@ -171,6 +171,16 @@ Fuente: [Computer Hoy](https://news.google.com/rss/articles/CBMigwJBVV95cUxQNnZC
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [El Sureño](https://news.google.com/rss/articles/CBMigAFBVV95cUxNWFNpUHAtUkFnWGVENklESHN4YjNYS0pqaDZyU0F2NTZwazdSb1RadE9uUXBCZ19tY2czVHppQnVJWHBDYldGVWJLVkRlUHM0dUswZFlJWkxrTXh6U0V0NVFrWnpJZXVMWk5KOGdybjI3aUN6SUJYalF2a2JNMklTTg?oc=5)
+
+---
+
+### [El relato de Mirtha Legrand a flor de piel por sus 18 días en terapia intensiva por una bronquitis: “Estoy fantástica”](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
+
+2026-12-22 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcG5lYlZodWpQYVRlRnRoQ0tyZzM5bzN2SktvOW1TelZqZXdtWXBHNlBmVkZYaGo4WlpLMjVrSXB0SmdrOEg3ZF92Ym1fVW9YYmgyS0JwWHN0NzE5dDhGWVdsZ05IYVloZV9sVHh5aTNNNVhtaTFXdHA4Y0NJbzJLZDRuV3pDWGxKZzZTSjczTnI4WVVMaGlVRy1EUFhXM1dVbnR1Y1JtejJic1BKLVFEVXUxbk9RQWpQNHY4bzR3VjQzc3ZHOS1QM3l1SkVxNl92R19qTC1DazRoQmlPZUZPUkNjVVkwaXRucTF2U0VydG1fOExicUHSAZACQVVfeXFMTURSbnhYM01xOWFodnV3cW5wZlRadDNObFpNTm5HZjNBdDhPT1VUQmF1YUp0Q3lmbE5tUXc4MUY4LWRmdDZnU2VGVnEyYW1XaERDcWtTdHZXNmgxQktRRTd2UWdDa25GTnVEbjZLY3NQYW5PV2R3ZGpCRERCTXdHM0d0NzlYYjFMZHhJOWlWRzROcEhIalFlY0RSUzRRYXhsY3NoWC1SN2NkVDRyZVN0cC1GZlZUZU85Y3NXSWEzWVd3WmNTOEk4N0ItTE1LamJfTl9HMWpjTVBXZXdtS0xPMjNQZ2R0eVJEaklUZ21hdnlpbDJOdzlPd2NBV3dwc19fdGgwSURPSmx0ek95NXBiMEI?oc=5)
 
 ---
 

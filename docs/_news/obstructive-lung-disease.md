@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre EPOC (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 27 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre EPOC (obstructive lung disease). 28 noticias, 3 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre EPOC (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>27 noticias</strong> y 3 medicamentos relacionados.
+<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>28 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
+
+2026-12-25
+
+Fuente: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
+
+---
 
 ### [Reducir las crisis en EPOC para disminuir la huella medioambiental - La Razón](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHZ5TmlNSVZiS3Vob1cwd1pJam5ZelB3NWlrYXJvODdHcnBJeG9qSzZJTjYyZlBudng3cXZRRkJQMFhBMVhoSFh3YXpSdU1BVEl1X25hU0d4MWNTU2JHMlRjOC1mNDJMOU1zTjEwV1VPWDVPRVZLYkFzMERVZjBIMlNnUHZNYkFuSU9lMmY1SjZib3BRVHBVRFpLck5PQnZDMzY1M1NjMXE0N2R3MGZDeHJHZDlLbHN6cXfSAc4BQVVfeXFMT3pPSVoyLUFqbTMyVVVXX3ZuZzVwVUZlcHBHcWJIVnotZnRUaFdMZXQ2amRLMnc2SE9zbXJTenFnM3BDWllLTVlxYmF6N3A4cUhZZmF0XzZxd3lMTjJld2xRSG1YNXNYUGFMYmQ1R0ItblVuajJ4ZTdvcVRQVWxCb015RGZfUlBTem9Zc2MzeVVZMGVUYzhnV1dUUU9VdVJMQ0VzQWF6U3hod19IWl9mUkJPVDFBamNfUXI4YzFDeVItU0ZGNFRpdjFEMG8tM0E?oc=5)
 

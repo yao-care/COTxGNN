@@ -38,6 +38,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 
 ## Noticias relacionadas (50)
 
+### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
+
+---
+
 ### [Un atlas de 2,5 millones de células tumorales podría anticipar el riesgo de metástasis en pacientes con cáncer de pulmón](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUI3bVR1Q2VscUxxQWswcVI4dktCNjFSWEcxOGc1M1prQlZwcV90b3M0STFlTzdDWExxUDlQQlZGdUJmVHpYaTdJa05KWUpMcFN1QkhWZHQwUHZYVkN0blRNYW9NZERpVGxTOTJjLXU2c2tsa1VaWHpDeDhjZjVhNDhLS0xzZWtCenlKRWJkWEQ4QW1TRmhoZGRGNklJQnZ0bW9mb1VoSzdXbHpYdGk4TzZpWmxiQzFBaVd1Q0hTWmh4YzRFSzNHd051NVpUZ0JJejFCa0hTVlFQTVVCT0tWbVVaeUxDbkRvQVJRWTdhVmItcTdFUWFSTVJUNWZSd9IBmAJBVV95cUxOV05IdWNJR3JQbHpYS2REVHJrVmM5R3piRlZvUGlZVWlMVnFfckZhNXhTQlFrV1lRMmJFOUdCZ0ZkYmZUbkFCUnVZZ2h5S0ZNODJTeE9YVThIU2dqZW02UU52dEhNWTI4Z25IX2xrN0Y1NjB1endzUmZpVzNVclh2bC1iMGhjQ01nTXhsd3RTdVowN2V0YzJ3SXZtOUZGVmxERE93WXhvUGFLeFRfRlNIYmF3YVZGd212OWpHTl9mc1VfZmJQTTFHRWxZYjdOaW50UHI4RG5sXzVTV0ZhSlJxM24zbUhfUktFbUtybWxSSGxicHdyd0k0U0hEd2tYMzV4eUtRT2JaSHhxMEg1cWplR0t6MGxuY0Jr?oc=5)
 
 2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
@@ -75,6 +85,56 @@ Fuente: [RTVE.es](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSjhzMXdzT
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPREFVbzI5LUUzUmNFRHNWX1l5WEhXUWZUbWJCVVExX3RFd3hCRGpncHRCTXd6UzZodWRCRzd3NmFLLTctVmJEVnBGVEx3WnU2WFlrdmxKdnlnV3lWMG82dWRZZXhGaGh0OG9ETHk5UHlFZDFKblZ0blJoS1V2RlJjRTc3ZEljUXRtWlRwTW1sRXQzNW8?oc=5)
+
+---
+
+### [Vacuna experimental protege a ratones contra el cáncer gástrico](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1RrZ1VhM3FJZ3VDZEtGZC14UjBXcHJ6Q1hCU1pxNllxSldmT0RtLWw0cUhzX2hJTW9pZkt4R19jMWdwUzhUdkZwWUZtZVdscUgwZkp4dlNCMlBkNW92cnNqemFEVWotTTAxTnYxazVpZ1g1eC1kVkx6OWFmaTcxTjFTYllhU1dpMXBzbWV0RjBMMTVadWZPdVQtbllWRDZqZVYzcnkwVdIBmwFBVV95cUxOWFROaUY4QlFVZXBMZVg0amhJVXFtVjQ4OG9LYkF0VExRdmZMSTJHZlo3T2VqbzJIQzViaG1fVy1hdzZRMkFLMENOamZ5RVRPNV83MVM4U1Q3eWdjSG9LWHBPTWVPUWI1dUpRZ0ZNejQtb2VZSEgzLWhhUHNaQzk2WHNWSjRxbEdtSWZiYlFnandkQzhGWUc4aXFGQQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ1RrZ1VhM3FJZ3VDZEtGZC14UjBXcHJ6Q1hCU1pxNllxSldmT0RtLWw0cUhzX2hJTW9pZkt4R19jMWdwUzhUdkZwWUZtZVdscUgwZkp4dlNCMlBkNW92cnNqemFEVWotTTAxTnYxazVpZ1g1eC1kVkx6OWFmaTcxTjFTYllhU1dpMXBzbWV0RjBMMTVadWZPdVQtbllWRDZqZVYzcnkwVdIBmwFBVV95cUxOWFROaUY4QlFVZXBMZVg0amhJVXFtVjQ4OG9LYkF0VExRdmZMSTJHZlo3T2VqbzJIQzViaG1fVy1hdzZRMkFLMENOamZ5RVRPNV83MVM4U1Q3eWdjSG9LWHBPTWVPUWI1dUpRZ0ZNejQtb2VZSEgzLWhhUHNaQzk2WHNWSjRxbEdtSWZiYlFnandkQzhGWUc4aXFGQQ?oc=5)
+
+---
+
+### [Una vacuna contra la bacteria Helicobacter pylori mostró resultados prometedores para prevenir el cáncer de estómago](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVzJLMUlNVkhZOERmZzdFLWl4bEJEQmJueUg1T0oyMTVRZExjVmpwRTVGSHdFcm9TVDZWMFJBMEszRko2UGMycWhlZzZHY1JHZzZXNkptaHRTamFvZjVONU5fbUREWkVhV2kzdm9OVHVsRVYtUDJ2LVE0SlU5VVZMTXZkYmZjdlZabWVydmk2RXktQTh3elNIOGVnMVhTRXZGRlBpeTRPZktCYU84ZUs2ZHBEQU9ab2NyOVFfek96Z3gzcUJ4WTdkMlIyWnE2cnpzcEhQN0tGM194TFFuZzJhUkh6RHZvYlFSZXQ4Wnk0V3NkelNMX1VFdHdR0gGUAkFVX3lxTE5ONUlyQWhDanRjV1M4d2ZRNkwySUpVLVNhWXZBVGRDQWg1V3ZFeTFDcjgxWFp3Y0NNdjVBRlIzNUtLYktnb3ItaGhaWlMtUEtaT1pJblF4RV9uaWw5dG9OMHpLYlpyRmVaUVpKVXlMOHEtM2ZnZzB4SjBJM0RUZlN6NmV1ZGlxX212R1o4VC0wVEZqaGwxQXIwdzlqMjFvdkJrVmtIUDA0SWRVRmNoLXFXNzRVM1Vub1JKUDk1Z3NMX0JtQmo4eXgyN1hVV0dqMzNFZ0ZXMjVoTXZDUjNQYktTNmVhU0k5c2VfZUhuOW5Qd2U0OTFBbVQ5eUhZZ2pMVTZoM3U0TnltS2syUHBlalo5RlNjRw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVzJLMUlNVkhZOERmZzdFLWl4bEJEQmJueUg1T0oyMTVRZExjVmpwRTVGSHdFcm9TVDZWMFJBMEszRko2UGMycWhlZzZHY1JHZzZXNkptaHRTamFvZjVONU5fbUREWkVhV2kzdm9OVHVsRVYtUDJ2LVE0SlU5VVZMTXZkYmZjdlZabWVydmk2RXktQTh3elNIOGVnMVhTRXZGRlBpeTRPZktCYU84ZUs2ZHBEQU9ab2NyOVFfek96Z3gzcUJ4WTdkMlIyWnE2cnpzcEhQN0tGM194TFFuZzJhUkh6RHZvYlFSZXQ4Wnk0V3NkelNMX1VFdHdR0gGUAkFVX3lxTE5ONUlyQWhDanRjV1M4d2ZRNkwySUpVLVNhWXZBVGRDQWg1V3ZFeTFDcjgxWFp3Y0NNdjVBRlIzNUtLYktnb3ItaGhaWlMtUEtaT1pJblF4RV9uaWw5dG9OMHpLYlpyRmVaUVpKVXlMOHEtM2ZnZzB4SjBJM0RUZlN6NmV1ZGlxX212R1o4VC0wVEZqaGwxQXIwdzlqMjFvdkJrVmtIUDA0SWRVRmNoLXFXNzRVM1Vub1JKUDk1Z3NMX0JtQmo4eXgyN1hVV0dqMzNFZ0ZXMjVoTXZDUjNQYktTNmVhU0k5c2VfZUhuOW5Qd2U0OTFBbVQ5eUhZZ2pMVTZoM3U0TnltS2syUHBlalo5RlNjRw?oc=5)
+
+---
+
+### [🔴 Murió un histórico arquero de la Premier League tras una dura batalla contra el cáncer - La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [La 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXhhTGlxdUlXdlVmS1cxR1dqTWg3ZUZwVzI1c0RhajBNQlRjWFlEcFExRnJmNVktckRUVzhGTllpNlpFaFJocURHbFRhZUQ1TDU1V05fZ2hEcmhuM0dYUzJ1a1JaV19ncVFIbHZ2VGtZM0Nsdk1ReWVBNWNjUDh6S3NzaEtuTlVqLXgwZm9uVGlad0ludWgxaEc1amZqeGJMSFBuR1E2U25hcHB6cURLMzhHSm9kWG5qNkNXSnRDRGhqY0k?oc=5)
+
+---
+
+### [¿Qué relación existe entre la vitamina D y la tasa de supervivencia de los pacientes con cáncer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
+
+---
+
+### [¿Síntomas o enfermedades y cáncer esofagogástrico?](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHBwRXpUQlVBQXJmN3hLOGgxX21DVGpIOU11eENGcjZiczBXcWp2SmM3ejhLeUVIRC1MeW5ZWWdtMmtPNUFtajR2cm82YUFOLXBPYzU2TzZWVllFWHpUcm4teGkzU0JaaFpBYVlVVDBRZnluaE5PeGRMTFBqUnpfZF9SLVBvMlVvVzdwOEMtMDRsYWJDclFjT2tudnhla3dIS1Q1dXllYlZSdk0tajR1MHM2S011Q29xSnBpX1cwX0hKUkZNdDhQcmZ6Yjk3eTVRNUJEd2hjMjE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHBwRXpUQlVBQXJmN3hLOGgxX21DVGpIOU11eENGcjZiczBXcWp2SmM3ejhLeUVIRC1MeW5ZWWdtMmtPNUFtajR2cm82YUFOLXBPYzU2TzZWVllFWHpUcm4teGkzU0JaaFpBYVlVVDBRZnluaE5PeGRMTFBqUnpfZF9SLVBvMlVvVzdwOEMtMDRsYWJDclFjT2tudnhla3dIS1Q1dXllYlZSdk0tajR1MHM2S011Q29xSnBpX1cwX0hKUkZNdDhQcmZ6Yjk3eTVRNUJEd2hjMjE?oc=5)
 
 ---
 
@@ -475,66 +535,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE1OU1Rqd
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOREp0VXVmQzUtWUhlNHlVV1prT2ZZRWt3Y2dlcjhmRTJTS09MYlk4cTdLVlpURjY1MThfRDY1TTZjOGFHYS1fRlYzRHlkRDlnazZjZkdKVV92STN4b2ttQlZJWC1XYnViaTc0ZkxJSmNwazFnOHNYNmgyVGpBbkNnSzlYakhSZGtOSkxLTzdIU3RKQ3FQNHRxbTV1emZCT3lPWlFheWZ3MnFNRXF0RnZTb1J5NXlOc3hnMU0wZndJd2Q5MmZGWlF1RU9XcFZLblU5aHdVdm5R0gHfAUFVX3lxTFBNUmRTZVROYkUzSjNQTW0tTm1BdGg4bU9yaHlkTzQ1U0ZFTEtSc1JPOWM1NlJpVTkzZFVQLUN6VlNrSS1sMC10NUN0enl4VTRmb05TeWxQZWJCeEZ3UTlEUnl5ZGcwU0w5bWxmRDNpQ0tQdGRGVVROWUNZanRRRklnZWxoWTFxOE5SVU5vQ0hRblVtcDFES2lTamZLREZSenl0TEExeGlpMTIyeWM3WXdOaFdtQVdpLVEtRzZXZFM0b2ZHV3dzdGk1MGF2LWZJUzhJa1NqejZ4NTdxRkJGLVU?oc=5)
-
----
-
-### [La cirugía robótica ofrece más oportunidades para los pacientes con cáncer avanzado.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd291Qnh5bDN6TDBvZjVkNC14bDltdTR6ay0xYkZsU1hhMVZYQUpkUmpOeVpTdHJVanIySkRyckMxanR3WmpPSDFKSGwtdmJNOTFUc2wxNnFscjZ6WVI0ZEJDb0FjZkNqWUl1a3l3NFJTQktTRGYtbXpsWlo5U3BzS2ZrQW1iajlmSENBMA?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd291Qnh5bDN6TDBvZjVkNC14bDltdTR6ay0xYkZsU1hhMVZYQUpkUmpOeVpTdHJVanIySkRyckMxanR3WmpPSDFKSGwtdmJNOTFUc2wxNnFscjZ6WVI0ZEJDb0FjZkNqWUl1a3l3NFJTQktTRGYtbXpsWlo5U3BzS2ZrQW1iajlmSENBMA?oc=5)
-
----
-
-### [58 días para un diagnóstico de cáncer tras ir a Urgencias - El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
-
----
-
-### [El Hospital K utiliza por primera vez el ICG para reconstruir la lengua de un paciente con cáncer.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
-
----
-
-### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
-
----
-
-### [Un barrio rico de EE.UU. reporta aumento de casos de un raro cáncer, y nadie sabe por qué](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmZGYVZUUS1SYkwzbU15ZTZ4MDdVcTY0V3g1dmhBUDJYSHVQUTlwVC16b2dVTXFQb3Q1c0FoVzFqeUhUNzdIRWpLVE9RS1ZCWHJoc3czMFgxZVhKWnV0R2h4RldnNGlsbmUzRTM0TktZQWkxUS1NbXNzR2NRU0hVQmJ6bjNYSlpkVzNWd1FucUpmek5FQmgzSHZ5QTV3UDNQc2ZIMmlPM3RaSklOVGdaemFvdDlNZV9wZWtV?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [lajornadanet](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmZGYVZUUS1SYkwzbU15ZTZ4MDdVcTY0V3g1dmhBUDJYSHVQUTlwVC16b2dVTXFQb3Q1c0FoVzFqeUhUNzdIRWpLVE9RS1ZCWHJoc3czMFgxZVhKWnV0R2h4RldnNGlsbmUzRTM0TktZQWkxUS1NbXNzR2NRU0hVQmJ6bjNYSlpkVzNWd1FucUpmek5FQmgzSHZ5QTV3UDNQc2ZIMmlPM3RaSklOVGdaemFvdDlNZV9wZWtV?oc=5)
-
----
-
-### [Ganglios linfáticos inflamados e indoloros: ¿Cuándo se debe realizar una revisión para detectar el riesgo de cáncer?](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVUxhVFFMaV9MbWRpYS1KSTJyTlVyd0xCNzNialhzeDZpczQzeE9ETjI3NmM1RTZtbFNLaE92alRHTG9BM2FCTTI1dHF1NzNpbDMyX3VOTldrNVk0Q3pscHRJZ0xlMlk5QUlVUTI3QmNUYWxUOXBfOEo3TDBuTnNhZzZKWXRp?oc=5)
-
-2026-12-21 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVMzVUxhVFFMaV9MbWRpYS1KSTJyTlVyd0xCNzNialhzeDZpczQzeE9ETjI3NmM1RTZtbFNLaE92alRHTG9BM2FCTTI1dHF1NzNpbDMyX3VOTldrNVk0Q3pscHRJZ0xlMlk5QUlVUTI3QmNUYWxUOXBfOEo3TDBuTnNhZzZKWXRp?oc=5)
 
 ---
 

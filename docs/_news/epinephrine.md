@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epinephrine. 3 indicaciones predichas."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Noticias sobre Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epinephrine?">
-<strong>Epinephrine</strong> tiene actualmente <strong>27 noticias</strong> y 3 indicaciones predichas.
+<strong>Epinephrine</strong> tiene actualmente <strong>28 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Epinephrine con las 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
+
+---
 
 ### [Reducir las crisis en EPOC para disminuir la huella medioambiental - La Razón](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHZ5TmlNSVZiS3Vob1cwd1pJam5ZelB3NWlrYXJvODdHcnBJeG9qSzZJTjYyZlBudng3cXZRRkJQMFhBMVhoSFh3YXpSdU1BVEl1X25hU0d4MWNTU2JHMlRjOC1mNDJMOU1zTjEwV1VPWDVPRVZLYkFzMERVZjBIMlNnUHZNYkFuSU9lMmY1SjZib3BRVHBVRFpLck5PQnZDMzY1M1NjMXE0N2R3MGZDeHJHZDlLbHN6cXfSAc4BQVVfeXFMT3pPSVoyLUFqbTMyVVVXX3ZuZzVwVUZlcHBHcWJIVnotZnRUaFdMZXQ2amRLMnc2SE9zbXJTenFnM3BDWllLTVlxYmF6N3A4cUhZZmF0XzZxd3lMTjJld2xRSG1YNXNYUGFMYmQ1R0ItblVuajJ4ZTdvcVRQVWxCb015RGZfUlBTem9Zc2MzeVVZMGVUYzhnV1dUUU9VdVJMQ0VzQWF6U3hod19IWl9mUkJPVDFBamNfUXI4YzFDeVItU0ZGNFRpdjFEMG8tM0E?oc=5)
 
