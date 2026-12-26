@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Prasugrel. 9 indicaciones predichas."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Prasugrel
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Prasugrel con las ú
 
 ## Noticias relacionadas (50)
 
+### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+---
+
 ### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
 
 2026-12-25 <span class="news-indication-tag">migraña</span>
@@ -53,6 +63,16 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 
 ---
 
+### [Luis el Gallo comparte cena de Nochebuena con enfermos de lepra en Nigua - Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+---
+
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
 
 2026-12-24 <span class="news-indication-tag">migraña</span>
@@ -60,6 +80,16 @@ Fuente: [Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallH
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmxuSTNyRkY2V09fSXhLZDZQc3JpeEhfbTBoaUY4dkI4TjhwUnpBSzhhSHdYTnVvTG9QTEJUVXRIcHNuNTFJSmVhWlRWSXZta1MyenRhM0dreDlhaVVQMXgzWVZ1Y0YzZXVIOVhxU3BVbW5yc3pXcGU0eU1ndnJLM2YxWUp4SGptR2dteUlBMGhKUS1FNkloUzk4a2RhemZDc0tKeE95UmEzYnBKWGxVMUVZZHVYVmRZREJ4dXdCX2RQVEJYY2c4Z1pyONIB0AFBVV95cUxOdzRBanJTWUJXTGtHN0xfZUIzejFycU4tbUdlbmxxaDVpMUlqZlNYLWFEYkxXMjVhSWdjbTBIYm91ZEtTSHhnUG94TXpLYmlSclp4c2xBaUtpSlctQ0pVTF9fQzZuWWJDdExlaDBYR1VhdGhWUENpX25sQU5MVDFrcU9hcG5JV3ZNc3k4R1FlM1NySE1zTUNQZHdqdFFvQzVMS2JfVlVXWFExMkE1VnNTVERoSXlvUDJ4UW5NaUt2YXA5VGprcXdDbmZWVm9NYXhH?oc=5)
+
+---
+
+### [La Lepra cerró dos refuerzos: un delantero del ascenso y un lateral de Unión - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
 
 ---
 
@@ -510,36 +540,6 @@ Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlS
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [Diario NDI](https://news.google.com/rss/articles/CBMitwFBVV95cUxNb21CdmVFMHpPZ19YdnZXek84Z0picnJ3UU9rNmlBUldsd2tmNk9LRFltdTNEdmtXdnBQVkswQjdVTHV5TVprWXZMM192TlEtUnc0bGN0VjJYRTBrR0hJZ0J0d3UtMldaSUt0TTU1QWJkUmxaS085dGpKbVViSWYxX0w4Um1oSU5BWUtMSWw5QkJtRjBTX3JuTE5BWlBTS2Z6QV9vRXpXWEx5TFI1eWhZZWh1bUJqUFE?oc=5)
-
----
-
-### [El Tomba, el Lobo y la Lepra ya saben cuándo comienza el Apertura 2027 - Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Mendoza Post](https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWZjajBYbTdacEtpeTNLVE5lMl9valRfQWNjM0RRZHROSkp0cFFMNTBsVUpxeXFYR2xGS3V0cjE2dGlUZXlHQ0pNNXFYd0pNVWxYMGpuc1hia19fZmJzOVhrNmQ1b1JkYms2czZNUWY4U3ppaUtidm01WThpaXpmWkhldVliRHJaUjVpNTJwdGRyVHk5SnZ2bGpUdHJCNzBm0gGgAUFVX3lxTE8tZmNqMFhtN1pwS2l5M0tUTmUyX29qVF9BY2MzRFFkdE5KSnRwUUw1MGxVSnF5cVhHbEZLdXRyMTZ0aVRleUdDSk01cVh3Sk1VbFgwam5zWGJrX19mYnM5WGs2ZDVvUmRiazZzNk1RZjhTemlpS2J2bTVZOGlpemZaSGV1WWJEclpSNWk1MnB0ZHJUeTlKdnZsalR0ckI3MGY?oc=5)
-
----
-
-### [Fue campeón en Boca, pasó por la Lepra, manejó Uber y entrena pibes en Laferrere - Mendoza Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXlMWlhPR1dYV2puZmFNeEY0b09XdDhlV3dORDVwOV9WTHdTaGVhWXN1WVJHeUtFNXAzb1ZyeXVJWE9kTFFiZEx1R2I5S1k2d2EzQkVKb0NBTGdHNGRrZkJUXzJSaW0ySGwtOVVmWU5vWWd2b0ZQcDQ3ckhodWptSFF5bDJVclNPcHB3UWU3eTJpa1llT0Yta2ZqdlBfV0VWSVZhOERLUWE2eUVBQUlmUjJtcGZYd0E3TmRybU1yUnnSAcABQVVfeXFMTkF5TFpYT0dXWFdqbmZhTXhGNG9PV3Q4ZVd3TkQ1cDlfVkx3U2hlYVlzdVlSR3lLRTVwM29Wcnl1SVhPZExRYmRMdUdiOUtZNndhM0JFSm9DQUxnRzRka2ZCVF8yUmltMkhsLTlVZllOb1lndm9GUHA0N3JIaHVqbUhReWwyVXJTT3Bwd1FlN3kyaWtZZU9GLWtmanZQX1dFVklWYThES1FhNnlFQUFJZlIybXBmWHdBN05kcm1NclJ5?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Mendoza Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXlMWlhPR1dYV2puZmFNeEY0b09XdDhlV3dORDVwOV9WTHdTaGVhWXN1WVJHeUtFNXAzb1ZyeXVJWE9kTFFiZEx1R2I5S1k2d2EzQkVKb0NBTGdHNGRrZkJUXzJSaW0ySGwtOVVmWU5vWWd2b0ZQcDQ3ckhodWptSFF5bDJVclNPcHB3UWU3eTJpa1llT0Yta2ZqdlBfV0VWSVZhOERLUWE2eUVBQUlmUjJtcGZYd0E3TmRybU1yUnnSAcABQVVfeXFMTkF5TFpYT0dXWFdqbmZhTXhGNG9PV3Q4ZVd3TkQ1cDlfVkx3U2hlYVlzdVlSR3lLRTVwM29Wcnl1SVhPZExRYmRMdUdiOUtZNndhM0JFSm9DQUxnRzRka2ZCVF8yUmltMkhsLTlVZllOb1lndm9GUHA0N3JIaHVqbUhReWwyVXJTT3Bwd1FlN3kyaWtZZU9GLWtmanZQX1dFVklWYThES1FhNnlFQUFJZlIybXBmWHdBN05kcm1NclJ5?oc=5)
-
----
-
-### [Atento, Lepra: ya se conoce en qué fecha se sortearán las fases previas de la Libertadores y la Sudamericana - Mendoza Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRUZVTENvX1p2Smd5Y2tseE5ZVHNqSjBNLW9TeXZEdkRaQXlDeFRuV3FveE9aT2cwOVJZUk9IejJndk95LWFKSmM1OFliOTM0amZrWUxUZ9IBUEFVX3lxTE5CVEY5bVE2Wi1fcnRoWDhZYUsxTWRhRHp0bnh5RlhVdThuekxQVndMMnJwUFktek1RNEVLV1ZVS1B2aVNzaXR0aE9oWngtVi1y?oc=5)
-
-2026-12-10 <span class="news-indication-tag">Lepra</span>
-
-<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
-
-Fuente: [Mendoza Today](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFRUZVTENvX1p2Smd5Y2tseE5ZVHNqSjBNLW9TeXZEdkRaQXlDeFRuV3FveE9aT2cwOVJZUk9IejJndk95LWFKSmM1OFliOTM0amZrWUxUZ9IBUEFVX3lxTE5CVEY5bVE2Wi1fcnRoWDhZYUsxTWRhRHp0bnh5RlhVdThuekxQVndMMnJwUFktek1RNEVLV1ZVS1B2aVNzaXR0aE9oWngtVi1y?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 20 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre FIRES (febrile infection-related epilepsy syndrome). 24 noticias, 1 medicamentos relacionados."
 permalink: /news/febrile-infection-related-epilepsy-syndrome/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre FIRES (febrile infection-related epilepsy syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre FIRES (febrile infection-related epilepsy syndrome)?">
-<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
+<strong>FIRES (febrile infection-related epilepsy syndrome)</strong> tiene actualmente <strong>24 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Esta página reúne las últimas noticias de salud sobre «FIRES» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (24)
+
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory, AS Monaco - Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
+
+2026-12-24
+
+Fuente: [Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
+
+---
+
+### [SpaceX’s $50 Billion Arizona Data Center Faces Fresh Scrutiny as AG Kris Mayes Fires Back: ‘Be Transparent and Answer Our Questions’](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z3c3T3VRdktDTmhILW51UEpJWF9LRHFMc3d3b0lRNXFsLTBqYTlQV045THhJVTRpRzNIVzlvWTJEbHpTYnV6a2MtWkVzYlQwWmMzOWtPc1F2N2NtQVlaM1NTaEhHY1NvTGpPbkdJbC1pR0txbTlNSzRuQ2JJcWJjdWd3aTlFOVdyUzZTTVl2OHRBZUt6eHg2c2xLRjRVa195WmRkaElXZjVmLU44N3p4ODY4bjBnOENBanI2MDctcWwxdEgxeVBiUUtkYmtIZWJOek5Ta2IzTkV3NGxJRHpENVFycTVmdjl2TC1nZ2NHTTR2SS1abG4wNTRNX1ZxaFVfSnJUdjNtMHRHLWVyMHBOUVg?oc=5)
+
+2026-12-23
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMilAJBVV95cUxQUHZ5Z3c3T3VRdktDTmhILW51UEpJWF9LRHFMc3d3b0lRNXFsLTBqYTlQV045THhJVTRpRzNIVzlvWTJEbHpTYnV6a2MtWkVzYlQwWmMzOWtPc1F2N2NtQVlaM1NTaEhHY1NvTGpPbkdJbC1pR0txbTlNSzRuQ2JJcWJjdWd3aTlFOVdyUzZTTVl2OHRBZUt6eHg2c2xLRjRVa195WmRkaElXZjVmLU44N3p4ODY4bjBnOENBanI2MDctcWwxdEgxeVBiUUtkYmtIZWJOek5Ta2IzTkV3NGxJRHpENVFycTVmdjl2TC1nZ2NHTTR2SS1abG4wNTRNX1ZxaFVfSnJUdjNtMHRHLWVyMHBOUVg?oc=5)
+
+---
+
+### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+2026-12-22
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENUdS1TazZ3RHBRWFFoRUVJRmhLUXlpZlk1U2FESHZ2c1NxZmVOcXB2OExQOXNjamw5SlBiZHNqNnk4SFNmOVkybVl1bUszcjM2X3NUYllTcU5Edk5iWXhfZWZlR3FiLTNzaXkxdm5pSHhvMy12bWVWS2JLQnctMGJPUmtDRzFvNE9HWWJXYVZfUzFpMTh2TDF6bGU1dF8wVWpZMzhET1RMaDdB?oc=5)
+
+---
 
 ### [Pitchside: Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQjZCNUx5c3VmNklrdkZOdmNVTW5YdjBCUG9KWjBiNGcwUzB3QVFteDFPZU0wQjFIalVDZTF3MXJMQjFjY3BybUF1UjJ6blZUcGhXdTNqV2VxLUc2YWxlMWtreHpFUVhaYnRuVTk0UGttWXVXLWNGZEtJc3g3QXVpUjNhcTRJenVsUDV4UmlWTmxyLUc1ZmM0SzFJQlMxRXhpNGQ5SWlqdXdvakIzU0xTX3F4M3Y3QkE?oc=5)
 
@@ -45,6 +69,14 @@ Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiugFBVV95cUxPakFJQ
 2026-12-21
 
 Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUnpJRWQ5NWxZZTJOcGx2MDRzYVdvOS1zVDBKVmREYWdTVE12b0hlRHBKRkFXb0pQa0lMRHdXYU9OSU5nOGgtSzFUbGlnX2pXUEJrV21qMDRFWlkxQ3Qtbm5HdUxTb3ZMWDVlVEFmQlN3bjZYRXQwbDVHaHk0OHdUTnJHdGtrWHZrWWdFR09zSkNPTXZMSjQ4dDVIM2tGNFY5NVNGdW1QZWZHOWZTazE4ZS1oZw?oc=5)
+
+---
+
+### [Blakstad’s stunning strike fires Spurs Women to 1-0 victory over Man Utd](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWRCTkxFbW5vcEVfdE15RGdVVWQ5VXVBQVI4TXZOYWZXV2Z5QVpTdHlzVzRMUnAxVndwWW1TVGREMmdUYWp6cHliNzNVVEdaWEVDdGdwUFBHczhGOUowOEMyRElEUHNVbHpXTnZyWm5wazFyUldSQTNnS0xZMTB0Rmo4dEloZ2t6X0ZORHJNYjhSbEUxcngtRTA4dzlhcHhJOFVaVnhHUVMxSkFhOUwxWXpLMA?oc=5)
+
+2026-12-21
+
+Fuente: [OneFootball](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWRCTkxFbW5vcEVfdE15RGdVVWQ5VXVBQVI4TXZOYWZXV2Z5QVpTdHlzVzRMUnAxVndwWW1TVGREMmdUYWp6cHliNzNVVEdaWEVDdGdwUFBHczhGOUowOEMyRElEUHNVbHpXTnZyWm5wazFyUldSQTNnS0xZMTB0Rmo4dEloZ2t6X0ZORHJNYjhSbEUxcngtRTA4dzlhcHhJOFVaVnhHUVMxSkFhOUwxWXpLMA?oc=5)
 
 ---
 

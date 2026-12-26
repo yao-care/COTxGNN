@@ -166,6 +166,13 @@
       "count": 2
     }
   ],
+  "/drugs/alirocumab/": [
+    {
+      "url": "/news/alirocumab/",
+      "title": "Noticias sobre Alirocumab",
+      "count": 1
+    }
+  ],
   "/drugs/alverine/": [
     {
       "url": "/news/alverine/",
@@ -342,12 +349,12 @@
     {
       "url": "/news/aprepitant/",
       "title": "Noticias sobre Aprepitant",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -560,12 +567,12 @@
     {
       "url": "/news/bicalutamida/",
       "title": "Noticias sobre Bicalutamida",
-      "count": 36
+      "count": 39
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -871,12 +878,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Noticias sobre Carfilzomib",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/melanoma/",
       "title": "Noticias sobre melanoma",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/cefalotin/": [
@@ -1109,12 +1116,12 @@
     {
       "url": "/news/clobazam/",
       "title": "Noticias sobre Clobazam",
-      "count": 26
+      "count": 30
     },
     {
       "url": "/news/febrile-infection-related-epilepsy-syndrome/",
       "title": "Noticias sobre FIRES (febrile infection-related epilepsy syndrome)",
-      "count": 20
+      "count": 24
     },
     {
       "url": "/news/restless-legs-syndrome/",
@@ -1979,6 +1986,13 @@
       "url": "/news/rhabdomyosarcoma/",
       "title": "Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)",
       "count": 2
+    }
+  ],
+  "/drugs/evolocumab/": [
+    {
+      "url": "/news/evolocumab/",
+      "title": "Noticias sobre Evolocumab",
+      "count": 3
     }
   ],
   "/drugs/exemestano/": [
@@ -3711,7 +3725,7 @@
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -3944,12 +3958,12 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 37
+      "count": 40
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/conjunctivitis/",
@@ -3983,24 +3997,24 @@
     {
       "url": "/news/rifapentina/",
       "title": "Noticias sobre Rifapentina",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/rifapentine/": [
     {
       "url": "/news/rifapentine/",
       "title": "Noticias sobre Rifapentine",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/leprosy/",
       "title": "Noticias sobre Lepra (leprosy)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/rifaximin/": [
@@ -4323,12 +4337,12 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 41
+      "count": 47
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 28
+      "count": 34
     },
     {
       "url": "/news/intracerebral-hemorrhage/",

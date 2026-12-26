@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifapentine. 10 indicaciones predichas."
 permalink: /news/rifapentine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Rifapentine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifapentine?">
-<strong>Rifapentine</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifapentine</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Rifapentine con las 
 <p><a href="{{ '/drugs/rifapentine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (32)
+
+### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
+
+---
+
+### [Luis el Gallo comparte cena de Nochebuena con enfermos de lepra en Nigua - Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Extra Digital](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZlZNTGhHckR0T2o0WWR2bThLZ3VGRzZ0X1Y3YlJIamFRb3cySnV6Q2R0bV9vMnNGLWU2OFBXN01XN1RKemxUVDVSa2FKdWhoY1ZsV29qc3hDNFpYZXI0UjlablA4OHJqdHZLd0NQYy1IZlU3OERBSFhzTFNBbTNNLVlEVng3Tm1BZndaakYyRzFNODljQ2Q1TlpuLU9STmxBVi1j?oc=5)
+
+---
+
+### [La Lepra cerró dos refuerzos: un delantero del ascenso y un lateral de Unión - Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Lepra</span>
+
+<span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L3)</span>
+
+Fuente: [Diario El Sol Mendoza](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUdGZFZ4VWNiWUVLanZXMUU3OUNCaDBOZGJiTk9QeFFuYlhGa1VfOHFnb1RGazNjNDk1bDA1XzBHX2R5elJLRlB1bURIXzRKZ0JTUUY0NHBreXpTLXBSR0Y0MVl6aDhUakNUV2dsNjJPdmJsMVhqQjk1QnVuem5ReWtRZUdyMUVNOUIyaERQNlhCRllOMTloRmRjWmNQc2ExaGpvSllnWGxxWmV5Sm00?oc=5)
+
+---
 
 ### [Atento, Lepra: River va a fondo por Alex Arce y está dispuesto a pagar la cifra millonaria que pide el azul - Mendoza Today](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkZuNVZ0V054dERyNFFRaVJtV1A4bGtfSG92Nk01LWI1WkZJTEFxdzZ4ODRpTGdrRXR3RUhQR0NSZlVxY08ydHZ1c1BnRzgzYlc1QWZydlF0X0RXb2lRNU1oZnFEOWE0VmJaQzE1Sk44NnVkb3hYd3Q4WnhMN2VhdGFMMVJoRjdyUXNQMHUtZUNaVmRRUE5VTkV1ZFd5ck1aUkFpZmpzMTN0X1NFck1oNkpzb1g4UEVodHBpcHZZdWt0RzdkdU1adWdpbmpRT2FYSWtVck50QXJRWVHSAdQBQVVfeXFMTW5LUWhXYkhUanVVam1JZDJROGNkSW15bnR5cHdhek40NFNuR2p0c1RkM1hZamFoQk0wR3djbmFnTHAwWE9iaVFlMzB1Y3lOVzI5eEpqLWhGLTVzckVwTWJhTGtsSkZBMVgyUkM5ZzVScjZuRFY2MXZJZHVwbzFKd3dFdGZjZnZ3TjRnTkp3SXBRQ2FPY1VhQ1ZHUmZxNkRNb19HbFhOekVkdjkzVGVLNkZ0dUVRQk1KaVlZMktBYmdGMGtXNEljWEJoZ0ZtcnFOYWVKWC0?oc=5)
 
