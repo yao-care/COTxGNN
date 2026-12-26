@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hipertensión (hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hipertensión (hypertension). 27 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hipertensión (hypertension). 28 noticias, 1 medicamentos relacionados."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre hipertensión (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hipertensión (hypertension)?">
-<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>27 noticias</strong> y 1 medicamentos relacionados.
+<strong>hipertensión (hypertension)</strong> tiene actualmente <strong>28 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «hipertensión» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (28)
+
+### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+2026-12-25
+
+Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
 
 ### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYldpMUNMSVlGdGNYdGNBM21JZnVVcTk0T3Z3ckdRTVVWNjMtMzU1eHduOHEwa25COVFDemlDRUluTUJiM3hrUEk3VlhxUHJGczQ4RWc5anBoSEpVWWFyZ002ZGNkSmRqQ01ySFBtekc4RzdoR0YxMHVDLTcxYV9nS25uU3dlYVlLejY0NnM1LVl1S0wwYjVESUVJR3d3MTNkVU9nQ0JlOU1QTFU?oc=5)
 

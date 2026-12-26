@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (40)
+## Noticias relacionadas (41)
+
+### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
 
 ### [Vídeos sobre la hipertensión resistente y la aldosterona](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYldpMUNMSVlGdGNYdGNBM21JZnVVcTk0T3Z3ckdRTVVWNjMtMzU1eHduOHEwa25COVFDemlDRUluTUJiM3hrUEk3VlhxUHJGczQ4RWc5anBoSEpVWWFyZ002ZGNkSmRqQ01ySFBtekc4RzdoR0YxMHVDLTcxYV9nS25uU3dlYVlLejY0NnM1LVl1S0wwYjVESUVJR3d3MTNkVU9nQ0JlOU1QTFU?oc=5)
 

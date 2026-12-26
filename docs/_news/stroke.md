@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre derrame cerebral (stroke)"
+title: "Noticias sobre accidente cerebrovascular (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre derrame cerebral (stroke). 50 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre accidente cerebrovascular (stroke). 50 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
-# Noticias sobre derrame cerebral (stroke)
+# Noticias sobre accidente cerebrovascular (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre derrame cerebral (stroke)?">
-<strong>derrame cerebral (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
+<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,62 @@ Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+2026-12-26
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
+
+---
+
+### [Cómo reconocer un ictus en plena comida de Navidad - Diario Sanitario](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nMkdfX3pwUmdsX0tWcTdSbHZZenhpSDFzRk9MdTlwYkZZVWxKV1F1Y1B4M3A3b0Juc2Ezcm1SWWVpNWhEMHhIWmdWLV9sTjBHTEh6MDNTN0p4dF9lYnc?oc=5)
+
+2026-12-25
+
+Fuente: [Diario Sanitario](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nMkdfX3pwUmdsX0tWcTdSbHZZenhpSDFzRk9MdTlwYkZZVWxKV1F1Y1B4M3A3b0Juc2Ezcm1SWWVpNWhEMHhIWmdWLV9sTjBHTEh6MDNTN0p4dF9lYnc?oc=5)
+
+---
+
+### [La rigidez muscular que sufren asturianos con ictus, lesiones modulares o esclerosis múltiple se alivia a cien grados bajo cero en el HUCA - La Nueva España](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTNKTm12amU2WEpqVVNfY3hMbi1IMHhaTDlRdTRVazFaaG5CMnpJS3FnTFNJdTdnQlowOUdjYVZCN2N6aHg1amlZZXlyY3d0UGUwSW5wc2tsWXpWbWJ4bENiODI3Y2JsQlRVYjNDbUZJdmg0WGNKdVRSZjZwTFhWOFpDcGhob0ttdkFvcXBSaENpNEZBdmRQZnVR0gGfAUFVX3lxTE5yclZoeHZFcE5HTFNUanMzcHVCdW5LQy1NU3UyMjZkLXlRT0NZOWROQXJqalplNlpNS1ZVMkdLQ0ZXOGpGVmRVeHJfaUhRb09MMWJKVDdZbmdvX1pzYnU3UU9VeVhXTFpXVTVLSzE0emNpT2FDRExDbVdFYWhJSHJWdWNlY05pNGxOaWlGNS1HWjk2RV9KcmRMXzBQZEtFUQ?oc=5)
+
+2026-12-25
+
+Fuente: [La Nueva España](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTNKTm12amU2WEpqVVNfY3hMbi1IMHhaTDlRdTRVazFaaG5CMnpJS3FnTFNJdTdnQlowOUdjYVZCN2N6aHg1amlZZXlyY3d0UGUwSW5wc2tsWXpWbWJ4bENiODI3Y2JsQlRVYjNDbUZJdmg0WGNKdVRSZjZwTFhWOFpDcGhob0ttdkFvcXBSaENpNEZBdmRQZnVR0gGfAUFVX3lxTE5yclZoeHZFcE5HTFNUanMzcHVCdW5LQy1NU3UyMjZkLXlRT0NZOWROQXJqalplNlpNS1ZVMkdLQ0ZXOGpGVmRVeHJfaUhRb09MMWJKVDdZbmdvX1pzYnU3UU9VeVhXTFpXVTVLSzE0emNpT2FDRExDbVdFYWhJSHJWdWNlY05pNGxOaWlGNS1HWjk2RV9KcmRMXzBQZEtFUQ?oc=5)
+
+---
+
+### [7 principios para prevenir un derrame cerebral durante el clima frío.](https://news.google.com/rss/articles/CBMifEFVX3lxTE9mRUY4TE14U1NxTE04MkhvVm96MUw4MW90cktYc1Y1aGEtWmV3Z3dja01oR0ZJd2hOTFoxa255SmpBU2s0cHRCT2I4X0NKV0RxYzVTYmIzM05hN3pTWk5oWU1oZUlmLXAwTzZsR3VFaUp2NHNwOTZEOV95MkE?oc=5)
+
+2026-12-25
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTE9mRUY4TE14U1NxTE04MkhvVm96MUw4MW90cktYc1Y1aGEtWmV3Z3dja01oR0ZJd2hOTFoxa255SmpBU2s0cHRCT2I4X0NKV0RxYzVTYmIzM05hN3pTWk5oWU1oZUlmLXAwTzZsR3VFaUp2NHNwOTZEOV95MkE?oc=5)
+
+---
+
+### [Signos de alerta temprana de un accidente cerebrovascular](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINnczYVpiVm9zZGR2WU5mTjdLWWlmSkVWeUxQTDFFV2RHWU1lQ0h4eHVCdXVxVkxpWlYtbUJRRU1vUk91cG02ZDdocVBQdTZucG1XY01VVlFaS0ZZMXlETlVIelpxem8?oc=5)
+
+2026-12-24
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBINnczYVpiVm9zZGR2WU5mTjdLWWlmSkVWeUxQTDFFV2RHWU1lQ0h4eHVCdXVxVkxpWlYtbUJRRU1vUk91cG02ZDdocVBQdTZucG1XY01VVlFaS0ZZMXlETlVIelpxem8?oc=5)
+
+---
+
+### [Evento vascular cerebral (EVC) o Ictus, escribe Rodolfo Gálvez Estrada - El Universal](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlQwNUFpXzRla3lVS3M2Wm15MjI1N1FyVklMWHp5TkFkT1daOHpxVGJoX2R5RGNfVXNTMFB1UnNYVXpXb3VVNFJfNmRId0lra0xPY1RnOXVzMkNnbUJXS2JFcHlYaV9MR01NbDlOZzd1clg0Rll2dmJZM2hiZlVqTVNEZWpNWVk2aHd2bzdXS1VhbFNKWGc4Ni1tWHVwUlFV?oc=5)
+
+2026-12-24
+
+Fuente: [El Universal](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMlQwNUFpXzRla3lVS3M2Wm15MjI1N1FyVklMWHp5TkFkT1daOHpxVGJoX2R5RGNfVXNTMFB1UnNYVXpXb3VVNFJfNmRId0lra0xPY1RnOXVzMkNnbUJXS2JFcHlYaV9MR01NbDlOZzd1clg0Rll2dmJZM2hiZlVqTVNEZWpNWVk2aHd2bzdXS1VhbFNKWGc4Ni1tWHVwUlFV?oc=5)
+
+---
+
+### [Rodri Muñoz, militar, tuvo un ictus a los 23 años y estuvo 10 días en coma: “Ahora valoro cosas que antes no, como un plato de comida o el poder comer solo” - La Vanguardia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQldwRWZjeVBRd2Q5aU1QWmhXLUJwcG5ZN21IT29seUpkeG95YVdhdXRvQmNyNzJhOWVXUkhaXy1TTzBtYWF1bHlWS3V6REhZME1fSmJ4VTI2bWdvWVdDWjRUbmE1VkZQc0EtNlRJcmRPZmpVQU80ODdCUF84djl2TGFDNDNRU0lISUgyY1VkYTVITjRSQ1JLdzhGZWlKUzltLVFlQ3hrZl9zQmZqZHNfdmtRZEVNcjdqYmQ5Z3FLd28xNmJUNVlJWmVVdk5TV1NZLXZlQUFZSzlydUFuMmpOVGZ0MUFyZ9IB6wFBVV95cUxPbXlXSzdfQm1rRlVUaXVKc2FWMVAwRFZGZTJZNGV3U3dURWhDaklGSkxiV1Z6dFVlUmVVRUthYUdFcVJQLTcyX0w0NDlpWVdYdzVhZlVqeXdpSVlLeWpyQjh2R3ZURGtwWWtETk95N0NxWlc1eUVZRWdTeS1NX1dVRDFhc3cwMHI1U3ZrNFYwMzlfVkxnTV9hZnJuNHBUaGlCbW94OXJJd3JtMV96c2ZFYnc0S1VqVTl1MVRYU0VJNGQxYnJkQWxrSTdCb3Vtc2gyc0FiOXZBNFVLSERWc3NsMl94WXhLOVVObWpF?oc=5)
+
+2026-12-24
+
+Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQldwRWZjeVBRd2Q5aU1QWmhXLUJwcG5ZN21IT29seUpkeG95YVdhdXRvQmNyNzJhOWVXUkhaXy1TTzBtYWF1bHlWS3V6REhZME1fSmJ4VTI2bWdvWVdDWjRUbmE1VkZQc0EtNlRJcmRPZmpVQU80ODdCUF84djl2TGFDNDNRU0lISUgyY1VkYTVITjRSQ1JLdzhGZWlKUzltLVFlQ3hrZl9zQmZqZHNfdmtRZEVNcjdqYmQ5Z3FLd28xNmJUNVlJWmVVdk5TV1NZLXZlQUFZSzlydUFuMmpOVGZ0MUFyZ9IB6wFBVV95cUxPbXlXSzdfQm1rRlVUaXVKc2FWMVAwRFZGZTJZNGV3U3dURWhDaklGSkxiV1Z6dFVlUmVVRUthYUdFcVJQLTcyX0w0NDlpWVdYdzVhZlVqeXdpSVlLeWpyQjh2R3ZURGtwWWtETk95N0NxWlc1eUVZRWdTeS1NX1dVRDFhc3cwMHI1U3ZrNFYwMzlfVkxnTV9hZnJuNHBUaGlCbW94OXJJd3JtMV96c2ZFYnc0S1VqVTl1MVRYU0VJNGQxYnJkQWxrSTdCb3Vtc2gyc0FiOXZBNFVLSERWc3NsMl94WXhLOVVObWpF?oc=5)
+
+---
 
 ### [El café y el té son dos bebidas que las personas con diabetes y que han sufrido un derrame cerebral "temen", pero ¿cómo deben consumirse?](https://news.google.com/rss/articles/CBMipwFBVV95cUxOUnRrTV9ESkR6c3QyenpzVHY5eHlPWnptNnRiQ19PaWkwR2hxYktTbm5QVzBlSVBMbG0tNVdOTkdYelpZUXZXeWlpakRzUEZDNFZ4ZE9ZYmhsSlgycVFJWFNoU1ExTzZ5Q0F0UUNNLTZQV1VRN0ZLSTlqeTJwX08wNC1Td1BLdUNaRk14OG1pSC1Xc09PN3JtT1dKRldSUTNXRWdMVHYycw?oc=5)
 
@@ -373,62 +429,6 @@ Fuente: [COPE](https://news.google.com/rss/articles/CBMiqgJBVV95cUxNakFCYkxMR0lf
 2026-12-05
 
 Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQzAyVnRHTVZwMzdQdDlpWGM1TlZPVFNFZHlGLTM5ek5qMEJNbHNKdEhkbGJpdnk1Z08tNlcxOTlkOVl3dld1b1p3V0VEWEJxd0YxLTdpeFhvc1p2b25FN0g0TEhNN0VnR0hJZFd2eXI4cTMtWWVhcnBFazZSeTJSX1l4ai04YTI0ZE1mRVU2TzRKQVdSS2h3OHc4T1dKVkR1eDd6LVpyMjVLZmNIdDI0aVJ2UVphSFBHc1dHMy1wS1NHRHZNZEpaVFZhellrbEtUbDdDeFY4bGs4Qi1qR3FiNHNTTkR4cFHSAecBQVVfeXFMTkMwMlZ0R01WcDM3UHQ5aVhjNU5WT1RTRWR5Ri0zOXpOajBCTWxzSnRIZGxiaXZ5NWdPLTZXMTk5ZDlZd3ZXdW9ad1dFRFhCcXdGMS03aXhYb3Nadm9uRTdINExITTdFZ0dISWRXdnlyOHEzLVllYXJwRWs2UnkyUl9ZeGotOGEyNGRNZkVVNk80SkFXUktodzh3OE9XSlZEdXg3ei1acjI1S2ZjSHQyNGlSdlFaYUhQR3NXRzMtcEtTR0R2TWRKWlRWYXpZa2xLVGw3Q3hWOGxrOEItakdxYjRzU05EeHBR?oc=5)
-
----
-
-### [L’ictus y el infarto no llegan de repente: un estudio con 9 millones de personas detecta cuatro factores de riesgo clave - El Món](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ3IxRDVzRWRZbzIwb0FCdmVMSTRyeG1PR19nRm5LVGVNSGo3U0VZNkFIZHRZZmIyVy1hWDg3TjBCWGtpbFd6d2c5dXJmaGZ5cHlScUxyYXRITjNZdXRwMWNxamdza3YyanF3S0dxUFI3LUZmN1pjR3hrWmRQeFh2VDlTN2ZhZ3FXZ0toeHAxYVJNVTJRcE9SVy1rZzR0aE9EMHBKakFMOVlETmEwN0RiMDM0VGUzVW9NNWpaSjFYTU5CRmxUdkRNZFM0ZDZWY3RCQ3hxNlpORzdQdURubjQtWFB3cHVxTUdGN2FRNnpoejhJTlZaSkhV?oc=5)
-
-2026-12-04
-
-Fuente: [El Món](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ3IxRDVzRWRZbzIwb0FCdmVMSTRyeG1PR19nRm5LVGVNSGo3U0VZNkFIZHRZZmIyVy1hWDg3TjBCWGtpbFd6d2c5dXJmaGZ5cHlScUxyYXRITjNZdXRwMWNxamdza3YyanF3S0dxUFI3LUZmN1pjR3hrWmRQeFh2VDlTN2ZhZ3FXZ0toeHAxYVJNVTJRcE9SVy1rZzR0aE9EMHBKakFMOVlETmEwN0RiMDM0VGUzVW9NNWpaSjFYTU5CRmxUdkRNZFM0ZDZWY3RCQ3hxNlpORzdQdURubjQtWFB3cHVxTUdGN2FRNnpoejhJTlZaSkhV?oc=5)
-
----
-
-### [La demencia tras un ictus cae un 21,5%, pero los supervivientes mantienen más del doble de riesgo](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ09PdWNJYnA0aHRUMnB0VkhvNkNSdTI3akNkbktQZmlnWUhoVGtDSk81MHpLX2ZXRXNhY1lwVmd5TjBlU1E5Ylpzckl4UmVTTzFwSDNTZ0hTWnRxS2V5blJDNzJqZVFkMENJN0V1MVlzUFRRSGFqa2FuT3U3OFV5d1VwLTRIdnFCMmliWkF1dU5tdUFsdDVLQ19naVFXbDMzRnJoQ1ZXUUJadU5NR2RfMDFFbVpIWTVodDVmaDUwQVdDd3gtUHMzTWRzbFl4Mk02QVhSag?oc=5)
-
-2026-12-03
-
-Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ09PdWNJYnA0aHRUMnB0VkhvNkNSdTI3akNkbktQZmlnWUhoVGtDSk81MHpLX2ZXRXNhY1lwVmd5TjBlU1E5Ylpzckl4UmVTTzFwSDNTZ0hTWnRxS2V5blJDNzJqZVFkMENJN0V1MVlzUFRRSGFqa2FuT3U3OFV5d1VwLTRIdnFCMmliWkF1dU5tdUFsdDVLQ19naVFXbDMzRnJoQ1ZXUUJadU5NR2RfMDFFbVpIWTVodDVmaDUwQVdDd3gtUHMzTWRzbFl4Mk02QVhSag?oc=5)
-
----
-
-### [Puerto del Rosario apuesta por la prevención y la concienciación ciudadana frente al ictus - Radio Sintonía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHhUVmVQMlVpX0w2TEVKdzFYdzZHcWc2ZmNya1dwZ2ZBS2hjU21IUl9KMzBCS2ZkRmFQcEI1SFVfdkZEdVZsaVFXMmxZbS04dW1ZQTBJbXJ3V2JQT2wwSXAzRWNJY0hYVmRBd2pBTTZUcnJ3SEtPTl9zQnBHbVE2Q1JibU40RHUwUDZpX2pIRnRZWEpmOTIwUXhwZWxTVmU1X0hjSnFNTUxfMWkzSWZLVi1jd2I2MTJ6?oc=5)
-
-2026-12-02
-
-Fuente: [Radio Sintonía](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHhUVmVQMlVpX0w2TEVKdzFYdzZHcWc2ZmNya1dwZ2ZBS2hjU21IUl9KMzBCS2ZkRmFQcEI1SFVfdkZEdVZsaVFXMmxZbS04dW1ZQTBJbXJ3V2JQT2wwSXAzRWNJY0hYVmRBd2pBTTZUcnJ3SEtPTl9zQnBHbVE2Q1JibU40RHUwUDZpX2pIRnRZWEpmOTIwUXhwZWxTVmU1X0hjSnFNTUxfMWkzSWZLVi1jd2I2MTJ6?oc=5)
-
----
-
-### [Unidad de Ictus de Alcázar de San Juan logra el Oro de ESO Angels](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRXV3OTNGS3FKVkZuc202TkZXMXBWVDdmR183ZFEydVNHVzdpMnVuVHp2c3ZSZ3RhbEhXSW1WUE9jdkZWcVlRY25aYjVESV9kc3ZwLVRYWHd1cGJjY21rTEdIUmJnTHJ2Z0x4N3doNE5ENHBZcERRNWxjcTB3aUNjMGxBQ2pqWXYxNjFtRGRZS05PV0N4Ul9lNWh0QTF2YUNucXFoSFNVVjVabVBSbEMwTEQzSlRYTW_SAbwBQVVfeXFMUF9hOEw5dkZmWU1aYTZQZmZ0ZG1ReDE0a0UxaDlwVnBXeTE0YzRscDN6b3Y1cEwyYm85SDgwc004NzIwOER4S0RHSXdmcTFWWXhpS2VwdVgwZUxuN1FIQXNESFgtY1hlR3hCTFZWS25KSU1ORXk0T1FUOVUyWmtac3dEU05oZ0VQNVlCc3ZvQ3dQN3pVUWZnb0t6LTVBVDZIRXhia3pSVlBzNklMQXdhUWYtYTg2dmZCdFVrcXE?oc=5)
-
-2026-12-02
-
-Fuente: [CLM24](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRXV3OTNGS3FKVkZuc202TkZXMXBWVDdmR183ZFEydVNHVzdpMnVuVHp2c3ZSZ3RhbEhXSW1WUE9jdkZWcVlRY25aYjVESV9kc3ZwLVRYWHd1cGJjY21rTEdIUmJnTHJ2Z0x4N3doNE5ENHBZcERRNWxjcTB3aUNjMGxBQ2pqWXYxNjFtRGRZS05PV0N4Ul9lNWh0QTF2YUNucXFoSFNVVjVabVBSbEMwTEQzSlRYTW_SAbwBQVVfeXFMUF9hOEw5dkZmWU1aYTZQZmZ0ZG1ReDE0a0UxaDlwVnBXeTE0YzRscDN6b3Y1cEwyYm85SDgwc004NzIwOER4S0RHSXdmcTFWWXhpS2VwdVgwZUxuN1FIQXNESFgtY1hlR3hCTFZWS25KSU1ORXk0T1FUOVUyWmtac3dEU05oZ0VQNVlCc3ZvQ3dQN3pVUWZnb0t6LTVBVDZIRXhia3pSVlBzNklMQXdhUWYtYTg2dmZCdFVrcXE?oc=5)
-
----
-
-### [Agnès Busquets: “En un año se me concentraron la pandemia, el ictus del padre, el divorcio y la muerte de la madre” - Diari ARA](https://news.google.com/rss/articles/CBMiowFBVV95cUxObGM3TUVITDhXN3dTNXB5MVVTVTFuc1hTSDVGZFpxYmZ2SGtHT2FZNzBfQ3pKRVRBYjZFdGlHb3lOU1ppZ3M2TGcxN1ZKbHg5d2ZrbG5CaGRicFlXZ2Z6TVVFVDNoWVZrOWJ0R2xOQkYtYkpwRTAyWGNCZ2lvZDVwWGdidFZYU0VkY3N3LVpydXJXRlVPcmtRaW8tQUFvVk1US05v?oc=5)
-
-2026-12-02
-
-Fuente: [Diari ARA](https://news.google.com/rss/articles/CBMiowFBVV95cUxObGM3TUVITDhXN3dTNXB5MVVTVTFuc1hTSDVGZFpxYmZ2SGtHT2FZNzBfQ3pKRVRBYjZFdGlHb3lOU1ppZ3M2TGcxN1ZKbHg5d2ZrbG5CaGRicFlXZ2Z6TVVFVDNoWVZrOWJ0R2xOQkYtYkpwRTAyWGNCZ2lvZDVwWGdidFZYU0VkY3N3LVpydXJXRlVPcmtRaW8tQUFvVk1US05v?oc=5)
-
----
-
-### [Hipertensión en el embarazo duplica el riesgo futuro de infarto e ictus, revela estudio - Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
-
-2026-12-02
-
-Fuente: [Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
-
----
-
-### [La leyenda de la UFC Mirko Cro Cop regresa a las MMA a los 52 años siete años después de sufrir un ictus](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG8zN3FRS1pOYmp2VGhOdlRIdFlPT1VsVC1aUDVfTGMxdUJUOGRmUDJSX1hlTGV2aDZUUW9UdEV3bEVPOGlWeFprWjFrYmJaWlkzaFlUOEt2OVpZU0F2QXliTnRHZVMxR0lZWFhUaUR6RGVVTlYxdElqYk9LdklLVnk1YloyRUVGS1FqZDB5Ym1heWUzWEZ6OFhEUjdvRDJhTGNOTWJ0ZTQtYXJXbXdFeTI2cTN6LUk0eG9NOQ?oc=5)
-
-2026-12-02
-
-Fuente: [DAZN](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG8zN3FRS1pOYmp2VGhOdlRIdFlPT1VsVC1aUDVfTGMxdUJUOGRmUDJSX1hlTGV2aDZUUW9UdEV3bEVPOGlWeFprWjFrYmJaWlkzaFlUOEt2OVpZU0F2QXliTnRHZVMxR0lZWFhUaUR6RGVVTlYxdElqYk9LdklLVnk1YloyRUVGS1FqZDB5Ym1heWUzWEZ6OFhEUjdvRDJhTGNOTWJ0ZTQtYXJXbXdFeTI2cTN6LUk0eG9NOQ?oc=5)
 
 ---
 

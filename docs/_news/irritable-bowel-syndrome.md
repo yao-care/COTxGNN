@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre colon irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 8 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 9 noticias, 9 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre colon irritable (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
-<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>8 noticias</strong> y 9 medicamentos relacionados.
+<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>9 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «colon irritable» y e
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUdJZDY0aUVSdFB0cTRCR290Wi1lc0N2ai1Kenh1OXg4cWJvV2tIV18yYVVNYUxNZ3dITTNWWHBKb3JrZnpIWmZTcHpnQVoxUWxXV2FDV1pFV2VxbDJSMWRCNnZjWGFxZGQ1RHRGY3NUa3dZXzhOcnVOUkxGR2gzekVFczM2azVlXzZVMDBRUEFuX2o2SVg3T2pmY3NVWHRzcGVLVllEUHo?oc=5)
+
+2026-12-20
+
+Fuente: [TeleSol Diario](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUdJZDY0aUVSdFB0cTRCR290Wi1lc0N2ai1Kenh1OXg4cWJvV2tIV18yYVVNYUxNZ3dITTNWWHBKb3JrZnpIWmZTcHpnQVoxUWxXV2FDV1pFV2VxbDJSMWRCNnZjWGFxZGQ1RHRGY3NUa3dZXzhOcnVOUkxGR2gzekVFczM2azVlXzZVMDBRUEFuX2o2SVg3T2pmY3NVWHRzcGVLVllEUHo?oc=5)
+
+---
 
 ### [Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHMta3BDV1hzUXlNdnMwdTU4TkFZdDNqbXQ5bXhULUxLY2lJMVhQaDNMb3lFWEtGVkZza0Q3WDY5SkRVOWFuYVZoSkhEeWNJREt6RnZLU2pnY0FES3RvSWNCZUIwR3hmcUNqSkdNSXJ1STNneHFqTDFDSjRvc1FrYkg4OEhibEY2VWlZbzVwUXp2WGd3S0J0Tm5hVkFXcVY0M1d3T1ZuNmZ3RmlDVVE?oc=5)
 

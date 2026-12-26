@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre cardiopatía (heart disease)"
+title: "Noticias sobre insuficiencia cardíaca (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cardiopatía (heart disease). 17 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 18 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
-# Noticias sobre cardiopatía (heart disease)
+# Noticias sobre insuficiencia cardíaca (heart disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre cardiopatía (heart disease)?">
-<strong>cardiopatía (heart disease)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia cardíaca (heart disease)?">
+<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>18 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «cardiopatía» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «insuficiencia cardíaca» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cardiopatía» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (18)
+
+### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+2026-12-25
+
+Fuente: [La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
+
+---
 
 ### [Deporte con una cardiopatía: qué deporte, a qué intensidad y cuándo volver a competir](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcGR4RTFpbjdWRE9iVzJPTkNtc0g4bTVBTkg1djVqNXA0MGZKV0d1M25YNlpsTE9WSXdFMTRkcmdPOE84dktyUVpxYzd2NGx2YlpHOGh2QVhsSjB4YWRhV1FWUVF3dklCWkZXSlVqc0ZIOHZiX19yWVZJMEJQMndYdUV6c01ic2I1YUdOZUl6ekE1S0hDaU02RUVaNGVsOV9nZFRESFlnMFdMSnMzSGRDMEJjdkQ0SC1DRjlpNDlDQUJoZWNXb05UcnFKam5paTU3cFZMa0pR?oc=5)
 
