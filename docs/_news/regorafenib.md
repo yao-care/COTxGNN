@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Regorafenib. 8 indicaciones predichas."
 permalink: /news/regorafenib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Regorafenib
@@ -352,6 +352,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaTZLR1R3
 
 ---
 
+### [Cáncer de piel: cinco zonas del cuerpo que suelen olvidarse al usar bloqueador](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
+
+---
+
 ### [Cáncer de ovario y fertilidad: hallazgo clave en ratones - Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm56YzFnd0JaZkV4NzhSVFpQcUNRUGFzdWZYa3ZIYUUyeElmcE1WalR2WDJKVVBYT3FmdHM2OXdPNmwzVjJiRmx0dFJsR2dScmtKWmZnUExLOXAxcGpRaEJodnlINS15RkpiQktRZG8zTDJGWl9oaHdMQWVOWkxWMmxIY0hSeE1lNnEyeGpnQ0lPTTQ?oc=5)
-
----
-
-### [Mielofibrosis: el extraño cáncer de sangre que puede confundirse con una gripe y es de difícil diagnóstico - La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [La Prensa Gráfica](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVUdDNnpwaEE4aDJUc3A1OGk5U29mUERJakFUZEJ6akFJSmFfMEIzNkRFTUtfNjFLM0JYQ3pPcGZXRXJEYlVHeXE4TkMycnN0STNieTY2SFdQY21sU2FVSXJWOURLVy1UVmF0bnhMQktDbkJieTJGN1BYQjZMaVRuZVBGMzVESkNPMFYtanZ4SGJ1VHVQMnN6ajdadzRsaXRueFp6SmdEa2dXczVGdE1Qa0tUdlpNZ2thNml1LVFjZnZRN3NnTzJEWVR1Z3h3MHdnWmxQVnJrOUVkZ3dwSGxOdWJVZ200bkZwUzZJV2RzWVFuUEpj?oc=5)
 
 ---
 

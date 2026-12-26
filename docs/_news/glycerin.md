@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Glycerin. 10 indicaciones predichas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Glycerin
@@ -71,6 +71,16 @@ Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmx
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
+
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
 
 ---
 
@@ -161,6 +171,16 @@ Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNS
 <span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
+### [John Cena comparte actualización de su lucha contra la calvicie: “Cambió por completo el curso de mi vida” - People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMizgFBVV95cUx
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [El Mundo](https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWk4cnVIZFliRFlGc2liTlM2dXNfLU0tNzBSYkZ0N3NwYUtiUGlXWDJlakhkNHd5VkRDaE4yaHF1cjlraWFHd2d3SmV2a2pNTXg5NlNGM1BKcG02cDlGRm1YVU1IbDFNMXFHRldvQmNYaGwtbXRPUTVUdkJWM1hCOThRSUZTSGxnWnlhcHdB?oc=5)
-
----
-
-### [Raparse la cabeza: por qué la calvicie pierde su estigma - Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Men's Health Latam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUgwT1NhLXdOVmxzZ2xuSFBHTlkzbmFxREs0MkJrb0l0cmhmRGFtem5XTjJTd3ZWUUhPMVM1OFdPVWVnUXV6U2lkR3lrekRYcjk4RmZxWkF2MVliMWV6OWNZcDJPZGlRc2hhZC1MdTBVS2hvRERtWWZ1cjFoUHlYZ3JCZFUwa0FvdllpaQ?oc=5)
-
----
-
-### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 
 ---
 

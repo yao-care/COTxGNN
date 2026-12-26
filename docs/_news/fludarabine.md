@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabine. 10 indicaciones predichas."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Fludarabine
@@ -384,6 +384,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaTZLR1R3
 
 ---
 
+### [Cáncer de piel: cinco zonas del cuerpo que suelen olvidarse al usar bloqueador](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
+
+---
+
 ### [Cáncer de ovario y fertilidad: hallazgo clave en ratones - Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [Centro de Investigación Biomédica en Red (CIBER)](https://news.google
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMihwJBVV95cUxQRFVTVHhnRk1vTk1sNk8zajhIRUxLZmQxbng0eDBINUM1QjQ2VFE2V1ExZElwR2NpbEZTMHlfVUdWM1VjcGZNZ1JGeGRTdWkxRWE0VkxrTEx1SVpTRnBUOV9xUnlHTy1LeHZ1T0N5V1BrSTh3SVppMDFObmY5am1Db3BoTlBBbFFIRldSemtiT3JQQjI1S2ZTTFFTWTdQUWdFWGQ1ZEV4YmkyUGdrNHRMeDEyeks3OVFzQjFVNjhHb2x5YUVUTGpZTGtSeHY4WUhXWTU1Q1FobXQzWGltV0JLUWpacjZHQWdlTlZjZDB5Rzl5RlJuMnc0VnpVZjVnbk9LRFRSQnpiZw?oc=5)
-
----
-
-### [Un péptido cíclico mejorará la teranóstica del mieloma múltiple - IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeU9fSTYxYTZTSndHOU5OVUhLeDRRREtTVVZGRm1TekowSFpjV1ZONi13NXZTenM2WThoc2xNVjZxU3dKQWRoOWxwZTNMVV96YXFpeWlNaGZXbHFRWjVsR0hOUzlZejV5djdKVE5hU0Uzcm1FWkFDUk1lcGtiSERFUkRhMjdCWjVSd0dqSlZmQ1lBZk0yV0pEbDNnVmpOb1pOV2dwQnVwVDdONklOOVJzMjZXTjJQM2lHOWfSAbQBQVVfeXFMUEZjVERhMkUwZjlHdlhkNm9GN3ptdEJuWTNySFk4ZlFoTXlFYS1kX3phbFJJMlkyT0dyM01haXNNeG9oUGlYUTdhZWZVS3haVnRhSThtdENpUHU3TzJ4TzJJM09CQWJod2VSUy1YZmo3UnhLSVhqUVJQXzBwSmZtelpUa3ZTWF9zS0Z4UHdWT0w2OEFNeF9mYWYwRXN1MEhyQlBFdEJydHc1T0FmUmV3RFFrcnNZ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeU9fSTYxYTZTSndHOU5OVUhLeDRRREtTVVZGRm1TekowSFpjV1ZONi13NXZTenM2WThoc2xNVjZxU3dKQWRoOWxwZTNMVV96YXFpeWlNaGZXbHFRWjVsR0hOUzlZejV5djdKVE5hU0Uzcm1FWkFDUk1lcGtiSERFUkRhMjdCWjVSd0dqSlZmQ1lBZk0yV0pEbDNnVmpOb1pOV2dwQnVwVDdONklOOVJzMjZXTjJQM2lHOWfSAbQBQVVfeXFMUEZjVERhMkUwZjlHdlhkNm9GN3ptdEJuWTNySFk4ZlFoTXlFYS1kX3phbFJJMlkyT0dyM01haXNNeG9oUGlYUTdhZWZVS3haVnRhSThtdENpUHU3TzJ4TzJJM09CQWJod2VSUy1YZmo3UnhLSVhqUVJQXzBwSmZtelpUa3ZTWF9zS0Z4UHdWT0w2OEFNeF9mYWYwRXN1MEhyQlBFdEJydHc1T0FmUmV3RFFrcnNZ?oc=5)
 
 ---
 

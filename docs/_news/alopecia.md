@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 25 noticias, 18 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 27 noticias, 18 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre calvicie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>25 noticias</strong> y 18 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>27 noticias</strong> y 18 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (27)
+
+### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+2026-12-23
+
+Fuente: [Univision](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
+
+---
 
 ### [John Cena continúa recibiendo tratamiento contra la calvicie - Primera Hora](https://news.google.com/rss/articles/CBMivgFBVV95cUxOazRfbkNILUpoUU9kRkh2dU5HZnFGVUw0QjhjeXFMWW12OTZmWTQwdFd2eHBwcDhFUkdSbGE0QzMwUlpCTnN2SE1UY1dITk5SeEJwT2FETzd4MHM4Q2NGbUNCNGUzWVhSQ09WOEJXVlJqYUlEbHVxd0tGb2NRMnNVWDl4azFFelZyUm9Gcm01LUc3TmFjUDZLSm9LZDg1Y3ZCbzlJOHJRR3lCTzlxYVB0TTAwSDJIYUlodmtOS01R?oc=5)
 
@@ -69,6 +77,14 @@ Fuente: [La Lista](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWlFSUzNS
 2026-12-22
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
+
+---
+
+### [John Cena comparte actualización de su lucha contra la calvicie: “Cambió por completo el curso de mi vida” - People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
+
+2026-12-22
+
+Fuente: [People en Español](https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDJ2dURQc2JtcHd5dXMzZmZMR0g3WFAwWjlhMGRRLVZDY0dYSU5OVzdzbjBHVGdkQ3ZrUXhXdmtfYmRFcnhVVmRsZEVmWHE1RGxOd0NZVmJ0aXBPQzFjRG9UbVhOR2k4MTRjTzBhVVgtcENKRmNzN1NQS2lVTmNzQUFHcG9Icjl3ODAtUDNGNjBMN0hOMTh4SFhlbGIwSVptUGhCUGxOLV9MQVd2NVF6WHhB?oc=5)
 
 ---
 

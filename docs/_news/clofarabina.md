@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofarabina. 8 indicaciones predichas."
 permalink: /news/clofarabina/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Clofarabina
@@ -362,6 +362,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaTZLR1R3
 
 ---
 
+### [Cáncer de piel: cinco zonas del cuerpo que suelen olvidarse al usar bloqueador](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
+
+---
+
 ### [Cáncer de ovario y fertilidad: hallazgo clave en ratones - Canarias en Pleno](https://news.google.com/rss/articles/CBMic0FVX3lxTE85TDdkX1BLZTU5MWkwNkVkRWhlQkZ4Y0xkMHE3WWstN3RoMUZsdWQ0SG4tdGlUVFVyN05YcTk5bVI2a295dkVabG9VaGJ0VWt2RUdJUHFjWDYyM0FTOVNuMlZLU1E0WEJLUGNfYjhmUkxxdmc?oc=5)
 
 2026-12-22 <span class="news-indication-tag">cáncer</span>
@@ -529,16 +539,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd291Qn
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [Simply Wall St](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQkFqQXpmbHJ6VmN5ZVh0MnZVeUhza0EyYTdCU2dON043c2NleTBiM0FWbllwZXZ0ZlozaXhVQkwzRFVYVE1tRlIzRG9SVXZueE5NS2duMUZwOHN2a21qbDIwbVdGSGMwd0w2QmI0SXhYTmQxdVJkOUJPbWxCZVV2eHNYamotVGVaXzh2QlZ1dTN6ZlhRTFltbFdQSnVwRzVzWmZ3UUkzQzlLQ2E4OGdRUmRDZF9fbVBRYV9qSnBtZzhsS1lvNkFiNWxiUm1HdTY1VG5wSzhydTF2MWlHUHhzY1hCanlGNEFYZmNUcXlQbHFoOXhl0gH6AUFVX3lxTFBlQm9INk5uQ19KRlp1Z0NRa2p6bUVzUFpjVG5SdXY0dDE3RllaYjlFT0M0R3NTblAxZUpUWDBpTXBjLTdlek1WLVcwU2tqbVVzWjRCdnVpTF8tWEJJMG9tUW4yLWhOb3FSd1FnX0NJWEFnSHJDaWhPNDM2VHFWWkdvQzY1Y2ZsZTc5VUJ4UGZkbEhSME1jcTVkYk1zcWNMTXZuZ0h3NmxydDlKaktwZGIzLUZWdW1fSi1xSXRaNmZqOTNNcGNIS0ZxVjR3enpTWnM1LXEyek5vaVMtNzlHVjN2NEQydmdsdm03QlNiNF9hdHpVaklqWjBPU3c?oc=5)
-
----
-
-### [58 días para un diagnóstico de cáncer tras ir a Urgencias - El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [El Día de Segovia](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSGl2ZmVUTVJHNmE4RncxS1RTQnBGMjl0dWVrbm9Qa3N6NUVBTTd1XzZVY25YeEdHazZLNG9zT0xsRmRvM3FNSFA3YmxoSS0wWHY0MEx1Q0tLd2dLeVBzcEVYUm5Xbi1XTUtoNlI1UFBwQlFERXZueHQ0TWpZVHVSMVBaRl9FaGRBSVhjMkw4Q1RpeTJUQ0pnVnpDZkpmaDZ2Mk15M3NvdlhVX3JraDRUS2UyZ3ZYRUZfcURrTVdXUFJUVHBWb1Y4cWdqZVUySGF2RU1N?oc=5)
 
 ---
 

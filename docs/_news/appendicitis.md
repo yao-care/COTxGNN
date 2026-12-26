@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre apendicitis (appendicitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre apendicitis (appendicitis). 10 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre apendicitis (appendicitis). 11 noticias, 1 medicamentos relacionados."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre apendicitis (appendicitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre apendicitis (appendicitis)?">
-<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
+<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>11 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «apendicitis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Ala Jaza es intervenido por apendicitis; se encuentra estable y en proceso de recuperación - El Nuevo Diario](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUQ4cDhkVmdZMGxKTGtMcDN4ZWlaN2lOdTVJSWYxaDdQQXE2SXIybDl2cWQ5YkQ1eG9qTml4NVVjSFV4SlUyaWhibzktdXV4R1pBQWc1WGFjVDdiZ3cwdlJsbllCOFdTalhvRUlBSktuUnNGUGFUdEFvcXhXYW1ma2Y1OU5LU1FDdE5sYmhDc3ZEUmQtVTdtbDZDbGMyQm56dXUtQjJaR2dqMEpOQzdHUDc5TFN5REJ4b0pV?oc=5)
 
 2026-12-24
 
 Fuente: [El Nuevo Diario](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUQ4cDhkVmdZMGxKTGtMcDN4ZWlaN2lOdTVJSWYxaDdQQXE2SXIybDl2cWQ5YkQ1eG9qTml4NVVjSFV4SlUyaWhibzktdXV4R1pBQWc1WGFjVDdiZ3cwdlJsbllCOFdTalhvRUlBSktuUnNGUGFUdEFvcXhXYW1ma2Y1OU5LU1FDdE5sYmhDc3ZEUmQtVTdtbDZDbGMyQm56dXUtQjJaR2dqMEpOQzdHUDc5TFN5REJ4b0pV?oc=5)
+
+---
+
+### [Ahmed Touba, cuatro semanas de baja tras operar de apendicitis - السعودية نيوز](https://news.google.com/rss/articles/CBMiogFBVV95cUxPczB4bkJkenZTQkx6eVhwMmdMeHFmbTJMZVVzSm53bjJ4WVFsRGZ3Z2lYUTVxTWZERDlVUmpkdm9NdjZsZGVvdHM0MWhLSGJZZlVNX09KcmlDUXl2QW00TkN2MU1kZjNMNHhKa09rdU92bVcwQU9SV1Z5X3o5eVVvbS1XQ3k4TFpPU1E3d0I3N1pfNlp4dkhzNE9HSDFqTEFvY0E?oc=5)
+
+2026-12-24
+
+Fuente: [السعودية نيوز](https://news.google.com/rss/articles/CBMiogFBVV95cUxPczB4bkJkenZTQkx6eVhwMmdMeHFmbTJMZVVzSm53bjJ4WVFsRGZ3Z2lYUTVxTWZERDlVUmpkdm9NdjZsZGVvdHM0MWhLSGJZZlVNX09KcmlDUXl2QW00TkN2MU1kZjNMNHhKa09rdU92bVcwQU9SV1Z5X3o5eVVvbS1XQ3k4TFpPU1E3d0I3N1pfNlp4dkhzNE9HSDFqTEFvY0E?oc=5)
 
 ---
 
