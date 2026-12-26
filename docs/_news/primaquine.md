@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Primaquine. 7 indicaciones predichas."
 permalink: /news/primaquine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Primaquine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Primaquine?">
-<strong>Primaquine</strong> tiene actualmente <strong>12 noticias</strong> y 7 indicaciones predichas.
+<strong>Primaquine</strong> tiene actualmente <strong>13 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Primaquine con las �
 <p><a href="{{ '/drugs/primaquine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Argentina. Milei, como representante de la "gusanera" rioplatense difundió un video de Marco Rubio contra el gobierno de Cuba - Resumen Latinoamericano -](https://news.google.com/rss/articles/CBMiggJBVV95cUxPYWxlSGpUeDZXTzczV05OTWd6a3o0M2FjOWdueEpheGpYb1dGdjVJcm5SU0MzM3dBSVdIVGhlZ2J3cDh0SWU5bjhWSEwwNGpoYVl1MDBjOWtuaTNYdTB5U0VxSmRjeHhQMG5mZWdOeERGLU9fdmpyODE2S1BZbXNzUlYxUU9JSTNvd3hEWnRWQ2plV1FlaFJLTnAwOHQwZDMxblpGQ0ZfSk5kZjJiTW91WDRuZTlOZlRPTFJvT3lyUzRDX0dEZXBsdjZIbUNlZmZ1SUJqZldldU9vdzl0azJuRkVraTZ2b1pKY2tWSFBMZkplbWVGVUdvOHZDclpOX1YwRHc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">gusanera</span>
+
+<span class="news-basis">Relación: “gusanera” → indicación predicha «wound myiasis» (L5)</span>
+
+Fuente: [Resumen Latinoamericano -](https://news.google.com/rss/articles/CBMiggJBVV95cUxPYWxlSGpUeDZXTzczV05OTWd6a3o0M2FjOWdueEpheGpYb1dGdjVJcm5SU0MzM3dBSVdIVGhlZ2J3cDh0SWU5bjhWSEwwNGpoYVl1MDBjOWtuaTNYdTB5U0VxSmRjeHhQMG5mZWdOeERGLU9fdmpyODE2S1BZbXNzUlYxUU9JSTNvd3hEWnRWQ2plV1FlaFJLTnAwOHQwZDMxblpGQ0ZfSk5kZjJiTW91WDRuZTlOZlRPTFJvT3lyUzRDX0dEZXBsdjZIbUNlZmZ1SUJqZldldU9vdzl0azJuRkVraTZ2b1pKY2tWSFBMZkplbWVGVUdvOHZDclpOX1YwRHc?oc=5)
+
+---
 
 ### [Rescataron a un perro que presentaba "desnutrición extrema y miasis en ambas orejas" - Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
 

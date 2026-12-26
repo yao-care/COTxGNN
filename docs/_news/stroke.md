@@ -80,6 +80,14 @@ Fuente: [Diario Sanitario](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1n
 
 ---
 
+### [El norte de Vietnam sufre un frío intenso: los médicos del hospital Bach Mai advierten que un derrame cerebral puede confundirse fácilmente con un resfriado común.](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+2026-12-25
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPTVV1aUdLZ1FrTVVHbkEzWm1uVjJUcEN6WkZlS0k1WkxaU3NKNng3cVM5LUQwUVFkWUpnWjhLUnpYWjBTcHBuWnBMQlZ4N25kbzVIWXhlRWRXd000TkdaUDI2RS1FbFNzSlJkd2dWNnFqQ29WYXg1NmFsRzZ1NGJDRUljZkxDT1hlb05OdHE5TGM4OGNVd2RWZWV4SUNOQQ?oc=5)
+
+---
+
 ### [La rigidez muscular que sufren asturianos con ictus, lesiones modulares o esclerosis múltiple se alivia a cien grados bajo cero en el HUCA - La Nueva España](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWTNKTm12amU2WEpqVVNfY3hMbi1IMHhaTDlRdTRVazFaaG5CMnpJS3FnTFNJdTdnQlowOUdjYVZCN2N6aHg1amlZZXlyY3d0UGUwSW5wc2tsWXpWbWJ4bENiODI3Y2JsQlRVYjNDbUZJdmg0WGNKdVRSZjZwTFhWOFpDcGhob0ttdkFvcXBSaENpNEZBdmRQZnVR0gGfAUFVX3lxTE5yclZoeHZFcE5HTFNUanMzcHVCdW5LQy1NU3UyMjZkLXlRT0NZOWROQXJqalplNlpNS1ZVMkdLQ0ZXOGpGVmRVeHJfaUhRb09MMWJKVDdZbmdvX1pzYnU3UU9VeVhXTFpXVTVLSzE0emNpT2FDRExDbVdFYWhJSHJWdWNlY05pNGxOaWlGNS1HWjk2RV9KcmRMXzBQZEtFUQ?oc=5)
 
 2026-12-25
@@ -421,14 +429,6 @@ Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHpyZ1dj
 2026-12-05
 
 Fuente: [UC Radio Beethoven](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fb3huYmtwRnlMck02WHJ3cjhWUV9aUWhJVmFoLUZyc0RiVXpPYXI3dWNoS3F3dHR4MF9ZN1M5OTRpNVdkWi1IR1FBRDZsb0tFclh3aV9jVGRtRkdZWmdIZWJMaUkyUjNvN2tkVTFodkN3MDlSZHRWWFI3OHA1bUU?oc=5)
-
----
-
-### [Robopedics gana en Waykup Forum con su robot para ictus - El Ecosistema Startup](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzc1b3B2bkhIb0FSdlR6eTM3ajc3ZEN5akVMbmRhZldTX0ZlMmZoTnBmVlYtLUJWYTRyZHVEQkdrVkxneE53NmJFeXB0TkVFdEpGRTY0aFRCeHJ5M29xNUNmZ3NlUDdpaVFEd1Q3RE1jZ1FyQ1A3SEY0aVo5dFFnV1JCRlZvVlpKWW94VHhGbw?oc=5)
-
-2026-12-05
-
-Fuente: [El Ecosistema Startup](https://news.google.com/rss/articles/CBMijwFBVV95cUxQRzc1b3B2bkhIb0FSdlR6eTM3ajc3ZEN5akVMbmRhZldTX0ZlMmZoTnBmVlYtLUJWYTRyZHVEQkdrVkxneE53NmJFeXB0TkVFdEpGRTY0aFRCeHJ5M29xNUNmZ3NlUDdpaVFEd1Q3RE1jZ1FyQ1A3SEY0aVo5dFFnV1JCRlZvVlpKWW94VHhGbw?oc=5)
 
 ---
 

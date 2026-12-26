@@ -282,12 +282,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Noticias sobre Amlodipine",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/amoxicilina/": [
@@ -2179,6 +2179,18 @@
       "count": 2
     }
   ],
+  "/drugs/fluoxetine/": [
+    {
+      "url": "/news/fluoxetine/",
+      "title": "Noticias sobre Fluoxetine",
+      "count": 2
+    },
+    {
+      "url": "/news/phobic-disorder/",
+      "title": "Noticias sobre fobia (phobic disorder)",
+      "count": 2
+    }
+  ],
   "/drugs/fluvoxamine/": [
     {
       "url": "/news/fluvoxamine/",
@@ -2853,12 +2865,12 @@
     {
       "url": "/news/meclizine/",
       "title": "Noticias sobre Meclizine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/common-cold/",
-      "title": "Noticias sobre catarro (common cold)",
-      "count": 4
+      "title": "Noticias sobre resfriado común (common cold)",
+      "count": 5
     },
     {
       "url": "/news/cold-urticaria/",
@@ -2950,7 +2962,7 @@
     {
       "url": "/news/metadona/",
       "title": "Noticias sobre Metadona",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/headache-disorder/",
@@ -2959,8 +2971,8 @@
     },
     {
       "url": "/news/common-cold/",
-      "title": "Noticias sobre catarro (common cold)",
-      "count": 4
+      "title": "Noticias sobre resfriado común (common cold)",
+      "count": 5
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -3808,7 +3820,7 @@
     {
       "url": "/news/primaquine/",
       "title": "Noticias sobre Primaquine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/myiasis/",
@@ -3817,8 +3829,8 @@
     },
     {
       "url": "/news/wound-myiasis/",
-      "title": "Noticias sobre miasis cutánea (wound myiasis)",
-      "count": 1
+      "title": "Noticias sobre gusanera (wound myiasis)",
+      "count": 2
     }
   ],
   "/drugs/procaine/": [
@@ -3886,12 +3898,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Noticias sobre Ramipril",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/ranitidine/": [
@@ -4175,7 +4187,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4184,8 +4196,8 @@
     },
     {
       "url": "/news/common-cold/",
-      "title": "Noticias sobre catarro (common cold)",
-      "count": 4
+      "title": "Noticias sobre resfriado común (common cold)",
+      "count": 5
     }
   ],
   "/drugs/secnidazol/": [
@@ -4347,17 +4359,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 47
+      "count": 49
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/teofilina/": [
@@ -4645,7 +4657,12 @@
     {
       "url": "/news/trazodone/",
       "title": "Noticias sobre Trazodone",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/phobic-disorder/",
+      "title": "Noticias sobre fobia (phobic disorder)",
+      "count": 2
     },
     {
       "url": "/news/agoraphobia/",
