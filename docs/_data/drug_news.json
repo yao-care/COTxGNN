@@ -64,24 +64,34 @@
     {
       "url": "/news/acetilcisteina/",
       "title": "Noticias sobre Acetilcisteina",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
       "count": 14
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
+      "count": 1
     }
   ],
   "/drugs/acetylcysteine/": [
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
       "count": 14
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
+      "count": 1
     }
   ],
   "/drugs/aciclovir/": [
@@ -878,12 +888,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Noticias sobre Carfilzomib",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/melanoma/",
       "title": "Noticias sobre melanoma",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/cefalotin/": [
@@ -1493,7 +1503,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/fibromyalgia/",
@@ -1520,7 +1530,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/diazepam/": [
@@ -1604,12 +1614,12 @@
     {
       "url": "/news/dihydrocodeine/",
       "title": "Noticias sobre Dihydrocodeine",
-      "count": 24
+      "count": 27
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/cold-urticaria/",
@@ -1648,7 +1658,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/docetaxel/": [
@@ -1755,7 +1765,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -1958,7 +1968,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/pulmonary-hypertension/",
@@ -2093,12 +2103,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 30
+      "count": 32
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 30
+      "count": 32
     }
   ],
   "/drugs/fludarabine/": [
@@ -2279,12 +2289,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "Noticias sobre Hydromorphone",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/ifosfamida/": [
@@ -2371,12 +2381,12 @@
     {
       "url": "/news/indacaterol/",
       "title": "Noticias sobre Indacaterol",
-      "count": 43
+      "count": 46
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/anaphylaxis/",
@@ -2530,12 +2540,12 @@
     {
       "url": "/news/ketamine/",
       "title": "Noticias sobre Ketamine",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/ketoconazole/": [
@@ -2554,12 +2564,12 @@
     {
       "url": "/news/ketorolac/",
       "title": "Noticias sobre Ketorolac",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/labetalol/": [
@@ -2590,7 +2600,7 @@
     {
       "url": "/news/lactulose/",
       "title": "Noticias sobre Lactulose",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/nephrolithiasis/",
@@ -2600,7 +2610,7 @@
     {
       "url": "/news/bile-duct-neoplasm/",
       "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lamotrigine/": [
@@ -2940,12 +2950,12 @@
     {
       "url": "/news/metadona/",
       "title": "Noticias sobre Metadona",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/common-cold/",
@@ -3139,7 +3149,7 @@
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/miltefosina/": [
@@ -3537,12 +3547,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "Noticias sobre Oxymetazoline",
-      "count": 23
+      "count": 26
     },
     {
       "url": "/news/headache-disorder/",
       "title": "Noticias sobre dolor de cabeza (headache disorder)",
-      "count": 23
+      "count": 26
     }
   ],
   "/drugs/palbociclib/": [
@@ -3643,7 +3653,7 @@
     {
       "url": "/news/pertuzumab/",
       "title": "Noticias sobre Pertuzumab",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/phenol/": [
@@ -4250,7 +4260,7 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Noticias sobre Sofosbuvir",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -4260,7 +4270,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4350,6 +4360,18 @@
       "count": 13
     }
   ],
+  "/drugs/teofilina/": [
+    {
+      "url": "/news/teofilina/",
+      "title": "Noticias sobre Teofilina",
+      "count": 1
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
+      "count": 1
+    }
+  ],
   "/drugs/teprotumumab/": [
     {
       "url": "/news/teprotumumab/",
@@ -4421,6 +4443,18 @@
       "url": "/news/bronchitis/",
       "title": "Noticias sobre Bronquitis (bronchitis)",
       "count": 8
+    }
+  ],
+  "/drugs/theophylline/": [
+    {
+      "url": "/news/theophylline/",
+      "title": "Noticias sobre Theophylline",
+      "count": 1
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
+      "count": 1
     }
   ],
   "/drugs/thimerosal/": [
@@ -4604,7 +4638,7 @@
     {
       "url": "/news/trastuzumab/",
       "title": "Noticias sobre Trastuzumab",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/trazodone/": [
@@ -4743,12 +4777,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Noticias sobre Velpatasvir",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4787,6 +4821,11 @@
     {
       "url": "/news/vilanterol/",
       "title": "Noticias sobre Vilanterol",
+      "count": 2
+    },
+    {
+      "url": "/news/laryngotracheitis/",
+      "title": "Noticias sobre crup (laryngotracheitis)",
       "count": 1
     },
     {

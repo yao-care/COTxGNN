@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carfilzomib?">
-<strong>Carfilzomib</strong> tiene actualmente <strong>6 noticias</strong> y 5 indicaciones predichas.
+<strong>Carfilzomib</strong> tiene actualmente <strong>7 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Carfilzomib con las 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Datos clave: Moderna reporta señales en cáncer de vejiga y ensayos exitosos de una vacuna contra el melanoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
+
+---
 
 ### [La FDA revisará con prioridad la psilocibina de Compass y la terapia contra el melanoma de Moderna y Merck - Yahoo Finanzas](https://news.google.com/rss/articles/CBMioAFBVV95cUxQTXVhQzNsclJTemduUHRUVmZMeWJmTGJkamJLU2ZEU3BlaEdfb0dXVnR2TUVIV1ZnSDNLT3dyY2JhQTRabmhrSEQ0MExGRzB3V2l0YzhWRFNlMGpma1ZGQzVjeG91aTZhUFhIeGRvMTk4MXBlR1FPd0hvbzVHVGk1eWhRdnJmM2U0WnBrcHVxamJyWnVTb09MbGlOWXdNX1JF?oc=5)
 

@@ -27,7 +27,7 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 <ul>
 <li><strong>Nivel de evidencia</strong>: L5</li>
 <li><strong>Indicaciones predichas (9)</strong>:<ul>
-<li class="indication-matched">alopecia<span class="indication-tag">📰 alopecia</span></li>
+<li class="indication-matched">alopecia<span class="indication-tag">📰 calvicie</span></li>
 <li>Hipotricosis simple del cuero cabelludo (hypotrichosis simplex of the scalp)</li>
 <li>congenital hypotrichosis milia</li>
 <li>diffuse alopecia areata</li>
@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Milrinone con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder? - El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
+
+---
+
+### [El regreso de Lamine le trae un dolor de cabeza a Flick: habrá un sacrificado](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW9mN3daZmtIVzJyRDZNQlBHSUMxYUF4UnEtSmF0bEd4V19XQjBvM09vNmxObTdSZkdmdEY4TGZLempnUGlKLTBnZU9SOGJHT215Sm10QnJjM0poTG9oM2xlMmsyclVqYWl6SGVPRWhLdHVvRDhHRVBrd2ZnU3lmdFhmQU5YZndPd3dKeTZtaFNjVU5BS2tLaTMtZVk1ZG5raE1wTFJrbGtkalBobkE1ckFB0gG3AUFVX3lxTE1udG9ndU52U2NTRnUwVVNqUElNbWJVeTJvSHZISXdrRF9BV3dIX3BaQXhDa3g3UjFrQ3duc0NDYnAyMlBYbmpDd3U1dFlIMnpMaVYtX3pYaDVDVjdRLVYwMFNnNUFZS2NtbjNKM09BVFFJWml3WFRjdDBFWnVHTEppeWxmRWd5Y3pROGFpQjhuOUNWeFV3QTFYVTZURVJBRFVUQkVOOUVkSXUwcldBRmM2dTl3SEVSOA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [ESdiario](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW9mN3daZmtIVzJyRDZNQlBHSUMxYUF4UnEtSmF0bEd4V19XQjBvM09vNmxObTdSZkdmdEY4TGZLempnUGlKLTBnZU9SOGJHT215Sm10QnJjM0poTG9oM2xlMmsyclVqYWl6SGVPRWhLdHVvRDhHRVBrd2ZnU3lmdFhmQU5YZndPd3dKeTZtaFNjVU5BS2tLaTMtZVk1ZG5raE1wTFJrbGtkalBobkE1ckFB0gG3AUFVX3lxTE1udG9ndU52U2NTRnUwVVNqUElNbWJVeTJvSHZISXdrRF9BV3dIX3BaQXhDa3g3UjFrQ3duc0NDYnAyMlBYbmpDd3U1dFlIMnpMaVYtX3pYaDVDVjdRLVYwMFNnNUFZS2NtbjNKM09BVFFJWml3WFRjdDBFWnVHTEppeWxmRWd5Y3pROGFpQjhuOUNWeFV3QTFYVTZURVJBRFVUQkVOOUVkSXUwcldBRmM2dTl3SEVSOA?oc=5)
+
+---
+
+### [El centro de la zaga blanquiazul se convierte en un gran dolor de cabeza - La Nueva Crónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi13ekpNTzAzNXRhUzBISk5ueXk3aHE1Nkd3VHpXUUJWcF8tTDhJZE9LbE4zd3B4UXNHLUozWFVMS0hzZDZRZTAyZEdkWnF3YTR6YjFVY2t6cDBpc0dFMlZoTHgwekh6d3NXMndKUmstZjFEV182Zk5xaFFJZzBUVzVsWENUQWktVElpT2dTYWZsSTRQLTFSZFVhZ3Y1YThVOUYtMzNsV3c5YVZ0cGtTSHBhWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Nueva Crónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi13ekpNTzAzNXRhUzBISk5ueXk3aHE1Nkd3VHpXUUJWcF8tTDhJZE9LbE4zd3B4UXNHLUozWFVMS0hzZDZRZTAyZEdkWnF3YTR6YjFVY2t6cDBpc0dFMlZoTHgwekh6d3NXMndKUmstZjFEV182Zk5xaFFJZzBUVzVsWENUQWktVElpT2dTYWZsSTRQLTFSZFVhZ3Y1YThVOUYtMzNsV3c5YVZ0cGtTSHBhWQ?oc=5)
+
+---
 
 ### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
 
@@ -510,36 +540,6 @@ Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Forbes Argentina](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOVYxb3d4RndYZFB5ektya0YxSzJtUkgyMnRCVHBhUzNvZUc5ZkRrZnQ4YVdpVlZocFItaUlwYXVoVzNXZ0xfQldiTHp0OVZVNDdnVXk3WDRSR2I4MEdSWGw3eGNBX2xmWEtIS09ZUTgwY0dSVzV2OGJZM1B6Nm1JRnp2bExPX1M0YlJuenBGT0RKRFFvY3lmaWNOWkluQmNneGF0eEVIaUtGV1FJVlJnTGQteS0xZ1lLa29kTUF4Y3A?oc=5)
-
----
-
-### [Esta startup de US$ 5.000 millones quiere convertir su cápsula en el Ozempic contra la calvicie](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Yahoo](https://news.google.com/rss/articles/CBMifkFVX3lxTE56Vmt5RFVOR2MzN3paaDl0Y1BySVg0SG5MN1ZUWHZOeFV3SDFpRUZMSWQtdlFqM2lPVVFtbzVzRGtRbmpGSEo3THptZGlJWV9WMTVnUnZpeWxRdUR4ek5xWHEwUzhIa0NaUnRCaHR6a1BJNUJfVFZQcDlRSzh3QQ?oc=5)
-
----
-
-### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
----
-
-### [Greter Pérez Orta, dermatóloga: “Detectar la alopecia en sus primeras fases es clave para poner un tratamiento precoz y evitar la progresión”](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
-
-2026-12-12 <span class="news-indication-tag">alopecia</span>
-
-<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMiigJBVV95cUxQcE02anB4LVZuN2JVUzFLZThGbXQxWHh1SC13RkY1dHJZTUdwa0dOSnk0ZzFhcVVHNGZqb3M3VmFCejN6bEExblpMd1ZaZU01MGlkTHJDc1hOTmhId1djY3UtNW5qR1J6VTZnZl85aXF0azZaa2U4S0pjNmdLMWt6Ym5WMDNkSElJYkF5bkJTc3NwaUtxNVdTTVlIdEFKS3JxT1lHeFlGNUNlenN4aHlDcE95dllFTDUyWDd2dWxVNFQtS1Aya0ZDY1hlYnlhalc4NXU4ejhBM2tzcnV2VjhucWh1MkRuTjdQZG0tMzRDSGY0SlBVYkFiQzBmSHBZVXNQd2lKWnZSaW11d9IBjwJBVV95cUxQRTdnSHFzMVJkWHhsTkhnVTNjbVUyVTJ5cnpRbkhqVzdfN1YxcmxRMjNGNlVab1V3cDZKOUhzOXJyVkpTLWNzRmRWS3k3eFp0cjluaFotNmMwd05WbHVma3M0N0MtT0U5V2x6cE9VWkRHd3lVWUhIdmdKTXZCRVFtMW8xUzZETmotamo2aFVlbi1qenF2OTJ0bEJ5aHRCZ2Q4Unk5UlV3ZXczM3RkNE9iMmR2OWE1N3ZGVzh0N01KWGx2YU5VeE5veUtyTnhnVGFteGpTTkFzLTJSYll2cWs4Rm1XZ3pYeWNwams4VmRBQ1N3QmpEejdEaXZlbURNd19yT0NHOFdWdFhQQm1YM2JV?oc=5)
 
 ---
 

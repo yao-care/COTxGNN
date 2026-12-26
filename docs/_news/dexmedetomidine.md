@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexmedetomidine. 5 indicaciones predichas."
 permalink: /news/dexmedetomidine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Dexmedetomidine
@@ -38,6 +38,36 @@ Esta página combina las indicaciones predichas por IA para Dexmedetomidine con 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder? - El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
+
+---
+
+### [El regreso de Lamine le trae un dolor de cabeza a Flick: habrá un sacrificado](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW9mN3daZmtIVzJyRDZNQlBHSUMxYUF4UnEtSmF0bEd4V19XQjBvM09vNmxObTdSZkdmdEY4TGZLempnUGlKLTBnZU9SOGJHT215Sm10QnJjM0poTG9oM2xlMmsyclVqYWl6SGVPRWhLdHVvRDhHRVBrd2ZnU3lmdFhmQU5YZndPd3dKeTZtaFNjVU5BS2tLaTMtZVk1ZG5raE1wTFJrbGtkalBobkE1ckFB0gG3AUFVX3lxTE1udG9ndU52U2NTRnUwVVNqUElNbWJVeTJvSHZISXdrRF9BV3dIX3BaQXhDa3g3UjFrQ3duc0NDYnAyMlBYbmpDd3U1dFlIMnpMaVYtX3pYaDVDVjdRLVYwMFNnNUFZS2NtbjNKM09BVFFJWml3WFRjdDBFWnVHTEppeWxmRWd5Y3pROGFpQjhuOUNWeFV3QTFYVTZURVJBRFVUQkVOOUVkSXUwcldBRmM2dTl3SEVSOA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [ESdiario](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW9mN3daZmtIVzJyRDZNQlBHSUMxYUF4UnEtSmF0bEd4V19XQjBvM09vNmxObTdSZkdmdEY4TGZLempnUGlKLTBnZU9SOGJHT215Sm10QnJjM0poTG9oM2xlMmsyclVqYWl6SGVPRWhLdHVvRDhHRVBrd2ZnU3lmdFhmQU5YZndPd3dKeTZtaFNjVU5BS2tLaTMtZVk1ZG5raE1wTFJrbGtkalBobkE1ckFB0gG3AUFVX3lxTE1udG9ndU52U2NTRnUwVVNqUElNbWJVeTJvSHZISXdrRF9BV3dIX3BaQXhDa3g3UjFrQ3duc0NDYnAyMlBYbmpDd3U1dFlIMnpMaVYtX3pYaDVDVjdRLVYwMFNnNUFZS2NtbjNKM09BVFFJWml3WFRjdDBFWnVHTEppeWxmRWd5Y3pROGFpQjhuOUNWeFV3QTFYVTZURVJBRFVUQkVOOUVkSXUwcldBRmM2dTl3SEVSOA?oc=5)
+
+---
+
+### [El centro de la zaga blanquiazul se convierte en un gran dolor de cabeza - La Nueva Crónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi13ekpNTzAzNXRhUzBISk5ueXk3aHE1Nkd3VHpXUUJWcF8tTDhJZE9LbE4zd3B4UXNHLUozWFVMS0hzZDZRZTAyZEdkWnF3YTR6YjFVY2t6cDBpc0dFMlZoTHgwekh6d3NXMndKUmstZjFEV182Zk5xaFFJZzBUVzVsWENUQWktVElpT2dTYWZsSTRQLTFSZFVhZ3Y1YThVOUYtMzNsV3c5YVZ0cGtTSHBhWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Nueva Crónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi13ekpNTzAzNXRhUzBISk5ueXk3aHE1Nkd3VHpXUUJWcF8tTDhJZE9LbE4zd3B4UXNHLUozWFVMS0hzZDZRZTAyZEdkWnF3YTR6YjFVY2t6cDBpc0dFMlZoTHgwekh6d3NXMndKUmstZjFEV182Zk5xaFFJZzBUVzVsWENUQWktVElpT2dTYWZsSTRQLTFSZFVhZ3Y1YThVOUYtMzNsV3c5YVZ0cGtTSHBhWQ?oc=5)
+
+---
 
 ### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
 
@@ -506,36 +536,6 @@ Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiekFVX3lxTE5OSTh4TmNqX1l0V1F3dDZ2QmUtMmpOWVI3UWg1aWp6aUtTVXNJQUotbTFKRFpGUWhUNGZZcDBjeDdPZ2xmTTh6UFV3LTR0MDM5dmhGcFRYMGtIZFJhVUdFRy1Ub25aVHFhaFBSTU5HaEIwZUR2WUJXR2Vn?oc=5)
-
----
-
-### [Una argentina fue elegida para llevar la voz de los pacientes con migraña a la ciencia internacional - Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
-
----
-
-### [Dolor de cabeza: 7 señales que requieren atención médica](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
-
-2026-12-06 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Remolacha](https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVOSUR4N1FLSnJfR1kyVFJJaFpDWmt2eTFQbDQ2YlFDbXlpMm9lWERKTVhFZlQyR2hZemxZUUdITDl5eklCZGZLbHNSSi05bmZwelZrdFRUMWgwZ0ZjTGk1bVdpdFFNdVVRQnBVdTg3T2NqWFpqZkplZXFqUXJVaUFUOEJmWDNkN2NIRGQ1Y9IBlAFBVV95cUxPYk5JTUdZV2VhOElKTkFieW1oUFY1bHlJTW5DcnA2dHZlVUVZWV9vcTZQVDhXd2R0VXhqZldlNjVYMGdTYnRfTXoyTEw4OEZIRDZHeTNmeVVqblBVRlBtbElHZ0E4TUZKM0ZHZUJ5N2ZlLUplT2FQdjBndGhoV3NIQmtMaWttdWRQbXlBaWJQb05vbHpZ?oc=5)
-
----
-
-### [Dolor de cabeza: los síntomas que no se deben pasar por alto y representan una urgencia](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
-
-2026-12-05 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRF9TV1JkY0JrSUpIUHY2OHpOX1g4eERkY0VVbzN3ZUQzRndHR2Jvclc4YlZjLTRLT1ZiWldEdU0yTV9pSGtWbU9McnlvbWlfdkVVa2lEMEVEdDcxMWV4bGZNMi0wdW9SQjhrN296cmp4Q3plbFRLTWtYX1dsN19vNnZybGxMMlc1dnBrQng1TVdDQ3RWZTdMNS03eXpHcUg5RUtXcUd1cEFGLXpGdFlYY09MVjRCbHI5b3VoZ1ZPSlpuQUlrcWVn0gHiAUFVX3lxTE1wYWdJSUF1YnhIc0FrZXVhdE4xN0lNZ3duYXR2c3VwY2gtRXZNM3BWUVk2dXJ3bnc3YXQyVk1qLTI1NnNjOUNTY2JpR2U2eG5YYzFQVEN6dElsaG0xV1VWa0hITUppbkU3eHRJSTdYNDZuLUgtWF9ndTEwWC1DelNIVlAtN3QtRDhrRW1sUmtseERYM0VncmluSGlIS1Z4alA3OTctVlh6SlNEYU5nYXljWXVvd0xGYlJnZjNzLWx3bW9GcmRwaWMxeEczU29yeTBHaWZuVWY2Rk5oc3QtVUZaWmc?oc=5)
 
 ---
 

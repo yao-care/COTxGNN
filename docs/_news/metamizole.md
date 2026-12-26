@@ -153,6 +153,16 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZktt
 
 ---
 
+### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+---
+
 ### [En el 63° Congreso Argentino de Neurología, se presentaron nuevos avances para el Parkinson y la migraña - Ayacucho al Día](https://news.google.com/rss/articles/CBMizAFBVV95cUxQX1ZaNmpGakxNeGRld1luUE11RXRsdmR0dWN2bG9WeEJ4Rm5yZm90MFBaM2lFSWNibUU0dHI0OElWRDdzWHBMUVctN2l5R2NwUjdiN3pJS3JmWFhiSHpjclZKNE4yVzlVNHA1OW15Ri1GOWJDNWgwSF94M091THVKXzl0Zm5tZURpTldpQ0FaYmFnQVpPZHlLOXNWMkY5NmlHMzhKRk5qNVJ6ZDI5aFBIUnRxR3FSRjNsbDlaTjF0clhqRjgxckNPemxZVjA?oc=5)
 
 2026-12-23 <span class="news-indication-tag">migraña</span>
@@ -530,16 +540,6 @@ Fuente: [Notisistema](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVZJV
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [Eluniversal.com.co](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlZBWWdOdkNsN0Z4VVZyWTdaYUtVeFJMTUoxSmtjMDdXQTMta1VPZXJfSTE2NU9Ja1p2d09Lc0pTMkVwcHRkOGR1ZXg3VXd2b1ppUjdSN3huYU9CUngzNWlYNU5qNXB2WFNqaUhHVzZvY0IwYmY5NXVRczQ1VGxWbzJjZk9XMU5ERlZTZWxmbXU2b3EzMFhqZzFrUkVDeWhjaVpnNm5ZM0ZxVDdkTGFKOThMNm0zTTEtMS15bnY2NU1SMHFfRTZkMA?oc=5)
-
----
-
-### [Reportados en Datacrédito podrían volver a tener crédito: así es el plan de los bancos contra el gota a gota - Bloomberg Línea](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQlJlN01KVDlZS3JqaURMRnZPMnhDR2EyeV8xYVZ0OC0xSmNNMjN2bVA0eExUdWpIdjJGNm45OEZpRHJwTjNoRWpWTW40X2pvNHJJUnlMZUdVbDVFWFNzMmxjc21BV293ZW1MYzBxWDk3ZDFTYnYyQWFZWmhUVV8tV25KMWRWY1pCaGxvNXE0UnFCWldsZ1lkVUhXTWF2UnJPM09pQVJSd1otV19GX21TVEh0c1dYREp2WWY5ZXF3VjMzRnN5SGpvcHVkOHY1dEVxWFFlRHFVUmlmLVhDRXhVQWc1emtUb2tqVUwxdmlzOVdVVGYt0gGIAkFVX3lxTFBDQnVocVlHa2xtQUZMSlJBSElZeHQ0UGl2QV9yTjJaUkU2VlZrajZGMTVLcE02WjQzXzlYWlZEbXhHX0RhMTBNRGtxVnZRZjVrYk9wZFlHazdEV0M4aFQyR2JBRThISUZnamZsb21vcXV4bkFQVHpQUGtsbzJMT01jcWtKdEVaOFktRXkyTWNZZGE1R3VvS1RtN204UnM2cmhiZDJqTWF0dkNLMUZDTm9hWXAwdXNqZURqNXg2ejBwNjJlZjBEOTd4cXNudGd0WllPaUNxZWN1QnZSRHo3Um44X0lqZkR1Y1pTUU9UQWJJTlZmQVhCTFBNT21La2UzTkJTOGxXWkI3bw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Bloomberg Línea](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQlJlN01KVDlZS3JqaURMRnZPMnhDR2EyeV8xYVZ0OC0xSmNNMjN2bVA0eExUdWpIdjJGNm45OEZpRHJwTjNoRWpWTW40X2pvNHJJUnlMZUdVbDVFWFNzMmxjc21BV293ZW1MYzBxWDk3ZDFTYnYyQWFZWmhUVV8tV25KMWRWY1pCaGxvNXE0UnFCWldsZ1lkVUhXTWF2UnJPM09pQVJSd1otV19GX21TVEh0c1dYREp2WWY5ZXF3VjMzRnN5SGpvcHVkOHY1dEVxWFFlRHFVUmlmLVhDRXhVQWc1emtUb2tqVUwxdmlzOVdVVGYt0gGIAkFVX3lxTFBDQnVocVlHa2xtQUZMSlJBSElZeHQ0UGl2QV9yTjJaUkU2VlZrajZGMTVLcE02WjQzXzlYWlZEbXhHX0RhMTBNRGtxVnZRZjVrYk9wZFlHazdEV0M4aFQyR2JBRThISUZnamZsb21vcXV4bkFQVHpQUGtsbzJMT01jcWtKdEVaOFktRXkyTWNZZGE1R3VvS1RtN204UnM2cmhiZDJqTWF0dkNLMUZDTm9hWXAwdXNqZURqNXg2ejBwNjJlZjBEOTd4cXNudGd0WllPaUNxZWN1QnZSRHo3Um44X0lqZkR1Y1pTUU9UQWJJTlZmQVhCTFBNT21La2UzTkJTOGxXWkI3bw?oc=5)
 
 ---
 

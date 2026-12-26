@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 30 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 32 noticias, 1 medicamentos relacionados."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre cáncer de vejiga (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de vejiga (urinary bladder carcinoma)?">
-<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>30 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>32 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de vejiga» y
 </ul>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (32)
+
+### [Datos clave: Moderna reporta señales en cáncer de vejiga y ensayos exitosos de una vacuna contra el melanoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
+
+2026-12-24
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
+
+---
 
 ### [Acción de Relmada sube tras solicitud IND para cáncer de vejiga - Investing.com México - Finanzas, Bolsa y Forex](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUN0RWVDaDBfODhkQ3lUQldTUGppT0xldHdzMEp3MFRaTTltelZ0elh2SnZxRnEzY3BNSUxOY28wc0hweFAzS1hLdFZ5NWZ5U1Q3WWJ1V2E2VWZJY3VMZFloZzVQTjh0c3IzUlpJZnBBRmcwQ2dpRm9kRGJsUWpSb1pyZkZIb2VLbUxldmNtT0htVi11MlhwUkdaOXZ3aldGeWFKRGFQQ3lQV25laTN3cEU4eXFkVk5kR1c4?oc=5)
 
@@ -69,6 +77,14 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqL
 2026-12-23
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5)
+
+---
+
+### [Datos clave: La combinación de Merck cumplió el objetivo de supervivencia libre de enfermedad en cáncer de vejiga; segundo acuerdo de vacunas con Evaxion](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FWTRsMFE3SEVLOThhYk9mWlNjM21lUlk2VXdLTm9FMUlvNTliWldOZ1RwRUI1NHFwYmpRTmE1WjBvQWR5Yi05ZlhFMmNpQ0tjN0JaaXNCV2Z6SmMzN081Y3pfcWYwbEt3b0F4alRB?oc=5)
+
+2026-12-22
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FWTRsMFE3SEVLOThhYk9mWlNjM21lUlk2VXdLTm9FMUlvNTliWldOZ1RwRUI1NHFwYmpRTmE1WjBvQWR5Yi05ZlhFMmNpQ0tjN0JaaXNCV2Z6SmMzN081Y3pfcWYwbEt3b0F4alRB?oc=5)
 
 ---
 

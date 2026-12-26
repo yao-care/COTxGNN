@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dihydrocodeine. 8 indicaciones predichas."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Dihydrocodeine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> tiene actualmente <strong>24 noticias</strong> y 8 indicaciones predichas.
+<strong>Dihydrocodeine</strong> tiene actualmente <strong>27 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Esta página combina las indicaciones predichas por IA para Dihydrocodeine con l
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (27)
+
+### [Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder? - El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
+
+---
+
+### [El regreso de Lamine le trae un dolor de cabeza a Flick: habrá un sacrificado](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW9mN3daZmtIVzJyRDZNQlBHSUMxYUF4UnEtSmF0bEd4V19XQjBvM09vNmxObTdSZkdmdEY4TGZLempnUGlKLTBnZU9SOGJHT215Sm10QnJjM0poTG9oM2xlMmsyclVqYWl6SGVPRWhLdHVvRDhHRVBrd2ZnU3lmdFhmQU5YZndPd3dKeTZtaFNjVU5BS2tLaTMtZVk1ZG5raE1wTFJrbGtkalBobkE1ckFB0gG3AUFVX3lxTE1udG9ndU52U2NTRnUwVVNqUElNbWJVeTJvSHZISXdrRF9BV3dIX3BaQXhDa3g3UjFrQ3duc0NDYnAyMlBYbmpDd3U1dFlIMnpMaVYtX3pYaDVDVjdRLVYwMFNnNUFZS2NtbjNKM09BVFFJWml3WFRjdDBFWnVHTEppeWxmRWd5Y3pROGFpQjhuOUNWeFV3QTFYVTZURVJBRFVUQkVOOUVkSXUwcldBRmM2dTl3SEVSOA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [ESdiario](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW9mN3daZmtIVzJyRDZNQlBHSUMxYUF4UnEtSmF0bEd4V19XQjBvM09vNmxObTdSZkdmdEY4TGZLempnUGlKLTBnZU9SOGJHT215Sm10QnJjM0poTG9oM2xlMmsyclVqYWl6SGVPRWhLdHVvRDhHRVBrd2ZnU3lmdFhmQU5YZndPd3dKeTZtaFNjVU5BS2tLaTMtZVk1ZG5raE1wTFJrbGtkalBobkE1ckFB0gG3AUFVX3lxTE1udG9ndU52U2NTRnUwVVNqUElNbWJVeTJvSHZISXdrRF9BV3dIX3BaQXhDa3g3UjFrQ3duc0NDYnAyMlBYbmpDd3U1dFlIMnpMaVYtX3pYaDVDVjdRLVYwMFNnNUFZS2NtbjNKM09BVFFJWml3WFRjdDBFWnVHTEppeWxmRWd5Y3pROGFpQjhuOUNWeFV3QTFYVTZURVJBRFVUQkVOOUVkSXUwcldBRmM2dTl3SEVSOA?oc=5)
+
+---
+
+### [El centro de la zaga blanquiazul se convierte en un gran dolor de cabeza - La Nueva Crónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi13ekpNTzAzNXRhUzBISk5ueXk3aHE1Nkd3VHpXUUJWcF8tTDhJZE9LbE4zd3B4UXNHLUozWFVMS0hzZDZRZTAyZEdkWnF3YTR6YjFVY2t6cDBpc0dFMlZoTHgwekh6d3NXMndKUmstZjFEV182Zk5xaFFJZzBUVzVsWENUQWktVElpT2dTYWZsSTRQLTFSZFVhZ3Y1YThVOUYtMzNsV3c5YVZ0cGtTSHBhWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [La Nueva Crónica](https://news.google.com/rss/articles/CBMiswFBVV95cUxPbi13ekpNTzAzNXRhUzBISk5ueXk3aHE1Nkd3VHpXUUJWcF8tTDhJZE9LbE4zd3B4UXNHLUozWFVMS0hzZDZRZTAyZEdkWnF3YTR6YjFVY2t6cDBpc0dFMlZoTHgwekh6d3NXMndKUmstZjFEV182Zk5xaFFJZzBUVzVsWENUQWktVElpT2dTYWZsSTRQLTFSZFVhZ3Y1YThVOUYtMzNsV3c5YVZ0cGtTSHBhWQ?oc=5)
+
+---
 
 ### [Tomar una ducha fría puede desencadenar una reacción anafiláctica en personas con urticaria por frío.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzJfbWpEUmJsU2pGdzl0dUs4ZDJiTXJSVU1SakhiTS1lOE83WWhOU0VYeVl4XzNDb1ZlM0FYSjdNUzNMdHJtR0NIb0ZxRWtzTDIzM0FCRXdNc0VBeXdhRzBuTGFwVlF3TEZDNFBkd0dRUWIxamFRMWpyYjRiSTVhQUxQMlQwb2FNTWdTc2E4b01oSHVNNU9V?oc=5)
 

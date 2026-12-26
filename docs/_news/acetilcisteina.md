@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetilcisteina. 10 indicaciones predichas."
 permalink: /news/acetilcisteina/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Acetilcisteina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetilcisteina?">
-<strong>Acetilcisteina</strong> tiene actualmente <strong>14 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetilcisteina</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteina con l
 <li>acute laryngopharyngitis</li>
 <li>tracheal disease</li>
 <li>transient ischemic attack (disease)</li>
-<li>laryngotracheitis</li>
+<li class="indication-matched">laryngotracheitis<span class="indication-tag">📰 crup</span></li>
 <li>angle-closure glaucoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/acetilcisteina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
+
+### [La Universidad del Aconcagua integrará un proyecto interuniversitario clave de inclusión y accesibilidad junto al CRUP - Universidades Hoy](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQldzQUV4b3l5N2I5MzhHaFJBZE4wUEJ6MWwyLXRRaTQyc3g0dFVhbGJ4X0xYUzdxTWVFNFpkRV9oRXZmR25VVVFwWFRyaVZQMTNVNnptNFBUWFRiYVFyT254Qm9sdGxHamRtZ3MxWEFHZWhOZklhREZ2TnZXNklyaC1GSl9nT1FjRm92UjZzc0NWNDk2TlBucDl4ZDctSG9pMHl0THdYX0ozTjVhamtQenU1M1Q2a2laNUJHWG1GbmtqWmdlZVA1Q0xrQUNUc0t4TWxJZHR1Z0dYZmNnVzF2a1Zua0gycC1raG9Ld1QtbDRfTm12?oc=5)
+
+2026-12-22 <span class="news-indication-tag">crup</span>
+
+<span class="news-basis">Relación: “crup” → indicación predicha «laryngotracheitis» (L5)</span>
+
+Fuente: [Universidades Hoy](https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQldzQUV4b3l5N2I5MzhHaFJBZE4wUEJ6MWwyLXRRaTQyc3g0dFVhbGJ4X0xYUzdxTWVFNFpkRV9oRXZmR25VVVFwWFRyaVZQMTNVNnptNFBUWFRiYVFyT254Qm9sdGxHamRtZ3MxWEFHZWhOZklhREZ2TnZXNklyaC1GSl9nT1FjRm92UjZzc0NWNDk2TlBucDl4ZDctSG9pMHl0THdYX0ozTjVhamtQenU1M1Q2a2laNUJHWG1GbmtqWmdlZVA1Q0xrQUNUc0t4TWxJZHR1Z0dYZmNnVzF2a1Zua0gycC1raG9Ld1QtbDRfTm12?oc=5)
+
+---
 
 ### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
 

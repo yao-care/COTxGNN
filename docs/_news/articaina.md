@@ -118,6 +118,16 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmROMEFs
 
 ---
 
+### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+---
+
 ### [Galán le cierra la llave al gota a gota: comerciantes recibirán bienes gratis pa'l negocio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Gota</span>
@@ -525,16 +535,6 @@ Fuente: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDlwbkFj
 <span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
 
 Fuente: [The Objective](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd1lwNlBMMTBmM2sxY2I5UEFmRXk0bHZEdzJheWZKaWNpN2JTQkk4U19zOTJUR2E1NmhxbDVaNU1JU2ttLXBiS1NhUHJOZzI0MTgtOTlkRXFsY09YY09SaEZTeDE1dHlseDg1T1RHNW9BUllmMG5HVUVNT2hVbWtyMTVlTWN0c0Z2ZmwxTkRROVBiQlpZQXdtZGxvS216VER5UUFES1p3TGVNQlptQ3MxY2ZDc21JelZ4YXhuT0ZDV1lYWGZVZ1pDcDRWYU9wTWpSaGJ2WU1WZnhUSTZ5eVBmVWV2S3JWU1AxZU1wcnMya3l0cHdQR3hsb0xZNTNoM1g0SWpZMGZ1OV9mUnc2UXBDdjYtWnIxUldESG16RGRURGg2X0JtOFBmT0hpT3hISkNMQXRiZHE5d3BOdllvRUlYTUlR0gHCAkFVX3lxTE53WXA2UEwxMGYzazFjYjlQQWZFeTRsdkR3MmF5ZkppY2k3YlNCSThTX3M5MlRHYTU2aHFsNVo1TUlTa20tcGJLU2FQck5nMjQxOC05OWRFcWxjT1hjT1JoRlN4MTV0eWx4ODVPVEc1b0FSWWYwbkdVRU1PaFVta3IxNWVNY3RzRnZmbDFORFE5UGJCWllBd21kbG9LbXpURHlRQURLWndMZU1CWm1DczFjZkNzbUl6VnhheG5PRkNXWVhYZlVnWkNwNFZhT3BNalJoYnZZTVZmeFRJNnl5UGZVZXZLclZTUDFlTXByczJreXRwd1BHeGxvTFk1M2gzWDRJalkwZnU5X2ZSdzZRcEN2Ni1acjFSV0RIbXpEZFREaDZfQm04UGZPSGlPeEhKQ0xBdGJkcTl3cE52WW9FSVhNSVE?oc=5)
-
----
-
-### [Extorsión en CDMX: llamadas, cobro de piso y préstamos gota a gota mantienen en alerta a ciudadanos - TV Azteca Jalisco](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0dhc3liWW5HNGZPNEx6TVdUNEtaOUJKRmROZXZqWTZWZzhKeXQya2U3T0JKZVAwaWt6UEgwLUJDM1MzT2NIRjhqZ0M4R2JodWV2cGdQNF9Ma3FnQnFlRVVHM1J4amk2bGJLeXo3VDN2eTFSQkNkeWNlc2FjZDZnM3haRndOc3o0b1ZuMVJFWU9kdV96akZ5NDV5S2J4RS1YVXVWelVMUUh5Q0VuTHY1NUQ0SC1pQmg2UmN3Rm5sYndscFhrMW5RVmNGbWtpMHVETVJ1NU5rUmhxc0R2Yy1RcE9lbGRZdw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «Gota (gout)» (L5)</span>
-
-Fuente: [TV Azteca Jalisco](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY0dhc3liWW5HNGZPNEx6TVdUNEtaOUJKRmROZXZqWTZWZzhKeXQya2U3T0JKZVAwaWt6UEgwLUJDM1MzT2NIRjhqZ0M4R2JodWV2cGdQNF9Ma3FnQnFlRVVHM1J4amk2bGJLeXo3VDN2eTFSQkNkeWNlc2FjZDZnM3haRndOc3o0b1ZuMVJFWU9kdV96akZ5NDV5S2J4RS1YVXVWelVMUUh5Q0VuTHY1NUQ0SC1pQmg2UmN3Rm5sYndscFhrMW5RVmNGbWtpMHVETVJ1NU5rUmhxc0R2Yy1RcE9lbGRZdw?oc=5)
 
 ---
 

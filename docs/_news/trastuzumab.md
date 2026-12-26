@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trastuzumab. 6 indicaciones predichas."
 permalink: /news/trastuzumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Trastuzumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trastuzumab?">
-<strong>Trastuzumab</strong> tiene actualmente <strong>1 noticias</strong> y 6 indicaciones predichas.
+<strong>Trastuzumab</strong> tiene actualmente <strong>2 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Esta página combina las indicaciones predichas por IA para Trastuzumab con las 
 <p><a href="{{ '/drugs/trastuzumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [Los linfocitos tumorales ayudan a hallar a las pacientes más beneficiadas con pertuzumab y trastuzumab en cáncer de mama - Cantabria Liberal](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQi1MWkZLSnRIUndYQURZbU05VWVpT3lPMjJkYUpUNDRYdDR5S1ZiY2hxMENjU2pRSV9UNWNTaTRyUm1BME04SmhlbDFBdHhzcUp6TmZZYmRFa2dUVF9IZThUZVJnSXNtajduMXJvQjEyMDNmcDg3SG5GcDhEWmRDNE9VckMtQjRoQnBYYVRWbm5Td3N4S1NrOWU3cFRla2pmT2VjT3R0X2VMUVg3eWxQeVZGZGRrM1I5YXlfMTFnOEpsd3V5NGdFeVFhX0l3ckdMSWJqWVZSZ2JtdnVRUnRxM3BHNFJld3ZsYVhfaUl4bXVpaUg1cDZNQWtFVHRra08taExoYlBzUDdwTFFlV0RqaQ?oc=5)
+
+2026-12-22 <span class="news-drug-tag">Pertuzumab</span> <span class="news-drug-tag">Trastuzumab</span> <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “trastuzumab” → la noticia menciona este medicamento</span>
+
+Fuente: [Cantabria Liberal](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQi1MWkZLSnRIUndYQURZbU05VWVpT3lPMjJkYUpUNDRYdDR5S1ZiY2hxMENjU2pRSV9UNWNTaTRyUm1BME04SmhlbDFBdHhzcUp6TmZZYmRFa2dUVF9IZThUZVJnSXNtajduMXJvQjEyMDNmcDg3SG5GcDhEWmRDNE9VckMtQjRoQnBYYVRWbm5Td3N4S1NrOWU3cFRla2pmT2VjT3R0X2VMUVg3eWxQeVZGZGRrM1I5YXlfMTFnOEpsd3V5NGdFeVFhX0l3ckdMSWJqWVZSZ2JtdnVRUnRxM3BHNFJld3ZsYVhfaUl4bXVpaUg1cDZNQWtFVHRra08taExoYlBzUDdwTFFlV0RqaQ?oc=5)
+
+---
 
 ### [Los linfocitos tumorales ayudan a hallar a las pacientes más beneficiadas con pertuzumab y trastuzumab en cáncer de mama](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS1RvSEpZU3Ewc1BtV050T0pwbnNBbXZtcGt4Z2NxS0hJN0VaU19pV2lMOE1nV2dPS1V4TENRc1l6MGNHaFJlZVdIaDh2QzE1Y1ZPVVpBMjhUQml4czNqYUxVa3hCejZLakN5aHJDRHR2VDM0djB4Q1BYTF95ZXlrQVl3TkNlNFczMGtWczFxS2hkaGZIa3JCWG4yOU84dDdkcHluOHhJMmdkQ1k1d2lIcnR4X3dHLVo2Z0wtV1dJYVJlbmY2ZHVnMUc5eDBOQ29zSkc0N284a2tMYmxXM1o0WGxBTW9UOVBZTFpSalBETTNvSDA?oc=5)
 

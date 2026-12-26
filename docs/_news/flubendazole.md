@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flubendazole. 10 indicaciones predichas."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Flubendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flubendazole?">
-<strong>Flubendazole</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Flubendazole</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Flubendazole con las
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (32)
+
+### [Datos clave: Moderna reporta señales en cáncer de vejiga y ensayos exitosos de una vacuna contra el melanoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
+
+---
 
 ### [Acción de Relmada sube tras solicitud IND para cáncer de vejiga - Investing.com México - Finanzas, Bolsa y Forex](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUN0RWVDaDBfODhkQ3lUQldTUGppT0xldHdzMEp3MFRaTTltelZ0elh2SnZxRnEzY3BNSUxOY28wc0hweFAzS1hLdFZ5NWZ5U1Q3WWJ1V2E2VWZJY3VMZFloZzVQTjh0c3IzUlpJZnBBRmcwQ2dpRm9kRGJsUWpSb1pyZkZIb2VLbUxldmNtT0htVi11MlhwUkdaOXZ3aldGeWFKRGFQQ3lQV25laTN3cEU4eXFkVk5kR1c4?oc=5)
 
@@ -91,6 +101,16 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqL
 <span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzdIOVlLY3RKMHhsLWJfYWVMZkplWU94VUtfczlrZlViNUl2S1YxMlhJT3BuMklvSVZWdjVFSk5UbW9VRFF0OWp6LXhQRlBJeExjT1hkTFV3X2dmX3lHbmJucVM0RXNWaDE4VGdkWlAwdVZJenppRGdIaEFTYVdEYm5MSzRITVVXZHozcA?oc=5)
+
+---
+
+### [Datos clave: La combinación de Merck cumplió el objetivo de supervivencia libre de enfermedad en cáncer de vejiga; segundo acuerdo de vacunas con Evaxion](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FWTRsMFE3SEVLOThhYk9mWlNjM21lUlk2VXdLTm9FMUlvNTliWldOZ1RwRUI1NHFwYmpRTmE1WjBvQWR5Yi05ZlhFMmNpQ0tjN0JaaXNCV2Z6SmMzN081Y3pfcWYwbEt3b0F4alRB?oc=5)
+
+2026-12-22 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9FWTRsMFE3SEVLOThhYk9mWlNjM21lUlk2VXdLTm9FMUlvNTliWldOZ1RwRUI1NHFwYmpRTmE1WjBvQWR5Yi05ZlhFMmNpQ0tjN0JaaXNCV2Z6SmMzN081Y3pfcWYwbEt3b0F4alRB?oc=5)
 
 ---
 

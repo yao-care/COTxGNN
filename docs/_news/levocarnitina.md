@@ -124,6 +124,16 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmROMEFs
 
 ---
 
+### [Cinco avances médicos españoles que marcan 2026: de detectar la sepsis con una gota de sangre a frenar tumores](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">Gota</span>
+
+<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
+
+Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+---
+
 ### [Galán le cierra la llave al gota a gota: comerciantes recibirán bienes gratis pa'l negocio](https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDFDSlBWb0RiNFNFcmU0RV9TTWxpMjd0ejRpc0ZEWkVnV3hRLXlPMElYZEt4VkpEY0tMNThtN0oyYjRPaWdoT2pDOTh1c0dmVWVaQ2NJa2RHWVZoeHUxcUJkVXdjT2c3UlpnbGRIYldqOWxIUVJFYXVEZldDelpEZTA3YXg4QkJjeG1VR3dKTzc4LW93cnRxNTZYQ1JjaG50R0YwSlZWRThheV9M0gGsAUFVX3lxTE9rTTBNZUQyWGRCYkhEaGFJbVpiZ0hWaVVjQl85bzZ2aWFreHNNbFkxR09HX3ZmVHlMeXZ0NlZINDJ4NHRBQmpwc2JiN1BtUkNrSDBUVV8wUzBSUFF1eEI3Uk5BU0V1Q3lSTDdEc2NjeV9PWURvMWZJX1lnSmMwbG5lMm1qT05udmRNUkZWWUtEUnUyNDYyR1BrSG5zNERjN1Brdm1PTDlINGFEa0E?oc=5)
 
 2026-12-23 <span class="news-indication-tag">Gota</span>
@@ -531,16 +541,6 @@ Fuente: [Eluniversal.com.co](https://news.google.com/rss/articles/CBMiyAFBVV95cU
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRmNjSWwyQndhc0JZOHJGbDE2MGlrR3FnbHpIQS1VQWVUX04zUDQ3RHNnc3AtNy1fbWk2T0ppTXI3TkdnTi1PSFVHdGdPLWg0OVFvT3BnOTc2QkZ3eEZwTXZGXzZiR1ZQa2FtYzI1cUZvZkxSSXlCc0tudlExNVJ2WFlDQjFJbWp3ZDNmTkpUV2pBZmlJYXdlSHNfNnNZbm03RGRfa1JKY3ZRV2hRQW1RamlpYjM3a3lfa0FEaWQtazlOSkFGWnZUUtIBzgFBVV95cUxOdVVqd2Yzb1RtamViMU85bnotUVdrUzhBLTMySVliTng5cEhqOURaTUl6UFVacFdiM29FQXozN3UwX19DRmtkM1FuZDRnOEZjVEJ2N1ZBZlJJbDdLLVFrT1ZXY0ZnTFNnbGpCcS14a3Yxdlg2ZHNMMDBNU2RKamVlX3hocGpMcnYxLUlnXzVLb2lpc0k0ejIycUQ2TS1xdWt6c2dKMTdwcnpyQnpUUjc3TnExUzMtX1pkd2pPYVJEc0VtS213cXBubHQ5SEdodw?oc=5)
-
----
-
-### [Mercado de kits de ensayo de ácido úrico hasta 2035: la carga de la gota y el control de calidad en biofabricación impulsan el crecimiento - Noticias y Estadísticas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDlwbkFjcTNSd3BRdDVlTkV1WnkzcTBJNEdjdTJJVmh3eHg0d2dtWVFrZHJPeW9TYmFMWnZEdEl6c0wxWk9ZMmYtNHRzcm9wbW44QVNmelZVT2JtZW5VdkEzZDhVR0V6WnBNWkpPeVg2MjFYTEljYkVYNVBBd3lIX0YtS0JnSF9uZGFZbm83Ujk5eHpHdGF6ZUZBYWpkMHZJVFJEc3BYR2NLa3ZVMTI4azZFVVlXWlY3Qkp6Z20tZURtcTJaVWwxSUdxUDdYRHVqRndhaQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [IndexBox](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDlwbkFjcTNSd3BRdDVlTkV1WnkzcTBJNEdjdTJJVmh3eHg0d2dtWVFrZHJPeW9TYmFMWnZEdEl6c0wxWk9ZMmYtNHRzcm9wbW44QVNmelZVT2JtZW5VdkEzZDhVR0V6WnBNWkpPeVg2MjFYTEljYkVYNVBBd3lIX0YtS0JnSF9uZGFZbm83Ujk5eHpHdGF6ZUZBYWpkMHZJVFJEc3BYR2NLa3ZVMTI4azZFVVlXWlY3Qkp6Z20tZURtcTJaVWwxSUdxUDdYRHVqRndhaQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis B (hepatitis b virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 6 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 5 noticias, 2 medicamentos relacionados."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>6 noticias</strong> y 2 medicamentos relacionados.
+<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis B» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -70,14 +70,6 @@ Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJ
 2026-12-01
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
-
----
-
-### [Luz verde a Hibsago (GSK) frente a la hepatitis B en China - MarketScreener España](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxVWGtpb3cwSjg0VTBlckZDUG9vZlVrSm5hNGNFV0l0bk5CbzdaNG1NWkxRT2dESHZoMzJQZkh3U1QyZk1EM0tlajJ1NGZqLXFfRktHWHBmZkZDZkhiNjJBRWljZnExdFJ6LTh1NGYwRXBVWUdLZDVpQVdsTm5PYmFaU2tSYjYxRnFDZzJpUkx3LUtHM0ZuSmRkdUNkUVFHd1ZGR2NUMXZFRGRiWnNoX2JB?oc=5)
-
-2026-11-26
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxVWGtpb3cwSjg0VTBlckZDUG9vZlVrSm5hNGNFV0l0bk5CbzdaNG1NWkxRT2dESHZoMzJQZkh3U1QyZk1EM0tlajJ1NGZqLXFfRktHWHBmZkZDZkhiNjJBRWljZnExdFJ6LTh1NGYwRXBVWUdLZDVpQVdsTm5PYmFaU2tSYjYxRnFDZzJpUkx3LUtHM0ZuSmRkdUNkUVFHd1ZGR2NUMXZFRGRiWnNoX2JB?oc=5)
 
 ---
 

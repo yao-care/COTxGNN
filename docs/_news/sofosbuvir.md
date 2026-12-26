@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sofosbuvir. 8 indicaciones predichas."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Noticias sobre Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sofosbuvir?">
-<strong>Sofosbuvir</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
+<strong>Sofosbuvir</strong> tiene actualmente <strong>20 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Sofosbuvir con las �
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (20)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -239,16 +239,6 @@ Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFp
 <span class="news-basis">Relación: “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
 
 Fuente: [Facebook](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
-
----
-
-### [Luz verde a Hibsago (GSK) frente a la hepatitis B en China - MarketScreener España](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxVWGtpb3cwSjg0VTBlckZDUG9vZlVrSm5hNGNFV0l0bk5CbzdaNG1NWkxRT2dESHZoMzJQZkh3U1QyZk1EM0tlajJ1NGZqLXFfRktHWHBmZkZDZkhiNjJBRWljZnExdFJ6LTh1NGYwRXBVWUdLZDVpQVdsTm5PYmFaU2tSYjYxRnFDZzJpUkx3LUtHM0ZuSmRkdUNkUVFHd1ZGR2NUMXZFRGRiWnNoX2JB?oc=5)
-
-2026-11-26 <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGxVWGtpb3cwSjg0VTBlckZDUG9vZlVrSm5hNGNFV0l0bk5CbzdaNG1NWkxRT2dESHZoMzJQZkh3U1QyZk1EM0tlajJ1NGZqLXFfRktHWHBmZkZDZkhiNjJBRWljZnExdFJ6LTh1NGYwRXBVWUdLZDVpQVdsTm5PYmFaU2tSYjYxRnFDZzJpUkx3LUtHM0ZuSmRkdUNkUVFHd1ZGR2NUMXZFRGRiWnNoX2JB?oc=5)
 
 ---
 
