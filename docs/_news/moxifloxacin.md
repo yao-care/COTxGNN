@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxifloxacin. 9 indicaciones predichas."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxifloxacin?">
-<strong>Moxifloxacin</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxifloxacin</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Moxifloxacin con las
 <li>Analbuminemia congénita (congenital analbuminemia)</li>
 <li>blood group incompatibility</li>
 <li>premalignant hematological system disease</li>
-<li class="indication-matched">monoclonal gammopathy<span class="indication-tag">📰 gammapatía monoclonal</span></li>
+<li>monoclonal gammopathy</li>
 <li>hematological disease associated with an acquired peripheral neuropathy</li>
 <li>congenital hematological disorder</li>
 <li class="indication-matched">hematopoietic and lymphoid system neoplasm<span class="indication-tag">📰 cáncer hematológico</span></li>
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Moxifloxacin con las
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Las acciones de Gilead suben tras la aprobación de la FDA a su terapia CAR-T contra el cáncer hematológico - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYnZSaVI2eFJsWUhObnB4OFpQb1R1UVJCc3d6a0xLdnhLSkhYWFdBS2w4SDFnVEdWT0twTWEtZ1VtNFJCZ2ZaWGxmcXhnaHdBeWJibkRwR2draHBERDNwaHhrUFlxeG5aQXZVaWl1SzBpMzlXTUgxMlVIdVF5SFc1MDkwYTEzTHlZRDlOYnVqcE8yZXZXR2VFWUk3dXptTXJGSHJkeVQ0ZWctaW1JdmExX3ZQRUVHcEZ3NkpFbkpwQkVlYkctcFpGOVhlSXNiY3dzWFhBRUNMblFQUllsOVZnU1N0Q3g1OXdOTFRwbA?oc=5)
 
@@ -100,16 +100,6 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1dCUTFX
 <span class="news-basis">Relación: “cáncer hematológico” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMid0FVX3lxTE5UME55cTJIdkFERTZFcGtPaTlERzVIZVdaQzBMZEVwdXhpeHNxYjRkdEY0SW9uQUh6QS1ra1FmSl8yWmE3Qi1tOVhYUnZhQm1ReTh6QS1ETVE3c0U5NzRLM2pPY1h1b3ZSR3p6aHN4cmxVa2hhMEt3?oc=5)
-
----
-
-### [¿Qué es la gammapatía monoclonal, enfermedad que padece Federica Quijano? - TV Azteca](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJvem9QWXRQaXFCXzZ1c0xPMjhpYTVaajJTd01LNDJHT0pqVFp6cHBqOU1HaG5CSTRXU1gzZUJpRG9oSXNNMDdhZktkdm9MMTlJUHhDVFpLUjdYTzRLbDY1MWNSNUpESktybjN3VzZCSm1qeHZIeld4WUNLV19xaDRhb2JqWkczeC1MNGhmUFJrVG1jSEtpc0ZlaHJGazN5ZC15QzVNaGpURjltQUtZOE81NXQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">gammapatía monoclonal</span>
-
-<span class="news-basis">Relación: “gammapatía monoclonal” → indicación predicha «monoclonal gammopathy» (L5)</span>
-
-Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJvem9QWXRQaXFCXzZ1c0xPMjhpYTVaajJTd01LNDJHT0pqVFp6cHBqOU1HaG5CSTRXU1gzZUJpRG9oSXNNMDdhZktkdm9MMTlJUHhDVFpLUjdYTzRLbDY1MWNSNUpESktybjN3VzZCSm1qeHZIeld4WUNLV19xaDRhb2JqWkczeC1MNGhmUFJrVG1jSEtpc0ZlaHJGazN5ZC15QzVNaGpURjltQUtZOE81NXQ?oc=5)
 
 ---
 

@@ -290,18 +290,6 @@
       "count": 14
     }
   ],
-  "/drugs/amoxicilina/": [
-    {
-      "url": "/news/amoxicilina/",
-      "title": "Noticias sobre Amoxicilina",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
   "/drugs/ampicillin/": [
     {
       "url": "/news/ampicillin/",
@@ -447,30 +435,6 @@
       "url": "/news/cancer/",
       "title": "Noticias sobre cáncer (cancer)",
       "count": 50
-    }
-  ],
-  "/drugs/azithromycin/": [
-    {
-      "url": "/news/azithromycin/",
-      "title": "Noticias sobre Azithromycin",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
-  "/drugs/aztreonam/": [
-    {
-      "url": "/news/aztreonam/",
-      "title": "Noticias sobre Aztreonam",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
     }
   ],
   "/drugs/baclofen/": [
@@ -932,30 +896,6 @@
       "count": 8
     }
   ],
-  "/drugs/cefuroxima/": [
-    {
-      "url": "/news/cefuroxima/",
-      "title": "Noticias sobre Cefuroxima",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
-  "/drugs/cefuroxime/": [
-    {
-      "url": "/news/cefuroxime/",
-      "title": "Noticias sobre Cefuroxime",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
   "/drugs/celecoxib/": [
     {
       "url": "/news/celecoxib/",
@@ -1053,30 +993,6 @@
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Noticias sobre Staphylococcus aureus (staphylococcus aureus infection)",
       "count": 3
-    }
-  ],
-  "/drugs/ciprofloxacin/": [
-    {
-      "url": "/news/ciprofloxacin/",
-      "title": "Noticias sobre Ciprofloxacin",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
-  "/drugs/ciprofloxacina/": [
-    {
-      "url": "/news/ciprofloxacina/",
-      "title": "Noticias sobre Ciprofloxacina",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
     }
   ],
   "/drugs/cisteina/": [
@@ -2753,30 +2669,6 @@
       "count": 1
     }
   ],
-  "/drugs/levofloxacin/": [
-    {
-      "url": "/news/levofloxacin/",
-      "title": "Noticias sobre Levofloxacin",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
-  "/drugs/levofloxacina/": [
-    {
-      "url": "/news/levofloxacina/",
-      "title": "Noticias sobre Levofloxacina",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
   "/drugs/levonorgestrel/": [
     {
       "url": "/news/levonorgestrel/",
@@ -3291,17 +3183,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Noticias sobre Moxifloxacin",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
       "count": 6
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
     }
   ],
   "/drugs/naphazoline/": [
@@ -3343,18 +3230,6 @@
       "url": "/news/eye-disease/",
       "title": "Noticias sobre Enfermedad ocular (eye disease)",
       "count": 10
-    }
-  ],
-  "/drugs/nifurtimox/": [
-    {
-      "url": "/news/nifurtimox/",
-      "title": "Noticias sobre Nifurtimox",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
     }
   ],
   "/drugs/niraparib/": [
@@ -3408,30 +3283,6 @@
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre EPOC (obstructive lung disease)",
       "count": 28
-    }
-  ],
-  "/drugs/norfloxacin/": [
-    {
-      "url": "/news/norfloxacin/",
-      "title": "Noticias sobre Norfloxacin",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
-    }
-  ],
-  "/drugs/norfloxacina/": [
-    {
-      "url": "/news/norfloxacina/",
-      "title": "Noticias sobre Norfloxacina",
-      "count": 1
-    },
-    {
-      "url": "/news/monoclonal-gammopathy/",
-      "title": "Noticias sobre gammapatía monoclonal (monoclonal gammopathy)",
-      "count": 1
     }
   ],
   "/drugs/obinutuzumab/": [
