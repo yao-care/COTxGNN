@@ -1809,6 +1809,18 @@
       "count": 8
     }
   ],
+  "/drugs/emicizumab/": [
+    {
+      "url": "/news/emicizumab/",
+      "title": "Noticias sobre Emicizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/thrombotic-thrombocytopenic-purpura/",
+      "title": "Noticias sobre púrpura trombocitopénica trombótica (thrombotic thrombocytopenic purpura)",
+      "count": 1
+    }
+  ],
   "/drugs/entacapona/": [
     {
       "url": "/news/entacapona/",
@@ -2002,7 +2014,12 @@
     {
       "url": "/news/evolocumab/",
       "title": "Noticias sobre Evolocumab",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/thrombocytopenic-purpura/",
+      "title": "Noticias sobre púrpura trombocitopénica (thrombocytopenic purpura)",
+      "count": 1
     }
   ],
   "/drugs/exemestano/": [
@@ -2280,6 +2297,18 @@
       "count": 7
     }
   ],
+  "/drugs/hidrocortisona/": [
+    {
+      "url": "/news/hidrocortisona/",
+      "title": "Noticias sobre Hidrocortisona",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
+    }
+  ],
   "/drugs/histidina/": [
     {
       "url": "/news/histidina/",
@@ -2295,6 +2324,18 @@
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
       "count": 2
+    }
+  ],
+  "/drugs/hydrocortisone/": [
+    {
+      "url": "/news/hydrocortisone/",
+      "title": "Noticias sobre Hydrocortisone",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
     }
   ],
   "/drugs/hydromorphone/": [
@@ -3753,6 +3794,54 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 7
+    }
+  ],
+  "/drugs/prednisolona/": [
+    {
+      "url": "/news/prednisolona/",
+      "title": "Noticias sobre Prednisolona",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
+    }
+  ],
+  "/drugs/prednisolone/": [
+    {
+      "url": "/news/prednisolone/",
+      "title": "Noticias sobre Prednisolone",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
+    }
+  ],
+  "/drugs/prednisona/": [
+    {
+      "url": "/news/prednisona/",
+      "title": "Noticias sobre Prednisona",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
+    }
+  ],
+  "/drugs/prednisone/": [
+    {
+      "url": "/news/prednisone/",
+      "title": "Noticias sobre Prednisone",
+      "count": 1
+    },
+    {
+      "url": "/news/alopecia-areata/",
+      "title": "Noticias sobre pelada (alopecia areata)",
+      "count": 1
     }
   ],
   "/drugs/pregabalin/": [
