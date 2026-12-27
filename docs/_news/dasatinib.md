@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dasatinib. 9 indicaciones predichas."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Dasatinib
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Dasatinib con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+---
 
 ### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaTZLR1R3
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
 
 Fuente: [Cantabria Liberal](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQi1MWkZLSnRIUndYQURZbU05VWVpT3lPMjJkYUpUNDRYdDR5S1ZiY2hxMENjU2pRSV9UNWNTaTRyUm1BME04SmhlbDFBdHhzcUp6TmZZYmRFa2dUVF9IZThUZVJnSXNtajduMXJvQjEyMDNmcDg3SG5GcDhEWmRDNE9VckMtQjRoQnBYYVRWbm5Td3N4S1NrOWU3cFRla2pmT2VjT3R0X2VMUVg3eWxQeVZGZGRrM1I5YXlfMTFnOEpsd3V5NGdFeVFhX0l3ckdMSWJqWVZSZ2JtdnVRUnRxM3BHNFJld3ZsYVhfaUl4bXVpaUg1cDZNQWtFVHRra08taExoYlBzUDdwTFFlV0RqaQ?oc=5)
-
----
-
-### [Cáncer de piel: cinco zonas del cuerpo que suelen olvidarse al usar bloqueador](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Sarcoma de Ewing (Ewing sarcoma)» (L2)</span>
-
-Fuente: [Serperuano](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5UWTNBYmJRVkJadzlfQ1JWMmlnR09QSUpyQ19PTnZrc21fdW1FdDI2MU95WnNUaEladmwzZkJtdk9UaW5jOXFWZjhJYUdvX2lPRzN6b3BCU0lmdGxKLUhDajVRMVY0em02MEVINTVZVGdwb010VUFzckRoZHZ4eU94LVFYd0tDbk1Pcnp6eDBVZTFYR054cEViMmJudHdRV3hfQXBsN2U4S3VSNFE?oc=5)
 
 ---
 

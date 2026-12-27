@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre adicción a las drogas (substance abuse/dependence)"
+title: "Noticias sobre abuso de sustancias (substance abuse/dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre adicción a las drogas (substance abuse/dependence). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre abuso de sustancias (substance abuse/dependence). 6 noticias, 1 medicamentos relacionados."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
-# Noticias sobre adicción a las drogas (substance abuse/dependence)
+# Noticias sobre abuso de sustancias (substance abuse/dependence)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre adicción a las drogas (substance abuse/dependence)?">
-<strong>adicción a las drogas (substance abuse/dependence)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre abuso de sustancias (substance abuse/dependence)?">
+<strong>abuso de sustancias (substance abuse/dependence)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «adicción a las drogas» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «abuso de sustancias» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «adicción a las droga
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Presentan «The Needle Between Us», documental sobre el impacto del abuso de sustancias en las familias - Listín Diario](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbEF5dDFRVGI2b0NDcThsSVhmbDE1eHp5ZHZiZ3pfbURHSlF2NjE3a0F6N0JaTzAtTjR6aFh6WS1ncTBvc0JISjNod1J4LTZuUzJXR21pZTI5cVFEMWo4M3FIMFdQZDBZS2FHSzl5SU14emVLTVN2VlJFZ1pHdUNKZ0g0ekVaZ3lEUDdsRGZRZjJMRC1lclR1ME9xa1I4UlJ5azNZakpueG9iRGY5S1BCOGdKRlhYdW5TY3RTdDRKQUZ3LXQ2dnh4UVlzWHZsRUphV0hxNVBzVXJjc0Y4NDdzYWZTRdIB6AFBVV95cUxPT05idGJXU0YtWTF0N2wtNmw2X1JHd0ZnRU16Yy1ROGNTRVFHU2dxMnlDbW5sSms5c29td2ViTjFzd1lpNzRnQTZtR3VXUTBQV0lHOWxkQnBJNEhFLWVyS1UyUE83TTBCR1VQd3FXOEpMRGtEaTlDNFJjdXdtaC1ONm9UdmVPNlVrNlU0VTFiSlBhU1RsejhxaU5CckwwWGdscXBwUHdUejA1ZHZXYXk5ZEJkbXdjMF8tX1RmNWlUNG5IMW9tUFVGOGJiX2tiTENkTi00UU5CVU44X29la2gtdVZhazJpcl96?oc=5)
+
+2026-12-23
+
+Fuente: [Listín Diario](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbEF5dDFRVGI2b0NDcThsSVhmbDE1eHp5ZHZiZ3pfbURHSlF2NjE3a0F6N0JaTzAtTjR6aFh6WS1ncTBvc0JISjNod1J4LTZuUzJXR21pZTI5cVFEMWo4M3FIMFdQZDBZS2FHSzl5SU14emVLTVN2VlJFZ1pHdUNKZ0g0ekVaZ3lEUDdsRGZRZjJMRC1lclR1ME9xa1I4UlJ5azNZakpueG9iRGY5S1BCOGdKRlhYdW5TY3RTdDRKQUZ3LXQ2dnh4UVlzWHZsRUphV0hxNVBzVXJjc0Y4NDdzYWZTRdIB6AFBVV95cUxPT05idGJXU0YtWTF0N2wtNmw2X1JHd0ZnRU16Yy1ROGNTRVFHU2dxMnlDbW5sSms5c29td2ViTjFzd1lpNzRnQTZtR3VXUTBQV0lHOWxkQnBJNEhFLWVyS1UyUE83TTBCR1VQd3FXOEpMRGtEaTlDNFJjdXdtaC1ONm9UdmVPNlVrNlU0VTFiSlBhU1RsejhxaU5CckwwWGdscXBwUHdUejA1ZHZXYXk5ZEJkbXdjMF8tX1RmNWlUNG5IMW9tUFVGOGJiX2tiTENkTi00UU5CVU44X29la2gtdVZhazJpcl96?oc=5)
+
+---
 
 ### [Exactriz infantil de Nickelodeon admite que dejó Hollywood por su adicción a las drogas - Diario El País Honduras](https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGd1X1ZNRklEWlRib2ptSHI5OTJuaUhGSXJYbUZxT1VIZkNYVXZEZlFick9mRnZRbFUxbGVFbENYNWxyWHNkV0xMZndMeGhRWEItNW9PcjlLX3lHTTcwV1Z6UWN5UXlFZ3pYSHBpdmtWVlp2Mmxsbk9GNmh5UnFfSDUwckhfV1BubmgzYWpWbkNmX2h5M0VjVUlXS0Q0ZXh0QzdPZkNKR3lVUG9OY2Zn?oc=5)
 

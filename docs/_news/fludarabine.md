@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabine. 10 indicaciones predichas."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Fludarabine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+---
 
 ### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [Remolacha](https://news.google.com/rss/articles/CBMiggFBVV95cUxOazAzOUh
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFdtNW9DdUhMOVdQYXBXWS1vYTFTTHEzNHh4Qk84cVRwWTA3eUtSOFV0dURiRVc2LUZLaWNqWHdseF9uM2RDbDdfc2dma1FCVEoxdTVCWEJyTW0wbDBNS2RBYXRNTFEtNDdyR0x1NXdJMDZ2V1hCaWlzSE50NUNDdVo0VnVQX3pvcHYxSG1Jb3dubXdOX1pnMGxuTU02c01yMXlfVWRLa3lJUVhzMFltaUdNbkdiclNTaWs4Wk5RdkZLWFBrWWxsUXdPa3PSAecBQVVfeXFMT3JWRENmenJJeTRwWXhPODZkakM2OV9GTFFVc3V1NTktM0FZZnNVQzZ1Y0F0YnpqeXBuWWhOWUROeVpWM3k0WDJDQkltWFRRaDFQS3llRkRuUzJGVlFWWmxpN0NyTXNCUzY5X3l6TGxPNlg4RnFKYUxLX0k2VG9hMGlxV3lrOGE1QnZhLWl6OENHWnItNi00RnA3ZU55LS1sdHBqT3lxZ3QyM3VYRlJVWEJueUw2RXhERHJkVWtHNzhrcmNpTjR3MV94NVdZX3k1SUE4VUVCNVViZnVGRm9NeHZQdXdyYXVj?oc=5)
-
----
-
-### [La biopsia líquida permite prever la progresión del cáncer antes que las pruebas de imagen - IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhRTnNORWM5U3J5TTZjRmRreHdXTUs5bjAwM3IzdHNaWGxCb2xINi1WQTVVT2MzT2RsY0FMX3E4RlJQRDlDTEQzalJybEtISmV0VFRROXdtOUlOR3lPcWx0bjY4c1hKaTBzR2lFMU5HUFM2c3NZdHNPOGV2d3dlV1BNVHp3ODJPMTlDdXhSR2ctNy1ZbWJNRks1bzZpanQwZk9ZY0pJR2RvWklJeEZnOVZ6U3dTTlJxb2MzTEVKONIBugFBVV95cUxPQUw2bnBoMHVSQVY3a0pJcmxXZDZCVzU0dnk4TEU4QkFZMWwwOHFkNXV1VHQyWE9SSkVlQmhnQ0lzbUVqQkxSUWNGLTMzUnlWVkRFUmVCRTBqT2ZMVUp0cUVLQVVSMzg2MXd5bV9CTDZ2OGtBX19hQXdoMmEtY1dqSnJJX1hEajYxQTlSUWtwQ0xxRTk0UGE2VkVOdzhxOVFIV2ZLd0I3Ty1PVFg4Ry1MekdpRDlWbFpPaWc?oc=5)
-
-2026-12-22 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhRTnNORWM5U3J5TTZjRmRreHdXTUs5bjAwM3IzdHNaWGxCb2xINi1WQTVVT2MzT2RsY0FMX3E4RlJQRDlDTEQzalJybEtISmV0VFRROXdtOUlOR3lPcWx0bjY4c1hKaTBzR2lFMU5HUFM2c3NZdHNPOGV2d3dlV1BNVHp3ODJPMTlDdXhSR2ctNy1ZbWJNRks1bzZpanQwZk9ZY0pJR2RvWklJeEZnOVZ6U3dTTlJxb2MzTEVKONIBugFBVV95cUxPQUw2bnBoMHVSQVY3a0pJcmxXZDZCVzU0dnk4TEU4QkFZMWwwOHFkNXV1VHQyWE9SSkVlQmhnQ0lzbUVqQkxSUWNGLTMzUnlWVkRFUmVCRTBqT2ZMVUp0cUVLQVVSMzg2MXd5bV9CTDZ2OGtBX19hQXdoMmEtY1dqSnJJX1hEajYxQTlSUWtwQ0xxRTk0UGE2VkVOdzhxOVFIV2ZLd0I3Ty1PVFg4Ry1MekdpRDlWbFpPaWc?oc=5)
 
 ---
 

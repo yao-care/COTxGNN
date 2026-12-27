@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre dermatitis"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre dermatitis. 5 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre dermatitis. 4 noticias, 4 medicamentos relacionados."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre dermatitis
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre dermatitis?">
-<strong>dermatitis</strong> tiene actualmente <strong>5 noticias</strong> y 4 medicamentos relacionados.
+<strong>dermatitis</strong> tiene actualmente <strong>4 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página reúne las últimas noticias de salud sobre «dermatitis» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (4)
 
 ### [Adolfo Remartínez, farmacéutico, advierte: "Un champú que lleva demasiado tiempo abierto puede provocar dermatitis o picor en el pelo"](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzF2MUVseDlRb3VoZEpnSWwwR09rSmdfR2hOTEpzRGpUcnpNR2NkaWEyLXdfQ1FLNFF0cnZHU2NQalpyTVM4VFhfZFpXdFBxWlRhSGttbHFDcnFsZkt2VjhnSW50dU55ODZrdUJpLTFENkEyVXRoSFhmM0ZrY2VVbGNKMEx6T0EwWExkT1pGUHd2Z2Q1OWdncHNKbTQxdUpuZ0ZFTjVmOEF5R0ZZYjNWVlR6a1RRdllLeFNycXJPU3RrcEE?oc=5)
 
@@ -65,14 +65,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGZBV2
 2026-12-10
 
 Fuente: [Fundación Valle del Lili](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVWh3ek0zVUN2MkVqZDNkSmI4TFlnc1E2dGh0V1NMckxaR0l1eWp4NXpidWVLWU1leHh3cG5wbE1WZGp5OHhQdDc3UmJFR2FPX0hqQU9hd2x3NWN1VGlTZHBPb0k3Mk5ySk5qOWEwclAtUFp2RU5VY2MyQnEzaHB1b3BhSmw2TEFMQVgxRGFvOWNUa2VBSXBpak9veEZJSm8?oc=5)
-
----
-
-### [¿Sufres dermatitis atópica? Estos son los tratamientos que realmente funcionan, según los expertos - El Debate](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUtXdHo1MkQxc3pyMk1fbGo3RGNTaDcySHhqWTlybEZvMVk3RFlPMVNzeDlxN3JiZ2xOWVlCVnlVaTZMVkc1NVNVZ2xYaXBtOU90Zkdid01FYTNzT25EbW43aUVzRkhIeDBwLWg0bVN1WWQ5ZS1sY3hzMFJ2WnhiREl2OEVtYmFXbDFrRE1jUTVQVmtNeWRTVVc5c2dOblZ3VE1uUjduU19CS3V3d1F4XzBfVGhJbHJCZVNZRkZqa0pvOUtwdy1hT3NnZkY1cnlpX1BPZFhJMEZ5N2hGMmU4cUJpeUpYQVQ10gHuAUFVX3lxTE9admZmMkUxVG40cERRcGlBdVN5ZkVWczUwQ3RoUHVKalJFMGM2OU4tbWtOdGZDU3FWM2lnaTlnMFRTSVV1QVFDejZMSTFuNlNBYVJiV3NSaF9kN3RXUTJPUi1rWUZQMlZNeEpmaEs0YnlaTTBHaDlwUVFDU0VsUHNjTU00OU9ObkhxN0FpVko4QzBDTW5YQXk3ZmZ2WWNpZWE4SFVTa2w1VzJ0RHI2NlNfakVHWE11Vy02RjM3RXo0WWlDOENnTU9RRmJielhLZVJfLUhHMmFrdXRZSXdVRVZlaTRIVFlETF9DQjlabUE?oc=5)
-
-2026-11-27
-
-Fuente: [El Debate](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUtXdHo1MkQxc3pyMk1fbGo3RGNTaDcySHhqWTlybEZvMVk3RFlPMVNzeDlxN3JiZ2xOWVlCVnlVaTZMVkc1NVNVZ2xYaXBtOU90Zkdid01FYTNzT25EbW43aUVzRkhIeDBwLWg0bVN1WWQ5ZS1sY3hzMFJ2WnhiREl2OEVtYmFXbDFrRE1jUTVQVmtNeWRTVVc5c2dOblZ3VE1uUjduU19CS3V3d1F4XzBfVGhJbHJCZVNZRkZqa0pvOUtwdy1hT3NnZkY1cnlpX1BPZFhJMEZ5N2hGMmU4cUJpeUpYQVQ10gHuAUFVX3lxTE9admZmMkUxVG40cERRcGlBdVN5ZkVWczUwQ3RoUHVKalJFMGM2OU4tbWtOdGZDU3FWM2lnaTlnMFRTSVV1QVFDejZMSTFuNlNBYVJiV3NSaF9kN3RXUTJPUi1rWUZQMlZNeEpmaEs0YnlaTTBHaDlwUVFDU0VsUHNjTU00OU9ObkhxN0FpVko4QzBDTW5YQXk3ZmZ2WWNpZWE4SFVTa2w1VzJ0RHI2NlNfakVHWE11Vy02RjM3RXo0WWlDOENnTU9RRmJielhLZVJfLUhHMmFrdXRZSXdVRVZlaTRIVFlETF9DQjlabUE?oc=5)
 
 ---
 

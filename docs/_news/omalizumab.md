@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Omalizumab. 9 indicaciones predichas."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Omalizumab?">
-<strong>Omalizumab</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Omalizumab</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Omalizumab con las �
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (12)
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 
@@ -161,16 +161,6 @@ Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95c
 <span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
-
----
-
-### [¿Sufres dermatitis atópica? Estos son los tratamientos que realmente funcionan, según los expertos - El Debate](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUtXdHo1MkQxc3pyMk1fbGo3RGNTaDcySHhqWTlybEZvMVk3RFlPMVNzeDlxN3JiZ2xOWVlCVnlVaTZMVkc1NVNVZ2xYaXBtOU90Zkdid01FYTNzT25EbW43aUVzRkhIeDBwLWg0bVN1WWQ5ZS1sY3hzMFJ2WnhiREl2OEVtYmFXbDFrRE1jUTVQVmtNeWRTVVc5c2dOblZ3VE1uUjduU19CS3V3d1F4XzBfVGhJbHJCZVNZRkZqa0pvOUtwdy1hT3NnZkY1cnlpX1BPZFhJMEZ5N2hGMmU4cUJpeUpYQVQ10gHuAUFVX3lxTE9admZmMkUxVG40cERRcGlBdVN5ZkVWczUwQ3RoUHVKalJFMGM2OU4tbWtOdGZDU3FWM2lnaTlnMFRTSVV1QVFDejZMSTFuNlNBYVJiV3NSaF9kN3RXUTJPUi1rWUZQMlZNeEpmaEs0YnlaTTBHaDlwUVFDU0VsUHNjTU00OU9ObkhxN0FpVko4QzBDTW5YQXk3ZmZ2WWNpZWE4SFVTa2w1VzJ0RHI2NlNfakVHWE11Vy02RjM3RXo0WWlDOENnTU9RRmJielhLZVJfLUhHMmFrdXRZSXdVRVZlaTRIVFlETF9DQjlabUE?oc=5)
-
-2026-11-27 <span class="news-indication-tag">dermatitis</span>
-
-<span class="news-basis">Relación: “dermatitis” → indicación predicha «dermatitis» (L5)</span>
-
-Fuente: [El Debate](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUtXdHo1MkQxc3pyMk1fbGo3RGNTaDcySHhqWTlybEZvMVk3RFlPMVNzeDlxN3JiZ2xOWVlCVnlVaTZMVkc1NVNVZ2xYaXBtOU90Zkdid01FYTNzT25EbW43aUVzRkhIeDBwLWg0bVN1WWQ5ZS1sY3hzMFJ2WnhiREl2OEVtYmFXbDFrRE1jUTVQVmtNeWRTVVc5c2dOblZ3VE1uUjduU19CS3V3d1F4XzBfVGhJbHJCZVNZRkZqa0pvOUtwdy1hT3NnZkY1cnlpX1BPZFhJMEZ5N2hGMmU4cUJpeUpYQVQ10gHuAUFVX3lxTE9admZmMkUxVG40cERRcGlBdVN5ZkVWczUwQ3RoUHVKalJFMGM2OU4tbWtOdGZDU3FWM2lnaTlnMFRTSVV1QVFDejZMSTFuNlNBYVJiV3NSaF9kN3RXUTJPUi1rWUZQMlZNeEpmaEs0YnlaTTBHaDlwUVFDU0VsUHNjTU00OU9ObkhxN0FpVko4QzBDTW5YQXk3ZmZ2WWNpZWE4SFVTa2w1VzJ0RHI2NlNfakVHWE11Vy02RjM3RXo0WWlDOENnTU9RRmJielhLZVJfLUhHMmFrdXRZSXdVRVZlaTRIVFlETF9DQjlabUE?oc=5)
 
 ---
 

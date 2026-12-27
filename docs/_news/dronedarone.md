@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Dronedarone
@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Influenza puede elevar el riesgo de infarto y accidente cerebrovascular](https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGczN1VBbC13NE9majhVMzJpOXNiaEdDT3RqeE5BQ3JreUZ3U1liaWd1MldWaXFoX2lzNERFR2RTd2d1UTAtUHB5RkF2bGtaWFFjUTZyWTdxcnR6U3lhRGdndGdoNzRPSTY3dnFFMmZNdVVFMXJ4Z3BEQTdtMUM5SlR2ZnlqRWVNQTVtWXNjMDlQZVZLbDVVM0dQa0FFN1FWbVlMTGluNUxHa2N1X01xbkZR0gGmAUFVX3lxTE9wRDNiRVpjNkg4bVBjSFI2ajZDaW1VOXVDdEdiVUp1UVVreWVyV3d2MjNQMzlWelhnbUxlMWpodElZLWo5YW5ieXp2VFcyME5WTkYtVGprRUFFNnh3NGJ2QWxVdXFYejhSZXZ4YlZBY3N2QWlYZU1MX0pZMjluOV9YUFZFNUxjamlBaXFGMVd3RVFqTDNfOTM4dlpEbi1Tbmcyb0lSQUE?oc=5)
+
+2026-12-26 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGczN1VBbC13NE9majhVMzJpOXNiaEdDT3RqeE5BQ3JreUZ3U1liaWd1MldWaXFoX2lzNERFR2RTd2d1UTAtUHB5RkF2bGtaWFFjUTZyWTdxcnR6U3lhRGdndGdoNzRPSTY3dnFFMmZNdVVFMXJ4Z3BEQTdtMUM5SlR2ZnlqRWVNQTVtWXNjMDlQZVZLbDVVM0dQa0FFN1FWbVlMTGluNUxHa2N1X01xbkZR0gGmAUFVX3lxTE9wRDNiRVpjNkg4bVBjSFI2ajZDaW1VOXVDdEdiVUp1UVVreWVyV3d2MjNQMzlWelhnbUxlMWpodElZLWo5YW5ieXp2VFcyME5WTkYtVGprRUFFNnh3NGJ2QWxVdXFYejhSZXZ4YlZBY3N2QWlYZU1MX0pZMjluOV9YUFZFNUxjamlBaXFGMVd3RVFqTDNfOTM4dlpEbi1Tbmcyb0lSQUE?oc=5)
+
+---
+
+### [Accidente cerebrovascular en clima frío: ¿Quiénes deben extremar las precauciones y cómo se puede reducir el riesgo?](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTc0S2prWHY4bUtRMm8zRXViYXhHblRPUW9STXJLQ1hRY2hkV1FyLW9rNFBWQXNKRy0xVnJHaTZkbVlUaHA5c2lJUThFYnJsMTJrU3c2MFAyLUJtSzhMamY0M1l0WGRVeFc4MDhhVE1ST1FuSGgxMTN3MGpWb1dBWFdFX0dQSUtEMnkyenU1amg3djJF?oc=5)
+
+2026-12-26 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTc0S2prWHY4bUtRMm8zRXViYXhHblRPUW9STXJLQ1hRY2hkV1FyLW9rNFBWQXNKRy0xVnJHaTZkbVlUaHA5c2lJUThFYnJsMTJrU3c2MFAyLUJtSzhMamY0M1l0WGRVeFc4MDhhVE1ST1FuSGgxMTN3MGpWb1dBWFdFX0dQSUtEMnkyenU1amg3djJF?oc=5)
+
+---
+
+### [Un estudio revela que es posible reducir las secuelas de un accidente cerebrovascular incluso hasta tres días después. - Comunidad Biológica](https://news.google.com/rss/articles/CBMijgFBVV95cUxORWhkQ3VySTVQaUtmd3ZBRWxVUVJKRHItWlBDazR4eFNUaERyUTFhUHRLUzVWU1JCR1MzNVQ2VzFoajB1TXdqWlpoaFFkUkdVdkRCTmFfbm5OaHhfOGVfVXY4R3R5c256aHlzOGg4QnFiTEx0Q0o4Y3N6OFBKNUdKajg3SXE0UlBvelp0UmlR?oc=5)
+
+2026-12-26 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Comunidad Biológica](https://news.google.com/rss/articles/CBMijgFBVV95cUxORWhkQ3VySTVQaUtmd3ZBRWxVUVJKRHItWlBDazR4eFNUaERyUTFhUHRLUzVWU1JCR1MzNVQ2VzFoajB1TXdqWlpoaFFkUkdVdkRCTmFfbm5OaHhfOGVfVXY4R3R5c256aHlzOGg4QnFiTEx0Q0o4Y3N6OFBKNUdKajg3SXE0UlBvelp0UmlR?oc=5)
+
+---
 
 ### [Se advierte de un mayor riesgo de accidente cerebrovascular, infarto y insuficiencia respiratoria durante los días de frío intenso.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2lGalpfeFZnRjVIV2ZqcWJhV3pFVXY4ZGllclJGalNHUmVlcjc5Z1lKZE9QSmtqZEplNzRBX252UEk2WTczcmRiVlpMTFNZZURpelY5cm5MWk91RFJweHUwdHJEZUU1Y1o5ckJGajhNc1dRUFYxM0J5LXVpWl9odEhyT3I5RTRWVWZPNkdjYjVTM0NzWEQwTU90SDd4dmdhWlJENWU3WTZs?oc=5)
 
@@ -510,36 +540,6 @@ Fuente: [El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUx
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
-
----
-
-### [CervoMed presenta resultados positivos de un ensayo sobre el ictus y planea un estudio sobre la demencia con cuerpos de Lewy para 2027](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
-
-2026-12-10 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">demencia con cuerpos de Lewy</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWGloTEpySEJSUldHcHVSTUJzNDRKYzlKaGktMmFLdWRGN3ZIWWJ2WkFBUXlOcV90NFJLLWpZZGpjb2NkbWlOZ05CLUJ3dElPaWYzTUMxeENnbVZyWEI0Tk1JWnFVbUN1aVdXNFFn?oc=5)
-
----
-
-### [El padre de Elon Musk sufre un ictus y tiene que ser hospitalizado en Roma](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHpyZ1djVGpuUm1CYjBIYm9TeHlXb2R6UFBwTjhVX3ZmNWZEQm8xRGp2bDdydXk4VllzQ2s0VVJRdzJsLVBxd3F4YWJQOGVkbDA0aXdlUGhpUHQ0LTdCU1JyVkFNSF8yZ3NqdTBoTlR6UVdUdzdxS2tNWjgxajd3YjhiZ2ZhbTFWOVJwRVhsTUE0Y2pINFJ3SlVsdlpXYTJnTlFra0VubHJteGdv?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [OkDiario](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHpyZ1djVGpuUm1CYjBIYm9TeHlXb2R6UFBwTjhVX3ZmNWZEQm8xRGp2bDdydXk4VllzQ2s0VVJRdzJsLVBxd3F4YWJQOGVkbDA0aXdlUGhpUHQ0LTdCU1JyVkFNSF8yZ3NqdTBoTlR6UVdUdzdxS2tNWjgxajd3YjhiZ2ZhbTFWOVJwRVhsTUE0Y2pINFJ3SlVsdlpXYTJnTlFra0VubHJteGdv?oc=5)
-
----
-
-### [Teatro ICTUS: Teatro, periodismo y música - UC Radio Beethoven](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fb3huYmtwRnlMck02WHJ3cjhWUV9aUWhJVmFoLUZyc0RiVXpPYXI3dWNoS3F3dHR4MF9ZN1M5OTRpNVdkWi1IR1FBRDZsb0tFclh3aV9jVGRtRkdZWmdIZWJMaUkyUjNvN2tkVTFodkN3MDlSZHRWWFI3OHA1bUU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [UC Radio Beethoven](https://news.google.com/rss/articles/CBMif0FVX3lxTE1fb3huYmtwRnlMck02WHJ3cjhWUV9aUWhJVmFoLUZyc0RiVXpPYXI3dWNoS3F3dHR4MF9ZN1M5OTRpNVdkWi1IR1FBRDZsb0tFclh3aV9jVGRtRkdZWmdIZWJMaUkyUjNvN2tkVTFodkN3MDlSZHRWWFI3OHA1bUU?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ofatumumab. 4 indicaciones predichas."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Ofatumumab
@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
+
+---
 
 ### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
 
@@ -525,16 +535,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFdtNW9Dd
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivwFBVV95cUxPajhRTnNORWM5U3J5TTZjRmRreHdXTUs5bjAwM3IzdHNaWGxCb2xINi1WQTVVT2MzT2RsY0FMX3E4RlJQRDlDTEQzalJybEtISmV0VFRROXdtOUlOR3lPcWx0bjY4c1hKaTBzR2lFMU5HUFM2c3NZdHNPOGV2d3dlV1BNVHp3ODJPMTlDdXhSR2ctNy1ZbWJNRks1bzZpanQwZk9ZY0pJR2RvWklJeEZnOVZ6U3dTTlJxb2MzTEVKONIBugFBVV95cUxPQUw2bnBoMHVSQVY3a0pJcmxXZDZCVzU0dnk4TEU4QkFZMWwwOHFkNXV1VHQyWE9SSkVlQmhnQ0lzbUVqQkxSUWNGLTMzUnlWVkRFUmVCRTBqT2ZMVUp0cUVLQVVSMzg2MXd5bV9CTDZ2OGtBX19hQXdoMmEtY1dqSnJJX1hEajYxQTlSUWtwQ0xxRTk0UGE2VkVOdzhxOVFIV2ZLd0I3Ty1PVFg4Ry1MekdpRDlWbFpPaWc?oc=5)
-
----
-
-### ["Metástasis: La vida florece": la apuesta teatral de Nileny Dippton para comenzar el 2027 - El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTI4WTQ3WWZndDUwUnQ5WkRScHg3TW8xeV9sZzBFMHFkbndfanhiSkxvX1NNTDAwREJrdTdhM0kzM0YxbVVqSVlkamhxbk94WGo0dmVBTlYzVHBlaGR3d1NVNURiSEVGaEEwMkoza0JOUlIxME5rM1JmQ3gtaS00dmJmYVBEQVNTdXBZUjh2TGhXSVlUbjVSaHFjSzJ2aWJWM3p2Ql9HVWgxSEZmMEZUbFBMRXBIOVpZd3ZGT2xQODRtMklFVWRCNTFaV2NVU2czMVAyVNIB2gFBVV95cUxNaGo3Q3J5SlVLNlJEeVV2b01hRTlpVllremg1U2FXdWZwNF90TDEtTi01S0NNNEZWUjZTX1lJQmNPdWp0dHlQUl9iSTVRckJMZjdFekcyR1Qwc2pNeFpyR01YRTQwQVBqQmlrbVM3VDZmWFNLNG1hSkxvZHFWNGRQSHQyUm1NeWhUVExIaGJEc2h4bExHZVJxeEN1ZnM4Q3ptMHNuOTViX3RSUEMwZ2VGT3l1RGNpUURDbk9fX3p5Y0pWSmJhM1R2RzV0TGFraVptUlZuaWxpM1JpQQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
-
-Fuente: [El Nacional — La voz de todos](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcTI4WTQ3WWZndDUwUnQ5WkRScHg3TW8xeV9sZzBFMHFkbndfanhiSkxvX1NNTDAwREJrdTdhM0kzM0YxbVVqSVlkamhxbk94WGo0dmVBTlYzVHBlaGR3d1NVNURiSEVGaEEwMkoza0JOUlIxME5rM1JmQ3gtaS00dmJmYVBEQVNTdXBZUjh2TGhXSVlUbjVSaHFjSzJ2aWJWM3p2Ql9HVWgxSEZmMEZUbFBMRXBIOVpZd3ZGT2xQODRtMklFVWRCNTFaV2NVU2czMVAyVNIB2gFBVV95cUxNaGo3Q3J5SlVLNlJEeVV2b01hRTlpVllremg1U2FXdWZwNF90TDEtTi01S0NNNEZWUjZTX1lJQmNPdWp0dHlQUl9iSTVRckJMZjdFekcyR1Qwc2pNeFpyR01YRTQwQVBqQmlrbVM3VDZmWFNLNG1hSkxvZHFWNGRQSHQyUm1NeWhUVExIaGJEc2h4bExHZVJxeEN1ZnM4Q3ptMHNuOTViX3RSUEMwZ2VGT3l1RGNpUURDbk9fX3p5Y0pWSmJhM1R2RzV0TGFraVptUlZuaWxpM1JpQQ?oc=5)
 
 ---
 
