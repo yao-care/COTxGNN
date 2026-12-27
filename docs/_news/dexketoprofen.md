@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Dexketoprofen
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+---
 
 ### [Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder? - El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMF9Nc0dSUmRRNGZhY1hmRC1FSnlLTnI3ZlVpWmdQbUZmVUNfYUxiVGtwbV82cS1mWWw1X2JNczlNQ2FYSG9XMnhjQVRhaW5Mazd0WHNfSzdiMjJiSHp6V1plWjdwVmh0cWNqWm40N2NhYlR0dFp5MDNveGxrdmFJYjhzNzU0cTdzbEd3SW9oam9DaS1Ld1VlV20xeS1rWERySEJvSV9xejhDTXozU0l2Vm9aS09RelFwTkhaRi1RUXBGQmRDRHV1bTl1WkltWWdkOWt5WUF5U0g1d042aFNCczJBYTRvc0ZVWjhXWWdUSjA2d3JO?oc=5)
-
----
-
-### [Datos positivos de eficacia para Ipsen en el tratamiento de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
-
----
-
-### [SE APROBÓ UNA LEY QUE GARANTIZA LA ATENCIÓN INTEGRAL A PACIENTES CON FIBROMIALGIA EN LA PROVINCIA DE BUENOS AIRES](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [DataTrenque](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5)
-
----
-
-### [Lundbeck aspira a unas ventas de 2.300 millones USD en tratamientos para la migraña de aquí a 2036 - MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
 
 ---
 

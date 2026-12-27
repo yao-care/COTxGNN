@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Terazosin. 10 indicaciones predichas."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Terazosin
@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Terazosin con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+---
 
 ### [Migraña catamenial: claves para prevenir el dolor - Daily Beirut](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNallHX1JOYXNaVjh0Q3dPbU1OQUZfSDlwaUh5OVd0RVdITkdtMGJHTU8xRjQ0eDRWbFcyMVJMVHktOGtvTDF1N1otZmNkM1BIVGYxV09KRkJNN0FOZUdBTlVtOHB1bFlzT3E1QXpzVmhZN2Mta01qdEVpYjl5X3lLV3BJSjAwemptdzQ4?oc=5)
 
@@ -511,36 +541,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbWo2cHpMWHBzZ3JId0x6YkctWFFmeVBtRXBaS0hST3R6aUVleS14MmpfejZSc3llVDhsOUxqU29mUkdMVURHUGZ6WFVYdFY1MW4yTnhDQW9SZjE0ZUpfd0tISTFXM2I1R0U1REw5V1hCWDJ4aDR1ZlVrTHZjYU5qdm5yNkd5NmVOM1BEd2p0Nk1EQk1WY2pVVzdnQnBDQ3Y2a1cyMjkzOWUxQVlwMERmY1otSmd1R1JFSVZUZkhlU1g1V2szU3A4akdxZDg1RFRPY2c4SDFtekFqTGNXOVJDM0FWckwxTFI5N2FURQ?oc=5)
-
----
-
-### [Datos positivos de eficacia para Ipsen en el tratamiento de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
-
----
-
-### [Lundbeck aspira a unas ventas de 2.300 millones USD en tratamientos para la migraña de aquí a 2036 - MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkE1MGppWTExVVkxUWYxZWlhRzc3bW43ZHZCTmJ2Q0daQjlWelNvcWRfTVRxZFJpOC1tc1B6cjFQMkl3amtKYVUwQVBrMlM3OFJ0OHpONUdJLUh4dXJnNS02ZDNwNGpsdUJ6dS1VcHdwRlo1bl80c0ZNdHZuczhQRXc4LVZDVno5WkNvbmpYbmZQdkdoUGFUa1puZzlYa3Y3QUZDalk0aGgxQ3l0SHlWVExHTkc5bkVYTy1kdTFtSHN0dE5vUGp1OVpPYUl2VzVEdzZZZlR4eE96Vl9BY3U5TWVnWnFaQU5V?oc=5)
-
----
-
-### [Abogada de Gualeguaychú llevará la voz de los pacientes con migraña a Berlín - Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
 
 ---
 

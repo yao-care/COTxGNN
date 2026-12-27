@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Metamizole
@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+---
 
 ### [Techcom Insurance se asocia con el evento de donación de sangre 'Giọt hồng lương y 9' (Gota de Sangre Roja del Médico 9).](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZLZGZsTURLa1RXNFBkbXVGeWJVUGZWUmlaN1FZb3Z1TGdhNVRDd29xMHlESDlwVmVPQ3BZeUNWVmxXR2FFcFc2dWliU0RYMHFTQThpMGpQU0oyM1U0cGNMNkpjMUJlQ18tenRKX1BDSnVmMzlWNV92ck5DNzUxaFFvZy1kMGw4aXIxVmJaT0lIWGlzQ1R2Q1g4VEU?oc=5)
 
@@ -510,36 +540,6 @@ Fuente: [CLMPress](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2df
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [GuadalajaraDiario.es](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGSXVoeURncktMaWRZRlVQOXVkTTl3RElKU3pmQkhHa0g3TWszdlpzUFZKcFRHWUJ1T2YtbG9TcFF2Y2pJWUYxQk5xRDNsRXRaOXZWdXYtZUgxejdnbFZoZnVxWU1xanE4OV8yU3NENjkyc0RHM0Z0ZEVJX0VfTkY5NmYtU2hBMG95YldqX25RS3ZEN2x3SFp6TTU4UlJKR2U0S1NfQ1NGMzF2aTJodkNPQTBBX2Q1QnFwdDlPVmlOamlN?oc=5)
-
----
-
-### [«Me decían que me lo inventaba»: crecer con una migraña que nadie entendía - La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVU9wam1maU9xZU9jQ2tuSGNhMHA0WElLTnQtNmpvbUQtNU1pNldhLTMtSFVNMDFHeXJKd3JsVXRlOVpBRXZEdklvMDhnREM4VzY4Rnk2NGNMU3RKQzFNT3EyUXRwbkdGYll4Zzc0NkJpMm1ZdDVUaVhvU2xhNzlfTzFOdVNlSTVFTklRLXIxV2s5U3FyR0VHNVE4cFY4bUJnT2JrMzN5czZUN1IzWnp6UFlsb0k2a0V4Q3NyN1N0ak9odDE2MzFfTXUwTy0tel9QZFdZV2xHOWFBeFJFcDEtdWVSUjRDQdIB6wFBVV95cUxPbVFPNWtHRUUyM1Nrd0tTZGVoOGt2dzRjUzMtNFpfejZHZ1hwOXRLLXoxZ1gtUWlEakhKNVk0Z0ZXcDMzVUJranVoSExkanVyREhIQXFPd2VjS0JEcUN1QVZ5ZmFfVzJaZkVpcHllQWhjc3pmUm9SZ215bE92NVIwMzhBQ2ZlazN0X2NPdHozSHREbGVuenoyMjVpN2k0NnJTSnhkZWp2alpaRXhXMy1rVUE5X0NxeFBRLUp5cjhKWnJhMGhoZGl5dkwzRDRnWWYwRUZvR3ZnUlJJNzdVTU9ucDF0NWN4Q2hTMmcw?oc=5)
-
----
-
-### [Fiscalía de Jalisco alerta por préstamos gota a gota en mercados tapatíos](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVZJVlcxWTNOQXgySWV5Y2U4RGlndnplMTJPMWNtTS1FQzVKRThocE9UaEhTeTVETlF2enJFeWtuOGVTRXd5MjIxN3hGaE5qZHhOa3pLM0lWTlY0anFtdnlxT1RLdnZ5QUMtdDhTV3FDd0lUd3FPSUNjaXVINEN6SFJVTTM5OWxwRm5UMkF1ZzVZY09vQ3ZyOFlOX25JQTI4SGhTS1g3LWJPdjRWekVZRA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Notisistema](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVZJVlcxWTNOQXgySWV5Y2U4RGlndnplMTJPMWNtTS1FQzVKRThocE9UaEhTeTVETlF2enJFeWtuOGVTRXd5MjIxN3hGaE5qZHhOa3pLM0lWTlY0anFtdnlxT1RLdnZ5QUMtdDhTV3FDd0lUd3FPSUNjaXVINEN6SFJVTTM5OWxwRm5UMkF1ZzVZY09vQ3ZyOFlOX25JQTI4SGhTS1g3LWJPdjRWekVZRA?oc=5)
-
----
-
-### [Los bancos se unen contra los ‘gota a gota’: así es el plan que acaban de lanzar](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlZBWWdOdkNsN0Z4VVZyWTdaYUtVeFJMTUoxSmtjMDdXQTMta1VPZXJfSTE2NU9Ja1p2d09Lc0pTMkVwcHRkOGR1ZXg3VXd2b1ppUjdSN3huYU9CUngzNWlYNU5qNXB2WFNqaUhHVzZvY0IwYmY5NXVRczQ1VGxWbzJjZk9XMU5ERlZTZWxmbXU2b3EzMFhqZzFrUkVDeWhjaVpnNm5ZM0ZxVDdkTGFKOThMNm0zTTEtMS15bnY2NU1SMHFfRTZkMA?oc=5)
-
-2026-12-17 <span class="news-indication-tag">PLAN</span> <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [Eluniversal.com.co](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWlZBWWdOdkNsN0Z4VVZyWTdaYUtVeFJMTUoxSmtjMDdXQTMta1VPZXJfSTE2NU9Ja1p2d09Lc0pTMkVwcHRkOGR1ZXg3VXd2b1ppUjdSN3huYU9CUngzNWlYNU5qNXB2WFNqaUhHVzZvY0IwYmY5NXVRczQ1VGxWbzJjZk9XMU5ERlZTZWxmbXU2b3EzMFhqZzFrUkVDeWhjaVpnNm5ZM0ZxVDdkTGFKOThMNm0zTTEtMS15bnY2NU1SMHFfRTZkMA?oc=5)
 
 ---
 

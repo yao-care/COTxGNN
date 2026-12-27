@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexmedetomidine. 5 indicaciones predichas."
 permalink: /news/dexmedetomidine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Dexmedetomidine
@@ -38,6 +38,36 @@ Esta página combina las indicaciones predichas por IA para Dexmedetomidine con 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+---
 
 ### [Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder? - El Comercio Perú](https://news.google.com/rss/articles/CBMimgJBVV95cUxQcDVaSzI4dFpqWmw0bmZoR0FUaWVwaUxUQml6NWt6Um9HYk9BSzdHOU5yRnBhZXNYVTVzZXpuRU1tX09sdUNzc1NHclItN1I0cHI0ZEFhTVVOZ2YwUDNLdENFVmpsdkplWTlhR2E5VEs3S1JfdExoemxfMUpnQ0FZOGJvYmkxOFQyejdxa29wbnAtc1hYcE53Sk1ub1NwQlU0bHRvSjZraFdkVW1DZkN4R3o5MEJNTVFJV0ZjY3ZVZnViQ2VjbGJwdTlVRXZ1TDF1UHl0cGt2NUVudmMwSlIxMU9pTVdMT2NQMEd4alMwNzBIdzRVeVZ5WThndnFrSl9RSFFqVjdLRG9XZ1BwMHQwNFhpVk5NQWtoOWc?oc=5)
 
@@ -506,36 +536,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
-
----
-
-### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
-
----
-
-### [Diez alimentos que pueden desencadenar dolor de cabeza y cuándo conviene evitarlos - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
-
-2026-12-07 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ3RGR3dJNEJGMHZQWVBDeWVKUzhpdFVTaWY2WTNOX3NPUUNsRHdRUTF4RDU0eVBnamFPaW02eWZvUVdjb1lJWE9hM2h5dEYyNUVkVkZ2UWhORWJIV0JSa05XYmtwMDhGckN3Ti1xajBwUUhaSzlncjBiZ3VuOWhHSGdSLU1GRGVxN1JhWmlySUkxb1NtdDRDY2REblNaOVZkQXRpS3lreEJqYTZkTEdrTUU2QXNzNlJENU5OZnY4aWVBbDdMY0ZMTklsRFU?oc=5)
-
----
-
-### [Dolor de cabeza: síntomas de alarma que requieren atención urgente - Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiekFVX3lxTE5OSTh4TmNqX1l0V1F3dDZ2QmUtMmpOWVI3UWg1aWp6aUtTVXNJQUotbTFKRFpGUWhUNGZZcDBjeDdPZ2xmTTh6UFV3LTR0MDM5dmhGcFRYMGtIZFJhVUdFRy1Ub25aVHFhaFBSTU5HaEIwZUR2WUJXR2Vn?oc=5)
-
-2026-12-06 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Diario Tiempo de Honduras](https://news.google.com/rss/articles/CBMiekFVX3lxTE5OSTh4TmNqX1l0V1F3dDZ2QmUtMmpOWVI3UWg1aWp6aUtTVXNJQUotbTFKRFpGUWhUNGZZcDBjeDdPZ2xmTTh6UFV3LTR0MDM5dmhGcFRYMGtIZFJhVUdFRy1Ub25aVHFhaFBSTU5HaEIwZUR2WUJXR2Vn?oc=5)
 
 ---
 

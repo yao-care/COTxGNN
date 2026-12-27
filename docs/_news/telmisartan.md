@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>48 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (48)
 
 ### [Sanidad anuncia 3 meses de desabastecimiento para este medicamento usado en hipertensión - Redacción Médica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1k2ZXA0eUppOGQtQjd5U1Y2dlNSWXZXM01PcGxHMktoWmE4OE5iNlBMdFV3X0dBVkF1OE1IQV9VUDBWMVE4WmpoU01Qb3JXZUdyNzRzLV8yNWk2dkd2T0FXUVI1eTBfdE9mRXZRcHdwVGNsN0p5VEJBWTFSQnNfYVdHSmt2bFJlYTdPQkRXdENkbWFxVmNzMnRqWlU2TWdwN1dGaFFhOUdKdmlnZ0w5cVVOdldMekZSRFppeER0OEw0dV93LWZyYWI4cWJOMmRzUlV5c2ZDT2FMaXFLT2kxS0xxNW5IdGJGUlZCZVhqeVd0a0x6eTgzZ1k2Ry1XbjNkNDMw0gGIAkFVX3lxTE9rY3pIdVQ1RVV2eVhsWmlHN28wNVFJVVdRUXNMSGltVUd2enpwY29ibS1YdXZ5S2ZBQXdXc3N1LXFQZUUtWHp1SUE1Yk5JS0V0Qng4X3pRTDlwODBrSHIwRDgycmljU3dvMG1uRkJDS1ZIdGRTRTk4WUwyTm55RWo2ejNMbXN6LWhtdmNDbXA3enNqZWVMYVZtRG9uM0c2SUEyREVNNHphQzRSMzl6b082UlRQRTY1bms0V0QtQmtBeHQ4WDdFaXVsWHhyY3hRMnZNSWVjVGE0Q3pqR3JwbXlKd3JpYzlQQVhKTllnZFhHVkNLY0FYVXJBekVFcU1FVTNmSlJmNnZVVw?oc=5)
 
@@ -520,16 +520,6 @@ Fuente: [Mas Contenidos.Net](https://news.google.com/rss/articles/CBMivgFBVV95cU
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
-
----
-
-### [MSD pone rostro a la hipertensión arterial pulmonar para visibilizar el día a día de los pacientes - Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
 
 ---
 

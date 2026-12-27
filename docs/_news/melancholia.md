@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melancolía (melancholia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melancolía (melancholia). 12 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melancolía (melancholia). 14 noticias, 1 medicamentos relacionados."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre melancolía (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melancolía (melancholia)?">
-<strong>melancolía (melancholia)</strong> tiene actualmente <strong>12 noticias</strong> y 1 medicamentos relacionados.
+<strong>melancolía (melancholia)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «melancolía» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (14)
+
+### [Carmen Lomana y la melancolía que le despierta el Fin de Año - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3VmYmluTDFfUWRfZVBRRkdsVTZDV28yTWVLWk1DdTkwQVNyVHBnUGZKa2RYU1pzMHNaaE5rVG4wemdVbFVReTFFSnpVVWFCZnV1OEFhRVZzeS1nTFl4Uk4zc2dvbC1TUTlPYU84VXQ4UklQblBoZUJZN2FYUzJnR19JUHFRZUpvX2VxakNxRlQtdUNua1hGN1p6Q3NDNTVvQ2YwbERR?oc=5)
+
+2026-12-27
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3VmYmluTDFfUWRfZVBRRkdsVTZDV28yTWVLWk1DdTkwQVNyVHBnUGZKa2RYU1pzMHNaaE5rVG4wemdVbFVReTFFSnpVVWFCZnV1OEFhRVZzeS1nTFl4Uk4zc2dvbC1TUTlPYU84VXQ4UklQblBoZUJZN2FYUzJnR19JUHFRZUpvX2VxakNxRlQtdUNua1hGN1p6Q3NDNTVvQ2YwbERR?oc=5)
+
+---
+
+### [José Vasconcelos, educador mexicano: "Un libro es como un viaje: se comienza con inquietud y se termina con melancolía"](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdXQzenJXM3d1RElsSjkwM2hmTklCLU45SmlfcklrcmxCSHRsSy1TSG4tS1hDWkNkUzI0ZzVPMGFWOWFXM2VNME9JNVVVZ3FkMEhLWDFQZGJmdlVUYXl3aXp2a2pZVlRucGxZNGx1TnhiS3lHRWEtNDhGd0tDWUZEcGFNd0lkRm9rYmIxSVdUNUs1QUhfcGR3b1pkcTM5a1FiQjFhTzcwRmVtMTR1MUJYWXBXcmZFNXUwVjFETTh0cmJKVEZJZl84dHZ5WTRyNEJvUEJwbUNB?oc=5)
+
+2026-12-26
+
+Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdXQzenJXM3d1RElsSjkwM2hmTklCLU45SmlfcklrcmxCSHRsSy1TSG4tS1hDWkNkUzI0ZzVPMGFWOWFXM2VNME9JNVVVZ3FkMEhLWDFQZGJmdlVUYXl3aXp2a2pZVlRucGxZNGx1TnhiS3lHRWEtNDhGd0tDWUZEcGFNd0lkRm9rYmIxSVdUNUs1QUhfcGR3b1pkcTM5a1FiQjFhTzcwRmVtMTR1MUJYWXBXcmZFNXUwVjFETTh0cmJKVEZJZl84dHZ5WTRyNEJvUEJwbUNB?oc=5)
+
+---
 
 ### [La melancolía anticiclónica existe y tiene nombre: cómo el tiempo nublado afecta el humor de forma comprobada](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGFZZmY4cXA2Mlg1YnVlZWRqQ0xpS2YzcFJzYVE5RXZ6djNnOWc5Z2stVUFrSjJheVl6UmFFLW1FeFZ3U2lsd2NpLWN6MUNKdEgzTU40YUFrUnlEMGktamFyTjlMbkoyUXpqbHZNbUhYdi1lVGlGREdJOUhJdmhDajB6STBYbDZTUTV2ODFVRFQweEQ0X0hiSzJFdTZ0aG4tSkJuaE84V1hfUEF0TXFMNEFIYTJYUzAwOU5VbTNCU3o0dUNvbV9ldWRSdFJ5ZmgwVkQ3NnRZQjZYM1F2M3JvYmdyNi1Rc1I2cXVKbFl4NNIBigJBVV95cUxOazhyUXVUVjNlckNxOTViLTVUd3Z1QUMyY3RlMU0tVDhNTXZ4b2VpLTRyRnVLa3R0TTY4My1pMGVOVllyUXhLRXFtcFd0UnRpanVjZVB6RVpFcEZKaURFbmV6MFVacTQwSy12Q2QxTDZMSGVyd3lFdjdrZ1FDSUNyWmxlYnJxVndZOTdVZkpaaGdlSGdUSzM0MVkyRjI3OUlLQWk0Qm1uR3ZKZXl6Rm9ibzFZRHV1RlJDM0I3VDlsT0xSbEpQWEwxZ290ZnV5SUVsdlI1UHlFU1Fvd3VZYUhraEFqVW50SFlESnpwYVNIZUZHSS1vZi1mUmFfb2xYcXdPT1Q4aU15V216Zw?oc=5)
 

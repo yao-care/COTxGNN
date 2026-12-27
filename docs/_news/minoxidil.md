@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Minoxidil. 10 indicaciones predichas."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Minoxidil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Minoxidil?">
-<strong>Minoxidil</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Minoxidil</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Minoxidil con las ú
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (9)
 
 ### [Minoxidil oral: de antihipertensivo a posible blockbuster de la alopecia](https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVpVMVNTaEswbXRHWUpfSUZKSmJWS3BLaENFRmQwLVZkZFdPVmtySzU4STNkQ19XWEFBZVoxT3R6eDhSQ0dJZ201aGk3XzdBNExXX1Bjb0hrYXRKTklhRWEtS2x4XzJhMHh3ZzJyMkotVG1udGZiRWhXMHpxN3p4Q0tjU2VaRmdWQUJJRldwaG8zS3BsTkk3alc0QnNGUFI5MGEtZWRqYVJkLXFld3NhaFM5U3Q?oc=5)
 
@@ -131,16 +131,6 @@ Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMikwJBVV95cUxPSk1
 <span class="news-basis">Relación: “minoxidil” → la noticia menciona este medicamento</span>
 
 Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMimAJBVV95cUxPejJ5Ty10Uk5lckEwUGUwbUFGQnh4MUJfMC1UeHR6UTk0b0ViaFFWUkR1NF8xZXlBMEk0RjhzRWlUVE1teDYzcUtTZ2t6YXN4VEFvWlpzOFRsdlVrelZSWFZTQ1BaamEwMjhqc3hCZzFBdXkzVDJaSmFfZWl3MDRQUFMxamM3NER4WEhhUGI4aC1FUThfN0Jud2kzakJzWHA4akxXUWtVTnJrLXl5aDVJcXBQWVNtdDE5NXE3MXZ6b2pHaS1vSUx2aXJzeVl5MjZlNEdRMXpMSjlyUzlPY3ZiSVRHdVZybUtMX2piR1h0bFBBdUVTVXdyN0tpZjByaUZqQTZUVk15d2c4bWVGc25LRnd6dE1mNXpq0gGYAkFVX3lxTE96MnlPLXRSTmVyQTBQZTBtQUZCeHgxQl8wLVR4dHpROTRvRWJoUVZSRHU0XzFleUEwSTRGOHNFaVRUTW14NjNxS1Nna3phc3hUQW9aWnM4VGx2VWt6VlJYVlNDUFpqYTAyOGpzeEJnMUF1eTNUMlpKYV9laXcwNFBQUzFqYzc0RHhYSGFQYjhoLUVROF83Qm53aTNqQnNYcDhqTFdRa1VOcmsteXloNUlxcFBZU210MTk1cTcxdnpvakdpLW9JTHZpcnN5WXkyNmU0R1ExekxKOXJTOU9jdmJJVEd1VnJtS0xfamJHWHRsUEF1RVNVd3I3S2lmMHJpRmpBNlRWTXl3ZzhtZUZzbktGd3p0TWY1emo?oc=5)
-
----
-
-### [MSD pone rostro a la hipertensión arterial pulmonar para visibilizar el día a día de los pacientes - Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
-
-2026-11-27 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">hipertensión arterial pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión arterial pulmonar” → indicación predicha «pulmonary arterial hypertension» (L5)</span>
-
-Fuente: [Redacción Médica](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVlFqVUhfWjQ1eHhKOUVKOXNYWDkzM0hPbllPX08wNTU2UW5pUVRqQWNDR3RhNGRPZlRfLWpFZWxUX2Qwc3FhcEpORDJxQlhwU0VRZWtRRkFxekh3aTMxY0dFMmgtS2JFVFYyeTVuVGN3V1JMNmpXY3MzNUY5VVlnWUh1ODZ1VUNzRktXeGI5Z0NUOGxTdVlJM19Nb1pCbGk5eFJtQ0FhSXVQNl9TRllwTzZaOWVTaDJRWVl4dWRzTGdrTzNFZTE4VDFtRGlPamxXUXdGUTJYd0FDMjZBOHdFS01FcGZ1d1c0T1JZSk1wYWg0SWl4NGhjOUVQNEY0SFRYYW1oVVpBc3HSAY4CQVVfeXFMTjl2VlEtOUhMdHo4RE9pTC1ZMzVCOVNDM1BjY2NMQUd2WGdSVmZnU243MU44U3lLNExEWDVkTWNjTkZaSUN0MlBGTnRIenJ4UUpzMGgySUtmclBQVnJwVDhwLUExTW9rLUNCc2RiTU5mLVYwdVpqZmVnd2xxcnFQcERhUzdxcmVCQ29sNHNCWW9vSzBqXzNOLWowOE15aW1PVVY1ZTVyYld6LWxST3E5aWhIaHpGeWJYeFlnUzVZcHdDcDBjQnBRZEloNlNKenk4REJaZWhrc3RaYTVHOVlXaDJPeGtzelRZWF9CbldlUndpVnJxeHNSSmRfZnJrLU44MlBSYWFHckFCVlBtc0Zn?oc=5)
 
 ---
 

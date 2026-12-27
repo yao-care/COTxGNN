@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Alverine
@@ -42,6 +42,56 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### [Carmen Lomana y la melancolía que le despierta el Fin de Año - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3VmYmluTDFfUWRfZVBRRkdsVTZDV28yTWVLWk1DdTkwQVNyVHBnUGZKa2RYU1pzMHNaaE5rVG4wemdVbFVReTFFSnpVVWFCZnV1OEFhRVZzeS1nTFl4Uk4zc2dvbC1TUTlPYU84VXQ4UklQblBoZUJZN2FYUzJnR19JUHFRZUpvX2VxakNxRlQtdUNua1hGN1p6Q3NDNTVvQ2YwbERR?oc=5)
+
+2026-12-27 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3VmYmluTDFfUWRfZVBRRkdsVTZDV28yTWVLWk1DdTkwQVNyVHBnUGZKa2RYU1pzMHNaaE5rVG4wemdVbFVReTFFSnpVVWFCZnV1OEFhRVZzeS1nTFl4Uk4zc2dvbC1TUTlPYU84VXQ4UklQblBoZUJZN2FYUzJnR19JUHFRZUpvX2VxakNxRlQtdUNua1hGN1p6Q3NDNTVvQ2YwbERR?oc=5)
+
+---
+
+### ['Habladurías' con Celia Ortiz, enfermera y paciente: aprender de la migraña para cuidar mejor. La migraña duele, pero la incomprensión también - El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [El Independiente de Granada](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWwyVXQzNmdRZzhBYTlXSGRHTEY0elFfUnNkM0RfenNGRnp0TTJ0bUFZbXRoakNZcDJ3VWg1RnFqaXhBMzFSVHc3b3ZSWVgyOHYwQXZSem9OTk1pUEUtblE1dWxlNHdNd1dfRUxZN0NoNE96WHhxQWh5S2dNNlpZb3c4blk1RmFYU0tnb3RUMmNHRTkxS0xEV2YzaGN1UnI3UGV2T19CZjN2Qnlaa0FabmtqcnJqeXAtOTQwdTloa09OWjE4VzRsQ3JlZ1FMMmpK?oc=5)
+
+---
+
+### [Enfermería aboga por ir «más allá de lo farmacológico» y hacer un abordaje integral de la migraña - Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Diario Enfermero](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZGkyZ3FYNEpEbGg3eVNpdEViQ2o3QTluMWpHaV9CZWRyTEU0MlhFVUpvZG9iNmNkTjZKdzU4ay1MdFVnTDliWWhtenhKaHNCWUFmbWdhVGFiWWgyalAyYUNYTmJXNEd4a2JaVmhVRmo1dXNzVzhBREFKdTRaRTh3dFJjWGhGMGQ0ck1fbGJCdWhxNDVWbmlsaUpMTGtGY0pER0cxX0RDN2wzbUJyWmZtZl92bkstVXdmUXc5djFLM1A?oc=5)
+
+---
+
+### [José Vasconcelos, educador mexicano: "Un libro es como un viaje: se comienza con inquietud y se termina con melancolía"](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdXQzenJXM3d1RElsSjkwM2hmTklCLU45SmlfcklrcmxCSHRsSy1TSG4tS1hDWkNkUzI0ZzVPMGFWOWFXM2VNME9JNVVVZ3FkMEhLWDFQZGJmdlVUYXl3aXp2a2pZVlRucGxZNGx1TnhiS3lHRWEtNDhGd0tDWUZEcGFNd0lkRm9rYmIxSVdUNUs1QUhfcGR3b1pkcTM5a1FiQjFhTzcwRmVtMTR1MUJYWXBXcmZFNXUwVjFETTh0cmJKVEZJZl84dHZ5WTRyNEJvUEJwbUNB?oc=5)
+
+2026-12-26 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdXQzenJXM3d1RElsSjkwM2hmTklCLU45SmlfcklrcmxCSHRsSy1TSG4tS1hDWkNkUzI0ZzVPMGFWOWFXM2VNME9JNVVVZ3FkMEhLWDFQZGJmdlVUYXl3aXp2a2pZVlRucGxZNGx1TnhiS3lHRWEtNDhGd0tDWUZEcGFNd0lkRm9rYmIxSVdUNUs1QUhfcGR3b1pkcTM5a1FiQjFhTzcwRmVtMTR1MUJYWXBXcmZFNXUwVjFETTh0cmJKVEZJZl84dHZ5WTRyNEJvUEJwbUNB?oc=5)
+
+---
 
 ### [La melancolía anticiclónica existe y tiene nombre: cómo el tiempo nublado afecta el humor de forma comprobada](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGFZZmY4cXA2Mlg1YnVlZWRqQ0xpS2YzcFJzYVE5RXZ6djNnOWc5Z2stVUFrSjJheVl6UmFFLW1FeFZ3U2lsd2NpLWN6MUNKdEgzTU40YUFrUnlEMGktamFyTjlMbkoyUXpqbHZNbUhYdi1lVGlGREdJOUhJdmhDajB6STBYbDZTUTV2ODFVRFQweEQ0X0hiSzJFdTZ0aG4tSkJuaE84V1hfUEF0TXFMNEFIYTJYUzAwOU5VbTNCU3o0dUNvbV9ldWRSdFJ5ZmgwVkQ3NnRZQjZYM1F2M3JvYmdyNi1Rc1I2cXVKbFl4NNIBigJBVV95cUxOazhyUXVUVjNlckNxOTViLTVUd3Z1QUMyY3RlMU0tVDhNTXZ4b2VpLTRyRnVLa3R0TTY4My1pMGVOVllyUXhLRXFtcFd0UnRpanVjZVB6RVpFcEZKaURFbmV6MFVacTQwSy12Q2QxTDZMSGVyd3lFdjdrZ1FDSUNyWmxlYnJxVndZOTdVZkpaaGdlSGdUSzM0MVkyRjI3OUlLQWk0Qm1uR3ZKZXl6Rm9ibzFZRHV1RlJDM0I3VDlsT0xSbEpQWEwxZ290ZnV5SUVsdlI1UHlFU1Fvd3VZYUhraEFqVW50SFlESnpwYVNIZUZHSS1vZi1mUmFfb2xYcXdPT1Q4aU15V216Zw?oc=5)
 
@@ -490,56 +540,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT
 <span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
 
 Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdi1SWk1CQmFPOTVaREJHenJQdEgyUzRQTnA0Nms1RXJlcW1qOW84amVCc185bUt5bXA0OWRmdjlvbUVBTkZDeFA0dkJDZ21uSF9UUnplOEliX3FRRlluVEtkUWRlUWVoVS1FRmpad3FzTW1ua1dPaUJvNTlQQmtBMU1PMER3NXA4YW9BVEUwUktMMGtUdXl5S0ZoMEN5X1oycWQ1MUwwdW1rWDFaSlE?oc=5)
-
----
-
-### [La melancolía desafina](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZd9IBqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZdw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [naiz:](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZd9IBqgFBVV95cUxOVmRxMUU4WnVYQjU1V0hYeDRDUHNydjhXYllqalFpUHhBTUMwVkxZVHczS2VyMmtEN19yaXVJb2hyejZlWmp0a2UtWVdXdFBNR3ptbkV1eThaRzZGY283WkZGM0xXeWZpdEZOR1c3Q2NGMXI5OWZkR3ZDeUhCZjRZb0NfakhyU0FTRzktOWZ2aTRxSF94X0Q5VVhaaVBSdVNFOVRRVzZhWTZZdw?oc=5)
-
----
-
-### [Una argentina fue elegida para llevar la voz de los pacientes con migraña a la ciencia internacional - Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
-
-2026-12-06 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Revista Para Ti](https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVnVBNzNIazV0NHdvQzN5dldBZ1Vmb001NXB3WTZNV2dQWUphY04tc3RqRy1uTDhWMkI5ZzBPd2dtVmhpT1ZWMHd0WktySmY5ek9uaHJoSVFFbXZxT3pENTVKUEFRazRudFh2MVBwZGV0VG1oRVFqWmt0Y0ZpOVNJbzB2WnNwQUJWeUw0R2Z6UF9ZdE4xNUdyR1hXd0FXaWpTbVM5MTR4Tk55Vmp2QVJVbXBZc3ZiNVlIdk03UzVacFQ2SDhiYjdoeWtQWTJ2RHlNRDZLQnp5aGVOTnlLNXoyYnZBOW5WM1ZZQjRsYjR4M2V0RXR1T1p4VlduRHg2QkdsTktaVndaX1g?oc=5)
-
----
-
-### [La migraña, enemigo silencioso que también afecta a los menores: experta - La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [La Jornada](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM0loYjBoN1hzNElxdGNwaU1wcG41eldNc0drNWlzT2xnVGZUSXhra1ZuR29FSmVlUlVGdFpUemVWYWVqWW8ycEVBNG9yZm80aGtWT0lMUGwwUWE3dDJiSEpWemw5QzBFVll2bTQtZDlSR0V0NDVRdU5FZDBJSWt4em14LU5fblRicUxHRzRtaVFVZkJPRXlDQzVRNWhHTTdEOXdRZFFPdEVZaU9MSklBNEg3bUwwZmZtSUtaTGx0QjBHSEE?oc=5)
-
----
-
-### [Trastorno de ansiedad - TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
-
-2026-12-05 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
-
-Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTdidUdEVFpGbDVmUE54RjBZMEl0aDdfRHp0STBxdEE5RmNOVFExbmtzTVZsRE5KNHhxOExJVU5TaGE0Q3doWVByRkR1RDhlbk1UZko0a2dNOGMzMnZxMA?oc=5)
-
----
-
-### [Angellore con “Nocturnes”, construye una caja donde la música gótica se funde con la melancolía del doom y la musicalidad de una ópera.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmozRWl5SF9XNWVwTl91bl9TSFlxU0hYYXdDUFFFS2VZWVdQUWlOTHY1WFpRN1NDSWZ3TjAtMzFCVV9MYk5JOHI3NVRPb1dDbGxNbnh4bHZZWENHVlBKUUZWSFlpOHVURWxtdzdnYzNEN0tVMUtzQmhUYjI2T09sZklSYm1QRngyRXE5blpPanFCTEtZX3VTWHo2RWh5WUd6VFl1UFdwLWFxMzd3MHA4QlJRdUtjV1hBSUY5dzdXSXNDU1R4cnFEOVFnN1plN2s2NUY4dlpDMDZhLWFUVlgyN2QwUDhKckE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [Metaltrip](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWVKUmozRWl5SF9XNWVwTl91bl9TSFlxU0hYYXdDUFFFS2VZWVdQUWlOTHY1WFpRN1NDSWZ3TjAtMzFCVV9MYk5JOHI3NVRPb1dDbGxNbnh4bHZZWENHVlBKUUZWSFlpOHVURWxtdzdnYzNEN0tVMUtzQmhUYjI2T09sZklSYm1QRngyRXE5blpPanFCTEtZX3VTWHo2RWh5WUd6VFl1UFdwLWFxMzd3MHA4QlJRdUtjV1hBSUY5dzdXSXNDU1R4cnFEOVFnN1plN2s2NUY4dlpDMDZhLWFUVlgyN2QwUDhKckE?oc=5)
 
 ---
 

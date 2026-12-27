@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Venetoclax. 6 indicaciones predichas."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Noticias sobre Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Venetoclax?">
-<strong>Venetoclax</strong> tiene actualmente <strong>37 noticias</strong> y 6 indicaciones predichas.
+<strong>Venetoclax</strong> tiene actualmente <strong>41 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,47 @@ Esta página combina las indicaciones predichas por IA para Venetoclax con las �
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (37)
+## Noticias relacionadas (41)
+
+### [Patrice Aminati: nuevas metástasis y operación cerebral](https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1Rac0VZOUdhZkQyQVg5TmFwOWM1VHpwREswZ1I5Q1RKMHNUN1ByQmFXdEIzcG9MMy00bEJFZjhkZkV1bXIxVFlvWTV3RUY3MmZFUzBINmhaNWJVekVMeDYzaXl5SGowc2VXZ2RROGQ4V3hGTUJCam03bjFSdGdUS2VuVXVSelNJMHJsRTBvM3FwZUJTdG5UTjQyY1RUd2I3WjZacTQ4MzJiYzd6Nm5xcWYzTGhoYlQ2cTd4UVRLeVZJTGMz?oc=5)
+
+2026-12-26 <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [KarloBag.eu](https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1Rac0VZOUdhZkQyQVg5TmFwOWM1VHpwREswZ1I5Q1RKMHNUN1ByQmFXdEIzcG9MMy00bEJFZjhkZkV1bXIxVFlvWTV3RUY3MmZFUzBINmhaNWJVekVMeDYzaXl5SGowc2VXZ2RROGQ4V3hGTUJCam03bjFSdGdUS2VuVXVSelNJMHJsRTBvM3FwZUJTdG5UTjQyY1RUd2I3WjZacTQ4MzJiYzd6Nm5xcWYzTGhoYlQ2cTd4UVRLeVZJTGMz?oc=5)
+
+---
+
+### [Diagnostican por tercera vez con cáncer a exparticipante de reality show; revela que tiene metástasis - Eje Central](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWJiakVzN1dfNndyVTR5b3p5MExUSGV1YXQ1cjRhdjhkOUVqMzdrc2Fici1GOXI2MVFkNVp6Q19hYkFUX0ZBZkVaQTg5UDQySHRmRmtaekR1WGotTVdHTmc0WHBTRFc5RXpRR2lOajU2QWRVOV91UmFPS0NpWlJqejNEZEpzcEJrOGFoZVRzbVgtejdfSElYSkt0eHM0bTZIMi1ZX1hFa3Jwb05SWDhxUWxfSVBaSHloOU90UWpaTnZNd0RZd2J1NU1KT2ZOYlZnWEtQQmtJVDk0UQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [Eje Central](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWJiakVzN1dfNndyVTR5b3p5MExUSGV1YXQ1cjRhdjhkOUVqMzdrc2Fici1GOXI2MVFkNVp6Q19hYkFUX0ZBZkVaQTg5UDQySHRmRmtaekR1WGotTVdHTmc0WHBTRFc5RXpRR2lOajU2QWRVOV91UmFPS0NpWlJqejNEZEpzcEJrOGFoZVRzbVgtejdfSElYSkt0eHM0bTZIMi1ZX1hFa3Jwb05SWDhxUWxfSVBaSHloOU90UWpaTnZNd0RZd2J1NU1KT2ZOYlZnWEtQQmtJVDk0UQ?oc=5)
+
+---
+
+### [Del dolor de espalda y una infección de orina a un cáncer con metástasis en Almansa: falleció tras cuatro visitas a Urgencias y sus hijos reclaman 77.000 euros - El Digital de Albacete](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSlRmR01icW9qRjNSNGZ3c3VpMTZyN2pwb0ZlMnlZY3VlUlJxdVdDajkzRjN2SkFORF8wcm1JVWNoTl96RzV4b1ExdjZtcEMtMEFEMmtkdUFnRzZCXzlrNklYM1dNUWdXYUtjOUs1dVBTVlc3SV9YNGdveDFNaGp3algtc1BsWXByd1VWd0Y0bUQxOGU4Y3BZa2Z5SHNtdmJTQnV2TWtvVWxxNldnYlZld1RUbHJzSnVHNzVNLWk1UXFuemhJNDNhelFVZzRZQ09uY3lnS1hOYlFpd1F6X1JocXNsT3o0N2wyOHdGMWZKQmpiNWFFU3Z2TWZleHFiRzdoVmhiamluYm95TzFyTFRGelZJWEtuOFV3b3RNbC1fSHJISHpRWThLWl80MnVSSmc?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSlRmR01icW9qRjNSNGZ3c3VpMTZyN2pwb0ZlMnlZY3VlUlJxdVdDajkzRjN2SkFORF8wcm1JVWNoTl96RzV4b1ExdjZtcEMtMEFEMmtkdUFnRzZCXzlrNklYM1dNUWdXYUtjOUs1dVBTVlc3SV9YNGdveDFNaGp3algtc1BsWXByd1VWd0Y0bUQxOGU4Y3BZa2Z5SHNtdmJTQnV2TWtvVWxxNldnYlZld1RUbHJzSnVHNzVNLWk1UXFuemhJNDNhelFVZzRZQ09uY3lnS1hOYlFpd1F6X1JocXNsT3o0N2wyOHdGMWZKQmpiNWFFU3Z2TWZleHFiRzdoVmhiamluYm95TzFyTFRGelZJWEtuOFV3b3RNbC1fSHJISHpRWThLWl80MnVSSmc?oc=5)
+
+---
+
+### [Querida estrella de la tv es diagnosticada con cáncer por tercera ocasión, sufre metástasis - El Heraldo de México](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTjdfemtmU3gxVVlLXzZUc2NhSkZxNEZBelZ3bHdLeWdxaXN3ZTBTTm8yZVVEVGFLaUdKLUdicWgwVlRuZU00X014Tm9nV3ZXOWtXZVdPZzY0OXNtUF9aNzhPd0dxV3ZyeXlmY25VMWVKenNmSGpzWDBMUk16T3lhRGk2N0FDU3hGTDU2ZmM4SEdITVNLaEc5NzYxT1gyM2pXQ2dxdzVpWS1IMmVZdkN5Z0VhbGE2NGdGQUYtR3MzR1YtNnZuODBTeVR0S0FZck1RelRHU2RCTnAtOXctY2NfZU8zRGNhVWVFUl9WZm1mWQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
+
+<span class="news-basis">Relación: “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
+
+Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTjdfemtmU3gxVVlLXzZUc2NhSkZxNEZBelZ3bHdLeWdxaXN3ZTBTTm8yZVVEVGFLaUdKLUdicWgwVlRuZU00X014Tm9nV3ZXOWtXZVdPZzY0OXNtUF9aNzhPd0dxV3ZyeXlmY25VMWVKenNmSGpzWDBMUk16T3lhRGk2N0FDU3hGTDU2ZmM4SEdITVNLaEc5NzYxT1gyM2pXQ2dxdzVpWS1IMmVZdkN5Z0VhbGE2NGdGQUYtR3MzR1YtNnZuODBTeVR0S0FZck1RelRHU2RCTnAtOXctY2NfZU8zRGNhVWVFUl9WZm1mWQ?oc=5)
+
+---
 
 ### [Un atlas de 2,5 millones de células tumorales podría anticipar el riesgo de metástasis en pacientes con cáncer de pulmón](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRUI3bVR1Q2VscUxxQWswcVI4dktCNjFSWEcxOGc1M1prQlZwcV90b3M0STFlTzdDWExxUDlQQlZGdUJmVHpYaTdJa05KWUpMcFN1QkhWZHQwUHZYVkN0blRNYW9NZERpVGxTOTJjLXU2c2tsa1VaWHpDeDhjZjVhNDhLS0xzZWtCenlKRWJkWEQ4QW1TRmhoZGRGNklJQnZ0bW9mb1VoSzdXbHpYdGk4TzZpWmxiQzFBaVd1Q0hTWmh4YzRFSzNHd051NVpUZ0JJejFCa0hTVlFQTVVCT0tWbVVaeUxDbkRvQVJRWTdhVmItcTdFUWFSTVJUNWZSd9IBmAJBVV95cUxOV05IdWNJR3JQbHpYS2REVHJrVmM5R3piRlZvUGlZVWlMVnFfckZhNXhTQlFrV1lRMmJFOUdCZ0ZkYmZUbkFCUnVZZ2h5S0ZNODJTeE9YVThIU2dqZW02UU52dEhNWTI4Z25IX2xrN0Y1NjB1endzUmZpVzNVclh2bC1iMGhjQ01nTXhsd3RTdVowN2V0YzJ3SXZtOUZGVmxERE93WXhvUGFLeFRfRlNIYmF3YVZGd212OWpHTl9mc1VfZmJQTTFHRWxZYjdOaW50UHI4RG5sXzVTV0ZhSlJxM24zbUhfUktFbUtybWxSSGxicHdyd0k0U0hEd2tYMzV4eUtRT2JaSHhxMEg1cWplR0t6MGxuY0Jr?oc=5)
 
