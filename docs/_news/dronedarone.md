@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Dronedarone
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Métodos innovadores para la rehabilitación de pacientes con accidente cerebrovascular.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVhHb1plMXVDZmRib3JiUWdBQkNuSVdVN2JEaUNNSXZmMFNScTRpN2xrXzZFQThYQUt2U1FUTVhyN1IxSkNIdHJsOWI2eklnTTZpdm9tYmpXRlI1MFY5azRwWFFfTVRxbjNVYzFzRXRjaTF0T294VjNnNmFXVFZudWdhWXJjYmhJbDVJVGVn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">accidente cerebrovascular</span>
+
+<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVhHb1plMXVDZmRib3JiUWdBQkNuSVdVN2JEaUNNSXZmMFNScTRpN2xrXzZFQThYQUt2U1FUTVhyN1IxSkNIdHJsOWI2eklnTTZpdm9tYmpXRlI1MFY5azRwWFFfTVRxbjNVYzFzRXRjaTF0T294VjNnNmFXVFZudWdhWXJjYmhJbDVJVGVn?oc=5)
+
+---
 
 ### [Influenza puede elevar el riesgo de infarto y accidente cerebrovascular](https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGczN1VBbC13NE9majhVMzJpOXNiaEdDT3RqeE5BQ3JreUZ3U1liaWd1MldWaXFoX2lzNERFR2RTd2d1UTAtUHB5RkF2bGtaWFFjUTZyWTdxcnR6U3lhRGdndGdoNzRPSTY3dnFFMmZNdVVFMXJ4Z3BEQTdtMUM5SlR2ZnlqRWVNQTVtWXNjMDlQZVZLbDVVM0dQa0FFN1FWbVlMTGluNUxHa2N1X01xbkZR0gGmAUFVX3lxTE9wRDNiRVpjNkg4bVBjSFI2ajZDaW1VOXVDdEdiVUp1UVVreWVyV3d2MjNQMzlWelhnbUxlMWpodElZLWo5YW5ieXp2VFcyME5WTkYtVGprRUFFNnh3NGJ2QWxVdXFYejhSZXZ4YlZBY3N2QWlYZU1MX0pZMjluOV9YUFZFNUxjamlBaXFGMVd3RVFqTDNfOTM4dlpEbi1Tbmcyb0lSQUE?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYW
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
-
----
-
-### [El Hospital de León, premiado a nivel nacional por descubrir cómo frenar el riesgo de infarto e ictus en pacientes con EPOC - León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">ictus</span> <span class="news-indication-tag">EPOC</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [León 24 Horas](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWZwaU9qVUNJNGo2MDhSM3IyczBYcGpoemh1SUM5dkZJMEtTaWtxaWI1cFlJLVNlaVYyTklPc3NtelJpRkR2THNoWnN1QzllQ3NqcW5CQkVEb2lIZ0tqZG1vNFEtT0ZQeVVQZXhCakdfelRlUDlsY0cwZlI5VjVCZUh6cngzTWxBSkVaRm9FR1RtQV9SdUxHS0tTZllhRkRCN3k4OERMWFhla1ZWRlp3eFJ1UFhRVUFzUDE0WHM0MFk4LUZxRVZyeUYwS1hWOUUtRG1Mdk5TbHBJM2VfY2ZCaUtwdW5mczlRSVE?oc=5)
 
 ---
 

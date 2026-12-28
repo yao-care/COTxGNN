@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Midodrine. 10 indicaciones predichas."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Midodrine
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Midodrine con las ú
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ángel Carracedo, genetista gallego, sobre los niños con TDAH: "Bien llevada, bien tratada, bien enfocada, puede ser una ventaja" - El Español](https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5)
+
+---
+
+### [Ordenan a colegio privado matricular a adolescente con TDAH](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">TDAH</span>
+
+<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Fuente: [Judiciales.net](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5)
+
+---
 
 ### [¿Por qué aumentan los diagnósticos de autismo y TDAH? Un estudio de 2,2 millones de menores aporta una pista](https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5)
 
@@ -521,26 +541,6 @@ Fuente: [Radio Comarca de Barros](https://news.google.com/rss/articles/CBMilAFBV
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Valencia Plaza](https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWVNZE5DMFhNcTNCLWlFdjBjUVBfVGY0dGlDZEQ4WTd0QlJBaHpMbngyS3J3a1JRYXktUEhKdm5HdUh5TDFfNDNmS2t0Y1A4OU1qMTc5ajN4eVR0RzdBR1ZSRmZJZ1Z4WTdvaExKQm5aa09IMVBvX3Y4WFFkSEpYTHN4el8xUC1tVmEtcUg3bGpUa1JDcENOb1FQUzhPRWRRZTdmUDYwbFNCaVYxMVNNLVcyYmJQM1NjNWFkM1dwMlFENktZYmloaE9JZUNPNlNmdFhvWG1NTWRiWFBwRHRSa1pIa1c3em0tS05TMDF3?oc=5)
-
----
-
-### [La Generalitat ha previsto espacios adaptados para terapias y actividades de TDAH en los futuros parques inundables metropolitanos - Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Alacant Extra](https://news.google.com/rss/articles/CBMikAJBVV95cUxOQlQ3QTMzV1JPMlVCS3NoV0FWTVJDWDhJd3EyYU5sX25USW9sX1FvalJXOE1Yd3hKM2gzVlhlY2Vnd01zU2YyVEh0ZFN4OFk1a0ZtWWlZVTRlRG43dHIyM3BfN05mZDF1dFA1UnhGSndDNW9KLWtqX3F6aDJKUFZXWGo3U2xnSkh0NENSbldGZHdoT0JOMGhEb3NSOXpXdmtOSDVDa2FIWlJ2Wk83UVJkRmU4Tl9UdkpPVmxaTFR3dGFqUk80NE5xbXJNZjFqQk8yR1hqd3Z6TDBtczlFd3lSaXZtRmhUNDcyZVo1TUNYdXljYlpuOVBNcjd0UVVTNEpNV0tHcUZuNFRvUS1GVmUyOA?oc=5)
-
----
-
-### [¿Te vuelve el TDAH más creativo? - Twist - Ver la emisión completa](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [ARTE.tv](https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wWVEzODdua2RHYXNRcmxUUzd1dTJLbDVYeWE4ZTJCY24tMFJsWE1nWEpOWW1MX0MwWm1OcWNJck40UXdsY0NybkR2UWZTWEVTT2FMYnFVRzlaaWd3MlE?oc=5)
 
 ---
 

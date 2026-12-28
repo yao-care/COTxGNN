@@ -1,7 +1,847 @@
 {
-  "generated": "2026-12-27T20:50:25.465752+00:00",
-  "count": 1674,
+  "generated": "2026-12-28T01:13:05.959297+00:00",
+  "count": 1679,
   "news": [
+    {
+      "id": "c8f95106da74",
+      "title": "Ángel Carracedo, genetista gallego, sobre los niños con TDAH: \"Bien llevada, bien tratada, bien enfocada, puede ser una ventaja\" - El Español",
+      "published": "2026-12-27T17:44:32+00:00",
+      "sources": [
+        {
+          "name": "El Español",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40651951e420",
+      "title": "Ordenan a colegio privado matricular a adolescente con TDAH",
+      "published": "2026-12-27T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "Judiciales.net",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVRwLVltNTN0NkoxQlhUYzc1dWp0Y1duX1ZQVWo3ZWwwLUJ6WEgtNUhQcXV3LWltRGswMnNkaUg2ZWhhUWNrLTBKSk5xOWZfeUNCYzZUUnpJcUpIc2RMYnZuSlZfd2l1bV9VbWdESDV6dkU0RHc5ZTZTcjRWaVItakhjdjNzcTJKckd5WmlOcnE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50013ae661ad",
+      "title": "Métodos innovadores para la rehabilitación de pacientes con accidente cerebrovascular.",
+      "published": "2026-12-27T09:18:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVhHb1plMXVDZmRib3JiUWdBQkNuSVdVN2JEaUNNSXZmMFNScTRpN2xrXzZFQThYQUt2U1FUTVhyN1IxSkNIdHJsOWI2eklnTTZpdm9tYmpXRlI1MFY5azRwWFFfTVRxbjNVYzFzRXRjaTF0T294VjNnNmFXVFZudWdhWXJjYmhJbDVJVGVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "accidente cerebrovascular",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f686b410880d",
+      "title": "¿Por qué aumentan los diagnósticos de autismo y TDAH? Un estudio de 2,2 millones de menores aporta una pista",
+      "published": "2026-12-26T23:15:00+00:00",
+      "sources": [
+        {
+          "name": "DUPLOS.CL",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b32c6f2db725",
+      "title": "Influenza puede elevar el riesgo de infarto y accidente cerebrovascular",
+      "published": "2026-12-26T23:13:38+00:00",
+      "sources": [
+        {
+          "name": "eltiempomx.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGczN1VBbC13NE9majhVMzJpOXNiaEdDT3RqeE5BQ3JreUZ3U1liaWd1MldWaXFoX2lzNERFR2RTd2d1UTAtUHB5RkF2bGtaWFFjUTZyWTdxcnR6U3lhRGdndGdoNzRPSTY3dnFFMmZNdVVFMXJ4Z3BEQTdtMUM5SlR2ZnlqRWVNQTVtWXNjMDlQZVZLbDVVM0dQa0FFN1FWbVlMTGluNUxHa2N1X01xbkZR0gGmAUFVX3lxTE9wRDNiRVpjNkg4bVBjSFI2ajZDaW1VOXVDdEdiVUp1UVVreWVyV3d2MjNQMzlWelhnbUxlMWpodElZLWo5YW5ieXp2VFcyME5WTkYtVGprRUFFNnh3NGJ2QWxVdXFYejhSZXZ4YlZBY3N2QWlYZU1MX0pZMjluOV9YUFZFNUxjamlBaXFGMVd3RVFqTDNfOTM4dlpEbi1Tbmcyb0lSQUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "accidente cerebrovascular",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3be25526ed7a",
+      "title": "Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH",
+      "published": "2026-12-26T21:07:24+00:00",
+      "sources": [
+        {
+          "name": "Teletrece",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f404f56fe03f",
+      "title": "Accidente cerebrovascular en clima frío: ¿Quiénes deben extremar las precauciones y cómo se puede reducir el riesgo?",
+      "published": "2026-12-26T18:40:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTc0S2prWHY4bUtRMm8zRXViYXhHblRPUW9STXJLQ1hRY2hkV1FyLW9rNFBWQXNKRy0xVnJHaTZkbVlUaHA5c2lJUThFYnJsMTJrU3c2MFAyLUJtSzhMamY0M1l0WGRVeFc4MDhhVE1ST1FuSGgxMTN3MGpWb1dBWFdFX0dQSUtEMnkyenU1amg3djJF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "accidente cerebrovascular",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "52c4ac845e93",
+      "title": "Un estudio masivo explica por qué cada vez hay más diagnósticos de autismo y TDAH - La Tercera",
+      "published": "2026-12-26T12:01:00+00:00",
+      "sources": [
+        {
+          "name": "La Tercera",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "917ad22753a4",
+      "title": "Ocho clínicas privadas de TDAH suman £682 millones en ingresos",
+      "published": "2026-12-25T23:46:36+00:00",
+      "sources": [
+        {
+          "name": "Periskopi",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ca6d775d8594",
+      "title": "TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México",
+      "published": "2026-12-25T21:30:54+00:00",
+      "sources": [
+        {
+          "name": "Fast Company México",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "TDAH",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapina",
+              "name": "Clozapina",
+              "url": "/drugs/clozapina/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "flavoxate",
+              "name": "Flavoxate",
+              "url": "/drugs/flavoxate/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efbb898990f9",
+      "title": "Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social",
+      "published": "2026-12-24T08:58:46+00:00",
+      "sources": [
+        {
+          "name": "ConSalud",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6e679661637f",
+      "title": "Almirall vende Azelex, una crema para el acné, por 30 millones de dólares",
+      "published": "2026-12-24T06:22:41+00:00",
+      "sources": [
+        {
+          "name": "Bolsamania",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Acné",
+          "related_drugs": [
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "levonorgestrel",
+              "name": "Levonorgestrel",
+              "url": "/drugs/levonorgestrel/"
+            },
+            {
+              "slug": "miconazole",
+              "name": "Miconazole",
+              "url": "/drugs/miconazole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ae315ee8047",
+      "title": "Ansiedad y adicción: el receptor cerebral que se investiga",
+      "published": "2026-12-23T23:43:58+00:00",
+      "sources": [
+        {
+          "name": "MUNDIARIO",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e71fe73ce3d",
+      "title": "Presentan «The Needle Between Us», documental sobre el impacto del abuso de sustancias en las familias - Listín Diario",
+      "published": "2026-12-23T20:14:17+00:00",
+      "sources": [
+        {
+          "name": "Listín Diario",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbEF5dDFRVGI2b0NDcThsSVhmbDE1eHp5ZHZiZ3pfbURHSlF2NjE3a0F6N0JaTzAtTjR6aFh6WS1ncTBvc0JISjNod1J4LTZuUzJXR21pZTI5cVFEMWo4M3FIMFdQZDBZS2FHSzl5SU14emVLTVN2VlJFZ1pHdUNKZ0g0ekVaZ3lEUDdsRGZRZjJMRC1lclR1ME9xa1I4UlJ5azNZakpueG9iRGY5S1BCOGdKRlhYdW5TY3RTdDRKQUZ3LXQ2dnh4UVlzWHZsRUphV0hxNVBzVXJjc0Y4NDdzYWZTRdIB6AFBVV95cUxPT05idGJXU0YtWTF0N2wtNmw2X1JHd0ZnRU16Yy1ROGNTRVFHU2dxMnlDbW5sSms5c29td2ViTjFzd1lpNzRnQTZtR3VXUTBQV0lHOWxkQnBJNEhFLWVyS1UyUE83TTBCR1VQd3FXOEpMRGtEaTlDNFJjdXdtaC1ONm9UdmVPNlVrNlU0VTFiSlBhU1RsejhxaU5CckwwWGdscXBwUHdUejA1ZHZXYXk5ZEJkbXdjMF8tX1RmNWlUNG5IMW9tUFVGOGJiX2tiTENkTi00UU5CVU44X29la2gtdVZhazJpcl96?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "abuso de sustancias",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "732b14e14804",
+      "title": "Sabor a chicle y algodón de azúcar: preocupa la nueva cara de la adicción a la nicotina - Montevideo Portal",
+      "published": "2026-12-23T10:00:00+00:00",
+      "sources": [
+        {
+          "name": "Montevideo Portal",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdXhFSkIza2FwZ2t4dXM5LVp1MFB6bW1sR1pUMml3RGxqUmVvUk1Rcl9CaHFjVXdmZWh0QVd3TW9JLXVJTXlud3E5eVlUUWNxLU9tTlRRUXJYdGhhVnRhQkstSXdVZ3B4NXhFVERvWlVBT3YyRGl2N1ZTbDh5di1FcmRQY2c5alBIZ294WFUteVZRTnBSLTlNSFhpU1luSnFJY21ldmdaSGFQVTYyVGE1dTVwclRBUFdPVXoySGVPUnNHSmhRY25OdDUxSmtqYkR4WXZSWTZnUdIB-wFBVV95cUxPQ3g4amRtbVhybmRLTDc5XzdyLW1wWWdBcXQwU1U1NTFRTHRBbVRvejNVUktOWFdzUFlHWi0tcFFfU3J2dEQ2cU9IQjNIZDk3S3FyTmpxbDZmWWdRalhQVnZmS1BVQ2VaQW9VVnk5Y2ZnN1ZJWWdzSjRFVFQzUUlyb1F5VHA5X0MteE1CQ3FaaVdRTmc5a19Ed2VwdmJ1ZGcydGRjN0VDQWxOVHloUzFNSEExT2RqNVc1dnAyNFdxQkZLZ2NpckY0VDYxZ21JbnkwY2FFV1JyVnZjb01xX2pHWEVBNThKckJMcHJtckNoVFF2QlZKYi1Zd3NvMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "adicción a la nicotina",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb045318f32b",
+      "title": "Los psicólogos explican: \"El estrés solo es un problema de gestión del tiempo, pero la ansiedad aparece cuando te complicas la vida\"",
+      "published": "2026-12-22T16:01:13+00:00",
+      "sources": [
+        {
+          "name": "Vitónica",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTy1EaUl4RzExcjBWeXcwdUtmZHBodXVmWE9LRm1oQmFpYUJlOGtUOUdXRjNNSVNRcFhWZ0paVklpUlVtaUo2bERhOW1ZaTdXWlg3ZWFmMFB2MUx5VWZLUjl5NTVaSTBWYmt0UWRQbXo5d3dqOFJPbG5NZkFvd01VUkV2OVZkY1M0UXBjTHBqblBXZzR4TUN6N1l1N0paV1RYWjZQQW9jZ3BBYlRfdTN5c3FCY2kxdEZSeG5DaGRILThEbkJOOG5IaTVmTdIB0AFBVV95cUxNN2FsOXNXbzBVTXBuVG1jUHRYZEpRVHpwYUVINGdjVVZHY2J0dkloMnFjSDViUUt0NENSdGdKTFdsclNsSXY5N1FPNGk4d3RpSU9CdnJnLVNaYlk1X3JDa3BwLU1LUWxwanNtV0R6Skg1OUNyV0s0RnM2SnduU0ZILXNUa284MWJqZ2d2X1hTa2lCZzVyQVJnaUd0ODM4YUJoelJsaU1ZTnU5WjNCX3ItekxuUXg0dnowX3BpcVhFVWRqLVpVOE9FY0UxLVRZOEtM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "078db7584710",
+      "title": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico",
+      "published": "2026-12-22T09:00:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQklja0lSU196YThBa1NpbDJkX1d3UVhBZnl5QVZRTUF2T0o3SUs3aWU3OGZHQ0V5eEs2b1RManhYeURSRUJySG5zdUdlUVF0R0JBWVBPMjMzczE2bklpTWFTeEpobmNjdF9yN2ZidUt5cmkwTXE1ZUhqLUR2Q0dsaWFwTjBkcmJnWElOd29nUFN5eUtYbTZwcjZHandUOWVmalVCVElJVjZpWWsxalRWUE1fRjVXd0pHZFRIbXhjbGRNOTE0TzdoNFlzdm5GbDJZZ0VJZFhSMVPSAfMBQVVfeXFMUHpBbmlCN0hmeUZuSG9LRFVQM2dWRU9CeG14SVJIVUxHb1h2VU1lc3Nwd2ZqcVVMMnNHQW9KRFpGUXUtelNlUHdfV1lLT0Z6c3lCcW12S1FYb0lZaTdhUTNadjI4NVdjLTRVbUV1X3JuMFBWdjFQZ2JRbE42SUdmRGtDR1VaYkNIVWhwNlhCQzlMdVc0eTBmSHhBSjh0ZnNSZ2FHTUZ0SWpwUGtfWHJtT28xaXRXRlAxQ1Z4cEY0M0xoWFp5Z3RPVDJRUVQwcTRpVld6cDZQcm9wRjNoZFdhZXVpUXM1SVJfQ1QyTU8yaGV1NG5B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7291d1174fc6",
+      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
+      "published": "2026-12-01T11:00:17+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "1565a908713a",
       "title": "Actualización de noticias médicas, 27 de diciembre: Complicaciones cardiovasculares peligrosas en pacientes con cáncer de pulmón.",
@@ -268,61 +1108,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7291d1174fc6",
-      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
-      "published": "2026-12-01T11:00:17+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapona",
-              "name": "Entacapona",
-              "url": "/drugs/entacapona/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
             }
           ]
         }
@@ -3914,281 +4699,6 @@
       ]
     },
     {
-      "id": "f686b410880d",
-      "title": "¿Por qué aumentan los diagnósticos de autismo y TDAH? Un estudio de 2,2 millones de menores aporta una pista",
-      "published": "2026-12-26T23:15:00+00:00",
-      "sources": [
-        {
-          "name": "DUPLOS.CL",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1BLNk9TM2Z6bEpsaEE0RW9VOFk4Sm96dGlVdXh5bzE5ZzFINThKaGRGR3FlaWdMMUxNVmt6RE5VdWNUSDJZQURiaE9aZ1pIR3dmZkNxWnNfdkZ3X216X09qYmhoT0tnazlzT05NaVVPbXVEVF9OdENyMFNmTjY2NzQ4dlhONjd3WVRiVk9nLWNzQXNJY3hHNHJPVHVvVnJVMXJQZGxmbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b32c6f2db725",
-      "title": "Influenza puede elevar el riesgo de infarto y accidente cerebrovascular",
-      "published": "2026-12-26T23:13:38+00:00",
-      "sources": [
-        {
-          "name": "eltiempomx.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGczN1VBbC13NE9majhVMzJpOXNiaEdDT3RqeE5BQ3JreUZ3U1liaWd1MldWaXFoX2lzNERFR2RTd2d1UTAtUHB5RkF2bGtaWFFjUTZyWTdxcnR6U3lhRGdndGdoNzRPSTY3dnFFMmZNdVVFMXJ4Z3BEQTdtMUM5SlR2ZnlqRWVNQTVtWXNjMDlQZVZLbDVVM0dQa0FFN1FWbVlMTGluNUxHa2N1X01xbkZR0gGmAUFVX3lxTE9wRDNiRVpjNkg4bVBjSFI2ajZDaW1VOXVDdEdiVUp1UVVreWVyV3d2MjNQMzlWelhnbUxlMWpodElZLWo5YW5ieXp2VFcyME5WTkYtVGprRUFFNnh3NGJ2QWxVdXFYejhSZXZ4YlZBY3N2QWlYZU1MX0pZMjluOV9YUFZFNUxjamlBaXFGMVd3RVFqTDNfOTM4dlpEbi1Tbmcyb0lSQUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "accidente cerebrovascular",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3be25526ed7a",
-      "title": "Estudio revela por qué han aumentado los diagnósticos de autismo y TDAH",
-      "published": "2026-12-26T21:07:24+00:00",
-      "sources": [
-        {
-          "name": "Teletrece",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkhxX3hzaGZzVGJJNHJoTG5ET2xyaW4tMVJxc2RLSmMyTkJ3cTVCenNUQ1dhU01fX3VfX0NoVUdmeG93VmJOZDhMS0pyNGRvTTMyYkJsVWRZb1pYaTYxckhiRUFmVWoxYzV3MEpoS1NmSHZBQV84a2tFRHpGd1lnMWtoN1F5Q005UXNuMXo3emNNLUx4NlZqZEhBd2V4S3FkRUhTU3VkUGVSYzg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f404f56fe03f",
-      "title": "Accidente cerebrovascular en clima frío: ¿Quiénes deben extremar las precauciones y cómo se puede reducir el riesgo?",
-      "published": "2026-12-26T18:40:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTTc0S2prWHY4bUtRMm8zRXViYXhHblRPUW9STXJLQ1hRY2hkV1FyLW9rNFBWQXNKRy0xVnJHaTZkbVlUaHA5c2lJUThFYnJsMTJrU3c2MFAyLUJtSzhMamY0M1l0WGRVeFc4MDhhVE1ST1FuSGgxMTN3MGpWb1dBWFdFX0dQSUtEMnkyenU1amg3djJF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "accidente cerebrovascular",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "52c4ac845e93",
-      "title": "Un estudio masivo explica por qué cada vez hay más diagnósticos de autismo y TDAH - La Tercera",
-      "published": "2026-12-26T12:01:00+00:00",
-      "sources": [
-        {
-          "name": "La Tercera",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUkFQblp5ZVVmV045djU2cmJfV0ZZc2VRUkhmVXo2Z3MwRUdEejBybnEzUG9ZbkRrYWk1TzI4Si1VTzBvbDNhN2hUNUtWWkFFNUd4XzA3NmNmT0hTRExZZ2JNRkNBc3I5TUJxa3NlSXdzNFNEcWZEakU5T3RHRXZPMHRkME9OdVNGdTJPM3BUQ2toMmhRdDJJRDVHak9jeFYwQzBFTHB6TjM5SVN0M3psVjMyYm83cHc3V3VQbTJKSkR6dUhhQXfSAecBQVVfeXFMTS1mWDNHdmN2SlBkR2lIc0N3Qy1ybDJycFUzYVpoMTJ2aloxcy0wYmRzNFkyV3ZsWHBndkEyUE5Fdkg0MS11RVExYVZKZVg5SXV4aWxERjdDR3ZHLXdjZzNQOVZvZVZJWVMybTRsdUZsakxhYVNoaUR2WllhbnFrYkNxS2VhUm4yYjdTYmUtMEZOSGNoYzFvWkc3c3k2QlpoZnc2MXFabEpCT0FSM3RlWnUzZ1NCSHVLOUcxeUJmZ2lNOHV2N0RYYk9EM1JNSENRSDRBQjR1bkNqUDNjQ29BeDg2YnZfcVFZ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "0801f514daa5",
       "title": "Un estudio revela que es posible reducir las secuelas de un accidente cerebrovascular incluso hasta tres días después. - Comunidad Biológica",
       "published": "2026-12-26T03:37:18+00:00",
@@ -4250,156 +4760,6 @@
               "slug": "dorzolamide",
               "name": "Dorzolamide",
               "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "917ad22753a4",
-      "title": "Ocho clínicas privadas de TDAH suman £682 millones en ingresos",
-      "published": "2026-12-25T23:46:36+00:00",
-      "sources": [
-        {
-          "name": "Periskopi",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmdqOGFUeTlyb1ZWV3k4VXdLQ043b0diOFRTcEhoMXMzT0NUTUFSYmxNOG1iWGJxX2JLbVFhS1lrWTJBbWJSMlcycHJzTGwtZXZPbmYwZmFELWxwczlBR3dIZFFBaU9RdmJGYkE0WlNTWW5hTE5zRDlKQTNia3ZiWDNOM25NV2NxM1VfUlRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ca6d775d8594",
-      "title": "TDAH y sueño: cómo influyen en la carrera profesional - Fast Company México",
-      "published": "2026-12-25T21:30:54+00:00",
-      "sources": [
-        {
-          "name": "Fast Company México",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MWVV3SUxCVm5RbW9waGRRTjUxRzFQNk5aYnZrZVFQSDJ4ekNMNFA3Y0gtM2VLYU1NZ29RaEFPTkFITzlvNmgzUGNTTEI2QWxUeERfRnlkVy1MVHplWTdWUkp3R3Q1NXltV0g3ejEwd1Y?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "TDAH",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapina",
-              "name": "Clozapina",
-              "url": "/drugs/clozapina/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "flavoxate",
-              "name": "Flavoxate",
-              "url": "/drugs/flavoxate/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "rotigotina",
-              "name": "Rotigotina",
-              "url": "/drugs/rotigotina/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }
@@ -4553,66 +4913,6 @@
       ]
     },
     {
-      "id": "6e679661637f",
-      "title": "Almirall vende Azelex, una crema para el acné, por 30 millones de dólares",
-      "published": "2026-12-24T06:22:41+00:00",
-      "sources": [
-        {
-          "name": "Bolsamania",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEpueXNBRXhRQzdGaHBJTFFvZ3Rnb0NhZEJrOGRob2FpWjI3YWg4SGw4d0dsY3NFeW9BZ3pHYlNsNkZfRHJGa1QtWW5HbGxKWDA2STZZajJCYWJDMUI5WnNIVDA5ZUxfV3VLcjd0Z2ltYUtpMHI3RjRpemdSeElxYlF2aHlJTDRvNEktZ0pmWWtEMG9xVWI0ZmlNMHZSR3dNcnJWcFNZQTN1MUxleWhMSVJB0gG3AUFVX3lxTE9GM1NYQXFWZzY1ZFBrYVZXQmxHNmZzbFUtX01hbG5ZSmEzWm1uLXRuWk9uSjZjcVROZEZDT3l6MktIbHFKdjVUZEZjVFEzZjlkc3NSZHllYVpocFF6MDN4Z21CcjNXVV9oVFMtNGN4OXVOb0g5ZlR5T0ZPUUt3VnhxQlZCbE9WYWphMnRyUzJoMDRUSFpqU1dGTmpOQ19LWmJlS2NYOTBjSnp2cEVuNGJXbnlZRWd5Yw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Acné",
-          "related_drugs": [
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "levonorgestrel",
-              "name": "Levonorgestrel",
-              "url": "/drugs/levonorgestrel/"
-            },
-            {
-              "slug": "miconazole",
-              "name": "Miconazole",
-              "url": "/drugs/miconazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4ae315ee8047",
-      "title": "Ansiedad y adicción: el receptor cerebral que se investiga",
-      "published": "2026-12-23T23:43:58+00:00",
-      "sources": [
-        {
-          "name": "MUNDIARIO",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b98cb58fec86",
       "title": "Cansancio después del cáncer: cuándo puede ser el corazón",
       "published": "2026-12-23T23:13:00+00:00",
@@ -4753,31 +5053,6 @@
       ]
     },
     {
-      "id": "1e71fe73ce3d",
-      "title": "Presentan «The Needle Between Us», documental sobre el impacto del abuso de sustancias en las familias - Listín Diario",
-      "published": "2026-12-23T20:14:17+00:00",
-      "sources": [
-        {
-          "name": "Listín Diario",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbEF5dDFRVGI2b0NDcThsSVhmbDE1eHp5ZHZiZ3pfbURHSlF2NjE3a0F6N0JaTzAtTjR6aFh6WS1ncTBvc0JISjNod1J4LTZuUzJXR21pZTI5cVFEMWo4M3FIMFdQZDBZS2FHSzl5SU14emVLTVN2VlJFZ1pHdUNKZ0g0ekVaZ3lEUDdsRGZRZjJMRC1lclR1ME9xa1I4UlJ5azNZakpueG9iRGY5S1BCOGdKRlhYdW5TY3RTdDRKQUZ3LXQ2dnh4UVlzWHZsRUphV0hxNVBzVXJjc0Y4NDdzYWZTRdIB6AFBVV95cUxPT05idGJXU0YtWTF0N2wtNmw2X1JHd0ZnRU16Yy1ROGNTRVFHU2dxMnlDbW5sSms5c29td2ViTjFzd1lpNzRnQTZtR3VXUTBQV0lHOWxkQnBJNEhFLWVyS1UyUE83TTBCR1VQd3FXOEpMRGtEaTlDNFJjdXdtaC1ONm9UdmVPNlVrNlU0VTFiSlBhU1RsejhxaU5CckwwWGdscXBwUHdUejA1ZHZXYXk5ZEJkbXdjMF8tX1RmNWlUNG5IMW9tUFVGOGJiX2tiTENkTi00UU5CVU44X29la2gtdVZhazJpcl96?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "abuso de sustancias",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5dd917b92f0e",
       "title": "El frío intenso puede provocar acronecrosis de las extremidades y shock anafiláctico en personas con enfermedades autoinmunes.",
       "published": "2026-12-23T13:25:28+00:00",
@@ -4812,60 +5087,6 @@
               "slug": "salbutamol",
               "name": "Salbutamol",
               "url": "/drugs/salbutamol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "eb045318f32b",
-      "title": "Los psicólogos explican: \"El estrés solo es un problema de gestión del tiempo, pero la ansiedad aparece cuando te complicas la vida\"",
-      "published": "2026-12-22T16:01:13+00:00",
-      "sources": [
-        {
-          "name": "Vitónica",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTy1EaUl4RzExcjBWeXcwdUtmZHBodXVmWE9LRm1oQmFpYUJlOGtUOUdXRjNNSVNRcFhWZ0paVklpUlVtaUo2bERhOW1ZaTdXWlg3ZWFmMFB2MUx5VWZLUjl5NTVaSTBWYmt0UWRQbXo5d3dqOFJPbG5NZkFvd01VUkV2OVZkY1M0UXBjTHBqblBXZzR4TUN6N1l1N0paV1RYWjZQQW9jZ3BBYlRfdTN5c3FCY2kxdEZSeG5DaGRILThEbkJOOG5IaTVmTdIB0AFBVV95cUxNN2FsOXNXbzBVTXBuVG1jUHRYZEpRVHpwYUVINGdjVVZHY2J0dkloMnFjSDViUUt0NENSdGdKTFdsclNsSXY5N1FPNGk4d3RpSU9CdnJnLVNaYlk1X3JDa3BwLU1LUWxwanNtV0R6Skg1OUNyV0s0RnM2SnduU0ZILXNUa284MWJqZ2d2X1hTa2lCZzVyQVJnaUd0ODM4YUJoelJsaU1ZTnU5WjNCX3ItekxuUXg0dnowX3BpcVhFVWRqLVpVOE9FY0UxLVRZOEtM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "078db7584710",
-      "title": "Rendir bien en el trabajo y seguir sintiéndose al límite puede ser ansiedad sin diagnóstico",
-      "published": "2026-12-22T09:00:00+00:00",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQklja0lSU196YThBa1NpbDJkX1d3UVhBZnl5QVZRTUF2T0o3SUs3aWU3OGZHQ0V5eEs2b1RManhYeURSRUJySG5zdUdlUVF0R0JBWVBPMjMzczE2bklpTWFTeEpobmNjdF9yN2ZidUt5cmkwTXE1ZUhqLUR2Q0dsaWFwTjBkcmJnWElOd29nUFN5eUtYbTZwcjZHandUOWVmalVCVElJVjZpWWsxalRWUE1fRjVXd0pHZFRIbXhjbGRNOTE0TzdoNFlzdm5GbDJZZ0VJZFhSMVPSAfMBQVVfeXFMUHpBbmlCN0hmeUZuSG9LRFVQM2dWRU9CeG14SVJIVUxHb1h2VU1lc3Nwd2ZqcVVMMnNHQW9KRFpGUXUtelNlUHdfV1lLT0Z6c3lCcW12S1FYb0lZaTdhUTNadjI4NVdjLTRVbUV1X3JuMFBWdjFQZ2JRbE42SUdmRGtDR1VaYkNIVWhwNlhCQzlMdVc0eTBmSHhBSjh0ZnNSZ2FHTUZ0SWpwUGtfWHJtT28xaXRXRlAxQ1Z4cEY0M0xoWFp5Z3RPVDJRUVQwcTRpVld6cDZQcm9wRjNoZFdhZXVpUXM1SVJfQ1QyTU8yaGV1NG5B?oc=5"
-        },
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUVRa3lrRjIta1J1WC1YYTZpakNWVDcycU45NTlCZ3NiWTNlUk9rTW1pNm5seEw1NWRMMnl4X2lUMHhfQ1dYeUl6VFlwWnFaRVZHa1RmcUo0ZjBtVkZWMllkaVhBakt3Mm5WZHU3enRsejdVVDNKeGYyLWlNa1BwckNVRnJJUEx1R29wM3M5WFU0NldoZHNvZ1RERmpVcHp0bk5WcXdYTVVHWGtLNk10VFpya3BXOU9UNUNiMC1peVpEcnBVUHJ3eHJDYnDSAecBQVVfeXFMT0RUcnZHWGtBTkVNT0JkUXFuMndHNWlDRDBmSkkwbGVqazl3OWh0QVJoeHZ5TS0wcHlRRnpEZkpERkQ4aklVSWd1ZXRoX0JDV3hvSGxVOVV1ZlJYZlBSSXVhWWNjMUpqcWRXMkZmMVhiRF9jQ2dmZEloYm42Y1RodUxBc2h5N1Z4cmFiX09BNGxaZW5zVGFGVWtwNkQwSXpDNEZRLWJiekgzbGdmVmJQbmZ1WWVjaG5QdVBqY0JZejQ1YzNSRTI4N0Uyem11TjFGX280UDh0RkFJSWZJSGVsWnI1aE83UVNN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
             }
           ]
         }
