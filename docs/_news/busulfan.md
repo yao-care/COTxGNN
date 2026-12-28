@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Busulfan. 10 indicaciones predichas."
 permalink: /news/busulfan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Busulfan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Busulfan?">
-<strong>Busulfan</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Busulfan</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Busulfan con las úl
 <p><a href="{{ '/drugs/busulfan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Desarrollan un nuevo test para detectar el virus de la inmunodeficiencia felina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">inmunodeficiencia felina</span>
+
+<span class="news-basis">Relación: “inmunodeficiencia felina” → indicación predicha «Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)» (L5)</span>
+
+Fuente: [Perfil](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+---
 
 ### [Faron comunica avances positivos tras su reunión de tipo D con la FDA sobre bexmarilimab en síndromes mielodisplásicos en recaída o refractarios - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEk1REFIamp6NWJjRnBSRmlRT0VWaWw2ckNhS3dSbHlGT3RVMHE5WWJSOHBRc3hKREs5Zk5VUi1neDJvRGxSQXNma0kyVzc0ZThCWGcycnRndzdDR3FURFZUdjlwYWNfSS1BLTc1b3JMb25vWjVQZkh6dHJLMXN5dEljang1Qk03WW1WZE5JUUlEWVBTZkZJcnVCX29fTzY0NU0xVkdBd1lWazZHM2pIaFE5NW9UT2pGeTJCYnJNbWoyUHJZd2ZQOTRCNUNSMmlrRXVTdTdDMlhaVUl4MWs1UnpWZEtMRmoyanJFZQ?oc=5)
 

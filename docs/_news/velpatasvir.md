@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Velpatasvir. 10 indicaciones predichas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Desarrollan un nuevo test para detectar el virus de la inmunodeficiencia felina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">inmunodeficiencia felina</span>
+
+<span class="news-basis">Relación: “inmunodeficiencia felina” → indicación predicha «Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)» (L5)</span>
+
+Fuente: [Perfil](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+---
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entecavir?">
-<strong>Entecavir</strong> tiene actualmente <strong>16 noticias</strong> y 9 indicaciones predichas.
+<strong>Entecavir</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (17)
+
+### [Desarrollan un nuevo test para detectar el virus de la inmunodeficiencia felina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">inmunodeficiencia felina</span>
+
+<span class="news-basis">Relación: “inmunodeficiencia felina” → indicación predicha «síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)» (L5)</span>
+
+Fuente: [Perfil](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+---
 
 ### [Atiende CAPASITS a 200 pacientes con hepatitis C en la región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
 

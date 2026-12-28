@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T07:25:37.301964+00:00",
+  "fetched_at": "2026-12-28T08:07:26.986325+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -234,26 +234,6 @@
       }
     },
     {
-      "id": "23a3b5d74c82",
-      "title": "La Farmacia municipal logró una certificación provincial que permite vender medicamentos a bajo costo - La Voz del Interior",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjZCOF9KRDktRWdsUVBIQTlBU2xhazdsQUY4VmxBRWNIX2ZpODNSQS05SFlVQzh6c09kM2JsTjZDRDJmRm54T0I5Z28zcEVvZFNMM29OTmdnT1NjaVJ2aEY0dEk4SG5tT0dKZ280U011b2tMMi0xaUFkWEk5S180WjBISWZ4UTFrbEFlOWRIZEEzX055RXFWUmF2VUtJUW1yOGNXbGpEaXpldXFQWUUxQkx5UFRMX240YjlFV0FJUndXWFlrcWZSVDdMSk1vcm9odDlz?oc=5",
-      "published": "2026-12-28T00:13:32+00:00",
-      "source": {
-        "name": "La Voz del Interior",
-        "url": "https://www.lavoz.com.ar"
-      }
-    },
-    {
-      "id": "f3fdf391a6f9",
-      "title": "En medio de tensiones con EU, Cuba aprueba medicamento para tratar el Alzheimer leve o moderado\n\nhttps://mile.io/4usq4qn - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemVWempuUlA4THdwRURTbC0yYjc2SElPOFJGYmxzWk40TkJVblBhQ3JNb0pZeU51ZXhWZFhLSVdOY0hLQnZXZ2drRWtLMGdyT2lsamZpb1pyWXp2WDdzX1RMLWJIcW5PelFpUXp1SzVieExDc2VWZWcxZWY3Y1Y2eDRfc1loT2RxanJfVC16TFNUN0hQZmRBa1BNRUN5cTZGZ0E1al9zRlRHbmZCcUFVVWJSbEV3QXRMRFlsWU16aF8tR1JLVy1qaFAwS1ZmWlBTWkRORnAwTXE0TV9M?oc=5",
-      "published": "2026-12-28T02:02:58+00:00",
-      "source": {
-        "name": "Facebook",
-        "url": "https://www.facebook.com"
-      }
-    },
-    {
       "id": "218a4d27139f",
       "title": "Defensoría solicita implementación de medidas urgentes para reducir impacto por desabastecimiento de medicamentos - Defensoría del Pueblo de Colombia",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTTFyR2VZdy1lR2syOTRReGZTTmxyVmRMNjBHbk1POUVDMXJlaTh1TnJIVWpacW9fZV9XT2FmTkJjc0N0dXdPSWROd2w4cHNiR0FTdzJZd2t5MHRlUXBHODlWTjlqVGxEVGZrS0xlVE1uUjIwakN2SExtSFNaaHpPMjhocl9OZkI0UUphSHQ0MUwyNUlPd0dwZXVXNkNCREZ2Z25DNXlsUzVOSVFaVm9ua0pIVFZOOVRUbWdOeXFrV0ZmVDVmNWh0Q1JNTjVncUdubWptTnJRYWYtZ3VJbkZ3SzViRXNJZXhOcTlBeDluQ3ZpYkIwcUhldA?oc=5",
@@ -261,6 +241,16 @@
       "source": {
         "name": "Defensoría del Pueblo de Colombia",
         "url": "https://www.defensoria.gov.co"
+      }
+    },
+    {
+      "id": "23a3b5d74c82",
+      "title": "La Farmacia municipal logró una certificación provincial que permite vender medicamentos a bajo costo - La Voz del Interior",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRjZCOF9KRDktRWdsUVBIQTlBU2xhazdsQUY4VmxBRWNIX2ZpODNSQS05SFlVQzh6c09kM2JsTjZDRDJmRm54T0I5Z28zcEVvZFNMM29OTmdnT1NjaVJ2aEY0dEk4SG5tT0dKZ280U011b2tMMi0xaUFkWEk5S180WjBISWZ4UTFrbEFlOWRIZEEzX055RXFWUmF2VUtJUW1yOGNXbGpEaXpldXFQWUUxQkx5UFRMX240YjlFV0FJUndXWFlrcWZSVDdMSk1vcm9odDlz?oc=5",
+      "published": "2026-12-28T00:13:32+00:00",
+      "source": {
+        "name": "La Voz del Interior",
+        "url": "https://www.lavoz.com.ar"
       }
     },
     {
@@ -404,16 +394,6 @@
       }
     },
     {
-      "id": "ffbf82534fc2",
-      "title": "Un año de nuevos socios y alianzas sanitarias: el balance internacional de la UE en 2026 - ConSalud",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMS16Z0ZuTUtYd2swbUE2UUJGT0pEZUhMUFVhUGhabk1YdkZXNmQ5VVdPX3NaWlNvUElaR3dOcTBBOGltQ1lsOGpzSDlGM1U2Y0tCQUpSWUhGX0ZSWEN2WWZrcXZWVGU0a3JXelAxT2V6Nml1Q1N1VzU3a2Q5S2RGaUVBS2tHZ0p3V3k5S0NvX1hsRHNLa1gwbnVOWHd0R0VzaDlaTW1GeG5QR1Q1RGQ3YmY5WEpVaElPdXJrWS1ma080YlRSZjFONXp2TUNyb1Rtem1EYQ?oc=5",
-      "published": "2026-12-28T06:00:01+00:00",
-      "source": {
-        "name": "ConSalud",
-        "url": "https://www.consalud.es"
-      }
-    },
-    {
       "id": "d36ca82aba49",
       "title": "Secretaría de Salud del Valle busca a personas con dificultades de acceso a servicios de salud a través de llamadas automáticas - Gobernación del valle",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN2dsVEs3UG5xVm1ZRzVYTVA1NWFRY1VOdEYwRi1oNjFjcy0wQW45U2tIdUkxMC1fT2FoTXBjczM1QURHY21FelI1akFQRVhseTZpdnBmYTVwQ3BwS25Bczc0T3VUUHZzREdzRm5BUkRaUEFyckRIUlNOYmt3SUpIRUtWZkZvS2J0Y1pFdnpwTmc0UTRxaE5VYldSMjZld2lwbzlvZmplME9iVkNXNmp5Q1ZsWTB5MnRUdVp3SUpudERxMDRwYXhMZGpWUGV0XzJWZ3c3endHeGdfMU9NWkE3LXNiN1JadjNxd1d3Q1lvQ2JpUXhnTEtlTTVZVWJtaEhmVmNieGFaZG9Zd2lIbkE?oc=5",
@@ -451,6 +431,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "ffbf82534fc2",
+      "title": "Un año de nuevos socios y alianzas sanitarias: el balance internacional de la UE en 2026 - ConSalud",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMS16Z0ZuTUtYd2swbUE2UUJGT0pEZUhMUFVhUGhabk1YdkZXNmQ5VVdPX3NaWlNvUElaR3dOcTBBOGltQ1lsOGpzSDlGM1U2Y0tCQUpSWUhGX0ZSWEN2WWZrcXZWVGU0a3JXelAxT2V6Nml1Q1N1VzU3a2Q5S2RGaUVBS2tHZ0p3V3k5S0NvX1hsRHNLa1gwbnVOWHd0R0VzaDlaTW1GeG5QR1Q1RGQ3YmY5WEpVaElPdXJrWS1ma080YlRSZjFONXp2TUNyb1Rtem1EYQ?oc=5",
+      "published": "2026-12-28T06:00:01+00:00",
+      "source": {
+        "name": "ConSalud",
+        "url": "https://www.consalud.es"
       }
     },
     {
@@ -504,26 +494,6 @@
       }
     },
     {
-      "id": "6ad3bf5cfc32",
-      "title": "Cómo combatir las superbacterias - La Prensa - Noticias de Nicaragua y el mundo",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVG5JLWhKdVRHS3pRT3F3ZGJXOWl4aEVPVktJaEQ5VGJZSGs1UHowdHJYdVNjVUNIbEhSYjlZdXZuU0lUTFBCTUpkMFhoS0lmUzRNY3ZpM0FZcWd5dkNyamNHd3htRk51Z2gxV0hJaGg5RWk0UHRqdFdrbFU0cVQ5dmo0bFJ6dXRaQnBoa3pPd3hSbEp5MVR1T1JoZWNXWXhSZ0RDSQ?oc=5",
-      "published": "2026-12-28T06:06:30+00:00",
-      "source": {
-        "name": "La Prensa - Noticias de Nicaragua y el mundo",
-        "url": "https://www.laprensani.com"
-      }
-    },
-    {
-      "id": "f67fb2ff2c51",
-      "title": "Medicamento cubano obtiene registro sanitario definitivo para tratar el Alzheimer - El Comercio",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXlHVTl5bmdRbEpVT1FaTkZJNTBka2RCWFhuRkUzcE5WWnJRNmYwZ1pzWWotWVp4dmdLUGVTcHN1OFhzT3F2RjFNTTRFc1lFU3F0QlU0NHZzZnNXX0o2RVF6S0dRcV8yVW9fekItNnZxOUFxcklKN0s5VjlsZks4a2FKdjNhZVpN?oc=5",
-      "published": "2026-12-27T22:52:26+00:00",
-      "source": {
-        "name": "El Comercio",
-        "url": "https://www.elcomercio.com"
-      }
-    },
-    {
       "id": "f3efbed44be3",
       "title": "EPS Sanitas actualiza red de medicamentos en Pacífico, sur y Llanos - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qNk9pYmEwV2xEOTNGeHhEYWI1aGF4eEhfcm9Sdl9ZTTh1WDZSSE4tUjlnczBDMGJDRDhPUEgxR2kwR3NlTnBSVDZRMGZXLUY3dkF3dnFSUXprcEF2UnNTNnVhNEFRbGd1T2FsdW5ZWU5tT1NVeXpNTFBYLVk?oc=5",
@@ -531,6 +501,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "6ad3bf5cfc32",
+      "title": "Cómo combatir las superbacterias - La Prensa - Noticias de Nicaragua y el mundo",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVG5JLWhKdVRHS3pRT3F3ZGJXOWl4aEVPVktJaEQ5VGJZSGs1UHowdHJYdVNjVUNIbEhSYjlZdXZuU0lUTFBCTUpkMFhoS0lmUzRNY3ZpM0FZcWd5dkNyamNHd3htRk51Z2gxV0hJaGg5RWk0UHRqdFdrbFU0cVQ5dmo0bFJ6dXRaQnBoa3pPd3hSbEp5MVR1T1JoZWNXWXhSZ0RDSQ?oc=5",
+      "published": "2026-12-28T06:06:30+00:00",
+      "source": {
+        "name": "La Prensa - Noticias de Nicaragua y el mundo",
+        "url": "https://www.laprensani.com"
       }
     },
     {
@@ -561,6 +541,16 @@
       "source": {
         "name": "Pan American Health Organization (PAHO)",
         "url": "https://www.paho.org"
+      }
+    },
+    {
+      "id": "f67fb2ff2c51",
+      "title": "Medicamento cubano obtiene registro sanitario definitivo para tratar el Alzheimer - El Comercio",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXlHVTl5bmdRbEpVT1FaTkZJNTBka2RCWFhuRkUzcE5WWnJRNmYwZ1pzWWotWVp4dmdLUGVTcHN1OFhzT3F2RjFNTTRFc1lFU3F0QlU0NHZzZnNXX0o2RVF6S0dRcV8yVW9fekItNnZxOUFxcklKN0s5VjlsZks4a2FKdjNhZVpN?oc=5",
+      "published": "2026-12-27T22:52:26+00:00",
+      "source": {
+        "name": "El Comercio",
+        "url": "https://www.elcomercio.com"
       }
     },
     {
@@ -624,16 +614,6 @@
       }
     },
     {
-      "id": "25fff2bf90dd",
-      "title": "Falsos medicamentos - Comunidad de Madrid |",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56YmN6RmpNdGhrUFBoRTAzTGhJSWNjVmJXVnQ3QUdiaGJ4cWVzTWRnZXRVVFEycU5FVWhIcERPZ19faWppSU1Jbk9qRzJ0WlVwUnpJc1Bxa3NjSjBibjhQS1RRVm0?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
-      "source": {
-        "name": "Comunidad de Madrid |",
-        "url": "https://www.comunidad.madrid"
-      }
-    },
-    {
       "id": "1cb6d46d607f",
       "title": "Plan de Choque en Salud: así funcionará el seguimiento a más de un millón de pacientes con atenciones pendientes - MinSalud",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUmh4SHZ3aDFmUjI4X2IzWEVfTEpKWHdvQ1BEbU5vRy1ZN0RqSkNLRXNoZi14UWF6dGdaeDBKSzlKTVM1V0hDaDZGdEx6QXItN3RKUnB0eThTUFRhcU9Na3VLR3g0SUFKOFl3SDlfSTVZek8zdTl2S3NnMzQtM2l6cEpCYS1kclc0TmpRa3dTT3Z0MFpfb2k0Z29fSExwcVJ3NWFZZkpSNGRGZkZtaHFodlZ0VkM1Q1RFVFk4bWotZ3I0SktaSG1BM3NocXdOcXo1Y2pCMjhHeEloeGdoSlV6QVNsMHFjVXJ3NHNUYVMzeHV2TEpGc0l0b3FNRUxYdU0wMUZfQ3JYdHFZZ1FMMkhOLW9WbzhsRkh0?oc=5",
@@ -644,13 +624,13 @@
       }
     },
     {
-      "id": "3b73f0fbb363",
-      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién - CardioTeca",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5",
-      "published": "2026-12-12T08:00:00+00:00",
+      "id": "25fff2bf90dd",
+      "title": "Falsos medicamentos - Comunidad de Madrid |",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56YmN6RmpNdGhrUFBoRTAzTGhJSWNjVmJXVnQ3QUdiaGJ4cWVzTWRnZXRVVFEycU5FVWhIcERPZ19faWppSU1Jbk9qRzJ0WlVwUnpJc1Bxa3NjSjBibjhQS1RRVm0?oc=5",
+      "published": "2026-12-17T08:00:00+00:00",
       "source": {
-        "name": "CardioTeca",
-        "url": "https://www.cardioteca.com"
+        "name": "Comunidad de Madrid |",
+        "url": "https://www.comunidad.madrid"
       }
     },
     {
@@ -661,6 +641,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "3b73f0fbb363",
+      "title": "Medicamentos para la diabetes tipo 2 que protegen el corazón y el riñón: cuáles son y para quién - CardioTeca",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeXJ5bVdsSWVSUjF2MFRMNTBtdTZ0eW5NdV9QRWVxVHIza1V5MmMzQ3dIZE9wSkxnSkNNNWNWaXIwdVplYWozT0xEV0pxcEFFcXRMTzhTdXNMSFllUmZGM2hxN0pGZm5FTHRITHZsQ2hiXzhfbktmLUhLbVhFQk11NjVISEt6V1pubTh4VC1ZRTVwQkxpUGZGRGNKNXV3VHNQamo4QmNzdlViMUox?oc=5",
+      "published": "2026-12-12T08:00:00+00:00",
+      "source": {
+        "name": "CardioTeca",
+        "url": "https://www.cardioteca.com"
       }
     },
     {
@@ -824,16 +814,6 @@
       }
     },
     {
-      "id": "9df2cc8451ca",
-      "title": "La caída de la competitividad europea en la investigación del cáncer amenaza el acceso a los futuros fármacos - El Español",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5",
-      "published": "2026-12-28T04:00:00+00:00",
-      "source": {
-        "name": "El Español",
-        "url": "https://www.elespanol.com"
-      }
-    },
-    {
       "id": "d4e66a365a33",
       "title": "Argentina modifica competencias de Salud con el decreto - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qRThzeHpCcHg1Q1BlZVU5bjc5b1hVWHA5MlpfZnp6N2JPRFBvZkQ4Sl9jVWdubHN4SVZjQ282Nlg5U0czbmlsaHhoVk1TdFQxNGlUYVhoNDgwNE50c3ZlYTBwZUdicXVvRC1YZmY0M0Y4MnI0OVBQNkthYlE?oc=5",
@@ -854,16 +834,6 @@
       }
     },
     {
-      "id": "efb18a7acfdc",
-      "title": "Medicamentos falsificados: una amenaza para la salud que también se extiende a internet - Sigüenza Comunica",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWFTT0cyNGJtOFA4ZVRNd3pRWmVQcVpyMThDeXM4VHJsTmdjN3NuWW9LdGFxTVlqX01fa01LRUk3bEFfODl3UjdvQVR4XzIzWl9Mek9oWFVhTEc1SWFIV2oxVFZITFlBRnI3ckI0T3lUemFERXBuSFhEYXZCWk9zR2xYY1B3NlhQWlVsRy1NaHFoS2JQLXFoX29TbjZOOHN4RG9sOWhJY0ZUMi1UdTVrakpHNFJaWEk?oc=5",
-      "published": "2026-12-27T15:48:01+00:00",
-      "source": {
-        "name": "Sigüenza Comunica",
-        "url": "https://siguenzacomunica.com"
-      }
-    },
-    {
       "id": "c3504585ee8e",
       "title": "Propuesta de salud de Cepeda pone el foco en EPS, medicamentos y atención urgente - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoUi12OF9FN2x1TVRrdV9fOFI5QWhjdlE4VDRGdXRSQUFwMkRucFkxdXl2aWhFdk1GdnJXal9hOWotS3ltVmRHVUtCM21GTEIxejh1Y0NybkpDNWl4cDZhR3NOUndkOTNYRjhOc19B?oc=5",
@@ -871,6 +841,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "9df2cc8451ca",
+      "title": "La caída de la competitividad europea en la investigación del cáncer amenaza el acceso a los futuros fármacos - El Español",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5",
+      "published": "2026-12-28T04:00:00+00:00",
+      "source": {
+        "name": "El Español",
+        "url": "https://www.elespanol.com"
       }
     },
     {
@@ -911,6 +891,16 @@
       "source": {
         "name": "Pontificia Universidad Javeriana Cali",
         "url": "https://www.javerianacali.edu.co"
+      }
+    },
+    {
+      "id": "efb18a7acfdc",
+      "title": "Medicamentos falsificados: una amenaza para la salud que también se extiende a internet - Sigüenza Comunica",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWFTT0cyNGJtOFA4ZVRNd3pRWmVQcVpyMThDeXM4VHJsTmdjN3NuWW9LdGFxTVlqX01fa01LRUk3bEFfODl3UjdvQVR4XzIzWl9Mek9oWFVhTEc1SWFIV2oxVFZITFlBRnI3ckI0T3lUemFERXBuSFhEYXZCWk9zR2xYY1B3NlhQWlVsRy1NaHFoS2JQLXFoX29TbjZOOHN4RG9sOWhJY0ZUMi1UdTVrakpHNFJaWEk?oc=5",
+      "published": "2026-12-27T15:48:01+00:00",
+      "source": {
+        "name": "Sigüenza Comunica",
+        "url": "https://siguenzacomunica.com"
       }
     },
     {
@@ -984,6 +974,16 @@
       }
     },
     {
+      "id": "38eb231066fa",
+      "title": "Encuesta golpea a las EPS intervenidas: más negaciones, más gasto y menos medicamentos completos - consultorsalud",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vLV95VmxOMzRMeTNPSnRKcHNMcS1ERFdQM1hhN0hPZzlmYUU5YmMtbGJoVG9EVnJzc1VCQ2J2cFhXU1RNVGJBa2FCRjNvWk9jOXhHNHZRNHRqVWxIZjUySFFpYnVLZ3lsdXRxNmJxaldVQlotMFE5Zg?oc=5",
+      "published": "2026-06-22T07:00:00+00:00",
+      "source": {
+        "name": "consultorsalud",
+        "url": "https://consultorsalud.com"
+      }
+    },
+    {
       "id": "e1af737f56c1",
       "title": "Pill.ar, startup cordobesa de fármacos 3D: 500 pacientes - El Ecosistema Startup",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVg2X2Q4bDhkaVp3Z3ZlaGFXTzV6YjRkVVJhZ0JEZDdlZThhTXRBZlFuWloyaHZBSWgzNmJNVHM1dW9FRkt1Y0pIdkNUZVpNVGNjMWMxNGNReEhmUDgtbEZvUEZRUWFlWFdfSHNuLUZORFlmZDdmcHBIelVjVDhHZkFqT1QxaENONk85S1BB?oc=5",
@@ -994,13 +994,13 @@
       }
     },
     {
-      "id": "38eb231066fa",
-      "title": "Encuesta golpea a las EPS intervenidas: más negaciones, más gasto y menos medicamentos completos - consultorsalud",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vLV95VmxOMzRMeTNPSnRKcHNMcS1ERFdQM1hhN0hPZzlmYUU5YmMtbGJoVG9EVnJzc1VCQ2J2cFhXU1RNVGJBa2FCRjNvWk9jOXhHNHZRNHRqVWxIZjUySFFpYnVLZ3lsdXRxNmJxaldVQlotMFE5Zg?oc=5",
-      "published": "2026-06-22T07:00:00+00:00",
+      "id": "c468c4011198",
+      "title": "Asocapitales presenta primera radiografía territorial de la salud: las 31 ciudades capitales reportan riesgos altos o críticos para la continuidad del sistema - Asocapitales",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTW12akFzZnVlbFFpaldwd2ZDODh2S051a3lSMmdSUk5Cdm5VZ1JVcDBzTmNoeFFVVGlfeUVrQU5KSWFBc09Vc3NjdUhlcThmcEptWXk0Qk1QN1dmRVF0X05MVFEwVTRSanZEZG1TcXlFem05dUNuQkF0bkdKTUdta1NfMW5iM213UE5XSFk0WjZiS2oyYUlwMHllaEVRSm5vMWNack9EME56UXJaRC1xRmdPUDBHaE04cjVZeXJVam5wZzA?oc=5",
+      "published": "2026-10-02T07:00:00+00:00",
       "source": {
-        "name": "consultorsalud",
-        "url": "https://consultorsalud.com"
+        "name": "Asocapitales",
+        "url": "https://www.asocapitales.co"
       }
     }
   ]

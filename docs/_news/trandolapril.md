@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>18 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>20 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (20)
+
+### [Marta Cobo, cardióloga: la hinchazón de los tobillos puede ser una señal de insuficiencia cardíaca si va acompañada de falta de aire o de dificultad para respirar al acostarse](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUlp5ZWFXRGtUa2s2VGxDd2xhajZUamozc1k4V1JHc0dVaU53QzlIZ29aRjlGNE1SYlJfRXZRSjJMVGxCcVJsSjdVMkQ0TXFxOXRPWFhLd0tNOW5wcm5lY2ItX0V4cVY4RG5TbmNjdFhwV3dsS2U0VkdxcVowSWYtZWxpZlNBSXA3eVVHZ2VyQ2poWTR5aldIRnhsN3JrQVhZQW5kT1paUHJ3SlFKOHl6NlV5U2VvM0o5NkhLVG5lRTdsc09oQXVoSW5oNFFJeW01dEpHcjgwWUNJNWpTamYzRDVROXhseUFOc0tvdFdOdkpCd2U0M3lKS0Q4Z1lfblFXNnhOWDJqSdIBjAJBVV95cUxQM2ZncGc5MGRsc09XQmRhOHd4YkFCcnpXYUtwVlhCQTRDZUYzck83TEljN1QzV1dETnQ0ZlM4eEF2MXFGODVZWElpMzJhcGpEZXBhVk1wUXdTWUdHbEpXTHVEeEIwLWlreElkMlUzSUsyaUNxc2Q1Sjd4MjkyS21ObER1Wm5GdVcydUdvNFVhbC1OaERQUkhFSE91ZlBEcWxrZ2kzWlZxQjVWaEt3SDM2dUNtVHkyV015TjRreE5rZGJsem9mMlh3Smt0RWJfT0tXRHdySVFtZGo3a3FpaUlhX2MzSmQ2dmFGaldKRXhyOTAtLTF4ZzZXNHJOZWlEWlVmYkVZNUNHLTJkWjNx?oc=5)
+
+2026-12-26 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Vitónica](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUlp5ZWFXRGtUa2s2VGxDd2xhajZUamozc1k4V1JHc0dVaU53QzlIZ29aRjlGNE1SYlJfRXZRSjJMVGxCcVJsSjdVMkQ0TXFxOXRPWFhLd0tNOW5wcm5lY2ItX0V4cVY4RG5TbmNjdFhwV3dsS2U0VkdxcVowSWYtZWxpZlNBSXA3eVVHZ2VyQ2poWTR5aldIRnhsN3JrQVhZQW5kT1paUHJ3SlFKOHl6NlV5U2VvM0o5NkhLVG5lRTdsc09oQXVoSW5oNFFJeW01dEpHcjgwWUNJNWpTamYzRDVROXhseUFOc0tvdFdOdkpCd2U0M3lKS0Q4Z1lfblFXNnhOWDJqSdIBjAJBVV95cUxQM2ZncGc5MGRsc09XQmRhOHd4YkFCcnpXYUtwVlhCQTRDZUYzck83TEljN1QzV1dETnQ0ZlM4eEF2MXFGODVZWElpMzJhcGpEZXBhVk1wUXdTWUdHbEpXTHVEeEIwLWlreElkMlUzSUsyaUNxc2Q1Sjd4MjkyS21ObER1Wm5GdVcydUdvNFVhbC1OaERQUkhFSE91ZlBEcWxrZ2kzWlZxQjVWaEt3SDM2dUNtVHkyV015TjRreE5rZGJsem9mMlh3Smt0RWJfT0tXRHdySVFtZGo3a3FpaUlhX2MzSmQ2dmFGaldKRXhyOTAtLTF4ZzZXNHJOZWlEWlVmYkVZNUNHLTJkWjNx?oc=5)
+
+---
+
+### [La advertencia de una cardióloga sobre los tobillos hinchados: cuándo pueden indicar insuficiencia cardíaca](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVNsSFYxbTZDTENFT0xXSGdacEsxSmozaGhybHk4a3RxeGV2eEJBOUI2MXUxMXFadWYycU90ZXBfQjhEZnZBZ0dQSy1CMV9lYUZrYnZxVHJwdnhLYXNWLWM5UnRTUGNEc1FuOTB6SjhVUjhfUTJ2SV95cmw2emhLT0ZrRGRnWTA5bXdzMDRDM1EycmR2YzJLWkpCMjNTRjkzdXNYX25BUjJvYlhlNVZNNlcyNjZTcFVjT3FMUE1NdGdVeEotYW130gHMAUFVX3lxTFA4U2M0VHJ6ZXQwU25XZXNETXB4LWpEXzBmV3FEb25yY2FSOUVuQmxkMm5KcWFjQzd4TUNZMmp2QjZUOTNwOU1JTndKMlktaDlReDh3ajhuNklIMUdnSTVyUHhFbzJ1UlVYbWQ0bmdPdjhqdG1UY2VCaTc0amU3a1JKdzNZMnEyd2dRc20zcHZKVXJya0ljU2JMU1BVMFFwQW1EOVZYbUJQMTJFNlZNVFcxbUlPXzdacjdQdGpHd2N1NjdZNnJERlNwTmFMZg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVNsSFYxbTZDTENFT0xXSGdacEsxSmozaGhybHk4a3RxeGV2eEJBOUI2MXUxMXFadWYycU90ZXBfQjhEZnZBZ0dQSy1CMV9lYUZrYnZxVHJwdnhLYXNWLWM5UnRTUGNEc1FuOTB6SjhVUjhfUTJ2SV95cmw2emhLT0ZrRGRnWTA5bXdzMDRDM1EycmR2YzJLWkpCMjNTRjkzdXNYX25BUjJvYlhlNVZNNlcyNjZTcFVjT3FMUE1NdGdVeEotYW130gHMAUFVX3lxTFA4U2M0VHJ6ZXQwU25XZXNETXB4LWpEXzBmV3FEb25yY2FSOUVuQmxkMm5KcWFjQzd4TUNZMmp2QjZUOTNwOU1JTndKMlktaDlReDh3ajhuNklIMUdnSTVyUHhFbzJ1UlVYbWQ0bmdPdjhqdG1UY2VCaTc0amU3a1JKdzNZMnEyd2dRc20zcHZKVXJya0ljU2JMU1BVMFFwQW1EOVZYbUJQMTJFNlZNVFcxbUlPXzdacjdQdGpHd2N1NjdZNnJERlNwTmFMZg?oc=5)
+
+---
 
 ### [Hipertensión, arritmias e insuficiencia cardíaca: cómo afecta el calor extremo al corazón - La Nueva Radio Suárez](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT0M0ZklBOHhxNDRxRXdyRlY4QWRpMUVKUU54UWFNQkFCdWRrVjVhS1VBUXFnT0tTc1FFUjRJMFBWbFFaWHhSaEFWV2M0U1dRSTZsMTA4N3NxSFhBelhHU2hLTzU5eU5lQ3NfNEROczg3ZzA5R1k2NGRUakpaX3luVzV4RXZ3dXVYNTJwVjdxc3ppSUYyMTRNWWFIYk5QMWxzLTZoOHBsZDBDcFUtcHFKTUdadWJpOG5yWi1xSHZMMzlRczg2R0VvSnRTRThYSWhIaHEteDR6YmEyUQ?oc=5)
 

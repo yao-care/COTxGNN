@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifampicin. 10 indicaciones predichas."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifampicin?">
-<strong>Rifampicin</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifampicin</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Rifampicin con las �
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Desarrollan un nuevo test para detectar el virus de la inmunodeficiencia felina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">inmunodeficiencia felina</span>
+
+<span class="news-basis">Relación: “inmunodeficiencia felina” → indicación predicha «Síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)» (L5)</span>
+
+Fuente: [Perfil](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
+
+---
 
 ### [Piura: conjuntivitis aumenta por calor y polvo, advierte oftalmólogo - Noticias Piura 3.0](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5)
 

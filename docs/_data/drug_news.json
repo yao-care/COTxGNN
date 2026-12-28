@@ -1,4 +1,16 @@
 {
+  "/drugs/abacavir/": [
+    {
+      "url": "/news/abacavir/",
+      "title": "Noticias sobre Abacavir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/abatacept/": [
     {
       "url": "/news/abatacept/",
@@ -406,6 +418,18 @@
       "count": 2
     }
   ],
+  "/drugs/atazanavir/": [
+    {
+      "url": "/news/atazanavir/",
+      "title": "Noticias sobre Atazanavir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/atorvastatina/": [
     {
       "url": "/news/atorvastatina/",
@@ -693,12 +717,17 @@
     {
       "url": "/news/busulfan/",
       "title": "Noticias sobre Busulfan",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/myelodysplastic-syndrome/",
       "title": "Noticias sobre síndromes mielodisplásicos (myelodysplastic syndrome)",
       "count": 2
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/cabazitaxel/": [
@@ -1222,6 +1251,18 @@
       "count": 1
     }
   ],
+  "/drugs/cobicistat/": [
+    {
+      "url": "/news/cobicistat/",
+      "title": "Noticias sobre Cobicistat",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/cobimetinib/": [
     {
       "url": "/news/cobimetinib/",
@@ -1333,6 +1374,18 @@
       "url": "/news/gout/",
       "title": "Noticias sobre Gota (gout)",
       "count": 50
+    }
+  ],
+  "/drugs/darunavir/": [
+    {
+      "url": "/news/darunavir/",
+      "title": "Noticias sobre Darunavir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -1594,11 +1647,47 @@
       "count": 2
     }
   ],
+  "/drugs/dolutegravir/": [
+    {
+      "url": "/news/dolutegravir/",
+      "title": "Noticias sobre Dolutegravir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/doravirina/": [
+    {
+      "url": "/news/doravirina/",
+      "title": "Noticias sobre Doravirina",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/doravirine/": [
+    {
+      "url": "/news/doravirine/",
+      "title": "Noticias sobre Doravirine",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/dorzolamida/": [
     {
       "url": "/news/dorzolamida/",
       "title": "Noticias sobre Dorzolamida",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
@@ -1608,7 +1697,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1620,7 +1709,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "Noticias sobre Dorzolamide",
-      "count": 35
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
@@ -1630,7 +1719,7 @@
     {
       "url": "/news/respiratory-failure/",
       "title": "Noticias sobre insuficiencia respiratoria (respiratory failure)",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/congestive-heart-failure/",
@@ -1697,7 +1786,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre accidente cerebrovascular (stroke)",
+      "title": "Noticias sobre ictus (stroke)",
       "count": 50
     }
   ],
@@ -1725,6 +1814,30 @@
       "count": 8
     }
   ],
+  "/drugs/efavirenz/": [
+    {
+      "url": "/news/efavirenz/",
+      "title": "Noticias sobre Efavirenz",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/elvitegravir/": [
+    {
+      "url": "/news/elvitegravir/",
+      "title": "Noticias sobre Elvitegravir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/emicizumab/": [
     {
       "url": "/news/emicizumab/",
@@ -1734,6 +1847,30 @@
     {
       "url": "/news/thrombotic-thrombocytopenic-purpura/",
       "title": "Noticias sobre púrpura trombocitopénica trombótica (thrombotic thrombocytopenic purpura)",
+      "count": 1
+    }
+  ],
+  "/drugs/emtricitabina/": [
+    {
+      "url": "/news/emtricitabina/",
+      "title": "Noticias sobre Emtricitabina",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/emtricitabine/": [
+    {
+      "url": "/news/emtricitabine/",
+      "title": "Noticias sobre Emtricitabine",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
       "count": 1
     }
   ],
@@ -1775,12 +1912,17 @@
     {
       "url": "/news/entecavir/",
       "title": "Noticias sobre Entecavir",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
       "title": "Noticias sobre hepatitis C (hepatitis c virus infection)",
       "count": 15
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -1907,6 +2049,30 @@
       "url": "/news/benign-prostatic-hyperplasia/",
       "title": "Noticias sobre agrandamiento de la próstata (benign prostatic hyperplasia)",
       "count": 2
+    }
+  ],
+  "/drugs/etravirina/": [
+    {
+      "url": "/news/etravirina/",
+      "title": "Noticias sobre Etravirina",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/etravirine/": [
+    {
+      "url": "/news/etravirine/",
+      "title": "Noticias sobre Etravirine",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/everolimus/": [
@@ -2124,6 +2290,30 @@
       "count": 3
     }
   ],
+  "/drugs/flutamida/": [
+    {
+      "url": "/news/flutamida/",
+      "title": "Noticias sobre Flutamida",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/flutamide/": [
+    {
+      "url": "/news/flutamide/",
+      "title": "Noticias sobre Flutamide",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/fluvoxamine/": [
     {
       "url": "/news/fluvoxamine/",
@@ -2146,6 +2336,16 @@
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 18
+    },
+    {
+      "url": "/news/fulvestrant/",
+      "title": "Noticias sobre Fulvestrant",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -2582,6 +2782,18 @@
       "count": 3
     }
   ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/lamivudine/",
+      "title": "Noticias sobre Lamivudine",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/lamotrigine/": [
     {
       "url": "/news/lamotrigine/",
@@ -2727,6 +2939,18 @@
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
       "count": 6
+    }
+  ],
+  "/drugs/lopinavir/": [
+    {
+      "url": "/news/lopinavir/",
+      "title": "Noticias sobre Lopinavir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/lubiprostone/": [
@@ -3596,6 +3820,18 @@
       "count": 1
     }
   ],
+  "/drugs/pitavastatin/": [
+    {
+      "url": "/news/pitavastatin/",
+      "title": "Noticias sobre Pitavastatin",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/plerixafor/": [
     {
       "url": "/news/plerixafor/",
@@ -3645,6 +3881,18 @@
       "url": "/news/pulmonary-hypertension/",
       "title": "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)",
       "count": 7
+    }
+  ],
+  "/drugs/pravastatin/": [
+    {
+      "url": "/news/pravastatin/",
+      "title": "Noticias sobre Pravastatin",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/prednisolona/": [
@@ -3834,6 +4082,18 @@
       "count": 1
     }
   ],
+  "/drugs/raltegravir/": [
+    {
+      "url": "/news/raltegravir/",
+      "title": "Noticias sobre Raltegravir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/ramipril/": [
     {
       "url": "/news/ramipril/",
@@ -3920,7 +4180,7 @@
     {
       "url": "/news/rifabutin/",
       "title": "Noticias sobre Rifabutin",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/leprosy/",
@@ -3936,6 +4196,11 @@
       "url": "/news/sclerosing-cholangitis/",
       "title": "Noticias sobre Colangitis esclerosante (sclerosing cholangitis)",
       "count": 2
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/rifampicin/": [
@@ -3947,12 +4212,17 @@
     {
       "url": "/news/rifampicin/",
       "title": "Noticias sobre Rifampicin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/conjunctivitis/",
       "title": "Noticias sobre Conjuntivitis (conjunctivitis)",
       "count": 6
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/rifapentina/": [
@@ -3988,6 +4258,18 @@
     {
       "url": "/news/oral-candidiasis/",
       "title": "Noticias sobre muguet (oral candidiasis)",
+      "count": 1
+    }
+  ],
+  "/drugs/rilpivirine/": [
+    {
+      "url": "/news/rilpivirine/",
+      "title": "Noticias sobre Rilpivirine",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
       "count": 1
     }
   ],
@@ -4031,6 +4313,18 @@
     {
       "url": "/news/phelan-mcdermid-syndrome/",
       "title": "Noticias sobre síndrome de Phelan-McDermid (phelan-mcdermid syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/ritonavir/": [
+    {
+      "url": "/news/ritonavir/",
+      "title": "Noticias sobre Ritonavir",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
       "count": 1
     }
   ],
@@ -4578,12 +4872,12 @@
     {
       "url": "/news/trandolapril/",
       "title": "Noticias sobre Trandolapril",
-      "count": 18
+      "count": 20
     },
     {
       "url": "/news/heart-disease/",
       "title": "Noticias sobre insuficiencia cardíaca (heart disease)",
-      "count": 18
+      "count": 20
     }
   ],
   "/drugs/trastuzumab/": [
@@ -4734,12 +5028,17 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Noticias sobre Velpatasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
       "count": 5
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     },
     {
       "url": "/news/hepatitis-a-virus-infection/",
@@ -4830,6 +5129,30 @@
       "url": "/news/myeloid-leukemia/",
       "title": "Noticias sobre Leucemia mieloide (myeloid leukemia)",
       "count": 24
+    }
+  ],
+  "/drugs/zidovudina/": [
+    {
+      "url": "/news/zidovudina/",
+      "title": "Noticias sobre Zidovudina",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/zidovudine/": [
+    {
+      "url": "/news/zidovudine/",
+      "title": "Noticias sobre Zidovudine",
+      "count": 1
+    },
+    {
+      "url": "/news/feline-acquired-immunodeficiency-syndrome/",
+      "title": "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)",
+      "count": 1
     }
   ],
   "/drugs/ziprasidone/": [

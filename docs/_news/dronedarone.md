@@ -43,6 +43,86 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 
 ## Noticias relacionadas (50)
 
+### [Ara Malikian: "Le dio un ictus al director y tuve que subir a hacer el paripé y dirigir la ópera 'Carmen'" - El Periódico de Aragón](https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlRLTFMxdHpnQmc5UWd4UVVDcGtodk9XUVhJcDlTdnRqQmhxNXZCeDVUcGZRdHRLcmJnX2ZwYy1CNTRhM3hqMjVrY1R2NHFtVDBOcXBrdFJjaDlrd2xsWVBpWjZseWhubkVpZloxeDZDekpSZEVBc0x3MzJibGpxR2JXUHUzdGU4UnI3LUo0Ymd3T0VzTi1hRmhPM1BFNnEwMGdtbUhVeU5Bbi1TRHBoUjRPSk15SUFQNThxY2dEVDhjc0p6YnJGSXJERFZ3ZGlJUVFwMExzWFI4TWtoeV9LTGx4ZU5mRjA1bmFLTnNsSWd2UWZLZWFTQmNaREtsdFBF0gGGAkFVX3lxTFBFdnU1WUF6NDNoOHZ5c1Jpa1N5ampoMExtTDF6V2twRXlYcFA1OG9FMi1HaGdJQVdXVlVobnJUdlFfMC1nSjdiNlhkM1NFQ2gyMjJQaUItaXZiNFE3X2prdm1jdHBaaEZqRktCVlFral9INVQ0OHVHZS1mOXB1YXNJNFJMRXRnQ2ZMQzRUZl9XNV81Xy1RY05DSWRPbEFfVGZGelZWOE5ZTERCX2QwNnhFcS1VOWZ1dmpra24yS21xMHNiV3UxcUdjYU1RZzQtOVU5QTc4TXBjbnRfRlBWNm9LeTg5a3VZRmhSdnFldzNwdURuRFd0aHZvN3dJZEdaTy1KNlhBVEE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [El Periódico de Aragón](https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlRLTFMxdHpnQmc5UWd4UVVDcGtodk9XUVhJcDlTdnRqQmhxNXZCeDVUcGZRdHRLcmJnX2ZwYy1CNTRhM3hqMjVrY1R2NHFtVDBOcXBrdFJjaDlrd2xsWVBpWjZseWhubkVpZloxeDZDekpSZEVBc0x3MzJibGpxR2JXUHUzdGU4UnI3LUo0Ymd3T0VzTi1hRmhPM1BFNnEwMGdtbUhVeU5Bbi1TRHBoUjRPSk15SUFQNThxY2dEVDhjc0p6YnJGSXJERFZ3ZGlJUVFwMExzWFI4TWtoeV9LTGx4ZU5mRjA1bmFLTnNsSWd2UWZLZWFTQmNaREtsdFBF0gGGAkFVX3lxTFBFdnU1WUF6NDNoOHZ5c1Jpa1N5ampoMExtTDF6V2twRXlYcFA1OG9FMi1HaGdJQVdXVlVobnJUdlFfMC1nSjdiNlhkM1NFQ2gyMjJQaUItaXZiNFE3X2prdm1jdHBaaEZqRktCVlFral9INVQ0OHVHZS1mOXB1YXNJNFJMRXRnQ2ZMQzRUZl9XNV81Xy1RY05DSWRPbEFfVGZGelZWOE5ZTERCX2QwNnhFcS1VOWZ1dmpra24yS21xMHNiV3UxcUdjYU1RZzQtOVU5QTc4TXBjbnRfRlBWNm9LeTg5a3VZRmhSdnFldzNwdURuRFd0aHZvN3dJZEdaTy1KNlhBVEE?oc=5)
+
+---
+
+### [RoboKinetics: rehabilitación del ictus con robótica isocinética - Revista Emprendedores](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wU2QxaTNHLS15NkY3V0JyT2M5TEctc0dfck1fUlVFN1FXbDY4NFRYNi1EU09TZGVTUEVvSnZrbV83UFFncl8xTkxEUDRmWTBsNVVCblUwVVJ0X2JXUHMzakxlUS1oNmxFYThocw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Revista Emprendedores](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wU2QxaTNHLS15NkY3V0JyT2M5TEctc0dfck1fUlVFN1FXbDY4NFRYNi1EU09TZGVTUEVvSnZrbV83UFFncl8xTkxEUDRmWTBsNVVCblUwVVJ0X2JXUHMzakxlUS1oNmxFYThocw?oc=5)
+
+---
+
+### [Un conductor de autobús sufre un derrame cerebral y recibe 50 minutos de atención de emergencia durante la "hora dorada".](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFd5bzl2QldsdmtQYnEzMGRtdjNlUEpyTzY1YkdqRGFvS0w4aF9QWlZNVzdvMnNCeHVGY1BnbVk4VEFPZy1RSzEwNWNIangxZ1dCOVlpcnpIdll3Zl9pVTJqM0hacDdXSF9MU3B0S241OWs0NHc4WUVmSmZPZ3lSMnFKbzloQUhURXpHXzUyQQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFd5bzl2QldsdmtQYnEzMGRtdjNlUEpyTzY1YkdqRGFvS0w4aF9QWlZNVzdvMnNCeHVGY1BnbVk4VEFPZy1RSzEwNWNIangxZ1dCOVlpcnpIdll3Zl9pVTJqM0hacDdXSF9MU3B0S241OWs0NHc4WUVmSmZPZ3lSMnFKbzloQUhURXpHXzUyQQ?oc=5)
+
+---
+
+### [Cómo reconocer un ictus: el sencillo acrónimo que recuerda sus síntomas - El Debate](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2M2alNTVU5uUHliTHFjQXpDd0RuVXgxY3FoVEZSUmZ6QkNXbXNTNUJQVVdTVnB1VjNyR1RESDhqVkJDd0lOTXhXUk5wQ05aV2RkbHVYZjlPZ2R5OXBnLS1oNG00ZWh4YVZpWXZ1RFVYRkRkMXpiWTgwalhjWGVoZE9ROTZTRGtIczd6M0IzLVFhSklfVjh0TlFvVFUtd1lESXBwaXBYRDJJOHRUR0dhODRYQmZneW5iQ2RaVlk2X3dibEJ50gHKAUFVX3lxTE5zdWlmQ0dvX2tQSG1tTDhBSi1tTTdYWC1xQ19fSVU4T2VvdkptLWRVcDFQeGZGcFpIOGdwY1NzVFBlYy1fX1Q3U2pET0l0MU91a01WWDdQTWZ5RE5jbnhpSldVak9wTnd5MzItdmtDeGVxUXRRREx1eXZWcmxJRjZnWXNvcm12Nkx5VWNMQzRRVDB4Q3dQYjRnSll2QjdJcnYtcFJGYXVGQU1JOXc3ZXFTRTMwYkFVcVUyMVRHZjFqemE3aHExWmlhY0E?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [El Debate](https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ2M2alNTVU5uUHliTHFjQXpDd0RuVXgxY3FoVEZSUmZ6QkNXbXNTNUJQVVdTVnB1VjNyR1RESDhqVkJDd0lOTXhXUk5wQ05aV2RkbHVYZjlPZ2R5OXBnLS1oNG00ZWh4YVZpWXZ1RFVYRkRkMXpiWTgwalhjWGVoZE9ROTZTRGtIczd6M0IzLVFhSklfVjh0TlFvVFUtd1lESXBwaXBYRDJJOHRUR0dhODRYQmZneW5iQ2RaVlk2X3dibEJ50gHKAUFVX3lxTE5zdWlmQ0dvX2tQSG1tTDhBSi1tTTdYWC1xQ19fSVU4T2VvdkptLWRVcDFQeGZGcFpIOGdwY1NzVFBlYy1fX1Q3U2pET0l0MU91a01WWDdQTWZ5RE5jbnhpSldVak9wTnd5MzItdmtDeGVxUXRRREx1eXZWcmxJRjZnWXNvcm12Nkx5VWNMQzRRVDB4Q3dQYjRnSll2QjdJcnYtcFJGYXVGQU1JOXc3ZXFTRTMwYkFVcVUyMVRHZjFqemE3aHExWmlhY0E?oc=5)
+
+---
+
+### [El autobús trasladó al hombre que sufrió un derrame cerebral a la sala de urgencias.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVFTaFgxZTQ2LW8wQV9zWGZaZm1GWGFIb1hSUHpJRHREUjNTWk5zVGtERTZISk9oUVpDSmRsWGFSUHREUXRNQU9yNTNreTZTNTJ6MDRzY245RXBDeUR0Ml96SzJsQnJEZXpnUzlCa0NSb0plSC1mUzBvNVhPZzJudTRxLVJ4Wllt?oc=5)
+
+2026-12-28 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeVFTaFgxZTQ2LW8wQV9zWGZaZm1GWGFIb1hSUHpJRHREUjNTWk5zVGtERTZISk9oUVpDSmRsWGFSUHREUXRNQU9yNTNreTZTNTJ6MDRzY245RXBDeUR0Ml96SzJsQnJEZXpnUzlCa0NSb0plSC1mUzBvNVhPZzJudTRxLVJ4Wllt?oc=5)
+
+---
+
+### [Aumento de los casos de ictus durante los periodos de frío intenso.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkw5Rkh1UkdNNXkxZHZkR2h4SUd0TE1KR1Rqc24wZHRkbHZQNTMxV0U5di1nek1PcTdka3ctWGpBdUpRaHlSSmpwd0lFeVU0X1FOZGxFb09yRGNWbFYzZURqSUllOTlaTHgyZWltMWs3dUp4anNvSGw1SW5Ca0owWFJVTQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkw5Rkh1UkdNNXkxZHZkR2h4SUd0TE1KR1Rqc24wZHRkbHZQNTMxV0U5di1nek1PcTdka3ctWGpBdUpRaHlSSmpwd0lFeVU0X1FOZGxFb09yRGNWbFYzZURqSUllOTlaTHgyZWltMWs3dUp4anNvSGw1SW5Ca0owWFJVTQ?oc=5)
+
+---
+
+### [El SAMU 061 logra por cuarto año consecutivo una distinción internacional en la atención prehospitalaria del ictus - Periódico de Ibiza y Formentera](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMmdFYUNuUHFwV0VVa09lLUFnMlJFd3Bob0dlSXRqUWNTNEV5NFd3WjZVSXRUbUVoS0NxNHhkdW9MWnVyWC1iSFlIOERCY0ZmWVVjOFFpMVl6NEcwTFdkb05IMzkxX1VYazV1eENJY1h5Rm1OUzE3Z0hpTENoRlAtWHI1SXpPMVJ3R2hQWmxpSnFuQ0l1WUdleTlkU1VXWXZwb1pmUENrcGZrUmxzbU1nNXpuUE50N1I2SHlBUlpKZHNtN1JwaTd6RHhPVlAtSUZHYUl1ZmpBcm51SXBCMC1XUFFmbDkzamNiMEF3Zk5OU09VM0U3Yk13bGh1c3VVVUNaalVMZTF30gGGAkFVX3lxTE9fUnJJMXNBT0xGQ2hnQUhNam5HaUY0bW9XY2NEM0kzcTBvenh4MEp4c2ZoeFhNSTF2UDUzYUlsRHBiaHc2NUV5aGUtU0p1VXdIdEdGWWpzbS0yMmljeWtZbk5qTTMzNklCMktQU0lUNWpuSFZjQVVDMmdRSFRXWkdEajgxeGFWeGFkWjB4dTRVWjJmZVJJWG9NcVVmNnZlbFplcVNtZEJZSS1LQzVIT3p2SWxDYVdmb3FIdHVfS21fcnBSMnZGQklYaFdoRkRldWx0ZXRyTnJGN2Z3WkVQYWRHSFVCQmZGT29wVmNqeVBZR2lEWW1xMjQ4T3FzSUg1dEYtLVhUSEE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Periódico de Ibiza y Formentera](https://news.google.com/rss/articles/CBMihgJBVV95cUxQMmdFYUNuUHFwV0VVa09lLUFnMlJFd3Bob0dlSXRqUWNTNEV5NFd3WjZVSXRUbUVoS0NxNHhkdW9MWnVyWC1iSFlIOERCY0ZmWVVjOFFpMVl6NEcwTFdkb05IMzkxX1VYazV1eENJY1h5Rm1OUzE3Z0hpTENoRlAtWHI1SXpPMVJ3R2hQWmxpSnFuQ0l1WUdleTlkU1VXWXZwb1pmUENrcGZrUmxzbU1nNXpuUE50N1I2SHlBUlpKZHNtN1JwaTd6RHhPVlAtSUZHYUl1ZmpBcm51SXBCMC1XUFFmbDkzamNiMEF3Zk5OU09VM0U3Yk13bGh1c3VVVUNaalVMZTF30gGGAkFVX3lxTE9fUnJJMXNBT0xGQ2hnQUhNam5HaUY0bW9XY2NEM0kzcTBvenh4MEp4c2ZoeFhNSTF2UDUzYUlsRHBiaHc2NUV5aGUtU0p1VXdIdEdGWWpzbS0yMmljeWtZbk5qTTMzNklCMktQU0lUNWpuSFZjQVVDMmdRSFRXWkdEajgxeGFWeGFkWjB4dTRVWjJmZVJJWG9NcVVmNnZlbFplcVNtZEJZSS1LQzVIT3p2SWxDYVdmb3FIdHVfS21fcnBSMnZGQklYaFdoRkRldWx0ZXRyTnJGN2Z3WkVQYWRHSFVCQmZGT29wVmNqeVBZR2lEWW1xMjQ4T3FzSUg1dEYtLVhUSEE?oc=5)
+
+---
+
+### [El SAMU 061 de Balears logra por cuarto año consecutivo la máxima distinción internacional en la atención al ictus - Canal 4 Diario](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjEwWkRhN2taWF9JZy1sb3l6ZThTWFdKSWVIQms0cFh6WGZIM3FKZUE4c0owb21NOW92QUZxdEpaY1ptOVhrWjFTM1U5R2tBMmszV1VrVzdPRHhGRzRoOS1XeFBWZEg5MEh5RGI4cklOdG5oRFJQU3hBOWNQOGF3WVh3YVU0T2d0bnE4eWRXU2t6ck9CSkN5NVo1Z2h5WTZEcHRmakUwdHZBREZpc0VXTkhEcXZ0SVdSN3Brc2ZYdGdXRFNwckljVkZhNTQxU2dfNVFNSFJFRnR0bjZiUExYS1FNVnR4eHNSTkdGc0gtYXl1ekVQandXUQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Canal 4 Diario](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNjEwWkRhN2taWF9JZy1sb3l6ZThTWFdKSWVIQms0cFh6WGZIM3FKZUE4c0owb21NOW92QUZxdEpaY1ptOVhrWjFTM1U5R2tBMmszV1VrVzdPRHhGRzRoOS1XeFBWZEg5MEh5RGI4cklOdG5oRFJQU3hBOWNQOGF3WVh3YVU0T2d0bnE4eWRXU2t6ck9CSkN5NVo1Z2h5WTZEcHRmakUwdHZBREZpc0VXTkhEcXZ0SVdSN3Brc2ZYdGdXRFNwckljVkZhNTQxU2dfNVFNSFJFRnR0bjZiUExYS1FNVnR4eHNSTkdGc0gtYXl1ekVQandXUQ?oc=5) · [Diario de Ibiza](https://news.google.com/rss/articles/CBMilgFBVV95cUxOQU02ZjF5enRYRHZYZ1BENmwta1d4V3gtc2RYUkhiZlhkQ01QcS05SkpjckN3dV9JY2pObHJMd2hXQVEya1pJeHltY2VjZXBIWVAtRl9kU0ptN1NYQVZVcFVmX2pjWEs5ajZpR0N2c1FORll0c1RiX05jTVhlaFl0MG1rUTBpQWtjbFFFeXdCQklrUGVtRGfSAZsBQVVfeXFMT2J0MGZZT0h0UldxTU9JMHppb0NXZ29KeTJsbXBHUGRwUi01eEJnTmZCUEFQOUhFQUJXa0pETVJmdF8tRUNEVzlrOVV6YjNBV0toMF9EOXJwZTF5QzUzZUxGQzBNMm1kX1c4V1JpWXBMcGNNam43YmRwVEl1UXZpNW9hVXFVenhseF9RWWNzSVVIMUNfR0xOQWliZGM?oc=5)
+
+---
+
 ### [Métodos innovadores para la rehabilitación de pacientes con accidente cerebrovascular.](https://news.google.com/rss/articles/CBMijgFBVV95cUxOdVhHb1plMXVDZmRib3JiUWdBQkNuSVdVN2JEaUNNSXZmMFNScTRpN2xrXzZFQThYQUt2U1FUTVhyN1IxSkNIdHJsOWI2eklnTTZpdm9tYmpXRlI1MFY5azRwWFFfTVRxbjNVYzFzRXRjaTF0T294VjNnNmFXVFZudWdhWXJjYmhJbDVJVGVn?oc=5)
 
 2026-12-27 <span class="news-indication-tag">accidente cerebrovascular</span>
@@ -460,86 +540,6 @@ Fuente: [Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/a
 <span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
-
----
-
-### [Advertencia sobre el riesgo de accidente cerebrovascular en personas mayores durante el clima frío.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
-
-2026-12-16 <span class="news-indication-tag">accidente cerebrovascular</span>
-
-<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenhVU25rb1pwc1E4WlFtb0VxdFpEUzhtTmptM1JuQUVYeXNmYjBvdTNmbnl6ZVhFQ1hiX1ZZU21wSWdFOEwtUE45Rjh2c0lxeUJIalpPUzJyMHd2SU1DOHBvSFZmTUFEcTdCRkRJNWhGMnpJeTM4LUxDUGJkeE5FRGo0OVYzWXhD?oc=5)
-
----
-
-### [Fumar y sufrir migrañas triplica el riesgo de accidente cerebrovascular - El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">accidente cerebrovascular</span>
-
-<span class="news-basis">Relación: “accidente cerebrovascular” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [El Heraldo de San Luis Potosí.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVV1Z3RQVHZ6MjIyRE1LY2JIYXJNVVlWa1Q0ZW80MTNoVjZfLVVqenVGQm5xUTBUN2IwMVA2ZFpvcE5sbFluRV9hc2FRQWdRODFqSE92QUI5ZTZxajdpNnljUURjWEtNSEN2YWV0TlJRNE9MXzNmLUZoM1VlbmplRkVnV1RkbWNzbWJjWkNmbmY2QnZ0Uko1QXJRMmJEV3hScjdSZXYtMXhvdS1oam1qZERPZVBLdw?oc=5)
-
----
-
-### [Susan Boyle recupera su voz tras sufrir un derrame cerebral](https://news.google.com/rss/articles/CBMickFVX3lxTE8tTFdVeDRoRno3TGhJSVlxUFdPWHlOVUpmdEExZ0RWeElNX3FfcjI5Y0hWV1I0Z0MwMW9tTkJDbUQ4WWdWenJpU2JvYXphTHBLWkJVR3VycUt1eG5Bd2xYXzlKeUNuNXREaE9YQUR5NnJXUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMickFVX3lxTE8tTFdVeDRoRno3TGhJSVlxUFdPWHlOVUpmdEExZ0RWeElNX3FfcjI5Y0hWV1I0Z0MwMW9tTkJDbUQ4WWdWenJpU2JvYXphTHBLWkJVR3VycUt1eG5Bd2xYXzlKeUNuNXREaE9YQUR5NnJXUQ?oc=5)
-
----
-
-### [“Todos por Damián Noble”: abren campaña solidaria para ayudar al necochense que sufrió un derrame cerebral - TSN Necochea](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWXlWS1BfVzBBejYtUklaSnVHb0Naamc0SWstT05PTllPcmlUVXVfdllxMnVLRGcyQUVocGdkMUd1UTBfbWh3TEJnZTdvdEczQktVMkgycUVKenp1QU1XSlJlVEtwZnFEeFdEZEZBR1FhcjNpMFFqdlpoVkVUTlFuZXk0T1hvelhNY0g3YXppZm9xT1VoTkJobjFwVkwtU0dJZ3p2UW4zVlBDOVJ1a0l1NmFxMVpCV0QyODV0MmxTdWd2NEEyWnZOTVZZUjVyVl9fei1zS1FUUEoyRFJCbGJjYVN3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [TSN Necochea](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWXlWS1BfVzBBejYtUklaSnVHb0Naamc0SWstT05PTllPcmlUVXVfdllxMnVLRGcyQUVocGdkMUd1UTBfbWh3TEJnZTdvdEczQktVMkgycUVKenp1QU1XSlJlVEtwZnFEeFdEZEZBR1FhcjNpMFFqdlpoVkVUTlFuZXk0T1hvelhNY0g3YXppZm9xT1VoTkJobjFwVkwtU0dJZ3p2UW4zVlBDOVJ1a0l1NmFxMVpCV0QyODV0MmxTdWd2NEEyWnZOTVZZUjVyVl9fei1zS1FUUEoyRFJCbGJjYVN3?oc=5)
-
----
-
-### [Campaña solidaria por un necochense internado en Mar del Plata tras un derrame cerebral - Diario Necochea](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXpVUDRXd0I4VGo0S0N6cjYwQThHMkJwM1NpNjdaUG54RS1KTWloOTNPbnY4N3hqbHU3cEpFeHl0Z0lHbE1yNERGQUhQNGFVV1dZc2pvNVB4ekQ5T3BnRkJxeVVqb2FhWmk3cEtFaGtDclBudDJpbFM4WnlkVlFOTzAxb25yZ3FoNmRDc0pyZDJEWVFVR3NxQy12bHdDMUFfbG1VNnJXQVBJcVhVUEpwNU8zeEh5Q2d1SnZsVnA2dldGMEh0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Diario Necochea](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXpVUDRXd0I4VGo0S0N6cjYwQThHMkJwM1NpNjdaUG54RS1KTWloOTNPbnY4N3hqbHU3cEpFeHl0Z0lHbE1yNERGQUhQNGFVV1dZc2pvNVB4ekQ5T3BnRkJxeVVqb2FhWmk3cEtFaGtDclBudDJpbFM4WnlkVlFOTzAxb25yZ3FoNmRDc0pyZDJEWVFVR3NxQy12bHdDMUFfbG1VNnJXQVBJcVhVUEpwNU8zeEh5Q2d1SnZsVnA2dldGMEh0?oc=5)
-
----
-
-### [Le hallan al príncipe Masahito un ictus en consulta - Diario de Yucatán](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx3RXlkcjVlY1FKWFZBZUxfd0JBcUJuZ3hmLWRpdlpGM1RrT2tqa0wtT0pqU0M1YTdaYURTOWtLVDItcWtYWHo4Z0tqZEk0N05aZFlORlp0ZzRDRVhyS3NIU2RfV2RKX1JMTy1jRzJRRTg1WWJMaXdxN0Z4YVc2VnhaLXY1WlhlRGxNcHJ1T21JOWFnVnJYc0JfUUVOVHktMThr?oc=5)
-
-2026-12-15 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Diario de Yucatán](https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGx3RXlkcjVlY1FKWFZBZUxfd0JBcUJuZ3hmLWRpdlpGM1RrT2tqa0wtT0pqU0M1YTdaYURTOWtLVDItcWtYWHo4Z0tqZEk0N05aZFlORlp0ZzRDRVhyS3NIU2RfV2RKX1JMTy1jRzJRRTg1WWJMaXdxN0Z4YVc2VnhaLXY1WlhlRGxNcHJ1T21JOWFnVnJYc0JfUUVOVHktMThr?oc=5)
-
----
-
-### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
----
-
-### [Los nuevos medicamentos genéricos para prevenir el ictus pueden ahorrar 200 millones anuales al sistema sanitario - El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [El Periódico](https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUxpSUN5U2poeHUxQUdoRTdwRWpyaUQ5NHVZSC0wZ2FzQnltUFpHMVZnTHNLN2R0WThtRThFY0dRT3ZoRDhDdm9tUDF3V0FiRkF3RnozRHBNeGdnUnFicXBLMWpNd3dHMnVoMTZMcGxBRkpTd3FsRklxQlRYemNXQ0x3TThtUGpIZldZNkg1MnRpVWY0bEp1N1pxVU9BcXVkUl9qdUtaeEtkQ01nTU9pUHEtVUdiaHloTkI5TG4xcFMzNUNl0gHEAUFVX3lxTE9MYzhQZWRYOTd3bFQ5TjFlZEtBdlp0RjBraVViS0doZlhYdnNkN2lUTXhlSDBidlZGbnMtUk42c3R0UklrOXgxTW9FME9uY1JfU2FqRXl2ZzFFbWhJVHFHTnVlamxXdjN6cmh1Sk85eEhnWThldGRFLUQtUFktSV84Wi1ieHU0T3hlbDlXMkMzUEJuUnZtZm95WklPN3RPRWVYdWgtd3JEMHB2NmJ4cXFCZWttamFZT2I3d2E5T09MRER3dGE?oc=5)
 
 ---
 
