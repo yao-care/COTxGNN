@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis C (hepatitis c virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis C (hepatitis c virus infection). 14 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis C (hepatitis c virus infection). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre hepatitis C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis C (hepatitis c virus infection)?">
-<strong>hepatitis C (hepatitis c virus infection)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
+<strong>hepatitis C (hepatitis c virus infection)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,13 +38,21 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis C» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (15)
 
 ### [Atiende CAPASITS a 200 pacientes con hepatitis C en la región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
 
 2026-12-21
 
 Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
+
+---
+
+### [Aumenta detección preventiva de VIH, sífilis y hepatitis C en la Región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFp0WndSR19uTmhRM3o0TG1jOENnb093MkloaVdnZUdOM0kzdzVNNmY0a3NnMzVtQkZpVmUtMUwxbjJsQjBEczJKVUJhMFdkUlhRNWlXOEw4c1U4cDIySGRnd1BmOWhWUnozakxsMkd1Sm9heHYxeFYzclExTGVsWGRUTHFNcEk?oc=5)
+
+2026-12-21
+
+Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFp0WndSR19uTmhRM3o0TG1jOENnb093MkloaVdnZUdOM0kzdzVNNmY0a3NnMzVtQkZpVmUtMUwxbjJsQjBEczJKVUJhMFdkUlhRNWlXOEw4c1U4cDIySGRnd1BmOWhWUnozakxsMkd1Sm9heHYxeFYzclExTGVsWGRUTHFNcEk?oc=5)
 
 ---
 

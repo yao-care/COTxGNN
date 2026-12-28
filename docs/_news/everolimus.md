@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Everolimus. 8 indicaciones predichas."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Everolimus
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Everolimus con las �
 
 ## Noticias relacionadas (50)
 
+### [La caída de la competitividad europea en la investigación del cáncer amenaza el acceso a los futuros fármacos - El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
+
+---
+
 ### [Aplicación de técnicas quirúrgicas para el cáncer de tiroides sin dejar cicatrices en Nghe An.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUlZjNFJTOWxUUlgyTlNMTVBJUDlXM01xUWVrTzI2OGhlSWtyclU1d1Q2VHE0UEVHUmtKaU5zMTlZN1cxUFY5QzZVbTlJQ254QkJrU3JUZWNtVmhEeTZUckNRX2ZuRWtkVTNheHZnOUVHLTBqTnhBaGFhZlVJWUFaMHpZVGtWQjNET21GSzFtdGlnbGZSR1E0bzR3d3hldw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -49,6 +59,16 @@ Esta página combina las indicaciones predichas por IA para Everolimus con las �
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUlZjNFJTOWxUUlgyTlNMTVBJUDlXM01xUWVrTzI2OGhlSWtyclU1d1Q2VHE0UEVHUmtKaU5zMTlZN1cxUFY5QzZVbTlJQ254QkJrU3JUZWNtVmhEeTZUckNRX2ZuRWtkVTNheHZnOUVHLTBqTnhBaGFhZlVJWUFaMHpZVGtWQjNET21GSzFtdGlnbGZSR1E0bzR3d3hldw?oc=5)
+
+---
+
+### [Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
+
+Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJT
 <span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
 
 Fuente: [Diario Huarpe](https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHE3NWF4UXhfT0hLS0s3TFhuVGtGRW9JUi1HTHRSLWEtLWlwb2hTeTdqOHdSZnlPTFhwdHA3enQzTVJPMm5lb2JpejV4eTd1YkRqZ2JyUHp5SzlrbFg3WDM4TzBfNW9JMEdCcVJDTzUwTW16ZG1EYlEtazJQc0JKM3F1NENYUmNVR21ILXZ0bGJHS2ZNdFliWTNGSVNiTUZEbVhTdUJoMWZCbjJJdkRGbnFhQXVrOUd3b3c?oc=5)
-
----
-
-### [Datos clave: Moderna obtiene revisión para tratamiento del melanoma, registra resultados positivos de fase 3 y presenta novedades sobre cáncer de vejiga, mieloma y la UE](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqLXVqV3c4QUdlT1JZdHd0XzhRSUZKc1ZRd1d2RXNZNGxHbGU3cGgtNC02YWFzQnpfOFVVWGxpWWJYamdzTXg4SzRzVTdQOWU2Q3lteWpkb04zMWlvRllnbF9FUUh6SmViNGlR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9tN3pqLXVqV3c4QUdlT1JZdHd0XzhRSUZKc1ZRd1d2RXNZNGxHbGU3cGgtNC02YWFzQnpfOFVVWGxpWWJYamdzTXg4SzRzVTdQOWU2Q3lteWpkb04zMWlvRllnbF9FUUh6SmViNGlR?oc=5)
-
----
-
-### [Un joven que ni fuma ni bebe alcohol descubre simultáneamente cinco lesiones de cáncer de esófago en fase inicial.](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYTFxdXJuT05VN19IOWQ4b1Y2bDRfbUVlVnpjUXJGaWU1Wkt1M2NlTHFVbjNMT1c3eDBzWWd0NTlmU1RoNk5uN01BanllNDBuRHFvQ29zTGJYQmZkMURzRWc0UGdYT0NRYlNQZmtfR2FnYUZyZFV0ck9RRW83OGpWOUVDbndRSE04aGkyR3U1RkpNX0tJTG8tbXVfUlVQTEdsNExZRUZCa21Ia2VmaTE4TUxfWTV4cGN0bVNxRVBUT0ky?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «liposarcoma» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPUF9jYTFxdXJuT05VN19IOWQ4b1Y2bDRfbUVlVnpjUXJGaWU1Wkt1M2NlTHFVbjNMT1c3eDBzWWd0NTlmU1RoNk5uN01BanllNDBuRHFvQ29zTGJYQmZkMURzRWc0UGdYT0NRYlNQZmtfR2FnYUZyZFV0ck9RRW83OGpWOUVDbndRSE04aGkyR3U1RkpNX0tJTG8tbXVfUlVQTEdsNExZRUZCa21Ia2VmaTE4TUxfWTV4cGN0bVNxRVBUT0ky?oc=5)
 
 ---
 

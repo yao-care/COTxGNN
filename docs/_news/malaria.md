@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 20 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 21 noticias, 2 medicamentos relacionados."
 permalink: /news/malaria/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre paludismo (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>20 noticias</strong> y 2 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>21 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
+
+### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
+
+2026-12-27
+
+Fuente: [Tucumanhoyendia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
+
+---
 
 ### [Paludismo no se ha erradicado; hay decenas de casos - Cuarto Poder - Tu Diario Vivir](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjBVZWJfWFJFY2ZRbjNfZFE5V1NVejVJOFNVN1FTaTZfTzh5YXUwUWJDUkVpZ2s0UFdyZ3oyTVJhMGNjZ3ZOZUtYNG1pRU5QeFJKOEZkeG8xRjlva0hCekZIeWFQNGVRMGlBSldGNVZLYmZvd2JMNXgzVXB3RFJhUWJja0xYcHNMSGpRaUVrdTZRWV9NYXE40gGcAUFVX3lxTFBDUl9LQlQ5ZXlRdHJIY3pzVUV1Zko2RG1pdVN0aUpuVVFJYzRCQThaNjJvY3h1VXJrWlNOaWlLMXlxMVlEQm9tamJvQnJFclNCNFJxcGV3cEtLelNLVHJGai1EMWROalFrN3ctakZVTC15LVFFbEt6Y2JOSlk0a3lnZ3c4Zk9SSzd6QXJQVmxBQ1k1M1hDa2RTZ0VnNA?oc=5)
 

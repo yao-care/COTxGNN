@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Nepafenaco. 10 indicaciones predichas."
 permalink: /news/nepafenaco/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Nepafenaco
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nepafenaco?">
-<strong>Nepafenaco</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Nepafenaco</strong> tiene actualmente <strong>9 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Nepafenaco con las �
 <p><a href="{{ '/drugs/nepafenaco/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (9)
 
 ### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
 
@@ -136,16 +136,6 @@ Fuente: [Expreso](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV19POHkxQ
 <span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
 
 Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9ZNkFpNHhNay01NHpsVzZqTk01NmZzbElRN29IYWtMRVhpZnh0UVpoR1BiNFNLcVJEMDJxeUJQN25qM3pCbzlEUmg5WmR2b0tQRVVYYnV2bnYyamZidV9jZkZSXzdvYmdDNG04QU1kVUhYZXVWZjRqZnFrSTNOVF9QRkctaVhUSGJoU2lqS21odE5LS05kR2dnX05pWUNXdzZtdHdpVjJEc2lfYjM2ZVctMEM2UjVRTzQwemtTUENVeWhpUWdkeEZKbTBSN3E3NVE?oc=5)
-
----
-
-### [¿Puedes perder la visión sin sentir dolor? Tres enfermedades oculares que pueden avanzar silenciosamente - Portal Red Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHZrZXBkTk15SU1YZTVWRmp3Zl9GcTVPN3hOUDV3QXR0MWVDWE9GOXBZcnZMU0xIOVZObVNPX1FoRGdIOHVYMFpwY0ZhMHE0RjJnVHJMMllXR3VOVGJYV283RVV4MS1RaGgzVVhhczlqYWtoWUxMMVFDWU9RS0pieWl0MmdfTkFPV3loRVZaSjdYY3FnaEl5WGNCdmh2Qkg4eFc5bjhUVk5LWmtncV80bnhwRkVpLU4zWHRmOTdydnptOUVrb2Z1NmRmQUUtS2FzTkF4MTdkaw?oc=5)
-
-2026-11-28 <span class="news-indication-tag">enfermedades oculares</span>
-
-<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L1)</span>
-
-Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHZrZXBkTk15SU1YZTVWRmp3Zl9GcTVPN3hOUDV3QXR0MWVDWE9GOXBZcnZMU0xIOVZObVNPX1FoRGdIOHVYMFpwY0ZhMHE0RjJnVHJMMllXR3VOVGJYV283RVV4MS1RaGgzVVhhczlqYWtoWUxMMVFDWU9RS0pieWl0MmdfTkFPV3loRVZaSjdYY3FnaEl5WGNCdmh2Qkg4eFc5bjhUVk5LWmtncV80bnhwRkVpLU4zWHRmOTdydnptOUVrb2Z1NmRmQUUtS2FzTkF4MTdkaw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Enfermedad ocular (eye disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Enfermedad ocular (eye disease). 10 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Enfermedad ocular (eye disease). 9 noticias, 3 medicamentos relacionados."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Enfermedad ocular (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Enfermedad ocular (eye disease)?">
-<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>10 noticias</strong> y 3 medicamentos relacionados.
+<strong>Enfermedad ocular (eye disease)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «Enfermedad ocular» y
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (9)
 
 ### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
 
@@ -108,14 +108,6 @@ Fuente: [Expreso](https://news.google.com/rss/articles/CBMigAJBVV95cUxNV19POHkxQ
 2026-11-28
 
 Fuente: [G5noticias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYV9ZNkFpNHhNay01NHpsVzZqTk01NmZzbElRN29IYWtMRVhpZnh0UVpoR1BiNFNLcVJEMDJxeUJQN25qM3pCbzlEUmg5WmR2b0tQRVVYYnV2bnYyamZidV9jZkZSXzdvYmdDNG04QU1kVUhYZXVWZjRqZnFrSTNOVF9QRkctaVhUSGJoU2lqS21odE5LS05kR2dnX05pWUNXdzZtdHdpVjJEc2lfYjM2ZVctMEM2UjVRTzQwemtTUENVeWhpUWdkeEZKbTBSN3E3NVE?oc=5)
-
----
-
-### [¿Puedes perder la visión sin sentir dolor? Tres enfermedades oculares que pueden avanzar silenciosamente - Portal Red Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHZrZXBkTk15SU1YZTVWRmp3Zl9GcTVPN3hOUDV3QXR0MWVDWE9GOXBZcnZMU0xIOVZObVNPX1FoRGdIOHVYMFpwY0ZhMHE0RjJnVHJMMllXR3VOVGJYV283RVV4MS1RaGgzVVhhczlqYWtoWUxMMVFDWU9RS0pieWl0MmdfTkFPV3loRVZaSjdYY3FnaEl5WGNCdmh2Qkg4eFc5bjhUVk5LWmtncV80bnhwRkVpLU4zWHRmOTdydnptOUVrb2Z1NmRmQUUtS2FzTkF4MTdkaw?oc=5)
-
-2026-11-28
-
-Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTHZrZXBkTk15SU1YZTVWRmp3Zl9GcTVPN3hOUDV3QXR0MWVDWE9GOXBZcnZMU0xIOVZObVNPX1FoRGdIOHVYMFpwY0ZhMHE0RjJnVHJMMllXR3VOVGJYV283RVV4MS1RaGgzVVhhczlqYWtoWUxMMVFDWU9RS0pieWl0MmdfTkFPV3loRVZaSjdYY3FnaEl5WGNCdmh2Qkg4eFc5bjhUVk5LWmtncV80bnhwRkVpLU4zWHRmOTdydnptOUVrb2Z1NmRmQUUtS2FzTkF4MTdkaw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 2 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 3 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>2 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [¿Por qué las cucarachas voladoras provocan tanto miedo? La psicología lo explica la fobia más compartida en el mundo](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNazBuMURYRVUwQXNqMlhCa3BwejF5Sm5OZmFfa1phejBGc2xzeVRfY3RVVjBvN2N3R29ldjg1YVFJc3ZUR054MjI4cVNjNGxyYXZRT05Fd1BkTVVtMHpZRlJBUTBjeTV1WFNzSWFhcEFqaVpBcWRIdGdVNGM0dWdiTUJNTXZmUm10TV9JQlYtLThpV2FYNVVZbDBPVHlRT3JYQmtkWTBSXzJ2QmRBUWpIQXIzcDgxVGRodUtZeS1xNDdKTVpRRHhSLVRqMUt2OWdpZWd5bWdpbmE0cThUZko5UHpwZVBBdGYxVzlqaGhSX3pGdG5jWXpGSQ?oc=5)
+
+2026-12-27
+
+Fuente: [Debate](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNazBuMURYRVUwQXNqMlhCa3BwejF5Sm5OZmFfa1phejBGc2xzeVRfY3RVVjBvN2N3R29ldjg1YVFJc3ZUR054MjI4cVNjNGxyYXZRT05Fd1BkTVVtMHpZRlJBUTBjeTV1WFNzSWFhcEFqaVpBcWRIdGdVNGM0dWdiTUJNTXZmUm10TV9JQlYtLThpV2FYNVVZbDBPVHlRT3JYQmtkWTBSXzJ2QmRBUWpIQXIzcDgxVGRodUtZeS1xNDdKTVpRRHhSLVRqMUt2OWdpZWd5bWdpbmE0cThUZko5UHpwZVBBdGYxVzlqaGhSX3pGdG5jWXpGSQ?oc=5)
+
+---
 
 ### [Analía Franchín recordó la operación que atravesó y reveló su fobia a la anestesia: “Me daba terror no volver”](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1RFZXYyVHRZOU1ObzBrV3MyY1JUNnJ2bC1UQjZyV1NHZVM1SW5UcnQ3UE1kMXlFUDk3R09rd20yOVlTY3F6LUtfdzg1TVI0Ymg3YU1lcFdTRlhIdmc1SS11QkJTeG9aYVktY08yaV9MdUo5OXd4NzRLRkNpU0tjeksxNXhFMlZCRURpdlJMSkZKMnZ1ZGVyT2ZqQzRCWWsyNEhfOW1JSGpCZ1NjUkxYWk43UmlSQzhMMGliWWE5M3V4WF9HSjR6RVBDWjk1UThpS3RmRjVIcmRYc05iSFd4SElFTWZPcDDSAYICQVVfeXFMTmE2MUp1LTdXa3FrYzVrR0w4MEZWUDNFV3YtbVpxLU1WdE5IOUZ6X1FSSjQwN1lvZVJkaTRmXzlJQ1o5dV9PMFY1NTUwTFJybFZ2aDViMURKTGcwLUFzNFVRNGNYOFUzYk1RVVg1Z2lZZVVRbUtwSDJBLURpXy1xMG1zdnVrX21BMkZZcFJMME1Ud1FvSUw5MVd5M0xSa2lhR2ZYRFhObHM1TjRrUGFQSzhUdXNvSkdpYVdraEhLdTNGZ25TY2Y0NFRJdkp2TnVuSDZYbVkxb1dwdFZZUU9Fc0tPUG94ekx0V3BwaHBGN0o1SjY1SFlPQ1BqQjhjN3dnRkVB?oc=5)
 

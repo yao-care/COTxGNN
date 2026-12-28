@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabine. 10 indicaciones predichas."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Fludarabine
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 
 ## Noticias relacionadas (50)
 
+### [La caída de la competitividad europea en la investigación del cáncer amenaza el acceso a los futuros fármacos - El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
+
+---
+
 ### [Aplicación de técnicas quirúrgicas para el cáncer de tiroides sin dejar cicatrices en Nghe An.](https://news.google.com/rss/articles/CBMingFBVV95cUxPUlZjNFJTOWxUUlgyTlNMTVBJUDlXM01xUWVrTzI2OGhlSWtyclU1d1Q2VHE0UEVHUmtKaU5zMTlZN1cxUFY5QzZVbTlJQ254QkJrU3JUZWNtVmhEeTZUckNRX2ZuRWtkVTNheHZnOUVHLTBqTnhBaGFhZlVJWUFaMHpZVGtWQjNET21GSzFtdGlnbGZSR1E0bzR3d3hldw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -51,6 +61,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPUlZjNFJTOWxUUlgyTlNMTVBJUDlXM01xUWVrTzI2OGhlSWtyclU1d1Q2VHE0UEVHUmtKaU5zMTlZN1cxUFY5QzZVbTlJQ254QkJrU3JUZWNtVmhEeTZUckNRX2ZuRWtkVTNheHZnOUVHLTBqTnhBaGFhZlVJWUFaMHpZVGtWQjNET21GSzFtdGlnbGZSR1E0bzR3d3hldw?oc=5)
+
+---
+
+### [Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Divinity](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2F4aU0w
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Aragón Play](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT25pWG9VR3REc3IxeXFXdWVQNXpUdHRvaVp0Ym9TdmI2MDJCZnZpZHpwamJ1RDZnc2FGeDdFVFB4NFVuNlE5cGNoUGNveVAzRlQwQmRYa09CUTFlU2NMbzNSMmtRSzFadHJBY1lsVm9WcWNtM3lXa1BDekZaand6RHE3dF9RV2xxc2RiN1RvWk9OZXU5emhIMVdxbzZ0ek0ybEFRM3h2NE9xVFlJLWlZb3Rta1FzdEtQRTc5NnB3?oc=5)
-
----
-
-### [Aragón pone en marcha un programa de cribado de cáncer de cuello de útero para mujeres de entre 25 y 65 años - El Alto Jalón](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeGpMbDVEaGkwLTlNT0x1SnQ2Qmh6UnUyV1NhSi1vMG92M2V4UVpacHBTSnR2ajhEMlV1VEppbndCNlE2eVZvZ3poaFowOXcySHowdlZ3VUo3YVF5M0x3X2VGd1BZUklvYXFsVnNReksxcnB1emdUamY5TDlwUExPcE5wamdqd0hpYUhjXzNRZWZ4ZUVEYmtmUDJEbEp5eG9DMm5tclIzcGJJYUdadVdWUjEwX18tU1NMRHZiVzdfa1lnVDhYZENmTzAydzNUY2hWZFE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [El Alto Jalón](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeGpMbDVEaGkwLTlNT0x1SnQ2Qmh6UnUyV1NhSi1vMG92M2V4UVpacHBTSnR2ajhEMlV1VEppbndCNlE2eVZvZ3poaFowOXcySHowdlZ3VUo3YVF5M0x3X2VGd1BZUklvYXFsVnNReksxcnB1emdUamY5TDlwUExPcE5wamdqd0hpYUhjXzNRZWZ4ZUVEYmtmUDJEbEp5eG9DMm5tclIzcGJJYUdadVdWUjEwX18tU1NMRHZiVzdfa1lnVDhYZENmTzAydzNUY2hWZFE?oc=5) · [Ultima Hora](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUWFZbHJoc3ZVNTNHR3h3ckFnRVhZOEJLLThBQ1pvel9KeDJfak85RWxEOF8wYXhBWFFPLXpvZ21IcGFSdlpUa2I0ZVFtRmRaVEtnSHhUaEhuaTFLNGF2MkRQR0dJSm9fSHJZQWV6Zzh0QWQwUjVsMDVvUGROaEoxcVg4Uk1tLXNkTm5sbkNaQnFXTTB2U0c3Q3lrTG1QQzdFOTYzelR2allCY1pJQzlSWU43Yk01ZzhjbHJ5aklDZnJkUURQTVV3bGF6SXYxZE9P?oc=5)
-
----
-
-### [Aragón pone en marcha el Programa de Cribado Poblacional de Cáncer de Cérvix - Aragón Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTJxUDBiTXo2WGFQc2x3Yy1vLV9HZ29lbFdsZE53cDBsaXdMck1rRW8zZ0dTenNQc2JpVVY4NlZHZlRUS3F2d0lETmctYzB4V2hCX3pkaGpkdEwtZXlBZHRJbEo4WDM4OVhTZFR3WkxTel93eGxtM3pWeW1QU2xIMmJ2WWtZbHF5bW9NWF9wOUFlbXJDQkhJM0VLT0NMZFkzYThr0gGoAUFVX3lxTFBXSG5FN2FOLW82WWp3VXJSMmJla2d1VW1peWZWRUpUQUpiRWlablRUMFltb2x2b0Rlck9lWkVXZ0gtV3VTUGItTlRlTzRpTExxTmtMb2FJV2hkUkRFUTZtMkRYQlBaY3ZpazAyNWI5cGtMQ3FiNjIwVXBVZGRfT1pqQ1pxYmtJWnpXQm54VzRkT3pFSU9taUtUSkZnTDJlZEE0eDl5ZkIxWA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Aragón Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTJxUDBiTXo2WGFQc2x3Yy1vLV9HZ29lbFdsZE53cDBsaXdMck1rRW8zZ0dTenNQc2JpVVY4NlZHZlRUS3F2d0lETmctYzB4V2hCX3pkaGpkdEwtZXlBZHRJbEo4WDM4OVhTZFR3WkxTel93eGxtM3pWeW1QU2xIMmJ2WWtZbHF5bW9NWF9wOUFlbXJDQkhJM0VLT0NMZFkzYThr0gGoAUFVX3lxTFBXSG5FN2FOLW82WWp3VXJSMmJla2d1VW1peWZWRUpUQUpiRWlablRUMFltb2x2b0Rlck9lWkVXZ0gtV3VTUGItTlRlTzRpTExxTmtMb2FJV2hkUkRFUTZtMkRYQlBaY3ZpazAyNWI5cGtMQ3FiNjIwVXBVZGRfT1pqQ1pxYmtJWnpXQm54VzRkT3pFSU9taUtUSkZnTDJlZEE0eDl5ZkIxWA?oc=5)
 
 ---
 

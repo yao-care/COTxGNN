@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sofosbuvir. 8 indicaciones predichas."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sofosbuvir?">
-<strong>Sofosbuvir</strong> tiene actualmente <strong>20 noticias</strong> y 8 indicaciones predichas.
+<strong>Sofosbuvir</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Sofosbuvir con las �
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -59,6 +59,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2
 <span class="news-basis">Relación: “hepatitis C” → indicación original</span>
 
 Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
+
+---
+
+### [Aumenta detección preventiva de VIH, sífilis y hepatitis C en la Región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFp0WndSR19uTmhRM3o0TG1jOENnb093MkloaVdnZUdOM0kzdzVNNmY0a3NnMzVtQkZpVmUtMUwxbjJsQjBEczJKVUJhMFdkUlhRNWlXOEw4c1U4cDIySGRnd1BmOWhWUnozakxsMkd1Sm9heHYxeFYzclExTGVsWGRUTHFNcEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Relación: “hepatitis C” → indicación original</span>
+
+Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFp0WndSR19uTmhRM3o0TG1jOENnb093MkloaVdnZUdOM0kzdzVNNmY0a3NnMzVtQkZpVmUtMUwxbjJsQjBEczJKVUJhMFdkUlhRNWlXOEw4c1U4cDIySGRnd1BmOWhWUnozakxsMkd1Sm9heHYxeFYzclExTGVsWGRUTHFNcEk?oc=5)
 
 ---
 

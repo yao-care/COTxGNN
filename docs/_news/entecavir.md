@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entecavir. 9 indicaciones predichas."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entecavir?">
-<strong>Entecavir</strong> tiene actualmente <strong>15 noticias</strong> y 9 indicaciones predichas.
+<strong>Entecavir</strong> tiene actualmente <strong>16 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
 
 ### [Atiende CAPASITS a 200 pacientes con hepatitis C en la región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
 
 Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
+
+---
+
+### [Aumenta detección preventiva de VIH, sífilis y hepatitis C en la Región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFp0WndSR19uTmhRM3o0TG1jOENnb093MkloaVdnZUdOM0kzdzVNNmY0a3NnMzVtQkZpVmUtMUwxbjJsQjBEczJKVUJhMFdkUlhRNWlXOEw4c1U4cDIySGRnd1BmOWhWUnozakxsMkd1Sm9heHYxeFYzclExTGVsWGRUTHFNcEk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
+
+Fuente: [Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNaFp0WndSR19uTmhRM3o0TG1jOENnb093MkloaVdnZUdOM0kzdzVNNmY0a3NnMzVtQkZpVmUtMUwxbjJsQjBEczJKVUJhMFdkUlhRNWlXOEw4c1U4cDIySGRnd1BmOWhWUnozakxsMkd1Sm9heHYxeFYzclExTGVsWGRUTHFNcEk?oc=5)
 
 ---
 
