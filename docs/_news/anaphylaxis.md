@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre anafilaxia (anaphylaxis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre anafilaxia (anaphylaxis). 20 noticias, 5 medicamentos relacionados."
+description: "Noticias de salud sobre anafilaxia (anaphylaxis). 22 noticias, 5 medicamentos relacionados."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre anafilaxia (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre anafilaxia (anaphylaxis)?">
-<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>20 noticias</strong> y 5 medicamentos relacionados.
+<strong>anafilaxia (anaphylaxis)</strong> tiene actualmente <strong>22 noticias</strong> y 5 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,23 @@ Esta página reúne las últimas noticias de salud sobre «anafilaxia» y enumer
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (22)
+
+### [Un estudio identifica nuevos biomarcadores para diagnosticar y evaluar la gravedad de la anafilaxia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
+
+2026-12-27
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
+
+---
+
+### [Del picor a la anafilaxia: los síntomas de la alergia al marisco que hay que conocer](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
+
+2026-12-27
+
+Fuente: [Deia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFVnN3BTTVBOa20yMjJuS3JDVy1rSEtzSm9tbnkyMEMzbHZpX1ZidVV6MVJXd1lpSm1DNDFieHAxWnJKVXlkdE5QT294ZWhSanVtdGVBbXowUnBYRERQYzNDMV8wSW1JMGFBT1JjaWlQRDdnMW1yTUw2MUxoUFljN1hJUENkMm5pOTJFTWtacFo3d194ZVZxOElDTmF5Uzh1Y0otS2dBNEphY1BaSU5PYzhQSG8wVWZQRGfSAb8BQVVfeXFMTVdZTi0yMFZnT2gta1BPdFowODRJTUtYd0RqWVM4Z1hrNC1nVHVjdGVnVDJLOXlsTHFtdGVnX2M5dzFEaERldFpoSmJaWVlkT3lNWnZaeEVaNUkyakRSbm5IVms0ZDgwYjZucnNHMWVIbkdPV3Y0UjI3dDhyWkluRGI4VVNlTDVCVjhHSlpiajNFYXZaWnllaGJ5ajl1MEVoZHB4N2FKbFRLM01uX1NYbTVLQWRlOXpsckwxeE01R2M?oc=5)
+
+---
 
 ### [Alergias alimentarias en Navidad: cómo prevenir reacciones graves y actuar ante una anafilaxia - 20 Minutos](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb1ZqX1YzRTlaY0ZRNzJ2N25NcHIxRVhYTEt6V2ZHVkotZkxkcVZEYUJHU1M3WkhDM2s4a1l0Y2dRMlNNdlR0RHN4M1JSYUlVajkwcjBCWG9JOGtwb3NhbHh2aktTQm1VWktxY1F1VWJZdHlHejFvbVdsWE5wR1VnM3ZzNnhidWJSOC1td29iUV9jd2o5TzVyUkpNcnNyWEktX3JnckJGLUs1ZUxCbGFNTklXa0ZydWVjbjN4d25LMDlQSEYyTVhsZ295S0RDRmZmZ1JSazlpUktiODNa?oc=5)
 

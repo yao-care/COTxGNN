@@ -68,6 +68,16 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95c
 
 ---
 
+### [Los expertos médicos coinciden: el color natural de tu pelo alerta del riesgo de sufrir cáncer o párkinson - El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
+
+---
+
 ### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Aragón Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTJxU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
-
----
-
-### [El dolor en cáncer, ¿cómo aliviarlo en caso de metástasis ósea?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1); “metástasis” → indicación predicha «metastatic neoplasm» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkeTJTSlhHRWp1bHAtdmR0c29LUGFNZktVLVY5SzJjbzA1MHN5UUlDQ0ZPdlJwN09NUHFCdi1relB1VFpvc1p0T2hZOWVEa2JOM3hlWm1lVjk0c1ZTbmpTTXFyLWNVYWpyYWNKclp6eDloN05iRHNzQ1dGNmhkREdWQTZlN0lFV2V5YnA3VHcyYkdvbmpjYnRIWkZ4czdPUjVwRkRZa1lIaXFH?oc=5)
 
 ---
 

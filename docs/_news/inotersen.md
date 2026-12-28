@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Inotersen. 10 indicaciones predichas."
 permalink: /news/inotersen/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Inotersen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Inotersen?">
-<strong>Inotersen</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+<strong>Inotersen</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,67 @@ Esta página combina las indicaciones predichas por IA para Inotersen con las ú
 <p><a href="{{ '/drugs/inotersen/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (18)
+
+### [Simone Inzaghi fue operado de urgencias tras sufrir apendicitis - En Cancha](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlRBTlBkMTNHM2dlTU5haHV1WE9heUNNc0swS0hfdk9FM3luMlE1T0pTOTh0MFNXTFJvamwtNHF4RHhXOTN6ZnZwc2VKVFo3X2twakljd3lpZWlqaUdIc1Q3OFNTQVQ0SnRsRldHT2VsZzJYZFZtUmFtNmwtc0pFN2tvcGd5QzJIYkRrWVpwRjg2ZTBzblAtNkp1VFg2Z3ZXZXFsOU1uZVJ3Q0tFcy1RSDlzVGFheGotRDBxVmJMdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “apendicitis” → indicación predicha «appendicitis» (L5)</span>
+
+Fuente: [En Cancha](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlRBTlBkMTNHM2dlTU5haHV1WE9heUNNc0swS0hfdk9FM3luMlE1T0pTOTh0MFNXTFJvamwtNHF4RHhXOTN6ZnZwc2VKVFo3X2twakljd3lpZWlqaUdIc1Q3OFNTQVQ0SnRsRldHT2VsZzJYZFZtUmFtNmwtc0pFN2tvcGd5QzJIYkRrWVpwRjg2ZTBzblAtNkp1VFg2Z3ZXZXFsOU1uZVJ3Q0tFcy1RSDlzVGFheGotRDBxVmJMdw?oc=5)
+
+---
+
+### [Simone Inzaghi es operado de urgencia tras sufrir una apendicitis - Canal 9 Bío Bío Televisión](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdndzM2VqM2tORjB4UEh0dm5aTV8wdWFrQ2V4cDV0OUVCeGRoUzNrdG1GeXBycTEtc0taMTVsZV9nS0hWeUlkZHNyUi1OUWFpT0NGWFVBQkxKNnVDUVhqOUd3VTBqN3dmYy1ZNlVwWDcwSVZUTzk1Ml9QRWIxUV9TazI3ZWM1WFVVaDh6NjljX3FMcWJsUHBqMHNfaElKa3RkZ1BJcQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “apendicitis” → indicación predicha «appendicitis» (L5)</span>
+
+Fuente: [Canal 9 Bío Bío Televisión](https://news.google.com/rss/articles/CBMipAFBVV95cUxPdndzM2VqM2tORjB4UEh0dm5aTV8wdWFrQ2V4cDV0OUVCeGRoUzNrdG1GeXBycTEtc0taMTVsZV9nS0hWeUlkZHNyUi1OUWFpT0NGWFVBQkxKNnVDUVhqOUd3VTBqN3dmYy1ZNlVwWDcwSVZUTzk1Ml9QRWIxUV9TazI3ZWM1WFVVaDh6NjljX3FMcWJsUHBqMHNfaElKa3RkZ1BJcQ?oc=5)
+
+---
+
+### [Entrenador italiano Simone Inzaghi es sometido a intervención quirúrgica urgente por apendicitis - Uruguay Al Día](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM09JZ1hYZUlxaE5oT2FRcll1YnVOX3RTaGRQZDNzVXhmSFNRV3dYS2hUTDN4N1ltZXdKdVVobGtjek8yTmExRktCTkk3QU0xV2U2YnZlOEF4SEVQeUMybnZfZ18zRXdTMGNra1VUcFBEbHJQWTFJTmxNWUlDdWVfUzdETHVXZmhQVHlyRkFWeU9JOFdfbEFqUnBjOEd4OTZGaDBQMmw5NGV4MU43eVNzaWY2TEpaSVh2UUt0QmhHOG1WY2c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “apendicitis” → indicación predicha «appendicitis» (L5)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM09JZ1hYZUlxaE5oT2FRcll1YnVOX3RTaGRQZDNzVXhmSFNRV3dYS2hUTDN4N1ltZXdKdVVobGtjek8yTmExRktCTkk3QU0xV2U2YnZlOEF4SEVQeUMybnZfZ18zRXdTMGNra1VUcFBEbHJQWTFJTmxNWUlDdWVfUzdETHVXZmhQVHlyRkFWeU9JOFdfbEFqUnBjOEd4OTZGaDBQMmw5NGV4MU43eVNzaWY2TEpaSVh2UUt0QmhHOG1WY2c?oc=5)
+
+---
+
+### [Simone Inzaghi es operado de urgencia por un cuadro de apendicitis - El Reporte Diario](https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2p1ZzJDazhUWGJ3dE1zZ1hMNnBncUNaS1VwUmM1d09ndUFTTk1sRERDX2RuamdLSFItSWNGZGN0QzlzLXJWS0c1bE9LSEkweXR4VjhIOGpQb0ZXb0pVMDJTNmlOUzBHUlc2cnZrVFRlWDhUMmM2cENwTWM4MmlmTkxGejRLamZGQ2lCcXFpOUNQRzRvV1ppMGoxUnMzVzQ3Sms4TGtSenFrRWd1TlBkS0JZUVZpSFA0UVJpT0RiRQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “apendicitis” → indicación predicha «appendicitis» (L5)</span>
+
+Fuente: [El Reporte Diario](https://news.google.com/rss/articles/CBMivwFBVV95cUxPd2p1ZzJDazhUWGJ3dE1zZ1hMNnBncUNaS1VwUmM1d09ndUFTTk1sRERDX2RuamdLSFItSWNGZGN0QzlzLXJWS0c1bE9LSEkweXR4VjhIOGpQb0ZXb0pVMDJTNmlOUzBHUlc2cnZrVFRlWDhUMmM2cENwTWM4MmlmTkxGejRLamZGQ2lCcXFpOUNQRzRvV1ppMGoxUnMzVzQ3Sms4TGtSenFrRWd1TlBkS0JZUVZpSFA0UVJpT0RiRQ?oc=5)
+
+---
+
+### [Simone Inzaghi, operado de urgencia debido a una apendicitis](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQl9IUHdLQ3VkMDVoX3BWcGtnaE11SEdVX1JHbklrQl9PVEFERjFlSldyV01JWTlSNGRGaHYwY3JHNFdqVXFFZkRTd0ZBTUhNaW9jRXFzZ3FobUs3ejJQc2sybFJsa1dvLVd3OTFGSHBVS29jTFpEVDBUR2hMT2JxbEhZcXRkcTU0clJtVDdFOGl2WlB4RXM4STQzN243WWtYTjE4bFd3el9NMlRWLUNYYnlONUFrbVhoVjZmeGpVQllDdW1HcWdRazl2MXBNajBEU1FZYng4aGJEN3QweVEtbFNlOURVNDdaQjdVYlRyMUs1TW1yTW1vU2pfQzhrZw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “apendicitis” → indicación predicha «appendicitis» (L5)</span>
+
+Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQl9IUHdLQ3VkMDVoX3BWcGtnaE11SEdVX1JHbklrQl9PVEFERjFlSldyV01JWTlSNGRGaHYwY3JHNFdqVXFFZkRTd0ZBTUhNaW9jRXFzZ3FobUs3ejJQc2sybFJsa1dvLVd3OTFGSHBVS29jTFpEVDBUR2hMT2JxbEhZcXRkcTU0clJtVDdFOGl2WlB4RXM4STQzN243WWtYTjE4bFd3el9NMlRWLUNYYnlONUFrbVhoVjZmeGpVQllDdW1HcWdRazl2MXBNajBEU1FZYng4aGJEN3QweVEtbFNlOURVNDdaQjdVYlRyMUs1TW1yTW1vU2pfQzhrZw?oc=5) · [Teleprensa](https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUppOFlmZ1ZhdTJ1S2htV215OWdtVE1OV0dlS0J5bm83QTlQTzVKR2RZRFJQeWlHZnk4SjZTbnZnbnczSzh2cHY2WXVsNF9ieXZ3Tjk3RjF3MVdHbXNGY0NVUEZ0SkRtZ01lOEdKakhuZzBpUFFibmJZOGFQbmNrLTAtUWU0d1drckFxTGJBSGhkRmZ3SXByQjFOUGpPczZrMENUeDBOWXpNMUpmQUlKcm5BNUZSZFI4T2RLMlVCZlB6V3czc252RlJCZzFDQdIB0wFBVV95cUxPaWRmamdGU1UxdjhvXzJTS3NMdFhsc25XbDZjX2J2Ym81ZUFkSEJPWmpUNTdybDZkNFp1Sm5tQmwzdV9hWEEzZE1GNmxRS19ySEZzRlcyZ3YxVVVrVloweGdWT1RTOFNkb3VDVkRtcnlsVm41N2NhNVRROWFqcXZDUDU0M3NPdUZzMU01MEtIT1dPak1weTZmQTI4QW1WMkFMWERRODJlQTRPNFVPbWZHTlB5R01QclpWZGhROXhReXBuSFlqNXBtY01hRk9fdFFnM1Jn?oc=5)
+
+---
+
+### [Simone Inzaghi, operado de urgencia de apendicitis a seis días del decisivo derbi de Riad - El Periódico Deportivo](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXRqVGlYZHRKQUoyTUp6V1FHaVd6dDVsRExMdnRUYkhxT1VsSnVUQTRSMUxlNkhGR0lWUDRNUkljb25DLWRPdkpYbl9waVRxX254d1JWcWtvNUVsWDd5QUl0azllanE4dWQ4RXdTUU5saTFlZGRfbjExSnlvWlZtbFRyc2tDXzk0MjQ0cUdONmxuWGw0aHJ4dGx0UXZkYXdPTlpVMzJod3J0Q2hWczlhWEJWR1M0TFM0bUk2dFg5ZlJWZE1Xd0hrUGtQQy1NQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">apendicitis</span>
+
+<span class="news-basis">Relación: “apendicitis” → indicación predicha «appendicitis» (L5)</span>
+
+Fuente: [El Periódico Deportivo](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXRqVGlYZHRKQUoyTUp6V1FHaVd6dDVsRExMdnRUYkhxT1VsSnVUQTRSMUxlNkhGR0lWUDRNUkljb25DLWRPdkpYbl9waVRxX254d1JWcWtvNUVsWDd5QUl0azllanE4dWQ4RXdTUU5saTFlZGRfbjExSnlvWlZtbFRyc2tDXzk0MjQ0cUdONmxuWGw0aHJ4dGx0UXZkYXdPTlpVMzJod3J0Q2hWczlhWEJWR1M0TFM0bUk2dFg5ZlJWZE1Xd0hrUGtQQy1NQQ?oc=5)
+
+---
 
 ### [Ala Jaza es intervenido por apendicitis; se encuentra estable y en proceso de recuperación - El Nuevo Diario](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUQ4cDhkVmdZMGxKTGtMcDN4ZWlaN2lOdTVJSWYxaDdQQXE2SXIybDl2cWQ5YkQ1eG9qTml4NVVjSFV4SlUyaWhibzktdXV4R1pBQWc1WGFjVDdiZ3cwdlJsbllCOFdTalhvRUlBSktuUnNGUGFUdEFvcXhXYW1ma2Y1OU5LU1FDdE5sYmhDc3ZEUmQtVTdtbDZDbGMyQm56dXUtQjJaR2dqMEpOQzdHUDc5TFN5REJ4b0pV?oc=5)
 

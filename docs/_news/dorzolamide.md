@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamide?">
-<strong>Dorzolamide</strong> tiene actualmente <strong>38 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamide</strong> tiene actualmente <strong>42 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Esta página combina las indicaciones predichas por IA para Dorzolamide con las 
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (38)
+## Noticias relacionadas (42)
+
+### [¿Podría el microbioma ofrecer pistas sobre la alopecia?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
+
+---
+
+### [¡Adiós a la calvicie! El Chiquis Fernández lanzará shampoo para recuperar el cabello](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm5OR2RJVnpiNFN5Y1dheDlKMGpXLVBRR1NweG52cG1IZ1M1Q3l5djhUQXFZZll4dTNEbGMwRFlWZWZJN0x6V0lreUltbXNWV1pOVzJLVzFHM2tvUEVJVDB5aUJ1TWk1bDRobkZEQk5ydTUydjFaV3l3ekk4VDlkUEdMNEtNUVRhOUxXeW1oN196aHZGazBaTVV2ZVdpQV9hTFhsZVZpejdURXVUSFY0SFFiQzlwRERPbVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm5OR2RJVnpiNFN5Y1dheDlKMGpXLVBRR1NweG52cG1IZ1M1Q3l5djhUQXFZZll4dTNEbGMwRFlWZWZJN0x6V0lreUltbXNWV1pOVzJLVzFHM2tvUEVJVDB5aUJ1TWk1bDRobkZEQk5ydTUydjFaV3l3ekk4VDlkUEdMNEtNUVRhOUxXeW1oN196aHZGazBaTVV2ZVdpQV9hTFhsZVZpejdURXVUSFY0SFFiQzlwRERPbVE?oc=5)
+
+---
+
+### [Rachel Fleit, la directora que ocultó su calvicie de niña y ahora filma a quien se muestra - Martin Cid Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHhJQjhCSk5fSG9TeFVYT2RHbkYwRm5PdGQ2R01PN1JpNERHWWVLREY2aU5CT0JKdlg4WXlsbUFvenMtUG40Qm5Oajh1MWZrMVltM1BGMlBSbnk4emFpWnFoUGd2TmxrWFZCcVhocmJOZ0ltamRyVE01X2lVMXVoSlVUNy0xY0tnR0M3NFhkNjhyV1dESHhDNDJZczlqX3VRSTZWUU93SzU4S29QcTQ5UmFESk1hbm1rWWVsOUpFQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHhJQjhCSk5fSG9TeFVYT2RHbkYwRm5PdGQ2R01PN1JpNERHWWVLREY2aU5CT0JKdlg4WXlsbUFvenMtUG40Qm5Oajh1MWZrMVltM1BGMlBSbnk4emFpWnFoUGd2TmxrWFZCcVhocmJOZ0ltamRyVE01X2lVMXVoSlVUNy0xY0tnR0M3NFhkNjhyV1dESHhDNDJZczlqX3VRSTZWUU93SzU4S29QcTQ5UmFESk1hbm1rWWVsOUpFQQ?oc=5)
+
+---
 
 ### [Lago San Roque: Evacuaron en lancha a un hombre con insuficiencia respiratoria - El Diario de Carlos Paz](https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tyT2tHaWgyNlg1OUFKdXd1Z2xqV3dwUVdmUU50UlJmaEtfdm1vY2hFQlZYQkdMNE9aYTJyU2VqWlZkcTQwb2pTaS11NkpCLU1aQWRsNXBET3M3eTQxMVJzMXpQeThZSmxxaHVDcklMaXBYZS05bW5scEd0bjFhZ21SMVptNlRDU2NQc2pmeXFEbGJuRmo3YUdlQVJkX3RtT2Frai1SRmJKOGJ3N3U5bGFvNVFnRnJsaDhPcGd4RTJPRm53S0xsVG1DV2E?oc=5)
 
@@ -78,6 +108,16 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSzVhM2
 <span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPWU4zczJkVUlSNG5VTDAyNEdheVJseFgycHJZVWp6MEw0WlJpNm9rRWZtb1VuOFVJQWZWNDg0OTdhR2p5VXlZWXVyS0lTak5SZm5fTm9YaXNhcjhka1U4ZUpfMEt5Y1NodGNuZ2Z4UjJrZGhINkZjQ1VoWkQxSDhGQXdEWQ?oc=5)
+
+---
+
+### [Por qué practicar deporte y tomar proteína en polvo pueden generar calvicie, según una experta - El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxQR25rdzNFbjQ4QUJuallFWW9fQ1c1OVJoeHQxbjU4Z2dXaHh6Q2NLcHdRMFhFdHloYTlTOTN1M1FGcllBVy1nOS1oREdqYUJWUmtOWHNMU21HSVplcnNlemRGQ0x0MFJETVZFSnd4VU1aNjd1V1Y3TlNSRVNRa2licTdCbmlGdjU3ZVQwUV96TURJV09OMG42RUxEM1JhYUl0blJXS1QyakVuQkJqX2o1RUl6ZkJNeTByUklCRkItVGtyNUc5SFNzMHg2RUVUQlRNcWlNNmFMbUpZX0ZBMGgyZEo0RHZnUHU1LWdQLU1IOE9XSFZhR1Q1SHZKZFNPNkZETzhvNndmUUljaUVFRWd3S9IB-wFBVV95cUxNYmVFVFNTajBHeWZqRGhUQVlfUUt5d0pXNGtzQmVaa3ZNblZRd2RZcXZ2cXE1UUJWNnZVQmt0Z2ozQ2kzYlJHN2hQQUU1YnVzcFZwX2wtUW12RzBVSjBrOXFRcXRLaUZnbllvSTJ0OEpsSVBwQlhIdTA4dFBoUlhnUGE5ZEhCcF8xQmluUVFGazdzLUp4UHVJRHdxSk00SHdMc1YtemZoeUZMV1plLVVqVDJTa0k5NTRNRWRwdXZrc21WRGYzTmhCQnNBY1VFQ0FoUF90WEdyTmc1MUpMZWpkbHFqX1UtZHd5Qzc1Q25fYkF6NWIxa3RRTWZhNA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxQR25rdzNFbjQ4QUJuallFWW9fQ1c1OVJoeHQxbjU4Z2dXaHh6Q2NLcHdRMFhFdHloYTlTOTN1M1FGcllBVy1nOS1oREdqYUJWUmtOWHNMU21HSVplcnNlemRGQ0x0MFJETVZFSnd4VU1aNjd1V1Y3TlNSRVNRa2licTdCbmlGdjU3ZVQwUV96TURJV09OMG42RUxEM1JhYUl0blJXS1QyakVuQkJqX2o1RUl6ZkJNeTByUklCRkItVGtyNUc5SFNzMHg2RUVUQlRNcWlNNmFMbUpZX0ZBMGgyZEo0RHZnUHU1LWdQLU1IOE9XSFZhR1Q1SHZKZFNPNkZETzhvNndmUUljaUVFRWd3S9IB-wFBVV95cUxNYmVFVFNTajBHeWZqRGhUQVlfUUt5d0pXNGtzQmVaa3ZNblZRd2RZcXZ2cXE1UUJWNnZVQmt0Z2ozQ2kzYlJHN2hQQUU1YnVzcFZwX2wtUW12RzBVSjBrOXFRcXRLaUZnbllvSTJ0OEpsSVBwQlhIdTA4dFBoUlhnUGE5ZEhCcF8xQmluUVFGazdzLUp4UHVJRHdxSk00SHdMc1YtemZoeUZMV1plLVVqVDJTa0k5NTRNRWRwdXZrc21WRGYzTmhCQnNBY1VFQ0FoUF90WEdyTmc1MUpMZWpkbHFqX1UtZHd5Qzc1Q25fYkF6NWIxa3RRTWZhNA?oc=5)
 
 ---
 

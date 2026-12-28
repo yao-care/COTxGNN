@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ioversol. 9 indicaciones predichas."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ioversol?">
-<strong>Ioversol</strong> tiene actualmente <strong>27 noticias</strong> y 9 indicaciones predichas.
+<strong>Ioversol</strong> tiene actualmente <strong>31 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ Esta página combina las indicaciones predichas por IA para Ioversol con las úl
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (31)
+
+### [¿Podría el microbioma ofrecer pistas sobre la alopecia?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Relación: “alopecia” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Medscape](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
+
+---
+
+### [¡Adiós a la calvicie! El Chiquis Fernández lanzará shampoo para recuperar el cabello](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm5OR2RJVnpiNFN5Y1dheDlKMGpXLVBRR1NweG52cG1IZ1M1Q3l5djhUQXFZZll4dTNEbGMwRFlWZWZJN0x6V0lreUltbXNWV1pOVzJLVzFHM2tvUEVJVDB5aUJ1TWk1bDRobkZEQk5ydTUydjFaV3l3ekk4VDlkUEdMNEtNUVRhOUxXeW1oN196aHZGazBaTVV2ZVdpQV9hTFhsZVZpejdURXVUSFY0SFFiQzlwRERPbVE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm5OR2RJVnpiNFN5Y1dheDlKMGpXLVBRR1NweG52cG1IZ1M1Q3l5djhUQXFZZll4dTNEbGMwRFlWZWZJN0x6V0lreUltbXNWV1pOVzJLVzFHM2tvUEVJVDB5aUJ1TWk1bDRobkZEQk5ydTUydjFaV3l3ekk4VDlkUEdMNEtNUVRhOUxXeW1oN196aHZGazBaTVV2ZVdpQV9hTFhsZVZpejdURXVUSFY0SFFiQzlwRERPbVE?oc=5)
+
+---
+
+### [Rachel Fleit, la directora que ocultó su calvicie de niña y ahora filma a quien se muestra - Martin Cid Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHhJQjhCSk5fSG9TeFVYT2RHbkYwRm5PdGQ2R01PN1JpNERHWWVLREY2aU5CT0JKdlg4WXlsbUFvenMtUG40Qm5Oajh1MWZrMVltM1BGMlBSbnk4emFpWnFoUGd2TmxrWFZCcVhocmJOZ0ltamRyVE01X2lVMXVoSlVUNy0xY0tnR0M3NFhkNjhyV1dESHhDNDJZczlqX3VRSTZWUU93SzU4S29QcTQ5UmFESk1hbm1rWWVsOUpFQQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [Martin Cid Magazine](https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHhJQjhCSk5fSG9TeFVYT2RHbkYwRm5PdGQ2R01PN1JpNERHWWVLREY2aU5CT0JKdlg4WXlsbUFvenMtUG40Qm5Oajh1MWZrMVltM1BGMlBSbnk4emFpWnFoUGd2TmxrWFZCcVhocmJOZ0ltamRyVE01X2lVMXVoSlVUNy0xY0tnR0M3NFhkNjhyV1dESHhDNDJZczlqX3VRSTZWUU93SzU4S29QcTQ5UmFESk1hbm1rWWVsOUpFQQ?oc=5)
+
+---
+
+### [Por qué practicar deporte y tomar proteína en polvo pueden generar calvicie, según una experta - El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxQR25rdzNFbjQ4QUJuallFWW9fQ1c1OVJoeHQxbjU4Z2dXaHh6Q2NLcHdRMFhFdHloYTlTOTN1M1FGcllBVy1nOS1oREdqYUJWUmtOWHNMU21HSVplcnNlemRGQ0x0MFJETVZFSnd4VU1aNjd1V1Y3TlNSRVNRa2licTdCbmlGdjU3ZVQwUV96TURJV09OMG42RUxEM1JhYUl0blJXS1QyakVuQkJqX2o1RUl6ZkJNeTByUklCRkItVGtyNUc5SFNzMHg2RUVUQlRNcWlNNmFMbUpZX0ZBMGgyZEo0RHZnUHU1LWdQLU1IOE9XSFZhR1Q1SHZKZFNPNkZETzhvNndmUUljaUVFRWd3S9IB-wFBVV95cUxNYmVFVFNTajBHeWZqRGhUQVlfUUt5d0pXNGtzQmVaa3ZNblZRd2RZcXZ2cXE1UUJWNnZVQmt0Z2ozQ2kzYlJHN2hQQUU1YnVzcFZwX2wtUW12RzBVSjBrOXFRcXRLaUZnbllvSTJ0OEpsSVBwQlhIdTA4dFBoUlhnUGE5ZEhCcF8xQmluUVFGazdzLUp4UHVJRHdxSk00SHdMc1YtemZoeUZMV1plLVVqVDJTa0k5NTRNRWRwdXZrc21WRGYzTmhCQnNBY1VFQ0FoUF90WEdyTmc1MUpMZWpkbHFqX1UtZHd5Qzc1Q25fYkF6NWIxa3RRTWZhNA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">calvicie</span>
+
+<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMikAJBVV95cUxQR25rdzNFbjQ4QUJuallFWW9fQ1c1OVJoeHQxbjU4Z2dXaHh6Q2NLcHdRMFhFdHloYTlTOTN1M1FGcllBVy1nOS1oREdqYUJWUmtOWHNMU21HSVplcnNlemRGQ0x0MFJETVZFSnd4VU1aNjd1V1Y3TlNSRVNRa2licTdCbmlGdjU3ZVQwUV96TURJV09OMG42RUxEM1JhYUl0blJXS1QyakVuQkJqX2o1RUl6ZkJNeTByUklCRkItVGtyNUc5SFNzMHg2RUVUQlRNcWlNNmFMbUpZX0ZBMGgyZEo0RHZnUHU1LWdQLU1IOE9XSFZhR1Q1SHZKZFNPNkZETzhvNndmUUljaUVFRWd3S9IB-wFBVV95cUxNYmVFVFNTajBHeWZqRGhUQVlfUUt5d0pXNGtzQmVaa3ZNblZRd2RZcXZ2cXE1UUJWNnZVQmt0Z2ozQ2kzYlJHN2hQQUU1YnVzcFZwX2wtUW12RzBVSjBrOXFRcXRLaUZnbllvSTJ0OEpsSVBwQlhIdTA4dFBoUlhnUGE5ZEhCcF8xQmluUVFGazdzLUp4UHVJRHdxSk00SHdMc1YtemZoeUZMV1plLVVqVDJTa0k5NTRNRWRwdXZrc21WRGYzTmhCQnNBY1VFQ0FoUF90WEdyTmc1MUpMZWpkbHFqX1UtZHd5Qzc1Q25fYkF6NWIxa3RRTWZhNA?oc=5)
+
+---
 
 ### [NO PUEDE REVELAR SU CALVICIE POR CONTRATO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1ppMTU0aThDODlrOUpyZnVHNC1NbUZCRDlMaFhKNWdsa1Y2RmQ2bkNsNEswSGFoMlQzRGg0cHlYN1JtS0tfZWU2M0Nua1NYN1Z0UXMtMmxwZTdLMTh3ZnljdXBVX1JTZHZtQi1uRG1HQ2xZVWRYZ0pOd19HRVNhZHQyLWEwX1UtdF9JbTQwQjZvejZGQnpadVM1NHlmNVNIMTRvTEdGa2M1M0NvNWc?oc=5)
 

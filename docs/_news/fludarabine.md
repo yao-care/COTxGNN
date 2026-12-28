@@ -74,6 +74,16 @@ Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95c
 
 ---
 
+### [Los expertos médicos coinciden: el color natural de tu pelo alerta del riesgo de sufrir cáncer o párkinson - El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWNaNEEyQnlJZVJKekJkek8zV0xJR1lGOU9hbGg1anNDcUVRRW8ycEhyc294Sl9zNnl0bDFSRktuc2E0bHEtT3pMN0pEWm9ZTWtPRXRsWFNOSHdKdGtRRTIycm1FVW5vTk5pdkFQRHFKZjMxbHE3bHZEUkxrWTRBcGRVMnVVOXE0eDRtMmE4N2QweUF5MnBiOGM2OV9fV1NfemRqT0JyMGcxa1k1Yk5haVg3UWFpRHhGQ1VkVzdKLXA1dVIzejM0cTZnVUp2VjhsaWNTV3cxQ0x5Sm5CNGVQOWpERmIwY1dwNUNDTVhwZzJ3VVRKTXlEcWlHVlhPRGlVaDVqOV9qazBhUdIB9AFBVV95cUxNc001Ty02ZTlJUVlJVmdhYWxwWUxtdDlSU09zMjJMYjc2UmZJdTJyX3hrNWk2aHRHOHhUU25CTHdfSC1IQzVuT1UtVVc0cklCVnd3RXJzTmllb3FPU1RBd20zNzhFQWtpblFhTGZaSW5LdE1Nczc1TF9rZ0tudlNtMjlmejNsUHE1aUdiUGlKZk5VTkFuZlNoZVZLVENQdmxiazlNZlcxUHV0NHNndWlmYUxCZHhaVlNVRlRnZFJRaEtsczZQWHlxbjhQNU9KTXBadVR2dkVQRG00ZzNOLWgzZVJsMG1RSHZHclEyV1g0aHRWOGw2?oc=5)
+
+---
+
 ### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -531,16 +541,6 @@ Fuente: [IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmw5bz
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Divinity](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2F4aU0wUDIzQks2MU9oYm5kdkFsVGh5bDE5M3ZUbHMzYUxHdVBzaC1YT3RaOE5ROV9McmJyeU9YdTlXSVZON3ZtRzFVVnBRdktTYXJVQmlaXzlCZFZwdWdkUmZ1TlF5bUtGenJLLVF4VWM0dUdhM19lSElWWnB5czZFdDZaUW1yb0E1T2g0ZnpWM1pSZFR1X0p1ZGgzVGFGMl9zdEZpeUxDNXZkN2h1TDZOOTJDdzlfeEcxM3JuMTM0SmVmcUNNd0N6U1YtemhhVmJibG1R?oc=5)
-
----
-
-### [Aragón implanta el cribado poblacional de cáncer de cérvix para mujeres de 25 a 65 años - Aragón Play](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT25pWG9VR3REc3IxeXFXdWVQNXpUdHRvaVp0Ym9TdmI2MDJCZnZpZHpwamJ1RDZnc2FGeDdFVFB4NFVuNlE5cGNoUGNveVAzRlQwQmRYa09CUTFlU2NMbzNSMmtRSzFadHJBY1lsVm9WcWNtM3lXa1BDekZaand6RHE3dF9RV2xxc2RiN1RvWk9OZXU5emhIMVdxbzZ0ek0ybEFRM3h2NE9xVFlJLWlZb3Rta1FzdEtQRTc5NnB3?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Aragón Play](https://news.google.com/rss/articles/CBMivgFBVV95cUxPT25pWG9VR3REc3IxeXFXdWVQNXpUdHRvaVp0Ym9TdmI2MDJCZnZpZHpwamJ1RDZnc2FGeDdFVFB4NFVuNlE5cGNoUGNveVAzRlQwQmRYa09CUTFlU2NMbzNSMmtRSzFadHJBY1lsVm9WcWNtM3lXa1BDekZaand6RHE3dF9RV2xxc2RiN1RvWk9OZXU5emhIMVdxbzZ0ek0ybEFRM3h2NE9xVFlJLWlZb3Rta1FzdEtQRTc5NnB3?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Paracetamol. 0 indicaciones predichas."
 permalink: /news/paracetamol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-28
 ---
 
 # Noticias sobre Paracetamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Paracetamol?">
-<strong>Paracetamol</strong> tiene actualmente <strong>2 noticias</strong> y 0 indicaciones predichas.
+<strong>Paracetamol</strong> tiene actualmente <strong>3 noticias</strong> y 0 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ Esta página combina las indicaciones predichas por IA para Paracetamol con las 
 <p><a href="{{ '/drugs/paracetamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [La pregunta clave en estos días de virus y resfriados: ¿ibuprofeno o paracetamol? - 20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
+
+2026-12-28 <span class="news-drug-tag">Ibuprofeno</span> <span class="news-drug-tag">Paracetamol</span>
+
+<span class="news-basis">Relación: “paracetamol” → la noticia menciona este medicamento</span>
+
+Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlVrTXJwdHJTaTYzYV9DYU16R0Vnalczd3c3WWdtWE5jdEFfNUVFbTdOeW1BYW9tVnpJZUdUR0x2RUJzaTdDckhTc0c4bFhGYnE1RXktMUxfX2NJbHpsdGM4UE5RZ0pET2NPTWItOFdmQnRaWnJRLXluUkhjVWhYOU9IQmItYTVxcWVWcm9VRmhSdXJ5UlRtU2JkZm95R1dxM2x3MVB2TmR0a1pzY283eE5nWWhjaWs0TWZtdy1xaHlReElCQ1NBQm1VX0Y1RFYyc3c?oc=5)
+
+---
 
 ### [🔴🔵En diálogo con Exitosa, María Sofía Cuba, viceministra de Salud Pública del Minsa, respondió a la alerta por el posible bajo stock de paracetamol ante el incremento de casos de dengue. La funcionaria aseguró que cuentan con una organización para garantizar el abastecimiento y evitar que falte este medicamento.
 
