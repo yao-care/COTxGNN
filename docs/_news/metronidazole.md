@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metronidazole. 10 indicaciones predichas."
 permalink: /news/metronidazole/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Metronidazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metronidazole?">
-<strong>Metronidazole</strong> tiene actualmente <strong>12 noticias</strong> y 10 indicaciones predichas.
+<strong>Metronidazole</strong> tiene actualmente <strong>15 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Esta página combina las indicaciones predichas por IA para Metronidazole con la
 <p><a href="{{ '/drugs/metronidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (15)
+
+### [Reporta Salud 966 casos de miasis por gusano barrenador en 30 estados - Net Noticias](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZU1xYzd2UmRYdUNNRjFOdy1OdkVINGNnOFhvSENSbXFmUzJSdW5qVDh4NHdCUVNudV9fMDFDSHBiNmxZUGZ0ME1la0ZvaE1fQ0p0cU9hT3RsNzNfdGdvRjQ3WlNlT0xUNmNIR1hUSnVDYnNYRURFMjFtclowY1ROVVpQMWNjX1R3d3VPS1FEVVBLZHA0THpJZ25LUC1aSi1QZDNn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Miasis</span>
+
+<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
+
+Fuente: [Net Noticias](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZU1xYzd2UmRYdUNNRjFOdy1OdkVINGNnOFhvSENSbXFmUzJSdW5qVDh4NHdCUVNudV9fMDFDSHBiNmxZUGZ0ME1la0ZvaE1fQ0p0cU9hT3RsNzNfdGdvRjQ3WlNlT0xUNmNIR1hUSnVDYnNYRURFMjFtclowY1ROVVpQMWNjX1R3d3VPS1FEVVBLZHA0THpJZ25LUC1aSi1QZDNn?oc=5)
+
+---
+
+### [Miasis cutáneas en pequeños rumiantes, ¿qué hay de nuevo? - Interempresas Media](https://news.google.com/rss/articles/CBMipAFBVV95cUxONjdtdmhpNHRwOG1tRV9rRkJHX3dudk5UWTdBdnV2UTZBZ2VlZXk0SVNhd0VrQ0RVMEI5TmhSeFoxTUJTN1R6YmptdWFBd1pWS1EyY2RzcFdEbkNjRm5MZkoyZWNEMG10bGtZYW9UYWZCQzNfc2ZkYkhqNjZYQnhLNkxGd085eWYzUFNmVGxfRW16RnNzanR6VldZNk5nUExWNVpOZQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Miasis</span>
+
+<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
+
+Fuente: [Interempresas Media](https://news.google.com/rss/articles/CBMipAFBVV95cUxONjdtdmhpNHRwOG1tRV9rRkJHX3dudk5UWTdBdnV2UTZBZ2VlZXk0SVNhd0VrQ0RVMEI5TmhSeFoxTUJTN1R6YmptdWFBd1pWS1EyY2RzcFdEbkNjRm5MZkoyZWNEMG10bGtZYW9UYWZCQzNfc2ZkYkhqNjZYQnhLNkxGd085eWYzUFNmVGxfRW16RnNzanR6VldZNk5nUExWNVpOZQ?oc=5)
+
+---
+
+### [Cerca de mil casos de miasis en humanos por gusano barrenador](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmtRT0VIT0Zub3hrTnBZUlRFZ2RtNkN2eDlJaDNrTTVoc2UzV1U2aHhTSHpwOEhjS1RXTW5IbXhFZVQtSHdvaXh2bHp6cGxVOVpHYjNTN05QX0EwczVDYlUzd2xkeGx3WlFwRFR5R0k1Q0FGVWRhWV9MRjUzZmtHdHIwamVPdTA2U1Y2clFoRXM0b0lkVElvSFNHS3U4SW9p?oc=5)
+
+2026-12-27 <span class="news-indication-tag">Miasis</span>
+
+<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
+
+Fuente: [Unomásuno](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmtRT0VIT0Zub3hrTnBZUlRFZ2RtNkN2eDlJaDNrTTVoc2UzV1U2aHhTSHpwOEhjS1RXTW5IbXhFZVQtSHdvaXh2bHp6cGxVOVpHYjNTN05QX0EwczVDYlUzd2xkeGx3WlFwRFR5R0k1Q0FGVWRhWV9MRjUzZmtHdHIwamVPdTA2U1Y2clFoRXM0b0lkVElvSFNHS3U4SW9p?oc=5) · [Excélsior](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGRBUENNaU92Ni1nZmdpZmZCSmxiWXhjc0dLNldTYTFIUXBqY2M3QkpzTE5xelBuUjUyLUhfbFdSTW43LTdrT1NsS3hNWUsxZkxaNzFmZ1d6OEVXeUdnM2pWV3pBWlBsM3pXRXBfMld4bm1BWkFPSUI3SnNXMDl6SE40d2hYcjVKS0RrOUJB0gGTAUFVX3lxTE1jbWFoMHFvanZ4MXJ1WDI4aHBrZ1F6X1lQclhrdEFyV3QzdTNSejlqNE9USGEyTDFTM1c0WnViVGtoZ2MxdmMwUWVvcWxuMV9kWDBSVHFBRVNTOEpCbk9hSzM0OUt0dk9ZR1ZfRW5qeWdSRkRRd2xhV3VEM2NJUDNTS25ReUdISWs3ZnVMSk9KTHFTWQ?oc=5)
+
+---
 
 ### [Rescataron a un perro que presentaba "desnutrición extrema y miasis en ambas orejas" - Info Blanco Sobre Negro](https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUlkTHE1ZHlJQzJFX3JrdTZNdEZEazlOOGljbGhGcXBCZm85UnBRMmI3Yk5VeFVYWlE3YTNMSXBseUxFTENKRkt6Ylc1ZmYxNF9fcHIzaG9zOXc4R1Bxc2pFTTBtSFV6bGF2dWpQNGFHN1JOenpvcmxDYkt6WXBfSlhqUHRlUnB4LTlEOWVjR21LU1BLU0xQdEZqWk1jY29aSzRNU0kyX3VVLUFqNmhRQzVIQXRrd3pvbmJobXV6Q0JQX0JnV0kwRDU5VW0?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Methotrexate. 7 indicaciones predichas."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Methotrexate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Methotrexate?">
-<strong>Methotrexate</strong> tiene actualmente <strong>3 noticias</strong> y 7 indicaciones predichas.
+<strong>Methotrexate</strong> tiene actualmente <strong>4 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Methotrexate con las
 <p><a href="{{ '/drugs/methotrexate/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (4)
+
+### [Identifican un perfil de 89 genes asociado al rabdomiosarcoma infantil de alto riesgo - Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0tEMVlYZVV4Q3JiV3ktTkxTX3poVzFaRHNJTlRSTW85T2xneHJ0RG43SllPaC04dEROUVpLeHUteFNzZzloaC1xQVdiRFdQcWZvcVFzSE9ZYk4zakl0MjN2R1VCSVRZaXJ2aERMV0c3ellGSkM5UDdoOFRyZEJxWkY0X21WY0ttY3Q1MEp5S0RJSDdHZXZNMnZTT1BFcy1iVHl1RjNCdVlCNTYzMWQxeklIOHk0TW8zS1VGYi1hazF2RnVfMXJieGhMakk1Mmlq?oc=5)
+
+2026-12-25 <span class="news-indication-tag">Rabdomiosarcoma</span>
+
+<span class="news-basis">Relación: “Rabdomiosarcoma” → indicación predicha «Rabdomiosarcoma (rhabdomyosarcoma (disease))» (L5)</span>
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0tEMVlYZVV4Q3JiV3ktTkxTX3poVzFaRHNJTlRSTW85T2xneHJ0RG43SllPaC04dEROUVpLeHUteFNzZzloaC1xQVdiRFdQcWZvcVFzSE9ZYk4zakl0MjN2R1VCSVRZaXJ2aERMV0c3ellGSkM5UDdoOFRyZEJxWkY0X21WY0ttY3Q1MEp5S0RJSDdHZXZNMnZTT1BFcy1iVHl1RjNCdVlCNTYzMWQxeklIOHk0TW8zS1VGYi1hazF2RnVfMXJieGhMakk1Mmlq?oc=5)
+
+---
 
 ### [El mercadillo solidario de Torquemada recauda fondos para la investigación del rabdomiosarcoma - El Norte de Castilla](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQ1YU5kTk5tN1Z1d3o0RzNkZG0xYWxxel9zSG1abzRUeDAyZmdKWG9IM3NjRmxGWHVWZHhGbUFENGV6VW9ZLU1iLXhNZ2twYzJxZDU0Sllta21mNmo4WXpGeUdIWl9JdGhoaVNFcDBmSWtJcGtfQTRLZDZsUzFjLTB3N3lscFNxdzVycXowTUREZktUc0VUVmc5RUtvQm82NkpuWkNCX1o2bWdwb0tWN2tmZ2pkbzluY2ZMNXJ5RXcyeTlXSW9wbXkzQXVVSU5QVGtwZnlRSHbSAd4BQVVfeXFMTkszNnl1X0xza1ZjLVlsVEZEdDVOdkxjYWVxTVQ5eWdnNHE2d2xocERjaVFDa3J5cm1uQzIwbG52Zzl0bW9nTTNUS081X09NQUR5RFNBOHBCSTh2U05YUWtqcGozZ0VBWlo4NWJpQ2t0WEtWWEpkd0JUQmtwQXIwdDRNVUdvVmVSRVo2enZxbnY0VXFtVS1IdjNOSUlPeHlJYkc5Q0E4OFlzaUdmMVhuMFNwTy1yTmExbUNkcG5kQ25UalZid0JaWlh3enN0WnFKS25FM29RXzBDZUFzb1pR?oc=5)
 

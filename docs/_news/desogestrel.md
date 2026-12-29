@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Desogestrel. 10 indicaciones predichas."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Desogestrel?">
-<strong>Desogestrel</strong> tiene actualmente <strong>2 noticias</strong> y 10 indicaciones predichas.
+<strong>Desogestrel</strong> tiene actualmente <strong>1 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Desogestrel con las 
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (1)
 
 ### [Rosa, sobre la menopausia precoz que la llevó a estar de baja: "No he llegado a contar en mi empresa la causa, es un tema tabú"](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVRrcWxXWFZCM3pNSmpfT0cwX0JSbHFRMmt4Qm1ORS1uWnR6ODdUYjNTRnRuN0JOODhyYjVaLV9JVGJBTTJTVTVJMlp6V1llYXpER2NJazhRcXVSVW5wYlpTTWpfWmRFN2hwTTBiV2pQQk04RWxtVkgtdGxzLTFVbDBRT3pVZkJGMGlqLS01bmdybG00MTZuNFc5U3lJTm1NU3hHZFNWdW1sZml4RE5MT0c0bUxVc29GbDdldGM0ZDFCTHBHdzhPcGN5bUF4cHdsenJN?oc=5)
 
@@ -51,16 +51,6 @@ Esta página combina las indicaciones predichas por IA para Desogestrel con las 
 <span class="news-basis">Relación: “menopausia precoz” → indicación predicha «primary ovarian failure» (L5)</span>
 
 Fuente: [Telecinco](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVVRrcWxXWFZCM3pNSmpfT0cwX0JSbHFRMmt4Qm1ORS1uWnR6ODdUYjNTRnRuN0JOODhyYjVaLV9JVGJBTTJTVTVJMlp6V1llYXpER2NJazhRcXVSVW5wYlpTTWpfWmRFN2hwTTBiV2pQQk04RWxtVkgtdGxzLTFVbDBRT3pVZkJGMGlqLS01bmdybG00MTZuNFc5U3lJTm1NU3hHZFNWdW1sZml4RE5MT0c0bUxVc29GbDdldGM0ZDFCTHBHdzhPcGN5bUF4cHdsenJN?oc=5)
-
----
-
-### [Els expertos alertan que la menopausia precoz eleva un 40% el riesgo cardíaco - El Món](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5)
-
-2026-11-29 <span class="news-indication-tag">menopausia precoz</span>
-
-<span class="news-basis">Relación: “menopausia precoz” → indicación predicha «primary ovarian failure» (L5)</span>
-
-Fuente: [El Món](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdDZ4NDhwVTNaMk83Sjl5dVJCemtuSWNLN2g0MDBXVTlGUnNoOVh3c04xVXZlcERjYjNYdXRHRU1aa3pwX3ZMSkFaZzI3enhyNlZ0NDRrTWNyOVdiMG5LTjREMzliLXExNVExa2I0UjQ2V0tCRC0zSDdiYTlaNzh3LUlKdGE3ZUpKZ2lnM2E5MWxaV05RY3ZyMnlFTkgyQWdFcm1zTU16YUt1SUN0cWZnaFlNWEdsN0lidGZDUzdFOA?oc=5)
 
 ---
 

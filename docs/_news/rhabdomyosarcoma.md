@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Rabdomiosarcoma (rhabdomyosarcoma). 2 noticias, 8 medicamentos relacionados."
+description: "Noticias de salud sobre Rabdomiosarcoma (rhabdomyosarcoma). 3 noticias, 8 medicamentos relacionados."
 permalink: /news/rhabdomyosarcoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Rabdomiosarcoma (rhabdomyosarcoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rabdomiosarcoma (rhabdomyosarcoma)?">
-<strong>Rabdomiosarcoma (rhabdomyosarcoma)</strong> tiene actualmente <strong>2 noticias</strong> y 8 medicamentos relacionados.
+<strong>Rabdomiosarcoma (rhabdomyosarcoma)</strong> tiene actualmente <strong>3 noticias</strong> y 8 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ Esta página reúne las últimas noticias de salud sobre «Rabdomiosarcoma» y e
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Identifican un perfil de 89 genes asociado al rabdomiosarcoma infantil de alto riesgo - Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0tEMVlYZVV4Q3JiV3ktTkxTX3poVzFaRHNJTlRSTW85T2xneHJ0RG43SllPaC04dEROUVpLeHUteFNzZzloaC1xQVdiRFdQcWZvcVFzSE9ZYk4zakl0MjN2R1VCSVRZaXJ2aERMV0c3ellGSkM5UDdoOFRyZEJxWkY0X21WY0ttY3Q1MEp5S0RJSDdHZXZNMnZTT1BFcy1iVHl1RjNCdVlCNTYzMWQxeklIOHk0TW8zS1VGYi1hazF2RnVfMXJieGhMakk1Mmlq?oc=5)
+
+2026-12-25
+
+Fuente: [Diario de Salud](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0tEMVlYZVV4Q3JiV3ktTkxTX3poVzFaRHNJTlRSTW85T2xneHJ0RG43SllPaC04dEROUVpLeHUteFNzZzloaC1xQVdiRFdQcWZvcVFzSE9ZYk4zakl0MjN2R1VCSVRZaXJ2aERMV0c3ellGSkM5UDdoOFRyZEJxWkY0X21WY0ttY3Q1MEp5S0RJSDdHZXZNMnZTT1BFcy1iVHl1RjNCdVlCNTYzMWQxeklIOHk0TW8zS1VGYi1hazF2RnVfMXJieGhMakk1Mmlq?oc=5)
+
+---
 
 ### [El mercadillo solidario de Torquemada recauda fondos para la investigación del rabdomiosarcoma - El Norte de Castilla](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUQ1YU5kTk5tN1Z1d3o0RzNkZG0xYWxxel9zSG1abzRUeDAyZmdKWG9IM3NjRmxGWHVWZHhGbUFENGV6VW9ZLU1iLXhNZ2twYzJxZDU0Sllta21mNmo4WXpGeUdIWl9JdGhoaVNFcDBmSWtJcGtfQTRLZDZsUzFjLTB3N3lscFNxdzVycXowTUREZktUc0VUVmc5RUtvQm82NkpuWkNCX1o2bWdwb0tWN2tmZ2pkbzluY2ZMNXJ5RXcyeTlXSW9wbXkzQXVVSU5QVGtwZnlRSHbSAd4BQVVfeXFMTkszNnl1X0xza1ZjLVlsVEZEdDVOdkxjYWVxTVQ5eWdnNHE2d2xocERjaVFDa3J5cm1uQzIwbG52Zzl0bW9nTTNUS081X09NQUR5RFNBOHBCSTh2U05YUWtqcGozZ0VBWlo4NWJpQ2t0WEtWWEpkd0JUQmtwQXIwdDRNVUdvVmVSRVo2enZxbnY0VXFtVS1IdjNOSUlPeHlJYkc5Q0E4OFlzaUdmMVhuMFNwTy1yTmExbUNkcG5kQ25UalZid0JaWlh3enN0WnFKS25FM29RXzBDZUFzb1pR?oc=5)
 

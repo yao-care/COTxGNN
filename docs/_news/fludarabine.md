@@ -104,6 +104,16 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWN
 
 ---
 
+### [El legado de un adolescente en su lucha contra el cáncer: la sudadera de Javi - EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
+
+---
+
 ### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
 
 2026-12-27 <span class="news-indication-tag">cáncer</span>
@@ -161,6 +171,16 @@ Fuente: [Código San Luis](https://news.google.com/rss/articles/CBMilwFBVV95cUxN
 <span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [LaSexta](https://news.google.com/rss/articles/CBMiogJBVV95cUxPeFJGR1pZWjlaanNsSHUtZ1VXc3U3NTNyaDhRdmNpSm9XNzlkNnU2Y2oxOFhwMVF2QTZtcGRNTmZzbGY2UVJ4UldnTkN2M3JwcXVxbUlLOHFvX0JPR0Z0TWc4d29uUDVSQlpydkRxcHBrQ2JjdVlkOGFUX0VpdEJIX0kzU01yVm5BWnloUmlVeGw2YVJhckJfRVljZS1namVfaU4tRnNaRzNkM04zMGFrX0MyQ3ZyRjlkbXJMZlRXdkdITmVwUi1xZUhlNHNqMktabkM2bXlyYjlSN2tFZjZUMUpKV09PREZLeWVmRDV3R1U5ZWNNcG1BUHVLbks0dU9ZWFFaV2dxU0VPeXZIa0l0ZlBFOF81Q1dTVE1fbDJqNzdWUdIBogJBVV95cUxQWHo3N1hTTllnTHBxSkhnSHJadkV0MnZsbmxVTkljNHhZeHU4amJjZjFhZF9fMjZLZV8wb1RlTFRuaG9RdVdvM21YNXRHTzB5VVVJZmV6MzQyUHRXYkgwczRNb0h6MkxoUkRuSURJZDA0TllxTlpjTzVKdVdydThMU29IdEpwUG5TaUo4UGVFU2c3dTRLdlFpZ1FXR192dXJDZGx5OC0tNXVtQXBHc1lJY1A5d20tWjFzbU91cWhMY3VmWVd5RWVSWlREbFFsbG5WbGZhNHg5d2psT0lyLVFXV1VMeTRtWVlfZl9faE95Ui1aY1NIaVliTW9JUmZUM0FkYzdJVEY2SFBvSkJ4TVhiNmZ6UEJYdWRVUFdvY2poYnNCQQ?oc=5)
+
+---
+
+### [La sudadera solidaria de Javi, el sueño de un adolescente en su lucha contra el cáncer](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3NRdjI2cEh2QkxfZGdVUDhueFZNSzRwZkxvcERXUnBqbF9OZjlOVW9IbUxlYlNCUENObnctSmZpVzZRS1NmUmNjY2MyVWQ1LUFXMWw1b0ViUVNNbHZGVmNaOUlabGhwRTZ2blVzSmpuZlI4dXhxM3pIZVZxeVJBWjk1TU9RbmFOc3VXbDBoSzQyNUZId193bVRNWU5pWUhibXB4WlZVbm_SAa4BQVVfeXFMTWhkQTR0SFByWUlpZGItc2JXVVJVbS03M2pGSHZWeXdTOFFFWTFNdnF4eE1BcnFRNDZUVl9TSDk5dk9wLVk3Yllyb1NEWXRFMlJjTUdCTTJuV3pLbW56M3lfdGV0ekZBUzFqd3QxdFl0NUVDR3JtQ2hoeWpCWDVLWVFuU2toZ09XaWhnZkZHd1NwSUhrRDA0NUkta0xFYXdhcE1kekZBY3R2UmQ3eWdn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [ABC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3NRdjI2cEh2QkxfZGdVUDhueFZNSzRwZkxvcERXUnBqbF9OZjlOVW9IbUxlYlNCUENObnctSmZpVzZRS1NmUmNjY2MyVWQ1LUFXMWw1b0ViUVNNbHZGVmNaOUlabGhwRTZ2blVzSmpuZlI4dXhxM3pIZVZxeVJBWjk1TU9RbmFOc3VXbDBoSzQyNUZId193bVRNWU5pWUhibXB4WlZVbm_SAa4BQVVfeXFMTWhkQTR0SFByWUlpZGItc2JXVVJVbS03M2pGSHZWeXdTOFFFWTFNdnF4eE1BcnFRNDZUVl9TSDk5dk9wLVk3Yllyb1NEWXRFMlJjTUdCTTJuV3pLbW56M3lfdGV0ekZBUzFqd3QxdFl0NUVDR3JtQ2hoeWpCWDVLWVFuU2toZ09XaWhnZkZHd1NwSUhrRDA0NUkta0xFYXdhcE1kekZBY3R2UmQ3eWdn?oc=5)
 
 ---
 
@@ -344,6 +364,16 @@ Fuente: [El Tequeño](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWliQ
 
 ---
 
+### [La FDA permite ensayar dióxido de cloro contra el cáncer](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ndkdoZ2d2YTR1LW5oMVk3OHJNYjhzcElmX3RpNlB2Nzlza01rcVlUbkVVd0ROSDZRbnBWUXpwcDZiRzYtbjRpaUZVTDdOREFrN0hCX20xTUhTOFEzS3QyQ29aa0RjRFFOczZEbC1wcDE?oc=5)
+
+---
+
 ### [¿Qué relación existe entre la vitamina D y la tasa de supervivencia de los pacientes con cáncer?](https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2MxUFc1OVoxLVpXdDk0enY4LUI0SXpfYXNBd2xSYnFGcFE2RjF5b19zUmdoYjFjWlJKZTczZGRSNHNEWGgzQWwyd1pjd1JGbDR2cVp1U05xMVNGdzliVkFNRl9XVVZGYWpMQVZHc3dReXFGSTRaSXRCM29KY3Z5TG5jOE5pbC0tRlBmVDBkelJCZUFqMmc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">cáncer</span>
@@ -511,36 +541,6 @@ Fuente: [COPE](https://news.google.com/rss/articles/CBMi7wJBVV95cUxNTm11OXkzMlFU
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [BeritaJejaring.co.id](https://news.google.com/rss/articles/CBMie0FVX3lxTE1MNjhzZzVUOWdXMjV6dVVQSzZNRERqOEJCdTJ1VFVHYnZGRHM5emJjdzJpcHZwTEVPLXRHWTlzOWw1Y0hFVnNHbGdfeUZUTWpudFNRZEQ0aE9Idl9yYkN6MDhrR0h3eDFaM2xOSXFqVlZuRzlmOHk2OGdQYw?oc=5)
-
----
-
-### [Sin perder de vista la "diana": nuevos datos sobre la conservación del antígeno BCMA en mieloma múltiple - Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
-
-2026-12-23 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Gaceta Médica](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTdGamVodW5pc3BjZ0ExSEFBdm9raUlfVVkwNld6Vzg2M29hVlB0MGJtYVpkWndkOWY0Tm1fbEpaYTEtTHo2LTE4cEVEWTY4V3dFVlZTUjdadlRLUmF4WHFCcTQza0ZFQ2luVFdaX3l3cDBVS0JwR1JGYTBFRElVeFg0MHkyTkljSFpKbm9HZjFqeWJCdDlGMy1RWTdUSUtXelJjbA?oc=5)
-
----
-
-### [Talquetamab + teclistamab, con un beneficio en supervivencia del 91% en mieloma múltiple](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW9GanZ0aXdWanRjc0xzUGZJcmF4Q1R2a1U0WDBIS0I4ZmRiR21VakJSWml3VDJDNUpCVks5MlJEZVVaZUNnMDBLYWtNc3dmX3NUaWdCdE4wdFo0Y1hYOW9KdVFEVHJ0VDgzR01hRkVPSVV1eUZGSU9kRnFKekd0RDlsejRmYkt5Vml3bjlRT1pLcHpjSkZLb1VlczR1RXczaTFYbGlDTTRoYTZ0OFJR?oc=5)
-
-2026-12-23 <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “mieloma múltiple” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW9GanZ0aXdWanRjc0xzUGZJcmF4Q1R2a1U0WDBIS0I4ZmRiR21VakJSWml3VDJDNUpCVks5MlJEZVVaZUNnMDBLYWtNc3dmX3NUaWdCdE4wdFo0Y1hYOW9KdVFEVHJ0VDgzR01hRkVPSVV1eUZGSU9kRnFKekd0RDlsejRmYkt5Vml3bjlRT1pLcHpjSkZLb1VlczR1RXczaTFYbGlDTTRoYTZ0OFJR?oc=5)
-
----
-
-### [Inmunoterapia preventiva contra el cáncer de boca: así podrían frenarlo antes de que surja](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFFiTERnYXpWV2czZGxtVUVrcGVHWHo3Y005RkcxdFlqQUxYcmM4UGtVazg3X2JkM01ZQ1RtQTBpYWZRSWN4ckV6cEl6bmNsd21SY1d6QUY2aTJXTDhDOFMyZnBBOWdzYk93eHVId19GU3Q5aGtKV28zQmUydFNPTnNoa1lDbjNoVkVubXZBQTNmOFJrWFptMzRZN1YxNTdf0gGmAUFVX3lxTE1DTm5Gd2lyTkNsV3loR2NFNm1RcThKNk90Yk12cFctS3BwRnl5NnRSX0pTS2tkeHhXTDVjLVIyazMtcFpzRjJNdExUb3hfeVhTYlhiTk5yd0xDd2xXQWtuVjl1N3g0S3FyZFRINTJKdFFPMDAwaEtsZloxMEtQV3ZWbG1qZ3FvcXNMd3EyMzNEa2E5Tm11S2d3TXFWemkwd3pTOU9kVkE?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [ABC](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFFiTERnYXpWV2czZGxtVUVrcGVHWHo3Y005RkcxdFlqQUxYcmM4UGtVazg3X2JkM01ZQ1RtQTBpYWZRSWN4ckV6cEl6bmNsd21SY1d6QUY2aTJXTDhDOFMyZnBBOWdzYk93eHVId19GU3Q5aGtKV28zQmUydFNPTnNoa1lDbjNoVkVubXZBQTNmOFJrWFptMzRZN1YxNTdf0gGmAUFVX3lxTE1DTm5Gd2lyTkNsV3loR2NFNm1RcThKNk90Yk12cFctS3BwRnl5NnRSX0pTS2tkeHhXTDVjLVIyazMtcFpzRjJNdExUb3hfeVhTYlhiTk5yd0xDd2xXQWtuVjl1N3g0S3FyZFRINTJKdFFPMDAwaEtsZloxMEtQV3ZWbG1qZ3FvcXNMd3EyMzNEa2E5Tm11S2d3TXFWemkwd3pTOU9kVkE?oc=5)
 
 ---
 

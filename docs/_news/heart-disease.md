@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia cardíaca (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 20 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 21 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre insuficiencia cardíaca (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia cardíaca (heart disease)?">
-<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>20 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia cardía
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (21)
+
+### [Sandeep Jauhar, cardiólogo: “El ejercicio equivale a los mejores medicamentos que tenemos para tratar la insuficiencia cardíaca... incluso con solo 3.000 pasos al día”](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5)
+
+2026-12-29
+
+Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5)
+
+---
 
 ### [Marta Cobo, cardióloga: la hinchazón de los tobillos puede ser una señal de insuficiencia cardíaca si va acompañada de falta de aire o de dificultad para respirar al acostarse](https://news.google.com/rss/articles/CBMihwJBVV95cUxPUlp5ZWFXRGtUa2s2VGxDd2xhajZUamozc1k4V1JHc0dVaU53QzlIZ29aRjlGNE1SYlJfRXZRSjJMVGxCcVJsSjdVMkQ0TXFxOXRPWFhLd0tNOW5wcm5lY2ItX0V4cVY4RG5TbmNjdFhwV3dsS2U0VkdxcVowSWYtZWxpZlNBSXA3eVVHZ2VyQ2poWTR5aldIRnhsN3JrQVhZQW5kT1paUHJ3SlFKOHl6NlV5U2VvM0o5NkhLVG5lRTdsc09oQXVoSW5oNFFJeW01dEpHcjgwWUNJNWpTamYzRDVROXhseUFOc0tvdFdOdkpCd2U0M3lKS0Q4Z1lfblFXNnhOWDJqSdIBjAJBVV95cUxQM2ZncGc5MGRsc09XQmRhOHd4YkFCcnpXYUtwVlhCQTRDZUYzck83TEljN1QzV1dETnQ0ZlM4eEF2MXFGODVZWElpMzJhcGpEZXBhVk1wUXdTWUdHbEpXTHVEeEIwLWlreElkMlUzSUsyaUNxc2Q1Sjd4MjkyS21ObER1Wm5GdVcydUdvNFVhbC1OaERQUkhFSE91ZlBEcWxrZ2kzWlZxQjVWaEt3SDM2dUNtVHkyV015TjRreE5rZGJsem9mMlh3Smt0RWJfT0tXRHdySVFtZGo3a3FpaUlhX2MzSmQ2dmFGaldKRXhyOTAtLTF4ZzZXNHJOZWlEWlVmYkVZNUNHLTJkWjNx?oc=5)
 
