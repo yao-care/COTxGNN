@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronabinol. 9 indicaciones predichas."
 permalink: /news/dronabinol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Dronabinol
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
 
 ---
 
@@ -130,6 +140,16 @@ Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmx
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
+
+### [Migraña: los nuevos tratamientos que bloquean una proteína clave para combatir los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbV
 <span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
 
 Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
-
----
-
-### [Dolor de cabeza en verano: cuándo hay que consultar con urgencia](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Pronto](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODB1TkVPMEc1NkpfSE51OFo3dUhTNFVjVTBoSGE2clo5WGloeno0YUM0UFpZT256OHozVnZaaldKWC04blA4TTBHcGlRRGwwTks4TmEwYzRDSHFRaUoxR2hSV1VxWDdTLVVlZ2k4NkRfejNlQUhJR1ZxcmlGVUhUV1pnTGFHUUVHUGxvbkRuYkxMWnZFcWx6N3RybzI5QWVTLVpWVFh5M2FkLXF0UjVucDRsOHpVSDlMMmhJ?oc=5)
-
----
-
-### [Los analistas mantienen la cautela sobre Ipsen tras los datos sobre su tratamiento preventivo de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeEEtRDFPTGZYcFAzemh6U1VJc3pzWG5iX2xyeWFPOUtTb3o4NmJkMWFRTTZQeW96a2FObXdLOWthVU1VbVhSYkFtTExXVGJrckVOeFUwX09NSm9xM3lTQjVHNFZqMmN6NEJWVzV4NzRlekFPdjFsZ2ZzUmJyZWhiNEJVVGVORGN4THBCQzJMQ1E2U0J6ZEcxLXAyZF9JZ2gwRTB0enVRbVNSaHFkZ3JGSlhBVFY2Q08xeHk0dWlFUmlUa01OUW1SMER2TzRCSkhhZ19ESWljUzdoNlpQQk9BZmRocS04NUl3b3lZ?oc=5)
 
 ---
 

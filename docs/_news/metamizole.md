@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metamizole. 9 indicaciones predichas."
 permalink: /news/metamizole/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Metamizole
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Metamizole con las �
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
 
 ---
 
@@ -190,6 +200,16 @@ Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZktt
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [Merca2.es](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWGIzX054bkhEQm81ajlfdThqc1pyY1FyWkhRd3VCTUJaQXI1MmgxZWVucXQ2ZXZ5eDZpcGxXeGhjZ3lKSkIxdGJoRkNLMFRTdUgtUjVnRjVLQkc5MU92dnk3ZXR4WlJfUjBQLWM1ZUZNYkw3YzZNVW4zZzVrcXpZbVdYdThDLWJDSEJlTldUWExZY3NLVEdTM3dqeVg1Tlh6ZFJBblhpN3RnWWRKRjNmQzZVMnl5emRHSDVFdHlIU2loMl9kR3lDb3ZhYkl0M015LWFURVJJUlVKNVJRSDBZa29sMnplVmwx?oc=5)
+
+---
+
+### [Migraña: los nuevos tratamientos que bloquean una proteína clave para combatir los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ Fuente: [Chica Noticias](https://news.google.com/rss/articles/CBMif0FVX3lxTE9xTX
 <span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
 
 Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMingFBVV95cUxNNFVfbXZERFI1QXJNbnVMQVNzRkFHUENFc05ZeGFhYzFIUlJNYlgtZjFFTTFkRzFkaUlUWi1aWVJqblM2Q1hQQmpfVE1xQmdHZHFqYTh0UGJkN3d0d3B1VzJieU1ONXBoUmhabTgtQkRfSWo4MDRsZ1NYcmRtSzBiS2NIcy1zakh2cWhYb3M0TkpNTTlPMTJLZFd2aV9wdw?oc=5) · [ATV.pe](https://news.google.com/rss/articles/CBMicEFVX3lxTE9xSUgxWVhYd1RZaWdjT3djaExPWkFzWjAwOWNVaFVjaldvd2g2bHZoVFNVYkw3U193UzF0MjVxNlZJQkZtajYxaHh2WEQzSEhwNjRYUXZwUWxuM2M2czVPblFxUUFHNjF4S2JDMEhvWGs?oc=5)
-
----
-
-### [Las amistades peligrosas, la magia de Gota y los conciertos navideños toman los escenarios de Guadalajara](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [CLMPress](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWU4S2dfbGVicUVCblBOTkFIb0tXdzU5UUlzY1ZzekZ4ZXpWc1BlSnNPTTFrbXJBUDN1VmRnNWE2VVdTV1VIR1BodGJQeldTekJQbzh3NmdfLUtzcF9IdTJpa3dXMFpERmExMFI3T1hMOU9HQkQ3bXhSYTdkRm14WTNnMlZiNWtPMDNwaTB1X1pJWkhuX0kwLVBfY1N5OHZYZ1R5aS1mbHZCR1Z0WGRBWXZmWGZqOHNMc0E2REV2b0lseC1sa0QtcVRJZkxGOGR3OUE?oc=5)
-
----
-
-### [Teatro y magia con “Gota”](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGSXVoeURncktMaWRZRlVQOXVkTTl3RElKU3pmQkhHa0g3TWszdlpzUFZKcFRHWUJ1T2YtbG9TcFF2Y2pJWUYxQk5xRDNsRXRaOXZWdXYtZUgxejdnbFZoZnVxWU1xanE4OV8yU3NENjkyc0RHM0Z0ZEVJX0VfTkY5NmYtU2hBMG95YldqX25RS3ZEN2x3SFp6TTU4UlJKR2U0S1NfQ1NGMzF2aTJodkNPQTBBX2Q1QnFwdDlPVmlOamlN?oc=5)
-
-2026-12-18 <span class="news-indication-tag">Gota</span>
-
-<span class="news-basis">Relación: “Gota” → indicación predicha «gout» (L5)</span>
-
-Fuente: [GuadalajaraDiario.es](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjdGSXVoeURncktMaWRZRlVQOXVkTTl3RElKU3pmQkhHa0g3TWszdlpzUFZKcFRHWUJ1T2YtbG9TcFF2Y2pJWUYxQk5xRDNsRXRaOXZWdXYtZUgxejdnbFZoZnVxWU1xanE4OV8yU3NENjkyc0RHM0Z0ZEVJX0VfTkY5NmYtU2hBMG95YldqX25RS3ZEN2x3SFp6TTU4UlJKR2U0S1NfQ1NGMzF2aTJodkNPQTBBX2Q1QnFwdDlPVmlOamlN?oc=5)
 
 ---
 

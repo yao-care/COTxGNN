@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ofatumumab. 4 indicaciones predichas."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Ofatumumab
@@ -37,6 +37,16 @@ Esta página combina las indicaciones predichas por IA para Ofatumumab con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
+
+Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
+
+---
 
 ### [La caída de la competitividad europea en la investigación del cáncer amenaza el acceso a los futuros fármacos - El Español](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYUVhbmZsc2R0cDM5YjN5MUZnMEVxWjY4V0QxbVU1MXExZ1g1SVJjWnFNbnBsVzZsXzRXYm5aR0RXMlNMZkdMWUdlQ0VXdXBoUWJidjdhdl8waENoQVl3M0k0b1hERkVTUE56SGx6bHRVOUlXYk01cUxqZ3J5aXc2R09MLUIxZmFYRFA3UEZrVnhvdlNzemtnemU0dlpDRUZ6anhLd2RIYTNsRnFfdW85eDUwTGRzRkdlVGxmclBBNmRFTXdsaGFkSHpkbEtOUHNWdjZnZEVYUTJ5SmxKNWNmRGFWU2VRQ1ZNNVlJakVLaDZyeDhOMlRiZkF2MjHSAYICQVVfeXFMTjJ6S2hzNVJlZHpHUzdFWmhudFZNWTdLdjljaXY0dHo1WVd6SENtNXR0TzY1a3pQamwxN2poZ3ZaX2sxUGdBMjhmbG9ranNITXZYSUltaUI4Q2pENXA1OVIzWDRlbkEtMnJFRTRtZmI3b0ktV3RDQ1pITk1Ca0hJRm9SS3RLUHRSSEtGaFdqcHF0dmZpeFh4dVNtVTlzc1ozcFc2NkNXS3dlQXpDbnMxQlh4TURtT0JYV1c4Tm9YMlpBa1RtYWNmS3ptMEN1MmVJZ0ZhSll2TXlTRVJTSmQ5WWJOQVpTWDFLWlpyU1pPNi1zeU5SWEdRa21CZkt2RnB5OVRB?oc=5)
 
@@ -525,16 +535,6 @@ Fuente: [El Alto Jalón](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeG
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
 
 Fuente: [Aragón Hoy](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTJxUDBiTXo2WGFQc2x3Yy1vLV9HZ29lbFdsZE53cDBsaXdMck1rRW8zZ0dTenNQc2JpVVY4NlZHZlRUS3F2d0lETmctYzB4V2hCX3pkaGpkdEwtZXlBZHRJbEo4WDM4OVhTZFR3WkxTel93eGxtM3pWeW1QU2xIMmJ2WWtZbHF5bW9NWF9wOUFlbXJDQkhJM0VLT0NMZFkzYThr0gGoAUFVX3lxTFBXSG5FN2FOLW82WWp3VXJSMmJla2d1VW1peWZWRUpUQUpiRWlablRUMFltb2x2b0Rlck9lWkVXZ0gtV3VTUGItTlRlTzRpTExxTmtMb2FJV2hkUkRFUTZtMkRYQlBaY3ZpazAyNWI5cGtMQ3FiNjIwVXBVZGRfT1pqQ1pxYmtJWnpXQm54VzRkT3pFSU9taUtUSkZnTDJlZEE0eDl5ZkIxWA?oc=5)
-
----
-
-### [Johnson & Johnson y la Fundación Real Madrid dan un nuevo paso al frente por la detección precoz del cáncer de próstata - El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
-
-2026-12-23 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma folicular (follicular lymphoma)» (L1)</span>
-
-Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXp4WlRoWTJUV0xja280ZnoyR3VYd1FtampzR19yZTgxZW5HUHlwbWVac0MzOXBFNXdULVpzQzZsS2Ixd0tHTi1NZmhTMDAydkVDR1NxcmpvY1hoM0UyTTJFckR2UXB0bnZNV3l2QXAxamFtU281YkwySmNqWDVKVndZWXd5MUlMbEM5aHhOQzNXcUJuT0lJYk1Jd3BiTU9lYm0xUTNIYjZ4bG8?oc=5)
 
 ---
 

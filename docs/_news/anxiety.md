@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre ansiedad (anxiety). 50 noticias, 1 medicamentos relacionados."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre ansiedad (anxiety)
@@ -31,6 +31,14 @@ Esta página reúne las últimas noticias de salud sobre «ansiedad» y enumera 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Ansiedad como epidemia terminando el 2026 - Centro Vida y Familia](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RS0VLU0FleHVGZUtjRGxLcG9nSTdMaElNMXFyREZDQXdGdURQQzQtUjMwMWdBZVhNNWFF?oc=5)
+
+2026-12-28
+
+Fuente: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1RS0VLU0FleHVGZUtjRGxLcG9nSTdMaElNMXFyREZDQXdGdURQQzQtUjMwMWdBZVhNNWFF?oc=5)
+
+---
 
 ### [Educador canino explica el significado de que los perros muevan la cola: “Puede significar que está feliz, pero también que está frustrado, que tiene miedo o que tiene ansiedad” - El Comercio Perú](https://news.google.com/rss/articles/CBMixgJBVV95cUxNSVVKTkl0SmZJYU1hcEtiRkp5S2dGemEyZWpZa2lLeDVoeS10eW1hYVMwS0ZCY3FHend1YXlDa2hVeXhqNXVTTVpXV0ZPcnFSaHdnV0NrUkRNUWpzY1NYQU5VNTRBTXdhQjBBUWdPTHpNcl9JS1JDNzhXcUR3ZDlUNWtKS1N4WF90dlpHRW1OVFhYdTI1ZzdfRTZnRWRveTQ1eGJkXzdwRFdEYXVVemVjS1Fycmk0WjdLakdkUWRudVVXMkxhM2ZSRW4yRlZTUE84SzZQTjM1akdPR2ZyWllvWmMwb082QU05MlA1T21VR0hwMUpzSm52aEJ4UmVKcnI3ZGV2ZGlaeVl4M2NhWG9ucTJNSkNRbFJJSmlFdVkxYXlILUtLWmd5NWpVaGFUSFBWZUhPV3BsRkpUQVpjNHYxZlJxMGtLQdIB2gJBVV95cUxQWDVHNG5hdy1TOUlVTXFKMlloSEZVcjI5X2E2SzV6ZS15V05UWnB5OWF0R2thWmE2N0oyRW1YZUhYSWt2UGl3LV9SLVQzTTlLLTl2T0lrX3dGek10VnJhTUdTQkVPY2lKTU1hWFZfLUhIaDVFbE5iUFo0OHR5VFVKOVdhUVBia0JSdDZ1eGNPUGJ0dGFZLWtKN1E0SG1OMWhlMy05TUloWGk4QTRtY3ZEWF8waDZTNTd5aXowUmt2RTJENmZPbFc2U05XMFFyVFBTNzRXSThUczdsSk9kNEFGcGJSX3FmSUdFYWR1eVg0MDdfSE1FeWFVaXhXNFI2RXFQaG5xZDFvQlVhTjBsYjE1OThjN0NVajg1T01XSnlLdC1WcDM2bWlzdkd5OFlQVXVZU0VLUjZVWGo4SHV4SDVUMjBQNTNOeW9odTVxLU9QZnlRckppT2FnSDBB?oc=5)
 
@@ -421,14 +429,6 @@ Fuente: [MILENIO](https://news.google.com/rss/articles/CBMikwFBVV95cUxQZnZNVU5FO
 2026-12-18
 
 Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSnhZVUhhNGotN1U0eldfdjJQQ0oxbE9keHBHakdudFBWYXMwOEJ4UVpIcWY1NmsxNDJ0TTBNaEE5cnhLbnVlX3ZsQTN5OGVDb29ZR3BQSzMxU3JOTU1RR1NhRERjc013UkJjM0N0SHVkQUZaSEZWZ29kV29NdFpER2VucmI3MEZ2LWtpMTQtODRub1RVYmdZMDRaNFRKd2M5amhVMF9qTmRfMmh1Ti1ya19ISG1IOVFZYTdoMURtbGtpUWV6ZWRyMG5YbGNDSWdfaFpRdFFydWFJaUlXNWMzM3Z2SjIxT1hGcVhSY1R1SETSAfABQVVfeXFMTkp4WVVIYTRqLTdVNHpXX3YyUENKMWxPZHhwR2pHbnRQVmFzMDhCeFFaSHFmNTZrMTQydE0wTWhBOXJ4S251ZV92bEEzeThlQ29vWUdwUEszMVNyTk1NUUdTYUREY3NNd1JCYzNDdEh1ZEFGWkhGVmdvZFdvTXRaREdlbnJiNzBGdi1raTE0LTg0bm9UVWJnWTA0WjRUSndjOWpoVTBfak5kXzJodU4tcmtfSEhtSDlRWWE3aDFEbWxraVFlemVkcjBuWGxjQ0lnX2haUXRRcnVhSWlJVzVjMzN2dkoyMU9YRnFYUmNUdUhE?oc=5)
-
----
-
-### [Seis de cada 10 hospitalizados por ansiedad y depresión en Puebla tienen entre 10 y 29 años - El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
-
-2026-12-18
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkxTS0lPY0tVQzdodkdQN0xITFc0YlkxQTU5M0Vkc0JDblktNC1zR1JxUkZXR2tJQTNvUlZxSkR3dlIzdDdFSk1TT0U5dDBVeHlWMEZwb0hsejUzb1p4S0tHemoyRFlocUZqM1NETWtjZ3pGLXd0ZUhGYzY1WmMwbm4zQThJRGstbWlpTWIxTlllcURmdUw0cldnNl9GVnRGbjAzeDVrZUJTd1JKSmxhRjdfMC1CRFNKYlpnSUE3SzhPYl80c2FVZXhxd1J2cHRkODhxSEV3?oc=5)
 
 ---
 

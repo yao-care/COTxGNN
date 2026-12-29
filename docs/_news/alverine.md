@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Alverine
@@ -43,6 +43,26 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 
 ## Noticias relacionadas (50)
 
+### [Melancolía de domingo por la tarde - Radio Latina 107.1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9md2hmdHFYMTd0ZExSSDd6enpCM0g1dkhaR3lwakpRRlMtV2tCUWY4UmtMdFpQMUV2RlRHTktOSkhXSDd3SHY3M0RpYW1VanMzcm1sblM1ckx3bktjSm5BYkJZR2w?oc=5)
+
+2026-12-28 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9md2hmdHFYMTd0ZExSSDd6enpCM0g1dkhaR3lwakpRRlMtV2tCUWY4UmtMdFpQMUV2RlRHTktOSkhXSDd3SHY3M0RpYW1VanMzcm1sblM1ckx3bktjSm5BYkJZR2w?oc=5)
+
+---
+
+### [Melancolía de domingo por la tarde - EL PAÍS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFJKT2pKN0RCQVVwNWlTcnJraXlFUTJWRDV4QkZMSzJITk55aFNxWmtIaE5HWnladGFScjdfS3ZpQ2hrbnkyT3BNdDdRSkF0ZDFBbHh1WW9QX0hTTWlKemJ2N2NJd0tqLU9Uc3EwZWM3dDBVeUVvaFl1TEVxcFZmZUd6U0jSAZgBQVVfeXFMTjRXTVBBd3pnT0NPOFd6d0M2VkFjYTVRSk1UNDMzczJtc0NFQ19MWDNzZDZDTkhiZ2d3WDFER256UzZDY2NZVkl1LV9MdEFBMjl6LXBrMWNsY0tCRlBEV3RJcHpxVzhJYlFSbXR4T1BDN3VRWUFfbjJXVnhnQWJBVzBsSDg4TFBoa3VPQVdOWmJvZmVMMFlkOUg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">melancolía</span>
+
+<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFJKT2pKN0RCQVVwNWlTcnJraXlFUTJWRDV4QkZMSzJITk55aFNxWmtIaE5HWnladGFScjdfS3ZpQ2hrbnkyT3BNdDdRSkF0ZDFBbHh1WW9QX0hTTWlKemJ2N2NJd0tqLU9Uc3EwZWM3dDBVeUVvaFl1TEVxcFZmZUd6U0jSAZgBQVVfeXFMTjRXTVBBd3pnT0NPOFd6d0M2VkFjYTVRSk1UNDMzczJtc0NFQ19MWDNzZDZDTkhiZ2d3WDFER256UzZDY2NZVkl1LV9MdEFBMjl6LXBrMWNsY0tCRlBEV3RJcHpxVzhJYlFSbXR4T1BDN3VRWUFfbjJXVnhnQWJBVzBsSDg4TFBoa3VPQVdOWmJvZmVMMFlkOUg?oc=5)
+
+---
+
 ### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">migraña</span>
@@ -50,6 +70,16 @@ Esta página combina las indicaciones predichas por IA para Alverine con las úl
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
+
+---
+
+### [Neurociencias: los avances científicos que transforman el abordaje del Parkinson y la migraña - Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
 
 ---
 
@@ -130,6 +160,16 @@ Fuente: [Infonoa Salta](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRmx
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Medscape](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDkzZkttZGIxdHVQbEpPY2Fuc0lWSEdQRXkyRVlVeTNIOGsxaHZKRGNQUmpYVm5LZ1hmcGVhUlp0bTRUXzN4SjNBSWR0N0lLU21fQTE1UU9NX0laYk5ER0pfTVlrdEVmWVFpTUNIQUI4blR6cVZ0eUZRT3lBZXVMdUczbFFGRTVRSDE4ZUpsLS1meGR1SVdKRXFQdHBnSjlQV1FNUk00NWwyZw?oc=5)
+
+---
+
+### [Migraña: los nuevos tratamientos que bloquean una proteína clave para combatir los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
+
+2026-12-24 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdVJvSW9QWVplMk5IOFViYU1LTGlERGs2MERlT0d0QktteDY2QnUtYlJzcnA5OVp5UmdMbVBpUnptVEc3V1dhVkVrV2JWNV84UnI1T0tfLVl5LXFuZnRSTUJPWjlSSExBcnZTc0xERUU1SWExMFRhRWtmUnE2bEZvM1dRXzhiTnNCMXVRUE5NZFctS0lSeDdaczhnQUdOWkd4S3ZQYlk2YVdtOWtFTVFOeEQ3SkVfLWlkMWg3czNqVVNDT3Y0X2ZyNmdCU0tabTQwV29PbGxWRHVhS25hS0ZWcGt5dGtJQdIB6wFBVV95cUxNVXgxWG9Uamo0SXNqTFBiSDR0VlBhalpyZlBNQ1JIYWJCVTZubGl3cU1zM2RPbFd6U0p1S2owN1ZMZThDbE9UbldPcGtmM04tM1FXMXFNbkQwTkE1NVJ1Ukw3N1hxV1N6TlRoRkU4SVlydENwaFR4YmpQVjI3dU1RSUxVcUZWZVU4VW84cGFRSWpMbzJXSkdVNjc2VGw2MnlTaTVEU2dpZ0NjUFRTRjFzcHZSaUhhRnJMS195UGFJY0FzNjN1cXB0alVJdFI2M3FFb2hlWWxEd0hVUlJXV2h6cHIxZ0c5N3dvTDE4?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi6AFBVV
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMizgFBVV95cUxNelBOM2FLZkdPYzFueVN5NkJHMU1IS0JMdDdzODFaRlBEVjBVVEVENGt2cW9fZWJmd1ozal9MUkFrR05qN2FlbzNXbXZtS2pjWWpnRXpZYnJTRFAtRC1XdFZLcFZRT3RmZTk1cGlGZXZhY3g3TUlYQXN4YVFXdDN1cU9obGtqc1BNc05nY3FrTEVVeUd3LTVYd2U0S2RMYkRWaW5Mbmt4VE9vQVF5OThFYzJLT1BJRzZnck1vaEFISUVSZ1Q3UVhjRHlNVm13d9IB0wFBVV95cUxOU2ZvcTc3Y25pMnQ0OFdkNjVEQUItUGZpazRoYXlRdGFNS2dubGVZWHluMUxEcnc1ZW9EaUM3ZDlVZGRxM08zVHE1OGdXSFp4emNqWDk1QXhWV0JLcldhbjl1N0VxRnM5eER0NHNmaXdGeW9qTXZNdGZWQlJFVjZtelhucE5MejJyQkt2alVqNG9uSy1wTS1IYzhJeTRsYnU5SEdZVGJMWnpaSGt5RVkzZXBSMHdFTk9STXNZNTdzOFJUaTV2QU5Ha3lQNF96OExLSHNV?oc=5)
-
----
-
-### [Depresión blanca, cuando la navidad produce tristeza y melancolía: qué la detona - Crónica de Xalapa](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVFlaXo3SE1xVzFobjJyZ0NsaWNnSmpneVA4ZFVWVHJaNXp1TWtFYnZuSGF4Qk82RG94blV3Q1IwOG1xaWx1ZzdVdTFPRm02YzRzMk9uNEg1N01VT05Wajlrb0ctdnVGVUZCZFJCcTlNTWpZVFlnelAzcjMzNWN1bVdGd2tVTkFJOGhhXzBJaXRrRjJPTG40OHN0QlhNTDZKbUZ3Z2k0ZFBWQzdEUTA0?oc=5)
-
-2026-12-07 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [Crónica de Xalapa](https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVFlaXo3SE1xVzFobjJyZ0NsaWNnSmpneVA4ZFVWVHJaNXp1TWtFYnZuSGF4Qk82RG94blV3Q1IwOG1xaWx1ZzdVdTFPRm02YzRzMk9uNEg1N01VT05Wajlrb0ctdnVGVUZCZFJCcTlNTWpZVFlnelAzcjMzNWN1bVdGd2tVTkFJOGhhXzBJaXRrRjJPTG40OHN0QlhNTDZKbUZ3Z2k0ZFBWQzdEUTA0?oc=5)
-
----
-
-### [Trastornos de ansiedad: diferencias cerebrales claves en la extinción del miedo](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
-
-2026-12-07 <span class="news-indication-tag">trastornos de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “trastornos de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
-
-Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMie0FVX3lxTE81MkcybnNKaXZFTG9aVWZxNFZSMEdFeGp0QlhEVlF6MmlINHdNVl9IdTF1Q3pmVlU4WUl5XzhtN3ZDZ1d1SGV6VFRTclRpMVlMM214bVRMUVhXd2JzMDZBaVVabXRXZURNQl8tckdaQnB4Wnluai1lQXNVYw?oc=5)
-
----
-
-### [Resumen semanal: Retraso en la solicitud de Epkinly y resultados de UBRELVY para la migraña menstrual](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTFBrRFlRT0hpNl9zUDQ2VUxyZU9kMm1oWktaNkprMzd4OWJ2MTloTUxUZmZsdmZ4Y2kwaUxEaEYzWUd4T0JLTThUY053UDNQVTAxRGVwRk9YeDNwOUhRM1hTWjhnMVZPVEgwdlVkLQ?oc=5)
-
----
-
-### [Mayam Edebiyat dedica su tercer número al trauma social y la melancolía](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdi1SWk1CQmFPOTVaREJHenJQdEgyUzRQTnA0Nms1RXJlcW1qOW84amVCc185bUt5bXA0OWRmdjlvbUVBTkZDeFA0dkJDZ21uSF9UUnplOEliX3FRRlluVEtkUWRlUWVoVS1FRmpad3FzTW1ua1dPaUJvNTlQQmtBMU1PMER3NXA4YW9BVEUwUktMMGtUdXl5S0ZoMEN5X1oycWQ1MUwwdW1rWDFaSlE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">melancolía</span>
-
-<span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
-
-Fuente: [Foro3D](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdi1SWk1CQmFPOTVaREJHenJQdEgyUzRQTnA0Nms1RXJlcW1qOW84amVCc185bUt5bXA0OWRmdjlvbUVBTkZDeFA0dkJDZ21uSF9UUnplOEliX3FRRlluVEtkUWRlUWVoVS1FRmpad3FzTW1ua1dPaUJvNTlQQmtBMU1PMER3NXA4YW9BVEUwUktMMGtUdXl5S0ZoMEN5X1oycWQ1MUwwdW1rWDFaSlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carfilzomib. 5 indicaciones predichas."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carfilzomib?">
-<strong>Carfilzomib</strong> tiene actualmente <strong>7 noticias</strong> y 5 indicaciones predichas.
+<strong>Carfilzomib</strong> tiene actualmente <strong>8 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Carfilzomib con las 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [Resumen semanal: Los episodios metabólicos de Moderna caen un 54% y su terapia contra el melanoma obtiene revisión prioritaria de la FDA](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">melanoma</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
+
+---
 
 ### [Datos clave: Moderna reporta señales en cáncer de vejiga y ensayos exitosos de una vacuna contra el melanoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
 

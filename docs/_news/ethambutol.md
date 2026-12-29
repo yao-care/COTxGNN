@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ethambutol. 5 indicaciones predichas."
 permalink: /news/ethambutol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Ethambutol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>12 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>13 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (13)
+
+### [Enfermedad meningocócica: Cuidado con las fuentes de infección asintomáticas.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzN3X1lTVWtuSTZ1WUlsTTBaZ3ZYMWFvWDN1WjkwbE5lWkhtajBJb09IQjVXWnJaakN1ajltQUxIRXl1UjhyZUlKTXpJX094V1BnakEtVGs1a2JYaF92SDJNVV9zMXY0RnIxc2ViV2RwUUxBTVBFcWpqMHVXMHZxNTRoeUMzZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">enfermedad meningocócica</span>
+
+<span class="news-basis">Relación: “enfermedad meningocócica” → indicación predicha «meningococcal infection» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzN3X1lTVWtuSTZ1WUlsTTBaZ3ZYMWFvWDN1WjkwbE5lWkhtajBJb09IQjVXWnJaakN1ajltQUxIRXl1UjhyZUlKTXpJX094V1BnakEtVGs1a2JYaF92SDJNVV9zMXY0RnIxc2ViV2RwUUxBTVBFcWpqMHVXMHZxNTRoeUMzZw?oc=5)
+
+---
 
 ### [Las cepas de meningococo están desarrollando resistencia a varios tipos de antibióticos.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzRXVDlmNnp6dTFnTjB1TDNobVZ5NG85dFpnaHdDLTEzVVhLeUYtSG1OeXptclppLUZBUzhaci0yTTNXOEhtdkxJN1lJaWJwNC1uSVNWblpETjc2bkFsdmg5S3Z5QS1WdTl5b0x5UnMtWWNnN0dKamJhUnVJQUthZDQtWXB2Zk5zYkRDNmxrcHFYOHlnVXVUYVl4X2xOSVU?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melancolía (melancholia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melancolía (melancholia). 14 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melancolía (melancholia). 16 noticias, 1 medicamentos relacionados."
 permalink: /news/melancholia/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre melancolía (melancholia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melancolía (melancholia)?">
-<strong>melancolía (melancholia)</strong> tiene actualmente <strong>14 noticias</strong> y 1 medicamentos relacionados.
+<strong>melancolía (melancholia)</strong> tiene actualmente <strong>16 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «melancolía» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (16)
+
+### [Melancolía de domingo por la tarde - Radio Latina 107.1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9md2hmdHFYMTd0ZExSSDd6enpCM0g1dkhaR3lwakpRRlMtV2tCUWY4UmtMdFpQMUV2RlRHTktOSkhXSDd3SHY3M0RpYW1VanMzcm1sblM1ckx3bktjSm5BYkJZR2w?oc=5)
+
+2026-12-28
+
+Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9md2hmdHFYMTd0ZExSSDd6enpCM0g1dkhaR3lwakpRRlMtV2tCUWY4UmtMdFpQMUV2RlRHTktOSkhXSDd3SHY3M0RpYW1VanMzcm1sblM1ckx3bktjSm5BYkJZR2w?oc=5)
+
+---
+
+### [Melancolía de domingo por la tarde - EL PAÍS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFJKT2pKN0RCQVVwNWlTcnJraXlFUTJWRDV4QkZMSzJITk55aFNxWmtIaE5HWnladGFScjdfS3ZpQ2hrbnkyT3BNdDdRSkF0ZDFBbHh1WW9QX0hTTWlKemJ2N2NJd0tqLU9Uc3EwZWM3dDBVeUVvaFl1TEVxcFZmZUd6U0jSAZgBQVVfeXFMTjRXTVBBd3pnT0NPOFd6d0M2VkFjYTVRSk1UNDMzczJtc0NFQ19MWDNzZDZDTkhiZ2d3WDFER256UzZDY2NZVkl1LV9MdEFBMjl6LXBrMWNsY0tCRlBEV3RJcHpxVzhJYlFSbXR4T1BDN3VRWUFfbjJXVnhnQWJBVzBsSDg4TFBoa3VPQVdOWmJvZmVMMFlkOUg?oc=5)
+
+2026-12-28
+
+Fuente: [EL PAÍS](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFJKT2pKN0RCQVVwNWlTcnJraXlFUTJWRDV4QkZMSzJITk55aFNxWmtIaE5HWnladGFScjdfS3ZpQ2hrbnkyT3BNdDdRSkF0ZDFBbHh1WW9QX0hTTWlKemJ2N2NJd0tqLU9Uc3EwZWM3dDBVeUVvaFl1TEVxcFZmZUd6U0jSAZgBQVVfeXFMTjRXTVBBd3pnT0NPOFd6d0M2VkFjYTVRSk1UNDMzczJtc0NFQ19MWDNzZDZDTkhiZ2d3WDFER256UzZDY2NZVkl1LV9MdEFBMjl6LXBrMWNsY0tCRlBEV3RJcHpxVzhJYlFSbXR4T1BDN3VRWUFfbjJXVnhnQWJBVzBsSDg4TFBoa3VPQVdOWmJvZmVMMFlkOUg?oc=5)
+
+---
 
 ### [Carmen Lomana y la melancolía que le despierta el Fin de Año - Dosya Haber](https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3VmYmluTDFfUWRfZVBRRkdsVTZDV28yTWVLWk1DdTkwQVNyVHBnUGZKa2RYU1pzMHNaaE5rVG4wemdVbFVReTFFSnpVVWFCZnV1OEFhRVZzeS1nTFl4Uk4zc2dvbC1TUTlPYU84VXQ4UklQblBoZUJZN2FYUzJnR19JUHFRZUpvX2VxakNxRlQtdUNua1hGN1p6Q3NDNTVvQ2YwbERR?oc=5)
 
