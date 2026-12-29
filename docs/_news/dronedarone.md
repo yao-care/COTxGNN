@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronedarone. 9 indicaciones predichas."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Dronedarone
@@ -42,6 +42,66 @@ Esta página combina las indicaciones predichas por IA para Dronedarone con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [¿Ictus en Nochevieja? Las señales de alerta y cuándo llamar al 112](https://news.google.com/rss/articles/CBMic0FVX3lxTE9HaXlIN3ZMY3dxdFVMLUJFQzVkOWxuRzAyellZSzl6eUVUSm9KSXFLUkNfV0RaVGpHd25mUDZURElnZlNaUWZyTjdtY0tyN0Y3TzJwWnZoR1RaTXNNZXVzOUFrSW5IUk9MdlZrdEVEU0gwVGM?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [GNDiario](https://news.google.com/rss/articles/CBMic0FVX3lxTE9HaXlIN3ZMY3dxdFVMLUJFQzVkOWxuRzAyellZSzl6eUVUSm9KSXFLUkNfV0RaVGpHd25mUDZURElnZlNaUWZyTjdtY0tyN0Y3TzJwWnZoR1RaTXNNZXVzOUFrSW5IUk9MdlZrdEVEU0gwVGM?oc=5)
+
+---
+
+### [Dave Keuning, guitarrista de The Killers, será operado del corazón tras sufrir un grave ictus - El Periódico](https://news.google.com/rss/articles/CBMiowFBVV95cUxOejU0cU9nSk93QUVhd3VkM1Y1R3lKYjZTN3JmWnhBQlU0YmNwdXV5aFdOeDhhYWxOYnB5OFhydXc3LUZ2dDBCT0xSY29ESnBaS1ctZVM4cUZzV01DVi1xM1dCQmltamxreHgxUlVUR1ZuOWppWmhMcVhBaDhTOU56R2trd0ZHTHJUaE5tREdpc0paMVpzajhxamtoVVRYSzVhdExv0gGjAUFVX3lxTE5ianV1ZmQ5dFZzbWtjdnpnb3lhRGM1VVhwTi1HdE9QQnhWdHh6VE1ia2xxdkV6bDktVjRWdUNnd0k5eTZxRVJ1Zm5CVFFudWl6dDNTUGlSR05ka2oxRWdILUJYYWM5eHFOV1Z5WUxLMVY4UEctSHIxclMwLWdGcHFpQ2V5MkJpWDVHem0tLTd6Q2VPcFhMekhKVWhvVm0wOVZqS3c?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiowFBVV95cUxOejU0cU9nSk93QUVhd3VkM1Y1R3lKYjZTN3JmWnhBQlU0YmNwdXV5aFdOeDhhYWxOYnB5OFhydXc3LUZ2dDBCT0xSY29ESnBaS1ctZVM4cUZzV01DVi1xM1dCQmltamxreHgxUlVUR1ZuOWppWmhMcVhBaDhTOU56R2trd0ZHTHJUaE5tREdpc0paMVpzajhxamtoVVRYSzVhdExv0gGjAUFVX3lxTE5ianV1ZmQ5dFZzbWtjdnpnb3lhRGM1VVhwTi1HdE9QQnhWdHh6VE1ia2xxdkV6bDktVjRWdUNnd0k5eTZxRVJ1Zm5CVFFudWl6dDNTUGlSR05ka2oxRWdILUJYYWM5eHFOV1Z5WUxLMVY4UEctSHIxclMwLWdGcHFpQ2V5MkJpWDVHem0tLTd6Q2VPcFhMekhKVWhvVm0wOVZqS3c?oc=5)
+
+---
+
+### [Qué es el ictus ocular, el raro pero grave efecto secundario de las inyecciones para bajar de peso - La Tercera](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEd5Z19xbHd5TVlaTUtCaGt1NWN3eUZhdVdNLVJDSnRVNndlbjlhQW56WWRKN0NGOWt4YW9lQ3JTbXN0LUE0OHJhWGFXUk90cm54c21CMzV4ZnZSdzJ3MVRpckdwTk9BdHlqQTBlbHNkNjN5LVVEUDdrU3Y4U3JpSXZrTmFKbUozUkFqeDRrT2tKN2dwd1B1elZDN2xWeF9XeHVOYk1mYlNERk9hNXJBZ2hSb1VyY2dsTFNZSUpDSUd6QW15U1ZjV1RwdVA5QzRuakYtY3hlMzd0eVnSAfwBQVVfeXFMUG1YZWVwTHdCRzB0M1FzV0NYNXdKV212bmd4N09NZEN1NTJYdTJVbW1ZNnJ4M29DWlRuSTNlV0RzM0RHNTFyWjlPdkpkUEZSWEpuVkFCWUczS3JmTl81NjBjWFZPandIR0U0MVJUcXp5eE55MWwtTzFzanVtakxaLVVtVnFReU14UzlmT3dPUWVza1k4aDVNbjYzOE9BOTRKbktCUGh2V3JBVElnVkh6ZWUtWjU3RXdCTkpVSGpMUEcyN0h1OVRRbXNCeHdrUHY3ejYtN2NkSlNTbURZM0xMcGVvZEZPczdWMWVEa2tRYWJRc3c0cFZyUFQxaE4x?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [La Tercera](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEd5Z19xbHd5TVlaTUtCaGt1NWN3eUZhdVdNLVJDSnRVNndlbjlhQW56WWRKN0NGOWt4YW9lQ3JTbXN0LUE0OHJhWGFXUk90cm54c21CMzV4ZnZSdzJ3MVRpckdwTk9BdHlqQTBlbHNkNjN5LVVEUDdrU3Y4U3JpSXZrTmFKbUozUkFqeDRrT2tKN2dwd1B1elZDN2xWeF9XeHVOYk1mYlNERk9hNXJBZ2hSb1VyY2dsTFNZSUpDSUd6QW15U1ZjV1RwdVA5QzRuakYtY3hlMzd0eVnSAfwBQVVfeXFMUG1YZWVwTHdCRzB0M1FzV0NYNXdKV212bmd4N09NZEN1NTJYdTJVbW1ZNnJ4M29DWlRuSTNlV0RzM0RHNTFyWjlPdkpkUEZSWEpuVkFCWUczS3JmTl81NjBjWFZPandIR0U0MVJUcXp5eE55MWwtTzFzanVtakxaLVVtVnFReU14UzlmT3dPUWVza1k4aDVNbjYzOE9BOTRKbktCUGh2V3JBVElnVkh6ZWUtWjU3RXdCTkpVSGpMUEcyN0h1OVRRbXNCeHdrUHY3ejYtN2NkSlNTbURZM0xMcGVvZEZPczdWMWVEa2tRYWJRc3c0cFZyUFQxaE4x?oc=5)
+
+---
+
+### [Edaravona oral elevó la recuperación tras un ictus en un ensayo con 614 pacientes](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3h5NTI5bURZc1FmMlNxOVczeTRkZ1Z3aURLel91SlVlWlVXbm5kT20xa3VWTE8tbVZBV1U4b3FCMjVZRGVfM183OElwNUo3ZndJclZmLTBzZ0h0SGljQjNpMkUtT3IxazF2S0M3MGtiR2Y5ZGJETTQwTThfWk5tUkV1Q09VYWt2SVBSZmMyQXZBNlYzTjRnN0JEWmJKZTNTN1Q2cFcwdWdaYlJrb2MyWjlkWDRhYUk2ZkRWWHZR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [DiarioBitcoin](https://news.google.com/rss/articles/CBMivgFBVV95cUxON3h5NTI5bURZc1FmMlNxOVczeTRkZ1Z3aURLel91SlVlWlVXbm5kT20xa3VWTE8tbVZBV1U4b3FCMjVZRGVfM183OElwNUo3ZndJclZmLTBzZ0h0SGljQjNpMkUtT3IxazF2S0M3MGtiR2Y5ZGJETTQwTThfWk5tUkV1Q09VYWt2SVBSZmMyQXZBNlYzTjRnN0JEWmJKZTNTN1Q2cFcwdWdaYlJrb2MyWjlkWDRhYUk2ZkRWWHZR?oc=5)
+
+---
+
+### [Trastornos mentales posteriores a un ictus: ¡No se equivoque!](https://news.google.com/rss/articles/CBMiekFVX3lxTE1lQUw5MGRRVjcxMHJ5RC15VWJJeEpRS25lNHRLQ1FWX0N2LXlTREJiYzltQ0RKdVMxVk01TEtzTVRoY2c0cmFpOXpaSnlDM0EyUmtQVGVLYjlyOUwxbFhRQ2xub2dyVEhnX0xIeTlyZ0lHQ3NtNFAyaHdn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ictus</span>
+
+<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE1lQUw5MGRRVjcxMHJ5RC15VWJJeEpRS25lNHRLQ1FWX0N2LXlTREJiYzltQ0RKdVMxVk01TEtzTVRoY2c0cmFpOXpaSnlDM0EyUmtQVGVLYjlyOUwxbFhRQ2xub2dyVEhnX0xIeTlyZ0lHQ3NtNFAyaHdn?oc=5)
+
+---
+
+### [El conductor del autobús sufrió un derrame cerebral mientras conducía y fue trasladado de urgencia a la sala de emergencias.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1l0endrM0wwbUZLVGxhbi1WcWVZRlRyZ3l5VlFLR0dkOU9GUDhiTzNEcjBRZ2c1SEwtd0NNZVNjNEFTNTBSejlvRTRvS1JQQzlnVjdldWozQmVCT2FOUmtHVE5US1BYOUtGSC00Mmtvb19nNkh4M1JoUVUwVklQVUsydWVhRDNRVWRkT1F0TEh1eGJPaHk2dGMwSVN0R1NnNGxR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">derrame cerebral</span>
+
+<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1l0endrM0wwbUZLVGxhbi1WcWVZRlRyZ3l5VlFLR0dkOU9GUDhiTzNEcjBRZ2c1SEwtd0NNZVNjNEFTNTBSejlvRTRvS1JQQzlnVjdldWozQmVCT2FOUmtHVE5US1BYOUtGSC00Mmtvb19nNkh4M1JoUVUwVklQVUsydWVhRDNRVWRkT1F0TEh1eGJPaHk2dGMwSVN0R1NnNGxR?oc=5)
+
+---
 
 ### [Ara Malikian: "Le dio un ictus al director y tuve que subir a hacer el paripé y dirigir la ópera 'Carmen'" - El Periódico de Aragón](https://news.google.com/rss/articles/CBMigAJBVV95cUxPYlRLTFMxdHpnQmc5UWd4UVVDcGtodk9XUVhJcDlTdnRqQmhxNXZCeDVUcGZRdHRLcmJnX2ZwYy1CNTRhM3hqMjVrY1R2NHFtVDBOcXBrdFJjaDlrd2xsWVBpWjZseWhubkVpZloxeDZDekpSZEVBc0x3MzJibGpxR2JXUHUzdGU4UnI3LUo0Ymd3T0VzTi1hRmhPM1BFNnEwMGdtbUhVeU5Bbi1TRHBoUjRPSk15SUFQNThxY2dEVDhjc0p6YnJGSXJERFZ3ZGlJUVFwMExzWFI4TWtoeV9LTGx4ZU5mRjA1bmFLTnNsSWd2UWZLZWFTQmNaREtsdFBF0gGGAkFVX3lxTFBFdnU1WUF6NDNoOHZ5c1Jpa1N5ampoMExtTDF6V2twRXlYcFA1OG9FMi1HaGdJQVdXVlVobnJUdlFfMC1nSjdiNlhkM1NFQ2gyMjJQaUItaXZiNFE3X2prdm1jdHBaaEZqRktCVlFral9INVQ0OHVHZS1mOXB1YXNJNFJMRXRnQ2ZMQzRUZl9XNV81Xy1RY05DSWRPbEFfVGZGelZWOE5ZTERCX2QwNnhFcS1VOWZ1dmpra24yS21xMHNiV3UxcUdjYU1RZzQtOVU5QTc4TXBjbnRfRlBWNm9LeTg5a3VZRmhSdnFldzNwdURuRFd0aHZvN3dJZEdaTy1KNlhBVEE?oc=5)
 
@@ -480,66 +540,6 @@ Fuente: [Excélsior](https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzlpZF
 <span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
 
 Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOcm45NGRMOVNmdWozS0pBM0tCM2VDSDZSbjV1OFl6SFI3QnVhNm9aSTVJRVpzazdkVkJDbFAzWmRvNVVFcnNNQk5BaG9SY2tZN2ROem1IcjNQVFlQT1ZObDdMY2VfZEpRNHhLeWg0Z2dDaGNUdjhUWUlqZHNoUXRJOVVyWFFpeXo5X1FtcDFrdGdYU3FUejZGS1BYc0pGUnRHSmE2VEs1dXF5aFYyVk5Ld3dwQlVoUGd1elUxVS14aWdGNmd3c29mOWdpQdIB0AFBVV95cUxQZGtKamh4U2U3ZUJpZlRGa0VRdnpoVEJtX3U3MzJUM2ZfeHU1d2YxdXk1dmpOakVaVU1aMmFsYWh5TkUwc3V4Ulp6c0NPMXNQbVFSaDh4UFlQSHQ0YThWb0FQOHRTMXFEbW91M0l3bkZUZU1sZlRmY0JJNVh4TkU1eHFCakFKNU83X2V3ZDFXd1luRV8xZ2dEWDhuamdwMXFiOVp0NnpWMXZJZE1MWnFjSlN0NzNadTlNa2s5eWZxUzY2QW56N2tlU1FYSTRjSjhS?oc=5)
-
----
-
-### [‘Vamos a seguir tocando’: Alejandro Marcoivh reaparece tras sufrir un derrame cerebral - El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJpM0Z2cVc0S1hVUVkteFMwcDFtc25ad2E4a2N0blpnMklQVjRaWGF1SkJtSlpjdEhrb2ZWM1RicTlBcldRN0Y4enJYNDJ4VFJkaEh6ZFdoR0cxNHVPZzJyVTVuLUZmWDVqQ0dYMEhnY0ZNRnlIUHZkMXNzVGVyQzZ2Y3RtMTRwUkRWSXgxRVVGU09IbW5xSnQyWWR1UGtUT2I5SjZyVFFFYVJlSXlZWnRDV19ycGZf?oc=5)
-
-2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [El Financiero](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMjJpM0Z2cVc0S1hVUVkteFMwcDFtc25ad2E4a2N0blpnMklQVjRaWGF1SkJtSlpjdEhrb2ZWM1RicTlBcldRN0Y4enJYNDJ4VFJkaEh6ZFdoR0cxNHVPZzJyVTVuLUZmWDVqQ0dYMEhnY0ZNRnlIUHZkMXNzVGVyQzZ2Y3RtMTRwUkRWSXgxRVVGU09IbW5xSnQyWWR1UGtUT2I5SjZyVFFFYVJlSXlZWnRDV19ycGZf?oc=5)
-
----
-
-### [Alejandro Marcovich camina tras el coma por derrame cerebral](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZE1xMXJwUFhXYlItVWdsU3NXX3p6ZUhUUGF4bGM1Y1laTGlaQXpZTk5ETVRzeUYwRXZHVUdjMkJ1ZldKa0FnOVV4bmpLX2hySkJfLWc4SHhKZ1hJcFhzSUh5QWwtSWNPeEsyWjRPbGtOd1AwbC1aQVZFeFZKVjdSRl9Uc24tWHdKbUM0clVR?oc=5)
-
-2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Contramuro](https://news.google.com/rss/articles/CBMijgFBVV95cUxOZE1xMXJwUFhXYlItVWdsU3NXX3p6ZUhUUGF4bGM1Y1laTGlaQXpZTk5ETVRzeUYwRXZHVUdjMkJ1ZldKa0FnOVV4bmpLX2hySkJfLWc4SHhKZ1hJcFhzSUh5QWwtSWNPeEsyWjRPbGtOd1AwbC1aQVZFeFZKVjdSRl9Uc24tWHdKbUM0clVR?oc=5)
-
----
-
-### [Alejandro Marcovich reaparece tras sufrir derrame cerebral](https://news.google.com/rss/articles/CBMioAFBVV95cUxNajJ3LWg3b2prZm5Ib3NUU0RXaUdKQmh2YThaU1dCczcxdjBzYXFQWjRrY2ZubjVibUZZaEI3aHJPV2RYWmpRNVEwZnJYdkZYMHlvaGtZcFhGemtUUThZa2FpNVRCY05DT1c5NTZ5YXBka0NEM1BTZ0tXcmdiSUhUakZxQmhyUklVRjlqUFo1M2wzdFltWXZ5UmVqRlBnZUxr?oc=5)
-
-2026-12-19 <span class="news-indication-tag">derrame cerebral</span>
-
-<span class="news-basis">Relación: “derrame cerebral” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [INFO7](https://news.google.com/rss/articles/CBMioAFBVV95cUxNajJ3LWg3b2prZm5Ib3NUU0RXaUdKQmh2YThaU1dCczcxdjBzYXFQWjRrY2ZubjVibUZZaEI3aHJPV2RYWmpRNVEwZnJYdkZYMHlvaGtZcFhGemtUUThZa2FpNVRCY05DT1c5NTZ5YXBka0NEM1BTZ0tXcmdiSUhUakZxQmhyUklVRjlqUFo1M2wzdFltWXZ5UmVqRlBnZUxr?oc=5)
-
----
-
-### [El Hospital General Provincial de Thanh Hoa recibe el Premio Diamante de la Organización Mundial del Ictus.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2JuSkVXQWFKRWM2ckM4SVI2VGFqS1V4akZoNFl4WWtEeEhmekhyV1dxSmtNYVRWVnFYSlBhbTJxckp4SG1lYUZVbmV2OGZneVdES0ZwdDNpNkJWLUFiNUVUNkxKVk5md1dxQVRTbzZCWWV5eHRMQ0FHVFVlcUpvWWY3cklpZ1dSM2pYcXowbDRHSC0wbjl6cEN5Y0RMT0hkdlpzdEJKblZQSEVybXdV?oc=5)
-
-2026-12-19 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQb2JuSkVXQWFKRWM2ckM4SVI2VGFqS1V4akZoNFl4WWtEeEhmekhyV1dxSmtNYVRWVnFYSlBhbTJxckp4SG1lYUZVbmV2OGZneVdES0ZwdDNpNkJWLUFiNUVUNkxKVk5md1dxQVRTbzZCWWV5eHRMQ0FHVFVlcUpvWWY3cklpZ1dSM2pYcXowbDRHSC0wbjl6cEN5Y0RMT0hkdlpzdEJKblZQSEVybXdV?oc=5)
-
----
-
-### [Las mujeres siguen teniendo mayor riesgo de morir por infarto e ictus que los hombres, incluso con un sistema sanitario universal - Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [Sociedad Española de Cardiología (SEC)](https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUdEaEhlNlAyMEszWl94RDh5UmNqbjVDRkZwS1VqYVowc1pTVEtrMXZtaWYxdUNfTkl2cWFxN3BMa0cxUVFwWV9FdzZNYlJHTWduR0FiUDNRNWRNcE5MRTlvWG9mdmx2dURDcHU0elAyRXhmajEwQkE3S21QeHNJa2QwUHR0T1Q2aDR4VDVzY2RqVXRSSHhFRTZSWHU1NWdBRno5aUJERHZkUWNrSjZJYXk0TWVVNy1vN1RNdGtqWUNPVHdoRVdVMDhYa2pDZjE0Q2p2X2ZWWjNfcXFyWm1vZ3JmdWc3VXNaYV9vcVIzUjlZcW5tZEwwVXkzVHhpQjRrN2xyRkxSdlFwOVRERUhQaHpCcw?oc=5)
-
----
-
-### [Prevenir un infarto o un ictus: lo que dice la guía americana de 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
-
-2026-12-18 <span class="news-indication-tag">ictus</span>
-
-<span class="news-basis">Relación: “ictus” → indicación predicha «Accidente cerebrovascular (stroke disorder)» (L4)</span>
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMimAFBVV95cUxQekhad3R3NElya2E2QUFoVVVpMmVENFFIYmU4bHdYd3VEcEZLRy00Zl8wWWtZX1pYeTdyUmNaX2RPZEgzMkhtUWhvdkx0VC1GXy1RdWlDajJ0MkVQM1pJSVRZTWZOVHRyelVnTm53R29iby0tS0h6cjNTUmIxR0NDY0ZCWEFvRUJEcGo4dWxkZzZQRzVNcEljag?oc=5)
 
 ---
 

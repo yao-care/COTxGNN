@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>21 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>22 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (22)
+
+### [Guillermo Coppola habló tras sufrir una insuficiencia cardíaca: “Fue delicado en las primeras horas” - Canal Doce Misiones](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORER0QThYREhQQVJDSTFORFlYbk44QkI2S3JUY0J2MHc0Y3BjNm9xVEtER3NqVmhWTlN0ZjhXdGhKT3M5dU1OdTBNcjVRU0EtN3BPTlRnTHFKeGRjZDlBZ0d4Z0VuWFVhUTFqcTdvQ3ZpUzlpRFRFTXh3dWFYNjR6OTBKNFBWcE5F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Canal Doce Misiones](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORER0QThYREhQQVJDSTFORFlYbk44QkI2S3JUY0J2MHc0Y3BjNm9xVEtER3NqVmhWTlN0ZjhXdGhKT3M5dU1OdTBNcjVRU0EtN3BPTlRnTHFKeGRjZDlBZ0d4Z0VuWFVhUTFqcTdvQ3ZpUzlpRFRFTXh3dWFYNjR6OTBKNFBWcE5F?oc=5)
+
+---
 
 ### [Sandeep Jauhar, cardiólogo: “El ejercicio equivale a los mejores medicamentos que tenemos para tratar la insuficiencia cardíaca... incluso con solo 3.000 pasos al día”](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5)
 
@@ -45,7 +55,7 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 
 <span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
 
-Fuente: [Clarin.com](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5)
+Fuente: [Clarín](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5)
 
 ---
 

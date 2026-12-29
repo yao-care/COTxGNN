@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre colon irritable (irritable bowel syndrome)"
+title: "Noticias sobre intestino irritable (irritable bowel syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre colon irritable (irritable bowel syndrome). 9 noticias, 9 medicamentos relacionados."
+description: "Noticias de salud sobre intestino irritable (irritable bowel syndrome). 10 noticias, 9 medicamentos relacionados."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-29
 ---
 
-# Noticias sobre colon irritable (irritable bowel syndrome)
+# Noticias sobre intestino irritable (irritable bowel syndrome)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre colon irritable (irritable bowel syndrome)?">
-<strong>colon irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>9 noticias</strong> y 9 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre intestino irritable (irritable bowel syndrome)?">
+<strong>intestino irritable (irritable bowel syndrome)</strong> tiene actualmente <strong>10 noticias</strong> y 9 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «colon irritable» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «intestino irritable» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «colon irritable» y e
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (10)
+
+### [Científicos identifican virus intestinales desconocidos que podrían vincularse con el síndrome de intestino irritable](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm9LZi16LXpiYTV2S0NWUHpfOFR2bHdsREhWYjBCamZ5aUhGSUlkSGdvV3RXbjFBWXBJay1HVWtmTVdKUU96UUZIc0tJZmk0cGpRU3hhekF6NUlGUGxmODBlaUxnSDkzbmtsOFFnci1SYTFyY29XLWRCRm4tY0pqakxEa25SRF9tNTVSaGtNamMyWGVkaWZZT0NBUEJRSS1mMjhXbEVjWkx0T2JzT3l6bVVWaFh2WTBuaWJha3YtN0JxS2RCbVQtSkRSd0RQeE9YeDMtdFRyTmtOTHE5ckh5UzBsSGpWakhLcnFudFV1SjFwV1JjWXJiNW9Da9IBlgJBVV95cUxPbEZpY3pDNTMwT3FuZE9KU2t0bW8wMElEWnk3WEJqRkpzQkxEbFNHZ3FuT1RzeDF3eHI5TVk3RXVNVzFNMUNmc3k1U1hQZ2tfZklmTHRfU3kxd2U5dm42ek5pOTEwV0lodjFBUDFHSklsRUFFTW1KemtHYm5rd2VTNHdMTEw0VHh3UExYQTZndXJHQ2sxVTJpaF9CTlZnWExMMVUxSGdrR3BzQUlSRXJUaWdNS0hEUDZmMDF0SkpreDJDaHFGMFRHcmpDNEMtdF84UWF2UWp1QnVoMmFPNGZTRXR6MHdJRzFjQlVQSjVCVjJZYmRDWExvbjBIY3V5SmtES0F2Tk1jUTA3Tkt3WDlpWHRJcUVCdw?oc=5)
+
+2026-12-29
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm9LZi16LXpiYTV2S0NWUHpfOFR2bHdsREhWYjBCamZ5aUhGSUlkSGdvV3RXbjFBWXBJay1HVWtmTVdKUU96UUZIc0tJZmk0cGpRU3hhekF6NUlGUGxmODBlaUxnSDkzbmtsOFFnci1SYTFyY29XLWRCRm4tY0pqakxEa25SRF9tNTVSaGtNamMyWGVkaWZZT0NBUEJRSS1mMjhXbEVjWkx0T2JzT3l6bVVWaFh2WTBuaWJha3YtN0JxS2RCbVQtSkRSd0RQeE9YeDMtdFRyTmtOTHE5ckh5UzBsSGpWakhLcnFudFV1SjFwV1JjWXJiNW9Da9IBlgJBVV95cUxPbEZpY3pDNTMwT3FuZE9KU2t0bW8wMElEWnk3WEJqRkpzQkxEbFNHZ3FuT1RzeDF3eHI5TVk3RXVNVzFNMUNmc3k1U1hQZ2tfZklmTHRfU3kxd2U5dm42ek5pOTEwV0lodjFBUDFHSklsRUFFTW1KemtHYm5rd2VTNHdMTEw0VHh3UExYQTZndXJHQ2sxVTJpaF9CTlZnWExMMVUxSGdrR3BzQUlSRXJUaWdNS0hEUDZmMDF0SkpreDJDaHFGMFRHcmpDNEMtdF84UWF2UWp1QnVoMmFPNGZTRXR6MHdJRzFjQlVQSjVCVjJZYmRDWExvbjBIY3V5SmtES0F2Tk1jUTA3Tkt3WDlpWHRJcUVCdw?oc=5)
+
+---
 
 ### [Antibióticos en la infancia y más riesgo de colon irritable a los 24 años - TeleSol Diario](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUdJZDY0aUVSdFB0cTRCR290Wi1lc0N2ai1Kenh1OXg4cWJvV2tIV18yYVVNYUxNZ3dITTNWWHBKb3JrZnpIWmZTcHpnQVoxUWxXV2FDV1pFV2VxbDJSMWRCNnZjWGFxZGQ1RHRGY3NUa3dZXzhOcnVOUkxGR2gzekVFczM2azVlXzZVMDBRUEFuX2o2SVg3T2pmY3NVWHRzcGVLVllEUHo?oc=5)
 

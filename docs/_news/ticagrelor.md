@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>4 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (5)
+
+### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Ávila.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWpDMVRpTGhNM29TdjNKai1VbWtIMVN4UVhEWkZkOVE3SVgwVEc2WTczRV8tOHgyWE9wX1RXOUtLNmxwNTFHSTZNNWdEaUI4YU1MRHdzemFWRkZCdEtQZVNCVV9ZNkNSRkRBbmpYV1JzWEx5RGVvWnZibG56VXhQbFoyQ2pGSXY1c0NqLXlWSTFYTXN4OFZqaHQ3OVNJTkRPMXowWFdRV0pYbUFBUTRMU2pVZzlCNjQ1XzY4OXBlSzdEWVI5UEpaM1RBQ3R0UTFK?oc=5)
+
+2026-12-22 <span class="news-indication-tag">isquemia</span>
+
+<span class="news-basis">Relación: “isquemia” → indicación predicha «Enfermedad isquémica (ischemic disease)» (L5)</span>
+
+Fuente: [Tribuna de Ávila.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWpDMVRpTGhNM29TdjNKai1VbWtIMVN4UVhEWkZkOVE3SVgwVEc2WTczRV8tOHgyWE9wX1RXOUtLNmxwNTFHSTZNNWdEaUI4YU1MRHdzemFWRkZCdEtQZVNCVV9ZNkNSRkRBbmpYV1JzWEx5RGVvWnZibG56VXhQbFoyQ2pGSXY1c0NqLXlWSTFYTXN4OFZqaHQ3OVNJTkRPMXowWFdRV0pYbUFBUTRMU2pVZzlCNjQ1XzY4OXBlSzdEWVI5UEpaM1RBQ3R0UTFK?oc=5)
+
+---
 
 ### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Palencia.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2VpanRyVWo4eFQteFFWa0d2X0ZRX25HSXQ2YllZc2EzblZHQ0RtREgxQ2RXYllMeHNKNzdEbXhGZk52NmhfcGZrYlRPcm5FaUpWLUY4MWpveDY2WUhmV0RWUV9kdEdMYy1lQjctR015NlByZTRySjR3aGgyekRoTzAyMkpoNUpiaFFmUHFzaTBoRnlNSGNJeDNFcjNsMzg4cTQ4VmprOUhOZFQ5cVhMQUlrNFVzaVkxb2EzZm44eHgyZDVJQzZhdC1BOVVCU1YtYl90Tw?oc=5)
 

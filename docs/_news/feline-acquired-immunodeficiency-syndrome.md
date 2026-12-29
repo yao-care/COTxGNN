@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome). 1 noticias, 33 medicamentos relacionados."
+description: "Noticias de salud sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome). 2 noticias, 33 medicamentos relacionados."
 permalink: /news/feline-acquired-immunodeficiency-syndrome/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Noticias sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre inmunodeficiencia felina (feline acquired immunodeficiency syndrome)?">
-<strong>inmunodeficiencia felina (feline acquired immunodeficiency syndrome)</strong> tiene actualmente <strong>1 noticias</strong> y 33 medicamentos relacionados.
+<strong>inmunodeficiencia felina (feline acquired immunodeficiency syndrome)</strong> tiene actualmente <strong>2 noticias</strong> y 33 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -59,7 +59,15 @@ Esta página reúne las últimas noticias de salud sobre «inmunodeficiencia fel
 </ul>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
+
+2026-12-29
+
+Fuente: [Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
+
+---
 
 ### [Desarrollan un nuevo test para detectar el virus de la inmunodeficiencia felina](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSkI5aW9yeDRfUTZaSmIwN1B4Ujc4cWFCMXZnNkp0enAwbFZJVTNsMXZBWFF4UDV1QUpYeDZtZ2FmY3RSdVRtQW9WYldFQUUxSzZobm5QVE15cUg2cEU3dm55VXlIb2dwWWw1UlZsWnVQRXBTN1d4eEgyaF8zSUtsRVdRaDZxN09uOGx0dDdmWENQbEVkaFFyM1lRWnVlSXlfbjBPMzA4VnowaHVjd1Bab2tSMlplZnJvYk9RTlJkd3gwdw?oc=5)
 

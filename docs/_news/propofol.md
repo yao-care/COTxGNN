@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Propofol?">
-<strong>Propofol</strong> tiene actualmente <strong>39 noticias</strong> y 5 indicaciones predichas.
+<strong>Propofol</strong> tiene actualmente <strong>41 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Esta página combina las indicaciones predichas por IA para Propofol con las úl
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (41)
+
+### [ISP alerta por presencia de vidrio y material extraño en medicamentos y anuncia retiro de lotes de Omeprazol y Propofol - Soy de Osorno](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbFNRX1I1Q3ZwQkY4YWVqWFF1bWE3VTNHcVNVYlJrQzVNaEVyanlSVjhkYjhILWQ1cmtfdkR1NjNLVXlmOWZidGZDWnlLZGJyYU41RnJ1TlZGZUNpUTk3WVJkdU5tMDZWVVlzT2ZmTF9ES0k0MDBtN01wZkx0aXJ1bkJ6SVJsbUR3VUtlbkkxZWxpLUpGQ0NfM0ZQMXMxME8zcjlKNlBVODJxWmstMlJ1V2xmTFpXOWNoSjBFNlg2OWlHWE93c0NVVE1laGlNNXZkTkhId2h0UFBRSFZNZzdCS0dMczBVMmVpQUE?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Omeprazol</span> <span class="news-drug-tag">Propofol</span>
+
+<span class="news-basis">Relación: “propofol” → la noticia menciona este medicamento</span>
+
+Fuente: [Soy de Osorno](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbFNRX1I1Q3ZwQkY4YWVqWFF1bWE3VTNHcVNVYlJrQzVNaEVyanlSVjhkYjhILWQ1cmtfdkR1NjNLVXlmOWZidGZDWnlLZGJyYU41RnJ1TlZGZUNpUTk3WVJkdU5tMDZWVVlzT2ZmTF9ES0k0MDBtN01wZkx0aXJ1bkJ6SVJsbUR3VUtlbkkxZWxpLUpGQ0NfM0ZQMXMxME8zcjlKNlBVODJxWmstMlJ1V2xmTFpXOWNoSjBFNlg2OWlHWE93c0NVVE1laGlNNXZkTkhId2h0UFBRSFZNZzdCS0dMczBVMmVpQUE?oc=5)
+
+---
+
+### [ISP emite alerta por defectos en Omeprazol y Propofol: ordena retirar ambos medicamentos del mercado - Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Omeprazol</span> <span class="news-drug-tag">Propofol</span>
+
+<span class="news-basis">Relación: “propofol” → la noticia menciona este medicamento</span>
+
+Fuente: [Canal 13](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXVqVUx0NzFCQnU2b2pGMmdJbkQwdFlBUnI0MTFzWm9hNjdBR1owbmFUXzQybG9pVl85XzNub3NqeUI3Si04UjB0MjZnWHM4QlNEV19zREo2SUtnYUFwM3RkbGdmd18wM1JyVXBYUHJwQ2RXZHg4V3FKQkNnbUtrTHJGYTBmYTJSWHRoenZtVVRta0NJcEJiVG5MNjVDeDlndXp1WS1SUnV3MG15aFMycXpkcGk?oc=5)
+
+---
 
 ### [Un fármaco logra reducir la frecuencia de la migraña en niños y adolescentes de entre 6 y 17 años - Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZHY1eUFaZ1pHdlZYdVlMX2RfbnVSUjFmZ1QtbkpYQXVobG5FRjRmV19FMTZRdFg1UVdkVl82LTFUb2tNT2dXY1dGM3psblhBcjV4QnBWRHJyQlJUWXJ0dzV0a2J3UkZZRmhxOHRuUEd3bGxFdTVzY090MHJGU09wdGVGTVF0MkIzOHJUTklralNlVEliTW9sQUFTZW9EdXBhNlR3OUxWdklCQ3hldUhmVEI3X3FqbGVkYW9nV2E5Uk1KVHF1Q2lIMGs2Ri03RnduSEZ2RVQwRUhCWnlPX3N5aDlGMHhSZDUzUlBKRllR0gHzAUFVX3lxTE50eEZkR0hIQVRKWHptbG1FaTFpY0JvRndHUzVLdDQ1ZnZxN19mV1BOMjBBbmFSV1FnM1JUbEZxZ2NfQWRoYXRxRFFrYzNXM210SDNEdEtFMGJrVlVrYVZKZ0pMaVhpM1BaQ2hSNjlQcTVtMWFWWURwSE5FZ25xY3M4cnN1bm1tT1Z3MGVIR3M4N0U0U19WUnppcTJUX1kwcTdwYUFIYjFGSTlCZ3NWZURDWUJ2SW81SW1IVi1rR1BVS3lMRmlNNnMyajhuSEpuelRxaXhLcFN2TmV1dG1QeWhwNkJkZm43cXNWQmdxS2JvUFcyWQ?oc=5)
 
