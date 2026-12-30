@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre salmonela (salmonellosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre salmonela (salmonellosis). 50 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre salmonela (salmonellosis). 49 noticias, 4 medicamentos relacionados."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre salmonela (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre salmonela (salmonellosis)?">
-<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>50 noticias</strong> y 4 medicamentos relacionados.
+<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>49 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «salmonela» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (50)
+## Noticias relacionadas (49)
 
 ### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
 
@@ -423,14 +423,6 @@ Fuente: [El Debate](https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUNxSUh
 2026-11-30
 
 Fuente: [Sinart Digital](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5)
-
----
-
-### [Autoridades costarricenses detectan salmonela en el 60% de las unidades de un lote de pollo congelado](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1FQSVlKX1VLTFd6dC1nRlBDdjIwODlYNEY4SE9QWGVOYy1mcDRBblRGcmF3OVh1dzdicFZzOERfYjU5OUdEalJpaEJ1aE9WWmZaS2lvSUI1WW9YR1ptRGJhX2hNQTE5NDRnTU9EVlZWS192V0w0anROSVU5Vy1HeFh4X3F0WHdSNjZ6Vkdkek84OTl1TEx1MF8yTHhmeFpJekNjckduSzRraDlGOHBpSlNEMjVUdjNFZzBURE5EeURBM3ZRMjhKZnFDbVROS1ZTYWlaQXFEa01fTjhpaE9TSNIB-wFBVV95cUxQTmUtVXA1bVZhekFTUHFmaFNuZW9GZlJzdTRwNTJtcXhaaWNBd1BUZHJjX2UtMjlGM0EyeGJSLWFfczhZOUpPdDRzZkVkSTV0dks3UThLZ0VJODRtaEppNGg2VHdNeUlXVGdPSjdQN0NaUGdCN0Zuek50bTZESVl2Ri1EX2RwdWNzQkNjSGp6NTA1UFBUZ0xIcV9IdGRTcWhiTnd6UjFLV1VYTVRPOHNBRzdTNUxsbzROcWlMSDk2T0Q1LUprMFE4Ujd0bnFFWDB1WHp3aGZ0bXIxSkYyaDhVdEltLTNQZkN6bi03VThhRGliaW1lUFZiTkN3UQ?oc=5)
-
-2026-11-30
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1FQSVlKX1VLTFd6dC1nRlBDdjIwODlYNEY4SE9QWGVOYy1mcDRBblRGcmF3OVh1dzdicFZzOERfYjU5OUdEalJpaEJ1aE9WWmZaS2lvSUI1WW9YR1ptRGJhX2hNQTE5NDRnTU9EVlZWS192V0w0anROSVU5Vy1HeFh4X3F0WHdSNjZ6Vkdkek84OTl1TEx1MF8yTHhmeFpJekNjckduSzRraDlGOHBpSlNEMjVUdjNFZzBURE5EeURBM3ZRMjhKZnFDbVROS1ZTYWlaQXFEa01fTjhpaE9TSNIB-wFBVV95cUxQTmUtVXA1bVZhekFTUHFmaFNuZW9GZlJzdTRwNTJtcXhaaWNBd1BUZHJjX2UtMjlGM0EyeGJSLWFfczhZOUpPdDRzZkVkSTV0dks3UThLZ0VJODRtaEppNGg2VHdNeUlXVGdPSjdQN0NaUGdCN0Zuek50bTZESVl2Ri1EX2RwdWNzQkNjSGp6NTA1UFBUZ0xIcV9IdGRTcWhiTnd6UjFLV1VYTVRPOHNBRzdTNUxsbzROcWlMSDk2T0Q1LUprMFE4Ujd0bnFFWDB1WHp3aGZ0bXIxSkYyaDhVdEltLTNQZkN6bi03VThhRGliaW1lUFZiTkN3UQ?oc=5)
 
 ---
 

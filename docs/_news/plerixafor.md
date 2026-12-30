@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Plerixafor. 6 indicaciones predichas."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Plerixafor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Plerixafor?">
-<strong>Plerixafor</strong> tiene actualmente <strong>32 noticias</strong> y 6 indicaciones predichas.
+<strong>Plerixafor</strong> tiene actualmente <strong>31 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (31)
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 
@@ -347,16 +347,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXps
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydmZreHBxT1BtNzVOTjhsM3BQNFB2QnVaazZUZ1M0MEZzazF0UTZHUXFUcXZJNENfd0RUcjdydnlyT2lHcmhnSUpnampPOHZzME5GTC1RZjBPcUg5ZUdEUXV6SWEtRnR6dnM1R2Zn?oc=5)
-
----
-
-### [Moleculin Biotech celebrará una jornada para inversores sobre Annamycin y un ensayo sobre la leucemia mieloide aguda](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xc1hHN0FzNTQ3SHZyd0t4WEtnWWV5eTNuU3ptUWhrWWFHWnM0NEZhaFVLTVdieTZXTnZSUzVpLUh5WkJzeDFVN21UY3V2STRJbVBlaWY4bDQ1MjZRN0VkeVF1ZFcwQzJpVF9aRW9R?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xc1hHN0FzNTQ3SHZyd0t4WEtnWWV5eTNuU3ptUWhrWWFHWnM0NEZhaFVLTVdieTZXTnZSUzVpLUh5WkJzeDFVN21UY3V2STRJbVBlaWY4bDQ1MjZRN0VkeVF1ZFcwQzJpVF9aRW9R?oc=5)
 
 ---
 

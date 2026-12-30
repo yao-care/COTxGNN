@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre apendicitis (appendicitis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre apendicitis (appendicitis). 17 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre apendicitis (appendicitis). 19 noticias, 1 medicamentos relacionados."
 permalink: /news/appendicitis/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre apendicitis (appendicitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre apendicitis (appendicitis)?">
-<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>17 noticias</strong> y 1 medicamentos relacionados.
+<strong>apendicitis (appendicitis)</strong> tiene actualmente <strong>19 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «apendicitis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (19)
+
+### [Apendicitis: advierten sobre los riesgos de la automedicación y la importancia de tratarla a tiempo - Canal 1](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWR2VEFnMHdYS0wxb2pEUHA5ZFBJNHJtUXZBbXpMOEZRenJTUjRKWmxBajZJMjJSWEZ4NVBzQ29jcE1HQ0RVbUNEd293dmJJdHl0VEMwaGJuVXBLRjN2TDIzZXo1ZDRDQVJFa3ZnNzdtMVRkd1dpOGEzLWM1clhPZjRkRktIWEkzZ3gzczhTUERZbnpXdmMwcUFpc1NRdWR4dmUzckVJQmVGbGQ5VThpdEpqVlIyZ3ZHMGN6djRB?oc=5)
+
+2026-12-29
+
+Fuente: [Canal 1](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWR2VEFnMHdYS0wxb2pEUHA5ZFBJNHJtUXZBbXpMOEZRenJTUjRKWmxBajZJMjJSWEZ4NVBzQ29jcE1HQ0RVbUNEd293dmJJdHl0VEMwaGJuVXBLRjN2TDIzZXo1ZDRDQVJFa3ZnNzdtMVRkd1dpOGEzLWM1clhPZjRkRktIWEkzZ3gzczhTUERZbnpXdmMwcUFpc1NRdWR4dmUzckVJQmVGbGQ5VThpdEpqVlIyZ3ZHMGN6djRB?oc=5)
+
+---
 
 ### [Simone Inzaghi fue operado de urgencias tras sufrir apendicitis - En Cancha](https://news.google.com/rss/articles/CBMivwFBVV95cUxNVlRBTlBkMTNHM2dlTU5haHV1WE9heUNNc0swS0hfdk9FM3luMlE1T0pTOTh0MFNXTFJvamwtNHF4RHhXOTN6ZnZwc2VKVFo3X2twakljd3lpZWlqaUdIc1Q3OFNTQVQ0SnRsRldHT2VsZzJYZFZtUmFtNmwtc0pFN2tvcGd5QzJIYkRrWVpwRjg2ZTBzblAtNkp1VFg2Z3ZXZXFsOU1uZVJ3Q0tFcy1RSDlzVGFheGotRDBxVmJMdw?oc=5)
 
@@ -68,7 +76,7 @@ Fuente: [El Reporte Diario](https://news.google.com/rss/articles/CBMivwFBVV95cUx
 
 2026-12-27
 
-Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQl9IUHdLQ3VkMDVoX3BWcGtnaE11SEdVX1JHbklrQl9PVEFERjFlSldyV01JWTlSNGRGaHYwY3JHNFdqVXFFZkRTd0ZBTUhNaW9jRXFzZ3FobUs3ejJQc2sybFJsa1dvLVd3OTFGSHBVS29jTFpEVDBUR2hMT2JxbEhZcXRkcTU0clJtVDdFOGl2WlB4RXM4STQzN243WWtYTjE4bFd3el9NMlRWLUNYYnlONUFrbVhoVjZmeGpVQllDdW1HcWdRazl2MXBNajBEU1FZYng4aGJEN3QweVEtbFNlOURVNDdaQjdVYlRyMUs1TW1yTW1vU2pfQzhrZw?oc=5) · [Teleprensa](https://news.google.com/rss/articles/CBMizgFBVV95cUxNOUppOFlmZ1ZhdTJ1S2htV215OWdtVE1OV0dlS0J5bm83QTlQTzVKR2RZRFJQeWlHZnk4SjZTbnZnbnczSzh2cHY2WXVsNF9ieXZ3Tjk3RjF3MVdHbXNGY0NVUEZ0SkRtZ01lOEdKakhuZzBpUFFibmJZOGFQbmNrLTAtUWU0d1drckFxTGJBSGhkRmZ3SXByQjFOUGpPczZrMENUeDBOWXpNMUpmQUlKcm5BNUZSZFI4T2RLMlVCZlB6V3czc252RlJCZzFDQdIB0wFBVV95cUxPaWRmamdGU1UxdjhvXzJTS3NMdFhsc25XbDZjX2J2Ym81ZUFkSEJPWmpUNTdybDZkNFp1Sm5tQmwzdV9hWEEzZE1GNmxRS19ySEZzRlcyZ3YxVVVrVloweGdWT1RTOFNkb3VDVkRtcnlsVm41N2NhNVRROWFqcXZDUDU0M3NPdUZzMU01MEtIT1dPak1weTZmQTI4QW1WMkFMWERRODJlQTRPNFVPbWZHTlB5R01QclpWZGhROXhReXBuSFlqNXBtY01hRk9fdFFnM1Jn?oc=5)
+Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQl9IUHdLQ3VkMDVoX3BWcGtnaE11SEdVX1JHbklrQl9PVEFERjFlSldyV01JWTlSNGRGaHYwY3JHNFdqVXFFZkRTd0ZBTUhNaW9jRXFzZ3FobUs3ejJQc2sybFJsa1dvLVd3OTFGSHBVS29jTFpEVDBUR2hMT2JxbEhZcXRkcTU0clJtVDdFOGl2WlB4RXM4STQzN243WWtYTjE4bFd3el9NMlRWLUNYYnlONUFrbVhoVjZmeGpVQllDdW1HcWdRazl2MXBNajBEU1FZYng4aGJEN3QweVEtbFNlOURVNDdaQjdVYlRyMUs1TW1yTW1vU2pfQzhrZw?oc=5)
 
 ---
 
@@ -77,6 +85,14 @@ Fuente: [BioBioChile](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQl9IU
 2026-12-27
 
 Fuente: [El Periódico Deportivo](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNXRqVGlYZHRKQUoyTUp6V1FHaVd6dDVsRExMdnRUYkhxT1VsSnVUQTRSMUxlNkhGR0lWUDRNUkljb25DLWRPdkpYbl9waVRxX254d1JWcWtvNUVsWDd5QUl0azllanE4dWQ4RXdTUU5saTFlZGRfbjExSnlvWlZtbFRyc2tDXzk0MjQ0cUdONmxuWGw0aHJ4dGx0UXZkYXdPTlpVMzJod3J0Q2hWczlhWEJWR1M0TFM0bUk2dFg5ZlJWZE1Xd0hrUGtQQy1NQQ?oc=5)
+
+---
+
+### [Ala Jaza hace pausa en su agenda hasta el 31 de diciembre tras ser operado por apendicitis - Listín Diario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGthX1RhWHQ3czBkdnFzWk0tU0Ytdm54RTJzbXkzS3NnbDlSd2dkdURkQWNqcERVUDltd3ZDajlSZHZTaFlkN1RMWDhYelREYXlJeW1LWnRvSG5LaU5KOVJCR0p0VGd6MUZMZGU0UjRPTXBjMHNTdFBCNUIyR0g1ZWNRTXh4Yk9GaFRsY3VSVVg0VmloUFFoVVdmTFh1WmdDUVl3MlBZOFE2MTRwUkp0RU95VWhGUlpPX1RJYXlibDbSAcYBQVVfeXFMTW44b2dfLTI4MXBNdVgwQUJMTGxXT3ZhQkNDN001T2hJNmtvMzEzdm9EUnJZajl3VnNoVV8tZTExN3NJc2xIZk51bzFzYS1UOUF4UTRRMFFicVU5VXJZNjg5RzdIUXNwOTJOM09jTlFnRV9kbjB6VEJmelZkYklkTWY2NjZJTUZwN09lNWMxNWt5QVloRnFuYnhhcUVLRTZGbEE1bkhXNW5HaGc5aDNhZWNRUEc1TEhacWZyOENZOVB3YV9ucDJ3?oc=5)
+
+2026-12-25
+
+Fuente: [Listín Diario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGthX1RhWHQ3czBkdnFzWk0tU0Ytdm54RTJzbXkzS3NnbDlSd2dkdURkQWNqcERVUDltd3ZDajlSZHZTaFlkN1RMWDhYelREYXlJeW1LWnRvSG5LaU5KOVJCR0p0VGd6MUZMZGU0UjRPTXBjMHNTdFBCNUIyR0g1ZWNRTXh4Yk9GaFRsY3VSVVg0VmloUFFoVVdmTFh1WmdDUVl3MlBZOFE2MTRwUkp0RU95VWhGUlpPX1RJYXlibDbSAcYBQVVfeXFMTW44b2dfLTI4MXBNdVgwQUJMTGxXT3ZhQkNDN001T2hJNmtvMzEzdm9EUnJZajl3VnNoVV8tZTExN3NJc2xIZk51bzFzYS1UOUF4UTRRMFFicVU5VXJZNjg5RzdIUXNwOTJOM09jTlFnRV9kbjB6VEJmelZkYklkTWY2NjZJTUZwN09lNWMxNWt5QVloRnFuYnhhcUVLRTZGbEE1bkhXNW5HaGc5aDNhZWNRUEc1TEhacWZyOENZOVB3YV9ucDJ3?oc=5)
 
 ---
 

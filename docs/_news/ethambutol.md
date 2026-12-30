@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ethambutol?">
-<strong>Ethambutol</strong> tiene actualmente <strong>12 noticias</strong> y 5 indicaciones predichas.
+<strong>Ethambutol</strong> tiene actualmente <strong>11 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Ethambutol con las �
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (11)
 
 ### [Enfermedad meningocócica: Cuidado con las fuentes de infección asintomáticas.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzN3X1lTVWtuSTZ1WUlsTTBaZ3ZYMWFvWDN1WjkwbE5lWkhtajBJb09IQjVXWnJaakN1ajltQUxIRXl1UjhyZUlKTXpJX094V1BnakEtVGs1a2JYaF92SDJNVV9zMXY0RnIxc2ViV2RwUUxBTVBFcWpqMHVXMHZxNTRoeUMzZw?oc=5)
 
@@ -146,16 +146,6 @@ Fuente: [Montevideo Portal](https://news.google.com/rss/articles/CBMi0AFBVV95cUx
 <span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
 
 Fuente: [ADN Radio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5)
-
----
-
-### [Cavei recomienda incorporar vacuna contra el meningococo en estudiantes de 8° básico ante aumento de casos de la enfermedad - The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5)
-
-2026-11-30 <span class="news-indication-tag">meningococo</span>
-
-<span class="news-basis">Relación: “meningococo” → indicación predicha «meningococcal infection» (L5)</span>
-
-Fuente: [The Clinic](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPLWltalMxYnBZVlY5VGR0M013YlZoX3BKVlA5X2JnaXN4QVlQelNRcmJEUXlmWVZRcDNVYmxHNXlSOWRBOHdTMHdHTmNIMFNWQ1ZYNzBLOTROOGt6U3pfUTIwQnZKdjg1bUozdVliQVhRM3ZQdGU2WEdaUVRlUllJcFYwU1BWaWJTdDNjRDlqdkppLXdQTGlfS19wb2tKQmxZV2FVTGJMLTBsdy1oOFRINkRwRmVpeVdmeXhUMmFKbGdxX1BQY0w4ZFdpZUZlU1hMamdGR0xYcUpUSUlNWW50TUljbmgxRkdjcHJsNzJ0UEI?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Zanubrutinib. 6 indicaciones predichas."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Zanubrutinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Zanubrutinib?">
-<strong>Zanubrutinib</strong> tiene actualmente <strong>26 noticias</strong> y 6 indicaciones predichas.
+<strong>Zanubrutinib</strong> tiene actualmente <strong>25 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Zanubrutinib con las
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (25)
 
 ### [Leucemia mieloide crónica: “No solo buscamos supervivencia, también una calidad de vida equiparable a la población general”](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR1JDYXUzSmkwMlZtRTFrQjRuRkd2R1o0VHo4eGg4M0lxY0ZzSHVieml1VEtkemF6QjRKRXhKOC1NYmZkQ0NleTRuc3ZIckxBejFfMmg3M1dxaXE3MGxkQ1R5c1daWWJ3c0JiR2FIX2FvcTdMQUktVVh2NVJQbWdpZ2FmdVM0a3BKQkZ0RHY2NWdyQVhxdFZWZzktYjVpdDcwVW9ZRmZOZXNKNjA2Wk8ybG9lWlM2Y2thUFdmM2xZUktwSUZQbTJRM1VFcmxTX0ZMbGVYWGgxY0tsWDF5ZFY2X2tNc0tLd2phMjY1Nl8tbFowcWhJ?oc=5)
 
@@ -287,16 +287,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXps
 <span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydmZreHBxT1BtNzVOTjhsM3BQNFB2QnVaazZUZ1M0MEZzazF0UTZHUXFUcXZJNENfd0RUcjdydnlyT2lHcmhnSUpnampPOHZzME5GTC1RZjBPcUg5ZUdEUXV6SWEtRnR6dnM1R2Zn?oc=5)
-
----
-
-### [Moleculin Biotech celebrará una jornada para inversores sobre Annamycin y un ensayo sobre la leucemia mieloide aguda](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xc1hHN0FzNTQ3SHZyd0t4WEtnWWV5eTNuU3ptUWhrWWFHWnM0NEZhaFVLTVdieTZXTnZSUzVpLUh5WkJzeDFVN21UY3V2STRJbVBlaWY4bDQ1MjZRN0VkeVF1ZFcwQzJpVF9aRW9R?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
-
-Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE5Xc1hHN0FzNTQ3SHZyd0t4WEtnWWV5eTNuU3ptUWhrWWFHWnM0NEZhaFVLTVdieTZXTnZSUzVpLUh5WkJzeDFVN21UY3V2STRJbVBlaWY4bDQ1MjZRN0VkeVF1ZFcwQzJpVF9aRW9R?oc=5)
 
 ---
 

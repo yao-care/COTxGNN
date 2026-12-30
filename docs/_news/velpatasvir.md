@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Velpatasvir. 10 indicaciones predichas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>8 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (7)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -111,16 +111,6 @@ Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJ
 <span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
-
----
-
-### [DIARIO DE CUBA. . La hepatitis A afecta a personal de un hospital en Bayamo en medio de la escasez de agua en Cuba El 3 de noviembre, el Instituto Nacional de Recursos Hidráulicos informó que más de 2,6 millones de personas tenían problemas con el](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis A</span>
-
-<span class="news-basis">Relación: “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
-
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
 
 ---
 

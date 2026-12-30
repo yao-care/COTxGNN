@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>21 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>20 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (20)
 
 ### [Guillermo Coppola habló tras sufrir una insuficiencia cardíaca: “Fue delicado en las primeras horas” - Canal Doce Misiones](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORER0QThYREhQQVJDSTFORFlYbk44QkI2S3JUY0J2MHc0Y3BjNm9xVEtER3NqVmhWTlN0ZjhXdGhKT3M5dU1OdTBNcjVRU0EtN3BPTlRnTHFKeGRjZDlBZ0d4Z0VuWFVhUTFqcTdvQ3ZpUzlpRFRFTXh3dWFYNjR6OTBKNFBWcE5F?oc=5)
 
@@ -236,16 +236,6 @@ Fuente: [Enlace Judío](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNEF
 <span class="news-basis">Relación: “enfermedad cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbk9SQkN2RGhRU2hDR0dfUnJMYlc3cW9IbE8xZVNvc1FRcHlZcWY2Yk9NTUNXbjkwWW1GSkdfX3J0ZTRRUXM1dGlQendHUVVGbi1QMnlkMklHSThsazFYejBKYTIxUVViM2FGRTFzY1dkWGRXOG5OMnNyRm5fWmNwc1dmUkZta1JsV3I5QzVGN2RxdjM2U1lNSExPM3FzMDJrbDBIOWdScEkyRFFfNDBWSGV4R1ZHd9IB0AFBVV95cUxPQUtjT0hNdGQyLU9sUThQT2VvWlRBNms5YVoyMVcxa2tud2ZaVmw1QjEzT0RWemotNUFKMl9DOGRlbloxXzJ0OXh2N1k4ak1fMGx3dFdxRTVMN3hFLUtqamtibExfTDljWWVTMW5CX2daVUlBLXZ3bm8zTi0wR0h1TGhHME9lZ0NZNEJqM3hXb2RhMUJ3ZlE5V3lmR29Lbllzcy0wbUxQVVBNMDRfX3o2VzZYOXU4ZkFqc0trLTZyMGdsanFiWThHY3BxcEZQV2VT?oc=5)
-
----
-
-### [Investigan una enfermedad cardíaca hereditaria en descendientes de inmigrantes neerlandeses - La Voz del Pueblo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjNleEtzZHUweEhBdWhHazZMODlwSTYwOE44V3JlZmhfaXpFWXh3WWluX2FEeXBBWklSZ3AzQUFnMzgxWnVscDVXYXVWdXRsMkVnWXhWUUl1VnNITGFSaENSNk1yeWFSSnQyT09hb3kzMlNlalFsOU1tbVdLamhoSWNkVm85cEtJdE42NjNlb3VzNjJRTnFZdU1NZ0xfbktDdDJhWmt4X2dQTUxiSTAta1ZNRmxQaXQ5N3I1ODctZ2VyblU?oc=5)
-
-2026-11-30 <span class="news-indication-tag">enfermedad cardíaca</span>
-
-<span class="news-basis">Relación: “enfermedad cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
-
-Fuente: [La Voz del Pueblo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjNleEtzZHUweEhBdWhHazZMODlwSTYwOE44V3JlZmhfaXpFWXh3WWluX2FEeXBBWklSZ3AzQUFnMzgxWnVscDVXYXVWdXRsMkVnWXhWUUl1VnNITGFSaENSNk1yeWFSSnQyT09hb3kzMlNlalFsOU1tbVdLamhoSWNkVm85cEtJdE42NjNlb3VzNjJRTnFZdU1NZ0xfbktDdDJhWmt4X2dQTUxiSTAta1ZNRmxQaXQ5N3I1ODctZ2VyblU?oc=5)
 
 ---
 

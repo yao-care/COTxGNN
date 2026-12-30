@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entecavir. 9 indicaciones predichas."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entecavir?">
-<strong>Entecavir</strong> tiene actualmente <strong>18 noticias</strong> y 9 indicaciones predichas.
+<strong>Entecavir</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (17)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -210,16 +210,6 @@ Fuente: [El Adelantado](https://news.google.com/rss/articles/CBMigwJBVV95cUxQXzI
 <span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
 
 Fuente: [LA17](https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXNYODg0RzExaGlPSWVTdEg2UFFvckxjWWc1R3cyX2pDeW8tQWNWX2hEa2ZaUTNEN2FFRVlzTkh0Y1ptOUFyLUxVSjc1U09hMmlRMVJMWDN1OWtibG1mNG0tSEo2STJqSGxxN2RtNnRNYTVvcy0zWFl6QVJrWmw1YVloZTlweEw0R09hcmdwUmNIaGJGWThUVlRzMjFvTU9Cbnd2cnRDVQ?oc=5)
-
----
-
-### [DIARIO DE CUBA. . La hepatitis A afecta a personal de un hospital en Bayamo en medio de la escasez de agua en Cuba El 3 de noviembre, el Instituto Nacional de Recursos Hidráulicos informó que más de 2,6 millones de personas tenían problemas con el](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis A</span>
-
-<span class="news-basis">Relación: “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
-
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
 
 ---
 

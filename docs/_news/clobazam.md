@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clobazam. 10 indicaciones predichas."
 permalink: /news/clobazam/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Clobazam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clobazam?">
-<strong>Clobazam</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Clobazam</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Clobazam con las úl
 <p><a href="{{ '/drugs/clobazam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (29)
 
 ### [Balogun brace fires Monaco to emphatic 6-0 Coupe de France victory, AS Monaco - Forza Football](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUDY1bVhiZ25LS2ZfSHJSd1pEb2txT3FPVW03VUVwOUxwQkp3THkzeGowdDZ0ZjU1RXZob3lEVWxlNmJwNmVkYUJPbXd0dnNaUW0ySU51dlRHVTB1bElfejBjMEJwMlhLNEZkTm51WlNEOFZkTjluR0wxLWVBS2hoVXBKUG5XR3pCTS03UmIxWXZDbVd3TkdNdk80Y0pPWXVqM3VDWldmUTZDWnZnUmh3?oc=5)
 
@@ -331,16 +331,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUhMb
 <span class="news-basis">Relación: “FIRES” → indicación predicha «Síndrome de epilepsia relacionada con infección febril (FIRES) (febrile infection-related epilepsy syndrome)» (L4)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVRZem81UFdKcHdlNVlTcWdFLW1lTElUQUpTcmR3NUxOeHh2ZFNWVHZfTy1MUlFjdTI5dDdHWTh1UWUwMmttYVpxZlF6UlVaeU9kU29tbnluT3NELXJsVlN3S0RFZ1BvM2FTcDdLMHRpY3pMVEgyeFJUOWRhTEcyUFB3N3hYcWFzZXBrQng0bi1hd0dWVlE3Z3M3N20tUzRFYUJodW8tWElseG80SHVkYk1DSE5nSXRPRFdPTlFqc1Q1aUE?oc=5)
-
----
-
-### [Jornada de presentación del proyecto REGISPI para el abordaje del Síndrome de Piernas Inquietas](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Síndrome de piernas inquietas</span>
-
-<span class="news-basis">Relación: “Síndrome de piernas inquietas” → indicación predicha «Síndrome de piernas inquietas (restless legs syndrome)» (L5)</span>
-
-Fuente: [ibs.GRANADA](https://news.google.com/rss/articles/CBMiyAFBVV95cUxObFV5ZjF3Tk8wVl9NS3FUZkNHVEFwMjF0ekl5NDNvUVVPVXhZcUhwQmpkR3Y3ejJXWTZoQWtSMzZOdUIwNTNQamxWbDRJWUdubWFVaF9VME1yTHZLblBqTkdwLWFLRGxIdjU1MHZOTUEzbTJmNDZmNU9sd3VsVVRWY1kzMWVUWEVjTUVod3RWcFA1NXA5SmZCc2Z2TnNHb1VGY2c5SlliQ2xpaWU1ZTFBZy1ES2VvcXY0SzhzWE1UOXdBcW5abk43Sg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sofosbuvir. 8 indicaciones predichas."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sofosbuvir?">
-<strong>Sofosbuvir</strong> tiene actualmente <strong>21 noticias</strong> y 8 indicaciones predichas.
+<strong>Sofosbuvir</strong> tiene actualmente <strong>20 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Sofosbuvir con las �
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (20)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -239,16 +239,6 @@ Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJ
 <span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
-
----
-
-### [DIARIO DE CUBA. . La hepatitis A afecta a personal de un hospital en Bayamo en medio de la escasez de agua en Cuba El 3 de noviembre, el Instituto Nacional de Recursos Hidráulicos informó que más de 2,6 millones de personas tenían problemas con el](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hepatitis A</span>
-
-<span class="news-basis">Relación: “hepatitis A” → indicación predicha «hepatitis A virus infection» (L5)</span>
-
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMi2wFBVV95cUxObUJNcWRpU1FvOGdzNllTLTVaT0hHNS1jeWJLUk16eGpjdFdWa3NKMFJ4WmUzOFcxeXZyUTdzNXdQZVdCcXR6UjNKZEJMajl1dlFOREJMRnVpa0l1TDlSaDJ4SEJrWmhQTDhVbHFwYmRZWDh6azREYVBzcXZfRUZySG9RTHJiSnpWc2J0NFlqZHdiYmhvODVCZWRkeEZWT3poUENTcHNseTJBb3JEZXNMU0ptQVR0ZUlacnRKajlwd0xKSmNPZnBPQWE2MmttRVprVTVpTFVITXJjOGs?oc=5)
 
 ---
 

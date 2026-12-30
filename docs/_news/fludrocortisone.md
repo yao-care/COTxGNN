@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludrocortisone. 8 indicaciones predichas."
 permalink: /news/fludrocortisone/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Fludrocortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fludrocortisone?">
-<strong>Fludrocortisone</strong> tiene actualmente <strong>7 noticias</strong> y 8 indicaciones predichas.
+<strong>Fludrocortisone</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Fludrocortisone con 
 <p><a href="{{ '/drugs/fludrocortisone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Enfermedad ocular tiroidea: mucho más allá de lo que se ve - La Vanguardia](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmJmZWZ1V1NXSjNTamVjcmhXUlViNEw0Z3FsdFN5ZmVGYS1ncnBrUXo1dG9DUnkzZDZyb3ZDZVlvUHpBa1ZGcnJCUHJZYkppQzdKQVYwdVJOSkY0UWV4enppNmE5SVZaSTNiR2p3NFZFUDN0RXpCUTNtZ2poVWJocE9kY2thQjlYb2tNMHllajhRUDE5eGFOMHd6d1R3VFpNMlJYSkRBTUFvTlphRXZj0gG0AUFVX3lxTE9oMTJ5YlNmaHhYdkIxT25QRnoyNzc4dFdxSko4TFJyXzk3aDhPS21kWGNUTGVobjJsQURfTlFJSTJqZ2JvbzlmVXdISGprNTNsS09NOGlERlFzanRhZzE4cXJRVXU1YldzV0Uta1B0alNOMTVFM2ZYbndxQnhQN0MwelRwT0ozMUZVeVhmS0ExanJrX0ZUdDZrXy0ySWZnaXNqUm85aTd4bHdCOGdDX1hWUHhuZw?oc=5)
 
@@ -99,21 +99,6 @@ Fuente: [Yahoo](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVYtM2d0c1l
 <span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUk5LVjdFNmRlYkRuZmJGbkxGdU9PQW5kRUpXLVJmelZBRDc4OEt1V1UxM2VPNV9Vc3VQNDA5TkpzRDdDeFpCRGVGMjhGRDBKZlp5dGZfSTJWdG8teHJMMnVZbzA2ZkxaTWxWMzdqWHAyRjU2QjBHS2RCNWtmUkNLZm9WM01xZmtCTTBrMk01dUhxQQ?oc=5)
-
----
-
-### [Exitosa Noticias. . 🔴🔵 #PrimeroTuSalud🚑🚑 | En diálogo con Exitosa, el director del Instituto Nacional de Oftalmología (INO), doctor Félix Torres, advirtió sobre los riesgos que el fenómeno El Niño puede generar para la salud visual. Asimismo, brindó recomendaciones para prevenir enfermedades oculares y explicó cómo actuar ante la presencia de molestias o afecciones en la vista.
-
-📻 95.5 FM
-📡 6.1 señal digital abierta
-📺 Movistar: 34 SD - 734 HD
-🌐 http://exitosanoticias.pe](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2FDZDFWdDlFemRsOG90RktsX2VqLUMtRk5ZWnpOaUFDTlhicXc0Y1VjRThJbnNvcUtRQXhiaXI0MVYyZVh0c1o5TXc5VHVuNTgzbnk5cGxGRHFLdnVvM3NHTmxkclhjeTAzZi1NaVExWlRXa01oZVBNRkVWQTNMcHc4NkpLc1hsRXNmY1FLUTdtX1FhdmdPSDdxQ0tzYzZfWTYzaHlTV3M0anZIbjZfcmN6VDhvUVBjdnNjZG8xTnh6R1cwYjdwNHF4NEV6U0FsX3VHV18wZ0E3eWlSZ1lXS3NNazdPZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">enfermedades oculares</span>
-
-<span class="news-basis">Relación: “enfermedades oculares” → indicación predicha «Enfermedad ocular (eye disease)» (L5)</span>
-
-Fuente: [Facebook](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2FDZDFWdDlFemRsOG90RktsX2VqLUMtRk5ZWnpOaUFDTlhicXc0Y1VjRThJbnNvcUtRQXhiaXI0MVYyZVh0c1o5TXc5VHVuNTgzbnk5cGxGRHFLdnVvM3NHTmxkclhjeTAzZi1NaVExWlRXa01oZVBNRkVWQTNMcHc4NkpLc1hsRXNmY1FLUTdtX1FhdmdPSDdxQ0tzYzZfWTYzaHlTV3M0anZIbjZfcmN6VDhvUVBjdnNjZG8xTnh6R1cwYjdwNHF4NEV6U0FsX3VHV18wZ0E3eWlSZ1lXS3NNazdPZw?oc=5)
 
 ---
 
