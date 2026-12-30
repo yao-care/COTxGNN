@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dactinomycin. 4 indicaciones predichas."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Dactinomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dactinomycin?">
-<strong>Dactinomycin</strong> tiene actualmente <strong>13 noticias</strong> y 4 indicaciones predichas.
+<strong>Dactinomycin</strong> tiene actualmente <strong>15 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina las indicaciones predichas por IA para Dactinomycin con las
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (15)
+
+### [Cirugía robótica en España permite operar por la boca tumores de cabeza y cuello de difícil acceso - Noticias Venevisión](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOEV3WlFrYzZ5bmZPTmpkZGo2Y3JBcmRJU0FuRVdoRTJlRWRSb0tGRUhUcVptUU1hVUVzTVo4dTdpOWFvTFlwdDROYmZ2c2s5Z2swZFNJM0xpMzVDaXRXZDhBbloyc29ha0c2aEhhWGpCQmNlLVY5Yk80akh2c0pBWXhBb2tkZHJ0Q1VPVVNmS3pMVzFXRVZoZEZBXzJZRk5abDRDVDNMWjg3VnZhS3Z0RjVTVHZBUVZjY3N6enZSMGZwS0FWcVpGS0hiMFVHVHUyRFNubS1uMVYyeU84?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tumores de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “tumores de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
+
+Fuente: [Noticias Venevisión](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOEV3WlFrYzZ5bmZPTmpkZGo2Y3JBcmRJU0FuRVdoRTJlRWRSb0tGRUhUcVptUU1hVUVzTVo4dTdpOWFvTFlwdDROYmZ2c2s5Z2swZFNJM0xpMzVDaXRXZDhBbloyc29ha0c2aEhhWGpCQmNlLVY5Yk80akh2c0pBWXhBb2tkZHJ0Q1VPVVNmS3pMVzFXRVZoZEZBXzJZRk5abDRDVDNMWjg3VnZhS3Z0RjVTVHZBUVZjY3N6enZSMGZwS0FWcVpGS0hiMFVHVHUyRFNubS1uMVYyeU84?oc=5)
+
+---
+
+### [La Clínica Universidad de Navarra estrena una técnica para operar tumores de cabeza y cuello: "Trabajar con mayor facilidad"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbnM1bTQyRmh3czZWUmZ2cVZhNjNNcVdtSlJITWtla0pyZ0pTOThIdHVkVi1NbHp5ZS00SFJlYzI5SXBUUHhObzZxbnBNa0tqM2JhNWdqRy1ZdHJmcndWdjJEVW5uWjN1cFpGV3pxT1FIQ0oxdExIYkhwNTlpY0hHVm5mV0M0cW9MLXNZd1IxaGwxZ04xNDVJXzhMMUVjUDJrVHJsdC1ZdzBTaHh5akh0VFg4VUxQOGU0aklVSWVSbXR0dGdHbzBzYjhOcE12Rm1PT1dVcTNHVXp2bHR3bDU4LVZjYTdqQUdLU0MzcGxIN2l2UFBidmN0T0VOYjl3Z9IBgwJBVV95cUxPcC1pOTNMUkswcE9BQUN0ZVNlekdNXzdDZEhnN1J0SGRudzFud0RUSzRlc044VHU4aXlVdTVjSXlFX19mMm13dG4zSW5hNHlmZjBHV2pSNjZyUXl4ZjdFWjlRc0JpZkhfME9WSFIyVUF3RlpSeVdaeW84UWF0cFFlb1p6ZVVFS0VLWGEyWElLa0xfcmFFcUhmRGF5X29RcDNTd3pSUmFnNWd5VXlKZFEtazQwaFR0ZDRXVTdGTElzN1RQVmo5SzAyS3BpMUM2enItem5PV0RRSWdpU0hXR25rNU5KX1lqd1JVN1JmSnNFZzF2NkluZGNBTHF6WHZIMzBGb0M0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">tumores de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “tumores de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
+
+Fuente: [Navarra.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbnM1bTQyRmh3czZWUmZ2cVZhNjNNcVdtSlJITWtla0pyZ0pTOThIdHVkVi1NbHp5ZS00SFJlYzI5SXBUUHhObzZxbnBNa0tqM2JhNWdqRy1ZdHJmcndWdjJEVW5uWjN1cFpGV3pxT1FIQ0oxdExIYkhwNTlpY0hHVm5mV0M0cW9MLXNZd1IxaGwxZ04xNDVJXzhMMUVjUDJrVHJsdC1ZdzBTaHh5akh0VFg4VUxQOGU0aklVSWVSbXR0dGdHbzBzYjhOcE12Rm1PT1dVcTNHVXp2bHR3bDU4LVZjYTdqQUdLU0MzcGxIN2l2UFBidmN0T0VOYjl3Z9IBgwJBVV95cUxPcC1pOTNMUkswcE9BQUN0ZVNlekdNXzdDZEhnN1J0SGRudzFud0RUSzRlc044VHU4aXlVdTVjSXlFX19mMm13dG4zSW5hNHlmZjBHV2pSNjZyUXl4ZjdFWjlRc0JpZkhfME9WSFIyVUF3RlpSeVdaeW84UWF0cFFlb1p6ZVVFS0VLWGEyWElLa0xfcmFFcUhmRGF5X29RcDNTd3pSUmFnNWd5VXlKZFEtazQwaFR0ZDRXVTdGTElzN1RQVmo5SzAyS3BpMUM2enItem5PV0RRSWdpU0hXR25rNU5KX1lqd1JVN1JmSnNFZzF2NkluZGNBTHF6WHZIMzBGb0M0?oc=5)
+
+---
 
 ### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
 

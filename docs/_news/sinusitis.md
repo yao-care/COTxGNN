@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sinusitis"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sinusitis. 5 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre sinusitis. 7 noticias, 3 medicamentos relacionados."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre sinusitis
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sinusitis?">
-<strong>sinusitis</strong> tiene actualmente <strong>5 noticias</strong> y 3 medicamentos relacionados.
+<strong>sinusitis</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «sinusitis» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (7)
+
+### [La sinusitis aguda provoca protrusión ocular; un niño de 14 años necesita cirugía de urgencia.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
+
+2026-12-29
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
+
+---
+
+### [Un niño de 14 años desarrolló un absceso orbitario y proptosis como complicación de una sinusitis aguda.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQelFiWWZ5LVJqQk8wM2cxeXRwOHBSSk9YWVZ0WWJLc3JKWkJJX1pwVDh2b19PdVNCbUdaTldRb1UtTjVIYzE5RzdSWGp3ZlFxQ1V3TlU1ZzNZT2NjLWtxMzBYWHFEVUQzZkFaX185eGtUWXVLd1d2enprUTZzZnp4dUp3SFRycFRpaHJrbkFNT1FPc0h5?oc=5)
+
+2026-12-29
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQelFiWWZ5LVJqQk8wM2cxeXRwOHBSSk9YWVZ0WWJLc3JKWkJJX1pwVDh2b19PdVNCbUdaTldRb1UtTjVIYzE5RzdSWGp3ZlFxQ1V3TlU1ZzNZT2NjLWtxMzBYWHFEVUQzZkFaX185eGtUWXVLd1d2enprUTZzZnp4dUp3SFRycFRpaHJrbkFNT1FPc0h5?oc=5)
+
+---
 
 ### [HRA incorpora nueva técnica quirúrgica para la sinusitis crónica](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
 

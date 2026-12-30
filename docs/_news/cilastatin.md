@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatin. 9 indicaciones predichas."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Cilastatin
@@ -35,13 +35,33 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 <li>fiebre paratifoidea (paratyphoid fever)</li>
 <li>Bronquitis (bronchitis)</li>
 <li>esclerodermia difusa (diffuse scleroderma)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelosis</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonela</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La sinusitis aguda provoca protrusión ocular; un niño de 14 años necesita cirugía de urgencia.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
+
+---
+
+### [Un niño de 14 años desarrolló un absceso orbitario y proptosis como complicación de una sinusitis aguda.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQelFiWWZ5LVJqQk8wM2cxeXRwOHBSSk9YWVZ0WWJLc3JKWkJJX1pwVDh2b19PdVNCbUdaTldRb1UtTjVIYzE5RzdSWGp3ZlFxQ1V3TlU1ZzNZT2NjLWtxMzBYWHFEVUQzZkFaX185eGtUWXVLd1d2enprUTZzZnp4dUp3SFRycFRpaHJrbkFNT1FPc0h5?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQelFiWWZ5LVJqQk8wM2cxeXRwOHBSSk9YWVZ0WWJLc3JKWkJJX1pwVDh2b19PdVNCbUdaTldRb1UtTjVIYzE5RzdSWGp3ZlFxQ1V3TlU1ZzNZT2NjLWtxMzBYWHFEVUQzZkFaX185eGtUWXVLd1d2enprUTZzZnp4dUp3SFRycFRpaHJrbkFNT1FPc0h5?oc=5)
+
+---
 
 ### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
 
@@ -520,26 +540,6 @@ Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZy
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5)
-
----
-
-### [Sinusitis aguda o crónica: cuándo evitar antibióticos y qué señales de alarma exigen ir al médico - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">sinusitis</span>
-
-<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
-
-Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU3hUb3QzS3ktVktHcUlPbzN6X1FQZUZyVmxkUGx1d1hjeU5PbVBlZ0JTV1lEU2tkY3BuRDhZeHZ4SVA0T2p6UHB3Y2xXbGxTdTJBdURHWXBhTlRBejRNcWw4MlpyUV84TURVOHRPdWhpb20xalp5YVgzZW9sRXlrUGFJbXQ2V2lLWnJ0dWtIYnFZMEpuaUE4eGhiSjdaVTJIQ1RBdnV3a09leEExeVhyODZobkJZSlNPYWxkRDFIX29Sc0VfNGs1UVI5Q29BQWNxSVYxcUFwbS1hRDd4RE5wXzg4RF9qUTV2VmtzazFjU3VRcnVNS0V1WEJB0gH_AUFVX3lxTE1yWVFMeldaX2xJeWxYSWNEVVJqcWFUTkZqc2JjMGwwd2I1eTBMVUF2MHlRajFCSkdkS1VOeFo0WDhyMVRGY0dULUFpN01mekJvNkkyQjhSM2MyTXMxcUxXTkcyUmxaUDcweWpVNk9pTFR2ZFFaQ1QzUmdTVHpETkxpQ00yekI1WDFmTHVCQ0hfUEtxallpem5QRFA2bWRxbEtWUGd3YWNxNTR1MWRXbklsVVlBemYyOHdmSFpZU1hrLXFKTjlWalJWcVVFNTYzRUJYZnFiM1JBVXkwMERpVmhNdmFaZFdzTHpla1QtbDNLX3pMRTNfQXF5bkZoX3Baaw?oc=5)
-
----
-
-### [Intoxicación masiva en un almuerzo solidaria: Investigan un presunto brote de salmonelosis - Perspectiva Sur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmJkSHlZVmt1bUdmZHh5dkVMaGhNc2ZlNl9Zb2xyUERRMU5hVGNTcTB3TWV3eGxkMDA5aTc0Z1BSRTVvNEpHUTJCUTZ2RHZVNWFELXdiSGJpZmNIMEVCQnU4TXFqM1UtaGVsSUdNSEtXY0tJT0ROb2ptdnhnZXJ4cDBuaW0wRWM2YVFBNFR2X2xGclJ0ZTdCUXBlNEpwMWoxUnNRQXZnaVpkOTFEX1hlc0pkaU1aLUoyMnJfMTBJX2I3ckNFVnppMng1UQ?oc=5)
-
-2026-12-05 <span class="news-indication-tag">salmonelosis</span>
-
-<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Perspectiva Sur](https://news.google.com/rss/articles/CBMiywFBVV95cUxNNmJkSHlZVmt1bUdmZHh5dkVMaGhNc2ZlNl9Zb2xyUERRMU5hVGNTcTB3TWV3eGxkMDA5aTc0Z1BSRTVvNEpHUTJCUTZ2RHZVNWFELXdiSGJpZmNIMEVCQnU4TXFqM1UtaGVsSUdNSEtXY0tJT0ROb2ptdnhnZXJ4cDBuaW0wRWM2YVFBNFR2X2xGclJ0ZTdCUXBlNEpwMWoxUnNRQXZnaVpkOTFEX1hlc0pkaU1aLUoyMnJfMTBJX2I3ckNFVnppMng1UQ?oc=5)
 
 ---
 

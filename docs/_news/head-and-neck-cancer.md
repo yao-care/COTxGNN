@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)"
+title: "Noticias sobre tumores de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Cáncer de cabeza y cuello (head and neck cancer). 13 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre tumores de cabeza y cuello (head and neck cancer). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
-# Noticias sobre Cáncer de cabeza y cuello (head and neck cancer)
+# Noticias sobre tumores de cabeza y cuello (head and neck cancer)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre Cáncer de cabeza y cuello (head and neck cancer)?">
-<strong>Cáncer de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre tumores de cabeza y cuello (head and neck cancer)?">
+<strong>tumores de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «Cáncer de cabeza y cuello» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «tumores de cabeza y cuello» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,23 @@ Esta página reúne las últimas noticias de salud sobre «Cáncer de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (15)
+
+### [Cirugía robótica en España permite operar por la boca tumores de cabeza y cuello de difícil acceso - Noticias Venevisión](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOEV3WlFrYzZ5bmZPTmpkZGo2Y3JBcmRJU0FuRVdoRTJlRWRSb0tGRUhUcVptUU1hVUVzTVo4dTdpOWFvTFlwdDROYmZ2c2s5Z2swZFNJM0xpMzVDaXRXZDhBbloyc29ha0c2aEhhWGpCQmNlLVY5Yk80akh2c0pBWXhBb2tkZHJ0Q1VPVVNmS3pMVzFXRVZoZEZBXzJZRk5abDRDVDNMWjg3VnZhS3Z0RjVTVHZBUVZjY3N6enZSMGZwS0FWcVpGS0hiMFVHVHUyRFNubS1uMVYyeU84?oc=5)
+
+2026-12-29
+
+Fuente: [Noticias Venevisión](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOEV3WlFrYzZ5bmZPTmpkZGo2Y3JBcmRJU0FuRVdoRTJlRWRSb0tGRUhUcVptUU1hVUVzTVo4dTdpOWFvTFlwdDROYmZ2c2s5Z2swZFNJM0xpMzVDaXRXZDhBbloyc29ha0c2aEhhWGpCQmNlLVY5Yk80akh2c0pBWXhBb2tkZHJ0Q1VPVVNmS3pMVzFXRVZoZEZBXzJZRk5abDRDVDNMWjg3VnZhS3Z0RjVTVHZBUVZjY3N6enZSMGZwS0FWcVpGS0hiMFVHVHUyRFNubS1uMVYyeU84?oc=5)
+
+---
+
+### [La Clínica Universidad de Navarra estrena una técnica para operar tumores de cabeza y cuello: "Trabajar con mayor facilidad"](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbnM1bTQyRmh3czZWUmZ2cVZhNjNNcVdtSlJITWtla0pyZ0pTOThIdHVkVi1NbHp5ZS00SFJlYzI5SXBUUHhObzZxbnBNa0tqM2JhNWdqRy1ZdHJmcndWdjJEVW5uWjN1cFpGV3pxT1FIQ0oxdExIYkhwNTlpY0hHVm5mV0M0cW9MLXNZd1IxaGwxZ04xNDVJXzhMMUVjUDJrVHJsdC1ZdzBTaHh5akh0VFg4VUxQOGU0aklVSWVSbXR0dGdHbzBzYjhOcE12Rm1PT1dVcTNHVXp2bHR3bDU4LVZjYTdqQUdLU0MzcGxIN2l2UFBidmN0T0VOYjl3Z9IBgwJBVV95cUxPcC1pOTNMUkswcE9BQUN0ZVNlekdNXzdDZEhnN1J0SGRudzFud0RUSzRlc044VHU4aXlVdTVjSXlFX19mMm13dG4zSW5hNHlmZjBHV2pSNjZyUXl4ZjdFWjlRc0JpZkhfME9WSFIyVUF3RlpSeVdaeW84UWF0cFFlb1p6ZVVFS0VLWGEyWElLa0xfcmFFcUhmRGF5X29RcDNTd3pSUmFnNWd5VXlKZFEtazQwaFR0ZDRXVTdGTElzN1RQVmo5SzAyS3BpMUM2enItem5PV0RRSWdpU0hXR25rNU5KX1lqd1JVN1JmSnNFZzF2NkluZGNBTHF6WHZIMzBGb0M0?oc=5)
+
+2026-12-28
+
+Fuente: [Navarra.com](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbnM1bTQyRmh3czZWUmZ2cVZhNjNNcVdtSlJITWtla0pyZ0pTOThIdHVkVi1NbHp5ZS00SFJlYzI5SXBUUHhObzZxbnBNa0tqM2JhNWdqRy1ZdHJmcndWdjJEVW5uWjN1cFpGV3pxT1FIQ0oxdExIYkhwNTlpY0hHVm5mV0M0cW9MLXNZd1IxaGwxZ04xNDVJXzhMMUVjUDJrVHJsdC1ZdzBTaHh5akh0VFg4VUxQOGU0aklVSWVSbXR0dGdHbzBzYjhOcE12Rm1PT1dVcTNHVXp2bHR3bDU4LVZjYTdqQUdLU0MzcGxIN2l2UFBidmN0T0VOYjl3Z9IBgwJBVV95cUxPcC1pOTNMUkswcE9BQUN0ZVNlekdNXzdDZEhnN1J0SGRudzFud0RUSzRlc044VHU4aXlVdTVjSXlFX19mMm13dG4zSW5hNHlmZjBHV2pSNjZyUXl4ZjdFWjlRc0JpZkhfME9WSFIyVUF3RlpSeVdaeW84UWF0cFFlb1p6ZVVFS0VLWGEyWElLa0xfcmFFcUhmRGF5X29RcDNTd3pSUmFnNWd5VXlKZFEtazQwaFR0ZDRXVTdGTElzN1RQVmo5SzAyS3BpMUM2enItem5PV0RRSWdpU0hXR25rNU5KX1lqd1JVN1JmSnNFZzF2NkluZGNBTHF6WHZIMzBGb0M0?oc=5)
+
+---
 
 ### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
 

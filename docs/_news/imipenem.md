@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imipenem. 9 indicaciones predichas."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Imipenem
@@ -42,6 +42,26 @@ Esta página combina las indicaciones predichas por IA para Imipenem con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [La sinusitis aguda provoca protrusión ocular; un niño de 14 años necesita cirugía de urgencia.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
+
+---
+
+### [Un niño de 14 años desarrolló un absceso orbitario y proptosis como complicación de una sinusitis aguda.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQelFiWWZ5LVJqQk8wM2cxeXRwOHBSSk9YWVZ0WWJLc3JKWkJJX1pwVDh2b19PdVNCbUdaTldRb1UtTjVIYzE5RzdSWGp3ZlFxQ1V3TlU1ZzNZT2NjLWtxMzBYWHFEVUQzZkFaX185eGtUWXVLd1d2enprUTZzZnp4dUp3SFRycFRpaHJrbkFNT1FPc0h5?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitis</span>
+
+<span class="news-basis">Relación: “sinusitis” → indicación predicha «sinusitis» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQelFiWWZ5LVJqQk8wM2cxeXRwOHBSSk9YWVZ0WWJLc3JKWkJJX1pwVDh2b19PdVNCbUdaTldRb1UtTjVIYzE5RzdSWGp3ZlFxQ1V3TlU1ZzNZT2NjLWtxMzBYWHFEVUQzZkFaX185eGtUWXVLd1d2enprUTZzZnp4dUp3SFRycFRpaHJrbkFNT1FPc0h5?oc=5)
+
+---
 
 ### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
 
@@ -520,26 +540,6 @@ Fuente: [Agenda Salta](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVjd2
 <span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [El Vocero - El Vocero](https://news.google.com/rss/articles/CBMivAFBVV95cUxNaG1YLUxzZHo2bFFuVVdUeGVTY1NMSXdFNldoQzlCRDZnbXg3VGVJM0tTMmFNel9wcjl4LTd3UXQxSENLSWluMEZvblJJS3k1TkFUbkNrUHdweHlDU20xNnkxRVlrREF0bWVkajJUd05RYXg3ZFQtb1VMbzRJeXBGbnZYUEN6a0k3d3RGcTVvbHViVURTNzk3SkdNcEs4WlFaYmh5MGZZM05adjBLdEdMQUljVXpXT2laOUVvUg?oc=5)
-
----
-
-### [En lo que va del año se notificaron 36 casos de salmonelosis en la provincia - Radio Salta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTQ4TXJVcl9qc3dnazcydG9jVnlHZUl6QUhnblREVFNEZU1UU1N2a0VCOC1nOXZIczA0elRMU1dzSG5nekdkQVlWOXllV0JGTFl2eUdYUnZhdDV2QU5JOG5rZDhtVEZlMFpwUHpENXFUdHQwM0oyb05VcjRCZnlick81WV9Yd0JXMklvY1ppcGw1Z1FuZTZkOHJkTnVDeGJsNUl3bjRDRHNVTy1WV3A1bkVINV8zS3ozYnZBT2N6REp5T2NMVnY3d9IBzgFBVV95cUxOR3ZDZk05UC10Z1FpMUtNYWxuZGswMWNDbkRZbmxueGgyYjNBZFRNcGY2SG1sSk9hcmtGcEdTLXpSb2xsQnlDMURLeHBkQ3kxMWpRUHlqWFdFRFEzZURkeDRPT2o4RnhFQ3F4VGNaVENmOHVoX3VRNWhPV21XX2J0MDNoYWtCNnBmcWlqNVByNDNZNzdQZTZrcGF6TnZ4UTd0cTl5d2JJbHoyN1A5SW9HLXB2Tmd6RzdDaVR1dmdhVmpYbkNwUTlCRU41TVIyZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">salmonelosis</span>
-
-<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Radio Salta](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTQ4TXJVcl9qc3dnazcydG9jVnlHZUl6QUhnblREVFNEZU1UU1N2a0VCOC1nOXZIczA0elRMU1dzSG5nekdkQVlWOXllV0JGTFl2eUdYUnZhdDV2QU5JOG5rZDhtVEZlMFpwUHpENXFUdHQwM0oyb05VcjRCZnlick81WV9Yd0JXMklvY1ppcGw1Z1FuZTZkOHJkTnVDeGJsNUl3bjRDRHNVTy1WV3A1bkVINV8zS3ozYnZBT2N6REp5T2NMVnY3d9IBzgFBVV95cUxOR3ZDZk05UC10Z1FpMUtNYWxuZGswMWNDbkRZbmxueGgyYjNBZFRNcGY2SG1sSk9hcmtGcEdTLXpSb2xsQnlDMURLeHBkQ3kxMWpRUHlqWFdFRFEzZURkeDRPT2o4RnhFQ3F4VGNaVENmOHVoX3VRNWhPV21XX2J0MDNoYWtCNnBmcWlqNVByNDNZNzdQZTZrcGF6TnZ4UTd0cTl5d2JJbHoyN1A5SW9HLXB2Tmd6RzdDaVR1dmdhVmpYbkNwUTlCRU41TVIyZw?oc=5)
-
----
-
-### [Salmonelosis en Salta: se notificaorn 36 casos en lo que va del año - Cuarto Poder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE1IRDBjLUxwcUtjLWJUYUdKaGRYRG0zNEdFczlSVFhXQ2Izc2g5QkNQQTg2cUJCeEl4NENPVEpFNTBLZmQxN2Vfa1Y1QWo3NDViQXRLdXJFS3h6R3FfNVNWMElNYjY1Ri1oS1VNZzVXLXBGcXNHUDJsVUxsWVc3ZXNaUGNOU0xVTHB3Nm15R3pOcTlFd0V2WDlVWkx3S2hk?oc=5)
-
-2026-12-03 <span class="news-indication-tag">salmonelosis</span>
-
-<span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Cuarto Poder](https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE1IRDBjLUxwcUtjLWJUYUdKaGRYRG0zNEdFczlSVFhXQ2Izc2g5QkNQQTg2cUJCeEl4NENPVEpFNTBLZmQxN2Vfa1Y1QWo3NDViQXRLdXJFS3h6R3FfNVNWMElNYjY1Ri1oS1VNZzVXLXBGcXNHUDJsVUxsWVc3ZXNaUGNOU0xVTHB3Nm15R3pOcTlFd0V2WDlVWkx3S2hk?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amylmetacresol. 10 indicaciones predichas."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Amylmetacresol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amylmetacresol?">
-<strong>Amylmetacresol</strong> tiene actualmente <strong>10 noticias</strong> y 10 indicaciones predichas.
+<strong>Amylmetacresol</strong> tiene actualmente <strong>11 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página combina las indicaciones predichas por IA para Amylmetacresol con l
 <li>panuveitis (disease)</li>
 <li>iris disease</li>
 <li>infectious anterior uveitis</li>
-<li>uveitis</li>
+<li class="indication-matched">uveitis<span class="indication-tag">📰 uveítis</span></li>
 <li>ciliary body cancer</li>
 <li>benign neoplasm of ciliary body</li>
 </ul></li>
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Amylmetacresol con l
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (11)
 
 ### [Científicos identifican virus intestinales desconocidos que podrían vincularse con el síndrome de intestino irritable](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm9LZi16LXpiYTV2S0NWUHpfOFR2bHdsREhWYjBCamZ5aUhGSUlkSGdvV3RXbjFBWXBJay1HVWtmTVdKUU96UUZIc0tJZmk0cGpRU3hhekF6NUlGUGxmODBlaUxnSDkzbmtsOFFnci1SYTFyY29XLWRCRm4tY0pqakxEa25SRF9tNTVSaGtNamMyWGVkaWZZT0NBUEJRSS1mMjhXbEVjWkx0T2JzT3l6bVVWaFh2WTBuaWJha3YtN0JxS2RCbVQtSkRSd0RQeE9YeDMtdFRyTmtOTHE5ckh5UzBsSGpWakhLcnFudFV1SjFwV1JjWXJiNW9Da9IBlgJBVV95cUxPbEZpY3pDNTMwT3FuZE9KU2t0bW8wMElEWnk3WEJqRkpzQkxEbFNHZ3FuT1RzeDF3eHI5TVk3RXVNVzFNMUNmc3k1U1hQZ2tfZklmTHRfU3kxd2U5dm42ek5pOTEwV0lodjFBUDFHSklsRUFFTW1KemtHYm5rd2VTNHdMTEw0VHh3UExYQTZndXJHQ2sxVTJpaF9CTlZnWExMMVUxSGdrR3BzQUlSRXJUaWdNS0hEUDZmMDF0SkpreDJDaHFGMFRHcmpDNEMtdF84UWF2UWp1QnVoMmFPNGZTRXR6MHdJRzFjQlVQSjVCVjJZYmRDWExvbjBIY3V5SmtES0F2Tk1jUTA3Tkt3WDlpWHRJcUVCdw?oc=5)
 
@@ -51,6 +51,16 @@ Esta página combina las indicaciones predichas por IA para Amylmetacresol con l
 <span class="news-basis">Relación: “intestino irritable” → indicación predicha «Síndrome del intestino irritable (irritable bowel syndrome)» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm9LZi16LXpiYTV2S0NWUHpfOFR2bHdsREhWYjBCamZ5aUhGSUlkSGdvV3RXbjFBWXBJay1HVWtmTVdKUU96UUZIc0tJZmk0cGpRU3hhekF6NUlGUGxmODBlaUxnSDkzbmtsOFFnci1SYTFyY29XLWRCRm4tY0pqakxEa25SRF9tNTVSaGtNamMyWGVkaWZZT0NBUEJRSS1mMjhXbEVjWkx0T2JzT3l6bVVWaFh2WTBuaWJha3YtN0JxS2RCbVQtSkRSd0RQeE9YeDMtdFRyTmtOTHE5ckh5UzBsSGpWakhLcnFudFV1SjFwV1JjWXJiNW9Da9IBlgJBVV95cUxPbEZpY3pDNTMwT3FuZE9KU2t0bW8wMElEWnk3WEJqRkpzQkxEbFNHZ3FuT1RzeDF3eHI5TVk3RXVNVzFNMUNmc3k1U1hQZ2tfZklmTHRfU3kxd2U5dm42ek5pOTEwV0lodjFBUDFHSklsRUFFTW1KemtHYm5rd2VTNHdMTEw0VHh3UExYQTZndXJHQ2sxVTJpaF9CTlZnWExMMVUxSGdrR3BzQUlSRXJUaWdNS0hEUDZmMDF0SkpreDJDaHFGMFRHcmpDNEMtdF84UWF2UWp1QnVoMmFPNGZTRXR6MHdJRzFjQlVQSjVCVjJZYmRDWExvbjBIY3V5SmtES0F2Tk1jUTA3Tkt3WDlpWHRJcUVCdw?oc=5)
+
+---
+
+### [La bronca entre Bielsa y la oftalmóloga de Muniain por culpa de la uveítis: «Ella acabó sudando...» - El Correo](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUG40SkFEVXpQQ1lfVUtFdVM0YlBZdzgxQmV2RUFLQ2xOT090R1hveXVRMXhEdXhrOS1kcDNkdFZZSDdsaTA4VktoV1h2bFJ4d0FtQ05qU0FIX1RmVXZEWHVlekJvUml2a0dLc3BRNEF0Rk83cmJReEJKdERsV1VQUUo4a214WlZJYWh4R1lKay1pbUk0VXpPbDU1d0g2QVltRWhBczZLQ0hJMUxuVWRJ0gG0AUFVX3lxTFBoeTU4eS1Wd1FSbDBOWkM5U0RZWnk1UldiU3NTU3Q4RjdvdlF2bk90cVd6emhtWllFVHU1Z3JMWFNfbXNSQmNyTEJua0I0Q3MwbWlCNERSR2ZuS2hYakpwOUJSb1Bkd2pTdkpaNk1yMTAzMzhud3VmYTdvWWhHWHFSaTV6R1FpOHg5bFY1REpud2NSaUZadV81WGR4TUpkVmpMMDk3b3U2dHVOS1NNUmlYdEtWTA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">uveítis</span>
+
+<span class="news-basis">Relación: “uveítis” → indicación predicha «uveitis» (L5)</span>
+
+Fuente: [El Correo](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUG40SkFEVXpQQ1lfVUtFdVM0YlBZdzgxQmV2RUFLQ2xOT090R1hveXVRMXhEdXhrOS1kcDNkdFZZSDdsaTA4VktoV1h2bFJ4d0FtQ05qU0FIX1RmVXZEWHVlekJvUml2a0dLc3BRNEF0Rk83cmJReEJKdERsV1VQUUo4a214WlZJYWh4R1lKay1pbUk0VXpPbDU1d0g2QVltRWhBczZLQ0hJMUxuVWRJ0gG0AUFVX3lxTFBoeTU4eS1Wd1FSbDBOWkM5U0RZWnk1UldiU3NTU3Q4RjdvdlF2bk90cVd6emhtWllFVHU1Z3JMWFNfbXNSQmNyTEJua0I0Q3MwbWlCNERSR2ZuS2hYakpwOUJSb1Bkd2pTdkpaNk1yMTAzMzhud3VmYTdvWWhHWHFSaTV6R1FpOHg5bFY1REpud2NSaUZadV81WGR4TUpkVmpMMDk3b3U2dHVOS1NNUmlYdEtWTA?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>5 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">enfermedad tromboembólica</span> <span class="news-indication-tag">enfermedad tromboembólica venosa</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica venosa” → indicación predicha «venous thromboembolism» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
+
+---
 
 ### [Un reloj inteligente logra detectar señales de isquemia cardíaca con más del 93% de acierto - Tribuna de Ávila.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWpDMVRpTGhNM29TdjNKai1VbWtIMVN4UVhEWkZkOVE3SVgwVEc2WTczRV8tOHgyWE9wX1RXOUtLNmxwNTFHSTZNNWdEaUI4YU1MRHdzemFWRkZCdEtQZVNCVV9ZNkNSRkRBbmpYV1JzWEx5RGVvWnZibG56VXhQbFoyQ2pGSXY1c0NqLXlWSTFYTXN4OFZqaHQ3OVNJTkRPMXowWFdRV0pYbUFBUTRMU2pVZzlCNjQ1XzY4OXBlSzdEWVI5UEpaM1RBQ3R0UTFK?oc=5)
 

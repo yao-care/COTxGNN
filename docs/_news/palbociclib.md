@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Palbociclib. 4 indicaciones predichas."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Palbociclib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Palbociclib?">
-<strong>Palbociclib</strong> tiene actualmente <strong>2 noticias</strong> y 4 indicaciones predichas.
+<strong>Palbociclib</strong> tiene actualmente <strong>4 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Esta página combina las indicaciones predichas por IA para Palbociclib con las 
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (4)
+
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">enfermedad tromboembólica</span> <span class="news-indication-tag">enfermedad tromboembólica venosa</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
+
+---
+
+### [“Un deportista joven y aparentemente sano también puede sufrir una enfermedad tromboembólica”](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
+
+2026-12-28 <span class="news-indication-tag">enfermedad tromboembólica</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
+
+---
 
 ### [Novedoso método para calcular la dosis justa en el tratamiento del hipertiroidismo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekRMYTNTT0Z2a3JJbFl6Qnc3NFFMQWhhZFYzRmdmNWtTUkEyUnlnVDgyR01ieGNLREtmYVpSaUt4OTZNa2ZzZFZLZG82dk9wOW5aMGR1V3F0eVBEc0syNXlGVy1va0dTT0VxT212RG9xU1BqcjJwS0N0OGFLNlJoREhWSC1nWEdYTFI1YXFjU1JWWHc5YzlXa2V0am9qN0NudmluNmkyeTRpZG1kbzRxancwLWtScE5Qdm00U0RtQ0VHUkU?oc=5)
 

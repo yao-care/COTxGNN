@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia cardíaca (heart disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 22 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia cardíaca (heart disease). 21 noticias, 1 medicamentos relacionados."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre insuficiencia cardíaca (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia cardíaca (heart disease)?">
-<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>22 noticias</strong> y 1 medicamentos relacionados.
+<strong>insuficiencia cardíaca (heart disease)</strong> tiene actualmente <strong>21 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia cardía
 </ul>
 </div>
 
-## Noticias relacionadas (22)
+## Noticias relacionadas (21)
 
 ### [Guillermo Coppola habló tras sufrir una insuficiencia cardíaca: “Fue delicado en las primeras horas” - Canal Doce Misiones](https://news.google.com/rss/articles/CBMiiAFBVV95cUxORER0QThYREhQQVJDSTFORFlYbk44QkI2S3JUY0J2MHc0Y3BjNm9xVEtER3NqVmhWTlN0ZjhXdGhKT3M5dU1OdTBNcjVRU0EtN3BPTlRnTHFKeGRjZDlBZ0d4Z0VuWFVhUTFqcTdvQ3ZpUzlpRFRFTXh3dWFYNjR6OTBKNFBWcE5F?oc=5)
 
@@ -197,14 +197,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbk9SQkN2R
 2026-11-30
 
 Fuente: [La Voz del Pueblo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjNleEtzZHUweEhBdWhHazZMODlwSTYwOE44V3JlZmhfaXpFWXh3WWluX2FEeXBBWklSZ3AzQUFnMzgxWnVscDVXYXVWdXRsMkVnWXhWUUl1VnNITGFSaENSNk1yeWFSSnQyT09hb3kzMlNlalFsOU1tbVdLamhoSWNkVm85cEtJdE42NjNlb3VzNjJRTnFZdU1NZ0xfbktDdDJhWmt4X2dQTUxiSTAta1ZNRmxQaXQ5N3I1ODctZ2VyblU?oc=5)
-
----
-
-### [Siete de cada diez casos de cardiopatía en Chihuahua son de hombres - El Sol de México](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE5sTVpWVHU2SGxnUHUwblF1Wm05M2F5NjlONDFkWDFINnlFY19hNTVDRGdVWTV6cGxfT0lWRnM2ZTFtSWZyYTJ2ME9UTG50RXZGTzVVR1F5OEd0LXAyTm81NGxheXNYVFJyTnlpclJPZWNRbHFZNTRuZnpOWUJMUm4yY1AyZmFtc3pJZ0hMUGl0blhNNC1ZdHJGTU9XWXRsWTRLRzEyYzdWaUh4a3RVQzNRODc5MTNiRGM2aEdhdw?oc=5)
-
-2026-11-29
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE5sTVpWVHU2SGxnUHUwblF1Wm05M2F5NjlONDFkWDFINnlFY19hNTVDRGdVWTV6cGxfT0lWRnM2ZTFtSWZyYTJ2ME9UTG50RXZGTzVVR1F5OEd0LXAyTm81NGxheXNYVFJyTnlpclJPZWNRbHFZNTRuZnpOWUJMUm4yY1AyZmFtc3pJZ0hMUGl0blhNNC1ZdHJGTU9XWXRsWTRLRzEyYzdWaUh4a3RVQzNRODc5MTNiRGM2aEdhdw?oc=5)
 
 ---
 
