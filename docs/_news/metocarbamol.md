@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metocarbamol?">
-<strong>Metocarbamol</strong> tiene actualmente <strong>41 noticias</strong> y 10 indicaciones predichas.
+<strong>Metocarbamol</strong> tiene actualmente <strong>42 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Metocarbamol con las
 <p><a href="{{ '/drugs/metocarbamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (42)
+
+### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
 
 ### [Científicos identifican virus intestinales desconocidos que podrían vincularse con el síndrome de intestino irritable](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm9LZi16LXpiYTV2S0NWUHpfOFR2bHdsREhWYjBCamZ5aUhGSUlkSGdvV3RXbjFBWXBJay1HVWtmTVdKUU96UUZIc0tJZmk0cGpRU3hhekF6NUlGUGxmODBlaUxnSDkzbmtsOFFnci1SYTFyY29XLWRCRm4tY0pqakxEa25SRF9tNTVSaGtNamMyWGVkaWZZT0NBUEJRSS1mMjhXbEVjWkx0T2JzT3l6bVVWaFh2WTBuaWJha3YtN0JxS2RCbVQtSkRSd0RQeE9YeDMtdFRyTmtOTHE5ckh5UzBsSGpWakhLcnFudFV1SjFwV1JjWXJiNW9Da9IBlgJBVV95cUxPbEZpY3pDNTMwT3FuZE9KU2t0bW8wMElEWnk3WEJqRkpzQkxEbFNHZ3FuT1RzeDF3eHI5TVk3RXVNVzFNMUNmc3k1U1hQZ2tfZklmTHRfU3kxd2U5dm42ek5pOTEwV0lodjFBUDFHSklsRUFFTW1KemtHYm5rd2VTNHdMTEw0VHh3UExYQTZndXJHQ2sxVTJpaF9CTlZnWExMMVUxSGdrR3BzQUlSRXJUaWdNS0hEUDZmMDF0SkpreDJDaHFGMFRHcmpDNEMtdF84UWF2UWp1QnVoMmFPNGZTRXR6MHdJRzFjQlVQSjVCVjJZYmRDWExvbjBIY3V5SmtES0F2Tk1jUTA3Tkt3WDlpWHRJcUVCdw?oc=5)
 

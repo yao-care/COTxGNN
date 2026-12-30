@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>26 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>27 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (27)
+
+### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
 
 ### [Un estudio identifica nuevos biomarcadores para diagnosticar y evaluar la gravedad de la anafilaxia](https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTBDYVM5Q1ZQN05tZjI2N0QxWVF1eF9UN2RRQ0JlWlgyaHBiVHNKd18zbHhsYzQwRmdSUE9CTGJPaWtYVmRNb2tyODUtSkQ2VnBHTkxLWlhiWUJmWUxicURZa0ZEeWlqc0MyNE14c19lbFByenBMQkZjVjBXc2twZldXRFo5d1QzSWM1VVhUa3Nha3JzVTNhZzhLV3JFRjB3SHhnVzRNRi1wTllrbkE?oc=5)
 

@@ -38,6 +38,14 @@ Esta página reúne las últimas noticias de salud sobre «PLAN» y enumera por 
 
 ## Noticias relacionadas (50)
 
+### [El Plan de Choque en Salud ya respondió a 485.698 personas por medicamentos y atenciones pendientes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+2026-12-30
+
+Fuente: [Minuto30](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+---
+
 ### [Plan de Choque en Salud alcanza el 93,11 % de avance: más de 200.000 personas siguen esperando atención - La FM](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDBtQVRnMmQtUzhjWEZ1cmxSR2MyWGU0eE5MNkdiSUdvWkJVMU16LXpuOGhDMmdpV2lTMVMwYzVXSFFidHNSRWY3RF94ZmRYLUpuMU84emdVUHB6dmRIY0pDNXpzMkVtVUhkWm9OTWVIUFpqMERkNExkS3c3ZWpKaDNOaWVDZ0RMaUR6SVV1dUNmVFotWU5DZnR0Mmo1UHhDM29idnFJdnF4SmFFaW15N0RXekh5UzZFNExGYXEydjZrYWdydGNISUV30gHKAUFVX3lxTFBKbzFzZVhaWXNuTXBpWHNjUTNweEk4dTVabDdMaDZBVXpURVdQdl82REMwTFJvZkt1cnlNLVNuSVZCWDFnX19YOWlYTDdqQlUwc1h3alBfOGZLUDJBZ1ZFbjYyeFJrLXQzX2ZSUFYwODQ0bXJEUlVoTVcydVhOWWViNTlsbTlyWjdTQnlWeVZ6QS01cGsxMnhQSUozMENvRmtSdlB3MHJ6Y2tYaW5za2tzUVpqazFrckVYckxwcDNSdHRKajBPTXEzWlE?oc=5)
 
 2026-12-29
@@ -427,14 +435,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmZDUTY1b
 2026-12-19
 
 Fuente: [NTN24](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzF2c2lrSmFTYmF3VFpieVhJU1pPcGFVY3N4dV80YWkwdjVsbElGaktwMWNFd1dfZnpJMHd0ZzR6STZwanh4eFZ3b0pKdUVzcFFhY2FTeDdrQ25yNEpDalpKNzhtbG04Z3pnMzRfam1FX21zTWtkWXJsMU90QndPcENSSDE3eUNRUjMwWTUwTnZDSmxKR2gwa2E5UFhyMnR1ZnQ1blNnMEhxbW9kYnlhQS1scFNrNGtpSjBfTl83LXJ0U2NLM3JUU2JxblVBWEJhdVNZN2I5NmxNU1VPTFhqV09ibUdkaXR4d25XdHAzYzk5UdIB8gFBVV95cUxOb2kyYWxhNjNpcGs4X1Z2WmY0azJzXy1sZ25VWXhkN1Yza2J3RmhVVC00ODZjNDdGdkVMWjRtQmFhZXNoZEpPdlNMM2hPcmpKallibndqNWF6Q215bUdVTWFhbGNxOFdmcGRRR19lUl9fOHgzT20wTkxjaHRyeGgyalY5U1E5ajJnM1gteTZsMllPMEZpcGFpc1NNZmNsM0Zxd1RBY0RaRVFGbV96VnlZMmVaRUJSM1FVQXRVVkMxUmV5YkVYa29OX09wMGVjQ2lMRzVqSk9qa01CZXFjSl92bkw3NFRaX2F3S2NKcktBOFAyQQ?oc=5)
-
----
-
-### [Delcy Rodríguez solicita plan especial de medicamentos para pensionados La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, solicitó el diseño de un plan especial de medicamentos dirigido a todos los pensionados y pensionadas d](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
-
-2026-12-19
-
-Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTE84dlo2cXFTalpHd3hwRC1nbEkyaEdOV1NDeEo0cnd6bUxveGVVbnBtd2ZEbmk5QjB0V3F6ZXJITzNmMWxPZFBQVGIxNktOOHVjQWc?oc=5)
 
 ---
 

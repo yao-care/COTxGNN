@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Obinutuzumab. 0 indicaciones predichas."
 permalink: /news/obinutuzumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Obinutuzumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Obinutuzumab?">
-<strong>Obinutuzumab</strong> tiene actualmente <strong>2 noticias</strong> y 0 indicaciones predichas.
+<strong>Obinutuzumab</strong> tiene actualmente <strong>3 noticias</strong> y 0 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,17 @@ Esta página combina las indicaciones predichas por IA para Obinutuzumab con las
 <p><a href="{{ '/drugs/obinutuzumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [La Comisión Europea aprueba obinutuzumab para el tratamiento del lupus eritematoso sistémico activo - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGFvdVRiSzZqMnhBX0lZVGpZalJReW1DTExVZ3hGVkhtd3EwaVpPVGhpUXdqVU5ab3ZPdmxqRzJIYkJ6dFJHSEZwemxOTWVsNGYyM3lhZU00VndBOHliQ1UwNzU3aWNCQi1COWJBdmdQUGJkMmxaTnZtRDFMYW5wd25UcXZlOUhHYjZuYUtLbEtuSWhEZU80ekh6dFdzY2FtTzdPM0xkRjdENE9WYk9OMExLVTJYYV9NNFFJbjhEQXFkd9IBvAFBVV95cUxNQnVNN0lXTHloYWR6dFZWMHpsY2R2MDBkTDJfYXlqOVFXYWJrb2VkTzJZOE14d1A0NzU2eUt4aXVQY0ZMejduRTI0RGEtWk1lQUx5UGltNEVYLVlibk5UbzI0UkEzLUo0RXhMdHE3bU1IWmxHa2Q2SXpSRDM1V2w1OFFJVEw2VEstWkJvU09MbWFldUs2cHhGT3J1OTJzTmhuSUkyZHNNZDNXcjc0ZkJFc0FJalRiYi1FeTkxTg?oc=5)
+
+2026-12-29 <span class="news-drug-tag">Obinutuzumab</span>
+
+<span class="news-basis">Relación: “obinutuzumab” → la noticia menciona este medicamento</span>
+
+Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGFvdVRiSzZqMnhBX0lZVGpZalJReW1DTExVZ3hGVkhtd3EwaVpPVGhpUXdqVU5ab3ZPdmxqRzJIYkJ6dFJHSEZwemxOTWVsNGYyM3lhZU00VndBOHliQ1UwNzU3aWNCQi1COWJBdmdQUGJkMmxaTnZtRDFMYW5wd25UcXZlOUhHYjZuYUtLbEtuSWhEZU80ekh6dFdzY2FtTzdPM0xkRjdENE9WYk9OMExLVTJYYV9NNFFJbjhEQXFkd9IBvAFBVV95cUxNQnVNN0lXTHloYWR6dFZWMHpsY2R2MDBkTDJfYXlqOVFXYWJrb2VkTzJZOE14d1A0NzU2eUt4aXVQY0ZMejduRTI0RGEtWk1lQUx5UGltNEVYLVlibk5UbzI0UkEzLUo0RXhMdHE3bU1IWmxHa2Q2SXpSRDM1V2w1OFFJVEw2VEstWkJvU09MbWFldUs2cHhGT3J1OTJzTmhuSUkyZHNNZDNXcjc0ZkJFc0FJalRiYi1FeTkxTg?oc=5)
+
+---
 
 ### [El CHMP avala obinutuzumab para tratar la nefropatía membranosa primaria - IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlBwZndXRm5fTTMzcF9OOG1uZGsweUdNTktURTNFdVkxZFhtLUJLTEZ6d1VRbktvTGctbDVMNUJoNGpyUDBCcnRLVk1CcDRjeHdTNjNOcnRKWm5YbGN6VUJaQlUxd1ZyWnBZOU5DYy1NbUNoRmRfcmY3eDI4U1poZmt4VC1WNGRieWd2RFlIckNDeThEOTZBdjBfQTF1UGhHaG9wRWs3aDB2NzFKNjVSaVVsQ0cxU3d4RmZpT0Zqa0xJQdIBvAFBVV95cUxOYUZ6dGx3dks1VlZVSWtPS2Vjam1wREJCdUJneVprSHA4STlEREJZTzlRcVhOSGRNd3hwTWhwbVoxeTRMUHMtZnVUUnU2a0pFUTVDS29BOHVOUjVTQVQ1ZHU1b0lEYTZpXzVmX2ZjT3R4ZWpzOGphdHhXUzhiNWI3bXFJTW1tcXF3anR4NmxyUlVXaTZVdE9JSThxakNZVjA5MDVzYmlrZVRIZWNNM2VmQjh6NURQZlVTMi11Yw?oc=5)
 

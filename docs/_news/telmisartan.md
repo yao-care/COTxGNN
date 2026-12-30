@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Telmisartan. 9 indicaciones predichas."
 permalink: /news/telmisartan/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>50 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>49 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (50)
+## Noticias relacionadas (49)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -530,16 +530,6 @@ Fuente: [TN](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHIzdUNjaHdWRU
 <span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
 
 Fuente: [Mas Contenidos.Net](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWFzeG9QMjV4WF84V2xRcV9CT2pwZkJxazBJcEVHWGFGeEtyaW84RG9XRmxqclpzbm4zMnIyREFpM1JXTWdaNEtZbDdkMUlRdnY1Qjl1MHBUUkhQR2p1OS0xbmx6bi03dTZDak9KX055dmIxUTNRUVd0LUtqWWRRams2Z1UtbFR2akdkMGN0b2FZUUNLd2FYUVVXcE5fb3BqYlVMSjVGY3FJa1Y4Zi1aTW5KUUhLeEE4dkVqVVdB0gG2AUFVX3lxTE5YNEJLYkg4VENyLWdoN2xRMFhBTm1lM2hrNEU4STkteE1fTUNzM3N3WmJ2WVJYMzVBdmJpUVNJTEtUV1RZR0xTSDNNQmF3cEVKUTdBaFZBb09udXd1OVcwYVV5UkVhaVozbVpFSlU1TU1sREFON0RkZVBGd2k0bkMxNkhPTUE1eHRXelFxODl6WlRkaUp4M2F5SFNrbkZWUVVjUThySThqMjRlZHdkX1p4Q2lTY0JB?oc=5)
-
----
-
-### [Un relato ilustrado acerca a la sociedad la realidad de la hipertensión pulmonar](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
 
 ---
 

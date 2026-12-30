@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>42 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>41 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (41)
 
 ### [¿Podría el microbioma ofrecer pistas sobre la alopecia?](https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1J4eHB6TG9hc0VoSGg5RmRULXVJRG94SHotczNMVG1SdVU2MWJpQmNKRVNIMEVJaHJURDVpLVk3ZF9OZ1ByX0VRUng2NFV1cXNFRHVjZ3VJZERNLWxpS1B4alJhV3VBMldYTzFvT3ZYMEJ2YWxCcGFrTDJMdVFlS2s0Y094Mjdob0pwV1BYeF9RancxN01qT3RjUkxET0dFU3c?oc=5)
 
@@ -448,16 +448,6 @@ Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NH
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
----
-
-### [Casi dos meses de lucha contrarreloj para salvar a un bebé que sufría de shock séptico e insuficiencia respiratoria crítica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">insuficiencia respiratoria</span>
-
-<span class="news-basis">Relación: “insuficiencia respiratoria” → indicación predicha «respiratory failure» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5)
 
 ---
 

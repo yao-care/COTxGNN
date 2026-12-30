@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Biperiden con las ú
 
 ## Noticias relacionadas (50)
 
+### [El Plan de Choque en Salud ya respondió a 485.698 personas por medicamentos y atenciones pendientes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+2026-12-30 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Fuente: [Minuto30](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
+
+---
+
 ### [Plan de Choque en Salud alcanza el 93,11 % de avance: más de 200.000 personas siguen esperando atención - La FM](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDBtQVRnMmQtUzhjWEZ1cmxSR2MyWGU0eE5MNkdiSUdvWkJVMU16LXpuOGhDMmdpV2lTMVMwYzVXSFFidHNSRWY3RF94ZmRYLUpuMU84emdVUHB6dmRIY0pDNXpzMkVtVUhkWm9OTWVIUFpqMERkNExkS3c3ZWpKaDNOaWVDZ0RMaUR6SVV1dUNmVFotWU5DZnR0Mmo1UHhDM29idnFJdnF4SmFFaW15N0RXekh5UzZFNExGYXEydjZrYWdydGNISUV30gHKAUFVX3lxTFBKbzFzZVhaWXNuTXBpWHNjUTNweEk4dTVabDdMaDZBVXpURVdQdl82REMwTFJvZkt1cnlNLVNuSVZCWDFnX19YOWlYTDdqQlUwc1h3alBfOGZLUDJBZ1ZFbjYyeFJrLXQzX2ZSUFYwODQ0bXJEUlVoTVcydVhOWWViNTlsbTlyWjdTQnlWeVZ6QS01cGsxMnhQSUozMENvRmtSdlB3MHJ6Y2tYaW5za2tzUVpqazFrckVYckxwcDNSdHRKajBPTXEzWlE?oc=5)
 
 2026-12-29 <span class="news-indication-tag">PLAN</span>
@@ -531,16 +541,6 @@ Fuente: [Diario AS](https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbnFLT3h
 <span class="news-basis">Relación: “PLAN” → indicación predicha «Neurodegeneración asociada a PLA2G6 (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbGhLMDI5djVnRGRpNHNITEdLUFdvckxLY240b09lQlhRV3ZMV29hd3Aza3JkcWhrQmpIczZCNEhSY0FGb2gyNXhYMGlUVFBDMU1tdTNFX1lnYUVEb3VseTUtNmpMSjN1bkR2azlKYXdzZU1zTUpPaW5oUDB1eVVHYzdhYU5zVmExNjRYUEtBOGtEOGktTjdJNnFuU1VKWFpFX0RGQlZxUGI0RWo3WnhHZjVJMEdFWkNjVG5lUGx4ckNRdktBVE9CYWJ3aktlRkZfZmpxcTU3R1JBcGJLb3lDY2FRSVRyTmR5eVh1ZUpfUG5wbDRXVXVV0gH8AUFVX3lxTFBSYXZ6TzUyd1lGbGNlbFpTbzhmVTRRSmtTUzdJN001SmlpQzVfWUFZMkxlSGRCMmluaGs1OXpjTlFuQkNpNHFGZm9vLXV2SWFYX1FMTG9VTGlsUnRfdHVaellVT081VkxnVjNRbUJac1hpT0pYbFNmcDRMckpnSFdzQXBaN091UDl4eWJhTTFuTlZiVDRzUUMzeU03aWhDLTlwTlNnRmxPdUNvWGZRc1I2b0VZeE9JX3N4ZkxuVWs1dkNWeXcwaU1EWFVQUm1ITWxLbHFxRHBKQzVSRTBLS0RFRjdLV2tYS2kwMFZQU1BsdkZ2WEZKQU5rYUo2bw?oc=5)
-
----
-
-### [Santi Millán, 58 años, tras convivir toda su vida con TDAH sin diagnosticar: "El hecho de saberlo hace que lo gestiones un poco mejor"](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [HOLA](https://news.google.com/rss/articles/CBMiggJBVV95cUxPN3VXZGx4bWsxQUhVVHlxMmpXMHVJRXVuMVBIVlVNTGpOYjJzdUtFbTA1VnpJYl9iRExtZUFwLWFuWlRPNEpYUzVzSzNiblZBbVJnZGl1eHkzMzl5T1NHNzhlSzdvajlyUnhSQWFDOG5BNWZyMlpSV1YzUUl6bWt0cmpLVXA0TkMzbUkyeU9ialZVR3NFTXdWcng4ZWwzaWpNQlQwOTFKcVh0dElQaXV3QjZtLVJtWXphQXVEMmhIOEJWSjZvMWVZd2pmSXd0V200N3FFZlJ1ZDZKVGpaaUxrcjJZalY1bHN5LXJKQkEtajk4M202SUtrRVNDRW8zYlJjTWc?oc=5)
 
 ---
 

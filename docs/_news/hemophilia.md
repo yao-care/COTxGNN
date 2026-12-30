@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/hemophilia/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (7)
 
 ### [Pruebas de factor VIII podrían pasar por alto riesgo hemorrágico en mujeres con variantes de hemofilia A - Lab Medica en Español](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFFnSE5XNDV2M1E0YVhSOHRoRnpZVTFfRFUtSW55MXBzZmVGa3pQWDJWUGxCN2EyS2xqNXVLQ2NrVEljcElpcU11SDJMRmNyT0IyVWpiUXJ1NkVpUmM5OUJYUmF0VVZtUzdmcHhCekJRS1JER3RNYy1fMkpOYm9RVEFQbVRBWWxYNFdKVU5YaFZCOEQ0dXp0bDU3bDlVSXBKeXBGMGJEMlQxeTF0bzAwSmZIc0JJUkM3WWNMTU9kWUs2Q25oQTE5MGcyLVVjOWFGWWsxd18yZFNMMlRud0Zpamk5T1NRRG1ObHVNTmxlcnh3YzNQMnR0R9IBggJBVV95cUxPUDlWQXI3OFRfazVnQ29FV1lWZmtyRkJaOWh0UG9BeUVuSG1ubVRzN0lyNFdHa0hVM0tNcHAzZUowaGRrZVpjUnpTbzhBZFVrUTZDQ2poZ3pkUm80YXIzb2xpa3NVNi0wcDNVWEVBQnVwaXRnNWpMc0RvcjNoWXRRYms1UkNZdWwxWS1heE5ON092d2N6bnE1S1BUbGdKVkw4eEhlbkNaZVhTWHlwWk5iVjFWNnVsYWhCbnVOS3ZwcFNTSjRvcldlTGZ0QnV2ckxocWxJNDlTMHBkUi1YdjZGdFhqaVZ4VEx4UEtPRkJoV0VCX3JQSmxyNFRGZUp5cDFGV0E?oc=5)
 
@@ -85,14 +85,6 @@ Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpm
 2026-11-30
 
 Fuente: [Noticias SIN](https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOONIBywFBVV95cUxOQkRER0ZRS3hFN1REOExSZFlJbExqa1hDbzlkcWdwZ0djODV6NFNWSHNtT3Zjd1ItZjctcm9oNFl4a0tSLTRBLU9HREQ1bmw3WFlWQW13aFB1aXViOHhGWmp3emVWaG9kU0ZhbEpaSTBNbDJPTG14bEZ5QWcwdWwyOWMxU3NaX0NxeWlEc3o1Y0dvaXVqc205bUo2Si1NWWJ2dnBBcldSZkZGRldXQXhfR3VZSTdQVFhhX3hqcTF5bXBwRHpFdFpmUUhOOA?oc=5)
-
----
-
-### ["Mami, no me deje morir": el desgarrador pedido de Kevin Acosta, niño que murío con hemofilia - Blu Radio](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhndFNRS0hoenJaZGFlWS1ocmlyVHJIUG1zMkFEeVgzMzVqZFk4RGNJZnVENjd0X3Nkd2kyb2haZDQ4ZVlkVUtDOVpReVZwM0hqdmIwLTVfSWRLNW1nTVNnRWdFZ3R5aTdTMzVYX2xpSUJmdHVWRzRjWHE0YUVtTUUzQUdpeTlaQkdVemlRaERzZHVjamZaM0g0aFJ3eDUxSWJfU3d1Z0tTZUwwTEt0UTAxLW53YmFTMkNpZWFNSDRjNTjSAdABQVVfeXFMTUNKLUNMRUdFU3BURENRRHFVcFV5VUh3ZDZZLWVwVlJhU0FENWpxTUVQSV9BLWNiQ0hYNTNxT1l0RDRXRHNHLXFnbU5hVmpVcEluRVIxUTExbldTMzNIYU8td1pGUTZlV0ZIT3l0VlRJVDllVGdlVWxGNzBUcnlic013NHBQSl9nZDlYVGZqeEROeDQzTXZSNmh1ZG41aGJxV2UzRDlheVJFZThSLWtXa3Nwdk1BRmxrREEyaGdwcFBFV1F3dlhtaVY4WnJDX3MyQw?oc=5)
-
-2026-11-30
-
-Fuente: [Blu Radio](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVjhndFNRS0hoenJaZGFlWS1ocmlyVHJIUG1zMkFEeVgzMzVqZFk4RGNJZnVENjd0X3Nkd2kyb2haZDQ4ZVlkVUtDOVpReVZwM0hqdmIwLTVfSWRLNW1nTVNnRWdFZ3R5aTdTMzVYX2xpSUJmdHVWRzRjWHE0YUVtTUUzQUdpeTlaQkdVemlRaERzZHVjamZaM0g0aFJ3eDUxSWJfU3d1Z0tTZUwwTEt0UTAxLW53YmFTMkNpZWFNSDRjNTjSAdABQVVfeXFMTUNKLUNMRUdFU3BURENRRHFVcFV5VUh3ZDZZLWVwVlJhU0FENWpxTUVQSV9BLWNiQ0hYNTNxT1l0RDRXRHNHLXFnbU5hVmpVcEluRVIxUTExbldTMzNIYU8td1pGUTZlV0ZIT3l0VlRJVDllVGdlVWxGNzBUcnlic013NHBQSl9nZDlYVGZqeEROeDQzTXZSNmh1ZG41aGJxV2UzRDlheVJFZThSLWtXa3Nwdk1BRmxrREEyaGdwcFBFV1F3dlhtaVY4WnJDX3MyQw?oc=5)
 
 ---
 

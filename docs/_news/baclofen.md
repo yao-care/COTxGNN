@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofen. 2 indicaciones predichas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Baclofen
@@ -35,6 +35,36 @@ Esta página combina las indicaciones predichas por IA para Baclofen con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El tabaquismo en el Reino Unido es inferior al 10 por ciento.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEhiVkJINnE4SnNYREhFbHN0cVNRQTB1blhwSXVVRFFZTkg2LVluZHFFMmxlWEx5MHAyZWxLV01hYXBlSWhsblI4US12d3paRGN6OVBmbWhRRVlSWWhYUUxTT0VpODFrQzNOb21zcTU1MTBNa1I0QlFNRGduVVNYbElheVBZUGJoU3piUnMxdjZVQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Tobaksfakta](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEhiVkJINnE4SnNYREhFbHN0cVNRQTB1blhwSXVVRFFZTkg2LVluZHFFMmxlWEx5MHAyZWxLV01hYXBlSWhsblI4US12d3paRGN6OVBmbWhRRVlSWWhYUUxTT0VpODFrQzNOb21zcTU1MTBNa1I0QlFNRGduVVNYbElheVBZUGJoU3piUnMxdjZVQQ?oc=5)
+
+---
+
+### [Salud fortalece la prevención del tabaquismo y el cuidado de pacientes a través de una estrategia interdisciplinaria - Ministerio de Salud Pública de Tucumán](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZUVYaHF3TW94LXc3UlBEMU1pWEJJUEN6eW9tYlN1U1EzOFI5b3BURktIemw3VHRKY1dZRDVsVzlRVm9IbWk0dHI4azR6Skt3NWhMRlJ0TVlncExwaHJ4WlBvZW9zZlB6Mnl0Wlk1blZpbEVab3FzQ1JDWjlwWUxyN2ZQWUlpczhqVDRqb2I5YWo3SmFtb19qQzJINkZjM0RYM3J4WW54VUU4R3Q1Y1pZMVZVQWN5enQycS1XOFBuN0hWSWUzRFRDcTJodTJPQnp4R1BJdlVodDlNYW1WTHR3dU94d0UwVHQzQjNCU3lB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Ministerio de Salud Pública de Tucumán](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZUVYaHF3TW94LXc3UlBEMU1pWEJJUEN6eW9tYlN1U1EzOFI5b3BURktIemw3VHRKY1dZRDVsVzlRVm9IbWk0dHI4azR6Skt3NWhMRlJ0TVlncExwaHJ4WlBvZW9zZlB6Mnl0Wlk1blZpbEVab3FzQ1JDWjlwWUxyN2ZQWUlpczhqVDRqb2I5YWo3SmFtb19qQzJINkZjM0RYM3J4WW54VUU4R3Q1Y1pZMVZVQWN5enQycS1XOFBuN0hWSWUzRFRDcTJodTJPQnp4R1BJdlVodDlNYW1WTHR3dU94d0UwVHQzQjNCU3lB?oc=5)
+
+---
+
+### [Aumenta el número de cánceres de pulmón detectados en el área de Pontevedra: «Nos preocupa el tabaquismo de los adolescentes, sobre todo de las chicas» - La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
+
+2026-12-29 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMimwJBVV95cUxPVVo3Nm44VmZsQjA1bExwQTJoM1Bka3ZJRWFJeVctRGp0Zy1nOExQdFpvcm1PYTFPWnUzNWtKd2R0dVQ2YmNWcnlVVDNXRE5fNXdaYXhvdTRteFJOVjJkZ0U3RXVMWkZ6UWJQY0dyQ1U1RG1mRkxVX2F5am5TY24zMnR2b1VvV2RmTHRfS2JOWWRMUVdteVVZajR6NkViT2s3M2taTG1FS21OWHNndHE0cUJGcmdtUDNVbmtXek43NHNWek1vYWhQSl9hMFRlREZKRksycmFBeUlPRW9qdUdYYjB1X0lad1FBRUE3dF9vY1c0MWdWWThWYWRpN3hVZktNcUF6dTdKTVJ6Y1hGOF80X2stNzJBMDd6ZlRN?oc=5)
+
+---
 
 ### [Ángel Carracedo, genetista gallego, sobre los niños con TDAH: "Bien llevada, bien tratada, bien enfocada, puede ser una ventaja" - El Español](https://news.google.com/rss/articles/CBMigAJBVV95cUxQVFVqQ2lUUzBTQUo1c3kwT2hHUGJNZWp5cmlTRlQ4OEJEbjVaRWNFTjdlMFNyUkM3VGNkVG5wVnpKdmRjekpfRkNiNkVMNUNWczhiWXhkOGVJM05yNVZBYU5mdGtKME1QeUdKd1J0NlNDOHp3T3JJUkxDaGIza3VzbFk3Qy1seVp6b3pTbzdwRV9ZNU9nWEhEbnc1TFVKWlVYcVlMQ0ttZUk0VlVhMldpQnRmazZWTUFLb1JlYVJkSlcyZ0M1X3R5bl8xUVhTRXN2ZGxHYjB3Nzl4ZTRIZlEzdkpNOFFSQjE3Y0F1X21pYUZVRTczM1hpSXUtSmxoTENv0gGGAkFVX3lxTE5hZWY4UGZiLWxvSUZSYWFZeFlTQWdpS1Q4aF84T3lkWVhSdS1CWVd2WlU4Y21lV3lPUi10VUdCYTExV1U2S0VrZ2YtM0VVZEYxczFEUFd5bHVDUHJJTy1mRWk5b25pbUxvM24zSV94S0ZkMzA3SzNwNTRNbzNPVUdndG1STlVldFVmalFoZ3dSMkI4R1Jlbm03WE1jbW1SMS1DXzBraktZZy1XekFMYVc3cHkwTnNRUEZZY3FuV2NfTXBadlA5Mjh3N2pqVERmT0t3dGYtbjRPME0wc2RaNG1VWjVJcXpwWC0tcVhsMk5xZndha3dzYUdwbTNLYlhGaWptc1FOYUE?oc=5)
 
@@ -503,36 +533,6 @@ Fuente: [Arepa Volátil](https://news.google.com/rss/articles/CBMifEFVX3lxTFBxV2
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [vanguardia.com.mx](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGI2bl9uckpwR2lzM3BhZWZSRnB6ZnpiNDI3UzVYTzhnZ0djalNtNERuQ2NLZ2tQWTFMcTczN2ZTSl9wb3JWbUo1TC03b1NZWkpKS3ByOE51MXF3NGZLRnBOckk1cUVJcndLWWpWZm9vUGlCdTROclV5cG9wTDdNYVR5ODV1ejFmUFJlWFBzQ0Y0cW5nRkFqOGk0STVLeE9sck1oN1JabDdmVC1LTm5Ia2VZZFFteG9USGFV?oc=5)
-
----
-
-### [Día Internacional del TDAH: historia, origen y objetivos de la efeméride](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Saludiario](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVdZd3UwZXZLVWZnaU1BVmtuTkMzU2dKWVBjTV9JSkpiOGNpdUhORUtTVFhGQTNpMXktVEdUS1BSZEdzVWdHWElEbXpBMDh6Z0VXUFE5aUo5MjBhMTNGNHByRXVNOFlGQmZhNXd3NjFTRko1R1BSNlhwcGxrclVqOGtmNXlNTmp6MndxZ2sxMFFQTjNSakp5QmJ4ZE8tMnM?oc=5)
-
----
-
-### [TDAH en adultos: nadie debería necesitar media vida para entender qué le pasa](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkxZZEZaOTNxUG9XQkQwYW9STDA4R2pITHRfVkllMHZhd0hoQTBBclBCZzlQYUNNSDFFdzdjYmgweTJoMjNQQ0JNTWROMEVTV01ZcUJZSV9ITGlhZUF2Qk9QRG1TS21yYXB2c3AtLXA5Zk83TmRkeUNKUnNvb09HOGFaTGxucTdkWDJiUGNienR6WjJYeU41S1V4VUNkT04yRWZoM0FHR0o?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkxZZEZaOTNxUG9XQkQwYW9STDA4R2pITHRfVkllMHZhd0hoQTBBclBCZzlQYUNNSDFFdzdjYmgweTJoMjNQQ0JNTWROMEVTV01ZcUJZSV9ITGlhZUF2Qk9QRG1TS21yYXB2c3AtLXA5Zk83TmRkeUNKUnNvb09HOGFaTGxucTdkWDJiUGNienR6WjJYeU41S1V4VUNkT04yRWZoM0FHR0o?oc=5)
-
----
-
-### [Inclusión educativa atención al TDAH - Diario de Chiapas](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOU5yb3NncE9XeU0yc0hOeENFSGVmQ1ZhQUlCMHR2MjhzTnlaUklHSXlZSTdMV2xUSDZxb3o1SUtDeVhHdlFWQW43bjM2TmJLNnhwUkswUXFPWHN6dU5hUDNfNnBtaEV0V1lCTk9oY3VBRHphWlgtc0x2WU1ySENaQw?oc=5)
-
-2026-12-06 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Diario de Chiapas](https://news.google.com/rss/articles/CBMigAFBVV95cUxOOU5yb3NncE9XeU0yc0hOeENFSGVmQ1ZhQUlCMHR2MjhzTnlaUklHSXlZSTdMV2xUSDZxb3o1SUtDeVhHdlFWQW43bjM2TmJLNnhwUkswUXFPWHN6dU5hUDNfNnBtaEV0V1lCTk9oY3VBRHphWlgtc0x2WU1ySENaQw?oc=5)
 
 ---
 

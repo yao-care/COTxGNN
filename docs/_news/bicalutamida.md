@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Bicalutamida. 10 indicaciones predichas."
 permalink: /news/bicalutamida/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Bicalutamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Bicalutamida?">
-<strong>Bicalutamida</strong> tiene actualmente <strong>39 noticias</strong> y 10 indicaciones predichas.
+<strong>Bicalutamida</strong> tiene actualmente <strong>38 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Bicalutamida con las
 <p><a href="{{ '/drugs/bicalutamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (38)
 
 ### [Desde la E-Coli hasta la lepra: la nueva dieta sugerida por el presidente - Visión 360](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMjREal9MTVFmWnJVMlMzSVdFeVBLVzYyU2luUGNDa0RVT051ejY5c1RRS29Tbmh6cXMwVWxKQ2xOZmVES3ZxUEhsaGdMV3NHMFpMbVdFYUJfUmVaTmFqM1B6TnlUT2w1UVlHM1BobTZZTlpKZk5xWlF2bEt3U3FCSUhPVmdKN29GcWtyV1BXWFhZVExEYTA4ZGV2WVBYVVFQR2xtSkJhZV9vSThfZmFpS0ZOMlBRX2VhcGE5QnZEc03SAcYBQVVfeXFMTlM2QUVpVUlWQUpYZUwxWFExYm1nZTAyM1UzbEVNQ3hBRXd5SV95a2gxeElzSElDX281TWw3M0JHbG5jSkpTSWZ0bDBxeWRVOXdCNzVHdHZhUlVob2lrdWNJVkdxc2w1UnNQZHVnTFF0bU1HRHc4SFZDMG1xcEhzMGUwcTk5aE9rYWdtSzVVYzVqUkFKejB5RllaaUppMVNQSXMwdUhJT2haRTZFTkhFaUFMdGhLTm1Da0EtOHJyT19pbl82anFB?oc=5)
 
@@ -421,16 +421,6 @@ Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMihgJBVV95cUxPM2kyTX
 <span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «pulmonary hypertension» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
-
----
-
-### [Un relato ilustrado acerca a la sociedad la realidad de la hipertensión pulmonar](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «pulmonary hypertension» (L5)</span>
-
-Fuente: [Diariofarma](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUxybnVYUlZwQUctQmdxOTVGbkVZSkxLbHJjVGtyd2dFNmxXbktpMFlnc0l6dWZRODgxM0pCcTlORDlNdGNkLWNRWXpkR0pkNEcyM0xwbjZUeU5mcE1IeGFKdExTb2hpdDg3X2xXSl9CNzd0OXd2amJWTU5wQVJnTE94YnNDTXNYU2JDR1J0U1ota1hERUNEekFhSkN4UEt1T3BiX3E1X2xpXzlFc19iVXBZX1hfZw?oc=5)
 
 ---
 

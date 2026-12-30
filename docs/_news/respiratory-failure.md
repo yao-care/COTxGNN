@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre insuficiencia respiratoria (respiratory failure)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 10 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre insuficiencia respiratoria (respiratory failure). 9 noticias, 2 medicamentos relacionados."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre insuficiencia respiratoria (respiratory failure)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre insuficiencia respiratoria (respiratory failure)?">
-<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
+<strong>insuficiencia respiratoria (respiratory failure)</strong> tiene actualmente <strong>9 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «insuficiencia respira
 </ul>
 </div>
 
-## Noticias relacionadas (10)
+## Noticias relacionadas (9)
 
 ### [Lago San Roque: Evacuaron en lancha a un hombre con insuficiencia respiratoria - El Diario de Carlos Paz](https://news.google.com/rss/articles/CBMizAFBVV95cUxQT0tyT2tHaWgyNlg1OUFKdXd1Z2xqV3dwUVdmUU50UlJmaEtfdm1vY2hFQlZYQkdMNE9aYTJyU2VqWlZkcTQwb2pTaS11NkpCLU1aQWRsNXBET3M3eTQxMVJzMXpQeThZSmxxaHVDcklMaXBYZS05bW5scEd0bjFhZ21SMVptNlRDU2NQc2pmeXFEbGJuRmo3YUdlQVJkX3RtT2Frai1SRmJKOGJ3N3U5bGFvNVFnRnJsaDhPcGd4RTJPRm53S0xsVG1DV2E?oc=5)
 
@@ -102,14 +102,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQWlppZ0
 2026-12-19
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlVtcXJtVU9kMlBWdVc3QXhVR0tOeU02SlJMMEdiaWdBS1NUNms2S2Q5ckxYekNYQXoyYnZSTU1nOFIzY2dhQ3hNUDNramhBek5ya3p3Sm9Ed2ZFak83Y3B4MTZCY0tnZUNfbUtLdE93OHcxRUhoS3hkZXJkZVphMmJFUXBpSVlISC16Sm9RbVRYN1FNdmVz?oc=5)
-
----
-
-### [Casi dos meses de lucha contrarreloj para salvar a un bebé que sufría de shock séptico e insuficiencia respiratoria crítica.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5)
-
-2026-11-30
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3Fwb29zQXp1UjFpY0VWZ1JwYzg1bm9uNWlCaDF2aGdHMUIzY3BfLTdhekVjRHQxcUdNY0tTTWVHdm9kUldma3J1Q2daaTBIZFBPSU5xQlJGSVhrY3EyX2FkMHdWOVJTYUNlUWVGc2xBX1AtdWQ5ZzN6MWtVTldlLS1NT3ZZbWhiaF8wUm44dnVpMVJZd1FCeWw3OA?oc=5)
 
 ---
 

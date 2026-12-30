@@ -43,6 +43,36 @@ Esta página combina las indicaciones predichas por IA para Cytarabine con las �
 
 ## Noticias relacionadas (50)
 
+### [Expertos del Hospital Bach Mai: Varios tipos de cáncer están relacionados con el humo del cigarrillo.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5)
+
+---
+
+### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">carcinoma</span> <span class="news-indication-tag">anafilaxia</span>
+
+<span class="news-basis">Relación: “carcinoma” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
+
+### [Oncología sigue en cabeza como el área con más IPT elaborados por la AEMPS en 2026 - El Globalfarma](https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">oncología</span>
+
+<span class="news-basis">Relación: “oncología” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
+
+Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMifEFVX3lxTE5US3pJa0k1dG9CS2padm15Sk9VYzI4RGluTUxSZVNPTnMyMXZuTjBCTGRyMnUzal92WU13Vll6aVoyZlR5QnFIWWpOajQtNjBmeVFFQ0J4cDF2dlZnLXVqeUJsdFplbVFicWdtN2d2SjR2M21wa2NfaHZDZDE?oc=5)
+
+---
+
 ### [J&J avanza con su acuerdo de U$S 5.500 millones por demandas de talco y cáncer de ovario de 70.000 reclamantes](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcWt4d2paMm0yUFNTQ1FVZWZZTXJlcGtuLXJzd0pQempGUmp3a1JLWVloTHJmWlZ0MGliZV9JM0luTjZ2eGJ2QmN6U0tReGVJaDczOUNnVDVpVC1janVGZkphMlk4bjNDOVBac25MV0tsbzhMWGtCVk9LMW5zU2NZLWl0YjFtajduZU1mcms1UmdrZzRlYnczd2R1RktsWFBHR1FsMUV0ZThNODBfTTNERGdCT0Zpd0dtdllLYUk5bHIzS0pKdmtfbWRjS19IZlZxbFE?oc=5)
 
 2026-12-30 <span class="news-indication-tag">cáncer</span>
@@ -160,6 +190,16 @@ Fuente: [https://saluddigital.com/](https://news.google.com/rss/articles/CBMi1wF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
 
 Fuente: [Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTl5WjJMR2FsY1ZRYU5lcnJJNjFKcUQ2X2RlV3RRVGxKT1hYWkk0bjBwazRqd0g0N1o0VmVnRVVXZVZDTG91QU5YMnF0NEs3eFh3V1lZM3RQZ05JREtTX2pPWUdLNjBJQ2JKWXF6VDNHejhjajM5azZtQTNYZ1l0VFdVWFVTMXBBdktCUEFEWnB0VmF5ZjVB?oc=5)
+
+---
+
+### [«La desesperación fue lo primero»: la lucha de una mujer que enfrentó el cáncer y aprendió a vivir con problemas de esófago](https://news.google.com/rss/articles/CBMiigJBVV95cUxQQUNhd2Q4X2NnOF9JYlJZZWFrdW9oWkN5OGFtTGxGeW5uTDliNEhhcHJyQ1U5VEttelpBUVJTMDhoWDZkR2lHYXYxV0FCbVJkcWZLR1ZwVnk0N00tT0N6eWNjaC1uRkQ4WDhHQXdTMnNaVVJlbEU5UU1hVUpkcDYzeFI4MHM5X3FQQ3FaT2lIM1hxZS1ibHlYaklQdUpnWEo5YlZXNVdaM2V1cVc3Ujd6MXpSdlUxTC1yNm1pdXhNalJoblZlaVhzNnI3VktKaW03TkZCUHI4N0lZSk9xVEdRUmt6X3JJZXVRdnBjdFd2VDJIeWJ2Sl9CTzJLci01NHZkVVdGS2hYQ3pRQdIBjwJBVV95cUxQN0NzRDRhT1ItTjZueFlsZVBxaGlrMjhvQlZXdkVjMFBnNDRuYnhEODFnU1BPV2xDaWdxVFU1ZXZJY09MLUpzSXBsVG5pNmg5NnhSUEdtMkR3SFZYcG9UQTJ6SmxyUXFwMnU3aU51MkM3UXZyblMza29QSDdjakNHMDVNY0tRYU8xTUtKZkxMak1kbmhqLWNacWVwNW1Nd0VIZXlpb0dpR0pFTjBkRE5peEdfNkRkM0NMQmM1OThpa3pIZERNYXlMTUx3ZzdpMzRlWDRWZTdRSGRrOWs4U0gyNUI2akVDQ28xWHlpQ1hNSmVyUERzZGV3MlptUnFmRERjU1dGVjhTMTNaOE9DVUtJ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
+
+Fuente: [NoticiasNet](https://news.google.com/rss/articles/CBMiigJBVV95cUxQQUNhd2Q4X2NnOF9JYlJZZWFrdW9oWkN5OGFtTGxGeW5uTDliNEhhcHJyQ1U5VEttelpBUVJTMDhoWDZkR2lHYXYxV0FCbVJkcWZLR1ZwVnk0N00tT0N6eWNjaC1uRkQ4WDhHQXdTMnNaVVJlbEU5UU1hVUpkcDYzeFI4MHM5X3FQQ3FaT2lIM1hxZS1ibHlYaklQdUpnWEo5YlZXNVdaM2V1cVc3Ujd6MXpSdlUxTC1yNm1pdXhNalJoblZlaVhzNnI3VktKaW03TkZCUHI4N0lZSk9xVEdRUmt6X3JJZXVRdnBjdFd2VDJIeWJ2Sl9CTzJLci01NHZkVVdGS2hYQ3pRQdIBjwJBVV95cUxQN0NzRDRhT1ItTjZueFlsZVBxaGlrMjhvQlZXdkVjMFBnNDRuYnhEODFnU1BPV2xDaWdxVFU1ZXZJY09MLUpzSXBsVG5pNmg5NnhSUEdtMkR3SFZYcG9UQTJ6SmxyUXFwMnU3aU51MkM3UXZyblMza29QSDdjakNHMDVNY0tRYU8xTUtKZkxMak1kbmhqLWNacWVwNW1Nd0VIZXlpb0dpR0pFTjBkRE5peEdfNkRkM0NMQmM1OThpa3pIZERNYXlMTUx3ZzdpMzRlWDRWZTdRSGRrOWs4U0gyNUI2akVDQ28xWHlpQ1hNSmVyUERzZGV3MlptUnFmRERjU1dGVjhTMTNaOE9DVUtJ?oc=5)
 
 ---
 
@@ -500,46 +540,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOYy1LSH
 <span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
 
 Fuente: [Xataka Ciencia](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX01mQVhab0JBR1UyWkhVRGdmbzkydkd6d0tHWEx3RktxeVBhU2pjbTVfUHpkN1FJMVBTVjhwVk1CM0R4czJoQ0UtTExjOVdsSXg3TFBVYkEzeV9lN2hlUUxsS1R2WHhCdHN6VVdFLXhqa0RkZnVwTndkS051aDNtZG5aRVREQlJqMEJHQzlBNDlJckZJVndiNkNrNE1qanZ0NENUMW42c3RPOGxLbUhfWlFzUUpDdi1VbmFSc3hVSUlXLXPSAcgBQVVfeXFMT3dXbklXNC1aNDU0Skd5cndrSlA4VWJIU0pIMzFEUlBvQk1iQkc2bUw3N1dmUXV6d2hNazAxZ0hSeUdGdVdHSXo4cmE2YVEycnh2Q1hkLUx2cGZIckZqTXNqQXluMS01bkFQdHZ2eXBwVzMxcFB0blpCNHNiUGJWNnlmaXlERUJEek1XX3UxRFVvT3BPYXphVzVlLXpma1dkTUYtSmdnYS03dHFZYnZYSTc2MmE2U2pEM1hmWE5DTThrSE1aQ0JObmU?oc=5)
-
----
-
-### [Diagnostican por tercera vez con cáncer a exparticipante de reality show; revela que tiene metástasis - Eje Central](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWJiakVzN1dfNndyVTR5b3p5MExUSGV1YXQ1cjRhdjhkOUVqMzdrc2Fici1GOXI2MVFkNVp6Q19hYkFUX0ZBZkVaQTg5UDQySHRmRmtaekR1WGotTVdHTmc0WHBTRFc5RXpRR2lOajU2QWRVOV91UmFPS0NpWlJqejNEZEpzcEJrOGFoZVRzbVgtejdfSElYSkt0eHM0bTZIMi1ZX1hFa3Jwb05SWDhxUWxfSVBaSHloOU90UWpaTnZNd0RZd2J1NU1KT2ZOYlZnWEtQQmtJVDk0UQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
-
-Fuente: [Eje Central](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWJiakVzN1dfNndyVTR5b3p5MExUSGV1YXQ1cjRhdjhkOUVqMzdrc2Fici1GOXI2MVFkNVp6Q19hYkFUX0ZBZkVaQTg5UDQySHRmRmtaekR1WGotTVdHTmc0WHBTRFc5RXpRR2lOajU2QWRVOV91UmFPS0NpWlJqejNEZEpzcEJrOGFoZVRzbVgtejdfSElYSkt0eHM0bTZIMi1ZX1hFa3Jwb05SWDhxUWxfSVBaSHloOU90UWpaTnZNd0RZd2J1NU1KT2ZOYlZnWEtQQmtJVDk0UQ?oc=5)
-
----
-
-### [Del dolor de espalda y una infección de orina a un cáncer con metástasis en Almansa: falleció tras cuatro visitas a Urgencias y sus hijos reclaman 77.000 euros - El Digital de Albacete](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSlRmR01icW9qRjNSNGZ3c3VpMTZyN2pwb0ZlMnlZY3VlUlJxdVdDajkzRjN2SkFORF8wcm1JVWNoTl96RzV4b1ExdjZtcEMtMEFEMmtkdUFnRzZCXzlrNklYM1dNUWdXYUtjOUs1dVBTVlc3SV9YNGdveDFNaGp3algtc1BsWXByd1VWd0Y0bUQxOGU4Y3BZa2Z5SHNtdmJTQnV2TWtvVWxxNldnYlZld1RUbHJzSnVHNzVNLWk1UXFuemhJNDNhelFVZzRZQ09uY3lnS1hOYlFpd1F6X1JocXNsT3o0N2wyOHdGMWZKQmpiNWFFU3Z2TWZleHFiRzdoVmhiamluYm95TzFyTFRGelZJWEtuOFV3b3RNbC1fSHJISHpRWThLWl80MnVSSmc?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
-
-Fuente: [El Digital de Albacete](https://news.google.com/rss/articles/CBMirwJBVV95cUxNSlRmR01icW9qRjNSNGZ3c3VpMTZyN2pwb0ZlMnlZY3VlUlJxdVdDajkzRjN2SkFORF8wcm1JVWNoTl96RzV4b1ExdjZtcEMtMEFEMmtkdUFnRzZCXzlrNklYM1dNUWdXYUtjOUs1dVBTVlc3SV9YNGdveDFNaGp3algtc1BsWXByd1VWd0Y0bUQxOGU4Y3BZa2Z5SHNtdmJTQnV2TWtvVWxxNldnYlZld1RUbHJzSnVHNzVNLWk1UXFuemhJNDNhelFVZzRZQ09uY3lnS1hOYlFpd1F6X1JocXNsT3o0N2wyOHdGMWZKQmpiNWFFU3Z2TWZleHFiRzdoVmhiamluYm95TzFyTFRGelZJWEtuOFV3b3RNbC1fSHJISHpRWThLWl80MnVSSmc?oc=5)
-
----
-
-### [Querida estrella de la tv es diagnosticada con cáncer por tercera ocasión, sufre metástasis - El Heraldo de México](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTjdfemtmU3gxVVlLXzZUc2NhSkZxNEZBelZ3bHdLeWdxaXN3ZTBTTm8yZVVEVGFLaUdKLUdicWgwVlRuZU00X014Tm9nV3ZXOWtXZVdPZzY0OXNtUF9aNzhPd0dxV3ZyeXlmY25VMWVKenNmSGpzWDBMUk16T3lhRGk2N0FDU3hGTDU2ZmM4SEdITVNLaEc5NzYxT1gyM2pXQ2dxdzVpWS1IMmVZdkN5Z0VhbGE2NGdGQUYtR3MzR1YtNnZuODBTeVR0S0FZck1RelRHU2RCTnAtOXctY2NfZU8zRGNhVWVFUl9WZm1mWQ?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">metástasis</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
-
-Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTjdfemtmU3gxVVlLXzZUc2NhSkZxNEZBelZ3bHdLeWdxaXN3ZTBTTm8yZVVEVGFLaUdKLUdicWgwVlRuZU00X014Tm9nV3ZXOWtXZVdPZzY0OXNtUF9aNzhPd0dxV3ZyeXlmY25VMWVKenNmSGpzWDBMUk16T3lhRGk2N0FDU3hGTDU2ZmM4SEdITVNLaEc5NzYxT1gyM2pXQ2dxdzVpWS1IMmVZdkN5Z0VhbGE2NGdGQUYtR3MzR1YtNnZuODBTeVR0S0FZck1RelRHU2RCTnAtOXctY2NfZU8zRGNhVWVFUl9WZm1mWQ?oc=5)
-
----
-
-### [Dos médicos proyectan un centro de cáncer de cabeza y cuello en Loja - Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
-
-2026-12-25 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">Cáncer de cabeza y cuello</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «carcinoma pulmonar de células pequeñas (small cell lung carcinoma)» (L3)</span>
-
-Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGFRSFREc2thYVRKaUNVdlhMNXh1b2pZVGhaZTVSWlJfOTZVcW9YblQzTm1kLW1ka2JmVkFZRENfQ01VMTZPRExzck4tdFM0T2tIVkRxb2FmN1hCZ0RTRk9xZEd5YkU3eUxIMVBfX2dobW9yaDR0VVp3N05nTVRCRWhzdTNmWGppNUxjWTZhNy1WdWhTY3JNalhKME5sRzJKd0lycktn?oc=5)
 
 ---
 

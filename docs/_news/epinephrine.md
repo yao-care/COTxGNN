@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epinephrine. 3 indicaciones predichas."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epinephrine?">
-<strong>Epinephrine</strong> tiene actualmente <strong>28 noticias</strong> y 3 indicaciones predichas.
+<strong>Epinephrine</strong> tiene actualmente <strong>27 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Epinephrine con las 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (27)
 
 ### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
 
@@ -304,16 +304,6 @@ Fuente: [eltiempomx.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0
 <span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
 
 Fuente: [El Heraldo de México](https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2RBcXUyMDVBbGluVHlWV1F3S3gzQ2pGVF9iOW5OMzlsbVdNTzd3cGozZFpLU2F0NXpiZzdrUlF4aW1WcFBvWlEtMmM5Q3JBZkZ5dzJPVTZKTHZvcmhQZHp2V21JNWhSZmlMa0RhWEFhNHpMSE84bHNvZElid3hlYXFIUnFIaXhYRU9oZWhrcVpwWVZvM3c4VVZRd3lHbzJtSDFlUmlMQlVqbzVsZ3J5Q0JzMXdaeXdTMlNBRTRESGw1VEUxTlZVay10aWJEYzctTkJBLWNsV0xoUEZuZHBOY2E2X0hXTThfSEVNLTNORFRFR1ZMZ2lzNFZJYXcwU2x0M0kw?oc=5)
-
----
-
-### [EPOC: 5 medidas para prevenir la enfermedad - Su Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFo2YkZRTGxpeU8xNDIwVzd2dzEwZG5ydjQ1SGwtSEdUSlpweXNvenRQQmt0NDRBenpEclJYR2pDZXNWVGxJNE15ZWt4ZFZkZmZRY1Jia0V6WXgxZU94YXlTWXdRQjJpbGtjd0l2RTRXZlFRQ0hycFNrUm9DZ083RHhGS0kxaE15c2pDSFQybXFFNm90VE5MdmlsNVJLWGx4bnljRnFXZTNYY1h2T0h0VE9Nemt4Nk0xWFNEQUUxVHA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">EPOC</span>
-
-<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
-
-Fuente: [Su Médico](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTFo2YkZRTGxpeU8xNDIwVzd2dzEwZG5ydjQ1SGwtSEdUSlpweXNvenRQQmt0NDRBenpEclJYR2pDZXNWVGxJNE15ZWt4ZFZkZmZRY1Jia0V6WXgxZU94YXlTWXdRQjJpbGtjd0l2RTRXZlFRQ0hycFNrUm9DZ083RHhGS0kxaE15c2pDSFQybXFFNm90VE5MdmlsNVJLWGx4bnljRnFXZTNYY1h2T0h0VE9Nemt4Nk0xWFNEQUUxVHA?oc=5)
 
 ---
 
