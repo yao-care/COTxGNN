@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre melanoma"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre melanoma. 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre melanoma. 10 noticias, 1 medicamentos relacionados."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre melanoma
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre melanoma?">
-<strong>melanoma</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>melanoma</strong> tiene actualmente <strong>10 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «melanoma» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (10)
+
+### [Resumen semanal: La terapia de Merck para el melanoma obtiene revisión prioritaria y un ensayo en cáncer de vejiga cumple su objetivo de supervivencia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
+
+2026-12-28
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
+
+---
+
+### [Resumen semanal: Los episodios metabólicos de Moderna caen un 54% y su terapia contra el melanoma obtiene revisión prioritaria de la FDA](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LVy11OUJKRzg2TUlrR3dFOTJXdVV3bzctUmlzSVRUN0ptTGQxY3NtblRWQUU5ak9walhXM2hremk5eFJHUGNta2xKOE14Rk4zcjlEOVRfdmR6V1FCem55NXFCMzFsVEl0a3gtMWhB?oc=5)
+
+2026-12-28
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE9LVy11OUJKRzg2TUlrR3dFOTJXdVV3bzctUmlzSVRUN0ptTGQxY3NtblRWQUU5ak9walhXM2hremk5eFJHUGNta2xKOE14Rk4zcjlEOVRfdmR6V1FCem55NXFCMzFsVEl0a3gtMWhB?oc=5)
+
+---
 
 ### [Resumen semanal: Los episodios metabólicos de Moderna caen un 54% y su terapia contra el melanoma obtiene revisión prioritaria de la FDA](https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZW1ZNFpScU5tSHdmVHM4RFp5cEZ0UkJicThPS1o3QjUyR3dmdUJpeVZ6ZEVIYkE2UW1hSGZSUGRsTXFWSkJlSURrUktnZ1N0Vlo3TXNWUzYwOGRDdC1RYlRlcVduRmNqbVNiWA?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxifloxacin. 9 indicaciones predichas."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxifloxacin?">
-<strong>Moxifloxacin</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxifloxacin</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Esta página combina las indicaciones predichas por IA para Moxifloxacin con las
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [Combinación genética en células NK vinculada a mayor supervivencia en cáncer hematológico - Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer hematológico” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fuente: [Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
+
+---
+
+### [Una combinación genética en las células NK se asocia con mayor supervivencia en cáncer hematológico](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc3dzTDY1N1p5QzE1aUNlcnBGWWc5amxUY3BfbWJJWjdZLXRwVmRhcXB2aElNYXF1Rmh2TkpQRzd1VWtGWTVlX3ZGNFN6MlRIWXBuVC0xWktCLW14bFdINnBjZXIzTzRNLVlWcjdDcGpNMWFUWmVjXzJEeTB4cExveFpmNy04OFhPRUQ4SUFiQ3lMeE5vTGRsb1hGRWt0WklkMkg4ajZnM2loRkxwRmFORlUzU3ZzRlBPT2p0YXFzQ01NUWJLYTdURnlNSUd5T1BSZUt0ZkF0dkQ3RHJqdEV4SVVHNU5IelE?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">cáncer hematológico</span>
+
+<span class="news-basis">Relación: “cáncer hematológico” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc3dzTDY1N1p5QzE1aUNlcnBGWWc5amxUY3BfbWJJWjdZLXRwVmRhcXB2aElNYXF1Rmh2TkpQRzd1VWtGWTVlX3ZGNFN6MlRIWXBuVC0xWktCLW14bFdINnBjZXIzTzRNLVlWcjdDcGpNMWFUWmVjXzJEeTB4cExveFpmNy04OFhPRUQ4SUFiQ3lMeE5vTGRsb1hGRWt0WklkMkg4ajZnM2loRkxwRmFORlUzU3ZzRlBPT2p0YXFzQ01NUWJLYTdURnlNSUd5T1BSZUt0ZkF0dkQ3RHJqdEV4SVVHNU5IelE?oc=5)
+
+---
 
 ### [Las acciones de Gilead suben tras la aprobación de la FDA a su terapia CAR-T contra el cáncer hematológico - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYnZSaVI2eFJsWUhObnB4OFpQb1R1UVJCc3d6a0xLdnhLSkhYWFdBS2w4SDFnVEdWT0twTWEtZ1VtNFJCZ2ZaWGxmcXhnaHdBeWJibkRwR2draHBERDNwaHhrUFlxeG5aQXZVaWl1SzBpMzlXTUgxMlVIdVF5SFc1MDkwYTEzTHlZRDlOYnVqcE8yZXZXR2VFWUk3dXptTXJGSHJkeVQ0ZWctaW1JdmExX3ZQRUVHcEZ3NkpFbkpwQkVlYkctcFpGOVhlSXNiY3dzWFhBRUNMblFQUllsOVZnU1N0Q3g1OXdOTFRwbA?oc=5)
 

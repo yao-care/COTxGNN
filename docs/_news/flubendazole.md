@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Flubendazole. 10 indicaciones predichas."
 permalink: /news/flubendazole/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre Flubendazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Flubendazole?">
-<strong>Flubendazole</strong> tiene actualmente <strong>32 noticias</strong> y 10 indicaciones predichas.
+<strong>Flubendazole</strong> tiene actualmente <strong>33 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Flubendazole con las
 <p><a href="{{ '/drugs/flubendazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
+
+### [Resumen semanal: La terapia de Merck para el melanoma obtiene revisión prioritaria y un ensayo en cáncer de vejiga cumple su objetivo de supervivencia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">cáncer de vejiga</span>
+
+<span class="news-basis">Relación: “cáncer de vejiga” → indicación predicha «Carcinoma de vejiga urinaria (urinary bladder carcinoma)» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
+
+---
 
 ### [Datos clave: Moderna reporta señales en cáncer de vejiga y ensayos exitosos de una vacuna contra el melanoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
 

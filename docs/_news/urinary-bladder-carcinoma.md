@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 32 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer de vejiga (urinary bladder carcinoma). 33 noticias, 1 medicamentos relacionados."
 permalink: /news/urinary-bladder-carcinoma/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre cáncer de vejiga (urinary bladder carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre cáncer de vejiga (urinary bladder carcinoma)?">
-<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>32 noticias</strong> y 1 medicamentos relacionados.
+<strong>cáncer de vejiga (urinary bladder carcinoma)</strong> tiene actualmente <strong>33 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «cáncer de vejiga» y
 </ul>
 </div>
 
-## Noticias relacionadas (32)
+## Noticias relacionadas (33)
+
+### [Resumen semanal: La terapia de Merck para el melanoma obtiene revisión prioritaria y un ensayo en cáncer de vejiga cumple su objetivo de supervivencia](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
+
+2026-12-28
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
+
+---
 
 ### [Datos clave: Moderna reporta señales en cáncer de vejiga y ensayos exitosos de una vacuna contra el melanoma](https://news.google.com/rss/articles/CBMibkFVX3lxTFBHZWJVZVRfa2pWYUI5RjdhRWYwX0xtVWRodUtfRHdrV0h0NUhVZm9zNUZPY1k1eTdvVGhsMk9VZXZPMFJPakNjZldrdzI2VGJBMlNoWmdZQVJGakhQeE5UX3JuQ25QTjcxbHZtOUJB?oc=5)
 

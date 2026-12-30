@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Clozapina con las ú
 
 ## Noticias relacionadas (50)
 
+### [Concentran mujeres diagnósticos por depresión clínica en Nayarit](https://news.google.com/rss/articles/CBMingFBVV95cUxNbXJ1U1diTXRVb2VTd2VTZTRTWkFnYTZIbXRHLWhOaFBnN0hkZExvOTRRbF9rWHFfNVMzZEVSUXBOZFZvR3VQbTRvV05JSmNLUFdCSEVINS1ZZW1CZXVKOEJzc08yR1FkUHBVbkROMTZoeHBueF9zdC05WF93MTNGcDJHSXJSeHJBSjNkbmw3N1JBNEtiRDd6bDFYWGIydw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">depresión clínica</span>
+
+<span class="news-basis">Relación: “depresión clínica” → indicación predicha «major affective disorder» (L5)</span>
+
+Fuente: [Meridiano.mx](https://news.google.com/rss/articles/CBMingFBVV95cUxNbXJ1U1diTXRVb2VTd2VTZTRTWkFnYTZIbXRHLWhOaFBnN0hkZExvOTRRbF9rWHFfNVMzZEVSUXBOZFZvR3VQbTRvV05JSmNLUFdCSEVINS1ZZW1CZXVKOEJzc08yR1FkUHBVbkROMTZoeHBueF9zdC05WF93MTNGcDJHSXJSeHJBSjNkbmw3N1JBNEtiRDd6bDFYWGIydw?oc=5)
+
+---
+
 ### [¡Trastorno bipolar! Conoce los síntomas, tratamiento y cómo apoyar a quien lo padece - Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMiowFBVV95cUxORktZZ0VmSkd2YzBGSmlWN0tES3RMM2x0dXBTdGFRUURIZThNSmlBOHRuVGVYYTg2RXZ0RE5ndWF4RXh1NWtfeDRnWVAwdV9scmhmaUJHM0NtZi1WTTFPQ25TT0g2U0N1NG9nemhfTjJ4b0YybjQ1V0JLM1pFcV9BXzJQWksza2dXNEZ3YXN1UE9vMVdvb2xRb1l4d1FPNld0aE1F?oc=5)
 
 2026-12-29 <span class="news-indication-tag">trastorno bipolar</span>
@@ -530,16 +540,6 @@ Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
-
----
-
-### [Elena Tablada (45 años), diseñadora y exmujer de David Bisbal, sobre sus problemas de salud: "Tengo un injerto de cadáver y un TDAH alborotado" - El Periódico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDBaSElvU1dKOGZNZ3lHRmtPM0lXSGF2M1FMWDRkMGJLU1VESFVCQ2NuMDRxTzlRN0JZaUpmZ2QzdG9LMjhlem44cXlNSVpYbUs0Rk1RTlQzTHdHWEVyUGZvYUQ5NFRoUUxxZEVIUVdoVHVQQU5yOG9DSmgwbTlLQnBpVVN4UDhwUkNxUnB1U0VwdkVSSXBpQkV4d0lvdi1VZnptb1ltTlNkSFFBM3EtMkhYT09LbHZDZF9r0gG7AUFVX3lxTFBQUEdKRDRLZmNfWWVZdzdGOFpLWEdqOFo0S2tpUDFzZkZJTXZ0TEFmT3ZMUEtyTWNEcktrdjF5ZE1Xb1J4SHByLW5IN2RGVEd2RGY1aHVRS0Z6dUxObkxXLTRBZGFNcG9wLWM0cUd5MlFQdEdCMURJTUtFWEpybHFzQ1Z1UDN0aTV5ZVJDeVd3eGVVbnd1RWJqTzE3YmgxTUZubzdRd1VnRmVjMEpHMnYzellha1l3NTdwYzQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [El Periódico](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDBaSElvU1dKOGZNZ3lHRmtPM0lXSGF2M1FMWDRkMGJLU1VESFVCQ2NuMDRxTzlRN0JZaUpmZ2QzdG9LMjhlem44cXlNSVpYbUs0Rk1RTlQzTHdHWEVyUGZvYUQ5NFRoUUxxZEVIUVdoVHVQQU5yOG9DSmgwbTlLQnBpVVN4UDhwUkNxUnB1U0VwdkVSSXBpQkV4d0lvdi1VZnptb1ltTlNkSFFBM3EtMkhYT09LbHZDZF9r0gG7AUFVX3lxTFBQUEdKRDRLZmNfWWVZdzdGOFpLWEdqOFo0S2tpUDFzZkZJTXZ0TEFmT3ZMUEtyTWNEcktrdjF5ZE1Xb1J4SHByLW5IN2RGVEd2RGY1aHVRS0Z6dUxObkxXLTRBZGFNcG9wLWM0cUd5MlFQdEdCMURJTUtFWEpybHFzQ1Z1UDN0aTV5ZVJDeVd3eGVVbnd1RWJqTzE3YmgxTUZubzdRd1VnRmVjMEpHMnYzellha1l3NTdwYzQ?oc=5)
 
 ---
 

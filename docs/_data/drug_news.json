@@ -71,12 +71,12 @@
     {
       "url": "/news/acetilcisteina/",
       "title": "Noticias sobre Acetilcisteina",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -93,12 +93,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 17
+      "count": 16
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/thrombotic-disease/",
@@ -115,24 +115,24 @@
     {
       "url": "/news/aciclovir/",
       "title": "Noticias sobre Aciclovir",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Noticias sobre secuelas de la covid (sequela of covid-19)",
-      "count": 9
+      "title": "Noticias sobre covid persistente (sequela of covid-19)",
+      "count": 13
     }
   ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/acyclovir/",
       "title": "Noticias sobre Acyclovir",
-      "count": 9
+      "count": 13
     },
     {
       "url": "/news/sequela-of-covid-19/",
-      "title": "Noticias sobre secuelas de la covid (sequela of covid-19)",
-      "count": 9
+      "title": "Noticias sobre covid persistente (sequela of covid-19)",
+      "count": 13
     }
   ],
   "/drugs/adrenalina/": [
@@ -816,12 +816,12 @@
     {
       "url": "/news/canakinumab/",
       "title": "Noticias sobre Canakinumab",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/monosomy-x/",
       "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/candesartan/": [
@@ -855,12 +855,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Noticias sobre Caplacizumab",
-      "count": 10
+      "count": 8
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
-      "count": 10
+      "count": 8
     }
   ],
   "/drugs/carbamazepine/": [
@@ -891,12 +891,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "Noticias sobre Carfilzomib",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/melanoma/",
       "title": "Noticias sobre melanoma",
-      "count": 8
+      "count": 10
     }
   ],
   "/drugs/cefalotin/": [
@@ -1038,12 +1038,12 @@
     {
       "url": "/news/cisteina/",
       "title": "Noticias sobre Cisteina",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/cladribine/": [
@@ -1251,14 +1251,14 @@
       "count": 5
     },
     {
-      "url": "/news/tourette-syndrome/",
-      "title": "Noticias sobre Tourette (tourette syndrome)",
+      "url": "/news/major-affective-disorder/",
+      "title": "Noticias sobre depresión clínica (major affective disorder)",
       "count": 2
     },
     {
-      "url": "/news/major-affective-disorder/",
-      "title": "Noticias sobre trastorno depresivo mayor (major affective disorder)",
-      "count": 1
+      "url": "/news/tourette-syndrome/",
+      "title": "Noticias sobre Tourette (tourette syndrome)",
+      "count": 2
     }
   ],
   "/drugs/cobicistat/": [
@@ -1330,12 +1330,12 @@
     {
       "url": "/news/cysteine/",
       "title": "Noticias sobre Cysteine",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/cytarabine/": [
@@ -1796,7 +1796,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Noticias sobre ictus (stroke)",
+      "title": "Noticias sobre derrame cerebral (stroke)",
       "count": 50
     }
   ],
@@ -2212,12 +2212,12 @@
     {
       "url": "/news/flubendazole/",
       "title": "Noticias sobre Flubendazole",
-      "count": 32
+      "count": 33
     },
     {
       "url": "/news/urinary-bladder-carcinoma/",
       "title": "Noticias sobre cáncer de vejiga (urinary bladder carcinoma)",
-      "count": 32
+      "count": 33
     }
   ],
   "/drugs/fludarabine/": [
@@ -2786,17 +2786,17 @@
     {
       "url": "/news/lactulose/",
       "title": "Noticias sobre Lactulose",
-      "count": 7
+      "count": 15
     },
     {
       "url": "/news/nephrolithiasis/",
       "title": "Noticias sobre cálculos renales (nephrolithiasis)",
-      "count": 4
+      "count": 11
     },
     {
       "url": "/news/bile-duct-neoplasm/",
-      "title": "Noticias sobre cáncer de vías biliares (bile duct neoplasm)",
-      "count": 3
+      "title": "Noticias sobre colangiocarcinoma (bile duct neoplasm)",
+      "count": 4
     }
   ],
   "/drugs/lamivudine/": [
@@ -3027,12 +3027,12 @@
     {
       "url": "/news/mecasermin/",
       "title": "Noticias sobre Mecasermin",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/monosomy-x/",
       "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/meclizine/": [
@@ -3371,7 +3371,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -3429,12 +3429,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "Noticias sobre Moxifloxacin",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/hematopoietic-and-lymphoid-system-neoplasm/",
       "title": "Noticias sobre cáncer hematológico (hematopoietic and lymphoid system neoplasm)",
-      "count": 6
+      "count": 8
     }
   ],
   "/drugs/naphazoline/": [
@@ -3822,12 +3822,12 @@
     {
       "url": "/news/phenol/",
       "title": "Noticias sobre Phenol",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "Noticias sobre ojo seco (dry eye syndrome)",
-      "count": 14
+      "count": 13
     }
   ],
   "/drugs/piperacillin/": [
@@ -3887,12 +3887,12 @@
     {
       "url": "/news/polidocanol/",
       "title": "Noticias sobre Polidocanol",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/monosomy-x/",
       "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/prasugrel/": [
@@ -4666,7 +4666,7 @@
     {
       "url": "/news/teprotumumab/",
       "title": "Noticias sobre Teprotumumab",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/varicose-disease/",
@@ -4676,7 +4676,7 @@
     {
       "url": "/news/monosomy-x/",
       "title": "Noticias sobre síndrome de Turner (monosomy x)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/terazosin/": [
@@ -4824,12 +4824,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -4841,12 +4841,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/vulvar-neoplasm/",

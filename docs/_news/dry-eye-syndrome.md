@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 14 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre ojo seco (dry eye syndrome). 13 noticias, 7 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # Noticias sobre ojo seco (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>14 noticias</strong> y 7 medicamentos relacionados.
+<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>13 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (13)
 
 ### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
 
@@ -137,14 +137,6 @@ Fuente: [Billie Parker Noticias](https://news.google.com/rss/articles/CBMirgFBVV
 2026-12-03
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
-
----
-
-### [La pérdida brusca de peso puede derivar en sequedad ocular o cambios en la graduación - El Liberal](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGpFSTZuQktBOW9CS1VtMjBHc2VMTkhWWjhLeHR6bXo5V2MtNVMydV95Z2pDTzRneDFUWnlzMGRmd2w5eE96czdESG4zcFRQNk93dTgtR2tCSjlIT3FxMkROV0hsWTBabEMyUXdOUDUxbzJ1akJBUHVVOTV3N25RWU5BNlA5bXRjMWVsR0pEZmIwWnFlaVZpS2Zyb1hHVjlJZzFlSkUwczFUZG9IdkFTWXZzal9CM0E2OFQ2MkNHS0U3OTY0NkF1OGxNME95UdIB1wFBVV95cUxPOHdkV1IxbDhTeXNwbVpOV3Y3TWJVRU1JR0kzQlhaWEFKdTdTWnNHVkZPNmJWQkE1SUV1ZkJmeklEaDh5WG04VmRGbUF6bWxubWhIb2lVQXdjblVsQzBiQ0pSS0xuQnNPZkxsN29yaTBEcWRIZ2tuVXVBRHk4YTdEVlBMUUxtMHhISmlqOEhtVnBFNVhtNG5ER3VUOWVZVVZJVFZJZ0MxeXdkNjlydUFQMjNlZzFlemNvYktycmF2UXd6RUstTUhRX3cxeDRvY2ZBU3diSGVJUQ?oc=5)
-
-2026-11-30
-
-Fuente: [El Liberal](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGpFSTZuQktBOW9CS1VtMjBHc2VMTkhWWjhLeHR6bXo5V2MtNVMydV95Z2pDTzRneDFUWnlzMGRmd2w5eE96czdESG4zcFRQNk93dTgtR2tCSjlIT3FxMkROV0hsWTBabEMyUXdOUDUxbzJ1akJBUHVVOTV3N25RWU5BNlA5bXRjMWVsR0pEZmIwWnFlaVZpS2Zyb1hHVjlJZzFlSkUwczFUZG9IdkFTWXZzal9CM0E2OFQ2MkNHS0U3OTY0NkF1OGxNME95UdIB1wFBVV95cUxPOHdkV1IxbDhTeXNwbVpOV3Y3TWJVRU1JR0kzQlhaWEFKdTdTWnNHVkZPNmJWQkE1SUV1ZkJmeklEaDh5WG04VmRGbUF6bWxubWhIb2lVQXdjblVsQzBiQ0pSS0xuQnNPZkxsN29yaTBEcWRIZ2tuVXVBRHk4YTdEVlBMUUxtMHhISmlqOEhtVnBFNVhtNG5ER3VUOWVZVVZJVFZJZ0MxeXdkNjlydUFQMjNlZzFlemNvYktycmF2UXd6RUstTUhRX3cxeDRvY2ZBU3diSGVJUQ?oc=5)
 
 ---
 

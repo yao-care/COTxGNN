@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetilcisteina?">
-<strong>Acetilcisteina</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetilcisteina</strong> tiene actualmente <strong>16 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteina con l
 <p><a href="{{ '/drugs/acetilcisteina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (16)
 
 ### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
 
@@ -201,16 +201,6 @@ Fuente: [Billie Parker Noticias](https://news.google.com/rss/articles/CBMirgFBVV
 <span class="news-basis">Relación: “sequedad ocular” → indicación predicha «dry eye syndrome» (L5)</span>
 
 Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
-
----
-
-### [La pérdida brusca de peso puede derivar en sequedad ocular o cambios en la graduación - El Liberal](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGpFSTZuQktBOW9CS1VtMjBHc2VMTkhWWjhLeHR6bXo5V2MtNVMydV95Z2pDTzRneDFUWnlzMGRmd2w5eE96czdESG4zcFRQNk93dTgtR2tCSjlIT3FxMkROV0hsWTBabEMyUXdOUDUxbzJ1akJBUHVVOTV3N25RWU5BNlA5bXRjMWVsR0pEZmIwWnFlaVZpS2Zyb1hHVjlJZzFlSkUwczFUZG9IdkFTWXZzal9CM0E2OFQ2MkNHS0U3OTY0NkF1OGxNME95UdIB1wFBVV95cUxPOHdkV1IxbDhTeXNwbVpOV3Y3TWJVRU1JR0kzQlhaWEFKdTdTWnNHVkZPNmJWQkE1SUV1ZkJmeklEaDh5WG04VmRGbUF6bWxubWhIb2lVQXdjblVsQzBiQ0pSS0xuQnNPZkxsN29yaTBEcWRIZ2tuVXVBRHk4YTdEVlBMUUxtMHhISmlqOEhtVnBFNVhtNG5ER3VUOWVZVVZJVFZJZ0MxeXdkNjlydUFQMjNlZzFlemNvYktycmF2UXd6RUstTUhRX3cxeDRvY2ZBU3diSGVJUQ?oc=5)
-
-2026-11-30 <span class="news-indication-tag">sequedad ocular</span>
-
-<span class="news-basis">Relación: “sequedad ocular” → indicación predicha «dry eye syndrome» (L5)</span>
-
-Fuente: [El Liberal](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGpFSTZuQktBOW9CS1VtMjBHc2VMTkhWWjhLeHR6bXo5V2MtNVMydV95Z2pDTzRneDFUWnlzMGRmd2w5eE96czdESG4zcFRQNk93dTgtR2tCSjlIT3FxMkROV0hsWTBabEMyUXdOUDUxbzJ1akJBUHVVOTV3N25RWU5BNlA5bXRjMWVsR0pEZmIwWnFlaVZpS2Zyb1hHVjlJZzFlSkUwczFUZG9IdkFTWXZzal9CM0E2OFQ2MkNHS0U3OTY0NkF1OGxNME95UdIB1wFBVV95cUxPOHdkV1IxbDhTeXNwbVpOV3Y3TWJVRU1JR0kzQlhaWEFKdTdTWnNHVkZPNmJWQkE1SUV1ZkJmeklEaDh5WG04VmRGbUF6bWxubWhIb2lVQXdjblVsQzBiQ0pSS0xuQnNPZkxsN29yaTBEcWRIZ2tuVXVBRHk4YTdEVlBMUUxtMHhISmlqOEhtVnBFNVhtNG5ER3VUOWVZVVZJVFZJZ0MxeXdkNjlydUFQMjNlZzFlemNvYktycmF2UXd6RUstTUhRX3cxeDRvY2ZBU3diSGVJUQ?oc=5)
 
 ---
 
