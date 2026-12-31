@@ -1,7 +1,7 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-31T18:13:00.723756+00:00",
-  "count": 59,
+  "fetched_at": "2026-12-31T18:46:37.280350+00:00",
+  "count": 47,
   "queries": [
     "disgerminoma de ovario",
     "dispepsia funcional",
@@ -64,7 +64,7 @@
     "enfermedad de la región orbitaria",
     "enfermedad del bosque de Kyasanur"
   ],
-  "failed": 0,
+  "failed": 6,
   "news": [
     {
       "id": "3464c7c62092",
@@ -236,45 +236,6 @@
       "query": "dolor de cabeza"
     },
     {
-      "id": "0f9ac0cce72c",
-      "title": "Dispareunia: un modelo basado en los mecanismos del dolor para el diagnóstico y el tratamiento - INFOMED",
-      "published": "2026-12-25T10:01:35+00:00",
-      "summary": "Dispareunia: un modelo basado en los mecanismos del dolor para el diagnóstico y el tratamiento&nbsp;&nbsp;INFOMED",
-      "sources": [
-        {
-          "name": "INFOMED",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcTdpTUtPa1l0T0RTVlE5dFNGTnZQUnowZ3JydDhhQllhM3pzbXFobTlJODBrNXNKU1plbmV0QkNPdVJOazBvcFJ4QkVQUW1DWHQ1YkljSFhxcXZ2MlBOZmtTM1BSRnQxM3VCUmhFLUs1ODhldFNYQnBUaDdZSmh3Nkx1aFZsektOMVMtRDdseUlKMkVfaHFjLTk1TG9NanJnQnFIdW1nbWxzVjBiQy15d2VvZnE5d0JO?oc=5"
-        }
-      ],
-      "query": "dolor miofascial"
-    },
-    {
-      "id": "b1df640cfb68",
-      "title": "«Estoy desesperada»: el calvario de una vecina de Palma tras sufrir una caída en un autobús de la EMT - Ultima Hora",
-      "published": "2026-12-25T03:48:00+00:00",
-      "summary": "«Estoy desesperada»: el calvario de una vecina de Palma tras sufrir una caída en un autobús de la EMT&nbsp;&nbsp;Ultima Hora",
-      "sources": [
-        {
-          "name": "Ultima Hora",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUmRJUXhEUkNFdzg3bV8tY1RhaklTTnBiYko4M2hNVkp6VUNaQlpzMVplbFRPSGFPdGhpaFpOWlJRaG9fUmtBMmY3UW5meXBLTTNGVFhmYWR1bUUxTFQ2cWpCekZ5aFFpVXlqNkVQNFQwLUJVTmtIR0llNHBqWXBsRU01dVozdk1fbGtHNFRMTmVZTXZRYjRfSUhCY3JXTTBadFFTM3JIWTJnWVNwU0FkNWFwS0xnYm9wb3RmQWE2LTJEYkxJMTdsaXoxblhyOUxpYmVQbzRQNUc3bzJCSFBuWNIB4AFBVV95cUxNUndWd1BSZ0hoVmFRZmprWmRTeWlnQ3NmY2NZVWJfTkRUbWZGa3pLNVpjdTY2enBJMEFsenRjSkpHR3gzeHVlNDdnM05ZSHQ4ZWo1cHVaY2NJQ0xiZXNZZlItaTBzM3RMYTExVXp5RmhWTFhvWWQwRnNFM0VBZU83RFYtQjJkSUJuZXcxNVZLQmxST0ZKZ09RMGlnalZTUmJKTlVqTDFWU1BnMGozeGtWN2V3R3Y4VHBFUjRDZjNsNTFxT0gxR1hVR25Xc2FuZjJjQTZ4MG5rYnFhV2llUWdlMA?oc=5"
-        }
-      ],
-      "query": "dolor miofascial"
-    },
-    {
-      "id": "c4e14ccac253",
-      "title": "Eduardo Hidalgo: «Me gusta la heroína, sin más, ¿tan difícil es de entender?» - Ultima Hora",
-      "published": "2026-12-28T03:46:22+00:00",
-      "summary": "Eduardo Hidalgo: «Me gusta la heroína, sin más, ¿tan difícil es de entender?»&nbsp;&nbsp;Ultima Hora",
-      "sources": [
-        {
-          "name": "Ultima Hora",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzRzWjZ2Slg3T2ZtNTN5RjdLcDQ0U0hJdi1KY2FoWXJIbFllNGFEVFdoV1ZKa2VqRWpkRHVNcHNVQWpVYjk5aVhLYXppTFlhM0lsbmM2SnoyajB3STdLZm5fSjV4S1hoU1lyc3ZWQ3hqTmNQeUc1T1lIZEtyYmdnX2ppSEZGTnRKVUtzZzBaNXg1c0xGTFVYZGRGa3MwRWNiUWQ1LTdwQ0RTc3ZGTTBWbDkxamZ5ZlpmV05kRjdn?oc=5"
-        }
-      ],
-      "query": "drogodependencia"
-    },
-    {
       "id": "c8d7e9a60878",
       "title": "¿Por qué no adelgazas aunque comas bien? - BBVA Aprendemos juntos",
       "published": "2026-12-30T16:22:01+00:00",
@@ -338,6 +299,19 @@
         }
       ],
       "query": "déficit de vitamina D"
+    },
+    {
+      "id": "5c8a21ca5da4",
+      "title": "¿Últimamente se te cae mucho el cabello? 7 razones que podrían explicar por qué estás perdiendo más pelo - Soy Carmín",
+      "published": "2026-12-31T18:20:00+00:00",
+      "summary": "¿Últimamente se te cae mucho el cabello? 7 razones que podrían explicar por qué estás perdiendo más pelo&nbsp;&nbsp;Soy Carmín",
+      "sources": [
+        {
+          "name": "Soy Carmín",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNXdJU05GcHNjcjZrUHdrcnByXzZRdV9MUFFXeUpOMkx0WGVtV0t3N21yRzZBMkl5SDRVTU83Vml0dzQ5UEFIRmg1cHZWWU84NHVCY2FhWDAwMXhfUGZLQXdwQ1dKS0V1ME5POFpBV3JITHpXMGFrbFNYdTk5MUlpdmVaYjczXzR2MGRvM2FXLVBoU3lUT1lpdmRnaTlCeEhFRTkxYUxIRGlIeFVPNzlkZ1o0ZXVGUlc1VXVRdF9wN2J2Zm1mQVdWWmRxT1drd2pzMU4tM3pJREp1ZnE1OWdCMQ?oc=5"
+        }
+      ],
+      "query": "efluvio telógeno"
     },
     {
       "id": "05c32bbe23ad",
@@ -507,136 +481,6 @@
         }
       ],
       "query": "enfermedad arterial periférica"
-    },
-    {
-      "id": "1f67936986a0",
-      "title": "Marta Cobo, cardióloga: \"Tener los tobillos hinchados puede ser una señal de alerta por insuficiencia cardíaca si se acompaña de falta de aire o dificultad para respirar al acostarse\" - Trendencias",
-      "published": "2026-12-31T13:00:53+00:00",
-      "summary": "Marta Cobo, cardióloga: \"Tener los tobillos hinchados puede ser una señal de alerta por insuficiencia cardíaca si se acompaña de falta de aire o dificultad para respirar al acostarse\"&nbsp;&nbsp;Trendencias",
-      "sources": [
-        {
-          "name": "Trendencias",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTnpsOUV3cEp0TEpIZjc3Y2t3NTIxMzR5VGx6LTF0RWZOTE5hcTNEeEFIMUMtZEVJQ0tkYjN5d3lzenVZNVdvVHFSSGJsMVVuRXktcFQ0dDFTYW9JTXQzQ1VVelR3ZEc5YnpDei1MaUF1cFpReVNnMHJEd3JEbm1HT3VPYU5mTk1ielJmbXJiVXBWWWg2WnJXbG5EYmo0cUdTRkYwVmQ2LWluOGhJN1ZVUU9zRWhvSGVDTDZydmRaU0dVekVGeXJfRjVJaHJpbll2XzRETTZ0bnNNN1owQjVpMzZ3OWRzQVJ2UTc5LVlzVXhvVklpX0F4OU92azh4LTI5Z3REdmk0MFRESXMzcHU3ZlZpcE53UdIBmwJBVV95cUxNMUpZOTZYeDQxM1BrOExiWUMtdURmRjkxMDNGTlhNMTJ4WVk0ZzB6SnhGTG9CR3VYOG9fZ044dC1IaDBhcUlLcUFqNFZFNFdTNS15Vnp4VkVzUjUwdERHOVltLUQtWE8xSXRIblp0TWl4MmtycFdFVXhhUzNJTmZrNWNZTGoxNDZuXzVlWHJJX3k5eE5FSkZPOUFpZEJfZHU5NjhIZDNoeUhobHlnSXFVZV9Wd1lYVnJjRlFzaFdQb0d0ckpnYXNza0RCN0M4aGxiaF93cUVKVTJ0dVljOEZiSjFKWl9JTGI3XzEyQXVLUHN3Znd0MVZXQkhWcU1aR2NZVUY0UnotaXJKSTNFWnR1dzRZV0o2VUFpZkZV?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "8ca6a4f41083",
-      "title": "El cardiólogo Josep Comin advierte de la señal de cansancio que puede esconder una enfermedad del corazón: \"Debemos estar alerta\" - El Correo de Andalucía",
-      "published": "2026-12-31T08:59:52+00:00",
-      "summary": "El cardiólogo Josep Comin advierte de la señal de cansancio que puede esconder una enfermedad del corazón: \"Debemos estar alerta\"&nbsp;&nbsp;El Correo de Andalucía",
-      "sources": [
-        {
-          "name": "El Correo de Andalucía",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjVmVDRTNWV4U2ZucDltSFdNVENhTHJQb1JfQkdBNjhXZTJRTHZ5ZTJMQ3F3RUxHT1h1MjM3MFp0YS0yTmNQcXVob0VUYUxtc3VXMVN3dW5RQ0tMSWtNWHVHTktoUlBqeThnaUZ0bmg0V2FuRF9wZXBJY1hZUExEZWdPbkozMmExaVBNZWdCeldTc29CS3JhLVlkYklYMkstcjhCYWR1X0dqdWdzMUJKSW1CVGNJZUhWMmxyVHdkWTVBbG_SAcgBQVVfeXFMTUpDVW9UakZvLXh5cWtDVXpFMWIxSjY5dThxLWpTcnR5V09MMmpJRzlFWEpnVnFUQUtHT1NFTnZIa1NKbFotRVV1MFlvNEg3aEFWTDFDSDRXMDdRQ3YxdS1NSVpUZkQwbVRGdi1UNjdEaWVLb1RJS3Y0aFRhOFpyckJFNDdVaW9XaTczalB0cC1uOEZzcW1DU2F4VGtFYWZFNkRjeUVNM3RGbFpxWWVMSjctQTkxc20zQUJSSlVwN1RWUkd2NTBrWGY?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "7d6f6e4ba661",
-      "title": "El deterioro de los riñones tras un infarto aumenta el riesgo de morir por una enfermedad cardíaca - LaSexta",
-      "published": "2026-12-29T11:03:25+00:00",
-      "summary": "El deterioro de los riñones tras un infarto aumenta el riesgo de morir por una enfermedad cardíaca&nbsp;&nbsp;LaSexta",
-      "sources": [
-        {
-          "name": "LaSexta",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUUpiRUVTUFpMQWpfYjIzTVJud0lDTndDZV94bXVNM0JDR0M4U3RrTjlDb2huRHRfVVN1NHRtYWZWcGR6cnQ4ZjVWUW1UeDJ6OG50aHdzWVdaQ2NrRDl3QWwxOFZqQUdKSkxPYV9wakljdzZUZmpJT1MxdGt4OVlUVC0wQXBLaDBZMkNhTE1panZLb2NFRGxyQUZZNHBGUzlpdXB6Q3VMWUllUlp1VnVVVjRnNHZweWdJSjA4UVFvakNrYlJOTk9BcnpNN29rM05STGR1dUZUMzFFcmtRN2RPeW84VXBvdXYyNDEzT9IB7AFBVV95cUxNM1Z2cldoeklvVldHWGlvZ2p3bEFIRWwyeG43aTVDLWtTMVE5N2Y4RDQ3ZmxLWHo5Q05YZ1NEbjJwcEY0WnRnTERLZXBpRXJKUFBPSm9qa3N2MWJBeXZUSVJEeEtvdjRHbmszSHU1NEpfVnNWdU1vVFl4ekFudlZyLXh2Y3B6LUFJcUxueDIzQ0dwWU5Db1lxbFdPTEhXQUZVRHhwbnhkaVkzbXdLNWU4SGRLMG1QZDlzVWpJc19iR1VSMkFzSUxLR3czS1BscThPSkxTWnVLZFlRQ3VIUGRPWklQdDU1ckdNQjJyVA?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "209225875275",
-      "title": "Más allá de la dieta y el ejercicio: Por qué los vínculos sociales son importantes para la salud cardíaca - El Mundo CR",
-      "published": "2026-12-27T17:44:58+00:00",
-      "summary": "Más allá de la dieta y el ejercicio: Por qué los vínculos sociales son importantes para la salud cardíaca&nbsp;&nbsp;El Mundo CR",
-      "sources": [
-        {
-          "name": "El Mundo CR",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMW1RSm1qelZrVW5valo5b2tQeWpjaUdUMGYwV0paR0lJZHFVaTA2RGdPZUtWR2tQSkJaZWVzM3NJY2dlWmFvMC1oemdxN2RXQzJ0SHpfc09CZzBnc1Z6NTB1YXBvZEhETnVzdzNOak9WMXhocVJ2YWhXbXN6SENtaEZRdkphSFNnelE5LVBQMllBYmxhZW1iWnltTUcxTjRlZk84cm1GZDFFZnZqLWNLNlNkcVNCOFh6bHAyUERWZVVOczgzOGFDV21xcmdYMExN?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "d12786712060",
-      "title": "Por qué los vínculos sociales son importantes para la salud cardíaca - www.examedia.com.ar",
-      "published": "2026-12-27T15:39:15+00:00",
-      "summary": "Por qué los vínculos sociales son importantes para la salud cardíaca&nbsp;&nbsp;www.examedia.com.ar",
-      "sources": [
-        {
-          "name": "www.examedia.com.ar",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxZml2Vlg5RzFvUXhiVXVfQ2N5bEJjNzFrTWpiQXdzR1BBWFVYUmM2dERVb293NmxZa2pBaGVwMWFvQ1hlRWNaSUdfVkN6cmVXd3Q0OFRGRmQ0UWxXLXc?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "73d1cf297f90",
-      "title": "Café y colesterol: por qué la forma de prepararlo cambia sus riesgos - Infobae",
-      "published": "2026-12-27T07:00:00+00:00",
-      "summary": "Café y colesterol: por qué la forma de prepararlo cambia sus riesgos&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcXlMRnJKUV9JRS0zLUNfdm5IZkdLWEZsWENBLWhOMGRtbDdFb2lKTXpSR3VmMHR4Vm1UWktoc19YbjNwWDl3YXFfUi1ReER3dW5WSm9CVGV3RXctckI5TkNzOEF1NkZQcDYyVlJwM002RVVsU0lRanlSQWpLdVJVRzNwMGt4ZFB2TmMtemhFWDQ4UVJmdXdZeWxOQUR3bXZ3ZXpZU3J4ZGVqNkNXM080ZHh6QjHSAc8BQVVfeXFMUDRoM1U3R0h1QUJUR1N1QmkyYU1VSUVOd1VLZWk4ekNpY3UwaEJfQTI3U0xfbFN0TzRucGtObVdjNWIwYmxCX2JBRnlGTFp3UkkxZXNrMC0yTTBYN3FlcEE3SzRHUlRSOTcxOWx4MUZqMXRyZXlBQU94d3UyTGxnb0FGaXpUbzN3Q3Z3N1JTbmFIemNBczZCY2RqeUpPRWo1QkpHS2JWXzNEc0dRU1JLZGpGUGsxQk40ME1hOVZWMkdGTUpjSmhaaVJ3WlBHMDFF?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "1bc2d3837ec5",
-      "title": "¡LUTO EN LA TV! Muere querida participante de 'La Voz' a los 48 años durante una cirugía tras ser diagnosticada con grave enfermedad - El Popular",
-      "published": "2026-12-26T22:46:04+00:00",
-      "summary": "¡LUTO EN LA TV! Muere querida participante de 'La Voz' a los 48 años durante una cirugía tras ser diagnosticada con grave enfermedad&nbsp;&nbsp;El Popular",
-      "sources": [
-        {
-          "name": "El Popular",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMnVYeG5PLWhJVTk3MW56aDRqSHkwdWhvaXh2TUFrQzdIYWVDWWhXRmplWFMzS2UwaU5tRFBDSC16S2Y2aWE3a2RiQTNoV1d3RUM1Mmh4cVdUVVA5Um95dGhuTVllZ0VVMTJ3Qkl1Y0tNNS1pYTIxVWZoV1dVdVZtYmM5VVhmdnZ0TjJWU3YwSjNiUm5Dbm1HZVRxX2VRdUpWMzgtS3E2OFhmcjVrOVptUVoxclRmUVpwZmZUNGlReGtjdUxmMUcybEZQV0E5MXN2dzF5bHF3VHA2VnZDNHBjSlViSlNCTGR5QXNkNFA0SUxtOWZyTXBxS2xpQ3l1M1dRMUQ1cnluYktIamhxWXhxbNIBlgJBVV95cUxPRDVXZnRpUmdycU1vUFc3dFAwTmJSQmxSdEpvRVY3VnE3OFhxV1I1TV90c3lNaDk3MjU4bDZoeWRianNsZ3JBNDIxUnpVY3lsaVFtdXRqNlRtSkxnVEJJcGNQUXBreTRma1ZyVlBkWmM5WDNzQ0IycXJzZDFoZDhhdGRpU1d1N3NRUzJLdUlPSUk0RFRjTklVaXdWVUlLRFpWMm9IU0xVTGFjUjltU3RxQlozNWFKMlluWnQ5WGdnT0NqWEhjOHB2THhPcGdOOEFkNjcwa2FYcktaRlJXWFhuM0pXeExONHg5Rkh1c05Kc3dzbmJwVV9uSzRNT1VwbF90VVBTNTNZeFozUDdTVkRoZGtacy1Kdw?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "19c94f3cca8e",
-      "title": "Policías de Israel se fotografiaron junto a una anciana palestina inconsciente - Diario Popular",
-      "published": "2026-12-25T17:54:00+00:00",
-      "summary": "Policías de Israel se fotografiaron junto a una anciana palestina inconsciente&nbsp;&nbsp;Diario Popular",
-      "sources": [
-        {
-          "name": "Diario Popular",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkpxUE85SGowanoyYmpDbGtXOEpwWXRHQ19XVjFhQU9mZnlJczJlaUJ4ZFNPTnNOUUd4N3I1YU9uZ05WQU81ekktT1pIY0J6cS1fWGEtM3I4Rnl3MzRUNEtERzFVZFNQLXhwOHpJMkhMM1J2M2d6V2NiOGlPaHluSTR3Mmt3ZS1fNnVpVS1IQnlDTHFYZFlGS0dvS1MtWG91a05MaVgyNzgwODJMbHJKcWw3VjY2S05vS3NiaEh4Sy13WmVMSEwyNlhn0gHKAUFVX3lxTE1KSnFQTzlIajBqejJiakNsa1c4SnBZdEdDX1dWMWFBT2ZmeUlzMmVpQnhkU09Oc05RR3g3cjVhT25nTlZBTzV6SS1PWkhjQnpxLV9YYS0zcjhGeXczNFQ0S0RHMVVkU1AteHA4ekkySEwzUnYzZ3pXY2I4aU9oeW5JNHcya3dlLV82dWlVLUhCeUNMcVhkWUZLR29LUy1Yb3VrTkxpWDI3ODA4MkxsckpxbDdWNjZLTm9Lc2JoSHhLLXdaZUxITDI2WGc?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "642a18eb9411",
-      "title": "No importa la cantidad: el impacto del cigarrillo en la salud cardiovascular - Infobae",
-      "published": "2026-12-25T09:00:00+00:00",
-      "summary": "No importa la cantidad: el impacto del cigarrillo en la salud cardiovascular&nbsp;&nbsp;Infobae",
-      "sources": [
-        {
-          "name": "Infobae",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYV90TnFoTWFZX3ZMd3c1Nk9RS0xPUGFmTzNRTU1IUTVWeEN5LUhuWlFUSjAzWHdMS2F0TVRUZUZOQ3FKYWdXYXBYWE5XSTFVNW5JZmdzMlAxTmwtOUJQQTBGVWdpLTlNTXlnbnFwcU1yX1BuUDRyTXYyUzU0VDFiS0piUElXTXlMamVsYU5ham1ZUmxkajRyQndkLVk2TWNsMXpUanlhdGFVUUN6bFI5Q2wzZFZPaE5J0gHTAUFVX3lxTE4wZTZMNGtRUDJSMmFjbEd5TXdqbm5zRTVabFdPTDl4c3JhbE5kN29tU1JfVjZ2aUpBdWI0eEcydHRTQ3U2MGxvTGlOai1YTkJQZERzdDkzTjVwcTlwT1FmTWZZekIwZzhVNXZSRmh4S2Q5NVVMSjJJZHZQWHc4X0FhMFlkdWZYZERyLW1lV0N5dGtwMkFHR3V3NE1PODhxZjdOWDRNOHBFU1JZMnJIanlYVUE3dnNELURyM1UwcTVzYVlpdGZ0d2dsMFhQS1MzeEpaTDA?oc=5"
-        }
-      ],
-      "query": "enfermedad cardíaca"
-    },
-    {
-      "id": "b2059b04f011",
-      "title": "Los hospitales de Langreo y Mieres recortan su lista de espera quirúrgica - El Comercio",
-      "published": "2026-12-28T16:26:54+00:00",
-      "summary": "Los hospitales de Langreo y Mieres recortan su lista de espera quirúrgica&nbsp;&nbsp;El Comercio",
-      "sources": [
-        {
-          "name": "El Comercio",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa1VCQkdwbk56TTBpR3ZIU1llRW5ONVl0SjZzbjRxUllXTXFrVnFUOTNxZ3BZNklHbGtDYk93eHJaSlNROFpUZVV6M3Q4R1NkNzlzUUtQbnVhcFVycGNjTTBvZVREWXEzclY0RmxSRnZ1V09leHdFeVF3WWlhUVRxWG5ta0dZLTk4ZzhmbnhiOGpHNWZLR1duOFhMVXJObTBVZTBPZXVYejlHVDJYY2N0eWlFX05HYzNhZjRHc0I2UE1jTHMyODI3SjhPUllwSU5HS2RSYVhRUkJJdmPSAeABQVVfeXFMUE9xYU1YUzBnWU91RXF0WTJLcGVEOFBlUkwtSW1naUFwZVd6cEdzTDBoU2plSjVUdmc2a2dUc1plbnA3aEl5c2pxZHFqaFQwZ1J6dVdoajdmX2Z6cE53eEJjdlRMcnRlN01rUFJYcy1VTXgzd2FhTUl6MWFlc3d2bGZDNGxfNHVPTnVYZ3lFVWlZUnpzSzNiYkh2dGpuYmdnek02QjV0REc1QmlCSFdpcmplY3F6alBYLTZUQ01FZFdPR0kzTVhNS3U3eWpsSGg4Rms1YTktSUUwa25PcnB0Tk8?oc=5"
-        }
-      ],
-      "query": "enfermedad de Dupuytren"
     },
     {
       "id": "508bd0e300fe",

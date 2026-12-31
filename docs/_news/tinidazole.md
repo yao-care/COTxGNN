@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>29 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (29)
 
 ### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
 
@@ -331,16 +331,6 @@ Fuente: [新华网](https://news.google.com/rss/articles/CBMifEFVX3lxTE02ZEVlV0V
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [El Diario de Delicias](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWxxZ1cwQ1VZZ2t4ZWZ4MmJ0c2k4WjZXTk9qMWZNeVV6LVhPOC1wS0s3cjVZZ2lGNS03RzlBSEdBT2FGYXpvRXBRR1ctWmJzV1BKcF8xN3BSZlZtMUE0ZHdkaERSb3R0OEV5S0FYOVpEeENIcnA2b1RjYzlTTzdva09WOVRLeDBtMkdTZXR6VU9CWGM2VDVLbUVqTVBYN2JyeWVUWkZadENjdGoy0gGyAUFVX3lxTE9WVjZON0R3NmlvVmFlUGJTcVluQWc2cVFRLVpseHNXQmFzbTE4UklmZVZWd3JDVTdWQ19Dc1ZhOENnTm1MM1VHVklISFhwa1ZlQlVscUhWbjNhZXg2YThvSkVGYy1kdU9HejBHM3RPTDltWEtzTzh1dDNCRWJ5ZzJlcjFOa1hPREFOR3hBU1VYUHBkTnhib3hZaXNzdUxSby1UOS1IUlNWSnVwMjNqWlVIOHc?oc=5)
-
----
-
-### [Día Mundial del Sida 2026 se conmemora con el lema “Acabar con el sida comienza con el acceso - ADN Paraguayo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWNHc19UbkpmMW1McmcyVEZDODlqdVJNS2FORzR4YkR0MWFMMHU4VW5pR1ljZ1JZRm5RLWtadjBsYkZTZ1JFYXJ4bWdXUEo1SGYtMEpmOGEtSnJ0dnl3OVZuQmlIYXcxQ2cwdzZNcWVnbFRMZ3h0T3kwajkwODFhUjI5azlhZjVqVDF2dFpTTC14YVVDZ3ZldEN6ZTE3VzUtSnVFQ2Y5ZnBJQ3lDOHdydlN0dHFSZFpzeWZwTHREbHY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [ADN Paraguayo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWNHc19UbkpmMW1McmcyVEZDODlqdVJNS2FORzR4YkR0MWFMMHU4VW5pR1ljZ1JZRm5RLWtadjBsYkZTZ1JFYXJ4bWdXUEo1SGYtMEpmOGEtSnJ0dnl3OVZuQmlIYXcxQ2cwdzZNcWVnbFRMZ3h0T3kwajkwODFhUjI5azlhZjVqVDF2dFpTTC14YVVDZ3ZldEN6ZTE3VzUtSnVFQ2Y5ZnBJQ3lDOHdydlN0dHFSZFpzeWZwTHREbHY?oc=5)
 
 ---
 

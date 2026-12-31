@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ramipril?">
-<strong>Ramipril</strong> tiene actualmente <strong>14 noticias</strong> y 9 indicaciones predichas.
+<strong>Ramipril</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Ramipril con las úl
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (13)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -170,16 +170,6 @@ Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxT
 <span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
 
 Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQndjOWdEcWlqUXRVSlVUYXROZmRzZEtEUGhyOWJabDBkdFVPeFdzZER6bS1yaFdRQkw2WVM0YmlwWHZYUzBQOTlZVWIzTUhNdHFsaEZ6cVFiUk9JeU1ZYlBxUG5yRy1MX1cyZ2lKWTh5bUhUaDVjTUpKRFIwaU8tbWlEUFNIYWZHcXJ2UXZPOTFfdkprVU9HVEhQcEFyOEM1VloyT0ZCVEt5X3RDeVE?oc=5)
-
----
-
-### [La autopsia al policía atropellado por un periodista en Chaco reveló que murió por una hemorragia cerebral](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHIzdUNjaHdWRU5YZV9wTjVGQVRQSmcySzdpeTJXV19JeURtLXhFN3JvTV9ZdjMtb0kyYk1HSlJndUI4UG8tZ0NpdTFZOEllVVBfUk5GTjl3U21qWHRYRE5mUHBHZ1Fkb21lNnZJS093ZnFWaWplLWgzZUs2SF9SdXFCSXlvVU1KU2VNYmM3U0JhN0JWUlJTbUZYeHhXLVVsM1oyTnRqSndZc1BUdDJBR0RsY1FuWVVRd0Vqa3JrbWpFNXZ4UDF1a2N2TkQ0bldpNWptaTY3TDZDc09zZlpJYdIB9AFBVV95cUxNcmtLY0w3OUFkb1ptQktYVG1SSlQtZmR2bWNqR01ZMGNXd3AzY2p2LVRIU0JpWWVjb2NHQUxGWnZuMmpwVzZFSk5KZjBhYXVfU1ZrZWRZWVpLX3pRX1JCXzFGaExsZ1lBVDVBOUlqLXIxcTEwVDgxakQ0a0F0XzI3VHRhNE05VlV3TDE4X3NKb2V1MXN1ZzJUbDFvSXY1Z2pnT2dId3h2UVplbTV0a1h5UDkyR191eFkteEM5YVBoQ2c3Q0IzTnViUFZDRXVic0JKVXJFUXd0RldpWTd6N25DNHRGZF9jSjZZRzhJQkJ6T2M0WXhE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [TN](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHIzdUNjaHdWRU5YZV9wTjVGQVRQSmcySzdpeTJXV19JeURtLXhFN3JvTV9ZdjMtb0kyYk1HSlJndUI4UG8tZ0NpdTFZOEllVVBfUk5GTjl3U21qWHRYRE5mUHBHZ1Fkb21lNnZJS093ZnFWaWplLWgzZUs2SF9SdXFCSXlvVU1KU2VNYmM3U0JhN0JWUlJTbUZYeHhXLVVsM1oyTnRqSndZc1BUdDJBR0RsY1FuWVVRd0Vqa3JrbWpFNXZ4UDF1a2N2TkQ0bldpNWptaTY3TDZDc09zZlpJYdIB9AFBVV95cUxNcmtLY0w3OUFkb1ptQktYVG1SSlQtZmR2bWNqR01ZMGNXd3AzY2p2LVRIU0JpWWVjb2NHQUxGWnZuMmpwVzZFSk5KZjBhYXVfU1ZrZWRZWVpLX3pRX1JCXzFGaExsZ1lBVDVBOUlqLXIxcTEwVDgxakQ0a0F0XzI3VHRhNE05VlV3TDE4X3NKb2V1MXN1ZzJUbDFvSXY1Z2pnT2dId3h2UVplbTV0a1h5UDkyR191eFkteEM5YVBoQ2c3Q0IzTnViUFZDRXVic0JKVXJFUXd0RldpWTd6N25DNHRGZF9jSjZZRzhJQkJ6T2M0WXhE?oc=5)
 
 ---
 
