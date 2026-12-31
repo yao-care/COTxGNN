@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre trastorno bipolar (bipolar disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 5 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre trastorno bipolar (bipolar disorder). 6 noticias, 1 medicamentos relacionados."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre trastorno bipolar (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre trastorno bipolar (bipolar disorder)?">
-<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>5 noticias</strong> y 1 medicamentos relacionados.
+<strong>trastorno bipolar (bipolar disorder)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Esta página reúne las últimas noticias de salud sobre «trastorno bipolar» y
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
 
 ### [¡Trastorno bipolar! Conoce los síntomas, tratamiento y cómo apoyar a quien lo padece - Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMiowFBVV95cUxORktZZ0VmSkd2YzBGSmlWN0tES3RMM2x0dXBTdGFRUURIZThNSmlBOHRuVGVYYTg2RXZ0RE5ndWF4RXh1NWtfeDRnWVAwdV9scmhmaUJHM0NtZi1WTTFPQ25TT0g2U0N1NG9nemhfTjJ4b0YybjQ1V0JLM1pFcV9BXzJQWksza2dXNEZ3YXN1UE9vMVdvb2xRb1l4d1FPNld0aE1F?oc=5)
 
 2026-12-29
 
 Fuente: [Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMiowFBVV95cUxORktZZ0VmSkd2YzBGSmlWN0tES3RMM2x0dXBTdGFRUURIZThNSmlBOHRuVGVYYTg2RXZ0RE5ndWF4RXh1NWtfeDRnWVAwdV9scmhmaUJHM0NtZi1WTTFPQ25TT0g2U0N1NG9nemhfTjJ4b0YybjQ1V0JLM1pFcV9BXzJQWksza2dXNEZ3YXN1UE9vMVdvb2xRb1l4d1FPNld0aE1F?oc=5)
+
+---
+
+### [¡Trastorno bipolar! Conoce los síntomas, tratamiento y cómo apoyar a quien lo padece](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNk1CSmhiWHVtMFBHSEhEQVdCR1c2YWdDSG1zUW93NWtRa1dsbERiem5lU0ZFTlFBUkIyOGU0RzBGc1lWZUN2U09wT2dHZ2hiZ3E5WEkzOG9CZ21DYlJfdldCV0VIcUZCaHdSYWotdzBGM2FQanNmM2dRd1UxTVlxcHhCZWpwNXhFQVJrcURoZmpWRnY5a0NXamtaRWhWVEVucmpUTU1yQ0Y3cllGS0hzc29UTGNLZVgxbGJJT2Z3OXpEOFJSNXhGWGE2ODhadm03cjF4cHFGaVZRZ1pXczhsUnREUTJzTllnakhr?oc=5)
+
+2026-12-29
+
+Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNk1CSmhiWHVtMFBHSEhEQVdCR1c2YWdDSG1zUW93NWtRa1dsbERiem5lU0ZFTlFBUkIyOGU0RzBGc1lWZUN2U09wT2dHZ2hiZ3E5WEkzOG9CZ21DYlJfdldCV0VIcUZCaHdSYWotdzBGM2FQanNmM2dRd1UxTVlxcHhCZWpwNXhFQVJrcURoZmpWRnY5a0NXamtaRWhWVEVucmpUTU1yQ0Y3cllGS0hzc29UTGNLZVgxbGJJT2Z3OXpEOFJSNXhGWGE2ODhadm03cjF4cHFGaVZRZ1pXczhsUnREUTJzTllnakhr?oc=5)
 
 ---
 

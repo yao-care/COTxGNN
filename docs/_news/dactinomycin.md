@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dactinomycin. 4 indicaciones predichas."
 permalink: /news/dactinomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Dactinomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dactinomycin?">
-<strong>Dactinomycin</strong> tiene actualmente <strong>15 noticias</strong> y 4 indicaciones predichas.
+<strong>Dactinomycin</strong> tiene actualmente <strong>16 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Esta página combina las indicaciones predichas por IA para Dactinomycin con las
 <p><a href="{{ '/drugs/dactinomycin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (16)
+
+### [Un robot permite extirpar tumores de cabeza y cuello a través de la boca sin necesidad de cirugía abierta - Antena 3 Noticias](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYnRKZWFNYXQtNVp1THR6bnJ2VnVqaG1MbWxxNTRFSEYtX2ZkQjUtNklKcVFFcWtnLVpfSGM3cWMtdGlPRzlrOGRtTkc3Q0ItQjhmQXgycDVnOWNTTEJia3ZkbHFlMEFnd1R2TVZCa2VYREt0MVRydVR0Vi0wNXRuVnVTd09WN1h3MDN5c3JrQ0l2SVBkQjJOQmRjaHRQbng0aVM3TEtudk10NG5aLWJyMDZoT1NDcDNBREtGRHM5dHpreEVFSTZuTHRRcERHbzV4bGMyTUtaNzNvTGtldkpkZ09yMXJPY1lwZ3hWVXUyc3DSAfABQVVfeXFMUGdBZ0R2aDYzSkJMR2tmTGlLN1dRd2E0Q2JmVm40QUwwME44aWRmd0pRTzh3a2RYTjFSNDZyRlFQWTBKd1dVck55djBES0JURTZFbHZnVnN6aHdaQWxoRk8zamZEazZfTWFYQWFqNUZYOEtOMUV4djRNOW84VXBJbi1fb2xFMm9QT2dmb0laTEZZLXhGVGVWclF2aUZyNGw0dDhIbFA5bTlkb1VrZkNwclRrbjR6NlBJZkpOUF9JbmpPMGpfWW4xRjBrcE1NTjd0YnM5c184ci12a0Y5Z2R1UjM5WUxseEpQWGU1MGFvVlAw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumores de cabeza y cuello</span>
+
+<span class="news-basis">Relación: “tumores de cabeza y cuello” → indicación predicha «Cáncer de cabeza y cuello (head and neck cancer)» (L5)</span>
+
+Fuente: [Antena 3 Noticias](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYnRKZWFNYXQtNVp1THR6bnJ2VnVqaG1MbWxxNTRFSEYtX2ZkQjUtNklKcVFFcWtnLVpfSGM3cWMtdGlPRzlrOGRtTkc3Q0ItQjhmQXgycDVnOWNTTEJia3ZkbHFlMEFnd1R2TVZCa2VYREt0MVRydVR0Vi0wNXRuVnVTd09WN1h3MDN5c3JrQ0l2SVBkQjJOQmRjaHRQbng0aVM3TEtudk10NG5aLWJyMDZoT1NDcDNBREtGRHM5dHpreEVFSTZuTHRRcERHbzV4bGMyTUtaNzNvTGtldkpkZ09yMXJPY1lwZ3hWVXUyc3DSAfABQVVfeXFMUGdBZ0R2aDYzSkJMR2tmTGlLN1dRd2E0Q2JmVm40QUwwME44aWRmd0pRTzh3a2RYTjFSNDZyRlFQWTBKd1dVck55djBES0JURTZFbHZnVnN6aHdaQWxoRk8zamZEazZfTWFYQWFqNUZYOEtOMUV4djRNOW84VXBJbi1fb2xFMm9QT2dmb0laTEZZLXhGVGVWclF2aUZyNGw0dDhIbFA5bTlkb1VrZkNwclRrbjR6NlBJZkpOUF9JbmpPMGpfWW4xRjBrcE1NTjd0YnM5c184ci12a0Y5Z2R1UjM5WUxseEpQWGU1MGFvVlAw?oc=5)
+
+---
 
 ### [Cirugía robótica en España permite operar por la boca tumores de cabeza y cuello de difícil acceso - Noticias Venevisión](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOEV3WlFrYzZ5bmZPTmpkZGo2Y3JBcmRJU0FuRVdoRTJlRWRSb0tGRUhUcVptUU1hVUVzTVo4dTdpOWFvTFlwdDROYmZ2c2s5Z2swZFNJM0xpMzVDaXRXZDhBbloyc29ha0c2aEhhWGpCQmNlLVY5Yk80akh2c0pBWXhBb2tkZHJ0Q1VPVVNmS3pMVzFXRVZoZEZBXzJZRk5abDRDVDNMWjg3VnZhS3Z0RjVTVHZBUVZjY3N6enZSMGZwS0FWcVpGS0hiMFVHVHUyRFNubS1uMVYyeU84?oc=5)
 

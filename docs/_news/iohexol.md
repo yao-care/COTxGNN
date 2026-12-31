@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Iohexol. 2 indicaciones predichas."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Iohexol
@@ -193,6 +193,16 @@ Fuente: [El Comercio Perú](https://news.google.com/rss/articles/CBMilwJBVV95cUx
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZjlWV0xlQllMSlNqNXVYY1lJTkh5TFZVM2ZpbnVEQVl0SG9oU042NFNXVEdtNDdPRXhiZXFZVU5OX1RtZVhGS0RTRjRQRWpBTGdURG01M3d0X1o5X1dicFF2dFNscHVKUVlseXBua3ZGSmZwbjlDdnZja2tTRFd4RU0teEdOeVZTcXhMMUxYT2lYa05RZGhGOWlwSHFTRVgzZE94YWZMQlFKZVFDOUg1bWlOY1VjQ1R0VHdQS0VtdU9VRXNOS3NMV1kxbGQ3eGRPYnZPQdIB7wFBVV95cUxQVEhvdzZLRFlnS0RJRlI4anRuT2Q4UlpFZmd3RUZ4SEU0Tzh5bDFCYUo2WTBsSGxRSTlDUThXaDI3WlBmbGM2OHNNNzhfZlUzeUl6aDNtSnloMTZWLS1TdU5IaUlPRHlENWJQdkRXODNDMlYtMzNHNWVHbktSSUozS21TSUdScTJ3RU1IWGxadHhhT0IwWjRPclJtcUcyeXdlM0pfRzRPckVrcVVlZzE4Mkd3N3gtbnRVX3pZQlN6anQ5UkRSdDV3UWN5eEcxQi1iV18tSEdKQWRxcG9nR0xjaU83VE5Qa1NmT0hTTDFTYw?oc=5)
+
+---
+
+### [¿Más ansiedad, irritabilidad y hasta depresión? Así afecta el calor extremo a tu salud mental - Perú 21](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkZjRlJPSXRiMVNfTkhLTWhydDBxWkhIQ2hUb3JnUnlUOHFUU1c2SWx5TFlHR2Z2bmZXUnRiSmIyUFJoWmpUcHN1VDdGS011a0g2dUVJdHQwanE2ekZnV1VJRWpxYXA2TzZhcEY5S0pKYldhb0M3NXlVcktKeTA0Q0NmZ3p0ODllU3B4N2pLamh1UmppQ1FfOVk1VmRaeUZzT3ZkU05hMFdMaUFJMHhmSXZR?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Perú 21](https://news.google.com/rss/articles/CBMisgFBVV95cUxPSkZjRlJPSXRiMVNfTkhLTWhydDBxWkhIQ2hUb3JnUnlUOHFUU1c2SWx5TFlHR2Z2bmZXUnRiSmIyUFJoWmpUcHN1VDdGS011a0g2dUVJdHQwanE2ekZnV1VJRWpxYXA2TzZhcEY5S0pKYldhb0M3NXlVcktKeTA0Q0NmZ3p0ODllU3B4N2pLamh1UmppQ1FfOVk1VmRaeUZzT3ZkU05hMFdMaUFJMHhmSXZR?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ Fuente: [www.caib.es](https://news.google.com/rss/articles/CBMiogJBVV95cUxNWUl5U
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY3lBeHBQcHc2S1plczZ4R3BRLTVRR3owa1B0VTctWEVUbjgtZDdSclJsMDR3NmxhbHdPSENuVGltUi1vdFNETDhPeWphdzhzV2JwNkJEU0daQm5sNW9xMDVLNU51eE1CZVYxRjBhNGFuR3FlckRjd2Z0czhLTnpvUXJxVC0wMEtQMWpJNndtZ2R5NjJOSGRQUkRmU21jQTJ2S2ZvdnBSSkJUNXZ3dDVwSzJwNWdnbmpxWFBXcFdrU0RDQmJ0V21yXzdHX1VNSi14QkdONXNabVVyRV84b2hTcFEwMWRMaDR6MzhEa3hqMVRIV3dhU0pLOWxCRdIBjwJBVV95cUxOcjQydXBTZUtKZF82bnVGWjBQYkFwLVQ2Z3ZRUzhuRXdSVDFmS3lwOVJ6bEp6cU9TN3dlcVhCbi1FYWpkVVlEMzE2T1lfcjJObnE4bGRuZlFDLVBFOFRTX0JzdzI3MnY0Rkx1X2MxOFlRWldfeDNTRW0yeUVzSUxnM2M1bDAwQnNVcGJ5RmxZTGNJbVpuLWRrWjZPOWloZFB4NlVJZTZPQUtCTVN6OWtna2tzWC1wX29Jb2d3bGUyWTdVV0FtUmNROXJtamozdmJ2VVJvRURhRGk3QXB3VEtNOGdHTXY5NEdRNE9GeHhRYWI4WTB0WUs1MC1xclMydHJKVE0wX1AxU0hWQW1laTlz?oc=5)
-
----
-
-### [La terapia somática propone atender al cuerpo para reducir la ansiedad](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUllUa3ZybEVuVHpiZTNBMGw2T3RHWEZxcF9qTFFYUEs2YXJhZlZFLXhpdHVHUDlEOC0xcXVSSFNGY3d2eWxZNW4yWVl0R0NpXzhBVjBpRU1QakFSVkpZMWRBQTE2N3NnamNuNy1LSHViU3JkSGhTTzNhVXZrYVFmWm91eHN0UG96NTVtTkhHTFM1VTg3cDljX0RpZGNoQXJrZU9FVnU4R0xFNk5xdXZENkF30gHMAUFVX3lxTE45djUybW1zZUFtcmhIT2FDMzRyWHhNV20tMkxUMFp6NkhsSTk2Nm4yTWlCRXVfTFQ0VkpfVnRHMGJfU0pmS21vdTlHYU5FVGZudWtCRTk1OGlBNTVrRWZXLXQxM2pGd1NYTlJBMGRqOHNYUWZQRlowLTFEUFJndmNyQlpCX0NKdUotSFpJR00weUw4WF9IVXZCc2x6dGstVzM5ZXhrcElUSVhMOWNNbUxDOUgwTTNHUlFvaUU3UERGaS03UWJjejZ5cGNzVw?oc=5)
-
-2026-12-21 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUllUa3ZybEVuVHpiZTNBMGw2T3RHWEZxcF9qTFFYUEs2YXJhZlZFLXhpdHVHUDlEOC0xcXVSSFNGY3d2eWxZNW4yWVl0R0NpXzhBVjBpRU1QakFSVkpZMWRBQTE2N3NnamNuNy1LSHViU3JkSGhTTzNhVXZrYVFmWm91eHN0UG96NTVtTkhHTFM1VTg3cDljX0RpZGNoQXJrZU9FVnU4R0xFNk5xdXZENkF30gHMAUFVX3lxTE45djUybW1zZUFtcmhIT2FDMzRyWHhNV20tMkxUMFp6NkhsSTk2Nm4yTWlCRXVfTFQ0VkpfVnRHMGJfU0pmS21vdTlHYU5FVGZudWtCRTk1OGlBNTVrRWZXLXQxM2pGd1NYTlJBMGRqOHNYUWZQRlowLTFEUFJndmNyQlpCX0NKdUotSFpJR00weUw4WF9IVXZCc2x6dGstVzM5ZXhrcElUSVhMOWNNbUxDOUgwTTNHUlFvaUU3UERGaS03UWJjejZ5cGNzVw?oc=5)
 
 ---
 

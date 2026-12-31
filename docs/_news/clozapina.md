@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clozapina. 9 indicaciones predichas."
 permalink: /news/clozapina/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Clozapina
@@ -60,6 +60,16 @@ Fuente: [Meridiano.mx](https://news.google.com/rss/articles/CBMingFBVV95cUxNbXJ1
 <span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
 
 Fuente: [Yahoo en Español Vida y Estilo](https://news.google.com/rss/articles/CBMiowFBVV95cUxORktZZ0VmSkd2YzBGSmlWN0tES3RMM2x0dXBTdGFRUURIZThNSmlBOHRuVGVYYTg2RXZ0RE5ndWF4RXh1NWtfeDRnWVAwdV9scmhmaUJHM0NtZi1WTTFPQ25TT0g2U0N1NG9nemhfTjJ4b0YybjQ1V0JLM1pFcV9BXzJQWksza2dXNEZ3YXN1UE9vMVdvb2xRb1l4d1FPNld0aE1F?oc=5)
+
+---
+
+### [¡Trastorno bipolar! Conoce los síntomas, tratamiento y cómo apoyar a quien lo padece](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNk1CSmhiWHVtMFBHSEhEQVdCR1c2YWdDSG1zUW93NWtRa1dsbERiem5lU0ZFTlFBUkIyOGU0RzBGc1lWZUN2U09wT2dHZ2hiZ3E5WEkzOG9CZ21DYlJfdldCV0VIcUZCaHdSYWotdzBGM2FQanNmM2dRd1UxTVlxcHhCZWpwNXhFQVJrcURoZmpWRnY5a0NXamtaRWhWVEVucmpUTU1yQ0Y3cllGS0hzc29UTGNLZVgxbGJJT2Z3OXpEOFJSNXhGWGE2ODhadm03cjF4cHFGaVZRZ1pXczhsUnREUTJzTllnakhr?oc=5)
+
+2026-12-29 <span class="news-indication-tag">trastorno bipolar</span>
+
+<span class="news-basis">Relación: “trastorno bipolar” → indicación predicha «bipolar disorder» (L5)</span>
+
+Fuente: [Telemundo](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNk1CSmhiWHVtMFBHSEhEQVdCR1c2YWdDSG1zUW93NWtRa1dsbERiem5lU0ZFTlFBUkIyOGU0RzBGc1lWZUN2U09wT2dHZ2hiZ3E5WEkzOG9CZ21DYlJfdldCV0VIcUZCaHdSYWotdzBGM2FQanNmM2dRd1UxTVlxcHhCZWpwNXhFQVJrcURoZmpWRnY5a0NXamtaRWhWVEVucmpUTU1yQ0Y3cllGS0hzc29UTGNLZVgxbGJJT2Z3OXpEOFJSNXhGWGE2ODhadm03cjF4cHFGaVZRZ1pXczhsUnREUTJzTllnakhr?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [Diario de Chiapas](https://news.google.com/rss/articles/CBMigAFBVV95cUx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
 
 Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
-
----
-
-### [Los estudiantes acercan el conocimiento sobre el TDAH a los jóvenes.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «attention deficit-hyperactivity disorder» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
 
 ---
 

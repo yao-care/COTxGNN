@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Moxifloxacin. 9 indicaciones predichas."
 permalink: /news/moxifloxacin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Moxifloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Moxifloxacin?">
-<strong>Moxifloxacin</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Moxifloxacin</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Moxifloxacin con las
 <p><a href="{{ '/drugs/moxifloxacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (9)
+
+### [Se inaugura en Sana'a la primera conferencia científica sobre tumores hematológicos y linfomatosos - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LWUk1V0llc2VLS3Q1SzR2Vjh5OGNrYWxEQzZBN0Q1U2pudU1LSUd2ZUd0clVVUmJSRjBoaEZ6azlrd0NSU0ZNb2JqNGJkNm8?oc=5)
+
+2026-12-30 <span class="news-indication-tag">tumores hematológicos</span>
+
+<span class="news-basis">Relación: “tumores hematológicos” → indicación predicha «hematopoietic and lymphoid system neoplasm» (L5)</span>
+
+Fuente: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LWUk1V0llc2VLS3Q1SzR2Vjh5OGNrYWxEQzZBN0Q1U2pudU1LSUd2ZUd0clVVUmJSRjBoaEZ6azlrd0NSU0ZNb2JqNGJkNm8?oc=5)
+
+---
 
 ### [Combinación genética en células NK vinculada a mayor supervivencia en cáncer hematológico - Diario en Positivo](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRnUyb09reHo2eTBCV0FZRTc2NDB3cW5CNkxER2lJajVhUy1OVXowZUJvbkNWVU11MkhhOTJETlRHSzhwVzFUbWFpMU5VR3g4SkkxLW9mdWRCamc2TnFZeUQ5ODNiVVoxN1JwTndCcjJaUUVkcnJFVkNpUVFWTWFxNG5mSHBzRURzMDV4aFlOZlJUaUJOT3dFQ0NaWDdmZUtqZnZhUHpER2FHVWJGUEVIcFFWdXYzWkFMYlJGZkF1REd4T3VoeWJvSjFBYnN5YVBaclczTU5OQ3psbUw2MUZUelNEbEVxQdIB6wFBVV95cUxOODRpNGtxUU53NnZXMnZnYnNHMWttQnBaUGRuMlJEbEZIalRuY0taZjZRVVBMYlBCMDlKaTFocW5Hb1RXUEVEMVplekVLcUlaNVhkRThxVWo3S0xYZUx5YmZBZHBBNXBFc2R6R2lmOEhvb0FiOGV2ZEI5cjdzN0o3OXlMMXhKSHFqOHJodTBYQ2lBN0ZJSnowMTZ6cEx3bUZQd2hnWV9ZQjUyN1pFQlNYRmFFZFZQWlJZUTJsaE1adTNPWWdXd1pkUHd1cGRlVkJKZEJRTTk0M1hRNEJ2cHNMYTlPaXZxSkxGVndv?oc=5)
 
