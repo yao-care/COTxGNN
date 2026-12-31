@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Epinephrine. 3 indicaciones predichas."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Epinephrine?">
-<strong>Epinephrine</strong> tiene actualmente <strong>27 noticias</strong> y 3 indicaciones predichas.
+<strong>Epinephrine</strong> tiene actualmente <strong>29 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ Esta página combina las indicaciones predichas por IA para Epinephrine con las 
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (29)
+
+### [La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+2026-12-30 <span class="news-indication-tag">enfermedad pulmonar obstructiva crónica</span>
+
+<span class="news-basis">Relación: “enfermedad pulmonar obstructiva crónica” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+---
+
+### [EPOC: falta de aire, tos persistente y flema, señales de alerta que no deben ignorarse - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaTYwMVlDNzUtMmJuTUdmZnJFTTQ5S0dkZnlQU0R6UGNjMGdKUmxqcGYtM3BfdGZrbFQzVnZ6QUFDQnRXUWQwOUZ2a2ljdzZOUEhISWpFZ2xEOEQ4YV9GQ3dwUkFPNTNGeTd5SGhJUzBfeGtVLUszdTRjWGFudTZ0cFZ1eFR6bmJKZFRSZzVzRUNHRVFMelB1S01rVXNmd3k0Rjd3OGRrR3ZPTlBjaWUwdkJhaWFWM2RydGZ3dWg1NS1pX2Q3b01odm5paFR5V1dLQnRSR0tYcm9MYmfSAeABQVVfeXFMTU5INWhkNTRTNEc3NTBvTmFsb1FBWTJNcmp4a0NMN2J3S0JmUjBnb09SU1JmTDNvQlVXaHNVbUc0M2NHTTlDQWVEU2xyOG5NVkpDemFOSjBsQ3ZfMHZITkhvSFFiOHcxc1BYcEd2aF9VZTEtaGo1Q1NiUVlYOUlaZ25XYkFYR094S3h1SjdMZjA1WUNkMUhhY2pvRjlFZ2xBSmkycGxJYUc2NjlQd3hqekF2VlBfemF5V0duNWs3cnBueHFNVTR5RE9OS09NMHhtdEFZeDVGWnU1OElncm9TZ1o?oc=5)
+
+2026-12-26 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaTYwMVlDNzUtMmJuTUdmZnJFTTQ5S0dkZnlQU0R6UGNjMGdKUmxqcGYtM3BfdGZrbFQzVnZ6QUFDQnRXUWQwOUZ2a2ljdzZOUEhISWpFZ2xEOEQ4YV9GQ3dwUkFPNTNGeTd5SGhJUzBfeGtVLUszdTRjWGFudTZ0cFZ1eFR6bmJKZFRSZzVzRUNHRVFMelB1S01rVXNmd3k0Rjd3OGRrR3ZPTlBjaWUwdkJhaWFWM2RydGZ3dWg1NS1pX2Q3b01odm5paFR5V1dLQnRSR0tYcm9MYmfSAeABQVVfeXFMTU5INWhkNTRTNEc3NTBvTmFsb1FBWTJNcmp4a0NMN2J3S0JmUjBnb09SU1JmTDNvQlVXaHNVbUc0M2NHTTlDQWVEU2xyOG5NVkpDemFOSjBsQ3ZfMHZITkhvSFFiOHcxc1BYcEd2aF9VZTEtaGo1Q1NiUVlYOUlaZ25XYkFYR094S3h1SjdMZjA1WUNkMUhhY2pvRjlFZ2xBSmkycGxJYUc2NjlQd3hqekF2VlBfemF5V0duNWs3cnBueHFNVTR5RE9OS09NMHhtdEFZeDVGWnU1OElncm9TZ1o?oc=5)
+
+---
 
 ### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
 

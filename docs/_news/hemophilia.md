@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (8)
+
+### [El Gobierno Nacional adquiere medicamento especializado para sostener el tratamiento de pacientes con hemofilia en El Oro – Ministerio de Salud Pública - Ministerio de Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTdGSXBrZW1vRTFWV0d5M1pfVnVERGdVaFZ0c0w4S3BJR2luSUdEbU5sRUlOTGh3dkNXT3BFaDNZWnpjNUhFTGkzTEd3MmxlUDlFR3FTUlhVRjduc3ZUSUNONk1McWxHM1Y2cnRPRExNLVVmSU41aTYwbU9naHM4TzE0OEk5SVdScFV5SHdKMnMzNU1Ea29WZXV4dkk2V0RJdFRJeFlOOFIwdUpYcU1vMjVhV3BMWDItbU45OG1qMGRvMDRHNjcxem5ESXBod0pIXzFiaHJzNWJxSGFVREJNWg?oc=5)
+
+2026-12-30
+
+Fuente: [Ministerio de Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTdGSXBrZW1vRTFWV0d5M1pfVnVERGdVaFZ0c0w4S3BJR2luSUdEbU5sRUlOTGh3dkNXT3BFaDNZWnpjNUhFTGkzTEd3MmxlUDlFR3FTUlhVRjduc3ZUSUNONk1McWxHM1Y2cnRPRExNLVVmSU41aTYwbU9naHM4TzE0OEk5SVdScFV5SHdKMnMzNU1Ea29WZXV4dkk2V0RJdFRJeFlOOFIwdUpYcU1vMjVhV3BMWDItbU45OG1qMGRvMDRHNjcxem5ESXBod0pIXzFiaHJzNWJxSGFVREJNWg?oc=5)
+
+---
 
 ### [El Hospital General Teófilo Dávila recibirá medicamento para pacientes con hemofilia - Edición Médica](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQmlJd3FZR0o2dXM2alhmQnVoODg5WEpfR0RscGRwMmhSbkJ2SVdWVk1tSHIzbGJEOUYxRzRhLUpnVGt0Nl9JR2NpeDZEN1hpZDBUTDhyNENZWmx5dnJxSFdXcXRPdERILTVlSTl0YkZWbV9DdzFiRFhZQWJDYlk3MFI0ejZBRXVCTFRhUmRGZUw2X0VwMEkzYkU1QUpaSGF1TFZEQzl5ZnhOSmJMMEpScDdmMjBWQTFPOG0wcnJFc0w5Y296SEh0OFJGSDE5LUpuT2VJUHBJWUN6c0gwNkhSWUFuNjJoYnJVdU9IOTI4S1o?oc=5)
 

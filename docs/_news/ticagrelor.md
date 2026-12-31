@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ticagrelor. 9 indicaciones predichas."
 permalink: /news/ticagrelor/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Ticagrelor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>6 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">enfermedad tromboembólica</span> <span class="news-indication-tag">enfermedad tromboembólica venosa</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica venosa” → indicación predicha «venous thromboembolism» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+---
 
 ### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
 

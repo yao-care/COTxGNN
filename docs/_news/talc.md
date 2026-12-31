@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Talc. 10 indicaciones predichas."
 permalink: /news/talc/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Talc
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Talc?">
-<strong>Talc</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Talc</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ Esta página combina las indicaciones predichas por IA para Talc con las última
 <p><a href="{{ '/drugs/talc/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (35)
+
+### [Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un especialista - La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxObElpU2xFdHJhaHJCWjdiODU3WUNqaGFYWW54LUh5djNhSGw3TG8tOEpyUVhfYUJ2YmVmNG1pT0JyLWE0S0hlRlpZWV85aFBxY09UVGU4NnlqWXhqNGVFcDZXLTZTMVpyR3FWU0tzNWJTRWZVWllHRlc2bHJFOWlGbG9qNXdqVkxVWVg1Zkd5eEQ2c29TejRqVktKLVB6VDg1NmVuX09MZkxOeDRid2ZXdENyclNVdkcxQ2Y4dW5WSUg1aURDLVptTk5ENGlHSVpiejNDaW5WQmdCTDFyMnlwdl9Pbw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxObElpU2xFdHJhaHJCWjdiODU3WUNqaGFYWW54LUh5djNhSGw3TG8tOEpyUVhfYUJ2YmVmNG1pT0JyLWE0S0hlRlpZWV85aFBxY09UVGU4NnlqWXhqNGVFcDZXLTZTMVpyR3FWU0tzNWJTRWZVWllHRlc2bHJFOWlGbG9qNXdqVkxVWVg1Zkd5eEQ2c29TejRqVktKLVB6VDg1NmVuX09MZkxOeDRid2ZXdENyclNVdkcxQ2Y4dW5WSUg1aURDLVptTk5ENGlHSVpiejNDaW5WQmdCTDFyMnlwdl9Pbw?oc=5)
+
+---
+
+### [Fibromialgia: IOMA deberá dar cobertura total, pero falta definir cómo se aplicará](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHFHVVVrZHJUaHk1WlQ3RFZvYzJfMHFIRlhYTldwYlg4aTIwaHdCV1dNQV9Md284VUlKUFdYMmRxbGFQTFlDLUdXVjkyRV96ME1zQW5vZFEyMTFBQWRqRldaNGFWLXlXVWRxWDk0NzhtQkZ6V0QtWm15TjA3SnNNRWo3ZC04VzVJZ3ZnX3cyamNFaTF5X0dnVFF2TDdnMkkzdm1rdXdjUXFtcTBpakJJWmh6aXRCNFBWSC14b2lNOUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Infobonaerenses](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHFHVVVrZHJUaHk1WlQ3RFZvYzJfMHFIRlhYTldwYlg4aTIwaHdCV1dNQV9Md284VUlKUFdYMmRxbGFQTFlDLUdXVjkyRV96ME1zQW5vZFEyMTFBQWRqRldaNGFWLXlXVWRxWDk0NzhtQkZ6V0QtWm15TjA3SnNNRWo3ZC04VzVJZ3ZnX3cyamNFaTF5X0dnVFF2TDdnMkkzdm1rdXdjUXFtcTBpakJJWmh6aXRCNFBWSC14b2lNOUE?oc=5)
+
+---
+
+### [Fibromialgia: IOMA deberá cubrirla, pero falta definir con qué pautas - El Argentino Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNThIYy02cUdTekUwY3MzU2ZXQUQ1dVM2U3ZXNmNEUmpuUFBqZTRDSjd0TEZFVHpZbVBfem1KVGtvN05LOE1WOUF1TVZ2UjJWZFA5VzN3bk04TjJYLXNIRU52VmFBLTNFM0dSZGNDdGROc1JEMlJNZ3BpUmJQTXF4cGVxcXJBYWlEZmtIckRkVTRaZ05aTFVLYkZGTDhPYTR3MnhUN3FJVVZQdm5lanRCcndUalEySVpiUkZza21RX0pyUDA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [El Argentino Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNThIYy02cUdTekUwY3MzU2ZXQUQ1dVM2U3ZXNmNEUmpuUFBqZTRDSjd0TEZFVHpZbVBfem1KVGtvN05LOE1WOUF1TVZ2UjJWZFA5VzN3bk04TjJYLXNIRU52VmFBLTNFM0dSZGNDdGROc1JEMlJNZ3BpUmJQTXF4cGVxcXJBYWlEZmtIckRkVTRaZ05aTFVLYkZGTDhPYTR3MnhUN3FJVVZQdm5lanRCcndUalEySVpiUkZza21RX0pyUDA?oc=5)
+
+---
+
+### [La fibromialgia afecta más a las mujeres, explica un especialista - Medios AZ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmduOHpZWVRhZnFJaUZFNDFZUDQ1ZTdxMjJjVE5tNEk5Z3BxTERGX2NGc3VhTnRWZ2NZSVRGVWlpMlFaaENxNDBOREJQU2VZWXJoVTdHVGswa0hVbE5HZTdwaWxkSV8wRWQ0U3k3Qk40X0NWVEJTR3NkWmtMNlFHTFdfZHR0NGNsNksxLWtnU1kwNmRkSEpnSXhZVEZEZkk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Medios AZ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmduOHpZWVRhZnFJaUZFNDFZUDQ1ZTdxMjJjVE5tNEk5Z3BxTERGX2NGc3VhTnRWZ2NZSVRGVWlpMlFaaENxNDBOREJQU2VZWXJoVTdHVGswa0hVbE5HZTdwaWxkSV8wRWQ0U3k3Qk40X0NWVEJTR3NkWmtMNlFHTFdfZHR0NGNsNksxLWtnU1kwNmRkSEpnSXhZVEZEZkk?oc=5)
+
+---
+
+### [Fatiga crónica y fibromialgia: IOMA deberá dar cobertura total](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjF1MjFVcWNISjQ0QVRyVUU3YUo3cEdpYXpISndtQk5nVlJ1VTZ4T0NyQ0RmUk9WOFJhWHR2WDBzUEl2UVd5bGlZcDY2MlRDMWFFMTRHSnQwNWRNbWFrWFBqRVBOT1pDZldUSEhNdjVWaFBLTXpZYjNfNHE5djVRWHY5NmRRRUFCdVFtQ1drVmdqbURUUlhheWh2aS03YlpjaDhhUHV1UEN6Ty0tOGpTelhkd9IBuAFBVV95cUxQeXpxSHVCclJ2TkgyaE1vSEFJUjJWeWRRakx1UUlac2dGOGVucE9QRk9uNy14VVBTRkxIVnVfMkhNUUxlZDZtZ1dLLXpfbkQ4ZFZZZ2I2WWlKUXltX1VSNU9BMGJOcjJ6Uzc3aTZJR1czSFg3ZWU0MkZpR2haSTVTbDVWbU9Rank4OUZNV3l2cV83dkZRTDh3OWc5cHFBNEpvVHp0anVlUDlTcXhHYmZkMHRtRXExRnVl?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Ambito](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjF1MjFVcWNISjQ0QVRyVUU3YUo3cEdpYXpISndtQk5nVlJ1VTZ4T0NyQ0RmUk9WOFJhWHR2WDBzUEl2UVd5bGlZcDY2MlRDMWFFMTRHSnQwNWRNbWFrWFBqRVBOT1pDZldUSEhNdjVWaFBLTXpZYjNfNHE5djVRWHY5NmRRRUFCdVFtQ1drVmdqbURUUlhheWh2aS03YlpjaDhhUHV1UEN6Ty0tOGpTelhkd9IBuAFBVV95cUxQeXpxSHVCclJ2TkgyaE1vSEFJUjJWeWRRakx1UUlac2dGOGVucE9QRk9uNy14VVBTRkxIVnVfMkhNUUxlZDZtZ1dLLXpfbkQ4ZFZZZ2I2WWlKUXltX1VSNU9BMGJOcjJ6Uzc3aTZJR1czSFg3ZWU0MkZpR2haSTVTbDVWbU9Rank4OUZNV3l2cV83dkZRTDh3OWc5cHFBNEpvVHp0anVlUDlTcXhHYmZkMHRtRXExRnVl?oc=5)
+
+---
+
+### [La fibromialgia en Jerez: AFIJE culmina el año con mejoras en fisioterapia, psicología y empoderamiento femenino - Diario de Jerez](https://news.google.com/rss/articles/CBMirAFBVV95cUxNalREcDV4SGIydUlFbzJrdzVHR3pFS2ZHRFBPZl9DSkdRTG10V3F1VEFxUmUwZGNoeC1PYmFUa3pNTGQxdDVhM2F1TzRXWnMtTnhucHJBMklPQWplRm5vT2pDSXVSRG85S0hmY3lDRm1mRW52U0U5ektEa0xqTnBLR0gycUg1dzRaN3RFaGxtYllOZ29IUmxOZnB5Nk5OdWxNOWs2UXdFcTFqUk1k0gGyAUFVX3lxTFBBb2FPVENVME01UE84RGhnaS1XZHZxbzh4WlJxV0tpSlc0VW8zbjEzUWtCQmhxcllhRFR4U3JoaVBWd2ZNTVFkVGx1NGhLbGdBandEaXk5RnpwaGF0TVBwUFlTbmJHajFvTnRJZVlKUTZaZ0pPQ0JPQm45a1VodzRxT3ZjaHV4Z1lVNmxJNm13Q0J5NGtOZmZxRlpiaDIwdFlVS1kxLTFLYVZVMG1SakcydHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Diario de Jerez](https://news.google.com/rss/articles/CBMirAFBVV95cUxNalREcDV4SGIydUlFbzJrdzVHR3pFS2ZHRFBPZl9DSkdRTG10V3F1VEFxUmUwZGNoeC1PYmFUa3pNTGQxdDVhM2F1TzRXWnMtTnhucHJBMklPQWplRm5vT2pDSXVSRG85S0hmY3lDRm1mRW52U0U5ektEa0xqTnBLR0gycUg1dzRaN3RFaGxtYllOZ29IUmxOZnB5Nk5OdWxNOWs2UXdFcTFqUk1k0gGyAUFVX3lxTFBBb2FPVENVME01UE84RGhnaS1XZHZxbzh4WlJxV0tpSlc0VW8zbjEzUWtCQmhxcllhRFR4U3JoaVBWd2ZNTVFkVGx1NGhLbGdBandEaXk5RnpwaGF0TVBwUFlTbmJHajFvTnRJZVlKUTZaZ0pPQ0JPQm45a1VodzRxT3ZjaHV4Z1lVNmxJNm13Q0J5NGtOZmZxRlpiaDIwdFlVS1kxLTFLYVZVMG1SakcydHc?oc=5)
+
+---
+
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">enfermedad tromboembólica</span> <span class="news-indication-tag">enfermedad tromboembólica venosa</span>
+
+<span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+---
 
 ### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
 
@@ -54,6 +124,16 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0
 
 ---
 
+### [Proponen que se reconozca la Fibromialgia copmo una enfermedad "crónica y discapacitante"](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qdjhrN0ZyR3dDWHRmQ2trczJWQjJzNFVfSTJjTTFJSTM2OEh2dzZhVk9pcDhTejBVVVREOWV5MWttMnFGdjNyV2loYzRaZDVXZGVsem1Lb0U4aEhLclE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qdjhrN0ZyR3dDWHRmQ2trczJWQjJzNFVfSTJjTTFJSTM2OEh2dzZhVk9pcDhTejBVVVREOWV5MWttMnFGdjNyV2loYzRaZDVXZGVsem1Lb0U4aEhLclE?oc=5)
+
+---
+
 ### [“Un deportista joven y aparentemente sano también puede sufrir una enfermedad tromboembólica”](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
 
 2026-12-28 <span class="news-indication-tag">enfermedad tromboembólica</span>
@@ -61,6 +141,26 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0
 <span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L5)</span>
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
+
+---
+
+### [La Seguridad Social niega la incapacidad permanente a una empleada de hogar con fibromialgia y depresión pero la Justicia ordena pagarle una pensión de 1.276 euros al mes - Noticias Trabajo](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNEVXd0lOYnFkN2lnNkZEME12VHMtT3FGQ1FuMXNESlpNckx2WFpyZXpaVjFqMXg5OUlVRGZFUkxpN0VSZER3Sk5DRGtiRnIzRUNpMjkyNnBPLW9PZTNUR0lSbHVrQ3dZZHJWd2xXMDgxai1leGlYd20tWV9tUUdreUNNdVVxNDFmT3dWQ0xiZHhpYlZXOUdHa3prS3BFSUQza2ttdnJEXzlMTFRWdzRNeWpWeWtlV2JtSm9BWnZrbjRDZ0RucmVBLVdwSjJTbzBJd1N1cUluM1pjRXowbW02emRrbjJncWhHcUpjd1JyM196djYyektjWXZNWGdzWHZKWTVtRlotTFFhZ1QtV1I4V3J6MnpCckpBRlVTbk5lcnZEclhjVDhRVmZxcVplVFZuMFhUZFFRNWFpcVFiUGJEMHd30gHHAkFVX3lxTE1QZWNFYmNvV290OGsxUkhJYl9VZ0FPR1p4M3lwdS1qQVl6WkZKUWh1NVpEV2ZzVzRCWE4xM3ZLUldfck1lNk1MVEoxVC10X2p1eVhNMy05Wkg1WmVYc1VWbkpNWXFRaEhyaVplbEtLMXRZSzV3M1hkSFI1OFFNNG9RaVhmLS1Vel9wcDFYSHBGWk9xY3dnaDF1ckNqU0pWOGZRMGNoX2pDajNxcE12WENXYXZVUWxiSmstS2NxU2NSM2dPZ0M0bFhmZG5wTnZ2Y0RVMmpscnZ0clpoVm9QQVFWUjgxN2pYaHJra3FPLWc4N1JPNldWbjhfRExoT1RDTU1DMHhVb0NxbHRSNVJoMVZvekhMM1c3VGJsNDdwUHhka05MS19Yc0oyR2E0VFFkd1JRZXF4U3RVSlg2Mm9ORU0xMDZXS3p5bw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [Noticias Trabajo](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNEVXd0lOYnFkN2lnNkZEME12VHMtT3FGQ1FuMXNESlpNckx2WFpyZXpaVjFqMXg5OUlVRGZFUkxpN0VSZER3Sk5DRGtiRnIzRUNpMjkyNnBPLW9PZTNUR0lSbHVrQ3dZZHJWd2xXMDgxai1leGlYd20tWV9tUUdreUNNdVVxNDFmT3dWQ0xiZHhpYlZXOUdHa3prS3BFSUQza2ttdnJEXzlMTFRWdzRNeWpWeWtlV2JtSm9BWnZrbjRDZ0RucmVBLVdwSjJTbzBJd1N1cUluM1pjRXowbW02emRrbjJncWhHcUpjd1JyM196djYyektjWXZNWGdzWHZKWTVtRlotTFFhZ1QtV1I4V3J6MnpCckpBRlVTbk5lcnZEclhjVDhRVmZxcVplVFZuMFhUZFFRNWFpcVFiUGJEMHd30gHHAkFVX3lxTE1QZWNFYmNvV290OGsxUkhJYl9VZ0FPR1p4M3lwdS1qQVl6WkZKUWh1NVpEV2ZzVzRCWE4xM3ZLUldfck1lNk1MVEoxVC10X2p1eVhNMy05Wkg1WmVYc1VWbkpNWXFRaEhyaVplbEtLMXRZSzV3M1hkSFI1OFFNNG9RaVhmLS1Vel9wcDFYSHBGWk9xY3dnaDF1ckNqU0pWOGZRMGNoX2pDajNxcE12WENXYXZVUWxiSmstS2NxU2NSM2dPZ0M0bFhmZG5wTnZ2Y0RVMmpscnZ0clpoVm9QQVFWUjgxN2pYaHJra3FPLWc4N1JPNldWbjhfRExoT1RDTU1DMHhVb0NxbHRSNVJoMVZvekhMM1c3VGJsNDdwUHhka05MS19Yc0oyR2E0VFFkd1JRZXF4U3RVSlg2Mm9ORU0xMDZXS3p5bw?oc=5)
+
+---
+
+### [Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
+
+2026-12-24 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5)
 
 ---
 

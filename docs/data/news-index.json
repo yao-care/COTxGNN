@@ -1,127 +1,322 @@
 {
-  "generated": "2026-12-30T22:11:39.581475+00:00",
-  "count": 1828,
+  "generated": "2026-12-31T02:48:46.015713+00:00",
+  "count": 1840,
   "news": [
     {
-      "id": "460c02dc90ec",
-      "title": "¿Tu gato tiembla aunque no tenga frío? Podría estar experimentando ansiedad y estas son las señales",
-      "published": "2026-12-30T21:45:00+00:00",
+      "id": "21bf999a944f",
+      "title": "Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un especialista - La Nación",
+      "published": "2026-12-30T20:12:00+00:00",
       "sources": [
         {
-          "name": "Bunko.pet",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGx5VGo5emhZa2NyRFNoemhiUm9wbjNjQ1V2SFJfSUZ3Tld6VnJCOU5nZHpOV0lZNHdNR0VxX3lIQ0R6dFRFcU8yVmt4dzlFN2NtSHB5NWJEbHBEQWdJS1gyZmtQV2RDMU9Halo5ZVRsRk94U0doV1hmMUtZM0JJSm5oV3RLYXRsQks0TTQ0UDNtVndNNGMzTXFLXzl6SGQ3RDlWVlQwdU4yeGxKQ3V0Zk13XzZTREp2S2NVcE9CYTdvWFhuS3FIeVc2SEpuVDJtMlJEWQ?oc=5"
+          "name": "La Nación",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObElpU2xFdHJhaHJCWjdiODU3WUNqaGFYWW54LUh5djNhSGw3TG8tOEpyUVhfYUJ2YmVmNG1pT0JyLWE0S0hlRlpZWV85aFBxY09UVGU4NnlqWXhqNGVFcDZXLTZTMVpyR3FWU0tzNWJTRWZVWllHRlc2bHJFOWlGbG9qNXdqVkxVWVg1Zkd5eEQ2c29TejRqVktKLVB6VDg1NmVuX09MZkxOeDRid2ZXdENyclNVdkcxQ2Y4dW5WSUg1aURDLVptTk5ENGlHSVpiejNDaW5WQmdCTDFyMnlwdl9Pbw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
             }
           ]
         }
       ]
     },
     {
-      "id": "f1100baaac26",
-      "title": "Educador canino explica el significado de que los perros muevan la cola: “Puede significar que está feliz, pero también que está frustrado, que tiene miedo o que tiene ansiedad” - El Comercio Perú",
-      "published": "2026-12-30T18:32:17+00:00",
+      "id": "6c5875de0a09",
+      "title": "Fibromialgia: IOMA deberá dar cobertura total, pero falta definir cómo se aplicará",
+      "published": "2026-12-30T20:09:02+00:00",
       "sources": [
         {
-          "name": "El Comercio Perú",
-          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSVVKTkl0SmZJYU1hcEtiRkp5S2dGemEyZWpZa2lLeDVoeS10eW1hYVMwS0ZCY3FHend1YXlDa2hVeXhqNXVTTVpXV0ZPcnFSaHdnV0NrUkRNUWpzY1NYQU5VNTRBTXdhQjBBUWdPTHpNcl9JS1JDNzhXcUR3ZDlUNWtKS1N4WF90dlpHRW1OVFhYdTI1ZzdfRTZnRWRveTQ1eGJkXzdwRFdEYXVVemVjS1Fycmk0WjdLakdkUWRudVVXMkxhM2ZSRW4yRlZTUE84SzZQTjM1akdPR2ZyWllvWmMwb082QU05MlA1T21VR0hwMUpzSm52aEJ4UmVKcnI3ZGV2ZGlaeVl4M2NhWG9ucTJNSkNRbFJJSmlFdVkxYXlILUtLWmd5NWpVaGFUSFBWZUhPV3BsRkpUQVpjNHYxZlJxMGtLQdIB2gJBVV95cUxQWDVHNG5hdy1TOUlVTXFKMlloSEZVcjI5X2E2SzV6ZS15V05UWnB5OWF0R2thWmE2N0oyRW1YZUhYSWt2UGl3LV9SLVQzTTlLLTl2T0lrX3dGek10VnJhTUdTQkVPY2lKTU1hWFZfLUhIaDVFbE5iUFo0OHR5VFVKOVdhUVBia0JSdDZ1eGNPUGJ0dGFZLWtKN1E0SG1OMWhlMy05TUloWGk4QTRtY3ZEWF8waDZTNTd5aXowUmt2RTJENmZPbFc2U05XMFFyVFBTNzRXSThUczdsSk9kNEFGcGJSX3FmSUdFYWR1eVg0MDdfSE1FeWFVaXhXNFI2RXFQaG5xZDFvQlVhTjBsYjE1OThjN0NVajg1T01XSnlLdC1WcDM2bWlzdkd5OFlQVXVZU0VLUjZVWGo4SHV4SDVUMjBQNTNOeW9odTVxLU9QZnlRckppT2FnSDBB?oc=5"
+          "name": "Infobonaerenses",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeHFHVVVrZHJUaHk1WlQ3RFZvYzJfMHFIRlhYTldwYlg4aTIwaHdCV1dNQV9Md284VUlKUFdYMmRxbGFQTFlDLUdXVjkyRV96ME1zQW5vZFEyMTFBQWRqRldaNGFWLXlXVWRxWDk0NzhtQkZ6V0QtWm15TjA3SnNNRWo3ZC04VzVJZ3ZnX3cyamNFaTF5X0dnVFF2TDdnMkkzdm1rdXdjUXFtcTBpakJJWmh6aXRCNFBWSC14b2lNOUE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
             }
           ]
         }
       ]
     },
     {
-      "id": "f5a953b46c16",
-      "title": "“Estamos controlando la ansiedad”: los Patriotas acarician su primera final de la LVSM en 14 años - El Nuevo Día",
-      "published": "2026-12-30T18:08:00+00:00",
+      "id": "fc5a56f6a3ee",
+      "title": "Danza mostró \"foto\" del Vilardebó: 50% de internos vivía en la calle, 38% fueron derivados por la Justicia y 35% estuvo preso; la mitad tiene esquizofrenia - El Observador",
+      "published": "2026-12-30T19:12:00+00:00",
       "sources": [
         {
-          "name": "El Nuevo Día",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXMzS0RLY2pVWFRnM0xaUmRlRHFzQWZfTFI1Z2RuX0RlUTUzaXRfSW5zbWgyT09ROW1OV0lJUEI1MFpkLUw1ZEkxbUE3NFloSDdDbG1VVGpDYVZIZjNfeVNGaVg3bHM4NmRGVnFpVUVrX0N6VE9MdXZpc01CNFVUNldPRG9QU1RiRWFDdEVxckVKdGdCb2s5Nmc4b05ibW5fdEVrcVhDU0hiVHZXN3J3OW42LVhFUEhqbG16SHcxNWhSNnhwYkMwV09lSm1GM3F1bUdsY0hEWkZkSktrQlQ0?oc=5"
+          "name": "El Observador",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
             }
           ]
         }
       ]
     },
     {
-      "id": "39feb7173900",
-      "title": "Navidad y Año Nuevo: por qué las fiestas pueden aumentar la ansiedad en personas con trastornos alimentarios",
-      "published": "2026-12-30T17:28:55+00:00",
+      "id": "9c45e6146fe5",
+      "title": "Fibromialgia: IOMA deberá cubrirla, pero falta definir con qué pautas - El Argentino Diario",
+      "published": "2026-12-30T18:30:50+00:00",
       "sources": [
         {
-          "name": "Publimetro",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb0Z1WXp4S1Vfc0RFRkZ0MzBnRjI3empSNzZzSUpZZm51aHBkY1hRb2VTYmItMFZqLWtMUVpiUXJEZW1WSU5HOVRjejl3TzN2SWpDRXlGSGF5MkZNZEJqbGdjZUFaRHJvanJHSWhWQk44Vm5hbXpVdzNIUzA3TC1RNWJhMUxIeHJOSjFVTUZSZHMzbjE3QnkzbGJKZ1VCM3RYMW9UeWRRUnIyNXQ0cmRzN2k2a09jdEZWMXF6UFEzS200eFE1blZNT25oR1hlLWF1Y25VU3FkVkRiaWM3WDA4VERnaV9adUJWZjU2Y1hn?oc=5"
+          "name": "El Argentino Diario",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNThIYy02cUdTekUwY3MzU2ZXQUQ1dVM2U3ZXNmNEUmpuUFBqZTRDSjd0TEZFVHpZbVBfem1KVGtvN05LOE1WOUF1TVZ2UjJWZFA5VzN3bk04TjJYLXNIRU52VmFBLTNFM0dSZGNDdGROc1JEMlJNZ3BpUmJQTXF4cGVxcXJBYWlEZmtIckRkVTRaZ05aTFVLYkZGTDhPYTR3MnhUN3FJVVZQdm5lanRCcndUalEySVpiUkZza21RX0pyUDA?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
             }
           ]
         }
       ]
     },
     {
-      "id": "7e51078c149d",
-      "title": "Expertos en emociones explican por qué las celebraciones de Año Nuevo disparan la ansiedad: “es el efecto de inicio fresco” - El Comercio Perú",
-      "published": "2026-12-30T17:10:00+00:00",
+      "id": "a17c77137858",
+      "title": "El Gobierno Nacional adquiere medicamento especializado para sostener el tratamiento de pacientes con hemofilia en El Oro – Ministerio de Salud Pública - Ministerio de Salud Pública",
+      "published": "2026-12-30T16:33:05+00:00",
       "sources": [
         {
-          "name": "El Comercio Perú",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQUMwcHlzOTloX0ZOMVNWVU9iUHNZMlVUazhrN0NRWEMtdzNZYzF2T25HYlo4ZGZEdzB2SGx3Q0VoZlZTT2s5bkxqR2ExY19Ud0I1YnByUUJwb2pNbHJ0SVZoMi0xUl9KckZQeUZlR1FQZE02U24yVGVESGpjUG81ODJ0dGR3d2ZBNXZkUkpwQmI5cmI5OWZ3dVhFRnB2V3lvNTBMTDBLdDN0VmlkVDZyb25fVXNseFNKS25kSWt3di1kSVYxbWlVbFZfU290U292OGItbk5JOFFVOW85M0FocDBadnQwSjBzekFYMGtJQ2QzTVp3RXVCTThuc2dDZzNq0gGUAkFVX3lxTFA0YWNkVEM0VFVGVm84UThRMjZ4QloxZi00OEhOVHpoaEZvSm5naVc0S1pxM3k0ZU81UVNXR1ZCQ3dNZGtjQTBHdmFFOThxRzNSa3h5N0w2dVlFTXIyQmotbElJX2dwekl5SjYzdndYV0psZlNwSVhjVHFGRkZZR1pvX3FRVlBkdksxWHVVSF9BQ0QxOUhvanZvSlFkTlV0ZlBmaUF6RklqazJPTnFHREVEb0toWWZjWFRoSi1yclhFVnF2OUIxVzFNZWRNOENzb2JYV2VyUjdETGhSeWdvM3dVVXNDU1pBTG9GSmZCT2lvOER0Nk1uOVdTWnBBZTFVRnZqTG93LU1GOThvc2lQU1NaVTZscg?oc=5"
+          "name": "Ministerio de Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTdGSXBrZW1vRTFWV0d5M1pfVnVERGdVaFZ0c0w4S3BJR2luSUdEbU5sRUlOTGh3dkNXT3BFaDNZWnpjNUhFTGkzTEd3MmxlUDlFR3FTUlhVRjduc3ZUSUNONk1McWxHM1Y2cnRPRExNLVVmSU41aTYwbU9naHM4TzE0OEk5SVdScFV5SHdKMnMzNU1Ea29WZXV4dkk2V0RJdFRJeFlOOFIwdUpYcU1vMjVhV3BMWDItbU45OG1qMGRvMDRHNjcxem5ESXBod0pIXzFiaHJzNWJxSGFVREJNWg?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "hemophilia",
+          "keyword": "hemofilia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "caplacizumab",
+              "name": "Caplacizumab",
+              "url": "/drugs/caplacizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea08fc9461d8",
+      "title": "Expertos del Hospital Bach Mai: Varios tipos de cáncer están relacionados con el humo del cigarrillo.",
+      "published": "2026-12-30T16:15:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "cáncer",
+          "related_drugs": [
+            {
+              "slug": "axitinib",
+              "name": "Axitinib",
+              "url": "/drugs/axitinib/"
+            },
+            {
+              "slug": "bendamustina",
+              "name": "Bendamustina",
+              "url": "/drugs/bendamustina/"
+            },
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "carbamazepine",
+              "name": "Carbamazepine",
+              "url": "/drugs/carbamazepine/"
+            },
+            {
+              "slug": "clofarabina",
+              "name": "Clofarabina",
+              "url": "/drugs/clofarabina/"
+            },
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "fludarabine",
+              "name": "Fludarabine",
+              "url": "/drugs/fludarabine/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurina",
+              "name": "Mercaptopurina",
+              "url": "/drugs/mercaptopurina/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vinblastine",
+              "name": "Vinblastine",
+              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -295,31 +490,6 @@
       ]
     },
     {
-      "id": "4aa63ab56f5c",
-      "title": "David Epstein, periodista: “Debemos poner límites, todo el mundo lleva una lista de tareas tan larga que le da ansiedad mirarla y tiene que tirarla a la basura” - La Vanguardia",
-      "published": "2026-12-30T14:56:52+00:00",
-      "sources": [
-        {
-          "name": "La Vanguardia",
-          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWjhqOGNpMXFlRklUWE1XRVljbmxNSGt6YlI3d011Z1pFN2pZTUZIUUd4X2duZUpCVEdGODhLVUM1MkZkRTR0RlRFUGZuLWotTVhQQXd2UUxwSGtITzdNYXlSOFh4d3RmemxOd0ZjaHFER3ludzhYT2V5cGxuNktjSkxHZlRoWDhzaERSWk5TdzhDLVJIWXk5a2RiZlhtdXJMS1I0LU81NjdtZUJJSHJPVzNlMXdSdjBvN0N3eU5RbFRFMjBjM1o5Q1hhUWlBME5HaGVGbnpFX3B2YllkdXp3UGFGR01KR3RHS3NfSHJNa3VJV0QwcUZ0RDc5Rmg3R0ljYlHSAYcCQVVfeXFMTW92WFhJOC1Qc1JWQXFDLUplRWc0QUZZZTNkQ0VVUkNwQVliRklHbDJFbzZVbnF3dnl2TmkzUjRqWWktYlpDdEo1MXhjcmFNLTJ5YTdhRk9ETG5wczJXWlRlQ1Nxd0h3aGZJUWVnVzVtV3JUT0Qya2hEdHRsbjlhXzdwTVc1R3p5cWRnSFp0NEhMWjZFX2JhYWh1XzlZSU14eGcxQlRvTUxxMi1Ua1BjUkVhTEF6SW1TOFZ5Rnc5T09zM0hDd1Z1cjduTHFfOE84bC1qbk9sZDdLT1RoSVdheFd2VW5iS3M3NDFDMjhPT1dDLTd4cHlHTDFfR1NyVm1UMjIxclRRZjA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "83bcb6cb1230",
       "title": "El Plan de Choque en Salud ya respondió a 485.698 personas por medicamentos y atenciones pendientes",
       "published": "2026-12-30T13:48:11+00:00",
@@ -375,25 +545,40 @@
       ]
     },
     {
-      "id": "6aa7a7a52ced",
-      "title": "Ansiedad como epidemia terminando este 2026, y nace el miedo - El Dia.com.do",
-      "published": "2026-12-30T13:14:08+00:00",
+      "id": "8c90c290a15a",
+      "title": "La fibromialgia afecta más a las mujeres, explica un especialista - Medios AZ",
+      "published": "2026-12-30T13:00:00+00:00",
       "sources": [
         {
-          "name": "El Dia.com.do",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WcXh2VVlFaVFjb0JycnNLcllCcmlyemxDQ0c1dTJXMkxNc1B0WTNOUkowb3ZlaElwd0NsMmdWb1VDU3pwYmx4N0R2N3k2MDJrNW5TRlJvMjdMdjRSYjdOM25MWXJwaUdxOVVxdGJ3LUJTTEpDOE9jLUxGV3A?oc=5"
+          "name": "Medios AZ",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmduOHpZWVRhZnFJaUZFNDFZUDQ1ZTdxMjJjVE5tNEk5Z3BxTERGX2NGc3VhTnRWZ2NZSVRGVWlpMlFaaENxNDBOREJQU2VZWXJoVTdHVGswa0hVbE5HZTdwaWxkSV8wRWQ0U3k3Qk40X0NWVEJTR3NkWmtMNlFHTFdfZHR0NGNsNksxLWtnU1kwNmRkSEpnSXhZVEZEZkk?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
             }
           ]
         }
@@ -425,50 +610,40 @@
       ]
     },
     {
-      "id": "1e05e7410ddc",
-      "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EEUU en La Habana - El Observador",
-      "published": "2026-12-30T12:27:00+00:00",
+      "id": "f0e03ace6d46",
+      "title": "Fatiga crónica y fibromialgia: IOMA deberá dar cobertura total",
+      "published": "2026-12-30T12:18:00+00:00",
       "sources": [
         {
-          "name": "El Observador",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbk9IVUtwZkRIcnRWdW9HVVNsVWRxUTA4dUp0MmlyTzhCQmZkVmNONWRxTzQ1QkF5ZTVFU0h4MTlqQ0syX19zTEtJY3lqSE9qRkRMVU12RFQwRm9POXo0YVVnSzhzZHlwR0t1UWVyOExKV0tuS0pUZWxwVW9PU0J0QnJ0Q0NraXNnV0E1TmVsVzJFXzR2SndpbzFOSExkYTZWZW9Qd2txekpFb196S2htNExxeDNKeHJoUUZJLTUtQVdJamN1elh5N180NXNqbTFMZDdDXzF0aElqeG5jdnA3QjJWcEdWUGtBWGVlMHB3?oc=5"
+          "name": "Ambito",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjF1MjFVcWNISjQ0QVRyVUU3YUo3cEdpYXpISndtQk5nVlJ1VTZ4T0NyQ0RmUk9WOFJhWHR2WDBzUEl2UVd5bGlZcDY2MlRDMWFFMTRHSnQwNWRNbWFrWFBqRVBOT1pDZldUSEhNdjVWaFBLTXpZYjNfNHE5djVRWHY5NmRRRUFCdVFtQ1drVmdqbURUUlhheWh2aS03YlpjaDhhUHV1UEN6Ty0tOGpTelhkd9IBuAFBVV95cUxQeXpxSHVCclJ2TkgyaE1vSEFJUjJWeWRRakx1UUlac2dGOGVucE9QRk9uNy14VVBTRkxIVnVfMkhNUUxlZDZtZ1dLLXpfbkQ4ZFZZZ2I2WWlKUXltX1VSNU9BMGJOcjJ6Uzc3aTZJR1czSFg3ZWU0MkZpR2haSTVTbDVWbU9Rank4OUZNV3l2cV83dkZRTDh3OWc5cHFBNEpvVHp0anVlUDlTcXhHYmZkMHRtRXExRnVl?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
           "related_drugs": [
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3acd7068d623",
-      "title": "La «octava trampa» en terreno de aludes: cuando la ansiedad de diciembre choca con un manto inmaduro",
-      "published": "2026-12-30T11:03:32+00:00",
-      "sources": [
-        {
-          "name": "Desnivel.com",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRFd3QkQtOFR6WVU5MndVVGd3WHU0MGZDMVNMdk9XSUM2VFZQemI4NlJCN211cF9Lc2Q3S3NuVWJjYnRwVnFYVjdfbmpGaTd6djlHc015QkxfeEFMeGZ2S3ZKcVpWZExOOGZmaHgzdE9zUlo0SEJoXzZPYWtjX1NpVjRBelZ1d2JtQTBDSmZIbXNfS0FhZkpQTG9FQ1NkRVBMVXVhblJPOXRMSldyNi13ZmdWSnlvZWFlSkh2YzRGdk4zSWVXdm40bA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "ansiedad",
-          "related_drugs": [
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
             {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
             }
           ]
         }
@@ -554,6 +729,823 @@
               "slug": "oxymetazoline",
               "name": "Oxymetazoline",
               "url": "/drugs/oxymetazoline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0419e27f1f6",
+      "title": "La fibromialgia en Jerez: AFIJE culmina el año con mejoras en fisioterapia, psicología y empoderamiento femenino - Diario de Jerez",
+      "published": "2026-12-30T08:15:04+00:00",
+      "sources": [
+        {
+          "name": "Diario de Jerez",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNalREcDV4SGIydUlFbzJrdzVHR3pFS2ZHRFBPZl9DSkdRTG10V3F1VEFxUmUwZGNoeC1PYmFUa3pNTGQxdDVhM2F1TzRXWnMtTnhucHJBMklPQWplRm5vT2pDSXVSRG85S0hmY3lDRm1mRW52U0U5ektEa0xqTnBLR0gycUg1dzRaN3RFaGxtYllOZ29IUmxOZnB5Nk5OdWxNOWs2UXdFcTFqUk1k0gGyAUFVX3lxTFBBb2FPVENVME01UE84RGhnaS1XZHZxbzh4WlJxV0tpSlc0VW8zbjEzUWtCQmhxcllhRFR4U3JoaVBWd2ZNTVFkVGx1NGhLbGdBandEaXk5RnpwaGF0TVBwUFlTbmJHajFvTnRJZVlKUTZaZ0pPQ0JPQm45a1VodzRxT3ZjaHV4Z1lVNmxJNm13Q0J5NGtOZmZxRlpiaDIwdFlVS1kxLTFLYVZVMG1SakcydHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbf525e0cd97",
+      "title": "La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.",
+      "published": "2026-12-30T06:01:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "enfermedad pulmonar obstructiva crónica",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c9fce63db704",
+      "title": "La esquizofrenia, una vida con obstáculos y el rugby como refugio: la inspiradora historia de un referente de Los Dinos - Tiempo de San Juan",
+      "published": "2026-12-29T23:33:00+00:00",
+      "sources": [
+        {
+          "name": "Tiempo de San Juan",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUUxuVXJ0dG9Pb2pnMUcyNGc3dnZMTS0zR3NZSGR5eWRpQm1vd3RSZkIweVJ6d2FnbGpBUjZHYVlqVTlvVG1pZTlBOEJYYmRUb0haYUZYUWhndTZzVWNZWHJRY1FFV1R6T2M3OW5waTZ4UGFTTllCcUJ2eUJaMHd5WUpibUV1VUVrcWtlNFRPNlBvTjVjdFVpTWdfSTYwel9VdUxLS3VYdVpDV2FfS0l4QjNoa1FBT1NfWXR3WHR3M0NYLUhlajRRaWozU0xPeGJrQmE2WU1mam1fdnVkTVJ4RHYxUFVNczZHZ3NxSy1nS2dWUmFwR2w5MXNpd19xQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8eb83ab6942d",
+      "title": "Plan de Choque en Salud registra avance del 93,11 % en entrega de medicamentos y procedimientos - Caracol Radio",
+      "published": "2026-12-29T20:55:34+00:00",
+      "sources": [
+        {
+          "name": "Caracol Radio",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5fefd3a40674",
+      "title": "\"Alrededor de Lorca\" con \"T de Teatro\" a beneficio de la Asociación Provincial de Espondiloartritis - Ayuntamiento de Puertollano",
+      "published": "2026-12-29T16:31:37+00:00",
+      "sources": [
+        {
+          "name": "Ayuntamiento de Puertollano",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWjlGMy0wYjFXbkVuWi1OZ0pBd2dseWhUWXVEeHk1a1phaEtMeGhrT0pWcjdxSndaNjQ3N0tpMU45Umc3Zk9pS29oZlJ0MnNNdjM1YnFHbS1WN2ZaVEs5RkRSenJ3TkFIMUcxR3NTblZUTkw0ZXIyVDVLSnVqUkZzMWpweERjT1NEeHRQYWVBWFhUVWJRdVhadFI3RFJHbUhHeTZNRm1pZnVBRVVjTU5lN2ZFblNLcXdLTVVPZHBZbk8yVjFrX0FTZEV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "inflammatory spondylopathy",
+          "keyword": "espondiloartritis",
+          "related_drugs": [
+            {
+              "slug": "abatacept",
+              "name": "Abatacept",
+              "url": "/drugs/abatacept/"
+            },
+            {
+              "slug": "tocilizumab",
+              "name": "Tocilizumab",
+              "url": "/drugs/tocilizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f34f59a9895",
+      "title": "Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia",
+      "published": "2026-12-29T16:25:03+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "enfermedad tromboembólica",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteina",
+              "name": "Acetilcisteina",
+              "url": "/drugs/acetilcisteina/"
+            },
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "teofilina",
+              "name": "Teofilina",
+              "url": "/drugs/teofilina/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "venous thromboembolism",
+          "keyword": "enfermedad tromboembólica venosa",
+          "related_drugs": [
+            {
+              "slug": "papaverine",
+              "name": "Papaverine",
+              "url": "/drugs/papaverine/"
+            },
+            {
+              "slug": "ticagrelor",
+              "name": "Ticagrelor",
+              "url": "/drugs/ticagrelor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8bcaef26541",
+      "title": "La esquizofrenia normativa: consumo permitido, provisión criminalizada y la paradoja insostenible del derecho penal - Ámbito Jurídico",
+      "published": "2026-12-29T16:21:27+00:00",
+      "sources": [
+        {
+          "name": "Ámbito Jurídico",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEZfWnB2NnNyNEtNeVA4Wm02YU13UklLYTFJOVowWVdxQUdGYmRlZl92Q2p5Mi1icFBCdVdiSGRSU3F5Y0Jnc2VobGNiVUdQMEpLWExtUF9uaGFqX0JheHNQczVLbkdIMlludV9ycmtEWkl6MTVEVjlPazdybFBtMWREYlFhc29PNklFaUI0bk9JS0pzblVpclV4alBhMUxjeEw1UnBCb2M0RnUtSzlyS0szUUxtcFV1Ym5tX2xMSl9OSy1udE1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9cde12130536",
+      "title": "Proponen que se reconozca la Fibromialgia copmo una enfermedad \"crónica y discapacitante\"",
+      "published": "2026-12-29T09:02:01+00:00",
+      "sources": [
+        {
+          "name": "www.examedia.com.ar",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qdjhrN0ZyR3dDWHRmQ2trczJWQjJzNFVfSTJjTTFJSTM2OEh2dzZhVk9pcDhTejBVVVREOWV5MWttMnFGdjNyV2loYzRaZDVXZGVsem1Lb0U4aEhLclE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a65a975351e",
+      "title": "Esta es la historia de la docente barranquillera que duró dos años desaparecida: la educadora, que fue diagnosticada con esquizofrenia, contó qué hizo durante este tiempo en Bogotá",
+      "published": "2026-12-28T19:09:00+00:00",
+      "sources": [
+        {
+          "name": "Infobae",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORjV2Y3hJekROUlhvcnRGY19jWEM0TVZGcFpydFlYSTRuYjNrV3p1MHBqaldBRlBJVVBnUDBiM2RVa0VrRllZWEJwN2xrMzI0ZXk0MDN5RkRna0U5WmdLdGR4VEI0RFItaUJoZFZXVDZWeVdnd0ZoWjlrOXZNQVNPeTlyZkxXSTR5TTc3VFhVUEI5bWc5eWdnRGF5YWQxb1UwOU5FZm9ha2hKZTBnYi0yczNqZ2I4Q2NBazQyZkIwLV81RTFzNDF4VzVwUEpsY3lMdDdXQS0yYVZfQTVkSWN6bkNxcHMxMkhRMGllWHlmamU5c2RCWVoxSXRDQTMxRHRaT3d0c29VQW5Kbm5wOXFfQW0teF9QU3BnekpVU2Q3RlhWeVhHWUExb1J2R2gySFhCbGNOb3lMdUlfN1FLWnhMX3VDSG3SAd8CQVVfeXFMUFdwNUVKQVRCNEZzSzJNYnRMOUhuQmxzcVBEYmhBQlMzS2RmQTFqNW9ROTBDenhadGJTNWp6VERTcjR2MW5KNjJfTzNZZG5GM2k3TEJlUlpGWUhRNVJVQnZxSWx3akNMQ19KWldmQ3g2Nm9rbFN0MXBkVWpEcHBNSERTRXE1R0h1akhHNjFQSVZheWQ1cjA1Mk9XbTFVcENKS2YzSUxDVnpTQ0g1aEw1S0xLTF9rdWVHUl82Y3lRci1uTU90WlBGaWFndmtFUDYyTnlXN0RGMUhFSHJSTGJ6NlJTMXZYc1pyYW5tc1RjeS1Yc0lXUHZRZkhXZ29GTGJIUFRDZ0VvQjVaWGpZSldkYW5TS1BET2drNVNmdUdZNk83M3FEN2d4LWVMZUtWYjZVYjlWNEszZkhqX204WFpPZFVQSHpJMXhvTGxZcXZJNWExTnlKTXYyelZWMXR6YlRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "esquizofrenia",
+          "related_drugs": [
+            {
+              "slug": "apomorphine",
+              "name": "Apomorphine",
+              "url": "/drugs/apomorphine/"
+            },
+            {
+              "slug": "rotigotina",
+              "name": "Rotigotina",
+              "url": "/drugs/rotigotina/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7fdaccf42b8d",
+      "title": "“Un deportista joven y aparentemente sano también puede sufrir una enfermedad tromboembólica”",
+      "published": "2026-12-28T14:15:00+00:00",
+      "sources": [
+        {
+          "name": "Univadis",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombotic disease",
+          "keyword": "enfermedad tromboembólica",
+          "related_drugs": [
+            {
+              "slug": "acetilcisteina",
+              "name": "Acetilcisteina",
+              "url": "/drugs/acetilcisteina/"
+            },
+            {
+              "slug": "acetylcysteine",
+              "name": "Acetylcysteine",
+              "url": "/drugs/acetylcysteine/"
+            },
+            {
+              "slug": "palbociclib",
+              "name": "Palbociclib",
+              "url": "/drugs/palbociclib/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            },
+            {
+              "slug": "teofilina",
+              "name": "Teofilina",
+              "url": "/drugs/teofilina/"
+            },
+            {
+              "slug": "theophylline",
+              "name": "Theophylline",
+              "url": "/drugs/theophylline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ff8a452eb10",
+      "title": "La Seguridad Social niega la incapacidad permanente a una empleada de hogar con fibromialgia y depresión pero la Justicia ordena pagarle una pensión de 1.276 euros al mes - Noticias Trabajo",
+      "published": "2026-12-28T07:25:39+00:00",
+      "sources": [
+        {
+          "name": "Noticias Trabajo",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNEVXd0lOYnFkN2lnNkZEME12VHMtT3FGQ1FuMXNESlpNckx2WFpyZXpaVjFqMXg5OUlVRGZFUkxpN0VSZER3Sk5DRGtiRnIzRUNpMjkyNnBPLW9PZTNUR0lSbHVrQ3dZZHJWd2xXMDgxai1leGlYd20tWV9tUUdreUNNdVVxNDFmT3dWQ0xiZHhpYlZXOUdHa3prS3BFSUQza2ttdnJEXzlMTFRWdzRNeWpWeWtlV2JtSm9BWnZrbjRDZ0RucmVBLVdwSjJTbzBJd1N1cUluM1pjRXowbW02emRrbjJncWhHcUpjd1JyM196djYyektjWXZNWGdzWHZKWTVtRlotTFFhZ1QtV1I4V3J6MnpCckpBRlVTbk5lcnZEclhjVDhRVmZxcVplVFZuMFhUZFFRNWFpcVFiUGJEMHd30gHHAkFVX3lxTE1QZWNFYmNvV290OGsxUkhJYl9VZ0FPR1p4M3lwdS1qQVl6WkZKUWh1NVpEV2ZzVzRCWE4xM3ZLUldfck1lNk1MVEoxVC10X2p1eVhNMy05Wkg1WmVYc1VWbkpNWXFRaEhyaVplbEtLMXRZSzV3M1hkSFI1OFFNNG9RaVhmLS1Vel9wcDFYSHBGWk9xY3dnaDF1ckNqU0pWOGZRMGNoX2pDajNxcE12WENXYXZVUWxiSmstS2NxU2NSM2dPZ0M0bFhmZG5wTnZ2Y0RVMmpscnZ0clpoVm9QQVFWUjgxN2pYaHJra3FPLWc4N1JPNldWbjhfRExoT1RDTU1DMHhVb0NxbHRSNVJoMVZvekhMM1c3VGJsNDdwUHhka05MS19Yc0oyR2E0VFFkd1JRZXF4U3RVSlg2Mm9ORU0xMDZXS3p5bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02629cda54dd",
+      "title": "EPOC: falta de aire, tos persistente y flema, señales de alerta que no deben ignorarse - Medicina y Salud Pública",
+      "published": "2026-12-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Medicina y Salud Pública",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaTYwMVlDNzUtMmJuTUdmZnJFTTQ5S0dkZnlQU0R6UGNjMGdKUmxqcGYtM3BfdGZrbFQzVnZ6QUFDQnRXUWQwOUZ2a2ljdzZOUEhISWpFZ2xEOEQ4YV9GQ3dwUkFPNTNGeTd5SGhJUzBfeGtVLUszdTRjWGFudTZ0cFZ1eFR6bmJKZFRSZzVzRUNHRVFMelB1S01rVXNmd3k0Rjd3OGRrR3ZPTlBjaWUwdkJhaWFWM2RydGZ3dWg1NS1pX2Q3b01odm5paFR5V1dLQnRSR0tYcm9MYmfSAeABQVVfeXFMTU5INWhkNTRTNEc3NTBvTmFsb1FBWTJNcmp4a0NMN2J3S0JmUjBnb09SU1JmTDNvQlVXaHNVbUc0M2NHTTlDQWVEU2xyOG5NVkpDemFOSjBsQ3ZfMHZITkhvSFFiOHcxc1BYcEd2aF9VZTEtaGo1Q1NiUVlYOUlaZ25XYkFYR094S3h1SjdMZjA1WUNkMUhhY2pvRjlFZ2xBSmkycGxJYUc2NjlQd3hqekF2VlBfemF5V0duNWs3cnBueHFNVTR5RE9OS09NMHhtdEFZeDVGWnU1OElncm9TZ1o?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "EPOC",
+          "related_drugs": [
+            {
+              "slug": "adrenalina",
+              "name": "Adrenalina",
+              "url": "/drugs/adrenalina/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c0dd5cdd944",
+      "title": "Una trabajadora con fibromialgia de Vigo logra que los jueces reabran su batalla para obtener la incapacidad absoluta - La Voz de Galicia",
+      "published": "2026-12-24T04:00:52+00:00",
+      "sources": [
+        {
+          "name": "La Voz de Galicia",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWjgxYmY1R3phTnFQNzBnTjFFb2RGUmdraFRHdmQ1Z1hhQnplNkMxRl9ESUFIMUh2U19HLWxzLTk0T2hPdjBHUV9IRVowak02VnBEREpkblV5Tlczem1qN0l6WDliWjBhZFVjN3AtdmlhTmRHbDgwT0V4OXFITWZvWGUwSWhYZUc5SF9iYjlxb09iOTVWaU1lMFl5V1dLSEhDa0pMLWxOdkZ4VkZmYWpwbjgzMTY5dTI4UzFfNjlxQ1Z0bWxRS3ptU3hWdl9NTS1henlyUVFIT015Yzh0SXZkbG5nWEdNSjNTRnBiOUhqWms?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromialgia",
+          "related_drugs": [
+            {
+              "slug": "dexketoprofen",
+              "name": "Dexketoprofen",
+              "url": "/drugs/dexketoprofen/"
+            },
+            {
+              "slug": "procaine",
+              "name": "Procaine",
+              "url": "/drugs/procaine/"
+            },
+            {
+              "slug": "sevoflurano",
+              "name": "Sevoflurano",
+              "url": "/drugs/sevoflurano/"
+            },
+            {
+              "slug": "talc",
+              "name": "Talc",
+              "url": "/drugs/talc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7291d1174fc6",
+      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
+      "published": "2026-12-01T11:00:17+00:00",
+      "sources": [
+        {
+          "name": "MinSalud",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "amantadine",
+              "name": "Amantadine",
+              "url": "/drugs/amantadine/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "entacapona",
+              "name": "Entacapona",
+              "url": "/drugs/entacapona/"
+            },
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagilina",
+              "name": "Rasagilina",
+              "url": "/drugs/rasagilina/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "460c02dc90ec",
+      "title": "¿Tu gato tiembla aunque no tenga frío? Podría estar experimentando ansiedad y estas son las señales",
+      "published": "2026-12-30T21:45:00+00:00",
+      "sources": [
+        {
+          "name": "Bunko.pet",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGx5VGo5emhZa2NyRFNoemhiUm9wbjNjQ1V2SFJfSUZ3Tld6VnJCOU5nZHpOV0lZNHdNR0VxX3lIQ0R6dFRFcU8yVmt4dzlFN2NtSHB5NWJEbHBEQWdJS1gyZmtQV2RDMU9Halo5ZVRsRk94U0doV1hmMUtZM0JJSm5oV3RLYXRsQks0TTQ0UDNtVndNNGMzTXFLXzl6SGQ3RDlWVlQwdU4yeGxKQ3V0Zk13XzZTREp2S2NVcE9CYTdvWFhuS3FIeVc2SEpuVDJtMlJEWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1100baaac26",
+      "title": "Educador canino explica el significado de que los perros muevan la cola: “Puede significar que está feliz, pero también que está frustrado, que tiene miedo o que tiene ansiedad” - El Comercio Perú",
+      "published": "2026-12-30T18:32:17+00:00",
+      "sources": [
+        {
+          "name": "El Comercio Perú",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSVVKTkl0SmZJYU1hcEtiRkp5S2dGemEyZWpZa2lLeDVoeS10eW1hYVMwS0ZCY3FHend1YXlDa2hVeXhqNXVTTVpXV0ZPcnFSaHdnV0NrUkRNUWpzY1NYQU5VNTRBTXdhQjBBUWdPTHpNcl9JS1JDNzhXcUR3ZDlUNWtKS1N4WF90dlpHRW1OVFhYdTI1ZzdfRTZnRWRveTQ1eGJkXzdwRFdEYXVVemVjS1Fycmk0WjdLakdkUWRudVVXMkxhM2ZSRW4yRlZTUE84SzZQTjM1akdPR2ZyWllvWmMwb082QU05MlA1T21VR0hwMUpzSm52aEJ4UmVKcnI3ZGV2ZGlaeVl4M2NhWG9ucTJNSkNRbFJJSmlFdVkxYXlILUtLWmd5NWpVaGFUSFBWZUhPV3BsRkpUQVpjNHYxZlJxMGtLQdIB2gJBVV95cUxQWDVHNG5hdy1TOUlVTXFKMlloSEZVcjI5X2E2SzV6ZS15V05UWnB5OWF0R2thWmE2N0oyRW1YZUhYSWt2UGl3LV9SLVQzTTlLLTl2T0lrX3dGek10VnJhTUdTQkVPY2lKTU1hWFZfLUhIaDVFbE5iUFo0OHR5VFVKOVdhUVBia0JSdDZ1eGNPUGJ0dGFZLWtKN1E0SG1OMWhlMy05TUloWGk4QTRtY3ZEWF8waDZTNTd5aXowUmt2RTJENmZPbFc2U05XMFFyVFBTNzRXSThUczdsSk9kNEFGcGJSX3FmSUdFYWR1eVg0MDdfSE1FeWFVaXhXNFI2RXFQaG5xZDFvQlVhTjBsYjE1OThjN0NVajg1T01XSnlLdC1WcDM2bWlzdkd5OFlQVXVZU0VLUjZVWGo4SHV4SDVUMjBQNTNOeW9odTVxLU9QZnlRckppT2FnSDBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5a953b46c16",
+      "title": "“Estamos controlando la ansiedad”: los Patriotas acarician su primera final de la LVSM en 14 años - El Nuevo Día",
+      "published": "2026-12-30T18:08:00+00:00",
+      "sources": [
+        {
+          "name": "El Nuevo Día",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMXMzS0RLY2pVWFRnM0xaUmRlRHFzQWZfTFI1Z2RuX0RlUTUzaXRfSW5zbWgyT09ROW1OV0lJUEI1MFpkLUw1ZEkxbUE3NFloSDdDbG1VVGpDYVZIZjNfeVNGaVg3bHM4NmRGVnFpVUVrX0N6VE9MdXZpc01CNFVUNldPRG9QU1RiRWFDdEVxckVKdGdCb2s5Nmc4b05ibW5fdEVrcVhDU0hiVHZXN3J3OW42LVhFUEhqbG16SHcxNWhSNnhwYkMwV09lSm1GM3F1bUdsY0hEWkZkSktrQlQ0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39feb7173900",
+      "title": "Navidad y Año Nuevo: por qué las fiestas pueden aumentar la ansiedad en personas con trastornos alimentarios",
+      "published": "2026-12-30T17:28:55+00:00",
+      "sources": [
+        {
+          "name": "Publimetro",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb0Z1WXp4S1Vfc0RFRkZ0MzBnRjI3empSNzZzSUpZZm51aHBkY1hRb2VTYmItMFZqLWtMUVpiUXJEZW1WSU5HOVRjejl3TzN2SWpDRXlGSGF5MkZNZEJqbGdjZUFaRHJvanJHSWhWQk44Vm5hbXpVdzNIUzA3TC1RNWJhMUxIeHJOSjFVTUZSZHMzbjE3QnkzbGJKZ1VCM3RYMW9UeWRRUnIyNXQ0cmRzN2k2a09jdEZWMXF6UFEzS200eFE1blZNT25oR1hlLWF1Y25VU3FkVkRiaWM3WDA4VERnaV9adUJWZjU2Y1hn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7e51078c149d",
+      "title": "Expertos en emociones explican por qué las celebraciones de Año Nuevo disparan la ansiedad: “es el efecto de inicio fresco” - El Comercio Perú",
+      "published": "2026-12-30T17:10:00+00:00",
+      "sources": [
+        {
+          "name": "El Comercio Perú",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQUMwcHlzOTloX0ZOMVNWVU9iUHNZMlVUazhrN0NRWEMtdzNZYzF2T25HYlo4ZGZEdzB2SGx3Q0VoZlZTT2s5bkxqR2ExY19Ud0I1YnByUUJwb2pNbHJ0SVZoMi0xUl9KckZQeUZlR1FQZE02U24yVGVESGpjUG81ODJ0dGR3d2ZBNXZkUkpwQmI5cmI5OWZ3dVhFRnB2V3lvNTBMTDBLdDN0VmlkVDZyb25fVXNseFNKS25kSWt3di1kSVYxbWlVbFZfU290U292OGItbk5JOFFVOW85M0FocDBadnQwSjBzekFYMGtJQ2QzTVp3RXVCTThuc2dDZzNq0gGUAkFVX3lxTFA0YWNkVEM0VFVGVm84UThRMjZ4QloxZi00OEhOVHpoaEZvSm5naVc0S1pxM3k0ZU81UVNXR1ZCQ3dNZGtjQTBHdmFFOThxRzNSa3h5N0w2dVlFTXIyQmotbElJX2dwekl5SjYzdndYV0psZlNwSVhjVHFGRkZZR1pvX3FRVlBkdksxWHVVSF9BQ0QxOUhvanZvSlFkTlV0ZlBmaUF6RklqazJPTnFHREVEb0toWWZjWFRoSi1yclhFVnF2OUIxVzFNZWRNOENzb2JYV2VyUjdETGhSeWdvM3dVVXNDU1pBTG9GSmZCT2lvOER0Nk1uOVdTWnBBZTFVRnZqTG93LU1GOThvc2lQU1NaVTZscg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4aa63ab56f5c",
+      "title": "David Epstein, periodista: “Debemos poner límites, todo el mundo lleva una lista de tareas tan larga que le da ansiedad mirarla y tiene que tirarla a la basura” - La Vanguardia",
+      "published": "2026-12-30T14:56:52+00:00",
+      "sources": [
+        {
+          "name": "La Vanguardia",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWjhqOGNpMXFlRklUWE1XRVljbmxNSGt6YlI3d011Z1pFN2pZTUZIUUd4X2duZUpCVEdGODhLVUM1MkZkRTR0RlRFUGZuLWotTVhQQXd2UUxwSGtITzdNYXlSOFh4d3RmemxOd0ZjaHFER3ludzhYT2V5cGxuNktjSkxHZlRoWDhzaERSWk5TdzhDLVJIWXk5a2RiZlhtdXJMS1I0LU81NjdtZUJJSHJPVzNlMXdSdjBvN0N3eU5RbFRFMjBjM1o5Q1hhUWlBME5HaGVGbnpFX3B2YllkdXp3UGFGR01KR3RHS3NfSHJNa3VJV0QwcUZ0RDc5Rmg3R0ljYlHSAYcCQVVfeXFMTW92WFhJOC1Qc1JWQXFDLUplRWc0QUZZZTNkQ0VVUkNwQVliRklHbDJFbzZVbnF3dnl2TmkzUjRqWWktYlpDdEo1MXhjcmFNLTJ5YTdhRk9ETG5wczJXWlRlQ1Nxd0h3aGZJUWVnVzVtV3JUT0Qya2hEdHRsbjlhXzdwTVc1R3p5cWRnSFp0NEhMWjZFX2JhYWh1XzlZSU14eGcxQlRvTUxxMi1Ua1BjUkVhTEF6SW1TOFZ5Rnc5T09zM0hDd1Z1cjduTHFfOE84bC1qbk9sZDdLT1RoSVdheFd2VW5iS3M3NDFDMjhPT1dDLTd4cHlHTDFfR1NyVm1UMjIxclRRZjA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aa7a7a52ced",
+      "title": "Ansiedad como epidemia terminando este 2026, y nace el miedo - El Dia.com.do",
+      "published": "2026-12-30T13:14:08+00:00",
+      "sources": [
+        {
+          "name": "El Dia.com.do",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WcXh2VVlFaVFjb0JycnNLcllCcmlyemxDQ0c1dTJXMkxNc1B0WTNOUkowb3ZlaElwd0NsMmdWb1VDU3pwYmx4N0R2N3k2MDJrNW5TRlJvMjdMdjRSYjdOM25MWXJwaUdxOVVxdGJ3LUJTTEpDOE9jLUxGV3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e05e7410ddc",
+      "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EEUU en La Habana - El Observador",
+      "published": "2026-12-30T12:27:00+00:00",
+      "sources": [
+        {
+          "name": "El Observador",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbk9IVUtwZkRIcnRWdW9HVVNsVWRxUTA4dUp0MmlyTzhCQmZkVmNONWRxTzQ1QkF5ZTVFU0h4MTlqQ0syX19zTEtJY3lqSE9qRkRMVU12RFQwRm9POXo0YVVnSzhzZHlwR0t1UWVyOExKV0tuS0pUZWxwVW9PU0J0QnJ0Q0NraXNnV0E1TmVsVzJFXzR2SndpbzFOSExkYTZWZW9Qd2txekpFb196S2htNExxeDNKeHJoUUZJLTUtQVdJamN1elh5N180NXNqbTFMZDdDXzF0aElqeG5jdnA3QjJWcEdWUGtBWGVlMHB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3acd7068d623",
+      "title": "La «octava trampa» en terreno de aludes: cuando la ansiedad de diciembre choca con un manto inmaduro",
+      "published": "2026-12-30T11:03:32+00:00",
+      "sources": [
+        {
+          "name": "Desnivel.com",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRFd3QkQtOFR6WVU5MndVVGd3WHU0MGZDMVNMdk9XSUM2VFZQemI4NlJCN211cF9Lc2Q3S3NuVWJjYnRwVnFYVjdfbmpGaTd6djlHc015QkxfeEFMeGZ2S3ZKcVpWZExOOGZmaHgzdE9zUlo0SEJoXzZPYWtjX1NpVjRBelZ1d2JtQTBDSmZIbXNfS0FhZkpQTG9FQ1NkRVBMVXVhblJPOXRMSldyNi13ZmdWSnlvZWFlSkh2YzRGdk4zSWVXdm40bA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "ansiedad",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -777,61 +1769,6 @@
         {
           "name": "La FM",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDBtQVRnMmQtUzhjWEZ1cmxSR2MyWGU0eE5MNkdiSUdvWkJVMU16LXpuOGhDMmdpV2lTMVMwYzVXSFFidHNSRWY3RF94ZmRYLUpuMU84emdVUHB6dmRIY0pDNXpzMkVtVUhkWm9OTWVIUFpqMERkNExkS3c3ZWpKaDNOaWVDZ0RMaUR6SVV1dUNmVFotWU5DZnR0Mmo1UHhDM29idnFJdnF4SmFFaW15N0RXekh5UzZFNExGYXEydjZrYWdydGNISUV30gHKAUFVX3lxTFBKbzFzZVhaWXNuTXBpWHNjUTNweEk4dTVabDdMaDZBVXpURVdQdl82REMwTFJvZkt1cnlNLVNuSVZCWDFnX19YOWlYTDdqQlUwc1h3alBfOGZLUDJBZ1ZFbjYyeFJrLXQzX2ZSUFYwODQ0bXJEUlVoTVcydVhOWWViNTlsbTlyWjdTQnlWeVZ6QS01cGsxMnhQSUozMENvRmtSdlB3MHJ6Y2tYaW5za2tzUVpqazFrckVYckxwcDNSdHRKajBPTXEzWlE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapona",
-              "name": "Entacapona",
-              "url": "/drugs/entacapona/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8eb83ab6942d",
-      "title": "Plan de Choque en Salud registra avance del 93,11 % en entrega de medicamentos y procedimientos - Caracol Radio",
-      "published": "2026-12-29T20:55:34+00:00",
-      "sources": [
-        {
-          "name": "Caracol Radio",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMWVrSHdEcG4xRzFRblQ2Ui1RNWxzelp3aDhvZ0RCcUpKS290M0wxYUY4N3BpTkhyaktxNGF1OTJuSTJHamRuaHN3TE1wcmZoSzdtZFhOLVhxMkRmSUZrdFVibWtxSjkyQVY2ZkVKYTM0am5OS2pNUWg4WHdLV0NYRTRBaF9BSzRtTm9iM3dreURxelRFaTU2N0RsYVdqZ1NMeXlRV0Y4OUdKd1dkazhqdXB2NnktSGtEVXhEaDBjSmlOOEZfNXfSAdoBQVVfeXFMTjQ0aDBxQ3RES0xFd25vSnBmdkVBeTNCaW1qN1VJSGVHQWZPRU9XZmJCRkhvU0RpUk1aMVNRU0NTWElRejNqeG1tY1g3UGhnQUJwR3hfVnFoUkM5LUtyQU9wYXdvZjB2YWJPa1Jqci0zN2VPN1I3eHVROVYxMEhyVnloMHpWMEdwd3VBUHJVb29VXzRIdXNUalRIaDROcjlLejVDdWJ2OGRITXZaNE9JQWx5SUxxOERxRjVkRi1vTVZWNmZNTUN1NDRUZXJtdTl6d19IV1FKTFJoamc?oc=5"
         }
       ],
       "keywords": [
@@ -1954,201 +2891,6 @@
               "slug": "thimerosal",
               "name": "Thimerosal",
               "url": "/drugs/thimerosal/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7291d1174fc6",
-      "title": "Plan de Choque: Más de la mitad de los pacientes con medicamentos pendientes ya cuentan con el cierre de sus casos, lo que representa el 51 % según el último corte reportado",
-      "published": "2026-12-01T11:00:17+00:00",
-      "sources": [
-        {
-          "name": "MinSalud",
-          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUxsQTZZM0xFYUVmdDJOYlRCamZWQUx6eXQ1ZTNCU1JtcDlDcDZWeTRaR3YzMWF3UFhVWGVlRVQxZWQ2UEdzZG1kMF9sOWRPYmZ4M1lJeEFFc01nM01WU2FWUWkwWDVvdkdMa1ExRVdTYV96ZUJjT185U1FyY0NoNWV3UllVUDM5elVRTnM2SUp3WndHSGRQS0E4MndGTlRHMmVMdGNKcFpXVXQ3bEdNSDcxZlBxcjFYSTVHVW0yamw5Z01jOWtwbVE0cTR6dEZLUXVFTjVwUkZZaGFBaG45bzIzcEM0STlUMVFpS0l6UmZvaGx4a2VXNzV6MGUyVktXVFlpSHk3V0VMNVRnVV9jUVY5ZHpObGFpRGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "amantadine",
-              "name": "Amantadine",
-              "url": "/drugs/amantadine/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "entacapona",
-              "name": "Entacapona",
-              "url": "/drugs/entacapona/"
-            },
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagilina",
-              "name": "Rasagilina",
-              "url": "/drugs/rasagilina/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ea08fc9461d8",
-      "title": "Expertos del Hospital Bach Mai: Varios tipos de cáncer están relacionados con el humo del cigarrillo.",
-      "published": "2026-12-30T16:15:50+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFp3RDdmNGRDYUtidW45R2dKVEI2Rmlzd25sdzc1SDN2eElpcU1uaDVaR3BmWXFNT3hLN1M0R2k1SzBNb0hUQWVUS3Y4U1FpSHZXWlMzZlNSYnk1SkNRaFVGNHQtNzFRbk5TWXhWX2NjSGpCUUVxWGxMYVd0cmM2cHlqNXJvc0tiT1VlYzV3UEl0eXp2R3hQSHNnb1NOMjFz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
             }
           ]
         }
@@ -8328,56 +9070,6 @@
               "slug": "mitoxantrone",
               "name": "Mitoxantrone",
               "url": "/drugs/mitoxantrone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7fdaccf42b8d",
-      "title": "“Un deportista joven y aparentemente sano también puede sufrir una enfermedad tromboembólica”",
-      "published": "2026-12-28T14:15:00+00:00",
-      "sources": [
-        {
-          "name": "Univadis",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombotic disease",
-          "keyword": "enfermedad tromboembólica",
-          "related_drugs": [
-            {
-              "slug": "acetilcisteina",
-              "name": "Acetilcisteina",
-              "url": "/drugs/acetilcisteina/"
-            },
-            {
-              "slug": "acetylcysteine",
-              "name": "Acetylcysteine",
-              "url": "/drugs/acetylcysteine/"
-            },
-            {
-              "slug": "palbociclib",
-              "name": "Palbociclib",
-              "url": "/drugs/palbociclib/"
-            },
-            {
-              "slug": "talc",
-              "name": "Talc",
-              "url": "/drugs/talc/"
-            },
-            {
-              "slug": "teofilina",
-              "name": "Teofilina",
-              "url": "/drugs/teofilina/"
-            },
-            {
-              "slug": "theophylline",
-              "name": "Theophylline",
-              "url": "/drugs/theophylline/"
             }
           ]
         }
@@ -126547,36 +127239,6 @@
       ]
     },
     {
-      "id": "de093a81af00",
-      "title": "Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2",
-      "published": "2026-11-30T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "CardioTeca",
-          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cardiomyopathy",
-          "keyword": "miocardiopatía",
-          "related_drugs": [
-            {
-              "slug": "acetazolamida",
-              "name": "Acetazolamida",
-              "url": "/drugs/acetazolamida/"
-            },
-            {
-              "slug": "acetazolamide",
-              "name": "Acetazolamide",
-              "url": "/drugs/acetazolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "ec069399c7b0",
       "title": "Hipotensión ortostática: por qué ocurren los mareos al levantarse - Dosya Haber",
       "published": "2026-12-06T08:35:09+00:00",
@@ -129727,146 +130389,6 @@
       ]
     },
     {
-      "id": "fc8878edf5d3",
-      "title": "Nuevo marcador podría mejorar evaluación del riesgo de cáncer en esófago de Barrett Barrett - Lab Medica en Español",
-      "published": "2026-11-30T22:58:57+00:00",
-      "sources": [
-        {
-          "name": "Lab Medica en Español",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaTFmZHBKa3JMZGNHS2pQOGY5Z2ZLcENlYkctancwNnRBRTVNVDdubXFhSFhHdUwzMHJFZlNXdXNVaEY0MEhHTV9YSUEteHNJNzVOOW5wbTlBdGNRZzQwRVJEX3E5ZUVmZlNDaWRPdXVnMExCai1ZUEdMRTZhN1Q3bFFkNG1nTkZrT0hPYWYyNV9SckM1N3FiWnNIS1hwUGVqMVczTDZKV2NyLUVhOVhVblA4UzBTTnlGek50azBIX0prV1d2cFNTLVQwUnpKUXMwZk5zVXVwZk9KQm42S0ZhUTNVUDJHTUtub0NCM2owVm1nRUlX0gHzAUFVX3lxTE1fSWlfcTFpUjF1bHhhTnFRMjBXcDNpOTJaMkY5Z0RoYm45T29EcTNHdG5lVU4xbG1PeWthdU9JaFcyNUJNREhGWUthQ1pwVmpsaGhSWmJsckI4WE1nNWpzd1NtNi1YYVR2NF91NENuZlQ3VGE0Nkc1WTNYUzZieVh3d1lkd09TeEZnNFhXNy1DZWx1SXBMWDBQd1R5bXNoaTIxb0tOdG9ackRhSFY3VzN5YnJkeS1LakxZSXFYM09aMWV3QzZGSG9oc01rWHlhenUtQ0VRa0EtckN3MHY2WkRwNDV3Qk50RlJNcHhnR1NhYmI4bw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "35311e506ffe",
       "title": "Despliegan operativo contra extorsiones y préstamos gota a gota en la Huasteca potosina - Reporte Noreste",
       "published": "2026-12-04T16:23:26+00:00",
@@ -131503,146 +132025,6 @@
       ]
     },
     {
-      "id": "5b6523dc05ac",
-      "title": "Familia solicita ayuda para joven con cáncer",
-      "published": "2026-11-30T22:15:28+00:00",
-      "sources": [
-        {
-          "name": "Remolacha",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1Z3htbXlYeUFNTFQ4Ti01MW5Vc3FzQ2hmTl9Pd2Q5SXlLYUNJNGdyeVBqemp4bmFqWTBWYUwxWVQxRDI0akpFbjBrZ3VSU1RGV2Iwa3NMSndzTG5udkNKN2dmVdIBaEFVX3lxTFBHeEpuTVlnVmx0Nlkyc0QxZmctUXJrZ3c0SE1abjRldDlJLVBOV2R1Z2ZiMGdmV2ZnWHFyZ0hYNHJycGRvbTE2N0plazVERDBDVGNKcm9xaDQwUm0wTG4wcGlyMVRBdVJC?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "cáncer",
-          "related_drugs": [
-            {
-              "slug": "axitinib",
-              "name": "Axitinib",
-              "url": "/drugs/axitinib/"
-            },
-            {
-              "slug": "bendamustina",
-              "name": "Bendamustina",
-              "url": "/drugs/bendamustina/"
-            },
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "carbamazepine",
-              "name": "Carbamazepine",
-              "url": "/drugs/carbamazepine/"
-            },
-            {
-              "slug": "clofarabina",
-              "name": "Clofarabina",
-              "url": "/drugs/clofarabina/"
-            },
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "fludarabine",
-              "name": "Fludarabine",
-              "url": "/drugs/fludarabine/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurina",
-              "name": "Mercaptopurina",
-              "url": "/drugs/mercaptopurina/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vinblastine",
-              "name": "Vinblastine",
-              "url": "/drugs/vinblastine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a990dcef4f90",
       "title": "Xavi Abat, abogado: \"Si tienes fibromialgia, ya puedes obtener la pension de incapacidad; el Tribunal entiende que es incompatible con trabajar\" - El Confidencial",
       "published": "2026-12-05T01:45:00+00:00",
@@ -132340,31 +132722,6 @@
               "slug": "norepinephrine",
               "name": "Norepinephrine",
               "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5c4e13e8b363",
-      "title": "Ante aumento de casos en Chile: CAVEI propone incorporar vacuna contra el meningococo a estudiantes de 8vo básico - ADN Radio",
-      "published": "2026-11-30T22:41:52+00:00",
-      "sources": [
-        {
-          "name": "ADN Radio",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZlZjbkQyU2ZjNnptYlhUOGc3UXBENzJJTnVsdWxoUmlOQUEwaFFlMlZaOV94ZVAyeGdSNUQxNmdXRHJ4em1BcXVHeE14aHNqWHRjQlhxLUZreTVvRU05OVdPU1RldUYzVHFVS0NOVWZ4T1VMMVN5T3Y2cGZNWUJHdGstRVRtODhadGhRR1ZxemdNR1lqckJ1YVpldkNhS19tZlV6NURJN3BpSkw2RGVRUkZpN1pFNEhlOFpwQi1KUjEzRXZDUmo5UENNcTRRc1AzNGVHYjd5WW5RR1ZHZTBxSkt30gH2AUFVX3lxTE8zYThlZngxTTVOMUNZZ0lSaDlzOVkyc00yTGxQM25nRlhjNVNhZEtmZVZKZ3VhQTdxRHhMMjFob3Z4MDBrMU1aNUVvYjVQbmFkN0wzaVdRQURkaVRaQ25yNHVIa0wwQnQzbklDMTAwbGNJbHdSUFh0VjU3eVNCZFpsR2NmS1ZSSDZHbEZjbnNWTzlsRGVHd0NlZzR2S3F1cVp0enMyNzhaQ2dhZkUtUDJoWWs5Y01KVmFrVXhtTC05elFzTHN2YllOMVdWc1pIUm9kWWpfUWNIaURhczFpeGhYOEd6TTcxSFJRMndRUlk1M2lQQ2tUdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcal infection",
-          "keyword": "meningococo",
-          "related_drugs": [
-            {
-              "slug": "ethambutol",
-              "name": "Ethambutol",
-              "url": "/drugs/ethambutol/"
             }
           ]
         }
@@ -134378,71 +134735,6 @@
               "slug": "tinidazole",
               "name": "Tinidazole",
               "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bd0648beef15",
-      "title": "Avances en la lucha contra el VIH y el SIDA | 30 de noviembre de 2026 | Escúchelo ahora",
-      "published": "2026-11-30T23:22:16+00:00",
-      "sources": [
-        {
-          "name": "CódigoF",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc1BVLVVheEJ6dThCLTJlMHVDX0stOUlURFU4dTM1dDFqdXFRUkliX2swYTRYNzR2eE9wd3NwS1k0U1pmZFFzN3dIczhUTmhvZHFEeksxWEFnODE5Rmd3X2U0QTltSjRQM2tRdUQ4TkE0eHltNXlPZlRqRWw2TXJBMGxmOVBDZjJqVXVxVUdfSVVGbmNLMEYwSmFzejBhVnpHVGpxWDVR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "aids",
-          "keyword": "sida",
-          "related_drugs": [
-            {
-              "slug": "tinidazol",
-              "name": "Tinidazol",
-              "url": "/drugs/tinidazol/"
-            },
-            {
-              "slug": "tinidazole",
-              "name": "Tinidazole",
-              "url": "/drugs/tinidazole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c16fb7475fe6",
-      "title": "Salud advierte sobre presencia de salmonela en pollo empanizado - Sinart Digital",
-      "published": "2026-11-30T23:15:35+00:00",
-      "sources": [
-        {
-          "name": "Sinart Digital",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYUg1U2lOOU1kVllCaXV0RkVrUlFWbzdXNFNKWHp4aWNKVFppdUEwSlNkN0owNUpVTjhOcjZlYkRPZ0I1ZWNFWmFjMEQ0dTNYN1MxUXlVVHgzNWN1RWh1S08wQUxIQ0dlejZwczNhLW5GczVCb0RVT3JYRUh1WE10YS1pWGJFX2s2Z3d6a1RKamh4OTZzamM5ZEkzRWRya1g0WGs1eUZHcGdSdzQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonela",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }

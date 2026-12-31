@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre EPOC (obstructive lung disease)"
+title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre EPOC (obstructive lung disease). 27 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 29 noticias, 3 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# Noticias sobre EPOC (obstructive lung disease)
+# Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre EPOC (obstructive lung disease)?">
-<strong>EPOC (obstructive lung disease)</strong> tiene actualmente <strong>27 noticias</strong> y 3 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
+<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>29 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar obstructiva crónica» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,23 @@ Esta página reúne las últimas noticias de salud sobre «EPOC» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (29)
+
+### [La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+2026-12-30
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+---
+
+### [EPOC: falta de aire, tos persistente y flema, señales de alerta que no deben ignorarse - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaTYwMVlDNzUtMmJuTUdmZnJFTTQ5S0dkZnlQU0R6UGNjMGdKUmxqcGYtM3BfdGZrbFQzVnZ6QUFDQnRXUWQwOUZ2a2ljdzZOUEhISWpFZ2xEOEQ4YV9GQ3dwUkFPNTNGeTd5SGhJUzBfeGtVLUszdTRjWGFudTZ0cFZ1eFR6bmJKZFRSZzVzRUNHRVFMelB1S01rVXNmd3k0Rjd3OGRrR3ZPTlBjaWUwdkJhaWFWM2RydGZ3dWg1NS1pX2Q3b01odm5paFR5V1dLQnRSR0tYcm9MYmfSAeABQVVfeXFMTU5INWhkNTRTNEc3NTBvTmFsb1FBWTJNcmp4a0NMN2J3S0JmUjBnb09SU1JmTDNvQlVXaHNVbUc0M2NHTTlDQWVEU2xyOG5NVkpDemFOSjBsQ3ZfMHZITkhvSFFiOHcxc1BYcEd2aF9VZTEtaGo1Q1NiUVlYOUlaZ25XYkFYR094S3h1SjdMZjA1WUNkMUhhY2pvRjlFZ2xBSmkycGxJYUc2NjlQd3hqekF2VlBfemF5V0duNWs3cnBueHFNVTR5RE9OS09NMHhtdEFZeDVGWnU1OElncm9TZ1o?oc=5)
+
+2026-12-26
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaTYwMVlDNzUtMmJuTUdmZnJFTTQ5S0dkZnlQU0R6UGNjMGdKUmxqcGYtM3BfdGZrbFQzVnZ6QUFDQnRXUWQwOUZ2a2ljdzZOUEhISWpFZ2xEOEQ4YV9GQ3dwUkFPNTNGeTd5SGhJUzBfeGtVLUszdTRjWGFudTZ0cFZ1eFR6bmJKZFRSZzVzRUNHRVFMelB1S01rVXNmd3k0Rjd3OGRrR3ZPTlBjaWUwdkJhaWFWM2RydGZ3dWg1NS1pX2Q3b01odm5paFR5V1dLQnRSR0tYcm9MYmfSAeABQVVfeXFMTU5INWhkNTRTNEc3NTBvTmFsb1FBWTJNcmp4a0NMN2J3S0JmUjBnb09SU1JmTDNvQlVXaHNVbUc0M2NHTTlDQWVEU2xyOG5NVkpDemFOSjBsQ3ZfMHZITkhvSFFiOHcxc1BYcEd2aF9VZTEtaGo1Q1NiUVlYOUlaZ25XYkFYR094S3h1SjdMZjA1WUNkMUhhY2pvRjlFZ2xBSmkycGxJYUc2NjlQd3hqekF2VlBfemF5V0duNWs3cnBueHFNVTR5RE9OS09NMHhtdEFZeDVGWnU1OElncm9TZ1o?oc=5)
+
+---
 
 ### [Los neumólogos alertan: los cambios de domicilio y el humo en Navidad disparan las crisis de asma y EPOC - KISS FM](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa1ZOR0o3MGQxT2F0cE5mZ3lTX0QxZHNkXzY5dUJVdkt1b1MzRS1wZWVIS1dXNDRVcnJFSWxRZWcyR3BCU092eVd3enYtUjZJZk5ET0RjYTRfYWhVUng4VW96M2xoWm9lemF0bHo5dnJFU2pPM2lReUNXSFYtQWpGZGt5QkpFd0l2akNaSzFZVVFXVlRCSExaZ0dnMzNPdGFaTHRJaUZTQXEtTDJHVWQ5NGxSTGM4TkFjbGp1aHJRdl91ckNOT1lTWWx3Vkl0aENaQmtZ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre miocardiopatía (cardiomyopathy)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 14 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre miocardiopatía (cardiomyopathy). 13 noticias, 2 medicamentos relacionados."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre miocardiopatía (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre miocardiopatía (cardiomyopathy)?">
-<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>14 noticias</strong> y 2 medicamentos relacionados.
+<strong>miocardiopatía (cardiomyopathy)</strong> tiene actualmente <strong>13 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «miocardiopatía» y e
 </ul>
 </div>
 
-## Noticias relacionadas (14)
+## Noticias relacionadas (13)
 
 ### [Aficamten mejora la miocardiopatía hipertrófica no obstructiva en un ensayo - Estrella Digital](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmYtRF9uaXBZclV3LUVJLXZKUzB6UFhoTjNCUGxzY0h1RFhlaENkTGxscmZnWU00ajZrSDN5Wlc0OUpfckJsOGczLVZaeXM2YzBXcGJ2ejliT0tWVTgyVlFWOXRkUXJfb1l1cDlMLTk5N3F5SGo3WnY0cUtVdmx2UTFqa0dSeVF3aHdIcGh3UXc3WU1BWlpFUWZFU3Nod19NQ29XdlFZUUJNbjZLWFRWc1IwdUZLZUhua2FMcjNVUUpIZ1pKQ1o2VXlYc3lFV1A1TFQ0SUJDNNIB3AFBVV95cUxQVUlRRjJZZDJZNm5EazI4WlJHS21JVW1YS1ltbkU2Q0NNak1XWmpROWUwOXliWGY3QWVJWFpPRHowbVZaclg4X1k5cFVHNUl3V0p4ZjE4OWp2dU5PaEpRZ2pHM1R0ZkFWSEdxWDJsbzcxX2FKSUVsaGZaempNM0ZPN25jdGU0YXdOMm5QYUJOYV9mSWF6ek1QTU5kTU5LOG0yRHBTMnkwck5WNjF6SFFNTUpxQk9fTkJDVnhHOHdzZ3BPdnltNFVFc3BJYkxWMlVpOURRWkk1OGxnSzdE?oc=5)
 
@@ -134,14 +134,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRjA2bT
 2026-12-01
 
 Fuente: [Cedars-Sinai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdmZiZkVpQmU4MU8xNmIyV2w2TmFjejlTZjhQc1ZwN3Z3UWFlcXV3bFhCaG96ZlQySHMxR0FOLTI1UG5PbGRKcGJINWFDNUJuNWtyNzRUend2OEJqTXQybDh0ZXpBdUxQWEtFdnEyVTd2Uk85OWYzY25ZY29nSHdKLWVJS0MzMGZVMUVpeFptLWZNTTF1R08yc3ZkekJKT29jZ2E2NE93STlxOEltU2daaV85SEdVOGFmYWlFMldDZWs?oc=5)
-
----
-
-### [Influencia del ejercicio en la miocardiopatía arritmogénica de ventrículo derecho: variante gallega fundadora en PKP2](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
-
-2026-11-30
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgJBVV95cUxOMDAxbGxybUExWVEtNk4zNWNJT0V0djBORVFNODZOZXRYZlBIbXZQTndKc1NlS0Z6d1JrUFBWaDNvcUFqVG50LXJKRlg1UzVCcHVzVFptenlNaUdLTWtSQjFOT25FTmN3YUdKZGNMTUt2NW1CM3ZjM0JtbFF4a09hdVFndUFweFFIMExWZTB5SXBYZVoxR2d5anhuMEtxLW85WjBJV3lPZXZDSnpYcnFYb05IN3RabWhKLTZWemFQQmxKYUFiRlZUS2FPYmpnZ01yWGtNME9ZbXFjR3FzQkJnWHZmWkpPUVYyQmRZZkU3WmU5ZC1UazdvaE1PdDYwVEFsaVFYdWN4TVdZWWpCZnpJbmJvdFhhQQ?oc=5)
 
 ---
 

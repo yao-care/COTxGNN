@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad tromboembólica (thrombotic disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad tromboembólica (thrombotic disease). 2 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad tromboembólica (thrombotic disease). 3 noticias, 7 medicamentos relacionados."
 permalink: /news/thrombotic-disease/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre enfermedad tromboembólica (thrombotic disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad tromboembólica (thrombotic disease)?">
-<strong>enfermedad tromboembólica (thrombotic disease)</strong> tiene actualmente <strong>2 noticias</strong> y 7 medicamentos relacionados.
+<strong>enfermedad tromboembólica (thrombotic disease)</strong> tiene actualmente <strong>3 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,15 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad tromboemb�
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+2026-12-29
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxPX09aMFNuWERuRUxEOU5TYkVmS29rUk9pZE4zb3NGRmxVcTk3Ylg5WHZSc3FZSmpmY1RxQW92SUlhRkdPd0k0NEtlVEVJRG5xSG1ua2hlM0Z2Y0IydmIzMldhMTF0UDRLSENaMjVnUXFROC1TQVFaV0xZN0JEcWZfdEdCamZjeW5EbXFGNU1EWi1TdWo5a3hvRUNOOWRLcFQ0cTJ0MmtpZw?oc=5)
+
+---
 
 ### [Recomendaciones sobre el tratamiento de la enfermedad tromboembólica venosa en la gestación y la lactancia](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0TEw0bFZudGZaengyc2JjRE83WklDMU84UW9BS181RG1OOG56THZmWmlodXVQZ2UwdlQ4am15Ukkzbk16bXpCM0N5ZDBEOWo1ajYtSnVNUlVwR1pJTEY3LWRFbmNMMkttQU1KamZzSktVcXRsV0dsSDc5TzFfM3hUODZ3dU1PT0haVVN0WFphYjc3NFVjWGZNRkxKa09hZlZuQ1dlZnJmMkpiTFJhY3BKaVJqTmVoeWpJQnVuNFUxQW5ZeHZrODhfMVAwb2pWQW9PN1Zkbllhck9F?oc=5)
 

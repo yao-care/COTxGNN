@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Tocilizumab. 5 indicaciones predichas."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Tocilizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tocilizumab?">
-<strong>Tocilizumab</strong> tiene actualmente <strong>1 noticias</strong> y 5 indicaciones predichas.
+<strong>Tocilizumab</strong> tiene actualmente <strong>2 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Esta página combina las indicaciones predichas por IA para Tocilizumab con las 
 <li><strong>Indicaciones predichas (5)</strong>:<ul>
 <li>espondilitis anquilosante (ankylosing spondylitis)</li>
 <li>hipermovilidad del coxis (hypermobility of coccyx)</li>
-<li>inflammatory spondylopathy</li>
+<li class="indication-matched">inflammatory spondylopathy<span class="indication-tag">📰 espondiloartritis</span></li>
 <li>Kummell disease</li>
 <li>vertebral disease</li>
 </ul></li>
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Tocilizumab con las 
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (1)
+## Noticias relacionadas (2)
+
+### ["Alrededor de Lorca" con "T de Teatro" a beneficio de la Asociación Provincial de Espondiloartritis - Ayuntamiento de Puertollano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWjlGMy0wYjFXbkVuWi1OZ0pBd2dseWhUWXVEeHk1a1phaEtMeGhrT0pWcjdxSndaNjQ3N0tpMU45Umc3Zk9pS29oZlJ0MnNNdjM1YnFHbS1WN2ZaVEs5RkRSenJ3TkFIMUcxR3NTblZUTkw0ZXIyVDVLSnVqUkZzMWpweERjT1NEeHRQYWVBWFhUVWJRdVhadFI3RFJHbUhHeTZNRm1pZnVBRVVjTU5lN2ZFblNLcXdLTVVPZHBZbk8yVjFrX0FTZEV3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">espondiloartritis</span>
+
+<span class="news-basis">Relación: “espondiloartritis” → indicación predicha «inflammatory spondylopathy» (L5)</span>
+
+Fuente: [Ayuntamiento de Puertollano](https://news.google.com/rss/articles/CBMiygFBVV95cUxOWjlGMy0wYjFXbkVuWi1OZ0pBd2dseWhUWXVEeHk1a1phaEtMeGhrT0pWcjdxSndaNjQ3N0tpMU45Umc3Zk9pS29oZlJ0MnNNdjM1YnFHbS1WN2ZaVEs5RkRSenJ3TkFIMUcxR3NTblZUTkw0ZXIyVDVLSnVqUkZzMWpweERjT1NEeHRQYWVBWFhUVWJRdVhadFI3RFJHbUhHeTZNRm1pZnVBRVVjTU5lN2ZFblNLcXdLTVVPZHBZbk8yVjFrX0FTZEV3?oc=5)
+
+---
 
 ### [Kany García confirma que padece de espondilitis anquilosante y habla sobre cómo sobrelleva la enfermedad - La Opinión](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2hEamZDOTR6SE9jRnVENlBDeWwzVkZoX2NaXzV5d1FFRzlkczFkdDIwYnhkMnE3OVE5X0hhMUpzNk9MZHRJOVhJdU0yVG8xWXdwVGNXTzZjWWFiZ3RSQ09IbkFOY19rWHZGWFFyTDFWTVVSNmlfOU1xQ2tOZ1ZVNGFUN2RDbVpvYmlJTW9IeDl3OEV1RHpCLUVReHFrUHBWenpwR0JsM2pubVRFUmNsaEZFLS1rWFd3alRueHJiMExJeElJTHU5cTdOV3dhWTlsMmx1Rg?oc=5)
 

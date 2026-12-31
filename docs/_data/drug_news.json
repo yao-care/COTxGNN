@@ -15,6 +15,11 @@
     {
       "url": "/news/abatacept/",
       "title": "Noticias sobre Abatacept",
+      "count": 2
+    },
+    {
+      "url": "/news/inflammatory-spondylopathy/",
+      "title": "Noticias sobre espondiloartritis (inflammatory spondylopathy)",
       "count": 1
     },
     {
@@ -27,12 +32,12 @@
     {
       "url": "/news/acetazolamida/",
       "title": "Noticias sobre Acetazolamida",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -49,12 +54,12 @@
     {
       "url": "/news/acetazolamide/",
       "title": "Noticias sobre Acetazolamide",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "Noticias sobre miocardiopatía (cardiomyopathy)",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/hypertrophic-cardiomyopathy/",
@@ -71,7 +76,7 @@
     {
       "url": "/news/acetilcisteina/",
       "title": "Noticias sobre Acetilcisteina",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -81,7 +86,7 @@
     {
       "url": "/news/thrombotic-disease/",
       "title": "Noticias sobre enfermedad tromboembólica (thrombotic disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -93,7 +98,7 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "Noticias sobre Acetylcysteine",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -103,7 +108,7 @@
     {
       "url": "/news/thrombotic-disease/",
       "title": "Noticias sobre enfermedad tromboembólica (thrombotic disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -139,12 +144,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Noticias sobre Adrenalina",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 27
+      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
+      "count": 29
     }
   ],
   "/drugs/agomelatina/": [
@@ -248,12 +253,12 @@
     {
       "url": "/news/amikacin/",
       "title": "Noticias sobre Amikacin",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/typhoid-fever/",
@@ -357,12 +362,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 8
+      "count": 12
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 8
+      "count": 12
     }
   ],
   "/drugs/aprepitant/": [
@@ -855,12 +860,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "Noticias sobre Caplacizumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hemophilia/",
       "title": "Noticias sobre hemofilia (hemophilia)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/carbamazepine/": [
@@ -1011,7 +1016,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/bronchitis/",
@@ -1487,7 +1492,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 15
+      "count": 24
     },
     {
       "url": "/news/tendinitis/",
@@ -1939,12 +1944,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 27
+      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
+      "count": 29
     }
   ],
   "/drugs/epirubicin/": [
@@ -1970,12 +1975,12 @@
     {
       "url": "/news/ethambutol/",
       "title": "Noticias sobre Ethambutol",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "Noticias sobre enfermedad meningocócica (meningococcal infection)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/peritonitis/",
@@ -2499,7 +2504,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "Noticias sobre salmonela (salmonellosis)",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/sinusitis/",
@@ -3518,12 +3523,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/obstructive-lung-disease/",
-      "title": "Noticias sobre EPOC (obstructive lung disease)",
-      "count": 27
+      "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
+      "count": 29
     }
   ],
   "/drugs/obinutuzumab/": [
@@ -3711,12 +3716,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "Noticias sobre Palbociclib",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "Noticias sobre enfermedad tromboembólica (thrombotic disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -3740,7 +3745,7 @@
     {
       "url": "/news/papaverine/",
       "title": "Noticias sobre Papaverine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/ischemic-disease/",
@@ -3750,7 +3755,7 @@
     {
       "url": "/news/venous-thromboembolism/",
       "title": "Noticias sobre enfermedad tromboembólica venosa (venous thromboembolism)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/paracetamol/": [
@@ -4054,17 +4059,17 @@
     {
       "url": "/news/procaine/",
       "title": "Noticias sobre Procaine",
-      "count": 42
+      "count": 50
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Noticias sobre fibromialgia (fibromyalgia)",
+      "count": 24
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
       "count": 22
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 15
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -4407,7 +4412,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 8
+      "count": 12
     }
   ],
   "/drugs/rotigotine/": [
@@ -4424,7 +4429,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 8
+      "count": 12
     }
   ],
   "/drugs/ruxolitinib/": [
@@ -4518,7 +4523,7 @@
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 15
+      "count": 24
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -4576,12 +4581,12 @@
     {
       "url": "/news/talc/",
       "title": "Noticias sobre Talc",
-      "count": 25
+      "count": 35
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Noticias sobre fibromialgia (fibromyalgia)",
-      "count": 15
+      "count": 24
     },
     {
       "url": "/news/bronchitis/",
@@ -4591,7 +4596,7 @@
     {
       "url": "/news/thrombotic-disease/",
       "title": "Noticias sobre enfermedad tromboembólica (thrombotic disease)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tamsulosin/": [
@@ -4639,12 +4644,12 @@
     {
       "url": "/news/teofilina/",
       "title": "Noticias sobre Teofilina",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "Noticias sobre enfermedad tromboembólica (thrombotic disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -4729,12 +4734,12 @@
     {
       "url": "/news/theophylline/",
       "title": "Noticias sobre Theophylline",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/thrombotic-disease/",
       "title": "Noticias sobre enfermedad tromboembólica (thrombotic disease)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/laryngotracheitis/",
@@ -4797,7 +4802,7 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/ischemic-disease/",
@@ -4807,19 +4812,19 @@
     {
       "url": "/news/venous-thromboembolism/",
       "title": "Noticias sobre enfermedad tromboembólica venosa (venous thromboembolism)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/tinidazol/": [
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -4831,12 +4836,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 37
+      "count": 36
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -4882,6 +4887,11 @@
     {
       "url": "/news/tocilizumab/",
       "title": "Noticias sobre Tocilizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/inflammatory-spondylopathy/",
+      "title": "Noticias sobre espondiloartritis (inflammatory spondylopathy)",
       "count": 1
     },
     {
