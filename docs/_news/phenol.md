@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Phenol. 8 indicaciones predichas."
 permalink: /news/phenol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Phenol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Phenol?">
-<strong>Phenol</strong> tiene actualmente <strong>13 noticias</strong> y 8 indicaciones predichas.
+<strong>Phenol</strong> tiene actualmente <strong>14 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Phenol con las últi
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Las gotas oftálmicas de tramadol alivian el dolor en el síndrome del ojo seco refractario con dolor ocular crónico](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+2026-12-30 <span class="news-drug-tag">Tramadol</span> <span class="news-indication-tag">síndrome del ojo seco</span>
+
+<span class="news-basis">Relación: “síndrome del ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+---
 
 ### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
 

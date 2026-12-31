@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre ojo seco (dry eye syndrome)"
+title: "Noticias sobre síndrome del ojo seco (dry eye syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ojo seco (dry eye syndrome). 13 noticias, 7 medicamentos relacionados."
+description: "Noticias de salud sobre síndrome del ojo seco (dry eye syndrome). 14 noticias, 7 medicamentos relacionados."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# Noticias sobre ojo seco (dry eye syndrome)
+# Noticias sobre síndrome del ojo seco (dry eye syndrome)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre ojo seco (dry eye syndrome)?">
-<strong>ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>13 noticias</strong> y 7 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre síndrome del ojo seco (dry eye syndrome)?">
+<strong>síndrome del ojo seco (dry eye syndrome)</strong> tiene actualmente <strong>14 noticias</strong> y 7 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «síndrome del ojo seco» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -34,7 +34,15 @@ Esta página reúne las últimas noticias de salud sobre «ojo seco» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (14)
+
+### [Las gotas oftálmicas de tramadol alivian el dolor en el síndrome del ojo seco refractario con dolor ocular crónico](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+2026-12-30
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+---
 
 ### [Verano: cuidado con el ojo seco en playas y piletas - Uno Entre Rios](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG9ibFNJVW1fcnMtRTBkem9GSHUybWZpdUdBTFEzTDlqYnVZNHZFaTBPblgxdVBrSm1lR0pUZ3RGTDRnSHNlT0l1cEctNmxOWjZ6V0p6M0N1LWR2MjYtQmsybnFweTR2bUtocWVFRGozOXU5TGg4WkZpeW50MW1OUVpPcWwyVk9BeXdyUXVFdEEtNXJNQXlNOW9kcDVvSVd0MklUazVCQ25qZWxxczBmbVBR0gG3AUFVX3lxTFBhT1A4bFNwUEMyTThhaEE2ZERXZ2FiUkhGRkFyWF84SFJsajJxejAwMXNsYmZrNVFHRVNTR0F2Z2Z4dGRIZXd0QTFMaVYwaXdoNFhjREh0N3dHd0Y3U3pMRmdGWm1wSC1HaDJSU3VoSEF5a0ZFMG1UNTVlaDZtVV9fRVJ1T0R4ZjNDcDE0SW16V1VBS0o5Vzdkd28xZnhld1M4WVFuUGNBUzZOalNUeEJKcXFFRUJidw?oc=5)
 

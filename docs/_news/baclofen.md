@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Baclofen. 2 indicaciones predichas."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Baclofen
@@ -35,6 +35,16 @@ Esta página combina las indicaciones predichas por IA para Baclofen con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Tabaquismo: Andalucía impulsa nuevas herramientas - Noticias de Almería](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdF85Uk9kdlVXVzVjMXdfVWpBRTRac3QyZ3IwUlJMVTh4WkJyaW5iRV9ORGhEV1BVNEQyXzR2RGxJdk1nUnBGaVFFNFY2bVRFelY3VTNERzhTaUVDcW5YUU5EZ0Y0RHBkR0Y5bkhaWjl3ck8tbkk2LThIQkhkazZCNjNRdlhKa3p4YzVkVTNvTV9EYVZOM284NVZUcUJEdnpSa1lSSGNRaDFfb25ZbEVZaDZrdWZrQVV4WGxwSnRpb2pXUllPWHJBU01R?oc=5)
+
+2026-12-31 <span class="news-indication-tag">tabaquismo</span>
+
+<span class="news-basis">Relación: “tabaquismo” → indicación predicha «nicotine dependence» (L5)</span>
+
+Fuente: [Noticias de Almería](https://news.google.com/rss/articles/CBMiygFBVV95cUxNdF85Uk9kdlVXVzVjMXdfVWpBRTRac3QyZ3IwUlJMVTh4WkJyaW5iRV9ORGhEV1BVNEQyXzR2RGxJdk1nUnBGaVFFNFY2bVRFelY3VTNERzhTaUVDcW5YUU5EZ0Y0RHBkR0Y5bkhaWjl3ck8tbkk2LThIQkhkazZCNjNRdlhKa3p4YzVkVTNvTV9EYVZOM284NVZUcUJEdnpSa1lSSGNRaDFfb25ZbEVZaDZrdWZrQVV4WGxwSnRpb2pXUllPWHJBU01R?oc=5)
+
+---
 
 ### [El tabaquismo en el Reino Unido es inferior al 10 por ciento.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEhiVkJINnE4SnNYREhFbHN0cVNRQTB1blhwSXVVRFFZTkg2LVluZHFFMmxlWEx5MHAyZWxLV01hYXBlSWhsblI4US12d3paRGN6OVBmbWhRRVlSWWhYUUxTT0VpODFrQzNOb21zcTU1MTBNa1I0QlFNRGduVVNYbElheVBZUGJoU3piUnMxdjZVQQ?oc=5)
 
@@ -523,16 +533,6 @@ Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KOUlCS
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [Arepa Volátil](https://news.google.com/rss/articles/CBMifEFVX3lxTFBxV2FQa1lkNGgyeEdxdkp6ZDFRSTJFaVZVdW1lRkdLZmxPTmRvZGNjekFfQWd3ZTVSa2Q2bGlFUlpKSWgtUzFKTHpSbTRDYnNZNVdwU1RZaWJGMUpvQ2RTOGtsVUEzUE5zMkxKcDNab0htU0FJR0pQNjJ2WFc?oc=5)
-
----
-
-### [TDAH: del enmascaramiento social a la reparación de la identidad](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGI2bl9uckpwR2lzM3BhZWZSRnB6ZnpiNDI3UzVYTzhnZ0djalNtNERuQ2NLZ2tQWTFMcTczN2ZTSl9wb3JWbUo1TC03b1NZWkpKS3ByOE51MXF3NGZLRnBOckk1cUVJcndLWWpWZm9vUGlCdTROclV5cG9wTDdNYVR5ODV1ejFmUFJlWFBzQ0Y0cW5nRkFqOGk0STVLeE9sck1oN1JabDdmVC1LTm5Ia2VZZFFteG9USGFV?oc=5)
-
-2026-12-07 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [vanguardia.com.mx](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGI2bl9uckpwR2lzM3BhZWZSRnB6ZnpiNDI3UzVYTzhnZ0djalNtNERuQ2NLZ2tQWTFMcTczN2ZTSl9wb3JWbUo1TC03b1NZWkpKS3ByOE51MXF3NGZLRnBOckk1cUVJcndLWWpWZm9vUGlCdTROclV5cG9wTDdNYVR5ODV1ejFmUFJlWFBzQ0Y0cW5nRkFqOGk0STVLeE9sck1oN1JabDdmVC1LTm5Ia2VZZFFteG9USGFV?oc=5)
 
 ---
 
