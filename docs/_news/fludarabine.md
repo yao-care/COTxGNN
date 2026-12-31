@@ -354,6 +354,16 @@ Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0
 
 ---
 
+### [La vitamina D podría reducir en un 13% las muertes por cáncer, pero solo en ciertos grupos de individuos - Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
+
+---
+
 ### [La FDA aprueba Zenddmya y abre una nueva disputa por el mieloma múltiple](https://news.google.com/rss/articles/CBMisgFBVV95cUxOSUhBMGZuV1d4ZXVHV1FOcEZHQnp6UkFmMjAzVE1Rd0VaTS0tRzAxbmFyVTJOT2QtZkNLZ25WUlRVekNibU5Ob2FSWmI0RnhfMnhzamNRUUhaZktCT3lyNmI3VHZoOXM2LVRZdkRsV3lVYkczeEpaUG1faHZtcGJBZWd0YllidnhaQnowRDBuMDdBOUdqcDRqUnkzLXBuRkhyazZkZDROM24xeWdRZmFKam5R?oc=5)
 
 2026-12-28 <span class="news-indication-tag">mieloma múltiple</span>
@@ -531,16 +541,6 @@ Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
-
----
-
-### [El cáncer de pulmón puede causar silenciosamente complicaciones peligrosas que comprimen el corazón.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0VxYVkxbUNOWEFZbU1rZlJKb1g1V3ZDUjl5djM4YnAyVjlmSTAyVGFCM0ZqczFQZ0FCeDh5VVZYZUhLaUdyanVTb2Nfa0ZibGZWc0Vqc29uRnEtWHhqcTA2dFlrWVVDRU9EZGNCcmtnbFlxVkcxUl9Vd3ltTUZsRmx0UXBlYzBycnhj?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0VxYVkxbUNOWEFZbU1rZlJKb1g1V3ZDUjl5djM4YnAyVjlmSTAyVGFCM0ZqczFQZ0FCeDh5VVZYZUhLaUdyanVTb2Nfa0ZibGZWc0Vqc29uRnEtWHhqcTA2dFlrWVVDRU9EZGNCcmtnbFlxVkcxUl9Vd3ltTUZsRmx0UXBlYzBycnhj?oc=5)
 
 ---
 

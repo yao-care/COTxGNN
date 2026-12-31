@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Glycerin. 10 indicaciones predichas."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Glycerin
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Glycerin con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
 
 ### [Un peine experimental desarrollado en China abre otra vía frente a la alopecia - Actualidad Castellón](https://news.google.com/rss/articles/CBMieEFVX3lxTE43NlJPQXVwM3BwUGtqVnlKQkJlWHdmdjJndUhJeFdsOHA2ck84b0VIMEVqaWlmTkRDbmVKR3gxaS1vd1lQSkZ1WUlwNHNjN3dsS09Tdy05VUlUSVY2SFB2ZGJCM1hDNEdUc1AxZ3JKMUlxNmd1aWliSA?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [EL PAÍS Uruguay](https://news.google.com/rss/articles/CBMi4AFBVV95cUxP
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Elonce.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemNSZ1dPWm9uSUxrbE5QR2FSQXZlTWZ5aDFvV0t5QkplYWJjUTdZeGpKNnFFbFpkYTBxdWQwRVc5NThMN3FRZWZ2OTBPUDdpalBKV3h0R2xkeDlpMzdYUDRZa3FLeGRobGRQZzhRSkctYVNMam1CX3UyQ1B0czREZ285ZWI1Ymt0Y09sbjVINVI4VHM3d1RCZWIwc25WbmlZOFFFV3JYRjNZYzRsckxUWVVWSEVNd2lWVnk0SHUxa0xYTE5mOFBrWU1mSi03a09QWldr0gHMAUFVX3lxTFBQWFNINF9kSERrcjlDYlY1dU1acUNBeEZ3Q3dsbW5hMkVoVXJfZHptZzdPZUVHTjMzQmFEeVBMZG9qa3VrN3NHX3ZVSnYwaDYxanlfc2owQjExU0NyUzJqX21YS2JoTjYzNUFoTm9IY1pkWFdqS2REZ0czUHpWaGRqRkZaYUNGLTZOYjlaSWcwX1c1WDU1Zm51ejQwd08tZkJHZUVrYjNmeDVtLTNFNEs1djdQaDRxZDVpSnpOUGNRU2IxcjFZemZwWFAtMA?oc=5)
-
----
-
-### [Migraña: el rol de los pacientes en los avances de la ciencia - El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
-
-2026-12-15 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwclRGX2tkbkhIZjFxMGdYTzVQbVg2N3piU1Nxdzd0ZEhMSEJReVNFakRvdE9RUVZCaURaeW1GcXNxcU83YVloUTREOUpTVVYtd1BURXp0SHphdzJDcVU1TmhkamNVTldTcm5HZjNWdU9ad005Y1J1dXd1cEpNYTRibDh2RjdQTldmcEdwRWRFcVXSAacBQVVfeXFMT3VlQy1tRThGLWFxTU80TDJ4OXduVG1WZ2g5d2doN1BURHpkR1ZueGtkeHRmTDRGbHRCaWJOaEtSanhEMFVMSkNyY3IxRzU4cUx1VmlWRG12eDJwa2ZHdm5qNEQ1VjRJNHJCMmowTlR1bHgyWExtdEdSd2tJRVdFRnlHdUc0NUVBZ2gwZWV5VndWcnJsUllyNEhVcm5KVDR3SmhtMzV0SDg?oc=5)
 
 ---
 

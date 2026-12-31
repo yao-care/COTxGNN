@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Propofol. 5 indicaciones predichas."
 permalink: /news/propofol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Propofol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Propofol?">
-<strong>Propofol</strong> tiene actualmente <strong>41 noticias</strong> y 5 indicaciones predichas.
+<strong>Propofol</strong> tiene actualmente <strong>42 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Propofol con las úl
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (42)
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L1)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
 
 ### [ISP alerta por presencia de vidrio y material extraño en medicamentos y anuncia retiro de lotes de Omeprazol y Propofol - Soy de Osorno](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbFNRX1I1Q3ZwQkY4YWVqWFF1bWE3VTNHcVNVYlJrQzVNaEVyanlSVjhkYjhILWQ1cmtfdkR1NjNLVXlmOWZidGZDWnlLZGJyYU41RnJ1TlZGZUNpUTk3WVJkdU5tMDZWVVlzT2ZmTF9ES0k0MDBtN01wZkx0aXJ1bkJ6SVJsbUR3VUtlbkkxZWxpLUpGQ0NfM0ZQMXMxME8zcjlKNlBVODJxWmstMlJ1V2xmTFpXOWNoSjBFNlg2OWlHWE93c0NVVE1laGlNNXZkTkhId2h0UFBRSFZNZzdCS0dMczBVMmVpQUE?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>35 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>30 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (30)
 
 ### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
 
@@ -341,56 +341,6 @@ Fuente: [El Diario de Delicias](https://news.google.com/rss/articles/CBMirAFBVV9
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [ADN Paraguayo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWNHc19UbkpmMW1McmcyVEZDODlqdVJNS2FORzR4YkR0MWFMMHU4VW5pR1ljZ1JZRm5RLWtadjBsYkZTZ1JFYXJ4bWdXUEo1SGYtMEpmOGEtSnJ0dnl3OVZuQmlIYXcxQ2cwdzZNcWVnbFRMZ3h0T3kwajkwODFhUjI5azlhZjVqVDF2dFpTTC14YVVDZ3ZldEN6ZTE3VzUtSnVFQ2Y5ZnBJQ3lDOHdydlN0dHFSZFpzeWZwTHREbHY?oc=5)
-
----
-
-### [01 de diciembre, Día Mundial de la Lucha Contra el Sida · ENfoque - Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [Enfoque Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTlLa0RvLWxFV2VxR2dEbElZQVktMWE2TXRSc2VqbnBpTmExOUhGVGxqdkMwX28tYllLU0F0V09qd1Atamg3Y2EtUUxyYTBVQ29YSThwd0FIT3V3RmVtNW4xOFgxa2NIbU9weXZuTGdtdGd3ZUswTUhReHM2bmFHUC1ORk4?oc=5)
-
----
-
-### [VIH: 45 años del “paciente cero” de sida que nunca fue tal - La Vanguardia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [La Vanguardia](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2NpdUVIZ05BTThiSVphNF9OblBSUTdvRzBkV2UwS1JIdTYwSUdnbEwyT3JYTUhnVHU4MEstcTRRYUFlWnptdmVKRGxrM1BYb2YzYzZCa3NLZHhoUDlhOUtXZkhJNU1PeFZjTUdKR2VteG9OODhhQ2VUTVZEYllqeTRSckJMVE8xLUtROFhXUG5STV9iaVFkMDNUbzFpTWg0MTRUUk9kZlM0VV9NY0p6MkhycFhNQWVSU3pUZ9IBwgFBVV95cUxNemlWZjJvU3dQNThFT2I3dEVidmxCSkVVcGxaTnc0MGxKMTV1bUJQMERFLUlvdkZsVEtPbXdSUVE2M3d1NVhFajJhSUdYeFUzLUZBN3lOel9aX3owRXFIX0FTaDFkZ29PRzZxYU13dWN6ejRvVFNxY0VqcmRpVG5JVm84aUJYeElrbFRNTGp0c1BvMHZlRjJlcXdaWjljczg0UTE2WllUb3VidzlJZkVRUm1JMXVPN2dqbGx6aE1TbHk2QQ?oc=5)
-
----
-
-### [Día Mundial del SIDA: OMS aboga por un acceso equitativo a los servicios relacionados con el VIH - La Web de la Salud](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjNmNUgtbzVYcWFhSUhxOHJ3ZVU2enN6UDQwWG1UWG1yWkwzVjhYb0dvMzhXVXhOTkNHNjA3dDFKejM1emZCbV9ZV2tPZGRiellub1hZcTgzYUg1ZTFObjNGdl9Fa1VVa04tVkV5dTF5Q0M2Yl93LTBldmhBVWJYdFNHcDZEbmczNFpsNWlfai16N09kMENXYmtNUVJ4Nm83ZXMwUzNRRjFPRW9LMXJpV2JrX1Fzdjd4NHN5a292TmY?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [La Web de la Salud](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjNmNUgtbzVYcWFhSUhxOHJ3ZVU2enN6UDQwWG1UWG1yWkwzVjhYb0dvMzhXVXhOTkNHNjA3dDFKejM1emZCbV9ZV2tPZGRiellub1hZcTgzYUg1ZTFObjNGdl9Fa1VVa04tVkV5dTF5Q0M2Yl93LTBldmhBVWJYdFNHcDZEbmczNFpsNWlfai16N09kMENXYmtNUVJ4Nm83ZXMwUzNRRjFPRW9LMXJpV2JrX1Fzdjd4NHN5a292TmY?oc=5)
-
----
-
-### [VIH y Sida: El Desafío de Detectar a Tiempo y Garantizar el Acceso al Tratamiento](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFOb0JGcEtUSmF1dTJSb0JzQ3o5bHBJREZ5bWxOUEF5d1pBNnhNbFZ0T0xJT2ktaGxOOHpmeFdUQ1pucXk0blNSWjJQOWloT0p4bTBuX2hGd21GS0hyWEt5SHBUUmM4ZW1ROG1VZ2ltcFA2cFI2M3VmTGpjZmRteEtBa1lFVkczOUdvdVpESG1mWXU3dHF6LS1oQ3N0TkgwOUw1N015ODlNMUF2LVZWRGlmR0dWX2RrcTJTLUNKbw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [N+](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHFOb0JGcEtUSmF1dTJSb0JzQ3o5bHBJREZ5bWxOUEF5d1pBNnhNbFZ0T0xJT2ktaGxOOHpmeFdUQ1pucXk0blNSWjJQOWloT0p4bTBuX2hGd21GS0hyWEt5SHBUUmM4ZW1ROG1VZ2ltcFA2cFI2M3VmTGpjZmRteEtBa1lFVkczOUdvdVpESG1mWXU3dHF6LS1oQ3N0TkgwOUw1N015ODlNMUF2LVZWRGlmR0dWX2RrcTJTLUNKbw?oc=5)
-
----
-
-### [Los primeros síntomas del VIH que pueden confundirse con una gripe: cómo se transmite y qué diferencias hay con el sida - El Correo de Andalucía](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmVxSEp0QjNadk5KTjU5bkM0all0dzZXamF3SWtlaERxT21Ic1JNUzlsakg1RXFrS01raXRXUmNTUzkySmhLeHhjR2VBd2pka01MYUYxNTJ4b25EQmdRRlRWR2JRQ1pGZzZ0VUhFcENrbkk0ZG15NF8tc0EtYm92YUdUWDFYZFR6cl9mX1ZhMFlld1lMMzY4RGVxMGVrWUxnQXByQlNzeEVjVXprdWNfZlc1ei1UMFNveEZV0gG7AUFVX3lxTE9OZXFISnRCM1p2TkpONTluQzRqWXR3NldqYXdJa2VoRHFPbUhzUk1TOWxqSDVFcWtLTWtpdFdSY1NTOTJKaEt4eGNHZUF3amRrTUxhRjE1MnhvbkRCZ1FGVFZHYlFDWkZnNnRVSEVwQ2tuSTRkbXk0Xy1zQS1ib3ZhR1RYMVhkVHpyX2ZfVmEwWWV3WUwzNjhEZXEwZWtZTGdBcHJCU3N4RWNVemt1Y19mVzV6LVQwU294RlU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [El Correo de Andalucía](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmVxSEp0QjNadk5KTjU5bkM0all0dzZXamF3SWtlaERxT21Ic1JNUzlsakg1RXFrS01raXRXUmNTUzkySmhLeHhjR2VBd2pka01MYUYxNTJ4b25EQmdRRlRWR2JRQ1pGZzZ0VUhFcENrbkk0ZG15NF8tc0EtYm92YUdUWDFYZFR6cl9mX1ZhMFlld1lMMzY4RGVxMGVrWUxnQXByQlNzeEVjVXprdWNfZlc1ei1UMFNveEZV0gG7AUFVX3lxTE9OZXFISnRCM1p2TkpONTluQzRqWXR3NldqYXdJa2VoRHFPbUhzUk1TOWxqSDVFcWtLTWtpdFdSY1NTOTJKaEt4eGNHZUF3amRrTUxhRjE1MnhvbkRCZ1FGVFZHYlFDWkZnNnRVSEVwQ2tuSTRkbXk0Xy1zQS1ib3ZhR1RYMVhkVHpyX2ZfVmEwWWV3WUwzNjhEZXEwZWtZTGdBcHJCU3N4RWNVemt1Y19mVzV6LVQwU294RlU?oc=5)
 
 ---
 

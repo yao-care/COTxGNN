@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dronabinol. 9 indicaciones predichas."
 permalink: /news/dronabinol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Dronabinol
@@ -42,6 +42,36 @@ Esta página combina las indicaciones predichas por IA para Dronabinol con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Monóxido de carbono: dolor de cabeza y mareos pueden alertar de intoxicación - Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
+
+---
+
+### [Real Madrid pierde a Thibaut Courtois por una lesión: el arquero estará varias semanas de baja y le crea un dolor de cabeza a José Mourinho - El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+---
+
+### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+2026-12-30 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
+
+---
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 
@@ -510,36 +540,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwcl
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
 
 Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ2JxS3RSRkZpOGVlYno3ejFYcVBDd0ltZzdiS0kyaE1ydkVBSS1QbW1kNk5IRDdhMkVzZkxXVmhJQlRMRWpLNHpyT2N2NGJURm1Za3E3NEVKemlyYjVuRnRSelVUN2N4V1d5a01IOHZXUWZvWWZ2X21lcnhDUElwRThoT3dTWWtncmdLSmZSVnpMdUZPWEhpN0NZVnlUZGw3SEZzTTBEZ3gzejhWa2pSS1hv?oc=5)
-
----
-
-### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
----
-
-### [Infosalus.- La Fundación contra la Hipertensión Pulmonar concede nuevas aportaciones para impulsar los proyectos PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Notimérica](https://news.google.com/rss/articles/CBMigwJBVV95cUxQd2M4R2IwMnZOWk00SG84dDh5bzFrc1pNN0pRalczQ05FZ1I1bjhmVWF1NGZCbEEyYkhMaE1fd2o4Wk1mcVZtakF2djFTRlA5VWxjMTVaeFFiSmtORHFoLWcyWVZoMXdqeUdnd0RvT0c0SlJFUnJjbl9PcnpPcHc3el91UFdOZ2lxRjZkSjBmZy12bzlhSHR6bkl0NGhYVGJuMkp0VzhNX0NueUxqQkpzUzNWcXFTSE5CbjB1RDM1QUhpdnd4UTA2cGEwQjMwQzU2STdZM21RMWJQZ2dIU29pa0NmVnhhT3dBd0VUUU9YeDZ0NV9zd2ZTZEZIQldtR2hsOWVN?oc=5)
-
----
-
-### [La Fundación contra la Hipertensión Pulmonar amplía la financiación de PASION-HP y EMPATHY](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
-
-2026-12-11 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbVdhYkVFdmJwSUV5bWhVdjNEZEI5ZlhwdFNueFlmaVV6aDM5S3FEcFlnV3RmOUtlbG5kNzJKajNGOUFZODk4TWw1MHVLS0dUOWhkLW5uUndxNUJmT2lwbDdYRnFtMVIxLWRvZ1J6ZjFXUXdNZ2NQb0FXUnRDZEIyVlA1QjVGN2Z4Qm0yNDZ5aXpRU3lRdmFxWUxfNWRDVGJKNnNnWllrbHhjTERFRHZTZEFreE5rYXBYMjFnbThBZ3YxT3hZ0gHHAUFVX3lxTE9GU1VtV2FiRUV2YnBJRXltaFV2M0RkQjlmWHB0U254WWZpVXpoMzlLcURwWWdXdGY5S2VsbmQ3MkpqM0Y5QVk4OThNbDUwdUtLR1Q5aGQtbm5Sd3E1QmZPaXBsN1hGcW0xUjEtZG9nUnpmMVdRd01nY1BvQVdSdENkQjJWUDVCNUY3ZnhCbTI0NnlpelFTeVF2YXFZTF81ZENUYko2c2daWWtseGNMREVEdlNkQWt4TmthcFgyMWdtOEFndjFPeFk?oc=5)
 
 ---
 

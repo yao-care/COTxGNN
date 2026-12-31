@@ -348,6 +348,16 @@ Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0
 
 ---
 
+### [La vitamina D podría reducir en un 13% las muertes por cáncer, pero solo en ciertos grupos de individuos - Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
+
+Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
+
+---
+
 ### ["Como de ciencia ficción": Avanzan los tratamientos alternativos con inmunoterapia contra el cáncer](https://news.google.com/rss/articles/CBMijAJBVV95cUxPYjdXZ0RlVmx5bUdseGo0Yk1Jay1GNHBfczFUSnk0V2VQN3RfSlhIWmoyWVBGaEpnaGlIVEJVbGRUNnRNYXB2WXNFeXQtYl95VmJHV1pEdEkxNHBFRnZUc3ZCWmhUQVk4UUlHX2JWZ0dBbXBXUzM4dnY1TGpjX3RxVWRtY0tLRnJISEkwLTQtVnk4dFJRSHVyQk1nbzhGRUU1YS0zRkU0VlVVbTQxMGFMTTRERS15Y3hqRHUwRjAtRGxtTEprSndoZXZFRmNBbjhqQWJNeE9ZTmdmMXAwSnZBWi1QeTRmdGFEcWZTaHNFTmlLNmp3OGd5UFdWd2NtekVScGcxVzMxOGpPYkhl?oc=5)
 
 2026-12-28 <span class="news-indication-tag">cáncer</span>
@@ -525,16 +535,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVk
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0VxYVkxbUNOWEFZbU1rZlJKb1g1V3ZDUjl5djM4YnAyVjlmSTAyVGFCM0ZqczFQZ0FCeDh5VVZYZUhLaUdyanVTb2Nfa0ZibGZWc0Vqc29uRnEtWHhqcTA2dFlrWVVDRU9EZGNCcmtnbFlxVkcxUl9Vd3ltTUZsRmx0UXBlYzBycnhj?oc=5)
-
----
-
-### [Actualización de noticias médicas, 27 de diciembre: Complicaciones cardiovasculares peligrosas en pacientes con cáncer de pulmón.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkJuYUkybWxxMmFNRmRNdmNkUVk2NXltM3ZEMlBaRVpWLW9JSDlEdlFFRlluNmd1Zy14azNXYjA1ektRV0tkQmlLV3ZOUTBxeC1JVTNUeDVPVDFWUk5tRUh0ZFMxbnA4Z0FEVWdnZXcwVmtkWW96RUhYMUFjR1I5ZUVqRGdqcUtZM2JsWGRWWVl5UkZiakF6c0owakk3RDdVRkdYOHJJSXA?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L2)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkJuYUkybWxxMmFNRmRNdmNkUVk2NXltM3ZEMlBaRVpWLW9JSDlEdlFFRlluNmd1Zy14azNXYjA1ektRV0tkQmlLV3ZOUTBxeC1JVTNUeDVPVDFWUk5tRUh0ZFMxbnA4Z0FEVWdnZXcwVmtkWW96RUhYMUFjR1I5ZUVqRGdqcUtZM2JsWGRWWVl5UkZiakF6c0owakk3RDdVRkdYOHJJSXA?oc=5)
 
 ---
 

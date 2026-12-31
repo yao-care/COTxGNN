@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Indacaterol. 10 indicaciones predichas."
 permalink: /news/indacaterol/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Indacaterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Indacaterol?">
-<strong>Indacaterol</strong> tiene actualmente <strong>49 noticias</strong> y 10 indicaciones predichas.
+<strong>Indacaterol</strong> tiene actualmente <strong>50 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Indacaterol con las 
 <p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (49)
+## Noticias relacionadas (50)
+
+### [Monóxido de carbono: dolor de cabeza y mareos pueden alertar de intoxicación - Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
+
+---
+
+### [Real Madrid pierde a Thibaut Courtois por una lesión: el arquero estará varias semanas de baja y le crea un dolor de cabeza a José Mourinho - El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+---
 
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 
@@ -521,16 +541,6 @@ Fuente: [Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [consultorsalud](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zc2xFblkzaWpBUzZZa1NYbEU0YUJZVTkxWG5xTnNiQ1drVlhwbUNLQmdsWThsdmZXT2xCOHpUM3RQa3I2cExBU2R3ODlFdFlsU18xZVBya1czS0Y1alZvdlZzenJqNERPR1gzcA?oc=5)
-
----
-
-### [Cruz Roja Guasave impartirá curso sobre alergias y choque anafiláctico](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">choque anafiláctico</span>
-
-<span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [Debate](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
 
 ---
 

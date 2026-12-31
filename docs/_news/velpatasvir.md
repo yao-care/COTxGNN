@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Velpatasvir. 10 indicaciones predichas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>7 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -101,16 +101,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTm
 <span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
 
 Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5) · [La Prensa de Minnesota](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJBZDdOQVd3NGhJR1hxbm05WUJ3Q3BCV0JmdW90ZTBQcmdpaV9QOFlOdFFjUWVCWF9XRUFNeFV6ZVljNXlLMWcydFBHbC1FUGd6UHZQSjVvZ2pibjJ4SGw4WTk3MVk5SWhpbTFhak9nRWFnZlVrREZJZldoX1psY29hR3pPcWpTX0xybFF4cGREazJkSXJqbFNCenZMVU42U29pRUd6YjdNRU1udGotS1JB?oc=5)
-
----
-
-### [Bogotá aplicó cerca de 235.000 pruebas rápidas de VIH, sífilis y hepatitis B en 2026 y detectó 317 nuevos positivos para VIH - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
-
-Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis B (hepatitis b virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 5 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis B (hepatitis b virus infection). 4 noticias, 2 medicamentos relacionados."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre hepatitis B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis B (hepatitis b virus infection)?">
-<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>5 noticias</strong> y 2 medicamentos relacionados.
+<strong>hepatitis B (hepatitis b virus infection)</strong> tiene actualmente <strong>4 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis B» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (4)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -62,14 +62,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTm
 2026-12-01
 
 Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5) · [La Prensa de Minnesota](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJBZDdOQVd3NGhJR1hxbm05WUJ3Q3BCV0JmdW90ZTBQcmdpaV9QOFlOdFFjUWVCWF9XRUFNeFV6ZVljNXlLMWcydFBHbC1FUGd6UHZQSjVvZ2pibjJ4SGw4WTk3MVk5SWhpbTFhak9nRWFnZlVrREZJZldoX1psY29hR3pPcWpTX0xybFF4cGREazJkSXJqbFNCenZMVU42U29pRUd6YjdNRU1udGotS1JB?oc=5)
-
----
-
-### [Bogotá aplicó cerca de 235.000 pruebas rápidas de VIH, sífilis y hepatitis B en 2026 y detectó 317 nuevos positivos para VIH - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
-
-2026-12-01
-
-Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
 
 ---
 

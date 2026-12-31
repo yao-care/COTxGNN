@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Hydromorphone. 6 indicaciones predichas."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Hydromorphone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hydromorphone?">
-<strong>Hydromorphone</strong> tiene actualmente <strong>27 noticias</strong> y 6 indicaciones predichas.
+<strong>Hydromorphone</strong> tiene actualmente <strong>29 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Esta página combina las indicaciones predichas por IA para Hydromorphone con la
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (29)
+
+### [Monóxido de carbono: dolor de cabeza y mareos pueden alertar de intoxicación - Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
+
+---
+
+### [Real Madrid pierde a Thibaut Courtois por una lesión: el arquero estará varias semanas de baja y le crea un dolor de cabeza a José Mourinho - El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">dolor de cabeza</span>
+
+<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+---
 
 ### [Ordenan no adquirir ni consumir lotes falsificados de popular remedio para el dolor de cabeza: los inmovilizan de todos los mercados y puntos de venta - El Cronista](https://news.google.com/rss/articles/CBMinAJBVV95cUxPSlNTbC1Ba1Qyc1pOb2RvdTJaVFdaMnBqOThkMUFLRmFVcUY2UF9KekNBZS1wVXNsTi1hcHZEM00zT0NzN2Z2anZhaG01VnJtY2l1TEpGdDdYV2g0empGN3ZXTExoeGRpTXRuRnN1czFPUTQ1ajBDc3RHQndyc25MVXotejAyUTdUZFpHWkJWNHgwcHM0VWVObEctazl6RjhMWFdaRUpmcUZ4STNLNnJMNHRwMGxhWTZGM1N0NWJsLTdYcmFJb1VMMW5qWVJSYjBiRG9keGl0YmJVV2YxSmM5c3Y1S19ITzd0UlVEQ0JkTy1hcEZ2SFp4REFabEtEZkc3cklVSzBIWktlWkRkTW5ETEI5dlJSU0hKUHJtVtIBtwJBVV95cUxPRHBtQTBrTVRGZEJaSzdYVERQdEFzVC1UMHFRdWlJNTBFeWZ1VWg5OUFpcDFWTnExN1poZ3RPWTBuWlY5M3RVeW1WUTU0YXZOcmZYdGd3SjlHa2RJZ0NzYmZIT1pkUTRXcFp3bmQ0OW9Rbk5HR1NFTXhMM0dYYWpJNVRwZnh4aWFTZFplWDFHVUdqaVlpZ3RLMGE2T2RFNmlRc3V2WEk5UjhtYUFiRVhOM180dVp0VURTajBSQlNBeFBhbFoxWmtsRTRxWm0yeWREWEZDelBIVnhpQ0ZkV0lvMDNIRFZzd0I4cUVNZFd0RzFNZVBhdjVQWktGVnpnR2ZyTllQMjRNMnoxLWpCYUVBNFBKQkkyYXFNTThnekh1VzdROTh0R0FYa0tVbmpwVTROaHZ3MTVobw?oc=5)
 

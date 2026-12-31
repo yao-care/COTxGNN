@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre derrame cerebral (stroke)"
+title: "Noticias sobre ictus (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre derrame cerebral (stroke). 50 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre ictus (stroke). 50 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
-# Noticias sobre derrame cerebral (stroke)
+# Noticias sobre ictus (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre derrame cerebral (stroke)?">
-<strong>derrame cerebral (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
+<strong>ictus (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ Esta página reúne las últimas noticias de salud sobre «derrame cerebral» y 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El Hospital San Pedro de Alcántara estrena consulta especializada para prevenir infartos e ictus - Canal Extremadura](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaURBTjdJeFpBd0pCa05ienNvb3oxMWk0LWV3WDB0YlUxQzlZUzRlNmE4QXRxbUtHZ1RpeXNyWUl0OU9wVTZUMV9JVm45Q21oYVFwYzc4M3JfbGVIeDdjb1hidll4VU9Cbm03QVRPUWpTNDNRR2xibUZjZU5LWVhRX0cxZ3dKalZKQjJkV2dDU1JwT3dvZ2JDRGh3eHc1cnZKLW5ELUxLQzFjX243Vm1aNzBIZHlPazBHLVI5M0ZOVnJXSzV0MHc?oc=5)
+
+2026-12-30
+
+Fuente: [Canal Extremadura](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaURBTjdJeFpBd0pCa05ienNvb3oxMWk0LWV3WDB0YlUxQzlZUzRlNmE4QXRxbUtHZ1RpeXNyWUl0OU9wVTZUMV9JVm45Q21oYVFwYzc4M3JfbGVIeDdjb1hidll4VU9Cbm03QVRPUWpTNDNRR2xibUZjZU5LWVhRX0cxZ3dKalZKQjJkV2dDU1JwT3dvZ2JDRGh3eHc1cnZKLW5ELUxLQzFjX243Vm1aNzBIZHlPazBHLVI5M0ZOVnJXSzV0MHc?oc=5)
+
+---
 
 ### [Hondureño baleado por agente de ICE en Texas sufre derrame cerebral; continúa hospitalizado](https://news.google.com/rss/articles/CBMivwFBVV95cUxNRmVoVXVoNnIxNlRZSWxaN284R0VGdnlZN0FYaTg0UExUMGI1a0NVQnpTaU1mdWRhN3ptU00zSzRVLV9xeGUtcmhLaU9XQWpWMDJ5MHJyWW5SX2NRd2Vmd1VfOGFaMzIzQ3lIRDAwdF9RYmI4ZHlGaXIzbWVlZzR6clRpWl9iRmdCSWlCODNpd0p5REZEUWwxQjdxTDZkQVpUVXktQmRaWWFzZ054U2FyOEF4dEpWYUlEYlNDbUdjTQ?oc=5)
 
@@ -421,14 +429,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0
 2026-12-22
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk14d3dLaEZma3pCYmZKZzloXzRETkkzaVFuMnpCcGFxWlFWZ2hVbTM1MHQ1NF9wTnZpMi16UFgySFp6N0FSUm1Oc19LazBnSEY1UEN3SWZkdzJsOEVsN2NqRU85ZDA0cXQ2ZFNyNTZzLVgwQnkyeFNpTjVwN3FlYVFSSHEyU3dGOVFKNnhfajZUSWVtNEZz?oc=5)
-
----
-
-### [Tres momentos del día en que el clima frío aumenta el riesgo de sufrir un derrame cerebral.](https://news.google.com/rss/articles/CBMif0FVX3lxTE9UYlhQejlKQ0U4WURZMUlJcnh2VmpUQ1l2M095U3A4SHJ2aERncncyaVFKQXdBUXJPQ2gweUl2RDRoeVE1SUV3NXNmNFhwWWdYUDR6NmppX2s0T1R1b0x1Q0hvbzFaT2NVQnhlbE4yN09FbGxlOERQTXlucVFRZnc?oc=5)
-
-2026-12-22
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTE9UYlhQejlKQ0U4WURZMUlJcnh2VmpUQ1l2M095U3A4SHJ2aERncncyaVFKQXdBUXJPQ2gweUl2RDRoeVE1SUV3NXNmNFhwWWdYUDR6NmppX2s0T1R1b0x1Q0hvbzFaT2NVQnhlbE4yN09FbGxlOERQTXlucVFRZnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fluvoxamine. 9 indicaciones predichas."
 permalink: /news/fluvoxamine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Fluvoxamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fluvoxamine?">
-<strong>Fluvoxamine</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Fluvoxamine</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Fluvoxamine con las 
 <p><a href="{{ '/drugs/fluvoxamine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (8)
 
 ### [Falta de sueño afecta la salud mental y agrava trastornos de ansiedad, advierte psiquiatra - Radio Monumental 1080 AM](https://news.google.com/rss/articles/CBMi1gFBVV95cUxORnViUUNNb3pTUlVqYkZSd25tbEdIUDZCYkc2ZjkyaDJKWGtiWmhWV0dpLVk3cU1LZjRWVVVpNjQ0OUpaX19TeDlOQi11VE9POXJqQndoNHRubkVnMjl5Rm8xaklFQXF3LUlCQmprSlVIQV9zVkNuMERZVWgzNTJYaWJyMzhnZ3FrRGlfeE1PYjI4RjAyTnVud3VQUjh4SzN5RGViUGFxOU1BdDZfeDNjWjJVTkc3S3ZmSjdTeTdPU1p6b3VvV0EwRTRhTG4wbVJ5dGE3bkdR?oc=5)
 
@@ -120,16 +120,6 @@ Fuente: [TV Azteca](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPM3NwdTd
 <span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
 
 Fuente: [Portal Red Salud](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGVuZXI5d3QtTGpnaGVqdFBmVURseEJiR1FXTzRrY3MzRF90R0o3MnYwY2V5bUdVV3hTY09iNXdwb2NEOENaSnFvOURoSURFSGVTTzV1VURhSUl6VjlHMW5SWjI5NmNwSnZaQ1g0XzNobzJyZGZmU0NEY1hXM2Y4U01ydnZvNDhfRGNBMFdkLU5WbjFETHRuanBHbk11MzN2Q2c?oc=5)
-
----
-
-### [Cerca del 10% de los chilenos sufre algún trastorno de ansiedad - NOSTÁLGICA cl](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSWltdDROMFJpOXlvcVlqY3NTWVREVXVmTmdneHdQSzdvaW1wMjhwSUctSC1pZ3NJT2tOaDNtNklWUzVLdUo2UXM1MDBjNnNRVkxMSDM3dFZVZ0VYc2xjZ1Q2UnlnM3RFSTVFYzNjMENiVUgyN1hrZlNyZnQ1N3BtRFVGOEJldzBQRjR5c1VBcEdoWk44bldZeUhhRkUwNXE1NWUxdlJQSzNQRWpHb0hvcnUtTkFmZndha3FNMnlGOUpFZTdfdnlLM3AwSzAyRGtEamJuTWxoYm01MnNFY2gtT29IM0V0UHBHS21JOXQ1ZFRSczJKVXZMZGhlZ0ZNaERDLWhtME15NE01UmhiRzJfa3d4S2daZkxlaWYtQXBRbkJEck9fM2VjT2FNWTRNTzVZQkYteENVZWpfU2VDVTZ3NnQ2T2FMR0FT?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
-
-Fuente: [NOSTÁLGICA cl](https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSWltdDROMFJpOXlvcVlqY3NTWVREVXVmTmdneHdQSzdvaW1wMjhwSUctSC1pZ3NJT2tOaDNtNklWUzVLdUo2UXM1MDBjNnNRVkxMSDM3dFZVZ0VYc2xjZ1Q2UnlnM3RFSTVFYzNjMENiVUgyN1hrZlNyZnQ1N3BtRFVGOEJldzBQRjR5c1VBcEdoWk44bldZeUhhRkUwNXE1NWUxdlJQSzNQRWpHb0hvcnUtTkFmZndha3FNMnlGOUpFZTdfdnlLM3AwSzAyRGtEamJuTWxoYm01MnNFY2gtT29IM0V0UHBHS21JOXQ1ZFRSczJKVXZMZGhlZ0ZNaERDLWhtME15NE01UmhiRzJfa3d4S2daZkxlaWYtQXBRbkJEck9fM2VjT2FNWTRNTzVZQkYteENVZWpfU2VDVTZ3NnQ2T2FMR0FT?oc=5)
 
 ---
 

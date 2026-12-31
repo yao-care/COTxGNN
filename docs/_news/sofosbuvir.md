@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sofosbuvir. 8 indicaciones predichas."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sofosbuvir?">
-<strong>Sofosbuvir</strong> tiene actualmente <strong>20 noticias</strong> y 8 indicaciones predichas.
+<strong>Sofosbuvir</strong> tiene actualmente <strong>19 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Sofosbuvir con las �
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (19)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -229,16 +229,6 @@ Fuente: [LA17](https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXNYODg0RzEx
 <span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
 
 Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5) · [La Prensa de Minnesota](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJBZDdOQVd3NGhJR1hxbm05WUJ3Q3BCV0JmdW90ZTBQcmdpaV9QOFlOdFFjUWVCWF9XRUFNeFV6ZVljNXlLMWcydFBHbC1FUGd6UHZQSjVvZ2pibjJ4SGw4WTk3MVk5SWhpbTFhak9nRWFnZlVrREZJZldoX1psY29hR3pPcWpTX0xybFF4cGREazJkSXJqbFNCenZMVU42U29pRUd6YjdNRU1udGotS1JB?oc=5)
-
----
-
-### [Bogotá aplicó cerca de 235.000 pruebas rápidas de VIH, sífilis y hepatitis B en 2026 y detectó 317 nuevos positivos para VIH - IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
-
-Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxQSUFpOFY5LVhmalJwSmJ0TUh6N0U4WFlIOEhfRE9DOWd6X3JXdUJFRUVhQW02Q1VfNzFHSGFMT0ZEMV8xRHRrZDdMMGFMbHpZMW5IOHhXVVV0VV9UeVM5ZXJlMTZMZXZzLV8zbmZ1OVdYM2ZHRkpwVThZX21fX2lVZFczbmxnYk9LZFZiYWFGZVpfcGN0VGJPUEYxYXVsTzlVWnpRc21pajRqOU1nd0xONw?oc=5)
 
 ---
 

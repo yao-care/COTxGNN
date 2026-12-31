@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Caplacizumab?">
-<strong>Caplacizumab</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Caplacizumab</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Caplacizumab con las
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (7)
 
 ### [El Gobierno Nacional adquiere medicamento especializado para sostener el tratamiento de pacientes con hemofilia en El Oro – Ministerio de Salud Pública - Ministerio de Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTdGSXBrZW1vRTFWV0d5M1pfVnVERGdVaFZ0c0w4S3BJR2luSUdEbU5sRUlOTGh3dkNXT3BFaDNZWnpjNUhFTGkzTEd3MmxlUDlFR3FTUlhVRjduc3ZUSUNONk1McWxHM1Y2cnRPRExNLVVmSU41aTYwbU9naHM4TzE0OEk5SVdScFV5SHdKMnMzNU1Ea29WZXV4dkk2V0RJdFRJeFlOOFIwdUpYcU1vMjVhV3BMWDItbU45OG1qMGRvMDRHNjcxem5ESXBod0pIXzFiaHJzNWJxSGFVREJNWg?oc=5)
 
@@ -110,16 +110,6 @@ Fuente: [El Sol de Chiapas](https://news.google.com/rss/articles/CBMiigFBVV95cUx
 <span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
 
 Fuente: [www.sobi.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5)
-
----
-
-### [Luz verde para denecimig como nuevo tratamiento para la hemofilia A](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpmWmdpN0VLeHZxZWVlOGMwak1sSUNwUUNVTkxZdHFDelB4R001ZFNFcFFiSThQTDNfdVR6RDZMS1RsOGlCbFdPTUs5eGVKRW1EUGFPRlpqSEZQT09Na3FscDc3ZExHTm1kNEhzWUVWYXQzZzY5Ull4UFBfYnp6aEV5VXVhTDBVcVVvQkdScHlzSldoWkJiWg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hemofilia</span>
-
-<span class="news-basis">Relación: “hemofilia” → indicación predicha «hemophilia» (L5)</span>
-
-Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVpmWmdpN0VLeHZxZWVlOGMwak1sSUNwUUNVTkxZdHFDelB4R001ZFNFcFFiSThQTDNfdVR6RDZMS1RsOGlCbFdPTUs5eGVKRW1EUGFPRlpqSEZQT09Na3FscDc3ZExHTm1kNEhzWUVWYXQzZzY5Ull4UFBfYnp6aEV5VXVhTDBVcVVvQkdScHlzSldoWkJiWg?oc=5)
 
 ---
 

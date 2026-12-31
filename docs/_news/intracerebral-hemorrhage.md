@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 15 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 14 noticias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # Noticias sobre hemorragia cerebral (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>15 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>14 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «hemorragia cerebral»
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (14)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -143,14 +143,6 @@ Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMirgFB
 2026-12-01
 
 Fuente: [TN](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHIzdUNjaHdWRU5YZV9wTjVGQVRQSmcySzdpeTJXV19JeURtLXhFN3JvTV9ZdjMtb0kyYk1HSlJndUI4UG8tZ0NpdTFZOEllVVBfUk5GTjl3U21qWHRYRE5mUHBHZ1Fkb21lNnZJS093ZnFWaWplLWgzZUs2SF9SdXFCSXlvVU1KU2VNYmM3U0JhN0JWUlJTbUZYeHhXLVVsM1oyTnRqSndZc1BUdDJBR0RsY1FuWVVRd0Vqa3JrbWpFNXZ4UDF1a2N2TkQ0bldpNWptaTY3TDZDc09zZlpJYdIB9AFBVV95cUxNcmtLY0w3OUFkb1ptQktYVG1SSlQtZmR2bWNqR01ZMGNXd3AzY2p2LVRIU0JpWWVjb2NHQUxGWnZuMmpwVzZFSk5KZjBhYXVfU1ZrZWRZWVpLX3pRX1JCXzFGaExsZ1lBVDVBOUlqLXIxcTEwVDgxakQ0a0F0XzI3VHRhNE05VlV3TDE4X3NKb2V1MXN1ZzJUbDFvSXY1Z2pnT2dId3h2UVplbTV0a1h5UDkyR191eFkteEM5YVBoQ2c3Q0IzTnViUFZDRXVic0JKVXJFUXd0RldpWTd6N25DNHRGZF9jSjZZRzhJQkJ6T2M0WXhE?oc=5)
-
----
-
-### [La autopsia confirmó que el sargento Sandoval murió por una hemorragia cerebral - Mas Contenidos.Net](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWFzeG9QMjV4WF84V2xRcV9CT2pwZkJxazBJcEVHWGFGeEtyaW84RG9XRmxqclpzbm4zMnIyREFpM1JXTWdaNEtZbDdkMUlRdnY1Qjl1MHBUUkhQR2p1OS0xbmx6bi03dTZDak9KX055dmIxUTNRUVd0LUtqWWRRams2Z1UtbFR2akdkMGN0b2FZUUNLd2FYUVVXcE5fb3BqYlVMSjVGY3FJa1Y4Zi1aTW5KUUhLeEE4dkVqVVdB0gG2AUFVX3lxTE5YNEJLYkg4VENyLWdoN2xRMFhBTm1lM2hrNEU4STkteE1fTUNzM3N3WmJ2WVJYMzVBdmJpUVNJTEtUV1RZR0xTSDNNQmF3cEVKUTdBaFZBb09udXd1OVcwYVV5UkVhaVozbVpFSlU1TU1sREFON0RkZVBGd2k0bkMxNkhPTUE1eHRXelFxODl6WlRkaUp4M2F5SFNrbkZWUVVjUThySThqMjRlZHdkX1p4Q2lTY0JB?oc=5)
-
-2026-12-01
-
-Fuente: [Mas Contenidos.Net](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWFzeG9QMjV4WF84V2xRcV9CT2pwZkJxazBJcEVHWGFGeEtyaW84RG9XRmxqclpzbm4zMnIyREFpM1JXTWdaNEtZbDdkMUlRdnY1Qjl1MHBUUkhQR2p1OS0xbmx6bi03dTZDak9KX055dmIxUTNRUVd0LUtqWWRRams2Z1UtbFR2akdkMGN0b2FZUUNLd2FYUVVXcE5fb3BqYlVMSjVGY3FJa1Y4Zi1aTW5KUUhLeEE4dkVqVVdB0gG2AUFVX3lxTE5YNEJLYkg4VENyLWdoN2xRMFhBTm1lM2hrNEU4STkteE1fTUNzM3N3WmJ2WVJYMzVBdmJpUVNJTEtUV1RZR0xTSDNNQmF3cEVKUTdBaFZBb09udXd1OVcwYVV5UkVhaVozbVpFSlU1TU1sREFON0RkZVBGd2k0bkMxNkhPTUE1eHRXelFxODl6WlRkaUp4M2F5SFNrbkZWUVVjUThySThqMjRlZHdkX1p4Q2lTY0JB?oc=5)
 
 ---
 
