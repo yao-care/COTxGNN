@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre POTS (postural orthostatic tachycardia syndrome)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 6 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre POTS (postural orthostatic tachycardia syndrome). 7 noticias, 3 medicamentos relacionados."
 permalink: /news/postural-orthostatic-tachycardia-syndrome/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre POTS (postural orthostatic tachycardia syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre POTS (postural orthostatic tachycardia syndrome)?">
-<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>6 noticias</strong> y 3 medicamentos relacionados.
+<strong>POTS (postural orthostatic tachycardia syndrome)</strong> tiene actualmente <strong>7 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Esta página reúne las últimas noticias de salud sobre «POTS» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Los 6 mejores hot pots de Barcelona en 2027 - Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
+
+2026-12-30
+
+Fuente: [Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
+
+---
 
 ### [Evoplay renueva el clásico formato de frutas con su nueva tragamonedas Fruit Fusion: Three Pots](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0h1b3d6ajZPb1dKY0lOSGRBOFVqVHFOUmtEZlJCbmdpMFhobF9ycS1MTFVpcjIwRUxwNEpJUUpJeno0dmtTRTRWemU4MERXa2pUN1J4cmVlaFpSUnc1S1duYi1jajVaRVBRRjUxa2lOYzBGa2swMmJHTEZzZ3BBT1pIUF85RWJucnYySXkxUHltaFRJUGxuX0QzV0RRY1I5R3c2OTVLWmpROG9pdllid3BzUWVQRjE1Nlg1UGdvYm5KaEVSRUdPb2lqRlJOczY3X3J5b3QzWDJBYVIwNGdTRVpYeDVnVGI4eWYxbDk1d0M?oc=5)
 

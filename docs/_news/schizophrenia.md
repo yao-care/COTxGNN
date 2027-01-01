@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 11 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 10 noticias, 3 medicamentos relacionados."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre esquizofrenia (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>11 noticias</strong> y 3 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>10 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (10)
 
 ### [Danza mostró "foto" del Vilardebó: 50% de internos vivía en la calle, 38% fueron derivados por la Justicia y 35% estuvo preso; la mitad tiene esquizofrenia - El Observador](https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5)
 
@@ -111,14 +111,6 @@ Fuente: [Expansión](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eD
 2026-12-03
 
 Fuente: [Lab Medica en Español](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRFdkTUE2cW5nZWR2bHd0dzltUTRTcVpCa19LUkdfUEZtczFkVl85U0dVZzVYS19oY0t6X2JtSmpJeXdwODRKMDBEblQyZkRvbjNiZjF0a0ZUclRqNjFqLWF3ZlJRdEp0cDJ2U2Y2YXpFVkpfRmY0c1ZIMDBlNWFCMFFnNENpblBYT1paTVFjSnhXTmk2em1Odm1NRm15Q2I0ZGlMSlhWQjA1R2RhZjZlblNTSWRNVEdNVlFkTVFHa2c0ZV9hYjJscTl0T05lVEp6SE82dmRabzJpWHk1Xy1wX3MtRWxoUkVkOWNndHFLVdIB-AFBVV95cUxQVmtsbGRXdzNiQ09wbjFoSjVNclVwcTZ5ZVZkSmkzejBfMmZ6b0l4NjVCbDJJUnpZaTQ4TVYzVjhPcjAwN1JyNUFNczJwUXo1SmlPMjFyeXBJZndoc0ZVUFN2LW0zS2pjMUplWFozVFVZWmlzS0lyb2lkcDVDSzhZeWpqMlcyd2t5Q1d1WHdSenI0VHJKMHNEZnpZYjFmMzBiaHJCa2lWSG15RURtNmdKcWRyclkxd2lpaTdvYVVxeTVDQXIzUE1MNWN3azZ1TW8yOTczTHEtSnZMWDV0cy1kVU1YUW0yU19kTlVSankyQV9UdVpDMDZKSA?oc=5)
-
----
-
-### [GRAN NOTICIA, inmigrantes legales e indocumentados en EE. UU.: ICE LIBERÓ a una haitiana con esquizofrenia que murió de hipotermia días después - Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
-
-2026-12-02
-
-Fuente: [Diario Libero](https://news.google.com/rss/articles/CBMipAJBVV95cUxPWVRJWC0xM2pwTWlsQjFSdGd2TTFfNkVYWUxleURtZ1BsUGhLVmV1a1FDOENlSUVEODFZRHJnRzNORUw5N1dhcWg3RWV5bmRwNFZkUjZrMVN6bkFXZ3A5cVJMVk43eFhaY3hMSU9yS1RZZE1oYUxKVXFHQkN5Nm15Rzg2d1VsdkRiT3kwWVJKb1FCVWpEU1ZfcFl1VEpyUU42S3VKb3AtRERzZHhGcjQ1OEVJeXNhbW4xQ3BBZUQ0a19MclZoelAtczk0N3QzS0hzY1BiRlFYTzd1a056ODVnbVBqRzhOQWNjNS1WRVdNOUhmZndwNW9pclBnYUpJbVR2QThHbDY3Ni1VeDlwdmV4RW9BcFFLbGVSc2pLalk5SGd4MF9F0gGqAkFVX3lxTFBVLUl2T1FpZXQ3SXg3ZmlsRjlYZ2prNTRxLTd4MHhSUmVTLTc4cUhySVpwMW1aZWpxY1o3djJ5YVMyUmxGclZIWFktVms2YmVteVp6V0JkQ0dnVi0zZEdqbmtkSGtuY2pGbTdsN3FGekxzR21yN281Wmd6THZJVk1RZnV3NEZRcWFCN1ZiMHZ1MzM4czZjdUw0MERoaGpFQUs1cmMtbXlXVnRnN3hZNW9mWkc2SjdWRkhpUmlaWDdwdVhoQVQtLW10X0VyRVJpTkxUXzJaX0g2RkZLcTZ2VFp1ejRabGtweHE0YU1Kc01MdkZuSHB6RTJISTNSZ3B6YVotUmczMGpzN09ENzRmMG1qMG5MVHBDTmI1SjlZYlZCdTEtbktndk0xRXc?oc=5)
 
 ---
 

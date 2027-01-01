@@ -154,12 +154,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Noticias sobre Adrenalina",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/agomelatina/": [
@@ -372,12 +372,12 @@
     {
       "url": "/news/apomorphine/",
       "title": "Noticias sobre Apomorphine",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/aprepitant/": [
@@ -522,7 +522,7 @@
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -549,7 +549,7 @@
     {
       "url": "/news/mantle-cell-lymphoma/",
       "title": "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hodgkins-lymphoma/",
@@ -651,13 +651,13 @@
       "count": 50
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
       "count": 50
     },
     {
-      "url": "/news/pla2g6-associated-neurodegeneration/",
-      "title": "Noticias sobre PLAN (pla2g6-associated neurodegeneration)",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Noticias sobre TDAH (attention deficit-hyperactivity disorder)",
       "count": 50
     },
     {
@@ -1147,24 +1147,24 @@
     {
       "url": "/news/clofazimina/",
       "title": "Noticias sobre Clofazimina",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/clofazimine/": [
     {
       "url": "/news/clofazimine/",
       "title": "Noticias sobre Clofazimine",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/malaria/",
       "title": "Noticias sobre paludismo (malaria)",
-      "count": 22
+      "count": 24
     }
   ],
   "/drugs/clomipramine/": [
@@ -1956,12 +1956,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/epirubicin/": [
@@ -2161,12 +2161,12 @@
     {
       "url": "/news/fenoterol/",
       "title": "Noticias sobre Fenoterol",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/fentanyl/": [
@@ -2246,7 +2246,7 @@
     {
       "url": "/news/plasma-cell-myeloma/",
       "title": "Noticias sobre mieloma múltiple (plasma cell myeloma)",
-      "count": 31
+      "count": 32
     },
     {
       "url": "/news/indolent-plasma-cell-myeloma/",
@@ -2589,7 +2589,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 22
+      "count": 21
     }
   ],
   "/drugs/indometacina/": [
@@ -2637,12 +2637,12 @@
     {
       "url": "/news/iobenguane/",
       "title": "Noticias sobre Iobenguane",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -3216,12 +3216,12 @@
     {
       "url": "/news/metocarbamol/",
       "title": "Noticias sobre Metocarbamol",
-      "count": 43
+      "count": 42
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -3272,24 +3272,24 @@
     {
       "url": "/news/metronidazol/",
       "title": "Noticias sobre Metronidazol",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre Miasis (myiasis)",
-      "count": 15
+      "count": 18
     }
   ],
   "/drugs/metronidazole/": [
     {
       "url": "/news/metronidazole/",
       "title": "Noticias sobre Metronidazole",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre Miasis (myiasis)",
-      "count": 15
+      "count": 18
     }
   ],
   "/drugs/miconazole/": [
@@ -3535,12 +3535,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/obinutuzumab/": [
@@ -4054,12 +4054,12 @@
     {
       "url": "/news/primaquine/",
       "title": "Noticias sobre Primaquine",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/myiasis/",
       "title": "Noticias sobre Miasis (myiasis)",
-      "count": 15
+      "count": 18
     },
     {
       "url": "/news/wound-myiasis/",
@@ -4081,7 +4081,7 @@
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/tourette-syndrome/",
@@ -4424,7 +4424,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/rotigotine/": [
@@ -4441,7 +4441,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Noticias sobre esquizofrenia (schizophrenia)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/ruxolitinib/": [
@@ -4467,12 +4467,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "Noticias sobre Salbutamol",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Noticias sobre anafilaxia (anaphylaxis)",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/common-cold/",
@@ -4860,12 +4860,12 @@
     {
       "url": "/news/tinidazol/",
       "title": "Noticias sobre Tinidazol",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -4877,12 +4877,12 @@
     {
       "url": "/news/tinidazole/",
       "title": "Noticias sobre Tinidazole",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/aids/",
       "title": "Noticias sobre sida (aids)",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/vulvar-neoplasm/",
@@ -4894,12 +4894,12 @@
     {
       "url": "/news/tirosina/",
       "title": "Noticias sobre Tirosina",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/postural-orthostatic-tachycardia-syndrome/",
       "title": "Noticias sobre POTS (postural orthostatic tachycardia syndrome)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hyperthyroidism/",

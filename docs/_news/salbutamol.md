@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Salbutamol. 8 indicaciones predichas."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Salbutamol?">
-<strong>Salbutamol</strong> tiene actualmente <strong>27 noticias</strong> y 8 indicaciones predichas.
+<strong>Salbutamol</strong> tiene actualmente <strong>26 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Salbutamol con las �
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (27)
+## Noticias relacionadas (26)
 
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 
@@ -299,16 +299,6 @@ Fuente: [Uno Entre Rios](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSk
 <span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Reto Diario](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTThWT3ROV3ZGVEtIeElvRDVWeEhzT0FsZUlnRWNUT3hZWTV1SmJ2WXBzVmk0cTBWM2l6NnBaRF9ubF81RUp6MVRIOUQyUGpncDlNSzVIUGtJSk02dnBOX2MyYTBWQnQwc212bXRrTGJqel81QUV1U2ZTTzBYQkIyTXo0T053LUc1V2ZDd1dnSERNc2x5Nlc0bWxRX0JFdWZnSzN3TnRFcFlSRFJkU00tVHFIdXNEbXp0Xy04cVpsUm1IN1U?oc=5)
-
----
-
-### [Cruz Roja Guasave impartirá curso sobre alergias y choque anafiláctico](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">choque anafiláctico</span>
-
-<span class="news-basis">Relación: “choque anafiláctico” → indicación predicha «anaphylaxis» (L5)</span>
-
-Fuente: [Debate](https://news.google.com/rss/articles/CBMiywFBVV95cUxQamxNcmY1ZEhuVzNiUFNkRVpSelJvWmUxY0EzMGJsbHdRT21HNUh4dmRFd0VjS25iN1p5NTB0LVMzMXlfQkZaZm03aW5aOUVqTGR0OXB0aHNKb0RhNU1NcjM4Z09KU05ka1NLQ3Q2XzI4SG01eVFaeUVRb3FZeDdWS0gyTFZuRG9CZDgyc1hpVDdVUWhidlEtMlZQa0ZuUjVMMjhDLTFGSVdidTFIZ0lQMlZmeFpXY1NVQXhUZkJlVEhYU3BXWnhQbUpJOA?oc=5)
 
 ---
 

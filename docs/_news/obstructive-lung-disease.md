@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 25 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease). 26 noticias, 3 medicamentos relacionados."
 permalink: /news/obstructive-lung-disease/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)?">
-<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>25 noticias</strong> y 3 medicamentos relacionados.
+<strong>enfermedad pulmonar obstructiva crónica (obstructive lung disease)</strong> tiene actualmente <strong>26 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad pulmonar o
 </ul>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
 
 ### [La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
 
 2026-12-30
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+---
+
+### [Las bacterias estafilocócicas pueden indicar peores resultados en las exacerbaciones de la EPOC](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
+
+2026-12-28
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
 
 ---
 

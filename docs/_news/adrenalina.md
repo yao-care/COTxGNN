@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Adrenalina?">
-<strong>Adrenalina</strong> tiene actualmente <strong>25 noticias</strong> y 3 indicaciones predichas.
+<strong>Adrenalina</strong> tiene actualmente <strong>26 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Adrenalina con las �
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (26)
 
 ### [La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
 
@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Adrenalina con las �
 <span class="news-basis">Relación: “enfermedad pulmonar obstructiva crónica” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
+
+---
+
+### [Las bacterias estafilocócicas pueden indicar peores resultados en las exacerbaciones de la EPOC](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
+
+2026-12-28 <span class="news-indication-tag">EPOC</span>
+
+<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
+
+Fuente: [Univadis](https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ3lJaTdZVjI3RHpTS2RpaEM0OTdENFJLbTJpQnVFeWlfbm5USWU2OHpzRERyMkVnLUlHZ1dRRFY5czdwQVFIMlJjYzlicFBQanBBYzQ3UDNnVFRGUXgwNHRYblRPcEJNaEttbWI2cmN4OFBELW5TVlJWemp2THprSkRMNXpmUzlvamdTVGNoTmlfQkpPalpIM1lyZGFwdFpkQl9Z?oc=5)
 
 ---
 

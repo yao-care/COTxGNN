@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Linfoma de células del manto (mantle cell lymphoma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 2 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Linfoma de células del manto (mantle cell lymphoma). 3 noticias, 3 medicamentos relacionados."
 permalink: /news/mantle-cell-lymphoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Linfoma de células del manto (mantle cell lymphoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Linfoma de células del manto (mantle cell lymphoma)?">
-<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>2 noticias</strong> y 3 medicamentos relacionados.
+<strong>Linfoma de células del manto (mantle cell lymphoma)</strong> tiene actualmente <strong>3 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «Linfoma de células d
 </ul>
 </div>
 
-## Noticias relacionadas (2)
+## Noticias relacionadas (3)
+
+### [Una combinación de dos fármacos logra frenar más tiempo el linfoma de células del manto sin recurrir a la quimioterapia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGc5N0FxSmNJcVVXcGRST2QyVTYwajVFT2kzRDhaVUFiZ19VTDZjQ093S3FSUnFzS3A5ZlctMUhSVU03M2lDYnlsTDFMRHRqcFNIb2RSc01KdFJJRGxoQTN1NU1fVFVvNy1NT3VtNmpmVElYdWR6enpZaTAzS1JNaVEyY3ZoWDk4UXJUOU9pUjAzWUFPMVpON0JCbmFlaHRmVnQ1ajFVQXNQTXRmWnQ2QmdFeXVJR0o4T25waWZXUFAzUDRQSFp0UUItbWlFMXFMdVRjT09FMHliUUlrNkpMcUdhZ0wzV0RWSG1obg?oc=5)
+
+2026-12-29
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGc5N0FxSmNJcVVXcGRST2QyVTYwajVFT2kzRDhaVUFiZ19VTDZjQ093S3FSUnFzS3A5ZlctMUhSVU03M2lDYnlsTDFMRHRqcFNIb2RSc01KdFJJRGxoQTN1NU1fVFVvNy1NT3VtNmpmVElYdWR6enpZaTAzS1JNaVEyY3ZoWDk4UXJUOU9pUjAzWUFPMVpON0JCbmFlaHRmVnQ1ajFVQXNQTXRmWnQ2QmdFeXVJR0o4T25waWZXUFAzUDRQSFp0UUItbWlFMXFMdVRjT09FMHliUUlrNkpMcUdhZ0wzV0RWSG1obg?oc=5)
+
+---
 
 ### [Zanubrutinib más rituximab reduce un 43% el riesgo de progresión o muerte en linfoma de células del manto](https://news.google.com/rss/articles/CBMizgFBVV95cUxPclR1U1MzM2VqYzlvX0lmMEotbnJUOGNzaHZzOHBwR3VKTGRjT0VqMTNiUUVlV3h1S2VaMjZ2Z0ZOU2RFMlVkemlWZW9zZzh3Zk8wMThwTXRvMkdvLUdaRlliVUllZlQwSmNkWk13TzB0NllIYlN3TmpReTh1ZUl1dXJzMnFVWV81QXhlalhwUmFkSDIxTi1OdDdITl9SVDljRERpdFpWYWVCZnpVVGlSZmVTQVFzVml0aXBaVjdqMWhzYUV5aHRUOWxWekRhdw?oc=5)
 

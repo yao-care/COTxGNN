@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Miasis (myiasis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Miasis (myiasis). 15 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre Miasis (myiasis). 18 noticias, 3 medicamentos relacionados."
 permalink: /news/myiasis/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Miasis (myiasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Miasis (myiasis)?">
-<strong>Miasis (myiasis)</strong> tiene actualmente <strong>15 noticias</strong> y 3 medicamentos relacionados.
+<strong>Miasis (myiasis)</strong> tiene actualmente <strong>18 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ Esta página reúne las últimas noticias de salud sobre «Miasis» y enumera po
 </ul>
 </div>
 
-## Noticias relacionadas (15)
+## Noticias relacionadas (18)
+
+### [Detectan un nuevo caso de miasis humana por gusano barrenador en el estado de Querétaro - El Universal Querétaro](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0lBRUlEUGJRUWhobXZGOVJKeWV0UUo4TVZsbXBhTHBpYVRGWXJDeE4zMEl5ck1zbzU3c3p3Y29iU0xLMWVXTktoaDdMUTZORVI1VWRiNkxMai1EV0RBRW9qTldVWU5nd1BSX1hCa2dsZm11QzdnVDVqOFVVSWNTUTZmdjlFUXprNUNQQmNXaVpkUG5STFJUMDZIUTZkQXJTd1ZsV0x2VlNUS3RiVDE0aFh6cGltUFBxbDlpTDNHY2Ywb05uTkZyWlBwUGRuZ9IB4gFBVV95cUxNUmFzV3FTS3BNeFdMR3NuaGZzTnkyTFlKdDN0WG1oYm1YM2U4clN2NDFjUU1nbUoxaWNIOUNYNGhIbUZJdW5TRFhlemNhM0kwaFN3VjZWUHlGcXhTU191SEJrNlNUdmdPaDI3S2xEWHoyT19vZGNvWGZNR1U5dTFBTzd3ZUZLalBNODZid0ZKSzBmbXJKanhoZzl5dDFJZy1mYVpVNU4tazRMX2hQLWhtYnk2QXlERU16MnRwTjg2eHV3akpnamRPbHpqcnNvN0ZESldKRERBbnVZYnNSUGVYdXh3?oc=5)
+
+2027-01-01
+
+Fuente: [El Universal Querétaro](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0lBRUlEUGJRUWhobXZGOVJKeWV0UUo4TVZsbXBhTHBpYVRGWXJDeE4zMEl5ck1zbzU3c3p3Y29iU0xLMWVXTktoaDdMUTZORVI1VWRiNkxMai1EV0RBRW9qTldVWU5nd1BSX1hCa2dsZm11QzdnVDVqOFVVSWNTUTZmdjlFUXprNUNQQmNXaVpkUG5STFJUMDZIUTZkQXJTd1ZsV0x2VlNUS3RiVDE0aFh6cGltUFBxbDlpTDNHY2Ywb05uTkZyWlBwUGRuZ9IB4gFBVV95cUxNUmFzV3FTS3BNeFdMR3NuaGZzTnkyTFlKdDN0WG1oYm1YM2U4clN2NDFjUU1nbUoxaWNIOUNYNGhIbUZJdW5TRFhlemNhM0kwaFN3VjZWUHlGcXhTU191SEJrNlNUdmdPaDI3S2xEWHoyT19vZGNvWGZNR1U5dTFBTzd3ZUZLalBNODZid0ZKSzBmbXJKanhoZzl5dDFJZy1mYVpVNU4tazRMX2hQLWhtYnk2QXlERU16MnRwTjg2eHV3akpnamRPbHpqcnNvN0ZESldKRERBbnVZYnNSUGVYdXh3?oc=5)
+
+---
+
+### [Querétaro suma diez casos de miasis por gusano barrenador en 2026 - Crónica Regional](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXhCVTE4OTFoMXY5WTU0VjNNQXZSdGFGLVlSZmdyNE9SR25fVDAySWtxUXpBYkEwbHRwbDNrZUZvZ1czLVhDYVFkUHZ2NE9qcU1xVHJvb0NhS3NlcVNEZlZGeDU1ekJsRktwbFROWFVCWUJWSEhhT3U4M29MVzN0ZmRyaENHN3NYdWY1T01VQkZKdVF0ZXpGeWxhWjY5VUlGU1J6V1RUcHJMelk?oc=5)
+
+2027-01-01
+
+Fuente: [Crónica Regional](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXhCVTE4OTFoMXY5WTU0VjNNQXZSdGFGLVlSZmdyNE9SR25fVDAySWtxUXpBYkEwbHRwbDNrZUZvZ1czLVhDYVFkUHZ2NE9qcU1xVHJvb0NhS3NlcVNEZlZGeDU1ekJsRktwbFROWFVCWUJWSEhhT3U4M29MVzN0ZmRyaENHN3NYdWY1T01VQkZKdVF0ZXpGeWxhWjY5VUlGU1J6V1RUcHJMelk?oc=5)
+
+---
+
+### [Querétaro suma 10 casos de miasis humana por gusano barrenador y una defunción en 2026 - Códice Informativo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdUNnbVZZSXo0d1AwclFpYnNIc3pTV0pxbUtGMVc0cVhjR2prN2dCbGpfXzFLNk1SRTNFdkt1Mktkdmp0bzdidDVIRTdrbVFka3dsaHJHbXRybk9ZejBnWkJsV1NHWUZrUXNyRHBXV2FUY0ZJeDRiQTJ4R0xZSkQ1OWtsYVhCSERNam5NelRKXzdVLUU4azBvQXJDNFlyclU3Zm8yOWt3czJqakFXaXA4SGJaWkRQY2djczBPZ0xDZjl1RWs?oc=5)
+
+2026-12-31
+
+Fuente: [Códice Informativo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdUNnbVZZSXo0d1AwclFpYnNIc3pTV0pxbUtGMVc0cVhjR2prN2dCbGpfXzFLNk1SRTNFdkt1Mktkdmp0bzdidDVIRTdrbVFka3dsaHJHbXRybk9ZejBnWkJsV1NHWUZrUXNyRHBXV2FUY0ZJeDRiQTJ4R0xZSkQ1OWtsYVhCSERNam5NelRKXzdVLUU4azBvQXJDNFlyclU3Zm8yOWt3czJqakFXaXA4SGJaWkRQY2djczBPZ0xDZjl1RWs?oc=5)
+
+---
 
 ### [Reporta Salud 966 casos de miasis por gusano barrenador en 30 estados - Net Noticias](https://news.google.com/rss/articles/CBMiowFBVV95cUxPZU1xYzd2UmRYdUNNRjFOdy1OdkVINGNnOFhvSENSbXFmUzJSdW5qVDh4NHdCUVNudV9fMDFDSHBiNmxZUGZ0ME1la0ZvaE1fQ0p0cU9hT3RsNzNfdGdvRjQ3WlNlT0xUNmNIR1hUSnVDYnNYRURFMjFtclowY1ROVVpQMWNjX1R3d3VPS1FEVVBLZHA0THpJZ25LUC1aSi1QZDNn?oc=5)
 

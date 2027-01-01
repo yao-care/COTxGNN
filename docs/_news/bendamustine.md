@@ -384,6 +384,16 @@ Fuente: [iSanidad](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ1lVdXpf
 
 ---
 
+### [Álvaro Morata apadrina VII subasta solidaria de la Fundación AFE contra cáncer infantil](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWt5NmRUYkFwZEhjaU56U29kT0FlVWhlUUREbkwwdlJJNy1BbmVMUV9yRU1xa0tmUmxZb0g3X2RpQ05UUlhXdF91ekZIR0hKUmpsYnlKc0NLTmY1SXl2V2Q3emtTcmlsYUprMDBCWVZGV3RuSzQwYXVBVnoyM0s3ZHNuU3B2ZTNmTzU2UHRGdW9tMjNBOHc2V0dsNEthMTVKVjRjRVYwNGpiMVJsdy1YR1FDaHRTV3pCWUswRDBkMTRUQmNPT3VyelE4NlpUdEE2bXBLREpB0gHwAUFVX3lxTE1IZ3lWZy1wWDVic1NKbU9acTFMbHZaNWt0UnVjN0U5M0J3VTZ0a2lYbjk4Yy10TS1vSFprRUt3OTdPVlktUGVlY29ZbVNNTl9JWDIwUXVYeDJ2SThUZGdrNldRazcwMzF5dkc3czBVZFpaTnlzclQwUUhiOVZsTkF4NlE2dFMyeG4tRlRjaXNDbG1LTnphNmVJQWxSX1ZmLXQ2cFE0UUhtc3RWUFNERmJnQmxkRHhFRl9DQUpQTnVaUW9EY2ZGeHVRNDYwa1JVZl83UmlFWkxzWDY0RmFqcmhvT1RWQ01uSjlUc3BVZXB4eQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTWt5NmRUYkFwZEhjaU56U29kT0FlVWhlUUREbkwwdlJJNy1BbmVMUV9yRU1xa0tmUmxZb0g3X2RpQ05UUlhXdF91ekZIR0hKUmpsYnlKc0NLTmY1SXl2V2Q3emtTcmlsYUprMDBCWVZGV3RuSzQwYXVBVnoyM0s3ZHNuU3B2ZTNmTzU2UHRGdW9tMjNBOHc2V0dsNEthMTVKVjRjRVYwNGpiMVJsdy1YR1FDaHRTV3pCWUswRDBkMTRUQmNPT3VyelE4NlpUdEE2bXBLREpB0gHwAUFVX3lxTE1IZ3lWZy1wWDVic1NKbU9acTFMbHZaNWt0UnVjN0U5M0J3VTZ0a2lYbjk4Yy10TS1vSFprRUt3OTdPVlktUGVlY29ZbVNNTl9JWDIwUXVYeDJ2SThUZGdrNldRazcwMzF5dkc3czBVZFpaTnlzclQwUUhiOVZsTkF4NlE2dFMyeG4tRlRjaXNDbG1LTnphNmVJQWxSX1ZmLXQ2cFE0UUhtc3RWUFNERmJnQmxkRHhFRl9DQUpQTnVaUW9EY2ZGeHVRNDYwa1JVZl83UmlFWkxzWDY0RmFqcmhvT1RWQ01uSjlUc3BVZXB4eQ?oc=5)
+
+---
+
 ### [El IBSAL busca anticipar la resistencia al cáncer de recto con nuevos fármacos experimentales - SALAMANCArtv AL DÍA](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeTBCTDVlVTEyNThtcEtiNzdXS2dTVE5hdHl6dUgzYnlOQjdja2lUNU12WXI1eXc3Q2NPUkdyeHBVSjhHSjJldmxWQU9SYnd5V2RUUldSdVFNdHBfQlh5OWN6a0RYZEc5TmhRbGJyX0RYVTQxczFpZzcyYkpRa1ZWT0RJWFdLTFlBSU43ejBxOUZodmhWZHRWWEtuRUZrVUhNd1Q4QUwxV3phdkJpdk9Ld2pFTWJsR1pzOW9fR3pVZ1ZLMVo0NG5ZUTY0bXV4ZFhja1ctY0dGQTVkNktsOTZCb1dNWEdMaWJz?oc=5)
 
 2026-12-29 <span class="news-indication-tag">cáncer</span>
@@ -421,6 +431,16 @@ Fuente: [La Crónica de Salamanca](https://news.google.com/rss/articles/CBMinAFB
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE8wM1dpU1VzX0Y4WkR3RlZxZURwZ3BHZjRyX1ZkV3R5ZEttdVMtNVVpWndYcTJ1a185N0JKZjBkWWtHbW1pbi02dl9JMmVCMEJ1ZGtMdFBwak9WYktiN19iV2tKbU5ZUE5xTnpNTA?oc=5)
+
+---
+
+### [Una combinación de dos fármacos logra frenar más tiempo el linfoma de células del manto sin recurrir a la quimioterapia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGc5N0FxSmNJcVVXcGRST2QyVTYwajVFT2kzRDhaVUFiZ19VTDZjQ093S3FSUnFzS3A5ZlctMUhSVU03M2lDYnlsTDFMRHRqcFNIb2RSc01KdFJJRGxoQTN1NU1fVFVvNy1NT3VtNmpmVElYdWR6enpZaTAzS1JNaVEyY3ZoWDk4UXJUOU9pUjAzWUFPMVpON0JCbmFlaHRmVnQ1ajFVQXNQTXRmWnQ2QmdFeXVJR0o4T25waWZXUFAzUDRQSFp0UUItbWlFMXFMdVRjT09FMHliUUlrNkpMcUdhZ0wzV0RWSG1obg?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Linfoma de células del manto</span>
+
+<span class="news-basis">Relación: “Linfoma de células del manto” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGc5N0FxSmNJcVVXcGRST2QyVTYwajVFT2kzRDhaVUFiZ19VTDZjQ093S3FSUnFzS3A5ZlctMUhSVU03M2lDYnlsTDFMRHRqcFNIb2RSc01KdFJJRGxoQTN1NU1fVFVvNy1NT3VtNmpmVElYdWR6enpZaTAzS1JNaVEyY3ZoWDk4UXJUOU9pUjAzWUFPMVpON0JCbmFlaHRmVnQ1ajFVQXNQTXRmWnQ2QmdFeXVJR0o4T25waWZXUFAzUDRQSFp0UUItbWlFMXFMdVRjT09FMHliUUlrNkpMcUdhZ0wzV0RWSG1obg?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc3dzTDY
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
 
 Fuente: [TradingView](https://news.google.com/rss/articles/CBMibkFVX3lxTE1BM0VvMkVnN0I2bVc0NjZuamtDUzNFVkVPWGdId0c0dE1hMUt2ZHgteC1oLURjeW1lRjgxV0dxbzlaUG5ibHp3U2k3cnRodnlqZkVIVFRiaXpMdkJxUERaalhiZ3pnSHJoSmVRaVJ3?oc=5)
-
----
-
-### [La Clínica Universidad de Navarra, pionera al operar un tumor de cabeza y cuello con el robot Da Vinci SP - Noticias de Navarra](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzI0UnhBMEIzd01EMmx0U004TlVtcElUQXptWEVQXzJnQ3dOZWdCTkszZ0JRNXVrRVhsWjFSSGF3WVBUQURaUlA1TFVJNUpobEdOV0NDbjYyN0lkSmZoZG1wZkc1Q3dOMXVlcXRmTHNCOFl1Z0h0U1h3YXVaT2xTS3p3U2VhWXZIV3J4SnU0TS14SFU5d19RTE9RTkFwRURLcTZZZmxDRl9xbW1DdGZN0gG0AUFVX3lxTE50ejljRU83eV90SFJya2k5aTRIYnJlUXlwaHkzcUhVVHFvUDFvT3hrR2QyTjZKZ05LZi1PVnZ3UkhBX21Eb1RZX2hGdVhOeVZKWEtmODdMLXJaQ1d3R0RMZ1BIT0dFX2RVS3laOE81Z3JCSHp1VHFXcXVRamg5U0Q4YWpIV0Q0LWtuZDJTU3Nvc3BMeXJIbTVrYlAwUWkzcUprWi1IMm9IVlhwaFBSM1NpckFHbg?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Noticias de Navarra](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzI0UnhBMEIzd01EMmx0U004TlVtcElUQXptWEVQXzJnQ3dOZWdCTkszZ0JRNXVrRVhsWjFSSGF3WVBUQURaUlA1TFVJNUpobEdOV0NDbjYyN0lkSmZoZG1wZkc1Q3dOMXVlcXRmTHNCOFl1Z0h0U1h3YXVaT2xTS3p3U2VhWXZIV3J4SnU0TS14SFU5d19RTE9RTkFwRURLcTZZZmxDRl9xbW1DdGZN0gG0AUFVX3lxTE50ejljRU83eV90SFJya2k5aTRIYnJlUXlwaHkzcUhVVHFvUDFvT3hrR2QyTjZKZ05LZi1PVnZ3UkhBX21Eb1RZX2hGdVhOeVZKWEtmODdMLXJaQ1d3R0RMZ1BIT0dFX2RVS3laOE81Z3JCSHp1VHFXcXVRamg5U0Q4YWpIV0Q0LWtuZDJTU3Nvc3BMeXJIbTVrYlAwUWkzcUprWi1IMm9IVlhwaFBSM1NpckFHbg?oc=5)
-
----
-
-### [La Clínica Universidad de Navarra extirpa un tumor de laringe por la boca con un robot de puerto único - Pamplona Actual](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZXFUSnVKOG44X3Q1d3lUSEFoZkVUNGk5QkVrSHd1MU81WEtTMWtDRVNMdWxKYmlLVnJIbkhBVDd2QUdtOWNJc3NwZk9mUWxRSG95V2p1MXdINU9oZVVuQmhGNy0zNnRsVnhJd2hZOFRzTGhMbzF5TTJYS0dzVFZMTWI4c283YVJzUVdxby1SZ3ZHRHNXTnpydW1lWHh4M1dGRVBlWFQ3YTByVm5kZ0VNWVFoTlZWdHJnNFFZU2RFYkhSUEVYMGhscTU2UFJ0RzE2eTRWNmJabEtKMXRmU3NHaFRRenVRanNEcEhjZUdBS2lMMEk1TW1ESnJlZVpfUkU?oc=5)
-
-2026-12-28 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Relación: “tumor” → indicación predicha «Linfoma de células del manto (mantle cell lymphoma)» (L1)</span>
-
-Fuente: [Pamplona Actual](https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZXFUSnVKOG44X3Q1d3lUSEFoZkVUNGk5QkVrSHd1MU81WEtTMWtDRVNMdWxKYmlLVnJIbkhBVDd2QUdtOWNJc3NwZk9mUWxRSG95V2p1MXdINU9oZVVuQmhGNy0zNnRsVnhJd2hZOFRzTGhMbzF5TTJYS0dzVFZMTWI4c283YVJzUVdxby1SZ3ZHRHNXTnpydW1lWHh4M1dGRVBlWFQ3YTByVm5kZ0VNWVFoTlZWdHJnNFFZU2RFYkhSUEVYMGhscTU2UFJ0RzE2eTRWNmJabEtKMXRmU3NHaFRRenVRanNEcEhjZUdBS2lMMEk1TW1ESnJlZVpfUkU?oc=5)
 
 ---
 

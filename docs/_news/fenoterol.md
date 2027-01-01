@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fenoterol. 8 indicaciones predichas."
 permalink: /news/fenoterol/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Fenoterol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Fenoterol?">
-<strong>Fenoterol</strong> tiene actualmente <strong>6 noticias</strong> y 8 indicaciones predichas.
+<strong>Fenoterol</strong> tiene actualmente <strong>7 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Fenoterol con las ú
 <p><a href="{{ '/drugs/fenoterol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Los 6 mejores hot pots de Barcelona en 2027 - Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
+
+2026-12-30 <span class="news-indication-tag">POTS</span>
+
+<span class="news-basis">Relación: “POTS” → indicación predicha «postural orthostatic tachycardia syndrome» (L5)</span>
+
+Fuente: [Un buen día en Barcelona](https://news.google.com/rss/articles/CBMia0FVX3lxTFB4Nk52NG1KMXRwRmVWSjZ5QzBaR0ZBV0R3WXpmQjZ1TFBhc3FnekZlZ2NuVmJIa2hPS1pJN2cxWHFNZ2NJSzFJVklreFdKcXNFUjc1NURsQ2xvaW1Wa2FrZlpxRm4xY2xxUU84?oc=5)
+
+---
 
 ### [Evoplay renueva el clásico formato de frutas con su nueva tragamonedas Fruit Fusion: Three Pots](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM0h1b3d6ajZPb1dKY0lOSGRBOFVqVHFOUmtEZlJCbmdpMFhobF9ycS1MTFVpcjIwRUxwNEpJUUpJeno0dmtTRTRWemU4MERXa2pUN1J4cmVlaFpSUnc1S1duYi1jajVaRVBRRjUxa2lOYzBGa2swMmJHTEZzZ3BBT1pIUF85RWJucnYySXkxUHltaFRJUGxuX0QzV0RRY1I5R3c2OTVLWmpROG9pdllid3BzUWVQRjE1Nlg1UGdvYm5KaEVSRUdPb2lqRlJOczY3X3J5b3QzWDJBYVIwNGdTRVpYeDVnVGI4eWYxbDk1d0M?oc=5)
 

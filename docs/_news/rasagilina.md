@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagilina. 6 indicaciones predichas."
 permalink: /news/rasagilina/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Rasagilina
@@ -39,6 +39,96 @@ Esta página combina las indicaciones predichas por IA para Rasagilina con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [En 2027, hay un buen plan para el sistema de salud, pero no estará libre de obstáculos - El Espectador](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaC1uazB6TXBCdGRhTGxxa3o2YmE4em9lS3pTWDljVUFXRkxVRldrMEozNEJjclhZV21rdUpscUVWZUlLeTdUNDFoNlhqU3VmMXlSTnBXVk40U25yQkw5ZEVwWWR6VzFRNVpaOUc2dVZ2QzMwSVgyWnZ0akVzSTFQSVphd3U0ZmNjWTctQU9abWEyNXNTQWhiWnRHWWlRR3NQU3c0aTZDbzVLbEVKLWpKa1ZDSkhhZ2tIdXhvLdIB0AFBVV95cUxOYjBPaUEwMlI1QWQ5RVN2Q3dTaHVWRF95VEgta0R2SWQ4cGxuOVdyRHlycENScklsLUR6X3B4MV9jZDlRU2RLa2RLX0lWWnpqUUdJdlM2SzlrYUNfWWFvd3E2RVlSNmdzYndrRTNSeHN1SzdLRVVhMXlOVjROYzlHLXRFMVhybTI2cmNnM2ZVaXAwSTFieU5DYnlOLWJ4OUxGanplY0pHX2RaaHVWbXI1cEhNQ3VqakRoSTdaeHhWeFZuNWJZekNHMldhQlJmMGdO?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [El Espectador](https://news.google.com/rss/articles/CBMivAFBVV95cUxOaC1uazB6TXBCdGRhTGxxa3o2YmE4em9lS3pTWDljVUFXRkxVRldrMEozNEJjclhZV21rdUpscUVWZUlLeTdUNDFoNlhqU3VmMXlSTnBXVk40U25yQkw5ZEVwWWR6VzFRNVpaOUc2dVZ2QzMwSVgyWnZ0akVzSTFQSVphd3U0ZmNjWTctQU9abWEyNXNTQWhiWnRHWWlRR3NQU3c0aTZDbzVLbEVKLWpKa1ZDSkhhZ2tIdXhvLdIB0AFBVV95cUxOYjBPaUEwMlI1QWQ5RVN2Q3dTaHVWRF95VEgta0R2SWQ4cGxuOVdyRHlycENScklsLUR6X3B4MV9jZDlRU2RLa2RLX0lWWnpqUUdJdlM2SzlrYUNfWWFvd3E2RVlSNmdzYndrRTNSeHN1SzdLRVVhMXlOVjROYzlHLXRFMVhybTI2cmNnM2ZVaXAwSTFieU5DYnlOLWJ4OUxGanplY0pHX2RaaHVWbXI1cEhNQ3VqakRoSTdaeHhWeFZuNWJZekNHMldhQlJmMGdO?oc=5)
+
+---
+
+### [Puerto Colombia activa plan de seguridad en playas con 60 salvavidas para este 1 de enero - Blu Radio](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVBJcGlTUzdKN2wwRWFXc3NwdjVFUElHYXBlNGE3ZkdkczBFQ1MzM2g0QXRqVVJzdFNGSVJJX09wZl95THV2RVExdmJ5S2VNTC02YVU0SU5wMzhweXptenlZTzJud2R6aXhnRzJkUk9qOGtRTGNpOGR0eHl1ckc2alIxT3JJSzBPeTBYbnNobXI1VlhETDNQZW9OTk1fUXV1NHAxS0pOTUZJeWRCemFDcFhRNnZBNTdPc2dtUS16MFRjSjZCX2ZwdXJQejhwWkg20gHeAUFVX3lxTE9nOHhnSGx5QlZaMEVGUnVkZXREV0JYSjFxZDVwOVhTLWNTVlpKVklzQmwzMWhPcFR1Q3pKc0N0OWNiYXhoN2hHVlduakFpOFA1X3M1VGZxXzBncEhSX3NZMUNBRWItTi1hOUdEbFNzb0NJNGhVM2RYMkVDc2hEWnRXQTg0dWZXMWQzWXprQm12U25NX2g5cTB5a0xQSEY4djRYcG5SbFpEaUlab0tkX04tejkxZldYeldoVS1FNmNSRlltb2w4TVRvOVpFNTBGWkN5NG1JVGotNFcwaXJCZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Blu Radio](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVBJcGlTUzdKN2wwRWFXc3NwdjVFUElHYXBlNGE3ZkdkczBFQ1MzM2g0QXRqVVJzdFNGSVJJX09wZl95THV2RVExdmJ5S2VNTC02YVU0SU5wMzhweXptenlZTzJud2R6aXhnRzJkUk9qOGtRTGNpOGR0eHl1ckc2alIxT3JJSzBPeTBYbnNobXI1VlhETDNQZW9OTk1fUXV1NHAxS0pOTUZJeWRCemFDcFhRNnZBNTdPc2dtUS16MFRjSjZCX2ZwdXJQejhwWkg20gHeAUFVX3lxTE9nOHhnSGx5QlZaMEVGUnVkZXREV0JYSjFxZDVwOVhTLWNTVlpKVklzQmwzMWhPcFR1Q3pKc0N0OWNiYXhoN2hHVlduakFpOFA1X3M1VGZxXzBncEhSX3NZMUNBRWItTi1hOUdEbFNzb0NJNGhVM2RYMkVDc2hEWnRXQTg0dWZXMWQzWXprQm12U25NX2g5cTB5a0xQSEY4djRYcG5SbFpEaUlab0tkX04tejkxZldYeldoVS1FNmNSRlltb2w4TVRvOVpFNTBGWkN5NG1JVGotNFcwaXJCZw?oc=5)
+
+---
+
+### [En el Quindío disponen de un plan especial de movilidad durante este puente de inicio de año - Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWllrbFFMcGM3cVB4RGgxallkYjhVOWhGOUJYeWZzRGpHN1lSSG9FZlMyaUluUXlSbXNjYTJjUFd2NTNLTFh1Nm1yaW1HbzZsS05mSDIxSGdPbW02NkFjWHRPMkdtM1pYbDJUQ3BSRzl3QXJtREJ0aEl2T05OZXRGajlIT3NNUFNrYnJKdC1qYjJfaXduUUdnSTZ3ZGVpNzZiMHRMZ0ZWcGQ4TVl1NFMzYS12cTItRVZfZkFsVDBrUGZaNTVLOUHSAdoBQVVfeXFMTXdQZmVWemZfRC1XeVRITVdKdnhtX2pmTjJqd2FrOEI5Umc4ckNPQS1raThVTjdKZkp6VTh0ekJDQnhvdENpeUxlWWVyRExiYWN4NU9qSnU5Y0xTZS1QQm1ldHRoU1dpQ0EwRUptM0hzd0NMNC1MRXBnXzh4SkI0WWpKVk15U2hPSEtEY2xZbE9INW9RX0NwZ0RCeWNCYzBqNDhsalBzRVRFN0ZHNktYckJhS0tGc01COFdtYzBHR0FqdkFudXdleGZzcE1OeGtuckxiZHRwSzYybkE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Caracol Radio](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWllrbFFMcGM3cVB4RGgxallkYjhVOWhGOUJYeWZzRGpHN1lSSG9FZlMyaUluUXlSbXNjYTJjUFd2NTNLTFh1Nm1yaW1HbzZsS05mSDIxSGdPbW02NkFjWHRPMkdtM1pYbDJUQ3BSRzl3QXJtREJ0aEl2T05OZXRGajlIT3NNUFNrYnJKdC1qYjJfaXduUUdnSTZ3ZGVpNzZiMHRMZ0ZWcGQ4TVl1NFMzYS12cTItRVZfZkFsVDBrUGZaNTVLOUHSAdoBQVVfeXFMTXdQZmVWemZfRC1XeVRITVdKdnhtX2pmTjJqd2FrOEI5Umc4ckNPQS1raThVTjdKZkp6VTh0ekJDQnhvdENpeUxlWWVyRExiYWN4NU9qSnU5Y0xTZS1QQm1ldHRoU1dpQ0EwRUptM0hzd0NMNC1MRXBnXzh4SkI0WWpKVk15U2hPSEtEY2xZbE9INW9RX0NwZ0RCeWNCYzBqNDhsalBzRVRFN0ZHNktYckJhS0tGc01COFdtYzBHR0FqdkFudXdleGZzcE1OeGtuckxiZHRwSzYybkE?oc=5)
+
+---
+
+### [Datos clave: Repsol acuerda desarrollar bloques en Venezuela, completa un plan de casi €3 mil millones y asigna casi €3.7 mil millones](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOWF4ZHU1Vm5tX2tvci1LOE1lMWYzc185VzFjWmIwR01NQ0RzU3g0S0tSRnFfV05kMk9yYzJiVUNZdzZNRHlBY3VINTZaYlVwbTlVTldrNy0yM0VPclpMZ1VVMWQ1eEN5cVlCbA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [TradingView](https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOWF4ZHU1Vm5tX2tvci1LOE1lMWYzc185VzFjWmIwR01NQ0RzU3g0S0tSRnFfV05kMk9yYzJiVUNZdzZNRHlBY3VINTZaYlVwbTlVTldrNy0yM0VPclpMZ1VVMWQ1eEN5cVlCbA?oc=5)
+
+---
+
+### [Más de 500 mil viajeros regresarán a Bogotá este domingo: así funcionará el plan retorno - City Tv](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ3JDUXh2V1FYcUloT0ZQdjFmUWZyR3MtV185LXZVQm9CWnhYeGNoVjVaQmF1YTV2UmI4aTlnZ1lsWWhlSzA4THh4OEZYZW1TUXR5TVpIaWw4c1E2Nnh6WmpwUkI5N3ZJNDdyb29iblkwbjdGbjNDRE84Z0x2RzNUNE44bnZ6b1FCMmhEc3Y5clRyS2ZmV0p2UUVxMVZUSng3ZUQwamxjZ3VXX2hoUUxWR0EyOERELUd0RTNQWHRGMEc4TVNfbkNXNlItbjFCVURockozbE03ajlPclpPbUlEZnphNHlNUdIB7gFBVV95cUxNY2ROZFJoR0djUWFHSE9Xd3dQZ2RCU0k0WFZRQmstUDQtX19YbXZid0tiZ1BSOXBKTFFvX3BVVWRJR2tmTE1fRldyMzE4UHgtRzJ1eXJLRVlKT2U3d0RZTWdqSFV0LVNKYTg2bERmZ3lPYjlOVVYtTGJtd3VDSFZsVHVwVldMaWRTTGxqWFgzQWpqTWE5VTlOWEJEc3NqZnFnWXBzZVlUMmxGYm9naEVJbm1UaS15NGtzWjNyZmg4SVRvTzd2M2w3empOWGhNc1JzSmdQU3oydWlpbUlHRTR6Nko3TE1oS1V6aXhQd25R?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [City Tv](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ3JDUXh2V1FYcUloT0ZQdjFmUWZyR3MtV185LXZVQm9CWnhYeGNoVjVaQmF1YTV2UmI4aTlnZ1lsWWhlSzA4THh4OEZYZW1TUXR5TVpIaWw4c1E2Nnh6WmpwUkI5N3ZJNDdyb29iblkwbjdGbjNDRE84Z0x2RzNUNE44bnZ6b1FCMmhEc3Y5clRyS2ZmV0p2UUVxMVZUSng3ZUQwamxjZ3VXX2hoUUxWR0EyOERELUd0RTNQWHRGMEc4TVNfbkNXNlItbjFCVURockozbE03ajlPclpPbUlEZnphNHlNUdIB7gFBVV95cUxNY2ROZFJoR0djUWFHSE9Xd3dQZ2RCU0k0WFZRQmstUDQtX19YbXZid0tiZ1BSOXBKTFFvX3BVVWRJR2tmTE1fRldyMzE4UHgtRzJ1eXJLRVlKT2U3d0RZTWdqSFV0LVNKYTg2bERmZ3lPYjlOVVYtTGJtd3VDSFZsVHVwVldMaWRTTGxqWFgzQWpqTWE5VTlOWEJEc3NqZnFnWXBzZVlUMmxGYm9naEVJbm1UaS15NGtzWjNyZmg4SVRvTzd2M2w3empOWGhNc1JzSmdQU3oydWlpbUlHRTR6Nko3TE1oS1V6aXhQd25R?oc=5)
+
+---
+
+### [El Gobierno de Ecuador anuncia plan para apoyar al sector turístico afectado por El Niño](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHI4Y24wQVg1NVJRV2NuRm5YRkx1dUFuanFnSFgtS2RDZ0Z6N2RyQzV4NGRDQWhxYWdjTmtlVnpGcHdKZ29QUmdPT3IwUzJ1ZVBsa1lkakh3NUd6X0RMU21OVWVicExSdE80NGNEN3FHZHNZY21pdkxtWmwxV3Q2dk5NNWRwVnJnWE9YNTBjd2ZqbDFCaVZaSlM0VVBITkRTSl9lZlAtU050U2ctSGMzRTBDc1BEOE5sZ2hheG5Ia0pBUVBEUkJ0bjB4Y2ZLaGotcWFtNFNHTGnSAfMBQVVfeXFMTjIyOUVPVmk1cU5vUzZaT3FjSUVaeDZCVkJ2T3dodW5MNV8yRTBlNUlOOVRIdDY5X0RTdGhvUGdzdWNwUWFTb1ZzX1hFWDNWSjlKZ1JUZmNuZnFQV0lLQnBJclpsUXh5STZzLUdka0M4NXJSU2plR2VXbWJNZmlMTnpZeENxdEJXb002ZzNpMFBTUXdfVEdQT0hkbHlyRmFES2w5djRSbENidmV4WDlnSWEyTDB5aEJiSVBCSkdpSWt6V0lQRThVc1dvbWZyVGxVMHNNMFJSZDU5SzVBVGNpMjBzN3Z0bFFjNVUtcURWYUxSWktN?oc=5)
+
+2027-01-01 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHI4Y24wQVg1NVJRV2NuRm5YRkx1dUFuanFnSFgtS2RDZ0Z6N2RyQzV4NGRDQWhxYWdjTmtlVnpGcHdKZ29QUmdPT3IwUzJ1ZVBsa1lkakh3NUd6X0RMU21OVWVicExSdE80NGNEN3FHZHNZY21pdkxtWmwxV3Q2dk5NNWRwVnJnWE9YNTBjd2ZqbDFCaVZaSlM0VVBITkRTSl9lZlAtU050U2ctSGMzRTBDc1BEOE5sZ2hheG5Ia0pBUVBEUkJ0bjB4Y2ZLaGotcWFtNFNHTGnSAfMBQVVfeXFMTjIyOUVPVmk1cU5vUzZaT3FjSUVaeDZCVkJ2T3dodW5MNV8yRTBlNUlOOVRIdDY5X0RTdGhvUGdzdWNwUWFTb1ZzX1hFWDNWSjlKZ1JUZmNuZnFQV0lLQnBJclpsUXh5STZzLUdka0M4NXJSU2plR2VXbWJNZmlMTnpZeENxdEJXb002ZzNpMFBTUXdfVEdQT0hkbHlyRmFES2w5djRSbENidmV4WDlnSWEyTDB5aEJiSVBCSkdpSWt6V0lQRThVc1dvbWZyVGxVMHNNMFJSZDU5SzVBVGNpMjBzN3Z0bFFjNVUtcURWYUxSWktN?oc=5)
+
+---
+
+### [Plan Éxodo en Cali: 600 agentes de Movilidad controlan salidas y terminal - CW+ Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnpfeVJSOXZ2MmdfeFNaTDNUejRNZURieExHNXBvTVpVeUo0NkdGM1pCT1hFNzE2YUhFVnZWb3pGbnZfUnJJNFNhRXZ2TnZvcUJUUmwtSFZEUzU0MWxJZG5VSVNYWVBHX2hZYW5yZXh4Y3FseTNaM3ZlNTZGVUQxYmt3UWE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [CW+ Noticias](https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnpfeVJSOXZ2MmdfeFNaTDNUejRNZURieExHNXBvTVpVeUo0NkdGM1pCT1hFNzE2YUhFVnZWb3pGbnZfUnJJNFNhRXZ2TnZvcUJUUmwtSFZEUzU0MWxJZG5VSVNYWVBHX2hZYW5yZXh4Y3FseTNaM3ZlNTZGVUQxYmt3UWE?oc=5)
+
+---
+
+### [¿Ya tiene plan para el 1 de enero? Esta es una de las opciones favoritas de los bogotanos - Revista Semana](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXpkVFBUY2tCWlNHdFh2c1dPUVltUkZDNmdBRl9CQXRHZWg5U0thSkV5bTZrMG12RFUtZHZIUnJpYUNUQXp3NjZ2SjdPV2t5ZXJUakcxd2dyUG5oc08xMVdodVB1R3NMVnRxcXU1MWZyTGI5YlpJYk5HaW5SYVQ5Z20wT0RLM1lSVF9wT1A2RW0wVkgtT0lwU1FvcHlwel9aRV9QRXJCMllrLV8tS3hubnNzTmpiOVRSYUs2cUlJcHQ5T3JDZUVaSzJpd3FHcFZJ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXpkVFBUY2tCWlNHdFh2c1dPUVltUkZDNmdBRl9CQXRHZWg5U0thSkV5bTZrMG12RFUtZHZIUnJpYUNUQXp3NjZ2SjdPV2t5ZXJUakcxd2dyUG5oc08xMVdodVB1R3NMVnRxcXU1MWZyTGI5YlpJYk5HaW5SYVQ5Z20wT0RLM1lSVF9wT1A2RW0wVkgtT0lwU1FvcHlwel9aRV9QRXJCMllrLV8tS3hubnNzTmpiOVRSYUs2cUlJcHQ5T3JDZUVaSzJpd3FHcFZJ?oc=5)
+
+---
+
+### [Cundinamarca: Plan Navidad despliega controles y medidas de tráfico para la temporada de éxodo y retorno - Noticias Día a Día](https://news.google.com/rss/articles/CBMidkFVX3lxTE1LUGRfUThOTnJscjNLR0hEX2ZDTmQybjF3a1ZTckwzRUVKeml2QXNCamxoVklRakZ3NHZWQ0Q1Qkhxa0xBV0dpUkdOTWd6OWlJSllHakdZUmJWX1dYaWJRU1F4OFVXMUhNcFhRdktROTZaMzZSVGc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [Noticias Día a Día](https://news.google.com/rss/articles/CBMidkFVX3lxTE1LUGRfUThOTnJscjNLR0hEX2ZDTmQybjF3a1ZTckwzRUVKeml2QXNCamxoVklRakZ3NHZWQ0Q1Qkhxa0xBV0dpUkdOTWd6OWlJSllHakdZUmJWX1dYaWJRU1F4OFVXMUhNcFhRdktROTZaMzZSVGc?oc=5)
+
+---
 
 ### [El Plan de Choque en Salud ya respondió a 485.698 personas por medicamentos y atenciones pendientes](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOXzN2dkE1ell0SnFNdi1sWGl4UjVFcGl6TC1qMDVjTDRRdTl1TzNLbVhaa08xSEtPRUt1dHUwdkZUdWpTaVRhZndhdHVhWjQxTHlsOXBlZ183YURxamJKSHRGNTE4Z2szb3g4MGRxc3ZKQVVqZnJJNHJmODN0MVp6c2l5UERkeG5WcDlV?oc=5)
 
@@ -447,96 +537,6 @@ Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [DIM Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QXy1JRHVHWnNwdzVFdzRFNl9PTnR3TGxwZ0E4TksxenVCLUxtMjNJZkNQTEZfeU1OYmU0RjlLOW12QVl5R09xYUs4R2xOZzBtS3hiX1hjY1JkVVJmRGZBZGpWUzV3cnlWblJjM3hnZmg?oc=5)
-
----
-
-### [EPM presentó plan de mejoramiento por los $739.000 millones de la compra de Afinia](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVhSUExJY3NBZ05oWHR2ZFF2VXV5cWJGTDlJV01uV2NJdlBPb0VjSTNhS3p0WFlkcjhMSXlSZDRrSU9rWVRoRERpNEFReVV4bDhOaUFZV3NqRGhkc0JpUWZUa2dfQjNqeWc4ZjdwX0psMmtkcHBRNzh1UnlTYVFMcmROTG9jZHZj?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Minuto30](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNVhSUExJY3NBZ05oWHR2ZFF2VXV5cWJGTDlJV01uV2NJdlBPb0VjSTNhS3p0WFlkcjhMSXlSZDRrSU9rWVRoRERpNEFReVV4bDhOaUFZV3NqRGhkc0JpUWZUa2dfQjNqeWc4ZjdwX0psMmtkcHBRNzh1UnlTYVFMcmROTG9jZHZj?oc=5)
-
----
-
-### [Bogotá implementa el ‘Plan Pastor’ en horas valle para prevenir siniestros viales en Navidad](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxGUEZLdC1LcEdDVlY3cmtIQ0F1WU5TbldYeE5MUGJEX0JTaDdTQkxNVXE4OGpDZVRQbm96LWRabzk5YlBDOHo2RHlXeHoyWlJTMm9WZE9uSnFIeHE0MFhzeEVhWEdiS1U1LUlqTEJ5N1VQWGdEUEhEcmIyZlNNV2FkUUhxcW1KWURaY014TGE5SkdzQ0wxSm5UOE1Pa0R0OUdMS3BoZGktTEFIN2pVUjh0TWE?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Bogota.gov.co](https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxGUEZLdC1LcEdDVlY3cmtIQ0F1WU5TbldYeE5MUGJEX0JTaDdTQkxNVXE4OGpDZVRQbm96LWRabzk5YlBDOHo2RHlXeHoyWlJTMm9WZE9uSnFIeHE0MFhzeEVhWEdiS1U1LUlqTEJ5N1VQWGdEUEhEcmIyZlNNV2FkUUhxcW1KWURaY014TGE5SkdzQ0wxSm5UOE1Pa0R0OUdMS3BoZGktTEFIN2pVUjh0TWE?oc=5)
-
----
-
-### [Once Caldas vs. América: el plan de David González para la final](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcF9JVzF2QUEwYy13Y1p4WUZfaVJjNnJmMmtQYmRjdWxGQ0dCOE02eVR0NFRWeWctcTdIUVRQNDhwbHBMMVVkN1paSFFsRmRLaTd3cDcySFZ1Z0N4dVNVcGNNTjQxU0czWnJEeWYzMmNoQUwzVjQtMkh4eVpENHlmaTBYRGJneVZLaE56ZXc2a0ozeE5KR0lRZ2ln?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [PrimerTiempo.CO](https://news.google.com/rss/articles/CBMimgFBVV95cUxPcF9JVzF2QUEwYy13Y1p4WUZfaVJjNnJmMmtQYmRjdWxGQ0dCOE02eVR0NFRWeWctcTdIUVRQNDhwbHBMMVVkN1paSFFsRmRLaTd3cDcySFZ1Z0N4dVNVcGNNTjQxU0czWnJEeWYzMmNoQUwzVjQtMkh4eVpENHlmaTBYRGJneVZLaE56ZXc2a0ozeE5KR0lRZ2ln?oc=5)
-
----
-
-### [Presidente De La Espriella entregó balance del Plan Buenaventura Segura e impartió nueva orden - Revista Semana](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUEVROFZobWhKNF9Ea28wRGtSdnVQa2k2UU1TZzRlYWpaaWE0bTFIS1Z5cWU5cjV0eWQxSlM0ODhXQVpvdGdldk80MFBFQTU4VGlFY1dSeGJyRDBhOVNzQldFSWJ0Nm9fV2VMcldPSzNhQ29IS0JCTVppX2pmclJabVN4cHRaajZZcXFRa2FVQWp3YlJJMTAzZnUyZlhpclQzRGxobEVMM0dncm04OU9PZ3hLQVNrRVEwVnBWMm1rMWExelZselVzNFRUWXZwakl5aGIyMmVMaXA?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Revista Semana](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUEVROFZobWhKNF9Ea28wRGtSdnVQa2k2UU1TZzRlYWpaaWE0bTFIS1Z5cWU5cjV0eWQxSlM0ODhXQVpvdGdldk80MFBFQTU4VGlFY1dSeGJyRDBhOVNzQldFSWJ0Nm9fV2VMcldPSzNhQ29IS0JCTVppX2pmclJabVN4cHRaajZZcXFRa2FVQWp3YlJJMTAzZnUyZlhpclQzRGxobEVMM0dncm04OU9PZ3hLQVNrRVEwVnBWMm1rMWExelZselVzNFRUWXZwakl5aGIyMmVMaXA?oc=5)
-
----
-
-### [Alcaldía de Manizales reporta un 75 % de ejecución del Plan de Desarrollo - BC Noticias Manizales](https://news.google.com/rss/articles/CBMipAFBVV95cUxONzl5UWJkeGZ0Qkt5enlhVmJZWHNteXJ6NGIyd3F3Mkkxa3hwN0daY2c5RzdNbEhiSElFcFpTc0lFbnhGdzlNdkw0TU5QVGhHQXU0M1U0QTVlaXllR0xJcWd6NVR1dW5VR0lmVlBOZnlDMk5ISnpQT0U2WE0ydGVsVzgzaU9BV1VEMThRbi1DQzJTVlo3NnVoYUJ0MXlJeGJaM0dPUQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [BC Noticias Manizales](https://news.google.com/rss/articles/CBMipAFBVV95cUxONzl5UWJkeGZ0Qkt5enlhVmJZWHNteXJ6NGIyd3F3Mkkxa3hwN0daY2c5RzdNbEhiSElFcFpTc0lFbnhGdzlNdkw0TU5QVGhHQXU0M1U0QTVlaXllR0xJcWd6NVR1dW5VR0lmVlBOZnlDMk5ISnpQT0U2WE0ydGVsVzgzaU9BV1VEMThRbi1DQzJTVlo3NnVoYUJ0MXlJeGJaM0dPUQ?oc=5)
-
----
-
-### [Plan Corazón Amigo transforma espacios educativos para 1.200 estudiantes en Yopal - Fuerza Aeroespacial Colombiana](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFMyeGk4ZE9GcWpiQUpLTHk0eC1uOWZLdXRBVzVmdjA4Z0c3STVJbnNxM095VXhPS3lnSzNUVkR5UDBhSlRxSm1FcklZd2d0aXZXWVloWTZsMVoxbWpjVHlNTks3WHlXcWlNNTE5dVh5U281X1pRZnZ0MUs5VnA2cmFhOEtFX2JuRFVYYU5aV1RlZFFzc2w5TkQxTDZybXlHSTZ2WkhSeU44bEZOS01CSXh6RXpBZw?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Fuerza Aeroespacial Colombiana](https://news.google.com/rss/articles/CBMitgFBVV95cUxOUFMyeGk4ZE9GcWpiQUpLTHk0eC1uOWZLdXRBVzVmdjA4Z0c3STVJbnNxM095VXhPS3lnSzNUVkR5UDBhSlRxSm1FcklZd2d0aXZXWVloWTZsMVoxbWpjVHlNTks3WHlXcWlNNTE5dVh5U281X1pRZnZ0MUs5VnA2cmFhOEtFX2JuRFVYYU5aV1RlZFFzc2w5TkQxTDZybXlHSTZ2WkhSeU44bEZOS01CSXh6RXpBZw?oc=5)
-
----
-
-### [El plan de Burnham para eliminar la Cámara de los Lores enfrenta una inusual respuesta de la familia real. ¿Qué sucede ahora? - CNN en Español](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0NwZDM0WUNZcks1aFdNVXFCRk5rMFJHWXU0bUswNkxXM2U5Vll2a3k3YVNSSVh6czVPanVzbHAzcjJZTURhdFBOek5NMHFLbHZyeHRiX0pzS21DdFB5ejhNRzBNd2RKQWIzT2xmcm9xX0VfN0o1cGUxWEpxU0MteE1fOXpZdm5ETUdqMFptSGRCM2s?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [CNN en Español](https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0NwZDM0WUNZcks1aFdNVXFCRk5rMFJHWXU0bUswNkxXM2U5Vll2a3k3YVNSSVh6czVPanVzbHAzcjJZTURhdFBOek5NMHFLbHZyeHRiX0pzS21DdFB5ejhNRzBNd2RKQWIzT2xmcm9xX0VfN0o1cGUxWEpxU0MteE1fOXpZdm5ETUdqMFptSGRCM2s?oc=5)
-
----
-
-### [Amandine Miquel revela el plan de Rayadas para remontar ante América en la final del Apertura 2026](https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmZDUTY1b0FiVTh5WS1XYlJnMjFtLU91NHVJbURoZWhockxTVWNRYTdaLW8zb3NyRnNpTEgwNlcyUElOVFJkUnhtSVdPRlpjbC1Md3lBaEdKYjB4QWw5SGhBa2N5bmNjLTRKcF8wWEhKY1dRSUxPdk5rNXBrUkRWU1g2MWotTmZpT0lEbExld0ctWDJhR1hmRzBrRUphZVppQmZiRWtFMlozcEdNYUIzS29HS1ppUUNwTmdxbnh2NUw5THdZU29peTJBakdKNU8tcHlDLUctaWI0VXZhOEI0aXRqUnrSAf8BQVVfeXFMTnFRUG1PSGNsQXo1TXdXamVtNTlYLW85Zzl2a3dpLVhvSmE1WGN6Vl9YYzVKaDlabTBDX3ZiUjdMUkVmdWlTTE8tUXo3SWlEVmk0bFhpMHFmTmt2ZS02UHlBRzdsVjN0b1I5bmdLUndvWU5xZ1ZVZ25FbG9iSlRpeVp5cXZSajZQT1pKRGRsTWxRSUFGR25IVWtXOHhEVGhpczhtWFZZQ1pocnZmVXE5SEVmNXoxOXRBc2xkQkktWTRpcmdPcGRlcnBsMkx2MGg4ckt2RDVYbUxadjRPa0NYNFZwU2VhR1c0bjdmVXpKSEFIdl8zYVlxa0l2Wk1DN1BB?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5AFBVV95cUxObmZDUTY1b0FiVTh5WS1XYlJnMjFtLU91NHVJbURoZWhockxTVWNRYTdaLW8zb3NyRnNpTEgwNlcyUElOVFJkUnhtSVdPRlpjbC1Md3lBaEdKYjB4QWw5SGhBa2N5bmNjLTRKcF8wWEhKY1dRSUxPdk5rNXBrUkRWU1g2MWotTmZpT0lEbExld0ctWDJhR1hmRzBrRUphZVppQmZiRWtFMlozcEdNYUIzS29HS1ppUUNwTmdxbnh2NUw5THdZU29peTJBakdKNU8tcHlDLUctaWI0VXZhOEI0aXRqUnrSAf8BQVVfeXFMTnFRUG1PSGNsQXo1TXdXamVtNTlYLW85Zzl2a3dpLVhvSmE1WGN6Vl9YYzVKaDlabTBDX3ZiUjdMUkVmdWlTTE8tUXo3SWlEVmk0bFhpMHFmTmt2ZS02UHlBRzdsVjN0b1I5bmdLUndvWU5xZ1ZVZ25FbG9iSlRpeVp5cXZSajZQT1pKRGRsTWxRSUFGR25IVWtXOHhEVGhpczhtWFZZQ1pocnZmVXE5SEVmNXoxOXRBc2xkQkktWTRpcmdPcGRlcnBsMkx2MGg4ckt2RDVYbUxadjRPa0NYNFZwU2VhR1c0bjdmVXpKSEFIdl8zYVlxa0l2Wk1DN1BB?oc=5)
-
----
-
-### [Entrenar a 600 militares haitianos al año: así es el plan de El Salvador para reforzar ofensiva contra pandillas](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzF2c2lrSmFTYmF3VFpieVhJU1pPcGFVY3N4dV80YWkwdjVsbElGaktwMWNFd1dfZnpJMHd0ZzR6STZwanh4eFZ3b0pKdUVzcFFhY2FTeDdrQ25yNEpDalpKNzhtbG04Z3pnMzRfam1FX21zTWtkWXJsMU90QndPcENSSDE3eUNRUjMwWTUwTnZDSmxKR2gwa2E5UFhyMnR1ZnQ1blNnMEhxbW9kYnlhQS1scFNrNGtpSjBfTl83LXJ0U2NLM3JUU2JxblVBWEJhdVNZN2I5NmxNU1VPTFhqV09ibUdkaXR4d25XdHAzYzk5UdIB8gFBVV95cUxOb2kyYWxhNjNpcGs4X1Z2WmY0azJzXy1sZ25VWXhkN1Yza2J3RmhVVC00ODZjNDdGdkVMWjRtQmFhZXNoZEpPdlNMM2hPcmpKallibndqNWF6Q215bUdVTWFhbGNxOFdmcGRRR19lUl9fOHgzT20wTkxjaHRyeGgyalY5U1E5ajJnM1gteTZsMllPMEZpcGFpc1NNZmNsM0Zxd1RBY0RaRVFGbV96VnlZMmVaRUJSM1FVQXRVVkMxUmV5YkVYa29OX09wMGVjQ2lMRzVqSk9qa01CZXFjSl92bkw3NFRaX2F3S2NKcktBOFAyQQ?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [NTN24](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMzF2c2lrSmFTYmF3VFpieVhJU1pPcGFVY3N4dV80YWkwdjVsbElGaktwMWNFd1dfZnpJMHd0ZzR6STZwanh4eFZ3b0pKdUVzcFFhY2FTeDdrQ25yNEpDalpKNzhtbG04Z3pnMzRfam1FX21zTWtkWXJsMU90QndPcENSSDE3eUNRUjMwWTUwTnZDSmxKR2gwa2E5UFhyMnR1ZnQ1blNnMEhxbW9kYnlhQS1scFNrNGtpSjBfTl83LXJ0U2NLM3JUU2JxblVBWEJhdVNZN2I5NmxNU1VPTFhqV09ibUdkaXR4d25XdHAzYzk5UdIB8gFBVV95cUxOb2kyYWxhNjNpcGs4X1Z2WmY0azJzXy1sZ25VWXhkN1Yza2J3RmhVVC00ODZjNDdGdkVMWjRtQmFhZXNoZEpPdlNMM2hPcmpKallibndqNWF6Q215bUdVTWFhbGNxOFdmcGRRR19lUl9fOHgzT20wTkxjaHRyeGgyalY5U1E5ajJnM1gteTZsMllPMEZpcGFpc1NNZmNsM0Zxd1RBY0RaRVFGbV96VnlZMmVaRUJSM1FVQXRVVkMxUmV5YkVYa29OX09wMGVjQ2lMRzVqSk9qa01CZXFjSl92bkw3NFRaX2F3S2NKcktBOFAyQQ?oc=5)
 
 ---
 

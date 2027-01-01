@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre mieloma múltiple (plasma cell myeloma)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 31 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre mieloma múltiple (plasma cell myeloma). 32 noticias, 1 medicamentos relacionados."
 permalink: /news/plasma-cell-myeloma/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre mieloma múltiple (plasma cell myeloma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre mieloma múltiple (plasma cell myeloma)?">
-<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>31 noticias</strong> y 1 medicamentos relacionados.
+<strong>mieloma múltiple (plasma cell myeloma)</strong> tiene actualmente <strong>32 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Esta página reúne las últimas noticias de salud sobre «mieloma múltiple» y
 </ul>
 </div>
 
-## Noticias relacionadas (31)
+## Noticias relacionadas (32)
+
+### [Anito-cel muestra un control duradero del mieloma múltiple](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1BGQll1WVlidGlNazJNZDNBSkI5dXNkczg2WjljZUFLQ0lESWp2Q0Z0QzdJekMwdUM2cjNyYkhHdnd1NHVDaGhiRWpmSi1KcjBLbmZFT0lscWFudTlJdWo4VTVfQ192MWpRazloelkyV3huZkVrMjNac29nT3BQSFAwNmJrQnRPR2dnMA?oc=5)
+
+2026-12-31
+
+Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1BGQll1WVlidGlNazJNZDNBSkI5dXNkczg2WjljZUFLQ0lESWp2Q0Z0QzdJekMwdUM2cjNyYkhHdnd1NHVDaGhiRWpmSi1KcjBLbmZFT0lscWFudTlJdWo4VTVfQ192MWpRazloelkyV3huZkVrMjNac29nT3BQSFAwNmJrQnRPR2dnMA?oc=5)
+
+---
 
 ### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
 
