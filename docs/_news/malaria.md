@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre paludismo (malaria)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre paludismo (malaria). 20 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre paludismo (malaria). 22 noticias, 2 medicamentos relacionados."
 permalink: /news/malaria/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre paludismo (malaria)?">
-<strong>paludismo (malaria)</strong> tiene actualmente <strong>20 noticias</strong> y 2 medicamentos relacionados.
+<strong>paludismo (malaria)</strong> tiene actualmente <strong>22 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,13 +31,29 @@ Esta página reúne las últimas noticias de salud sobre «paludismo» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (20)
+## Noticias relacionadas (22)
+
+### [La malaria vuelve a ganar terreno mientras se amplía la vacunación - Razón y Saber](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2NNbDNYTXNVSFd4UWx5MVJITkU3ZlRNSnpia3MxdlRvUUNqWmRqQ1BjQ202M05TUXhMaXNSY2YwdHZNRHNibGZvWUQ2MkFVOVRza1h1RFZQdElrc0hRMHV5VHhBZG1hdVJsX1JCcGpSNndCUC1TZ00tZE1JZEluLXd5VWNRWGE1em1xZDM3MA?oc=5)
+
+2026-12-28
+
+Fuente: [Razón y Saber](https://news.google.com/rss/articles/CBMijwFBVV95cUxQc2NNbDNYTXNVSFd4UWx5MVJITkU3ZlRNSnpia3MxdlRvUUNqWmRqQ1BjQ202M05TUXhMaXNSY2YwdHZNRHNibGZvWUQ2MkFVOVRza1h1RFZQdElrc0hRMHV5VHhBZG1hdVJsX1JCcGpSNndCUC1TZ00tZE1JZEluLXd5VWNRWGE1em1xZDM3MA?oc=5)
+
+---
 
 ### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
 
 2026-12-27
 
 Fuente: [Tucumanhoyendia](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
+
+---
+
+### [Alistan cerco sanitario contra el paludismo en Matamoros - Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
+
+2026-12-27
+
+Fuente: [Hoy Tamaulipas](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSE9EMDA3RnctUXlZVlFkT1ZhQTdMcGxYSW1Dd3VlS3VRS0VITVBUQjlNS2dFTjg1V0ZuNTZ0aUNMQnUzUjZaNHRBUWtWby1Qd1hIbVVkUjFlOVo3dGRjZ1NBbXJ4bFZEMUltYkJvVXE2MGNBcUEydHQ2MEpaVEFHUWRjd1VSYjVEWmNHVTREUEdMTnROcV82NU5YNlA5TTN2X2JnODBDN3I1RDJzeGRjZ1pvaldDUXl6MWVYR28xSDdESGFNSnZ3?oc=5)
 
 ---
 
