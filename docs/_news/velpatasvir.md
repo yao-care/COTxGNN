@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Velpatasvir. 10 indicaciones predichas."
 permalink: /news/velpatasvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Velpatasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -91,16 +91,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGRiVF
 <span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyTmZsZE5oQkpPWHV5eXFFaERCZGFrc1JGb3ZTS2pMbU1vRHpBT3dqYnpfYWRpeW1IYWgwNDdhX0pDSFYxUXk1ZE1TdFhkWTI2cHMweGJCWUdIYmQyVHUxeWU1UkhRcGd0Z2dJVUlBWlViQnl2bEFWVXRKNVdjVkpUNmtJR0xBTlJVU3VKZ3diNjQ3czMza1BUcE9CUU5hYkFKSXhjM014MnNOM0VhM0NWczczdmlPUzNwUWJLQTA3bkJPY2c?oc=5)
-
----
-
-### [Las tasas de vacunación de los recién nacidos contra la hepatitis B caen drásticamente - HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5) · [La Prensa de Minnesota](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJBZDdOQVd3NGhJR1hxbm05WUJ3Q3BCV0JmdW90ZTBQcmdpaV9QOFlOdFFjUWVCWF9XRUFNeFV6ZVljNXlLMWcydFBHbC1FUGd6UHZQSjVvZ2pibjJ4SGw4WTk3MVk5SWhpbTFhak9nRWFnZlVrREZJZldoX1psY29hR3pPcWpTX0xybFF4cGREazJkSXJqbFNCenZMVU42U29pRUd6YjdNRU1udGotS1JB?oc=5)
 
 ---
 

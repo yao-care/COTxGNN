@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ramipril. 9 indicaciones predichas."
 permalink: /news/ramipril/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Ramipril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ramipril?">
-<strong>Ramipril</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Ramipril</strong> tiene actualmente <strong>10 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Ramipril con las úl
 <p><a href="{{ '/drugs/ramipril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (10)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -140,36 +140,6 @@ Fuente: [Vitónica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU9
 <span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
 
 Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5)
-
----
-
-### [Caso Sandoval: confirmaron que el sargento murió por una hemorragia cerebral tras ser atropellado - NOVA Chaco](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFNaY2plNkdhUTVwWDZlUmZoLVAyRXJTZmdJemlENDdKUk1saHpQeHVndnN6WnR4RjVkUGZaT2Q3bkhJX3Utdm5UUGdlMFVHd1hFM3c5RWttOTlnT1pWX25QUUJmdHhkN3lwNmtuQzF3SFZGcjhib0dUT1pBQUI0TFl0MXBnUm8xd1RaMFBLZjR0VVFZbnNQeVJTS0N3bERCSnlTdmdXbFllZE1jTWdhQkZOUVhOLTU3VDJ2QlMxQ0FSOER5MU5QcFdSS1JsRl9HT3A3bFlTcW9FTGtHSnNxcDVJVnlGWXV5WGRTUTBNaw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [NOVA Chaco](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFNaY2plNkdhUTVwWDZlUmZoLVAyRXJTZmdJemlENDdKUk1saHpQeHVndnN6WnR4RjVkUGZaT2Q3bkhJX3Utdm5UUGdlMFVHd1hFM3c5RWttOTlnT1pWX25QUUJmdHhkN3lwNmtuQzF3SFZGcjhib0dUT1pBQUI0TFl0MXBnUm8xd1RaMFBLZjR0VVFZbnNQeVJTS0N3bERCSnlTdmdXbFllZE1jTWdhQkZOUVhOLTU3VDJ2QlMxQ0FSOER5MU5QcFdSS1JsRl9HT3A3bFlTcW9FTGtHSnNxcDVJVnlGWXV5WGRTUTBNaw?oc=5)
-
----
-
-### [Caso Sandoval: la autopsia reveló que el policía murió por una hemorragia cerebral DataChaco](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlWFRBeWlQU042Q0JJNjNKZ01sWGt3UF96azQ1QnZkNXVKRDZMczZHY2pqaWhaS2l6dmRrTVRWV1FsLUh6YW90UkNIdjVERE5wODc1UnBnbnlndjh3TUE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [www.examedia.com.ar](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlWFRBeWlQU042Q0JJNjNKZ01sWGt3UF96azQ1QnZkNXVKRDZMczZHY2pqaWhaS2l6dmRrTVRWV1FsLUh6YW90UkNIdjVERE5wODc1UnBnbnlndjh3TUE?oc=5) · [Infoqom](https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRJaFlpUFlnd1c2V09QeFVBMUpfSkpjRVc4OG1YeDdYUEFjZ29mUzlWaG1DQ21hdGxua1RpR3BINE5TbjNSTXh5NmdOX1ZGMHBYM1F3dmFCOXRqcWZqRnMtaUYwN3VMajBobXhKUHBUQzg5WEhGYmJRN2FFTjVta0RPOWJhdzB1NXAyX01FQ2ZSaERrQ1dPeDlOZmctUUdNMzlha3NDOXNtZl8z?oc=5) · [DataChaco](https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWc4anlQSkxHTU51RzVvUFBIU3RGR1g1LUxMZEJ0Vi0wbmk4cE1xZFRuVGFJelg2VFZRZzlOUEtqXzBNT195OGMtRGNhVS1TRjhwNXNwV3RzU0pObzBuUlpZN09xcjlPTmtmcmo3MzBlVnJiWG9OZnVvRUJDdkpMajhyRHQ5empWeTVtUzNwVzJBUzZ3YnY3U0d4bWVCT1J1U2dFVjNKNS1DYUFLN25vNjZHTUs?oc=5)
-
----
-
-### [Autopsia de Sandoval: el policía murió por una hemorragia cerebral tras ser embestido](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQndjOWdEcWlqUXRVSlVUYXROZmRzZEtEUGhyOWJabDBkdFVPeFdzZER6bS1yaFdRQkw2WVM0YmlwWHZYUzBQOTlZVWIzTUhNdHFsaEZ6cVFiUk9JeU1ZYlBxUG5yRy1MX1cyZ2lKWTh5bUhUaDVjTUpKRFIwaU8tbWlEUFNIYWZHcXJ2UXZPOTFfdkprVU9HVEhQcEFyOEM1VloyT0ZCVEt5X3RDeVE?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [https://www.diarioya.ar/](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQndjOWdEcWlqUXRVSlVUYXROZmRzZEtEUGhyOWJabDBkdFVPeFdzZER6bS1yaFdRQkw2WVM0YmlwWHZYUzBQOTlZVWIzTUhNdHFsaEZ6cVFiUk9JeU1ZYlBxUG5yRy1MX1cyZ2lKWTh5bUhUaDVjTUpKRFIwaU8tbWlEUFNIYWZHcXJ2UXZPOTFfdkprVU9HVEhQcEFyOEM1VloyT0ZCVEt5X3RDeVE?oc=5)
 
 ---
 

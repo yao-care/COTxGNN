@@ -144,12 +144,12 @@
     {
       "url": "/news/adrenalina/",
       "title": "Noticias sobre Adrenalina",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 26
+      "count": 25
     }
   ],
   "/drugs/agomelatina/": [
@@ -304,12 +304,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Noticias sobre Amlodipine",
-      "count": 13
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 13
+      "count": 10
     }
   ],
   "/drugs/ampicillin/": [
@@ -472,7 +472,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -501,7 +501,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -528,7 +528,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -876,7 +876,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1107,7 +1107,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1124,7 +1124,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1351,7 +1351,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1411,7 +1411,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -1423,7 +1423,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1449,15 +1449,29 @@
       "url": "/news/acne/",
       "title": "Noticias sobre Acné (acne)",
       "count": 18
-    },
+    }
+  ],
+  "/drugs/desonida/": [
     {
-      "url": "/news/desogestrel/",
-      "title": "Noticias sobre Desogestrel",
+      "url": "/news/desonida/",
+      "title": "Noticias sobre Desonida",
       "count": 1
     },
     {
-      "url": "/news/primary-ovarian-failure/",
-      "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
+      "url": "/news/neoplastic-polyp/",
+      "title": "Noticias sobre pólipo adenomatoso (neoplastic polyp)",
+      "count": 1
+    }
+  ],
+  "/drugs/desonide/": [
+    {
+      "url": "/news/desonide/",
+      "title": "Noticias sobre Desonide",
+      "count": 1
+    },
+    {
+      "url": "/news/neoplastic-polyp/",
+      "title": "Noticias sobre pólipo adenomatoso (neoplastic polyp)",
       "count": 1
     }
   ],
@@ -1565,18 +1579,6 @@
       "count": 1
     }
   ],
-  "/drugs/dienogest/": [
-    {
-      "url": "/news/dienogest/",
-      "title": "Noticias sobre Dienogest",
-      "count": 1
-    },
-    {
-      "url": "/news/primary-ovarian-failure/",
-      "title": "Noticias sobre menopausia precoz (primary ovarian failure)",
-      "count": 1
-    }
-  ],
   "/drugs/difluprednato/": [
     {
       "url": "/news/difluprednato/",
@@ -1653,7 +1655,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1762,7 +1764,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -1944,12 +1946,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "Noticias sobre Epinephrine",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 26
+      "count": 25
     }
   ],
   "/drugs/epirubicin/": [
@@ -2093,7 +2095,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -2228,7 +2230,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -2427,12 +2429,12 @@
     {
       "url": "/news/hidrocortisona/",
       "title": "Noticias sobre Hidrocortisona",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/histidina/": [
@@ -2456,12 +2458,12 @@
     {
       "url": "/news/hydrocortisone/",
       "title": "Noticias sobre Hydrocortisone",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/hydromorphone/": [
@@ -2819,7 +2821,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -2855,7 +2857,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -2872,7 +2874,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -3096,7 +3098,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -3118,7 +3120,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -3371,12 +3373,12 @@
     {
       "url": "/news/minoxidil/",
       "title": "Noticias sobre Minoxidil",
-      "count": 7
+      "count": 5
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
       "title": "Noticias sobre hipertensión arterial pulmonar (pulmonary arterial hypertension)",
-      "count": 3
+      "count": 1
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -3523,12 +3525,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "Noticias sobre Norepinephrine",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Noticias sobre enfermedad pulmonar obstructiva crónica (obstructive lung disease)",
-      "count": 26
+      "count": 25
     }
   ],
   "/drugs/obinutuzumab/": [
@@ -3563,7 +3565,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -3655,7 +3657,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -3933,48 +3935,48 @@
     {
       "url": "/news/prednisolona/",
       "title": "Noticias sobre Prednisolona",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/prednisolone/": [
     {
       "url": "/news/prednisolone/",
       "title": "Noticias sobre Prednisolone",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/prednisona/": [
     {
       "url": "/news/prednisona/",
       "title": "Noticias sobre Prednisona",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/prednisone/": [
     {
       "url": "/news/prednisone/",
       "title": "Noticias sobre Prednisone",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/alopecia-areata/",
       "title": "Noticias sobre pelada (alopecia areata)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/pregabalin/": [
@@ -4132,12 +4134,12 @@
     {
       "url": "/news/ramipril/",
       "title": "Noticias sobre Ramipril",
-      "count": 13
+      "count": 10
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 13
+      "count": 10
     }
   ],
   "/drugs/ranitidine/": [
@@ -4184,7 +4186,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -4196,7 +4198,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {
@@ -4540,7 +4542,7 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Noticias sobre Sofosbuvir",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/hepatitis-c-virus-infection/",
@@ -4550,7 +4552,7 @@
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/sulfadoxina/": [
@@ -4573,7 +4575,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     }
   ],
@@ -4627,17 +4629,17 @@
     {
       "url": "/news/telmisartan/",
       "title": "Noticias sobre Telmisartan",
-      "count": 47
+      "count": 41
     },
     {
       "url": "/news/hypertension/",
       "title": "Noticias sobre hipertensión (hypertension)",
-      "count": 34
+      "count": 31
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)",
-      "count": 13
+      "count": 10
     }
   ],
   "/drugs/teofilina/": [
@@ -4802,7 +4804,7 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Noticias sobre Ticagrelor",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ischemic-disease/",
@@ -4813,6 +4815,11 @@
       "url": "/news/venous-thromboembolism/",
       "title": "Noticias sobre enfermedad tromboembólica venosa (venous thromboembolism)",
       "count": 3
+    },
+    {
+      "url": "/news/priapism/",
+      "title": "Noticias sobre priapismo (priapism)",
+      "count": 1
     }
   ],
   "/drugs/tinidazol/": [
@@ -5072,12 +5079,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Noticias sobre Velpatasvir",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Noticias sobre hepatitis B (hepatitis b virus infection)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/feline-acquired-immunodeficiency-syndrome/",
@@ -5137,7 +5144,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Noticias sobre tumor (cancer)",
+      "title": "Noticias sobre cáncer (cancer)",
       "count": 50
     },
     {

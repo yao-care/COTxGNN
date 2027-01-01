@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Fludarabine. 10 indicaciones predichas."
 permalink: /news/fludarabine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Fludarabine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Fludarabine con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Yoo Se-yoon eliminó la "semilla del cáncer"... "Un pólipo adenomatoso que podría haberse convertido en cáncer" [Dokbak Tour]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1BWem5PdGtxUzZHTjdtZWRoeWtRVGZLMjlYRWNYT0EzbTE3VkxYTW9Sa2dsTHFpeWlPRFF6VjRSaHFZb0VBSXEyRTZGMThiN1J3NXEza0lPNU5QWU5RZ2U1MFNmdXZvTWY4TldpQlg1em5VMmFmN3BMcFc0VTg4TFFKZ20?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">pólipo adenomatoso</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1BWem5PdGtxUzZHTjdtZWRoeWtRVGZLMjlYRWNYT0EzbTE3VkxYTW9Sa2dsTHFpeWlPRFF6VjRSaHFZb0VBSXEyRTZGMThiN1J3NXEza0lPNU5QWU5RZ2U1MFNmdXZvTWY4TldpQlg1em5VMmFmN3BMcFc0VTg4TFFKZ20?oc=5)
+
+---
 
 ### [Osakidetza no costeará el tratamiento que una paciente pagó en Madrid contra un tumor cerebral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSzBaYVVWdFN1VDRPNlpHdTBTY1EyZ2ZNampfLVlpRnVmU2pYUXZMdlZLMkxTRmd6VjBDSjQyMnY1UEw5TUNqR21rLV9VMzh4U0diLUYtODBMa0RHVEU4MTBNOC1EMU00N0E3TUpQZ2Vxek12RTBvU18yNVZDVGVuQzJfbTZQTzJWeXhaZzEyVFAxODJVaU1RWTZPbDlhVFROTUdXZ3loQ1ZpSUFlUVNqVGZfT2M3elpHX1RLMzBnTkJ6OVEtU3JPYnZpYlJzRjNLS2U2RmlnODY5Yy13T1RiMUZuVmhXSi03dWsw?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxQTWN
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1KZU9rcUFaeHFfNXhwZmVTUTd2YnpNREQwcDNFTlNHX0FxbTQ5NzlfblVUbm1VRTdBYmpNWHpNRWhTdi16VEZsSW9yaFhhMGt5QW9FZl9JcE02VDRB?oc=5)
-
----
-
-### [El Ministerio de Sanidad ha propuesto una lista de 310 medicamentos para el tratamiento de enfermedades raras, incluidos muchos tratamientos contra el cáncer.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
 
 ---
 

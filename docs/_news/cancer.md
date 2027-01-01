@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre tumor (cancer)"
+title: "Noticias sobre cáncer (cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tumor (cancer). 50 noticias, 26 medicamentos relacionados."
+description: "Noticias de salud sobre cáncer (cancer). 50 noticias, 26 medicamentos relacionados."
 permalink: /news/cancer/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# Noticias sobre tumor (cancer)
+# Noticias sobre cáncer (cancer)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre tumor (cancer)?">
-<strong>tumor (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 26 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre cáncer (cancer)?">
+<strong>cáncer (cancer)</strong> tiene actualmente <strong>50 noticias</strong> y 26 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «tumor» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «cáncer» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -54,6 +54,14 @@ Esta página reúne las últimas noticias de salud sobre «tumor» y enumera por
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Yoo Se-yoon eliminó la "semilla del cáncer"... "Un pólipo adenomatoso que podría haberse convertido en cáncer" [Dokbak Tour]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1BWem5PdGtxUzZHTjdtZWRoeWtRVGZLMjlYRWNYT0EzbTE3VkxYTW9Sa2dsTHFpeWlPRFF6VjRSaHFZb0VBSXEyRTZGMThiN1J3NXEza0lPNU5QWU5RZ2U1MFNmdXZvTWY4TldpQlg1em5VMmFmN3BMcFc0VTg4TFFKZ20?oc=5)
+
+2026-12-31
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1BWem5PdGtxUzZHTjdtZWRoeWtRVGZLMjlYRWNYT0EzbTE3VkxYTW9Sa2dsTHFpeWlPRFF6VjRSaHFZb0VBSXEyRTZGMThiN1J3NXEza0lPNU5QWU5RZ2U1MFNmdXZvTWY4TldpQlg1em5VMmFmN3BMcFc0VTg4TFFKZ20?oc=5)
+
+---
 
 ### [Osakidetza no costeará el tratamiento que una paciente pagó en Madrid contra un tumor cerebral](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSzBaYVVWdFN1VDRPNlpHdTBTY1EyZ2ZNampfLVlpRnVmU2pYUXZMdlZLMkxTRmd6VjBDSjQyMnY1UEw5TUNqR21rLV9VMzh4U0diLUYtODBMa0RHVEU4MTBNOC1EMU00N0E3TUpQZ2Vxek12RTBvU18yNVZDVGVuQzJfbTZQTzJWeXhaZzEyVFAxODJVaU1RWTZPbDlhVFROTUdXZ3loQ1ZpSUFlUVNqVGZfT2M3elpHX1RLMzBnTkJ6OVEtU3JPYnZpYlJzRjNLS2U2RmlnODY5Yy13T1RiMUZuVmhXSi03dWsw?oc=5)
 
@@ -444,14 +452,6 @@ Fuente: [EFE Salud](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LcmxXTy1
 2026-12-27
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnZYVkgwUTluRTZfbDhlT2N3dE9VYS1hbXhOSXN4anBybUZ5c215N0JoR0tzdjJJTWhseUJndGtRVkY2V0FHSW5PVWJtSmRGQlBEU08zUHpxRlYtZzJsclZCX0FTTFlEYWNFMk1VWV9CMGxRVEFiUzZ3UHNocnBhLUtHUTFpaFJIZEpWTnZHbnJzcm5YSXJ0ODMzMG9rNXlsYXdjMktvNUZDek51QUtYYjNjdU9tZw?oc=5)
-
----
-
-### [El cáncer de pulmón puede causar silenciosamente complicaciones peligrosas que comprimen el corazón.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0VxYVkxbUNOWEFZbU1rZlJKb1g1V3ZDUjl5djM4YnAyVjlmSTAyVGFCM0ZqczFQZ0FCeDh5VVZYZUhLaUdyanVTb2Nfa0ZibGZWc0Vqc29uRnEtWHhqcTA2dFlrWVVDRU9EZGNCcmtnbFlxVkcxUl9Vd3ltTUZsRmx0UXBlYzBycnhj?oc=5)
-
-2026-12-27
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX0VxYVkxbUNOWEFZbU1rZlJKb1g1V3ZDUjl5djM4YnAyVjlmSTAyVGFCM0ZqczFQZ0FCeDh5VVZYZUhLaUdyanVTb2Nfa0ZibGZWc0Vqc29uRnEtWHhqcTA2dFlrWVVDRU9EZGNCcmtnbFlxVkcxUl9Vd3ltTUZsRmx0UXBlYzBycnhj?oc=5)
 
 ---
 

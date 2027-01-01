@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sofosbuvir. 8 indicaciones predichas."
 permalink: /news/sofosbuvir/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Sofosbuvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Sofosbuvir?">
-<strong>Sofosbuvir</strong> tiene actualmente <strong>19 noticias</strong> y 8 indicaciones predichas.
+<strong>Sofosbuvir</strong> tiene actualmente <strong>18 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Sofosbuvir con las �
 <p><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (18)
 
 ### [Controla la hepatitis B antes de que sea demasiado tarde.](https://news.google.com/rss/articles/CBMic0FVX3lxTFA5YzlJd2YzWUJfTFlRVE01cUNhSXUzZFhBTTBoUEEyUnZGUEZQZTNKajRoaGZYTjJmY2lVNGNSZjVaMThYRklFbDNydXpzT1o0MEVyUEtZM29sM3ZGV18xV29sLUs5WllMSUs2cklXTFFvZVE?oc=5)
 
@@ -219,16 +219,6 @@ Fuente: [El Adelantado](https://news.google.com/rss/articles/CBMigwJBVV95cUxQXzI
 <span class="news-basis">Relación: “hepatitis C” → indicación original</span>
 
 Fuente: [LA17](https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXNYODg0RzExaGlPSWVTdEg2UFFvckxjWWc1R3cyX2pDeW8tQWNWX2hEa2ZaUTNEN2FFRVlzTkh0Y1ptOUFyLUxVSjc1U09hMmlRMVJMWDN1OWtibG1mNG0tSEo2STJqSGxxN2RtNnRNYTVvcy0zWFl6QVJrWmw1YVloZTlweEw0R09hcmdwUmNIaGJGWThUVlRzMjFvTU9Cbnd2cnRDVQ?oc=5)
-
----
-
-### [Las tasas de vacunación de los recién nacidos contra la hepatitis B caen drásticamente - HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5)
-
-2026-12-01 <span class="news-indication-tag">hepatitis B</span>
-
-<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L3)</span>
-
-Fuente: [HSB Noticias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdmlJZVA3dnQtRXJpUXpKMHpMNUlRSWdsN2RLTWlhME13ZUEwcUtTVW9LOTdsdFZSR3ZpOVJQYm1qeWZaTFd4clRrMEZtdng1OURoMG5UUGpYSVhxakp3X3pfN3FlLUVmWWZrSlZQR1NYSDY0dmNOdUhyUHZSOTZRYnh2V0lOYXJhT19RUHRPcGJfd2FMbjdlU1ZFbk1EMDQzeGhiUnhLcXN4cWZPbkpWd2VQVllhWTlieXJv?oc=5) · [La Prensa de Minnesota](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXJBZDdOQVd3NGhJR1hxbm05WUJ3Q3BCV0JmdW90ZTBQcmdpaV9QOFlOdFFjUWVCWF9XRUFNeFV6ZVljNXlLMWcydFBHbC1FUGd6UHZQSjVvZ2pibjJ4SGw4WTk3MVk5SWhpbTFhak9nRWFnZlVrREZJZldoX1psY29hR3pPcWpTX0xybFF4cGREazJkSXJqbFNCenZMVU42U29pRUd6YjdNRU1udGotS1JB?oc=5)
 
 ---
 
