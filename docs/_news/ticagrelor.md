@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ticagrelor?">
-<strong>Ticagrelor</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
+<strong>Ticagrelor</strong> tiene actualmente <strong>7 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Ticagrelor con las �
 <p><a href="{{ '/drugs/ticagrelor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (7)
 
 ### [Priapismo: aumentan los casos en jóvenes por el uso de inyecciones para prolongar la erección](https://news.google.com/rss/articles/CBMizgFBVV95cUxORVY0QXVsVElwMGdybjlMY1E3enkwSFlNdDVrN2E0V3NrNWRaR09EV2pzRTVyelM0WHpJV1dWdXJ4VV9VcjJqanMxTzdiZGFDQ083SWdidjA4WFc1VlZfNVJHX2NhUThvRmxQNGU2SzlRR1N0RGxtVGVtZGZ0N3hBUXRnc19pblo3S1Jrb2pzeFg4cmVNRTFicGR1amlBZzd6SDkyNm1Wd0ZMQ0pXRE4yTGpRejZJdGM5LUJMdmtoWDNEUGExQVNtbTQ2TVRndw?oc=5)
 
@@ -110,16 +110,6 @@ Fuente: [Noticias Endovasculares](https://news.google.com/rss/articles/CBMikwFBV
 <span class="news-basis">Relación: “tromboembolismo venoso” → indicación predicha «venous thromboembolism» (L5)</span>
 
 Fuente: [IM Médico](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQzcEhHYUh0b251OG5IaktnaUpld3FLWm1oRUpZSHdHREZHZjNYdnNXZHFVQzVFNTB5b2cwQ2U4cmVLbG1vX3RaVDRubUpyVGNock9EanlVbm1DSHVaRWRkRXpSTlhqYUQzOEZuclowZjBNazgzVXFWM1ZaV1d0RG9ib1pheEdLb2Y5bUpXQ0I5NF9fWnpweTNvaF9BZkttdTBZTXdjb3BKQjVrV3FBN2pUVmlZa0M2Wmgtb3k5ZDJmUdIBvAFBVV95cUxQVG5hbUlrWnNRN3pMelNXVGE0V1BJRFdiNHZ2QW5fQVRtUHd0QUx4cWQtNzFtOWdyUDBCZEpSbHFucFZvQkFXN0ZVTmFpWnEtN0JZYUt2Sk9NVXB1d1loR0RORDhqRGx6M0tiR1Qwcm5ocENhUnJKei1vQm1IUnRKd3BMWU1Vd0tnNml5eUlkbzIyNXROZFZDMWhJRFcxOEhtc0hJNzNjeDluNl9xVlVLd3hwYnlxYmliMkpZbA?oc=5)
-
----
-
-### [Piden ayuda en Cuba para expelotero afectado por una isquemia cerebral (aquí detalles)](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">isquemia</span>
-
-<span class="news-basis">Relación: “isquemia” → indicación predicha «Enfermedad isquémica (ischemic disease)» (L5)</span>
-
-Fuente: [Cubalite](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVktNDI4X0NuNEVUbnNTLXo4VWNvNzJhSGh4YWZNaFROYTBsS3d3VGQtZ2pkWnJQVUo2M2tnQjVzX1RKdVdQcXlOX0xfTVhkV2tQX0hOd2hmc3N6TUttcjRZY1RKdDlCQ1E4T1RJQTI0N0JVWFRnQTMxb0VWWGhwTERzbzdfQUUxZ09VdGU1RXBPU2VMVGM1aHJVSmFIQlJNbDg0LVRMc296Zw?oc=5)
 
 ---
 

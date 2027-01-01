@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entecavir. 9 indicaciones predichas."
 permalink: /news/entecavir/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entecavir?">
-<strong>Entecavir</strong> tiene actualmente <strong>17 noticias</strong> y 9 indicaciones predichas.
+<strong>Entecavir</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (17)
+## Noticias relacionadas (13)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -170,46 +170,6 @@ Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMixgFBVV95cUx
 <span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
 
 Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUM4TkhPQm9tUy1jMThvN09ObGdIN1k2VEtVUVd3YWhPUng2RWhIZzZXVkxjb1NIRnpqR1ZuclVRNG5xelBaZ2NZT3Z5RXlDal9pVUlZNTFGTGQxTTNQNmxiaDhuTXVJNU5HV2ZwN2hXOE15Q25xckpIMU90czZocm9YMzlzcnFJNzViMXJzMlZHZWFGM0hJYTVNMjVpRHlRSHhR?oc=5)
-
----
-
-### [Puebla ofrece pruebas gratuitas de VIH, sífilis y hepatitis C en Paseo Bravo - Periódico Enfoque](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUVFcXo4YXhPWU1Idlc0Y3hnV2VLbEJtYm01NFZ2RFlXTTZTbTA5YWNXQllqUVp5LVMta2xaaFZYSEZDbUtybVJJbXUyamxCVkVDZlNEYnNxWjctb3Vkc1NILW9EVWczUjJLT0puRFBxQS1Tb3ItWjFwUjJkM3hXYnNHNnZPZ1dtS3hrUHJmTkJqdV9FQkpMNDZKMXMwLVFFMHQxSTFkcFg1clFOb0JpZFdFenkya2RnLVHSAb8BQVVfeXFMTW53eElzVURnVlo0WGJsNEZ3alNKZldCMmNDTzc5X0dacWtPQXUyYXpNanRBM2Y3X2FTa2cxYVJiYnJtQ0ZkcmdDYkZJc3VoNmJGb2lGR0hYckZlOGg2blpDTDUtNTlRZTNqc1oxVXQxNDJsUEx4YjhmNlVyRVV4TVI0YkppV2QwSXZ5c2F4U2MzUDVkakdmVU9iNzh3Q3JXUF9lenVOR1d4bUVuUUJEVzdBUFFxdnF2aVM1REw5QTg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
-
-Fuente: [Periódico Enfoque](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUVFcXo4YXhPWU1Idlc0Y3hnV2VLbEJtYm01NFZ2RFlXTTZTbTA5YWNXQllqUVp5LVMta2xaaFZYSEZDbUtybVJJbXUyamxCVkVDZlNEYnNxWjctb3Vkc1NILW9EVWczUjJLT0puRFBxQS1Tb3ItWjFwUjJkM3hXYnNHNnZPZ1dtS3hrUHJmTkJqdV9FQkpMNDZKMXMwLVFFMHQxSTFkcFg1clFOb0JpZFdFenkya2RnLVHSAb8BQVVfeXFMTW53eElzVURnVlo0WGJsNEZ3alNKZldCMmNDTzc5X0dacWtPQXUyYXpNanRBM2Y3X2FTa2cxYVJiYnJtQ0ZkcmdDYkZJc3VoNmJGb2lGR0hYckZlOGg2blpDTDUtNTlRZTNqc1oxVXQxNDJsUEx4YjhmNlVyRVV4TVI0YkppV2QwSXZ5c2F4U2MzUDVkakdmVU9iNzh3Q3JXUF9lenVOR1d4bUVuUUJEVzdBUFFxdnF2aVM1REw5QTg?oc=5)
-
----
-
-### [Realizan jornada gratuita de pruebas rápidas de VIH, sífilis y hepatitis C - Imagen Televisión](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1ZDSy1OUHFiUF94NVJMVkctSHVuWkg3aDRhVHVZSnFGS3NCTDJPTS1YRG1HWkJ0aWRic2RqMnltelIwSlZnV3RjQjJqSm56ejAxRWExbUZoWHRQaWpzR0VPQVNZbmk4Q0hpdjQtTURlZlBrNEYtSmxERXdfWFRrQjQ5NEx2eno1OEtpUjZ3NHV6Z2pfVHpaQ3VfUjFfMHFqQkVwb3o3Ukhtd2wwc0FVcnlrbTNlZTRUeHc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
-
-Fuente: [Imagen Televisión](https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1ZDSy1OUHFiUF94NVJMVkctSHVuWkg3aDRhVHVZSnFGS3NCTDJPTS1YRG1HWkJ0aWRic2RqMnltelIwSlZnV3RjQjJqSm56ejAxRWExbUZoWHRQaWpzR0VPQVNZbmk4Q0hpdjQtTURlZlBrNEYtSmxERXdfWFRrQjQ5NEx2eno1OEtpUjZ3NHV6Z2pfVHpaQ3VfUjFfMHFqQkVwb3o3Ukhtd2wwc0FVcnlrbTNlZTRUeHc?oc=5)
-
----
-
-### [El Complejo Asistencial Universitario recibe el Certificado de Excelencia por su compromiso con la eliminación de la hepatitis C - El Adelantado](https://news.google.com/rss/articles/CBMigwJBVV95cUxQXzIyUkthYl8yZG9wLVhEZ2Y1RU1IaW1td1ZoNzFWNDRJNDVJUXpLRVFabkJ1dlBQWjhxWUtrenJ2VV94RzVUUW1rTE5rTUtnUnpSNjU0SzNEaXg0YWdnTVRBcGFrSzJZb3BrYmFoNGtDRmVfdXYxQ0Itb3FGNHNDQXFORW0tVHhvSFpTU3Bfekc0aGlWNVRzTVZRdnlXV2pRV0dITlhfOFUtNm5LQzRwSm95QVRUWEV0cW9ublZsenhsMEVWM21WdVg2OE5WY0M1QTVQNVYzNjUyOWkxbVhoMWdxSnZhLTJhbXprdEJNWjBIVHFkbmZvbXhJajZUMlNjMGxv?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
-
-Fuente: [El Adelantado](https://news.google.com/rss/articles/CBMigwJBVV95cUxQXzIyUkthYl8yZG9wLVhEZ2Y1RU1IaW1td1ZoNzFWNDRJNDVJUXpLRVFabkJ1dlBQWjhxWUtrenJ2VV94RzVUUW1rTE5rTUtnUnpSNjU0SzNEaXg0YWdnTVRBcGFrSzJZb3BrYmFoNGtDRmVfdXYxQ0Itb3FGNHNDQXFORW0tVHhvSFpTU3Bfekc0aGlWNVRzTVZRdnlXV2pRV0dITlhfOFUtNm5LQzRwSm95QVRUWEV0cW9ublZsenhsMEVWM21WdVg2OE5WY0M1QTVQNVYzNjUyOWkxbVhoMWdxSnZhLTJhbXprdEJNWjBIVHFkbmZvbXhJajZUMlNjMGxv?oc=5)
-
----
-
-### [Campaña busca que diagnosticados de hepatitis C completen tratamientos](https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXNYODg0RzExaGlPSWVTdEg2UFFvckxjWWc1R3cyX2pDeW8tQWNWX2hEa2ZaUTNEN2FFRVlzTkh0Y1ptOUFyLUxVSjc1U09hMmlRMVJMWDN1OWtibG1mNG0tSEo2STJqSGxxN2RtNnRNYTVvcy0zWFl6QVJrWmw1YVloZTlweEw0R09hcmdwUmNIaGJGWThUVlRzMjFvTU9Cbnd2cnRDVQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
-
-Fuente: [LA17](https://news.google.com/rss/articles/CBMipwFBVV95cUxQLXNYODg0RzExaGlPSWVTdEg2UFFvckxjWWc1R3cyX2pDeW8tQWNWX2hEa2ZaUTNEN2FFRVlzTkh0Y1ptOUFyLUxVSjc1U09hMmlRMVJMWDN1OWtibG1mNG0tSEo2STJqSGxxN2RtNnRNYTVvcy0zWFl6QVJrWmw1YVloZTlweEw0R09hcmdwUmNIaGJGWThUVlRzMjFvTU9Cbnd2cnRDVQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metocarbamol?">
-<strong>Metocarbamol</strong> tiene actualmente <strong>41 noticias</strong> y 10 indicaciones predichas.
+<strong>Metocarbamol</strong> tiene actualmente <strong>43 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Metocarbamol con las
 <p><a href="{{ '/drugs/metocarbamol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (43)
 
 ### [Financiados nuevos medicamentos para la anafilaxia y el carcinoma anal CCECA metastásico](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
 
@@ -51,6 +51,26 @@ Esta página combina las indicaciones predichas por IA para Metocarbamol con las
 <span class="news-basis">Relación: “anafilaxia” → indicación predicha «anaphylaxis» (L5)</span>
 
 Fuente: [Farmacosalud](https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUpLa3FCRXpXUVNoMWZiRDVScDNiUExJc1p3ZzhJWGo0d1E4Rjc1S1BVNDZSaVlocG9jdDBKblJnQl84RDJ5NElYNU5Na1ZzNzQxdFZzREZJNk54TmNXajIzVXFUSFhjMXV1UzlLVDF1N3g5Y2l5SWMxbDliX09nM2VRMFctTW10UXRyVUJNY0lCV3dzZ0RTNTVUSUxnU1NFWVlHRmZvbkxGLVRVMHNVdmhmRmQ?oc=5)
+
+---
+
+### [Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjunctivitis» (L5)</span>
+
+Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
+
+---
+
+### [La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «conjunctivitis» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
 
 ---
 

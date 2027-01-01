@@ -63,6 +63,16 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzB
 
 ---
 
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5); “cefalea” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+---
+
 ### [Esta empresa, valorada en 5.000 millones de dólares, quiere que su pastilla contra la calvicie sea el 'GLP-1 del cabello' - Forbes Chile](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdlFqOURlN2k5ZWdqZEpaamhGWGdYdjlwcmNFVVI3b0lveU1CZEZPRFhRNWQ2Q3pqRVEyZWl1SUpxbjVPNENoeDRmX1h1dHl5VnBpTEJ3RVdUOThqTy12aC1WeHFXS1BndjN0bnNCSm9HSE5rdXpFTl9IM0c1UEhFX3RZYzY4LWxDamQ0WDc1aHNQR0FNcjlTRUtjY2ZOODhPTlF6N0hrcmQ1RmpzTm5rbkJkb0xBZWhWTVlvVUVuQ3BzZ2VNd2ZqYkh5dDFuZnRYV2Z3dGpLQWwwNmNIUGJwcDUzbkxrNDVBQnptSA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">calvicie</span>
@@ -530,16 +540,6 @@ Fuente: [El Globalfarma](https://news.google.com/rss/articles/CBMinwFBVV95cUxQcU
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5); “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [Vozpopuli](https://news.google.com/rss/articles/CBMikgJBVV95cUxQUlBUT3V1by1TWHhwRDl2SkhHb3pRQi15U3RMWXhjel8teFdrX3FGZTN3WmJmRW8wWllRM2JDMXR5LWYxaHRick9Hdjl1akZWTjZ4QS16Z3pEZDUxWmktb3lVYWtqYmtjNDNvNzVvSUI0WXd5N1VEYmRaLWhHUFBpOHIwNlNpc3k4aVBDUFVFeTYyUzdwWk1ocFJjbVlvNVV4VU9rQUFtNERYS3BLRXZKUEFJc2taZjRJU1BUQzFzbGRyWjdZWEdha0hRd0hzd0RqQThQRUU4RGZSRnRCRlB5LUNoNHpNbjFJRVVCVG5vMkdQWXQ3TkNmM1VDdGM2cnpUVFRBdVo2R2lzTXhMQVNzcUJn0gGXAkFVX3lxTFBvdXdBd0psQ2c3blY5WExidGlWcC0xM2o3cmRlWW5BejJRUzg5T0RpSDNWbzRPdDdNelc2UjNqTktzczZCS1JIVXppVm92R0s1VXRVNE1RbVJUbUstYy1PWnMwOGhDVTdFV2ZvUnJobVFnSURmYmhpRU45NXA1R0JkaUR4Nk9jc0F4QUY5N3hFbm5aY0ZQaHljd2x5eDIzeURQZmtFeHBFVFMzT2YzUFpLZDliWlBHcjJPcm9uVXJlTUJmT2FkSzAzdzd0NjRhZkhCWDJFUTBkaGFUUGRlbGRlMG5kNy1qdllYaDNBYkFtM19hUWZNR2h5T0lldFU0Qy1Ia1FIQ3c1bEVKQ3FNNDhxLUd6TDItQQ?oc=5)
-
----
-
-### [Los ciclos de tarjetas amarillas, un dolor de cabeza para el Córdoba CF](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
-
-2026-12-20 <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [elDiario.es](https://news.google.com/rss/articles/CBMirgFBVV95cUxNQURuUzJQbWwxblJyay0ya1RnM01fampDdFNXbnVSRDhDT2p1OEp0QUhUanBIajBKS2RmYmNteldFa01weWkwb215c2tkN1ZKMk5JSEdDUEtXQ080a0NVU21tWXE4clg5YTNVaUIyY0IyNGNKRjdhd0sxOEc4dzFOaFYzbVRXbmRXLXVzSGxTYldiMFVBZGhiTjIzZW5WS0F5Vl9PMEdXYjhkZlhMRXc?oc=5)
 
 ---
 

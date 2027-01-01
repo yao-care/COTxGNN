@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Acetilcisteina. 10 indicaciones predichas."
 permalink: /news/acetilcisteina/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Acetilcisteina
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acetilcisteina?">
-<strong>Acetilcisteina</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
+<strong>Acetilcisteina</strong> tiene actualmente <strong>23 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteina con l
 <p><a href="{{ '/drugs/acetilcisteina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (23)
+
+### [Ensayo de Oculis para el ojo seco no logra su objetivo principal - Investing.com España](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDA5RXVNc0dpYXA4dEVFR204WVRTOHdUZzFRRkN5Nk53Mkp6Wi13aGZnVGY0SDJpLXEybUhKZXV6YU9ydG12TXRmNXotam9QYWdHUjdaNUtyUklMSWpmZGV6WXY3SWxlcTRUdDlpT2xUbFkwUmJacG9JeWh3LXZuZFFsMHdaek5CTVB0Z1F4R0ZTOE9xNDFOb0dGUzl2bzhPRHo2RGk5M1hwWng4ajN5WFVtNUxLemI2clBydg?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [Investing.com España](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDA5RXVNc0dpYXA4dEVFR204WVRTOHdUZzFRRkN5Nk53Mkp6Wi13aGZnVGY0SDJpLXEybUhKZXV6YU9ydG12TXRmNXotam9QYWdHUjdaNUtyUklMSWpmZGV6WXY3SWxlcTRUdDlpT2xUbFkwUmJacG9JeWh3LXZuZFFsMHdaek5CTVB0Z1F4R0ZTOE9xNDFOb0dGUzl2bzhPRHo2RGk5M1hwWng4ajN5WFVtNUxLemI2clBydg?oc=5)
+
+---
+
+### [Ojo seco: el calor, los ventiladores y las pantallas pueden afectar tu salud visual](https://news.google.com/rss/articles/CBMiggFBVV95cUxNT09NNXJjTTlTNS1DQjdReXcxYkJVN1lnYU5IcDZqUUZkek5XX19iOUtEX2xHLUlCWTk0N2xLSWgzMkpiMVVaZU1XNVIxZGxrRkdiQThwVEhRVlVnYmU0amdPOEpfcE95UGFpbFZicFh3dTAwakZoRnZnTjRHWVNEOUtn?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [ATV.pe](https://news.google.com/rss/articles/CBMiggFBVV95cUxNT09NNXJjTTlTNS1DQjdReXcxYkJVN1lnYU5IcDZqUUZkek5XX19iOUtEX2xHLUlCWTk0N2xLSWgzMkpiMVVaZU1XNVIxZGxrRkdiQThwVEhRVlVnYmU0amdPOEpfcE95UGFpbFZicFh3dTAwakZoRnZnTjRHWVNEOUtn?oc=5)
+
+---
 
 ### [Las gotas oftálmicas de tramadol alivian el dolor en el síndrome del ojo seco refractario con dolor ocular crónico](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
 
@@ -51,6 +71,16 @@ Esta página combina las indicaciones predichas por IA para Acetilcisteina con l
 <span class="news-basis">Relación: “síndrome del ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9uS0VXZGVqdW1McnMzNVUySFFLVFFQTmRIQS1kUzdkd0RrbjhjeXRkM0MwQnpxSWNqelZzeTktV0dtWGdFRDkwWDZERkxSazJzYWZsYWZFdVRXc1V5S0RuYWhIZjlYMHFHXzByMFk1cU9pQmVRc0NCY3pNbHhpRnRlTEJ2dG9OaUZ6SkZNcmMyV0JLT1FxbVBvbEFuNlJSNUtfVEFzS0U2Y1E?oc=5)
+
+---
+
+### [Una especialista alerta del adelanto de la miopía, el ojo seco y la conjuntivitis alérgica - Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [Revista Pharma Market](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXN2QlJkVXV6VzJ5MXh3X3dVY21DOU5pVG5oZ2JkZjc0UXlyb2lQdmU5Q01SRVVIOXEwWG56R2NoYUtodmR6eFRsa3RFVXd0eUxrR3ByOTJybk85QjN0c1JENUEtY3pKR0hSRkp3Qk0wWFJfYnpRLWszYmlzTkJYZlprYW1BYmJhYlhpOHhrVDlSWWNhMmFOcWdVcGFOOU1CeDZiRFdtV01KLXpfVFVhczBISQ?oc=5)
 
 ---
 
@@ -74,6 +104,16 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0
 
 ---
 
+### [La miopía, el ojo seco y la conjuntivitis alérgica aparecen cada vez antes en los niños por el uso de pantallas](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">ojo seco</span> <span class="news-indication-tag">Conjuntivitis</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY29kSGgyRGdmb0JjS2tHakVBdFJITmJqd1IySzE1aFZMVmRqelQzUlgwZ2pKSlJ5ZV9fZmlrUFJhSHNBVWtsYmZfQTNxdmVQVEt5dEFjdF8xRDBVX2trMUlkZWYyamJUS1hxRldkVnpidVNFd1RZMTFxbm43aERoYTI2dFNKN2VETTQ3WDZCYU9MMlpWa1ZJUDE2eWlJekcwOUNBYWk3UEx4cVhJeV9xZjlkaTdNTFF5V0NCR2FyNzVCNDV6QkFaZ1FfcTdpQ2NuNHc1SklEN0pHVWF0WHBNbmN3WQ?oc=5)
+
+---
+
 ### [“Un deportista joven y aparentemente sano también puede sufrir una enfermedad tromboembólica”](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
 
 2026-12-28 <span class="news-indication-tag">enfermedad tromboembólica</span>
@@ -81,6 +121,16 @@ Fuente: [Univadis](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbkdVM2R0
 <span class="news-basis">Relación: “enfermedad tromboembólica” → indicación predicha «Enfermedad trombótica (thrombotic disease)» (L2)</span>
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnFab1kxME1KYkxQQVJEVUNLelJGNTZ1R1BUcDFoWHhHWno1WVlHc0ZQUUJCTFl1YUR0WmR6TjlNa3hxQ0dsVEh4T211WHpvcUtCSnZkVVdETkVEZFBUX2FRd0NXdlZod0hNODR3NzhnTGliNG9sd3RtNGJKdE1Idnd2YWxuNzV2d3JOX2E4RDV2Rk5uR1M3dF8teHlqNlJxUnhkUEExdDQ5WlNO?oc=5)
+
+---
+
+### [Del ojo seco al insomnio por los correos tardíos: los riesgos reales de pasar toda la jornada laboral frente a una pantalla - El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5)
+
+2026-12-28 <span class="news-indication-tag">ojo seco</span>
+
+<span class="news-basis">Relación: “ojo seco” → indicación predicha «dry eye syndrome» (L5)</span>
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSjZHSkhuY29jNTMtR0JJdGdFOUd4SlVHa0szMVc3RFJfeU5pWHRyN0xCMVEtVkttN3J5ci1IRFV6aGxrTXF3U3ZlNXo1SlhuOVJaSDdrbnkyRVZObU9ncjZXU0ZjOS05TUxLQm90Q2E4SHZqNXJlUFNodU9CWHJIZmJSeU1OQUVJdV80TFk2ZXdQTC1maXdQYS1NOUJrT0w5ZUlRRG16UEJ2akJick1Ud3h1bzJUeVYzcEhXajNJZENvdXd6dUhjVU9XM3RTSUxueEEyTll5WnJYWHMwRnFWcnkwdV9HSW5FN1ZZMkk2Um9zR2pEVVE5VFhoQUpoZ9IBgwJBVV95cUxOejJ0NUtGRTI4N0RPYU1xZzZqbExtMVZTMDMxWk5wcWJodnEtdFJNS0NvajdGZ0RCcXM1NHNzcXVSQXlLUmtwYzF3eWFuTEduM1FHS25lQUVSYll3RTZUdGF2NzN0ZUNTMGhkNEtzRzNVVzNVVUZfd2hZeE1aNE9MV3ZXTzFGNXVsSXA2YXNfNy1zZFphbHNuTlZZSTNWcXItMm5qT3pXMldMSXFyQzVPY2ctTEdOdnFkcnNqSlo0dE5KeFliOG9acVR4d182cExvVGpqQUhUZzRfMUVQTDlQbldrQzNGRFo3V3NBakZnN2NjTkNkX1hiWHpIM2hGNUlubFpF?oc=5)
 
 ---
 

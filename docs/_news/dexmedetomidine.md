@@ -59,6 +59,16 @@ Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzB
 
 ---
 
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5); “cefalea” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+---
+
 ### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
 
 2026-12-30 <span class="news-indication-tag">migraña</span>
@@ -526,16 +536,6 @@ Fuente: [El Destape](https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDhwcl
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [El Día](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3UwTHJHZ2JxS3RSRkZpOGVlYno3ejFYcVBDd0ltZzdiS0kyaE1ydkVBSS1QbW1kNk5IRDdhMkVzZkxXVmhJQlRMRWpLNHpyT2N2NGJURm1Za3E3NEVKemlyYjVuRnRSelVUN2N4V1d5a01IOHZXUWZvWWZ2X21lcnhDUElwRThoT3dTWWtncmdLSmZSVnpMdUZPWEhpN0NZVnlUZGw3SEZzTTBEZ3gzejhWa2pSS1hv?oc=5)
-
----
-
-### [¿Cuándo un dolor de cabeza puede ser un signo de alerta de un derrame cerebral?](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">derrame cerebral</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiekFVX3lxTE5HT0FKYWRaYkJ2SW11Ml94ZDU3RlZtYkN3NVRGLXR0WW9Vb1Z3NE53dWZlUzVSWnZqcDhkZVhBYUpXX1NYdDZxamtNTDB5S2JQNU9pNnZQY1lfdGhNTzBUVU9ZOVBSeTVad25YWF9LdkhUQ1hNZDN2NmNB?oc=5)
 
 ---
 

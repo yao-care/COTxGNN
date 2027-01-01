@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>40 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (41)
+## Noticias relacionadas (40)
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 
@@ -440,16 +440,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Diario El Mundo](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUJ4SV82OURwTFBoS2lhOWoyOWtZemFpR0VUWGZhZWYtbjRCRFBsX1kyYllDTF9FbTh6ejFLYWFwWDZZVTdCV0Z0b2hqNjF6WmlNWkxSSV9SVS1nREdKQWNJb1p5ZlNBRG9hYy1Nb2lKdnhDR3lhb3ZIcnctN2plMUhmNVhhVmswaTBHdDRQbGlMcnJRRTNYbmxVSmZEaHI5cEMxNGlLaGI2TXFqdGJCa19NZ0NBVWYtRXfSAcgBQVVfeXFMT3dWbktMYjBxNWpwblh0RUYwaDh1X1NFNENZeF9kMzNaRFI4a1p1RkpPNTlMa09qWXBFNkdsb1Q4MF9Lc3hOOUZoY3VtMV8zeERDdmhJUHVNTmF0UnY5c0tVT2VNcGtQVVE3a2RjLW16ZzBUdENoRGNSR1VXV3lXZDNsWjB2c2xpQ0x5VkVoa2pTUnNHcnZzb0NWdVJMWDVudW13Smhid1pNTGFlR1JCaDAxdmVxMWFPMkpOOGJ1ZXR3OWFCRnNOQy0?oc=5)
-
----
-
-### [Tragedia en las MMA: muere un luchador de 33 años tras sufrir una hemorragia cerebral por una llave prohibida en la UFC - 20 Minutos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [20 Minutos](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjhRendDZTFaSHNtYzNvYVJIX2ZTRDMxTlc2LXNIMmpFUFZvV0hlbnFpUWFnZTlaejkwcHlLbFl0aGZ2OUc0R2swUjFsanZlMTRGM0NkWFkyXzE4T0kyWkFqaC1BRXU3MGVOUlNHWm51Mm4wejlDSUkyVHlYTm1fbW1SZUpHNEwwTU1fZkJpdHdDZ3RiZWF6TDBjVS1QV3pyRHFrSmh3TnByVFdBQ25kTTVvUGR0RVpwME55UEJ3ampINGNVa3c2YW95ekFSZ0ZYYWxwSDE2WWlZcjR2dy11anFHczJuUQ?oc=5)
 
 ---
 
