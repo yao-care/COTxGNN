@@ -36,6 +36,16 @@ Esta página combina las indicaciones predichas por IA para Iohexol con las últ
 
 ## Noticias relacionadas (50)
 
+### [El lado incómodo de tener un tensiómetro en casa: cuando mirar tus constantes a diario te dispara la ansiedad - El Confidencial](https://news.google.com/rss/articles/CBMimwFBVV95cUxOem42VENfSzltRjhlTk5fM1BlRTRqTmVGdlZJUGRJVEV2T1lTeWlNTkx4bkFYOU9WTWUtbmNnQTVXcFZVQ1J3dlJjQ2lSeTJxdkhzR2tXRUJkVkNBYVBqc0o3STdKYzZDeDNHcHk5TV92SHNoX2wyWGhDNktqZ1pBbGlhQXpGZ0kxZXBpM09iYi1FVzFpd0lrN3Zubw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMimwFBVV95cUxOem42VENfSzltRjhlTk5fM1BlRTRqTmVGdlZJUGRJVEV2T1lTeWlNTkx4bkFYOU9WTWUtbmNnQTVXcFZVQ1J3dlJjQ2lSeTJxdkhzR2tXRUJkVkNBYVBqc0o3STdKYzZDeDNHcHk5TV92SHNoX2wyWGhDNktqZ1pBbGlhQXpGZ0kxZXBpM09iYi1FVzFpd0lrN3Zubw?oc=5)
+
+---
+
 ### [Ansiedad, miedo y temor a perder el empleo: la IA comienza a afectar la salud mental de los trabajadores](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZTRjemZBdHR3NVhoV3RQU2R6RXFUdzk4RHhVRzhjV1JJVEpHeEs3cjMweElJaU4wUVAzZUo2Qy0wWXZadUxLUU9TV1gza3pXZF9sLTktbDZ1emdlZmlkeUZOYUl3MVkyQnhzMmNlU2ZpWjkzMDYxbVdhRHNrT2VWVWg3R3U3b3lKS0FBTW1FU2xoRmNZWVVyZFBaT1UzSWV5aFJGZmdZUnByalZYckNwLW9BV2RjeHpOSjM3NEhZSzk5ZHVpUXBfaERydWxkbXdoRmVucDI3WVV3VVNhMU5qYUwzejl2eFJpRWJMbnZVWWs?oc=5)
 
 2027-01-01 <span class="news-indication-tag">ansiedad</span>
@@ -46,6 +56,16 @@ Fuente: [LatinUS](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZTRjemZBd
 
 ---
 
+### [Cuando despedir el año no es motivo de alegría: depresión, ansiedad y presión social en las festividades - N Digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkl5WXBKd1dQenBJZ29EdUlDUGdndjNfQ3dMUnlPZno0RzNSNFNOWFJmWGRHNFpGdVlMVVR6M3h1Y0JtY25BNXBacUk1eXZ3WlZBaXFvNnlkZlNPczNOalNqVlM1SExRN092dFVWeWt1TWZFMHdfSUVzeGhGZVV5MUNLWjVZOHNXRzdLd2hFVHpTbTFSdlBDZjQ3OTN3N05mZTJRRnJDSHJfaTZRV0pEWXhSNk5OczN6ZS1jb3J6R2E5WFAzc0xVdkIycw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [N Digital](https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkl5WXBKd1dQenBJZ29EdUlDUGdndjNfQ3dMUnlPZno0RzNSNFNOWFJmWGRHNFpGdVlMVVR6M3h1Y0JtY25BNXBacUk1eXZ3WlZBaXFvNnlkZlNPczNOalNqVlM1SExRN092dFVWeWt1TWZFMHdfSUVzeGhGZVV5MUNLWjVZOHNXRzdLd2hFVHpTbTFSdlBDZjQ3OTN3N05mZTJRRnJDSHJfaTZRV0pEWXhSNk5OczN6ZS1jb3J6R2E5WFAzc0xVdkIycw?oc=5)
+
+---
+
 ### [La CSS advierte sobre la ansiedad de año nuevo y recomienda establecer metas realistas](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelBQOEpOSGxUT3RxbFRDdHp1eTYtNDJnZmNOOWtyak1ZWHJJY3hOSTMtOW1FOEFMRHNHZGdtdTZyeFg0MHNXd3Yta3pqLWx5NkQzMVBOczRxZGFtYXRqd1RQcDc2UmxTSzJ4enE0MUFwMlBBcnFTTzZ1RExoWkszcXhBU0p0a2g4ZkVSSjhyRDA1MWhXVVVVMHFJR1BEaFZxME9rekljWGtyclJkWDZhSDJLM1FiVjdQeng3ODJGQzcxUEVtbEJfLXJ5Tnhoc0Q2?oc=5)
 
 2026-12-31 <span class="news-indication-tag">ansiedad</span>
@@ -53,6 +73,16 @@ Fuente: [LatinUS](https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZTRjemZBd
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [www.metrolibre.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelBQOEpOSGxUT3RxbFRDdHp1eTYtNDJnZmNOOWtyak1ZWHJJY3hOSTMtOW1FOEFMRHNHZGdtdTZyeFg0MHNXd3Yta3pqLWx5NkQzMVBOczRxZGFtYXRqd1RQcDc2UmxTSzJ4enE0MUFwMlBBcnFTTzZ1RExoWkszcXhBU0p0a2g4ZkVSSjhyRDA1MWhXVVVVMHFJR1BEaFZxME9rekljWGtyclJkWDZhSDJLM1FiVjdQeng3ODJGQzcxUEVtbEJfLXJ5Tnhoc0Q2?oc=5)
+
+---
+
+### [Estrés, agotamiento y ansiedad, las señales del llamado “síndrome de fin de año” - La 97 Radio Fueguina](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEtHalozSGY1cjYzY0lFTFpvUEtXbWhLZ1lVNzNRUHh6cGdhT08xZWpLSGFHckczTDRKOFFxT0syTFd1MXI1ZU1iTXpacEZkc3E1aXFNWTNYRDdCMmRhR1lWdFotMDgzOVVVZWRhMjd0WmVhSnpBYlRDNEJWeHktVlNjbVg1bmZ6RmJPcWstOVdUQ3V5dTR5cFFWaUEza2Z3bWZic1JWSk9nUGFsWW12Qm8xS05FZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [La 97 Radio Fueguina](https://news.google.com/rss/articles/CBMitgFBVV95cUxPUEtHalozSGY1cjYzY0lFTFpvUEtXbWhLZ1lVNzNRUHh6cGdhT08xZWpLSGFHckczTDRKOFFxT0syTFd1MXI1ZU1iTXpacEZkc3E1aXFNWTNYRDdCMmRhR1lWdFotMDgzOVVVZWRhMjd0WmVhSnpBYlRDNEJWeHktVlNjbVg1bmZ6RmJPcWstOVdUQ3V5dTR5cFFWaUEza2Z3bWZic1JWSk9nUGFsWW12Qm8xS05FZw?oc=5)
 
 ---
 
@@ -73,6 +103,36 @@ Fuente: [Destino Panamá](https://news.google.com/rss/articles/CBMirgFBVV95cUxQa
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [CSS Noticias](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcGhYTi01TXpTWm5NSmVWWm9QcmhmM2VhZ053Y2NrNUV1dG4tQnBsMXdJczV3OEprUkc2cDhWRFZPbFY4OEFsSFlPNTduOUNHcnRFVHFWOHFSQlc2SzMyWW5FX00xSXlQTE1iU204RndHN2d2aURrZmY3Q2pGMjAwUzdn?oc=5)
+
+---
+
+### [La salud en Israel en el 2026: las huellas de la guerra, la ansiedad y el estrés cotidiano - Israel Económico](https://news.google.com/rss/articles/CBMid0FVX3lxTE1xRThrR3RVa1VRZk4zN3VoRzh2dUVRRlJETk5pbjRwQ0xNSmR4ME8zOW9seHBIVGh6aWJCSHBDbFZ3eENwb295SDc0QlBlQmxsb19ET2J4MTg3SkNiQTlkZXBNZmxzbmxmbGlOWWJ4OFZ0ckFtLS1V?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Israel Económico](https://news.google.com/rss/articles/CBMid0FVX3lxTE1xRThrR3RVa1VRZk4zN3VoRzh2dUVRRlJETk5pbjRwQ0xNSmR4ME8zOW9seHBIVGh6aWJCSHBDbFZ3eENwb295SDc0QlBlQmxsb19ET2J4MTg3SkNiQTlkZXBNZmxzbmxmbGlOWWJ4OFZ0ckFtLS1V?oc=5)
+
+---
+
+### [¿Cansancio, irritabilidad o ansiedad? Cómo identificar y afrontar el estrés de fin de año - Radio Agricultura](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFp4WXVDOFFRSlFwbGxIQlF2MndrZ2dKLXpoZFN5dmNNazNXaFFMOFhoY1ZFQ3cxNlVLUXpUblFaTFBPcTFDUU04RnMyQUE5ZmxsOWFUZVNxZDdpdHFGVGVCWk5teE1IODEwREVleGQ4ajZkdmJzMG1VTkIyZ1NNMDZhX1VrOW92Um1HOTdrZExUUGp3S0JISXVCZUdBUUpmWXZHOWRkeFZjejFsbUF6QUx0WUZvMG5UelQ4aldOaE1EelhqQ0RFcTluOXJLcmN4TnliS2d4MXlNcTFNTld2RG5CWXhJZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [Radio Agricultura](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFp4WXVDOFFRSlFwbGxIQlF2MndrZ2dKLXpoZFN5dmNNazNXaFFMOFhoY1ZFQ3cxNlVLUXpUblFaTFBPcTFDUU04RnMyQUE5ZmxsOWFUZVNxZDdpdHFGVGVCWk5teE1IODEwREVleGQ4ajZkdmJzMG1VTkIyZ1NNMDZhX1VrOW92Um1HOTdrZExUUGp3S0JISXVCZUdBUUpmWXZHOWRkeFZjejFsbUF6QUx0WUZvMG5UelQ4aldOaE1EelhqQ0RFcTluOXJLcmN4TnliS2d4MXlNcTFNTld2RG5CWXhJZw?oc=5)
+
+---
+
+### [María Fernanda León habla de su lucha contra la depresión y la ansiedad - CR Hoy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzljaWtFWTJLME55VlFyNTJlZmdmQXQxcXN2M1hYSS1PdU9velhrNmttRUFoXzdiVjBPcmlwR1ItMlRPcnBvdkhXRk5vZ2JGZW5wUTVYTmVpeUE5cHp6MC1nV0lZSkNrclowcGhUaVprZTFwSWcwdVN3V3lHUjJQTklDMU8zZ3BheE9SM2JSbmNSTlhrWXZPVE1JbkRtSW40X1BfbWFNVEl2Zw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
+
+Fuente: [CR Hoy](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzljaWtFWTJLME55VlFyNTJlZmdmQXQxcXN2M1hYSS1PdU9velhrNmttRUFoXzdiVjBPcmlwR1ItMlRPcnBvdkhXRk5vZ2JGZW5wUTVYTmVpeUE5cHp6MC1nV0lZSkNrclowcGhUaVprZTFwSWcwdVN3V3lHUjJQTklDMU8zZ3BheE9SM2JSbmNSTlhrWXZPVE1JbkRtSW40X1BfbWFNVEl2Zw?oc=5)
 
 ---
 
@@ -473,66 +533,6 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDVmejFv
 <span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
 
 Fuente: [Soy Carmín](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWpud01lTmRLTzN2SUtEMXE1b1J3XzBXVzlmLXFWeXk0aWNQSWIzUldWaEJHdDl6d3k0SjZjMFFGZXBCaWc3TTNMOERSc3dub0VCQXFTOUJsdG14Ync5OUlSbUVDUGpUaVhVMTJEN1M1R2FHaFNTb2stRUlLYkZUb00zZjVxLVN5aUw0eGpKZGN4OGVBTGxGVkFqZVVFaWZnbTZ6ZDQwWnRPRUFkNGlEdlU1OTVyWHNuV3JOSjJnbUJGY3BfUm50OG5zUDQxZTY5Tmc?oc=5)
-
----
-
-### [¿Cómo manejar el estrés y la ansiedad en Navidad y fin de año?](https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1FRdmpNV2I3X0lZb19qaDJiTUoyODUwVmNNY2VUbS10RVNDUW9zSTZyU1BzV3BrNHNiWnM0OUJrZi1nOXVzWDVWUVBCZ1doNGgya2ROMy1IVGdOWFVXakV3ZUR1blpHbzNxREZwYlJoQWZDcnV2VTdsZjRVWUcxWnF6WjB6RU8xQlk3TjZNLWM5a01LWjFmRi1pQnBmb0tacVlNOGJ2U0doNjY1WWxOUGhHNXdtNE1GYnc?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Univision](https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1FRdmpNV2I3X0lZb19qaDJiTUoyODUwVmNNY2VUbS10RVNDUW9zSTZyU1BzV3BrNHNiWnM0OUJrZi1nOXVzWDVWUVBCZ1doNGgya2ROMy1IVGdOWFVXakV3ZUR1blpHbzNxREZwYlJoQWZDcnV2VTdsZjRVWUcxWnF6WjB6RU8xQlk3TjZNLWM5a01LWjFmRi1pQnBmb0tacVlNOGJ2U0doNjY1WWxOUGhHNXdtNE1GYnc?oc=5)
-
----
-
-### [Navidad y Año Nuevo: por qué las fiestas pueden generar angustia y ansiedad en lugar de felicidad y cómo afrontarlas - Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMklqRnFYRFBldFpqbkVoZl9GdWFNd044R085LV9wUVFGeGFjNlJNbmU2LUZHTXAyb2pUMjR4cFdDWFZXZS16OGVQSzJ1RTMwb3UtUjd5SXNJWC1CVjdqbFpkVjlKLUlKTGdzd3pOYXphM3g2Qm9rWGtBRFgtQTdJSVkyU1RhMlgtZkhzMXB5VUZIRGhnTEV6VC1TYmFlUTV6UjZsU0E4akR0SVNvTE5IRlpLOGc4ZDlDMEZQR3RjMHRocGI5RGtEU0NfX1MzYnl6WThfWnpCZ09DdDBuYmt4ZENudURHUnRuQ29GTFNzNC1ka0ZQSjROTlJjbnpWX0VWODBBQUZNR2hRUQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Net tv | Aire Fresco](https://news.google.com/rss/articles/CBMiigJBVV95cUxQMklqRnFYRFBldFpqbkVoZl9GdWFNd044R085LV9wUVFGeGFjNlJNbmU2LUZHTXAyb2pUMjR4cFdDWFZXZS16OGVQSzJ1RTMwb3UtUjd5SXNJWC1CVjdqbFpkVjlKLUlKTGdzd3pOYXphM3g2Qm9rWGtBRFgtQTdJSVkyU1RhMlgtZkhzMXB5VUZIRGhnTEV6VC1TYmFlUTV6UjZsU0E4akR0SVNvTE5IRlpLOGc4ZDlDMEZQR3RjMHRocGI5RGtEU0NfX1MzYnl6WThfWnpCZ09DdDBuYmt4ZENudURHUnRuQ29GTFNzNC1ka0ZQSjROTlJjbnpWX0VWODBBQUZNR2hRUQ?oc=5)
-
----
-
-### [Calor, ansiedad y consumos: las otras tensiones que atraviesan el fin de año en el NEA - NEA HOY](https://news.google.com/rss/articles/CBMitgFBVV95cUxOa256bFpodzlaZzZXdThCR3JfdnhiUDJ4aGsydVFtT2RTMW9ObjZiY0RKS1Q1RE5tYUxSVDFtZVFoRU5fcDNsYWJNTmxxM2d1c0JrUk1JTXFDc0NpSGdfOGtYM29Ob29tbUk4Nm12VHZtdE5qeldnb1JsZVl3OXJpeko3UTJGQXd4cjVuN3BwWjR3T1ZNenFZYTkxNi1qb01HU3d6WkxvVGVIRFZZdFAtbWIyYnNDdw?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [NEA HOY](https://news.google.com/rss/articles/CBMitgFBVV95cUxOa256bFpodzlaZzZXdThCR3JfdnhiUDJ4aGsydVFtT2RTMW9ObjZiY0RKS1Q1RE5tYUxSVDFtZVFoRU5fcDNsYWJNTmxxM2d1c0JrUk1JTXFDc0NpSGdfOGtYM29Ob29tbUk4Nm12VHZtdE5qeldnb1JsZVl3OXJpeko3UTJGQXd4cjVuN3BwWjR3T1ZNenFZYTkxNi1qb01HU3d6WkxvVGVIRFZZdFAtbWIyYnNDdw?oc=5)
-
----
-
-### [Vistagen reduce otro 36% su plantilla tras los fracasos clínicos de su fármaco contra la ansiedad social](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5)
-
-2026-12-24 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQTN5M3hFNXBYN2xnRFc5ODI5NXQ4NGhFM2I0TU8wRDZjWXU0ajhHWGl4cG13NFpydEFXQktXX21NY1VqVzB6alA3RU5nLXYxTjBfZG5wM1Izc0tUSG84VFFkVjdHa1ItcHhtRDdwaFJzTGlpQk1VZnIxSi1Cdlc4ZkI5bW9iSmVJNy1udGRlcEhsT0hxU0F0SHhGTm00Sm5UWXRTY1dPMkRoa3g2d2JwMEtzTE1Xd25VVVdFQmNZUG9ZQ2hMSXRBaXlpQmI3X2Y5WVoxSWtad2UwMFFFektyQmRad19mT09CSUE?oc=5)
-
----
-
-### [Ansiedad y adicción: el receptor cerebral que se investiga](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
-
-2026-12-23 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [MUNDIARIO](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbnBpVW1tUmFuOVlsXzRqZXJibXREZ1NrUTRCQ3NwMUQzQVNjNVRaOEhsLUdHckVndndIMXcyVktSTllhVVJENkhLQ0c4SnNTSjY4NVNXUkFGR0VfYUhyWU9CQ1YxalN5WG1USE9PMWlmSVNCWmVad0s1cHFyUjlWeUo5SnRycHUzTDFxMkM0UmItMzl0alVKdmhhc255MzhISW1oRFROUFlTVzNNV3Z3eUlYTFrSAboBQVVfeXFMTkRYazRKYkhCVmo5VDdGdUZOWThfU01vZHloVkRpY3A2c3VTaW1uQTBQSHJCMS1pbG1Xb0hDRDFqTzRROWdWYThyd2k2amhvVHBWSEg3aTVzWGMyczBzbVkwWlA3WW9HMVRzbzdxOFRlaUVpdkZuTVBvdUJZT2p4eFR1eXpFOElfS0ZnTjJkNlBKd3BGQm95cWdNaGltS2hFSTNFMW1mMUVkcnNaUDdVbGtNYlFHTS1JekRB?oc=5)
-
----
-
-### [Navidad y salud mental: por qué las fiestas pueden aumentar el estrés, el duelo y la ansiedad](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTjNncWtmUHc1RndiU3pNNEplUFE2dXlocmotcnVaWmV2RUVYc3ZJQU1KTTFNS2tLbEFxWnVFZmdsd29aTDByOWlTTExEZkV2bzNTRUdTSm1KMkw5WE9uaTR2eDFrTlF6N1hTaVBpQjBZamxKMTlvczh2Q1RTYy1IQU1xeFRsRnB4cVFDZ2Fhek1ab1p3UDRtNXZlNUtnSFU2WUZPZDNwaldIWnVkd3d4cUhrMzJBRnZWTFQ5VHJoQlJ0UGZMR2pXQkxKdUxKNlRJLTgyZFByUUwweW9McUVDSTd30gH8AUFVX3lxTE9aV1JxVzZMSDZjRjBvNW1oSjJ4cmNBdFVHeEZZWXBHV2g1N2t1Um1Ja2xmZnE5M2hBR05xRWdKaHNDSnNMNlJYRWVSanNtU3FnQ1ktTy1LQW9Od1FyeUxENmktcFJ6TExnVDZJb0lMZ2JLN1NOSkhObElDMC13ZDZtZU9HTWlMS3dvT05sazM0cmkxUHgtdWRYbU11aVA5Ri1GalFJaml6LUxOcEFod3lXWkI2SXRDbmZNdUtzZm0yc29OQXV1R3JLUzZ1UUs0ZVlkNFdxMzh2NzZXSDdSdlI1bDFQN2RKYTlReHhrSDFReGkyVHV0aTZXUlRJSQ?oc=5)
-
-2026-12-22 <span class="news-indication-tag">ansiedad</span>
-
-<span class="news-basis">Relación: “ansiedad” → indicación predicha «anxiety» (L5)</span>
-
-Fuente: [Infobae](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTjNncWtmUHc1RndiU3pNNEplUFE2dXlocmotcnVaWmV2RUVYc3ZJQU1KTTFNS2tLbEFxWnVFZmdsd29aTDByOWlTTExEZkV2bzNTRUdTSm1KMkw5WE9uaTR2eDFrTlF6N1hTaVBpQjBZamxKMTlvczh2Q1RTYy1IQU1xeFRsRnB4cVFDZ2Fhek1ab1p3UDRtNXZlNUtnSFU2WUZPZDNwaldIWnVkd3d4cUhrMzJBRnZWTFQ5VHJoQlJ0UGZMR2pXQkxKdUxKNlRJLTgyZFByUUwweW9McUVDSTd30gH8AUFVX3lxTE9aV1JxVzZMSDZjRjBvNW1oSjJ4cmNBdFVHeEZZWXBHV2g1N2t1Um1Ja2xmZnE5M2hBR05xRWdKaHNDSnNMNlJYRWVSanNtU3FnQ1ktTy1LQW9Od1FyeUxENmktcFJ6TExnVDZJb0lMZ2JLN1NOSkhObElDMC13ZDZtZU9HTWlMS3dvT05sazM0cmkxUHgtdWRYbU11aVA5Ri1GalFJaml6LUxOcEFod3lXWkI2SXRDbmZNdUtzZm0yc29OQXV1R3JLUzZ1UUs0ZVlkNFdxMzh2NzZXSDdSdlI1bDFQN2RKYTlReHhrSDFReGkyVHV0aTZXUlRJSQ?oc=5)
 
 ---
 

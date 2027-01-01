@@ -104,6 +104,16 @@ Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb0FlTl9S
 
 ---
 
+### [Famosa exchica reality revela DELICADO DIAGNÓSTICO tras vencer el CÁNCER de ÚTERO: "¿Por qué me pasa esto?" - El Popular](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSndXOVhrbktoSkNvNzFjRWdFRVNScU1GS2hkVVE3bkxfa0FuX1VNNWtvZHhOekVOM3NOMHd3QmRoOXVpWlN2c0hWSlltZU42TUZhS3RQZVhGeE93cHlMVmpVS0tuZkpleTIxZ0swTEZ4ZHo1eGduRHhHYkUzdlFKcGk0T1I4V2NDUE9MS1Z3Z0pVT0RGN29uYkxyY1pUVnBMYXk5OFpkSmhjanVYemRnVHladUpPcjNHSkQ5RTZDcW0tQWVUWnJMVmV3WlpqZVlVT3RHbGpjT2JLRVpXMTVwM29hRDNzZmFXV2l5dnZTbk9xV0nSAfgBQVVfeXFMTjFkS2RaN09zMXJDUDJpbDVlLUpFekd0VWZpTEJESTlOTjhhMGtOVWtmSVpYWThOazEyX25CeWZNUWRFaTFidmJqWmpZU1pBMEE0N0htOXFjcWJZUmVwY2JuaWY5YXB4UmNzTEJOMFVtNUNZQ3lyRm5ua0dsVHZ5YkF2MWM5bFJDNUtNVWNzQklOY3ljRjBjMC1MeXZEc3hxMUJzMVhpT19XSEdEWk1sbjdLRWc3WDgwZU5wcFg4YVdKOWxvRWk5VUFvbHhKekl3a3ZiaURrOG9nWVRPNlFicWItRXNmSkxxQXRkYkIzbGZxZ0VlZEVxeDc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
+
+Fuente: [El Popular](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSndXOVhrbktoSkNvNzFjRWdFRVNScU1GS2hkVVE3bkxfa0FuX1VNNWtvZHhOekVOM3NOMHd3QmRoOXVpWlN2c0hWSlltZU42TUZhS3RQZVhGeE93cHlMVmpVS0tuZkpleTIxZ0swTEZ4ZHo1eGduRHhHYkUzdlFKcGk0T1I4V2NDUE9MS1Z3Z0pVT0RGN29uYkxyY1pUVnBMYXk5OFpkSmhjanVYemRnVHladUpPcjNHSkQ5RTZDcW0tQWVUWnJMVmV3WlpqZVlVT3RHbGpjT2JLRVpXMTVwM29hRDNzZmFXV2l5dnZTbk9xV0nSAfgBQVVfeXFMTjFkS2RaN09zMXJDUDJpbDVlLUpFekd0VWZpTEJESTlOTjhhMGtOVWtmSVpYWThOazEyX25CeWZNUWRFaTFidmJqWmpZU1pBMEE0N0htOXFjcWJZUmVwY2JuaWY5YXB4UmNzTEJOMFVtNUNZQ3lyRm5ua0dsVHZ5YkF2MWM5bFJDNUtNVWNzQklOY3ljRjBjMC1MeXZEc3hxMUJzMVhpT19XSEdEWk1sbjdLRWc3WDgwZU5wcFg4YVdKOWxvRWk5VUFvbHhKekl3a3ZiaURrOG9nWVRPNlFicWItRXNmSkxxQXRkYkIzbGZxZ0VlZEVxeDc?oc=5)
+
+---
+
 ### [Hospital de Ayacucho opera de emergencia a paciente con tumor tiroideo de 10 centímetros](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzJVeS1JSG5ZTTQ0VHlfWW5QYW1OUzZpSWhRVm9DNGlLa2QzUWtaSzBnQlplazBjZ3ZXNGk5SEtMVkdsSW1zX0RpRTRyZmhZTkIzRW83cDJSWkVULVNNaWo0OU05cWxtYnRFY2lyNTNSN0JhQ0VCOFZ0Z3NFQTk3Q1l4WENYREZfRHRueUYxMTJ0U1ZoaWF6MWRHMTdmVklOTUtXUWVFdW1vNkJHWE1PVWtn?oc=5)
 
 2026-12-30 <span class="news-indication-tag">tumor</span>
@@ -531,16 +541,6 @@ Fuente: [Salud a Diario](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaz
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
 
 Fuente: [iSanidad](https://news.google.com/rss/articles/CBMiugFBVV95cUxNcXQwcFZlczlfbHBhbmJQajViM0gzNlo2bTZ0Y0o4WGZpRXRrUmRPNExhd1FHa2w0aUxsSTJ3c1kydEU2eWtJc2N3dm0tOWhvMzh3ZmI3RlZQa0VVZ1NBaTVnT2N1cW1YYkJwR04zMlhvM21XZHMyWTZjTVJvQndhRTk4Z0RJUTFSRmxzcXd6SmZHbXVCLWJwck5PcUt0SS1ILVhtS01MMHVzSDNDcGVNVWhFdnhOeXRGZFE?oc=5)
-
----
-
-### [Los avances médicos de 2026 que dejan esperanza: del cáncer de páncreas a los niños que han vuelto a oír - El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
-
-2026-12-27 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Mieloma de células plasmáticas (plasma cell myeloma)» (L1)</span>
-
-Fuente: [El Faro de La Palma](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEE5RnloT211T0k3d0owbHNob3FUcUZqbEdpZUx6T1BaaWdkRlU3U0xia256d3l5bl9RZnlpbnVKTE5wUVIybkhDMUplYWRwbGtvc2c4SGRHWnpacHEwSXVRU0dGUWw5Y0V5eXdzRldTTmFuZGZWM0VEOU9WSlI3TEdqXzMxd093b0FxQ1JlbTd5WE9IMmc?oc=5)
 
 ---
 

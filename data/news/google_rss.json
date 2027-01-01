@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T07:39:15.311691+00:00",
+  "fetched_at": "2027-01-01T08:20:44.101120+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -241,6 +241,16 @@
       "source": {
         "name": "Defensoría del Pueblo de Colombia",
         "url": "https://www.defensoria.gov.co"
+      }
+    },
+    {
+      "id": "43905388bdac",
+      "title": "Pacientes que toman hasta 25 medicamentos por día: el cambio que Uruguay ensaya en su sistema de salud ante el envejecimiento - El Observador",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbzlnMy1xbGFab29IMXhnVjN2d0lDUnd0Yy04eU9zZ0NyMTJINTZlZkpXei1MR0ZzYnR5WXViTzBKSHRKTWo4blFNSFB2ZFNBbXpyTk1RaWVkZ1pxeTdRcFJNSXBlUmtmZVlsWm42eTV0bWxTWTlTNDRMYkNsX2hCY2Q1MWtvWUUxRmFaVnRCWVluY21FVEdNNFZKWnRFblJCN0M4dWNOMDJSbEFEYlVIbjNobFk3dU1PM1AxYmFsSHlDVU93OGN4MThxNE9XNENWdy1BWFdURnhkZWdzYU5KRWRBVVdEcm9j?oc=5",
+      "published": "2027-01-01T08:00:00+00:00",
+      "source": {
+        "name": "El Observador",
+        "url": "https://www.elobservador.com.uy"
       }
     },
     {
@@ -504,16 +514,6 @@
       }
     },
     {
-      "id": "2f3f55823f4e",
-      "title": "Destacan importancia de garantizar la calidad y seguridad de los medicamentos contra el cáncer - Radio Nacional",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5",
-      "published": "2026-12-31T23:10:01+00:00",
-      "source": {
-        "name": "Radio Nacional",
-        "url": "https://www.radionacional.gob.pe"
-      }
-    },
-    {
       "id": "b2b165f0f6b8",
       "title": "Colsubsidio bajo medida cautelar por fallas en la entrega de medicamentos a usuarios de EPS Sanitas - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55Ry1Tak0yeVI2UGNuRVVCUmRjamVJSDQ1WFNaSVRXSDIwVTM2SmtESzFBTms5MXgyX0pBdHdKUHRiUUs3TzJlbEhUWjhjZkd5RXU0QVllQU1ZNmw0TEVyWEd6aERCdHExdjVNQXVJaFNfaHNCOUphd2hUaTE?oc=5",
@@ -531,6 +531,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "2f3f55823f4e",
+      "title": "Destacan importancia de garantizar la calidad y seguridad de los medicamentos contra el cáncer - Radio Nacional",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5",
+      "published": "2026-12-31T23:10:01+00:00",
+      "source": {
+        "name": "Radio Nacional",
+        "url": "https://www.radionacional.gob.pe"
       }
     },
     {
@@ -644,16 +654,6 @@
       }
     },
     {
-      "id": "13e977d6261b",
-      "title": "Corte Suprema mantiene rechazo de demanda de indemnización de paciente que desarrolló síndrome de Stevens-Johnson tras cambio de medicamento - home.doe.cl",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeUo4VVJZenpYRkp0MTJDa21jVnNhVWxFdWl2SlBxYTQ5ZzdYbDBjalVPQVR3QW5QelZPU0ZLUWg0VkVERG5VYjdUNjE1czU0UzZNX2JyOW1SNUNKeGpxVTVzdkcxYlp1NDlyN0ttT1hLaTR4VDhiWk1oc0RaQldNRENyWU4yTkZic3hKZW9iOTJfRXhHcUgxeHNMTGdTTGIxeDdYNmduVnRFZ05ReEt5cVhRbFZNcnI4cHJtN3ctaG0ycDhxZ3VFdi1tcTAtcU01Nk8zazZCdkNxVzdLazE3SGE3NW9GZG0xSW1Zcl9HUmF0ZFEwcDluYy1keERSZ05qbG0tb1d3?oc=5",
-      "published": "2026-12-31T16:00:11+00:00",
-      "source": {
-        "name": "home.doe.cl",
-        "url": "https://actualidadjuridica.doe.cl"
-      }
-    },
-    {
       "id": "3492cdeccf59",
       "title": "Chile prueba dispensación gratuita de medicamentos hospitalarios en farmacias cercanas a los pacientes - consultorsalud",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1weFFNNUlYSzd3X2ZWdGxwLTYwT3pHTFR5NTRKaUhfU1hFaGF6bWh5a2dfazZicC12N0YyS09xMXhGNU95T1g3U1JKbng3UkFpU05nZUhDcTlPTGFTakNxNXBWRVViTVZESW0ycW9abVkxMk9YdW5hag?oc=5",
@@ -661,6 +661,16 @@
       "source": {
         "name": "consultorsalud",
         "url": "https://consultorsalud.com"
+      }
+    },
+    {
+      "id": "300ccf3b76aa",
+      "title": "Bruselas renueva la autorización del medicamento de Rovi que impulsa sus ventas un 29% - El Economista",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWs2eEFWQ2RTX2ZMQmhmQXNPWWlSbkREV2MtN2t4TGdRUTJneTE5NDg4Q1c1cm1wU0dQOWxZUHdIeGdiOEQyZ250ZFVxUW90SW9uZ1lBaF81OXAyT21NLUtSekhmb0JUMjVVMUZ6aUlJX0l6Smt4cHI3RmdPTEZ2SG5vSjhzSzFsXy0yMnZvNnNidDhPUzJLMEQzR3JCTkJuR1REM1ZZSGpzY1diUHppRzBNYUtzVkRkcFlxR2MyVE1iZlJmcnRSZUVLLXRjNGQ5eFRtaVNQamNtMm55SzRhdEhOT3R4SHRsTkZQUmJJb9IB2gFBVV95cUxNRHhsUU96R21SckxKVHk3a1VEZHdLUTBsTE05OURNNk1ydllxbnVNWEc1Yld5RmZyaXRMd1JNSFlYRkZrdTF6MGZhd0VQX2M3VzlVaWhWa1lHME41dXZmM3k2NXRaNGl6RHNuWkU4OWxHOWxQVE9wLTRSblE3VUVCMHlhZThBc014b0dMM1RoR1ZCZGJKYnExSE5QVzBfdkxxT1JJRkNVczJQNjRYR1VtSXdLdHhob1hLcHZIUWJEV0g1UWpIWmNzWUlsOFlYN2Z4WmY1c0pOVFd6UQ?oc=5",
+      "published": "2026-12-31T05:00:08+00:00",
+      "source": {
+        "name": "El Economista",
+        "url": "https://www.eleconomista.es"
       }
     },
     {
@@ -681,6 +691,16 @@
       "source": {
         "name": "Gobernación del valle",
         "url": "https://www.valledelcauca.gov.co"
+      }
+    },
+    {
+      "id": "13e977d6261b",
+      "title": "Corte Suprema mantiene rechazo de demanda de indemnización de paciente que desarrolló síndrome de Stevens-Johnson tras cambio de medicamento - home.doe.cl",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeUo4VVJZenpYRkp0MTJDa21jVnNhVWxFdWl2SlBxYTQ5ZzdYbDBjalVPQVR3QW5QelZPU0ZLUWg0VkVERG5VYjdUNjE1czU0UzZNX2JyOW1SNUNKeGpxVTVzdkcxYlp1NDlyN0ttT1hLaTR4VDhiWk1oc0RaQldNRENyWU4yTkZic3hKZW9iOTJfRXhHcUgxeHNMTGdTTGIxeDdYNmduVnRFZ05ReEt5cVhRbFZNcnI4cHJtN3ctaG0ycDhxZ3VFdi1tcTAtcU01Nk8zazZCdkNxVzdLazE3SGE3NW9GZG0xSW1Zcl9HUmF0ZFEwcDluYy1keERSZ05qbG0tb1d3?oc=5",
+      "published": "2026-12-31T16:00:11+00:00",
+      "source": {
+        "name": "home.doe.cl",
+        "url": "https://actualidadjuridica.doe.cl"
       }
     },
     {
@@ -764,16 +784,6 @@
       }
     },
     {
-      "id": "e91c6f500388",
-      "title": "Ensayos clínicos en 70 días y adiós al prospecto en papel: la AEMPS acelera su modernización en 2026 - ConSalud",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeFJXbXA3N25ack1jU00tVGh3R29OMXBza3lEWWlHY1ZwNGJfeHYtMmp2RzRYS0wxdVE3T29jOU5pV0VHYm5RZWRIVnpDbWc3blJ1SUliT0pjUGIwNlRJdXFXMkRqUEV1OVhLQlIxaHo5WXhxNTRkaGFTOVVaUGFPV2g0SnNqbVNVV0MyTVB1cjdQU3NGc2RiNE5fVW9Na3FIX3NXdHE1ZV9sT2RrVGhaX091eGxkYXVxSU81b0dxRWNSeGdJVTMtbmRCOENOdXl5RFk0cA?oc=5",
-      "published": "2027-01-01T06:00:02+00:00",
-      "source": {
-        "name": "ConSalud",
-        "url": "https://www.consalud.es"
-      }
-    },
-    {
       "id": "686fd69d05ce",
       "title": "La cascada terapéutica: el error de tratar con más medicamentos los efectos secundarios de los que ya se toman - EL PAÍS",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcmFOd094d0NkSjFKbVhpaGJkY0wzbFpSRWozT2FtOHNZZkwwYktJRHFNYjhlaUpBaVhVMDBkcUxuc2xyQ09fSXlEUFdRajJ3SG1tSWlaTUZINm1ZdDZINHpmbzVCR1lrYmpxVFhIQUl3T3Juc3EyRHI3SW5Cdl9WMC1HVl9xODZtSjFUNV92YXNyMXRSdnFJcklMaEpCSHlwdW9UeDRnSlRvU2Z5QWxfOURiOGdjTHhoTDVMZllqZFdzY0JfQXUwaVNpR29aNFQ1azBmRjRhQzFMY1kydjViNzVOUmJXZ3RPUUtGUGFCaFJtXzFj0gGIAkFVX3lxTE9UeU9Sd3RFazFzUldoMUdWOGRZODhWQUVDSl92ek5id2YxRmR4Yy1GRVBabWpHdzB1V3FmNHh1STFiTVhycHk1eGtxaDlmTDlLNkFJWTdDUzRlOFR5RlhNWWc2bE94YmtUMUlpNkJ6VnlYNDBCQk8tOGFxcDFiS1hhMzVYdVRMWGdJV1ZjR1poekRSUzg4cHIzem5SLWJseWlCaHltZ3lGNk9iWUVjZU5rQWJMaFJBNU4yV2JnaHlwWDc3S1dncXEyeVFiclNNNEFVendqLWJvMGczaFhaUHVEbFdtX3RpVzU2MVRJNmpXLVBIWG5mSVRzYmtVMWxRcUZJUC1EMUVuRg?oc=5",
@@ -781,6 +791,16 @@
       "source": {
         "name": "EL PAÍS",
         "url": "https://elpais.com"
+      }
+    },
+    {
+      "id": "e91c6f500388",
+      "title": "Ensayos clínicos en 70 días y adiós al prospecto en papel: la AEMPS acelera su modernización en 2026 - ConSalud",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeFJXbXA3N25ack1jU00tVGh3R29OMXBza3lEWWlHY1ZwNGJfeHYtMmp2RzRYS0wxdVE3T29jOU5pV0VHYm5RZWRIVnpDbWc3blJ1SUliT0pjUGIwNlRJdXFXMkRqUEV1OVhLQlIxaHo5WXhxNTRkaGFTOVVaUGFPV2g0SnNqbVNVV0MyTVB1cjdQU3NGc2RiNE5fVW9Na3FIX3NXdHE1ZV9sT2RrVGhaX091eGxkYXVxSU81b0dxRWNSeGdJVTMtbmRCOENOdXl5RFk0cA?oc=5",
+      "published": "2027-01-01T06:00:02+00:00",
+      "source": {
+        "name": "ConSalud",
+        "url": "https://www.consalud.es"
       }
     },
     {
@@ -811,16 +831,6 @@
       "source": {
         "name": "Reporte Asia",
         "url": "https://reporteasia.com"
-      }
-    },
-    {
-      "id": "9fd8d53082da",
-      "title": "Hospital José Carrasco Arteaga se abastece de tratamientos oncológicos para 2027 - Edición Médica",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejZyaldmZEt6Z2hpNU9VTkc4YjVjSTFTN3I0XzF0aGZNZXNKSzEwRzI1aE5ZT0FUcE9TM1hEQ3hXMFB5TU1QMEVkUk5rWUdWYXkxMExHRjVKcW1ucFVnUGhpbEF6NXNvVzRNYllkbHljR2o3WlRiVkpFcnVLV0VlQ3E5ZHBXZzRuY2oxT1FrU0V0dUM5dHZSYV9FRkFxX1gwbjhibVY5dW5MYlc4YWRxb2RjMkxmckVpa3MyX09hb0w2SkJ3bWhqdTdkVW5hNWM?oc=5",
-      "published": "2026-12-31T10:56:00+00:00",
-      "source": {
-        "name": "Edición Médica",
-        "url": "https://www.edicionmedica.ec"
       }
     },
     {
@@ -861,6 +871,16 @@
       "source": {
         "name": "IVSS",
         "url": "https://www.ivss.gov.ve"
+      }
+    },
+    {
+      "id": "9fd8d53082da",
+      "title": "Hospital José Carrasco Arteaga se abastece de tratamientos oncológicos para 2027 - Edición Médica",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQejZyaldmZEt6Z2hpNU9VTkc4YjVjSTFTN3I0XzF0aGZNZXNKSzEwRzI1aE5ZT0FUcE9TM1hEQ3hXMFB5TU1QMEVkUk5rWUdWYXkxMExHRjVKcW1ucFVnUGhpbEF6NXNvVzRNYllkbHljR2o3WlRiVkpFcnVLV0VlQ3E5ZHBXZzRuY2oxT1FrU0V0dUM5dHZSYV9FRkFxX1gwbjhibVY5dW5MYlc4YWRxb2RjMkxmckVpa3MyX09hb0w2SkJ3bWhqdTdkVW5hNWM?oc=5",
+      "published": "2026-12-31T10:56:00+00:00",
+      "source": {
+        "name": "Edición Médica",
+        "url": "https://www.edicionmedica.ec"
       }
     },
     {
@@ -934,26 +954,6 @@
       }
     },
     {
-      "id": "9bb2759c13c0",
-      "title": "La factura de Ozempic no deja de crecer: el medicamento de moda para adelgazar, el más costoso - El Faro de Ceuta",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUkzSzRQU3JBTDZOMVVKMjQ1NnBFdWtkVGdEVF9zN3U2dHlKZHdsNGxKWHJySG85emxId19lRWU2YmVKOUdSbmdSaUIwZWtCbzM1Q3NzaHFyV3lwSnZhM1h3SkRGUDBaV1pFcDhYWGhMS1o3MTZJb3RKWkZ2R29nQlFCQmtZOEhzYkZRd3BjbGg2dDY5U1ItQjZR?oc=5",
-      "published": "2026-12-31T15:36:42+00:00",
-      "source": {
-        "name": "El Faro de Ceuta",
-        "url": "https://elfarodeceuta.es"
-      }
-    },
-    {
-      "id": "644321144ba0",
-      "title": "Indecopi alerta por retiro de diazepam y otros medicamentos por resultados críticos - notiperú",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbFpjajFpenc3S1Zsdm5fVVJUbVU2dnJ3RjdIeE96NzVpVDZ6NE8wSmVyQ0t2dFhqX1NyR3hsTGFxQW9oX2ctblZyc0lfUDBxRHU4cnR3WmlmNzF1czVlRjhyMnFwTE5JczlJYVRkRTlJNkRESFZNNVFGRTlaTnpLdzJ6THJURHdDQnpjRVhaMWpOM2loV2dJSngzR1hBa0xUejllZC1KSjhGMmlzbUZjdEwyNVNUM01Md0J6eU9HWFZHbVplSU1WU3l2MDdCYXVkTllEWXcwNA?oc=5",
-      "published": "2026-12-31T18:42:53+00:00",
-      "source": {
-        "name": "notiperú",
-        "url": "https://www.notiperu.com.pe"
-      }
-    },
-    {
       "id": "e82a30e5d44d",
       "title": "La profesión farmacéutica hace balance de 2026: orden de grado de Farmacia y financiación, grandes hitos - ConSalud",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSGFGT25PWTlNdHNuRTg4ME0xREphUTRsZ2hGNlVRWlpEaXJmVnkwdTM4d2JDMEMtSFlQUVdYTjhFVWIweko0RjROTW5Nb1owYXl5Q0w3VVZpVmUwWDJnS1E3eUE3NkFHUC04bWRYVEwxT0NubUdjeXpQcFVxMnJMZFZqa29XM1htOHhwS2E1alZOdE1GRDBIOUtWMExVX3psNkNnU0xHOUFMd1QyMmpQTVVaYTdIUy1nSF8yUkNBbF9kZ05kMmZ2YzRUVHU3R2RVd0NGMHlNNnc2eUxEcjVjMzJHQ2JHZw?oc=5",
@@ -984,6 +984,16 @@
       }
     },
     {
+      "id": "644321144ba0",
+      "title": "Indecopi alerta por retiro de diazepam y otros medicamentos por resultados críticos - notiperú",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbFpjajFpenc3S1Zsdm5fVVJUbVU2dnJ3RjdIeE96NzVpVDZ6NE8wSmVyQ0t2dFhqX1NyR3hsTGFxQW9oX2ctblZyc0lfUDBxRHU4cnR3WmlmNzF1czVlRjhyMnFwTE5JczlJYVRkRTlJNkRESFZNNVFGRTlaTnpLdzJ6THJURHdDQnpjRVhaMWpOM2loV2dJSngzR1hBa0xUejllZC1KSjhGMmlzbUZjdEwyNVNUM01Md0J6eU9HWFZHbVplSU1WU3l2MDdCYXVkTllEWXcwNA?oc=5",
+      "published": "2026-12-31T18:42:53+00:00",
+      "source": {
+        "name": "notiperú",
+        "url": "https://www.notiperu.com.pe"
+      }
+    },
+    {
       "id": "7378360df5b9",
       "title": "La obesidad infantil se cuadruplica: nuevas directrices no recomiendan medicamentos para menores de 10 años - UN News",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tRUFSSVlBb1d5dGNBT0dZYmIyeDlXWWZIOTRsYmxyNlhLbEh2MC1mU3Bpc1RSSE0xMkpieVpTb2JNVkxjTmtLNDJaLTgybzJLRm5aQ01wdw?oc=5",
@@ -991,16 +1001,6 @@
       "source": {
         "name": "UN News",
         "url": "https://news.un.org"
-      }
-    },
-    {
-      "id": "95f1287d09e4",
-      "title": "Secretaría de Salud fortalece capacidades para proteger la disponibilidad y calidad de medicamentos e insumos de salud - Pan American Health Organization (PAHO)",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR094aFN5WW9CQ09XRW5mMHJzQ250U3JVY3hXVGpLTEpBVEE5N3V4c0UwUi1MVzcyNllpVEpmNTM0dHVpTzRDVUplRmhJY20yb0VEMWlTVnBja2dvZlBVU0pMQkRPTWRyaHBFXzM5WnJ3ZWhwTGpQdE8zUEl4N1Voa3JWaFBMdy1hVjdJUVFGMGZjbzg2M2tCUEhabmEySWlpbmJITHdYa29LV1hIV3FaMzJPN2pRUmhYdUE?oc=5",
-      "published": "2026-09-11T07:00:00+00:00",
-      "source": {
-        "name": "Pan American Health Organization (PAHO)",
-        "url": "https://www.paho.org"
       }
     }
   ]

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>47 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>50 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (50)
 
 ### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
 
@@ -49,6 +49,26 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
 
 Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
+
+### [Un año y medio tras su liberación... Don Spike, en recuperación de la adicción a las drogas: "He perdido vanidosamente todo lo que construí durante mi vida" [Star Issue]](https://news.google.com/rss/articles/CBMid0FVX3lxTE9OT3J6ekRrTXBtNmh5eHFzWHlyYzdCYmJlNTA4cXMyOHhFazBjQUF1MzRhMzFIcTdLMnp0N1RxcGVsekRoWmpUWjU2R1lIcWlFU2pGVmVmUlRVWjVMV29mZXVhOGl3My12V2ZFWjVTWE5TNGJKSmpB?oc=5)
+
+2026-12-31 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE9OT3J6ekRrTXBtNmh5eHFzWHlyYzdCYmJlNTA4cXMyOHhFazBjQUF1MzRhMzFIcTdLMnp0N1RxcGVsekRoWmpUWjU2R1lIcWlFU2pGVmVmUlRVWjVMV29mZXVhOGl3My12V2ZFWjVTWE5TNGJKSmpB?oc=5)
+
+---
+
+### [[Exclusivo] Don Spike: “El primer día tras la salida de prisión, rechazé incluso el alcohol que me ofrecían”... Un ‘recuperado’ que lucha contra la adicción a las drogas [★Entrevista completa]](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ycmJwdHdzeDE3RVFFMmJhMnI3N3N3Sks0alBYWjN5NUk2RTIwLU10R0Y3ZVNlclpRLV9vV2NFZTRyWE5lX0V3WERPa3pSOHJzYkI0SjZyQkJfLVQwNkxhWW9oMjBSS1E0cy1ZUEJKZUkzQVo5R2lZ?oc=5)
+
+2026-12-30 <span class="news-indication-tag">adicción a las drogas</span>
+
+<span class="news-basis">Relación: “adicción a las drogas” → indicación predicha «substance abuse/dependence» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ycmJwdHdzeDE3RVFFMmJhMnI3N3N3Sks0alBYWjN5NUk2RTIwLU10R0Y3ZVNlclpRLV9vV2NFZTRyWE5lX0V3WERPa3pSOHJzYkI0SjZyQkJfLVQwNkxhWW9oMjBSS1E0cy1ZUEJKZUkzQVo5R2lZ?oc=5)
 
 ---
 
@@ -79,6 +99,16 @@ Fuente: [Estrella Digital](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQ
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Noticias de Bariloche](https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTZlZktvMVhfOWZwaGVTTEQxR1lWY3dNbXExY1BHR002bG9ZMU13NzlUd2ktMDlFSGQ2WFRmMlkxUGw1dTZScjdTbmFOTjlRT0RkOW5rc1JRZkExTDlMcFZSUHNHSmVzTnBpUDRyZEtCLVFwMHFqZGpNcUFyYS1rallmUjhuMVRYWVViNzhtM2FLQmJNTTB5SThVRVROT2Nmd1E2Vl9nMERFN2tiOFRmWmZmT3RiRVBqZVVFTEJDRTNEeDVhVUsxdTdaMXTSAdIBQVVfeXFMTzNsRGE0QUstUUtJZ3lWMFhMZmM5dDhpbG5BT0tVSEdaNGdlSTU1cXp4aTR4Wks3ZUU3a24xa194UFNzWFZYWFgtcXUtVzlTMDVOdnZ4aUtWbTZUYW01bkJHcllCelBlTXdpSVJ5SEc0c1Fvb3pGVVRDWDhBbDFOWnFoZzR6aExIbXUxYXVZTUlRUVhldnRUNDU5bHF3Rk1SMlh0VEJnbXA1NnFhSmNkZTlFcmJzS2JTYzFpbVhkY3A2MmQ1S1hBQmRYMTdIQXJOclBn?oc=5) · [La Prensa Digital](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNEplLXJhOUE1Z3hFUWRsdGVpaDlyQjBJSlVmTlpzZU5ONGw1SjlnSEVxSUIyeHRqWGhKS3V4VkZYWGREc2dyZlppMGJKdDBrbEs5U0daT3lwOGNZd01WWW95LWRuaGZzNl93NmljQXRHNFh6OV8zLU5wRmsyUHJhaElmQkR2cFIycDNxd2gtZG1SMDgxN2VfUXpwYXZJUXJVQVUzdGNBYjVCS2UyVTcwRFJwY080bUZYVWJEcFVOQnVoaG0tX1RkejVqbFBJVUx1Q3dr?oc=5)
+
+---
+
+### [Migraña: náuseas, irritabilidad y “niebla mental” también pueden ser parte de los episodios - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">migraña</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZDdTVUVSbllJWjFMYjdSMUJfVWpGemZYTk1jQ0t5cUx1UmQ4c1pVelEyalNBX1BhUzhiRHdNTnFlQU5fYzROMWxOcVdtdkZEa1gwd1c3aEtrUTdUTnViYUdnSDJSSnhfV3ZYMU13RzA4SDY1M2tqbjFQYkNsb2lBenE5Zjd2RDlkbzU4WUFWS0ltN2l5b2dZSXRxbDdXYjJzRW9leFFMc3cyUUhfbkxwVkxqLUlDR24xSGJSbk5Xb0daT2ZlTy1SNDQzbUlXLV9NYnYwb3hlT0V6VW5OdFlkddIB5gFBVV95cUxOT3pVYWFtUG1oMkQzdkk2SFowTVV6SjVxVlJsdXZoaFNFc1J0T1J0VEduVzQwZ0lZbVhYUl9aVFNCS29TNE5JOW1YU1BUZkRLS2FxRHJKZ0JiaWd2Y205TERjbG8ydnZfbkZiT1hBa3hDOEhaemFzUF8xRFZOR3NIcEc5UFRWTTBQUDZzYkFOT19uelhtaGtMNEhKdHJLdWFSOHAyQmVpdFNzbUpwc2N2Um9Pa2Z5RFhSZExJUm1EWVYzcllfV3JuZjB3WnV2aFN2VFBucmhPbEF0V01GRHNxX3hwc1hLdw?oc=5)
 
 ---
 

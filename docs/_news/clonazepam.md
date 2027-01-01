@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clonazepam. 3 indicaciones predichas."
 permalink: /news/clonazepam/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Clonazepam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clonazepam?">
-<strong>Clonazepam</strong> tiene actualmente <strong>5 noticias</strong> y 3 indicaciones predichas.
+<strong>Clonazepam</strong> tiene actualmente <strong>6 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Esta página combina las indicaciones predichas por IA para Clonazepam con las �
 <p><a href="{{ '/drugs/clonazepam/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Kanela reveló dura adicción al clonazepam: "Tomaba a lo Chino Ríos"](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYW9vRi1wUTlYUlFQeXBHbWx3ZVc1QUxGR2tVZXlXbmQxSUx0OHJHR1VzZXZ0S0RIVEtGdnNuVjRzaUF2aFhtTVE4Y1RVellYNlJKcjdBbmhwUl9oMkxNWnRaa1pwbEM2NWZKeklIUWdOQ0pGalAzaEpnaWhOZWh1eHlwdm9mNE5VTXE1RWlZdzJBb0tHRDRxMTlETVN2SUF1ZjlMNmJtb1dVaUpUR2IzemlTT1FJSlMyU0ZRaWZQYndudnR4VnlpNmVscTVHeDA0aWF4RkY3cTdvUmvSAYwBQVVfeXFMTTVnOS1xWDBFLW50Rjd6aGdTZ1BkdXhwN1IzQU1IbDJEZWlVZnZ0ZlNibDZCSmowbUgwRnFBLVd4ZGs4dVZFWjdxUi15MTlaWTNldXJTQ191emptXzc0d2c0MUdTZ3VpRFg1NjVIQnF4blEwejA3VVdMWWhEdWptN1BSQVlWRHJwM1hLR1Q?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Clonazepam</span>
+
+<span class="news-basis">Relación: “clonazepam” → la noticia menciona este medicamento</span>
+
+Fuente: [Cooperativa](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYW9vRi1wUTlYUlFQeXBHbWx3ZVc1QUxGR2tVZXlXbmQxSUx0OHJHR1VzZXZ0S0RIVEtGdnNuVjRzaUF2aFhtTVE4Y1RVellYNlJKcjdBbmhwUl9oMkxNWnRaa1pwbEM2NWZKeklIUWdOQ0pGalAzaEpnaWhOZWh1eHlwdm9mNE5VTXE1RWlZdzJBb0tHRDRxMTlETVN2SUF1ZjlMNmJtb1dVaUpUR2IzemlTT1FJSlMyU0ZRaWZQYndudnR4VnlpNmVscTVHeDA0aWF4RkY3cTdvUmvSAYwBQVVfeXFMTTVnOS1xWDBFLW50Rjd6aGdTZ1BkdXhwN1IzQU1IbDJEZWlVZnZ0ZlNibDZCSmowbUgwRnFBLVd4ZGs4dVZFWjdxUi15MTlaWTNldXJTQ191emptXzc0d2c0MUdTZ3VpRFg1NjVIQnF4blEwejA3VVdMWWhEdWptN1BSQVlWRHJwM1hLR1Q?oc=5)
+
+---
 
 ### [Síndrome de piernas inquietas: Las personas se sienten agotadas, pero sus piernas aún quieren "correr" incluso cuando necesitan descansar.](https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3VKVzJ5SnNNSDdwSHlBTGVTOXotb2hhSFBJT1pCX2dxcVpmZWpILUx5NnBrQkU1RUt3YUNEVlgyMFZpSGVXMHp5cVNiTUJLNXVZSDJYa2RNRzBERTU1czBsRW00WDJ4TVpzd3UtOS12MHpKUVBVZFpmc0ptd2NNWS1RanRwbi1JSzZJS3ZsSkFIMEVnVVRrMWV4RXJsaHNTX0tVMmh1aHlSSW10NWFsQTNxWQ?oc=5)
 

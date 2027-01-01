@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre abuso de sustancias (substance abuse/dependence)"
+title: "Noticias sobre adicción a las drogas (substance abuse/dependence)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre abuso de sustancias (substance abuse/dependence). 6 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre adicción a las drogas (substance abuse/dependence). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
-# Noticias sobre abuso de sustancias (substance abuse/dependence)
+# Noticias sobre adicción a las drogas (substance abuse/dependence)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre abuso de sustancias (substance abuse/dependence)?">
-<strong>abuso de sustancias (substance abuse/dependence)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre adicción a las drogas (substance abuse/dependence)?">
+<strong>adicción a las drogas (substance abuse/dependence)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «abuso de sustancias» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «adicción a las drogas» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Esta página reúne las últimas noticias de salud sobre «abuso de sustancias»
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (8)
+
+### [Un año y medio tras su liberación... Don Spike, en recuperación de la adicción a las drogas: "He perdido vanidosamente todo lo que construí durante mi vida" [Star Issue]](https://news.google.com/rss/articles/CBMid0FVX3lxTE9OT3J6ekRrTXBtNmh5eHFzWHlyYzdCYmJlNTA4cXMyOHhFazBjQUF1MzRhMzFIcTdLMnp0N1RxcGVsekRoWmpUWjU2R1lIcWlFU2pGVmVmUlRVWjVMV29mZXVhOGl3My12V2ZFWjVTWE5TNGJKSmpB?oc=5)
+
+2026-12-31
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE9OT3J6ekRrTXBtNmh5eHFzWHlyYzdCYmJlNTA4cXMyOHhFazBjQUF1MzRhMzFIcTdLMnp0N1RxcGVsekRoWmpUWjU2R1lIcWlFU2pGVmVmUlRVWjVMV29mZXVhOGl3My12V2ZFWjVTWE5TNGJKSmpB?oc=5)
+
+---
+
+### [[Exclusivo] Don Spike: “El primer día tras la salida de prisión, rechazé incluso el alcohol que me ofrecían”... Un ‘recuperado’ que lucha contra la adicción a las drogas [★Entrevista completa]](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ycmJwdHdzeDE3RVFFMmJhMnI3N3N3Sks0alBYWjN5NUk2RTIwLU10R0Y3ZVNlclpRLV9vV2NFZTRyWE5lX0V3WERPa3pSOHJzYkI0SjZyQkJfLVQwNkxhWW9oMjBSS1E0cy1ZUEJKZUkzQVo5R2lZ?oc=5)
+
+2026-12-30
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMid0FVX3lxTE5ycmJwdHdzeDE3RVFFMmJhMnI3N3N3Sks0alBYWjN5NUk2RTIwLU10R0Y3ZVNlclpRLV9vV2NFZTRyWE5lX0V3WERPa3pSOHJzYkI0SjZyQkJfLVQwNkxhWW9oMjBSS1E0cy1ZUEJKZUkzQVo5R2lZ?oc=5)
+
+---
 
 ### [Presentan «The Needle Between Us», documental sobre el impacto del abuso de sustancias en las familias - Listín Diario](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbEF5dDFRVGI2b0NDcThsSVhmbDE1eHp5ZHZiZ3pfbURHSlF2NjE3a0F6N0JaTzAtTjR6aFh6WS1ncTBvc0JISjNod1J4LTZuUzJXR21pZTI5cVFEMWo4M3FIMFdQZDBZS2FHSzl5SU14emVLTVN2VlJFZ1pHdUNKZ0g0ekVaZ3lEUDdsRGZRZjJMRC1lclR1ME9xa1I4UlJ5azNZakpueG9iRGY5S1BCOGdKRlhYdW5TY3RTdDRKQUZ3LXQ2dnh4UVlzWHZsRUphV0hxNVBzVXJjc0Y4NDdzYWZTRdIB6AFBVV95cUxPT05idGJXU0YtWTF0N2wtNmw2X1JHd0ZnRU16Yy1ROGNTRVFHU2dxMnlDbW5sSms5c29td2ViTjFzd1lpNzRnQTZtR3VXUTBQV0lHOWxkQnBJNEhFLWVyS1UyUE83TTBCR1VQd3FXOEpMRGtEaTlDNFJjdXdtaC1ONm9UdmVPNlVrNlU0VTFiSlBhU1RsejhxaU5CckwwWGdscXBwUHdUejA1ZHZXYXk5ZEJkbXdjMF8tX1RmNWlUNG5IMW9tUFVGOGJiX2tiTENkTi00UU5CVU44X29la2gtdVZhazJpcl96?oc=5)
 
