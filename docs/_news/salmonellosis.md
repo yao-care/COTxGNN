@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre salmonela (salmonellosis)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre salmonela (salmonellosis). 47 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre salmonela (salmonellosis). 46 noticias, 4 medicamentos relacionados."
 permalink: /news/salmonellosis/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre salmonela (salmonellosis)?">
-<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>47 noticias</strong> y 4 medicamentos relacionados.
+<strong>salmonela (salmonellosis)</strong> tiene actualmente <strong>46 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «salmonela» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (46)
 
 ### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
 
@@ -399,14 +399,6 @@ Fuente: [Gobierno de la Provincia de Salta, Argentina](https://news.google.com/r
 2026-12-03
 
 Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5)
-
----
-
-### [Cómo actuar ante la alerta sanitaria por salmonela - Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
-
-2026-12-02
-
-Fuente: [Radio Popular de Bilbao](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGtpX1RTUEJwajVYc1FTblFYR3hSVXN1bF8yRE1Ya3gweHZEekhNa19VbjFxR3l1RWZDRGFhOVN2QTA0QVcybzltWUczSzgtZFRUT0hZcEVvcmFVR01PRkc2YUk1S0dmQ3lEWV9sUE0zNThvdTBzcFd6V1Back5ZT1BRRUxXTnQ1RWJz?oc=5)
 
 ---
 

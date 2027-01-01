@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Imiquimod. 10 indicaciones predichas."
 permalink: /news/imiquimod/
-last_modified_at: 2026-12-17
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Imiquimod
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Imiquimod?">
-<strong>Imiquimod</strong> tiene actualmente <strong>4 noticias</strong> y 10 indicaciones predichas.
+<strong>Imiquimod</strong> tiene actualmente <strong>3 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Imiquimod con las ú
 <p><a href="{{ '/drugs/imiquimod/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (3)
 
 ### [Detectan una señal inflamatoria que podría determinar qué lesiones precancerosas evolucionan a cáncer de pulmón - IM Médico](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGd0LU54Sk5CM2VJblFKQ0hHUDBoTlZodzlwRmc4WTRrRnBfX05MaXZ1MTgyd2pLc3RzdTRsYmpIUkcyV05UZFg2YmFPX2hrbGZTTkNRakdkSXppSXdxdFBwamlGVmt2Tk5HbllvMXhLcWZFYjlQd2V5TFFrcXZLMDVyV1BPTzdFaTdESVkyYTIxYnY5SGF0Rm9aRVJtNDdYaHlCT2dPcW5ES3JFM0NtMDNuaTQ0MHZCRThoaVVn0gG4AUFVX3lxTE9vbTZWcUxYNUp1cmhYdXdUenVIU2pELTFNYkwzZ3lHUTRlTEYwTmxqdzFQYXNwYzd6UmhLbUZPTHB5UUlTdmlEQlhMUHQ4OEY4djY0SWZCV1UxcnYyMzN2UFRsUUg3ZDROSnNDWVNNeG82Vzh4Wml3MnhBRjFjZVlDYkZOVWlRdlAxSUdrVWNycE0xZUE2ZXBsVEx3R0ZhM3hGV2stN3p6NGNtVkxXR0tMN08yc2hHTE0?oc=5)
 
@@ -71,16 +71,6 @@ Fuente: [Plano Informativo](https://news.google.com/rss/articles/CBMioAFBVV95cUx
 <span class="news-basis">Relación: “lesiones precancerosas” → indicación predicha «Neoplasia premaligna (pre-malignant neoplasm)» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPakNIbmJFRlNhMmFUeE84Zk9rRG92ZGxGQ1oyN2FSbzF0bmJNelhJZkxMZnBJT3JMTEhiOFNkVGcwRk4taUYzRGlLSTVSd1BEVk9CNVI2Z3VheDdkQ2I2MF9EeFN1bjhLdnU1STI2UHhNZ2lhazlfVWxvQ3JXcm5HeUYzWFk3T21EenF2U3VQQlprMVBpUzhLbUxxdzU?oc=5)
-
----
-
-### [¿Por qué las lesiones precancerosas del estómago no son visibles en la endoscopia después de un año?](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG92b3VmU1lJNDg5QXNhWVM3d243WGcwMzFEeV9DQkl5STZxNEdITWRLd19zM2l3NFNzZHBld0F1Zlpqc3UtalAxQ0NMR2RVU0ctYmxFdnFoM1FBLVNvOWpiOXlKTmpCRlJBdXV3N213amo5SDhpWVo3ZGd2a3dOZkRWNFRTdFRGd21jcm9XV2d2ZnUtNzJB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">lesiones precancerosas</span>
-
-<span class="news-basis">Relación: “lesiones precancerosas” → indicación predicha «Neoplasia premaligna (pre-malignant neoplasm)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdG92b3VmU1lJNDg5QXNhWVM3d243WGcwMzFEeV9DQkl5STZxNEdITWRLd19zM2l3NFNzZHBld0F1Zlpqc3UtalAxQ0NMR2RVU0ctYmxFdnFoM1FBLVNvOWpiOXlKTmpCRlJBdXV3N213amo5SDhpWVo3ZGd2a3dOZkRWNFRTdFRGd21jcm9XV2d2ZnUtNzJB?oc=5)
 
 ---
 

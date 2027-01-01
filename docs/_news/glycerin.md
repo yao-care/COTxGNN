@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Glycerin con las úl
 
 ## Noticias relacionadas (50)
 
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+---
+
 ### [Esta empresa, valorada en 5.000 millones de dólares, quiere que su pastilla contra la calvicie sea el 'GLP-1 del cabello' - Forbes Chile](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdlFqOURlN2k5ZWdqZEpaamhGWGdYdjlwcmNFVVI3b0lveU1CZEZPRFhRNWQ2Q3pqRVEyZWl1SUpxbjVPNENoeDRmX1h1dHl5VnBpTEJ3RVdUOThqTy12aC1WeHFXS1BndjN0bnNCSm9HSE5rdXpFTl9IM0c1UEhFX3RZYzY4LWxDamQ0WDc1aHNQR0FNcjlTRUtjY2ZOODhPTlF6N0hrcmQ1RmpzTm5rbkJkb0xBZWhWTVlvVUVuQ3BzZ2VNd2ZqYkh5dDFuZnRYV2Z3dGpLQWwwNmNIUGJwcDUzbkxrNDVBQnptSA?oc=5)
 
 2026-12-31 <span class="news-indication-tag">calvicie</span>
@@ -531,16 +541,6 @@ Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/article
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
-
----
-
-### [¿Es más que un dolor de cabeza? Así puedes reconocer cuándo se trata de migraña - FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">dolor de cabeza</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [FM Mundo](https://news.google.com/rss/articles/CBMimgFBVV95cUxORVJfN2g5MzZpdXRtMFFhcWZuNktZYlVKNVhjRVpKUk5ZY3RYb0pselJBVWxsemltdE93T1F6dlZOMHFHcDRSSS1BMUtVdXNnUnlielIyWjhMV0NEREFDUmFKVUtYNVZhVzA2RDdUYm90Z2l5SzhuYnhLSGVRUWhRNzlxbE9qR18tYjJQVzMzZGFVYmc1V1ZCcjF30gGfAUFVX3lxTE9tc2E1ZjlmT3BURkxXbUVrdU9CcTYyQXZyYU43WGc5dHU5cWxCblFORDRiTTJuekpBc09ZMUl0QmlZTDl1OHhJdklqU1ktYXZqNEpqSTJMMnF6YWJWRjBWaUwzSUt2R0JuX3dwM2pZeTFPLVhyQWNrLVFuZGJOd2pMSjNPTkhNQmFEbVlMbEM3UktzVjVMbHBQeGxKTk1NNA?oc=5)
 
 ---
 

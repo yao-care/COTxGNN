@@ -44,6 +44,16 @@ Esta página combina las indicaciones predichas por IA para Diazepam con las úl
 
 ## Noticias relacionadas (50)
 
+### [Retiran diazepam y otros tres productos médicos en Perú: Digemid detectó irregularidades y dispuso su destrucción](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL0gGDAkFVX3lxTE1rdzI2QTg0QXVYLWF5WDRnNHl3WTYxSTVGaGRLR2FOY1l1WmJ0QXpPSTdqTGhyLW1nQTJ5TTJBMHZWVHdDM1l0TGVjU0hFdUYyVmw0ckJldXRBeUNfb0lmZUxKWXdFM3R3SF9uV3BiM1N2dTFNcWdwUE11YnROVjZ6RmJtMXNhZWc1UGlTZUw4T2VXeUd3emF4Q216NWdLelV3NDVrUmt0dkNpNnZmeTdKcEZHcDZKM3dYMTRlYXhRMVYxWGFRblViczNGN3FUV2pMX2t6dnhIZTFOYjdUVXdMeFA4TTc3THdRUWExbDJvakdjQ2tXUk9LaHZMd2VTaEtqVk0?oc=5)
+
+2026-12-31 <span class="news-drug-tag">Diazepam</span>
+
+<span class="news-basis">Relación: “diazepam” → la noticia menciona este medicamento</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL0gGDAkFVX3lxTE1rdzI2QTg0QXVYLWF5WDRnNHl3WTYxSTVGaGRLR2FOY1l1WmJ0QXpPSTdqTGhyLW1nQTJ5TTJBMHZWVHdDM1l0TGVjU0hFdUYyVmw0ckJldXRBeUNfb0lmZUxKWXdFM3R3SF9uV3BiM1N2dTFNcWdwUE11YnROVjZ6RmJtMXNhZWc1UGlTZUw4T2VXeUd3emF4Q216NWdLelV3NDVrUmt0dkNpNnZmeTdKcEZHcDZKM3dYMTRlYXhRMVYxWGFRblViczNGN3FUV2pMX2t6dnhIZTFOYjdUVXdMeFA4TTc3THdRUWExbDJvakdjQ2tXUk9LaHZMd2VTaEtqVk0?oc=5)
+
+---
+
 ### [Retiran diazepam y otros tres productos médicos en Perú: Digemid detectó irregularidades y dispuso su destrucción](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhfQ09sUHE0WGtRNjVOUHl4YXVGTlF4X0VMb3pJRU9SYmJWaFMzaE54RUZaVDBQN29FV3hGa25UWjgzenc5ZkZRWWRGV0tIeTNXRWhoMUZ6Y0dobWt3TkF3cXlsT211YjFvY0phTldrZ2ZKcmxoUEFxbjYyT19yc053dE9YdGphM296cy1NSDV3QVVyLUo0YU9QSWZlYnRXSjBJY0dqcXRFbUJia0tIOG9ETWltQ3ZmeUF4YlRFTWxUYTJfR0RZU3BDSkFtc0I3ZW1iRzJXNlZYMUZlOVgySjU0OFVtMXNL?oc=5)
 
 2026-12-31 <span class="news-drug-tag">Diazepam</span>
@@ -531,16 +541,6 @@ Fuente: [Diario de Chiapas](https://news.google.com/rss/articles/CBMigAFBVV95cUx
 <span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Fuente: [El 10 TV](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeWdSczIxcFhxWTZSRzJramp3MnhrY0NKVnNhOWVuM2dpbGVrbjZTcXAzdW5lMGtEbHo5a2xDbS1DX0hXbEtfcldFVkVsYmJzcUFjN0wtSWQ4cU93S0pENXhkOEVTVjdwdmtzLWM4Ny1TUUFEbU0tWUk1SFcwc2NUcEV0Nk5rdlROQ2NLbkhEYzVBQW52MHNsNkNtSThBNE9HcUJBdEJUUmM3WEVLdTdmMDdmYllRSkR6WVNmSEY3ZXVXLTVYRVdoMFRkbHZNd01fM241bjlB?oc=5)
-
----
-
-### [Los estudiantes acercan el conocimiento sobre el TDAH a los jóvenes.](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
-
-2026-12-04 <span class="news-indication-tag">TDAH</span>
-
-<span class="news-basis">Relación: “TDAH” → indicación predicha «Trastorno por déficit de atención e hiperactividad (TDAH) (attention deficit-hyperactivity disorder)» (L5)</span>
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFVfR3I4NEJyWnlRZ3hUYWVNc3AtSHo4S0I5YVRmVWZTQ1UzaGx2c3kxaldxMm5rcnlQTnEwMXhHMldGRGNHX1ItbVgxU2dTODNYZ0R0bFFMMnRocVVIenlTNzZJU0JwZGVsQ01CWENpTnBoakpId1V2a1o3dkRmaQ?oc=5)
 
 ---
 

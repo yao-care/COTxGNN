@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre metástasis (metastatic neoplasm)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre metástasis (metastatic neoplasm). 29 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre metástasis (metastatic neoplasm). 30 noticias, 2 medicamentos relacionados."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre metástasis (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre metástasis (metastatic neoplasm)?">
-<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>29 noticias</strong> y 2 medicamentos relacionados.
+<strong>metástasis (metastatic neoplasm)</strong> tiene actualmente <strong>30 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Esta página reúne las últimas noticias de salud sobre «metástasis» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (29)
+## Noticias relacionadas (30)
+
+### [Nuevas terapias y hallazgos sobre el cáncer de próstata y la metástasis cerebral marcan el año del CNIO](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN3dDM1BPeXF1NFJXaFlsQVYyeklGUzBMdWd5SUVnVmlQaTVLRGlLOG9BMXZKdDI5WklqRzFERGhkYTRaQXpHU0xXVUluRVhYQ1A3WnczR2FQckhYRE5EVk84MldDNlp6eWVvRzVLaEJScVBhbUs3cnRHYklkWTRBbXhNMnBSalNMMThLTjZjQ2hKZ0VrdHZqVS1UZnpPSDlxX192Y1RaM2VDV0FBQjhlSTh2Ty1LUXdKQTFEcG5fc2FmYlktalFQeg?oc=5)
+
+2026-12-31
+
+Fuente: [Servimedia](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN3dDM1BPeXF1NFJXaFlsQVYyeklGUzBMdWd5SUVnVmlQaTVLRGlLOG9BMXZKdDI5WklqRzFERGhkYTRaQXpHU0xXVUluRVhYQ1A3WnczR2FQckhYRE5EVk84MldDNlp6eWVvRzVLaEJScVBhbUs3cnRHYklkWTRBbXhNMnBSalNMMThLTjZjQ2hKZ0VrdHZqVS1UZnpPSDlxX192Y1RaM2VDV0FBQjhlSTh2Ty1LUXdKQTFEcG5fc2FmYlktalFQeg?oc=5)
+
+---
 
 ### [Patrice Aminati: nuevas metástasis y operación cerebral](https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1Rac0VZOUdhZkQyQVg5TmFwOWM1VHpwREswZ1I5Q1RKMHNUN1ByQmFXdEIzcG9MMy00bEJFZjhkZkV1bXIxVFlvWTV3RUY3MmZFUzBINmhaNWJVekVMeDYzaXl5SGowc2VXZ2RROGQ4V3hGTUJCam03bjFSdGdUS2VuVXVSelNJMHJsRTBvM3FwZUJTdG5UTjQyY1RUd2I3WjZacTQ4MzJiYzd6Nm5xcWYzTGhoYlQ2cTd4UVRLeVZJTGMz?oc=5)
 

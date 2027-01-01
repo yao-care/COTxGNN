@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dihydrocodeine. 8 indicaciones predichas."
 permalink: /news/dihydrocodeine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Dihydrocodeine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dihydrocodeine?">
-<strong>Dihydrocodeine</strong> tiene actualmente <strong>30 noticias</strong> y 8 indicaciones predichas.
+<strong>Dihydrocodeine</strong> tiene actualmente <strong>31 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Dihydrocodeine con l
 <p><a href="{{ '/drugs/dihydrocodeine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (31)
 
 ### [Monóxido de carbono: dolor de cabeza y mareos pueden alertar de intoxicación - Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
 
@@ -59,6 +59,16 @@ Fuente: [Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUx
 <span class="news-basis">Relación: “dolor de cabeza” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
 
 Fuente: [El Tiempo](https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVFUtNzBkRFhFV2pMTVN4dzNodEk1Y1JLQUg3VFpxbzJxQlAtSERjUl9hQU0wWUZ0VzU2SDUwTWk4SVJKOVdob2hyOUhod1lqWUZqc081SFBydVdJYU5kTDdsbnNmRktKNnh0enUxQXNnVDdneE44OVF2X0dvc19FbTZoRlQ0TTBWZ1FlczlMRFB4WmYxYUo1WlhmWUJlUVA4WWZDQmJyNjg2NVBZdEl5UDFCUFJuN2djLW9TTVFQSzNLOXgtSm9BaDRiTzFXNmx4Zl8yaDhEc0hqdkhmeWVLVkphVmx6QTVrZy1Ob01FLTZ5UjdzZEgtT2dYN2ktTmZIV2I0ZkI4aXkxOUlmN3dwZzVWVDkwMl9zdUZXNVlaVUo5M3YycEZEYtIBrgJBVV95cUxONUdVbUMzYTIwUzV4SjBrdEt2RlFlV2NjSTlNSFJXRWdsU2RWUF81aVNYYlBrSW1zMDB6Wkp3N200MTdVWHd4T2FXQXNocG9GSUdjNVUxdmJGbXJDd05WYVczN1Mya25MSXUwMTZzWGFPOXhiUTZkaUs2RHNzbnhGaFB6RThqbUJRUnFFLXVUbU5vbzJGdm83T21FV2toWW1uNEhqRnpzUlVnUUhzQWM4MXR1OTJ2SThLcld3MHFjTEZ0cjJWTDNMZ0FYWGdYLUwzY1BCbmRPdThaTjZKaXlzcjMwVFoyM0paeldXSzJzai10MGlwRGcyajgxaDFmNTBQai16dklwVjhOQmR5Vm1ENkxiQjdsV0Q3b0l6enlFOUJacHczejVuMzItal82QQ?oc=5)
+
+---
+
+### [Migraña o cefalea tensional: por qué duele y qué la calma - BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
+
+2026-12-31 <span class="news-indication-tag">migraña</span> <span class="news-indication-tag">cefalea</span>
+
+<span class="news-basis">Relación: “cefalea” → indicación predicha «Trastorno de Cefalea (headache disorder)» (L5)</span>
+
+Fuente: [BBVA Aprendemos juntos](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDd4N3pIeWdDSEJMUFRTcC1LbGF0YmFpemVONUZlcjRQRzhiUG40MHVVNW82VlVkb09UTkVQRW5ycFU2aUs5S216Tlg5OUFTU1NiVXF6OEx2ZTR2TGVvVTRzS3BhZ19fRS1TQ0pPbEhrMUQzSnRNXy0tUmw0NVo3VTJBMU42QTFzOHdKQnlpVHVpX2FwSEV2eC15X0dzNTY3Y0c5RUpUejRYNzgwb2ZRbjZodW9EV25o?oc=5)
 
 ---
 

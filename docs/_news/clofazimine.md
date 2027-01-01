@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimine. 3 indicaciones predichas."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clofazimine?">
-<strong>Clofazimine</strong> tiene actualmente <strong>21 noticias</strong> y 3 indicaciones predichas.
+<strong>Clofazimine</strong> tiene actualmente <strong>20 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Clofazimine con las 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (21)
+## Noticias relacionadas (20)
 
 ### [OMS, de la hepatitis a la malaria, muchos países eliminaron enfermedades](https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlVHOU5kV0F3TnVpMWswXy1WR2h6cXNCNnEtZ3dOMmF2OG9IRnhreVluUVM2RE5TQkJuTVZfR1ZXNEg0LTdIcXkyMTBNeG1Nd1M2MUV0c2tsUUE2dnE3RWJrX00wYnN1VkpUWGxnR0ZReExGWVBwTGNUd1JndXJZZG5IVFZvaHlibjZLZTdXOW1JSGt2eG13S0VFS3ZaM1FOVGJZWURhYjNZUmZEWUloU3hNLUFIUGNGbWfSAbIBQVVfeXFMTjlzMFdYUkhyMkpQWXpOSzFoQlduLVJJS1JFdXI0Vm5CWmZlUThsUTluQm54MGtBcVllNnE4Y1JXTzE0M3JxZjQ3dk9KbUtOenJuX1llY3k1UWFoUTZLRkJDb1pHZEZfTU5hVFR3cjNzTC1rT2lJWUY5QmQ5Q2J5RlpkNTl1NDdNay1tTnZiNGlRMFlSTGlrZl9EclZLSGJuZzMxWlo3QlZwOS10anVGRjJEZw?oc=5)
 
@@ -234,16 +234,6 @@ Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxPblE4
 <span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE1zTmljRmR0QzdNM25UY2RwWWFYU0wyUUo5aGduSzQ3cUREN1hNNjYyMG9ockFxUFREaVhQX0k1aW5QcllSSmhZMWZSODdNLUE3T1BuajhBVFJMS2RDT1BnMmtmQm84ZGpHa3RoY2dFTXBUdDZrdFFXYk5HcWw1QQ?oc=5)
-
----
-
-### [Un fallecido y un grave en La Plata por síntomas de malaria tras llegar desde Camerún - Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1MtcGh2SVBaODA3UVk1eC1PV3RZV3NkWUZ0aG9yVnVDNkdGRDhfVnBINVVlLXhDNlBYU3JXWU9TaUNLbzUtRDBjZ09WMzliMzBVQUtZb19Fa0JyUW1qeXlOTWd6U1NjenFxVFlfdlJGSU9JMk5qY0padW5Xbl9TYmprb3IxZHkyV2pBRnlLSlJ1VEtpc0hKYkZCZjhPZFhobFVzMUdNd19kM0tzbjA1WThpWUZQRElBZWhXa1NUVjJ6LV8xc2oxTUdfOVlrYWc4MkpB0gHTAUFVX3lxTE1jUy1waHZJUFo4MDdRWTV4LU9XdFlXc2RZRnRob3JWdUM2R0ZEOF9WcEg1VWUteEM2UFhTcldZT1NpQ0tvNS1EMGNnT1YzOWIzMFVBS1lvX0VrQnJRbWp5eU5NZ3pTU2N6cXFUWV92UkZJT0kyTmpjSlp1blduX1NiamtvcjFkeTJXakFGeUtKUnVUS2lzSEpiRkJmOE9kWGhsVXMxR013X2QzS3NuMDVZOGlZRlBESUFlaFdrU1RWMnotXzFzajFNR185WWthZzgySkE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">malaria</span>
-
-<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
-
-Fuente: [Cadena 3 Argentina](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1MtcGh2SVBaODA3UVk1eC1PV3RZV3NkWUZ0aG9yVnVDNkdGRDhfVnBINVVlLXhDNlBYU3JXWU9TaUNLbzUtRDBjZ09WMzliMzBVQUtZb19Fa0JyUW1qeXlOTWd6U1NjenFxVFlfdlJGSU9JMk5qY0padW5Xbl9TYmprb3IxZHkyV2pBRnlLSlJ1VEtpc0hKYkZCZjhPZFhobFVzMUdNd19kM0tzbjA1WThpWUZQRElBZWhXa1NUVjJ6LV8xc2oxTUdfOVlrYWc4MkpB0gHTAUFVX3lxTE1jUy1waHZJUFo4MDdRWTV4LU9XdFlXc2RZRnRob3JWdUM2R0ZEOF9WcEg1VWUteEM2UFhTcldZT1NpQ0tvNS1EMGNnT1YzOWIzMFVBS1lvX0VrQnJRbWp5eU5NZ3pTU2N6cXFUWV92UkZJT0kyTmpjSlp1blduX1NiamtvcjFkeTJXakFGeUtKUnVUS2lzSEpiRkJmOE9kWGhsVXMxR013X2QzS3NuMDVZOGlZRlBESUFlaFdrU1RWMnotXzFzajFNR185WWthZzgySkE?oc=5)
 
 ---
 

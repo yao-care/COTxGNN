@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemofilia (hemophilia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemofilia (hemophilia). 7 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre hemofilia (hemophilia). 6 noticias, 1 medicamentos relacionados."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre hemofilia (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemofilia (hemophilia)?">
-<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
+<strong>hemofilia (hemophilia)</strong> tiene actualmente <strong>6 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «hemofilia» y enumera
 </ul>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [El Gobierno Nacional adquiere medicamento especializado para sostener el tratamiento de pacientes con hemofilia en El Oro – Ministerio de Salud Pública - Ministerio de Salud Pública](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNTdGSXBrZW1vRTFWV0d5M1pfVnVERGdVaFZ0c0w4S3BJR2luSUdEbU5sRUlOTGh3dkNXT3BFaDNZWnpjNUhFTGkzTEd3MmxlUDlFR3FTUlhVRjduc3ZUSUNONk1McWxHM1Y2cnRPRExNLVVmSU41aTYwbU9naHM4TzE0OEk5SVdScFV5SHdKMnMzNU1Ea29WZXV4dkk2V0RJdFRJeFlOOFIwdUpYcU1vMjVhV3BMWDItbU45OG1qMGRvMDRHNjcxem5ESXBod0pIXzFiaHJzNWJxSGFVREJNWg?oc=5)
 
@@ -77,14 +77,6 @@ Fuente: [Proceso Digital](https://news.google.com/rss/articles/CBMivAFBVV95cUxNL
 2026-12-04
 
 Fuente: [El Sol de Chiapas](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeHIzTXdYb2F0b0hYTFoxX2s0T3pYUjVnci1ldi0xaWVMbXpvazhiNUZyNGJIVUN5bmNkdG82Tnc3NzB4VmhPZzJnUHdseEQ1SGhmTkU5T2U2cUhtVzRUUk1GaXlsWXRGem45Rm9hYXI2U3VpZEJiRTFTZWdRNklIYUsxazN5c3ZSMnc?oc=5)
-
----
-
-### [La Asociación Andaluza de Hemofilia (ASANHEMO) recibe el premio Hemofit de Sobi por su proyecto GOLF-IT!](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5)
-
-2026-12-02
-
-Fuente: [www.sobi.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNODgxQlh5MVhwa2pWdmt1bUVPam1JOVFFT1BZb0hQNzB1d3B5emVNSGNoZ1FaQWRrMFVkQjQxQU1aYjRlem5EbHNNYVEwSDd2djJJTFFfM1lpTHVTWVRKUjVWTlF5T3hjdGdfTHZJRG9fOW5jM2JmeEZ6a3NlOHoxME1YWUN2Smt4WG1keE9COFVPamo4QkpSaHI5SGZvSmZfdWRuWm5zM0JzSjJ0VlprMnNfenExSVlTZERRbFAweFdXX0lDZjRNOE5teWloSFFrX3p6OGUtNTBHRUhLRUE?oc=5)
 
 ---
 
