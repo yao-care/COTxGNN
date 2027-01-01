@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Alverine. 9 indicaciones predichas."
 permalink: /news/alverine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Alverine
@@ -70,6 +70,16 @@ Fuente: [Radio Monumental 1080 AM](https://news.google.com/rss/articles/CBMi1gFB
 <span class="news-basis">Relación: “melancolía” → indicación predicha «melancholia» (L5)</span>
 
 Fuente: [Radio Latina 107.1](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9md2hmdHFYMTd0ZExSSDd6enpCM0g1dkhaR3lwakpRRlMtV2tCUWY4UmtMdFpQMUV2RlRHTktOSkhXSDd3SHY3M0RpYW1VanMzcm1sblM1ckx3bktjSm5BYkJZR2w?oc=5)
+
+---
+
+### [La esposa que busca incluso a su marido cuando va al baño… El tajante comentario de Oh Eun-young: “Parece un trastorno de ansiedad por separación” [Infierno del matrimonio] [ByeolbyeolTV]](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">Trastorno de ansiedad</span> <span class="news-indication-tag">ansiedad</span>
+
+<span class="news-basis">Relación: “Trastorno de ansiedad” → indicación predicha «Trastorno de ansiedad (anxiety disorder)» (L5)</span>
+
+Fuente: [스타뉴스](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWR2cHJVVThWdGY1TlI0b1VFLXdEWTNGdVMyQk1ZQnliSTdyVkdHQ2NxQWN3eHRjQm9RVkV5WVNfdmlnNXVicEJqcDBzVHhMZjJyVE03Ym5IWWJTMk4xQ2ZtbEhfR29ZbFQ0LUI4RmljX0J2N3pCa2hGcTNQeG5maDZFbUk?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHhwbElOT
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbWo2cHpMWHBzZ3JId0x6YkctWFFmeVBtRXBaS0hST3R6aUVleS14MmpfejZSc3llVDhsOUxqU29mUkdMVURHUGZ6WFVYdFY1MW4yTnhDQW9SZjE0ZUpfd0tISTFXM2I1R0U1REw5V1hCWDJ4aDR1ZlVrTHZjYU5qdm5yNkd5NmVOM1BEd2p0Nk1EQk1WY2pVVzdnQnBDQ3Y2a1cyMjkzOWUxQVlwMERmY1otSmd1R1JFSVZUZkhlU1g1V2szU3A4akdxZDg1RFRPY2c4SDFtekFqTGNXOVJDM0FWckwxTFI5N2FURQ?oc=5)
-
----
-
-### [Datos positivos de eficacia para Ipsen en el tratamiento de la migraña - MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
-
-2026-12-08 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3pTVF93emR6dFVZcUdEMGxWUGEyUDNXUDhwMFFNVVlqSWs2TmN0VkJuZloweWgwUkRSZFdaQ3dDOEtLSHVob2NMNHlGRnQtRWxVM1UwZWI4VVR3MDBzQXZfYU4zWHJOTnp1OUNvelRTUlZKeWt1a0YtWmRlcUhaekxwMlc5U3hmOE1ScFJnaWJkbGZtc04wdjhZQ2tpcWpfRVROcDdoWFhXd1BfbDQ0UTJocTU5MjF3cVlqNlN2YkFnUVQ5?oc=5)
 
 ---
 

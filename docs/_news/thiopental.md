@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Thiopental. 8 indicaciones predichas."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Thiopental?">
-<strong>Thiopental</strong> tiene actualmente <strong>46 noticias</strong> y 8 indicaciones predichas.
+<strong>Thiopental</strong> tiene actualmente <strong>47 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Esta página combina las indicaciones predichas por IA para Thiopental con las �
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (46)
+## Noticias relacionadas (47)
+
+### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
 
 ### [Migraña, una enfermedad que se intensifica en verano y afecta la calidad de vida - Perú Informa](https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2NPMG9MUGRxdVFZYXdyamdNVzVPYVBGMFNvcjh0WVJFTlUtMEFBTllwUDN6QXZXbnVJWGZHZkdBWWtaenByMkZaWE1ZVS1yVU5WakFTTDRWQWplNWdQS0RKRFFwZDl1bDlNOE9odXZMSVdEZnU5WmJJeHltczFRV2JnbUxkaXBBWVNlNUd4TnlTUjlQc3hUQzJtdE1ValpJUGN0bGx5dV9OMDNF?oc=5)
 

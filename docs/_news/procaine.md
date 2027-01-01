@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Procaine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L5)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
 
 ### [Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un especialista - La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxObElpU2xFdHJhaHJCWjdiODU3WUNqaGFYWW54LUh5djNhSGw3TG8tOEpyUVhfYUJ2YmVmNG1pT0JyLWE0S0hlRlpZWV85aFBxY09UVGU4NnlqWXhqNGVFcDZXLTZTMVpyR3FWU0tzNWJTRWZVWllHRlc2bHJFOWlGbG9qNXdqVkxVWVg1Zkd5eEQ2c29TejRqVktKLVB6VDg1NmVuX09MZkxOeDRid2ZXdENyclNVdkcxQ2Y4dW5WSUg1aURDLVptTk5ENGlHSVpiejNDaW5WQmdCTDFyMnlwdl9Pbw?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [NewsDigitales](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGY
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [Provincia Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkZ1bXlwdk53SlFHZGVwX3U5N3k5Q1FzUnVBZ1ZOajB4UFBhWU9ZMzJFdmVWNDZJUHZFZEN2c2dmdzU4VVl2YVd4NE9rRndKOTVvY3l0RmViN0VnVU5RMS1Gcm1vZU1FLUU1RWs2bUZOZXJfekVYc2g1Sm9TVXNGdUprMmozQVJUanc1c3NTdnE1eTV4M01Za1NieXc1LWNNTHlYUzBCR0hwQjZlWF9Va2NNSGNWZlV0VUh1c3BhX2pOb1ZFaEpsMTFqWnY?oc=5) · [Senado BA](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWppQ1dyYzg0ZjBxRWhDc2ZLZWdJdkdRRE8xa2gwVV9UQjNzSXVVS0VrVHFXaUJKYmt5SUo5R2hZZlR6ZVFGVU00UUU3elUtcllDaWYtbzA1MndPY2d3N3dKZnotUUcwaXJBQWlIbG9UTjFpS09qMjRQSldHVUtBaA?oc=5)
-
----
-
-### [Sancionan el proyecto de ley para garantizar derechos a personas con fibromialgia](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGhFZGMteFpTWmRYMXRsTlEwMDRhYkZucUZiWEdJbVAxVmQ0YjNPMmIxWmtNYmJrbGtkendpQ2FrRHJreklxal83ejNSTG05NXpWYTlPME1GcHJETkNGLUNpTFdjMWZUTTJIS2p5WFlKdWl3cVFpQUZ2MmhKa3EwX3YyWWNkbWNXM1plbjRPR0ZhNEhMRVBWdjN0Mkd2ai04cmdZakY5Nl9iRFlCMDB1djJMb1h6T0pwaUhCNHdyUEM?oc=5)
-
-2026-12-03 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Parlamentario](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGhFZGMteFpTWmRYMXRsTlEwMDRhYkZucUZiWEdJbVAxVmQ0YjNPMmIxWmtNYmJrbGtkendpQ2FrRHJreklxal83ejNSTG05NXpWYTlPME1GcHJETkNGLUNpTFdjMWZUTTJIS2p5WFlKdWl3cVFpQUZ2MmhKa3EwX3YyWWNkbWNXM1plbjRPR0ZhNEhMRVBWdjN0Mkd2ai04cmdZakY5Nl9iRFlCMDB1djJMb1h6T0pwaUhCNHdyUEM?oc=5)
 
 ---
 

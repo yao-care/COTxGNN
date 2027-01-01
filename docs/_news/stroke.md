@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud sobre ictus (stroke). 50 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre ictus (stroke)
@@ -31,6 +31,30 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </div>
 
 ## Noticias relacionadas (50)
+
+### [El presidente de la Asociación de Ictus explica las muertes súbitas en personas jóvenes.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZjE0ME1uSDRibFVESk5PNlRGU3FkRGIycDEySzFaOHRwV3RQQzlaM3J6V2hoZlpxaDZYem5ySXdURHZNTzNQbkpaemg3T21vakN2UnRONG5MNGlRTHNMVkVoaUh5bHhJZkl3QjkxdXNnRWdHeUZzZmJOeVE2OF9pLXpsSlVnXzVSVDdXcnNBejl0ajdI?oc=5)
+
+2026-12-31
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZjE0ME1uSDRibFVESk5PNlRGU3FkRGIycDEySzFaOHRwV3RQQzlaM3J6V2hoZlpxaDZYem5ySXdURHZNTzNQbkpaemg3T21vakN2UnRONG5MNGlRTHNMVkVoaUh5bHhJZkl3QjkxdXNnRWdHeUZzZmJOeVE2OF9pLXpsSlVnXzVSVDdXcnNBejl0ajdI?oc=5)
+
+---
+
+### [Oclusión de la arteria basilar: Un tipo peligroso de accidente cerebrovascular que puede causar daños en el tronco encefálico.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXctTGJSZUY4ajNmLXlIMFEzSlRRWUpfS1g0SWgxRzd3S1JzQkdzNFJvNXE3MTAtVHNKYlVoSXMzT2JSeVdkRGo0NmJLT20ybzgxcW5RLTFFUEhQNWJ0SFp2MTVudGZ4SGpTWE05ajdTTThDSkdUQ2ZVQUFPSkRjTzk3dDJvbm9oV0VkUnF5OE01TkRWWVJBNTEwUGNRa1lwQV9CUA?oc=5)
+
+2026-12-31
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNTXctTGJSZUY4ajNmLXlIMFEzSlRRWUpfS1g0SWgxRzd3S1JzQkdzNFJvNXE3MTAtVHNKYlVoSXMzT2JSeVdkRGo0NmJLT20ybzgxcW5RLTFFUEhQNWJ0SFp2MTVudGZ4SGpTWE05ajdTTThDSkdUQ2ZVQUFPSkRjTzk3dDJvbm9oV0VkUnF5OE01TkRWWVJBNTEwUGNRa1lwQV9CUA?oc=5)
+
+---
+
+### [Exjerarca de CNE sobrevive a accidente cerebrovascular y cuenta su historia por primera vez](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ05SMVdCR244UGJvMlJXeHBVZUloM1FnQ3JKdUl1Q2NVbmlmS0VjRU5WRk9abF8yakdyaVZhek1LTXFLLWs1TC12WE1HMHRXdHFRTGUyOWdFUGZGMHRWTzFLT2VTcU1ENDd2djBvbENvOW9yYTg4eEtPLVJfQWRYY3BHb0tmNEJNRktRZERHaVRGLUszcWNBZk12eE1QOWVVSGVnYnQtdXZKQUVrak5fOGtMUEZnUGZ6anUtbEpjdnJDcU9IdWdBdg?oc=5)
+
+2026-12-30
+
+Fuente: [Teletica](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ05SMVdCR244UGJvMlJXeHBVZUloM1FnQ3JKdUl1Q2NVbmlmS0VjRU5WRk9abF8yakdyaVZhek1LTXFLLWs1TC12WE1HMHRXdHFRTGUyOWdFUGZGMHRWTzFLT2VTcU1ENDd2djBvbENvOW9yYTg4eEtPLVJfQWRYY3BHb0tmNEJNRktRZERHaVRGLUszcWNBZk12eE1QOWVVSGVnYnQtdXZKQUVrak5fOGtMUEZnUGZ6anUtbEpjdnJDcU9IdWdBdg?oc=5)
+
+---
 
 ### [El Hospital San Pedro de Alcántara estrena consulta especializada para prevenir infartos e ictus - Canal Extremadura](https://news.google.com/rss/articles/CBMixgFBVV95cUxNaURBTjdJeFpBd0pCa05ienNvb3oxMWk0LWV3WDB0YlUxQzlZUzRlNmE4QXRxbUtHZ1RpeXNyWUl0OU9wVTZUMV9JVm45Q21oYVFwYzc4M3JfbGVIeDdjb1hidll4VU9Cbm03QVRPUWpTNDNRR2xibUZjZU5LWVhRX0cxZ3dKalZKQjJkV2dDU1JwT3dvZ2JDRGh3eHc1cnZKLW5ELUxLQzFjX243Vm1aNzBIZHlPazBHLVI5M0ZOVnJXSzV0MHc?oc=5)
 
@@ -405,30 +429,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZV
 2026-12-22
 
 Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
-
----
-
-### [Adaptar la casa después de un ictus: baño, escaleras y caídas](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZXVKMXgwaHk5dzlZaFFRTi1sMVhJNm5IMzdfM3JGS2hDQWFFakc1ank2M0dONFdNWEtGOTRLNFpVSXVyeTJhVllLcFZZZ1hSSGZ6dlc0Z2k1S2ZCeGJxVmQtVEVkbEcxU2c1ZFJLOHU1NWpVMUtSelJfTUxTMkF3QmN2LW9RSzV1ZmQ5M0FmQQ?oc=5)
-
-2026-12-22
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS3QwZXVKMXgwaHk5dzlZaFFRTi1sMVhJNm5IMzdfM3JGS2hDQWFFakc1ank2M0dONFdNWEtGOTRLNFpVSXVyeTJhVllLcFZZZ1hSSGZ6dlc0Z2k1S2ZCeGJxVmQtVEVkbEcxU2c1ZFJLOHU1NWpVMUtSelJfTUxTMkF3QmN2LW9RSzV1ZmQ5M0FmQQ?oc=5)
-
----
-
-### [En climas muy fríos, aumenta el riesgo de sufrir un derrame cerebral.](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0Fqb0l5cHVhV0dvX3ZGQ3JHU3NiTW1lYjU4UmtTWkJCVkxXcUMzelE3cnExTGVtWUJMNm1VNm1Md21IVnpfOUptcTkzeG01cDVnb09paUVrTkE5Q19pMGZWUXBlRjBHcHVyRUx3Zw?oc=5)
-
-2026-12-22
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE01NGZrQ0Fqb0l5cHVhV0dvX3ZGQ3JHU3NiTW1lYjU4UmtTWkJCVkxXcUMzelE3cnExTGVtWUJMNm1VNm1Md21IVnpfOUptcTkzeG01cDVnb09paUVrTkE5Q19pMGZWUXBlRjBHcHVyRUx3Zw?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMia0FVX3lxTE41UkJYSkphRmNzV0JCZHlsZGxwbHdOc3Z5bzRORHptTGhsYjAwWWFhX1kxZVJqY0RBQU1IZTRLUE5uR05NS1F0YU1fczU0VzhSNGhTVW5qWHkyTGxoTFdGVUFDaWV4Z3hOMjFr?oc=5)
-
----
-
-### [Actualización de noticias de salud del 22 de diciembre: Mayor riesgo de accidente cerebrovascular debido al clima frío.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk14d3dLaEZma3pCYmZKZzloXzRETkkzaVFuMnpCcGFxWlFWZ2hVbTM1MHQ1NF9wTnZpMi16UFgySFp6N0FSUm1Oc19LazBnSEY1UEN3SWZkdzJsOEVsN2NqRU85ZDA0cXQ2ZFNyNTZzLVgwQnkyeFNpTjVwN3FlYVFSSHEyU3dGOVFKNnhfajZUSWVtNEZz?oc=5)
-
-2026-12-22
-
-Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk14d3dLaEZma3pCYmZKZzloXzRETkkzaVFuMnpCcGFxWlFWZ2hVbTM1MHQ1NF9wTnZpMi16UFgySFp6N0FSUm1Oc19LazBnSEY1UEN3SWZkdzJsOEVsN2NqRU85ZDA0cXQ2ZFNyNTZzLVgwQnkyeFNpTjVwN3FlYVFSSHEyU3dGOVFKNnhfajZUSWVtNEZz?oc=5)
 
 ---
 

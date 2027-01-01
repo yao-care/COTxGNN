@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metadona. 7 indicaciones predichas."
 permalink: /news/metadona/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Metadona
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metadona?">
-<strong>Metadona</strong> tiene actualmente <strong>36 noticias</strong> y 7 indicaciones predichas.
+<strong>Metadona</strong> tiene actualmente <strong>37 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Esta página combina las indicaciones predichas por IA para Metadona con las úl
 <p><a href="{{ '/drugs/metadona/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (36)
+## Noticias relacionadas (37)
+
+### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">Tourette</span>
+
+<span class="news-basis">Relación: “Tourette” → indicación predicha «Síndrome de Tourette (Tourette syndrome)» (L4)</span>
+
+Fuente: [Foro3D](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
+
+---
 
 ### [Monóxido de carbono: dolor de cabeza y mareos pueden alertar de intoxicación - Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Isoniazid. 1 indicaciones predichas."
 permalink: /news/isoniazid/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Isoniazid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Isoniazid?">
-<strong>Isoniazid</strong> tiene actualmente <strong>6 noticias</strong> y 1 indicaciones predichas.
+<strong>Isoniazid</strong> tiene actualmente <strong>5 noticias</strong> y 1 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Esta página combina las indicaciones predichas por IA para Isoniazid con las ú
 <p><a href="{{ '/drugs/isoniazid/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (5)
 
 ### [Piura: conjuntivitis aumenta por calor y polvo, advierte oftalmólogo - Noticias Piura 3.0](https://news.google.com/rss/articles/CBMimgFBVV95cUxQYThfYW5mS3pFcV9SWUZOczUxNFFRLWxyVm9XZEFSTXc1b3Yyc29YRWRnVWVCbjM1QjJoYkZDTXQxck1wdEFKVHdqWHpNUDFFZ21kV1NhRngzdUZUZFdRaWhUSE5ZUkJ4UGtPQjRyMW9NazlKSUdGTEdmc215SEkwa0ViQ28ybUNaaGVpZk5GMmtxMm93ME1mVEZB?oc=5)
 
@@ -82,16 +82,6 @@ Fuente: [El Mundo](https://news.google.com/rss/articles/CBMifEFVX3lxTE1WMkZBVDNj
 <span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «Conjuntivitis (conjunctivitis)» (L5)</span>
 
 Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDNhVU1SRUNvbUlubTlFcXZnNEdGQzFzaU9NbG81WC1QRUJkUWxxRjBwZk91eVE2RW5yd0FDb2JaRW1CU3pnMjlKWllxcFlSRW5qRzJ4ZEdpS0JnZS1CSG4xZzlIT1lwX1JMQUltdnR0WnFRVnpFRVlMYkgwdUN4OWgzQlAxRUFYYnhmWDdHZGN6NFQxUGc2eEtUQ2psdU1HMjc3ZU5rQWNKWW5vUU1JTVktVmVoNmtOc084TGRVdWFDaE1XcWlsaTlVZEJVcTFkNUFyOV8zYmxUZTNERTFWb195dzB6LU9n?oc=5)
-
----
-
-### [Se triplica el consumo de fármacos contra conjuntivitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0thelFwNE9obXpvOVBVcGpLSVl4Y2Y1ekRqSnFpYUtyTl9GdEFkZWRhd3FvLVhDVDF2aGdkdWRpUmVwb2czRzVBNGdnekdiU2dxMnc5Q1NFdkdENzVUbWhJLWhhZDA4YU9pRzVFeVBTSThXQ2FVbEJXVGJDMGlsZ3hNWTFwM1psNWlFcy04QU5JdlQ1dmdrTw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Conjuntivitis</span>
-
-<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «Conjuntivitis (conjunctivitis)» (L5)</span>
-
-Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0thelFwNE9obXpvOVBVcGpLSVl4Y2Y1ekRqSnFpYUtyTl9GdEFkZWRhd3FvLVhDVDF2aGdkdWRpUmVwb2czRzVBNGdnekdiU2dxMnc5Q1NFdkdENzVUbWhJLWhhZDA4YU9pRzVFeVBTSThXQ2FVbEJXVGJDMGlsZ3hNWTFwM1psNWlFcy04QU5JdlQ1dmdrTw?oc=5)
 
 ---
 

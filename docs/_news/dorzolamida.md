@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dorzolamida. 7 indicaciones predichas."
 permalink: /news/dorzolamida/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Dorzolamida
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Dorzolamida?">
-<strong>Dorzolamida</strong> tiene actualmente <strong>45 noticias</strong> y 7 indicaciones predichas.
+<strong>Dorzolamida</strong> tiene actualmente <strong>44 noticias</strong> y 7 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Esta página combina las indicaciones predichas por IA para Dorzolamida con las 
 <p><a href="{{ '/drugs/dorzolamida/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (44)
 
 ### [Un peine experimental desarrollado en China abre otra vía frente a la alopecia - Actualidad Castellón](https://news.google.com/rss/articles/CBMieEFVX3lxTE43NlJPQXVwM3BwUGtqVnlKQkJlWHdmdjJndUhJeFdsOHA2ck84b0VIMEVqaWlmTkRDbmVKR3gxaS1vd1lQSkZ1WUlwNHNjN3dsS09Tdy05VUlUSVY2SFB2ZGJCM1hDNEdUc1AxZ3JKMUlxNmd1aWliSA?oc=5)
 
@@ -478,16 +478,6 @@ Fuente: [Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HL
 <span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
 
 Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NHZjbHZNZy1jeG03X3lSOTlCblJxLWxwX05La2VUZ0xValB5OXVWU0t1d0phczBTRmpsTEdCNXk1NTNBQ2czQzRvTldJVXdST2p5LXVNakhGUVBEUzhwaHFaR196OGZELXpQWC1kLVNEdG44aWJQVk1NSUtBQmtxcVdEU2cxR2lyV1ZWSWtOTEtxSnBWQUJ0amlld0NqN2kzUmh2cVNIQmRib2NicThtMEpfYUNsajctNTVQeVlEOXZqdlM1Z2Y3eEMxUWt6VVJRaDM4MHBuUHVUdlgwSXhVTW4?oc=5)
-
----
-
-### [Pablo Chiapella celebra sus 50 años con una foto sin camiseta y bromea en televisión sobre su calvicie: “Tengo un helipuerto incipiente” - Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">calvicie</span>
-
-<span class="news-basis">Relación: “calvicie” → indicación predicha «alopecia» (L5)</span>
-
-Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
 
 ---
 

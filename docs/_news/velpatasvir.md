@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Velpatasvir?">
-<strong>Velpatasvir</strong> tiene actualmente <strong>5 noticias</strong> y 10 indicaciones predichas.
+<strong>Velpatasvir</strong> tiene actualmente <strong>6 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Esta página combina las indicaciones predichas por IA para Velpatasvir con las 
 <p><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (5)
+## Noticias relacionadas (6)
+
+### [Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “hepatitis B” → indicación predicha «Infección por virus de la hepatitis B (hepatitis B virus infection)» (L4)</span>
+
+Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
+
+---
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 

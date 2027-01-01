@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Acné (acne)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Acné (acne). 18 noticias, 15 medicamentos relacionados."
+description: "Noticias de salud sobre Acné (acne). 19 noticias, 15 medicamentos relacionados."
 permalink: /news/acne/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Acné (acne)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Acné (acne)?">
-<strong>Acné (acne)</strong> tiene actualmente <strong>18 noticias</strong> y 15 medicamentos relacionados.
+<strong>Acné (acne)</strong> tiene actualmente <strong>19 noticias</strong> y 15 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Esta página reúne las últimas noticias de salud sobre «Acné» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (19)
+
+### [Cipher Pharmaceuticals adquiere Azelex, tratamiento para el acné de Almirall](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1NFlzZlRvb3d1WkFmVWw0aXlmX2x4QWZpUXlxbGljOGd5ZUNsSE4tbm5jNlJOV1dlZUV2MlVES0pCcjRkTGJzUHo5VlZuRUo2bWY2bUhqdkRSdl9pZXpUX0N6M3hFbExBQ0NBdVFfaThwVFlCdS1tS1ZhWmJ3VElLQ25MaGhSbGF5R3l6X2toY1R5c3d4X2NEb2FpV3VtS216MllrVTNYRXFCb1dNZDhDa0FJelE?oc=5)
+
+2026-12-30
+
+Fuente: [PMFarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1NFlzZlRvb3d1WkFmVWw0aXlmX2x4QWZpUXlxbGljOGd5ZUNsSE4tbm5jNlJOV1dlZUV2MlVES0pCcjRkTGJzUHo5VlZuRUo2bWY2bUhqdkRSdl9pZXpUX0N6M3hFbExBQ0NBdVFfaThwVFlCdS1tS1ZhWmJ3VElLQ25MaGhSbGF5R3l6X2toY1R5c3d4X2NEb2FpV3VtS216MllrVTNYRXFCb1dNZDhDa0FJelE?oc=5)
+
+---
 
 ### [Susana Megan se somete a un tratamiento para solucionar su melasma y enseña su cara con brotes de acné](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2JuZWJocVhZVWg3TTdSVmFBamIyM1FkWUYxR1VXbWRqOWZWdmtHUHFhYVRKQ3k1OUR4TmRoVllYSWE0TXVDb1AwNUg5ZS1kaXJ0SmlFVEg2SkhNTVctQXNJbk4xVTZXRHJVREgtOS1vX0Y5UnBsVm5WMnlBMG5RcmlGbklaNzc1UFJQOG9YZl9JSVdzNlFwV1FNWlpjLXNGV0FZVDJtbE5jUFpMNW5oYkNNSmVKRWxXSFRKeGk1bHQtcHJyZzhLV0xMU3YwSDNCamxMeS12WQ?oc=5)
 

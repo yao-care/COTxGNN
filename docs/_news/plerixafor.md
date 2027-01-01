@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Plerixafor. 6 indicaciones predichas."
 permalink: /news/plerixafor/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Plerixafor
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Plerixafor?">
-<strong>Plerixafor</strong> tiene actualmente <strong>30 noticias</strong> y 6 indicaciones predichas.
+<strong>Plerixafor</strong> tiene actualmente <strong>29 noticias</strong> y 6 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Esta página combina las indicaciones predichas por IA para Plerixafor con las �
 <p><a href="{{ '/drugs/plerixafor/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (30)
+## Noticias relacionadas (29)
 
 ### [Gripe, bronquitis y bronquiolitis cogen fuerza y golpean ya a los hospitales en puertas de Navidad - El Norte de Castilla](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdjZTYWxPbHdBTFpEUXFfSlRsODdIbU1LcU1KUUFjd0xHc1NDcUhFMXUwakZqOVdfZ05HWW5DTmZpMEJZSWN1d1NjRVd5OTB5c1REdmtlMHozbThuUlB1dkVWdjJJSDFnWmhiN1dUT3VVTVNXQjBGVHJsNVZ5SW1ETkNzV2UwbDZMMm5qUEhqd0Y2T2Jfamd3OTBTc1NUQUg4V0NBYWlmTjJ3cGlmeHRSMVpMeGcxTzY1ZmMzUk1mSncwejR4cmI3YmptV2tPcnlUUjkyVHR6QlpMNEc4eGJ0ZDJzWWF2Ujh4V05LSkplVVZRRVBLQWY3MdIB_gFBVV95cUxPOVhSaUhxdDdKZ1psdkVmN3JCRjlxaW16YXJCd3pVYUJXM3NZUXp4aHMyUzBsQ0gtMWFjQ0Z6dnRKU2RjNVdWRDl4cWZMVTlsV3VIVTF0SXI4eVlwLVpkM1Z6VmtLbUlNZ1BSQzBucU5OX2lFTVg1eXZwYXRNQ1VVcWc5b3pOQzVuMWF3MExCNWpjcEhtMnU3T0xkcGhFQWdXdzZlWlBxTXAzN0JnQnQtT09NYVV4WVg2eHdBRWNBV3MyR1RVTUlwWmtDQXFZdWJKMkZLZ3pZbmhzV0NaM0JqQkpMNjZ6M1Vyby1vREdsUTZDYTVXSFFKaHlqYmpsZw?oc=5)
 
@@ -327,16 +327,6 @@ Fuente: [Infosalus](https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHZSTEN
 <span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
 
 Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RXdVNIVm1KT015OVNBZ1ZKdkxHQ0VQUWZJbS1Bd2VmQTlNUldaQnVDTkt4UkNTU2gtWm1JUmgydU04S0pWX05xV1ZIeVFLUnlJTk9pT0ZPY2tmRXZfZzhJSTFCQko3U1JZXzRrc2RuYzc3ZGJoSTNjNDc4WC1SQ1l0RUV1SEZTVXc2Z3NiWGQ1azdGNWV4VmhSc2l6SHA5RmtWY25KZy1TYnZ3V2RweDVEYzlCVTdSV1ZTQUNKeUxFOWNsdnU2eDg4dzNGdlhFMjFkQXRJUk4?oc=5)
-
----
-
-### [El epigenoma revela nuevas claves para comprender y tratar la leucemia mieloide aguda](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXpseEU2UWtneG1mNDdLMGE4LTU0MHRIWm9lV1dNamJ1TEkzcnBPM3JsaDA3QjdEZFY5VkFybXRTLWtOcjM5RXN5RUQxUGNSY0VUYXhlMHA3VTczMkJzbkJrQkhQU2ZqQVhQRXFmUTZRS3hLN1o0VXNENlVjU24yd0NsaEtuQm40TnJJQVR5QjV4RHduZTQxaVpvR3hWN052eVV5aGZ5djFlcUdjMDNzQlhubXVDQzVLSE84MklmbVM3?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Leucemia mieloide</span>
-
-<span class="news-basis">Relación: “Leucemia mieloide” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkViQXpseEU2UWtneG1mNDdLMGE4LTU0MHRIWm9lV1dNamJ1TEkzcnBPM3JsaDA3QjdEZFY5VkFybXRTLWtOcjM5RXN5RUQxUGNSY0VUYXhlMHA3VTczMkJzbkJrQkhQU2ZqQVhQRXFmUTZRS3hLN1o0VXNENlVjU24yd0NsaEtuQm40TnJJQVR5QjV4RHduZTQxaVpvR3hWN052eVV5aGZ5djFlcUdjMDNzQlhubXVDQzVLSE84MklmbVM3?oc=5)
 
 ---
 

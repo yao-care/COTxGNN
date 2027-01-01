@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre calvicie (alopecia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre calvicie (alopecia). 35 noticias, 18 medicamentos relacionados."
+description: "Noticias de salud sobre calvicie (alopecia). 34 noticias, 18 medicamentos relacionados."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre calvicie (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre calvicie (alopecia)?">
-<strong>calvicie (alopecia)</strong> tiene actualmente <strong>35 noticias</strong> y 18 medicamentos relacionados.
+<strong>calvicie (alopecia)</strong> tiene actualmente <strong>34 noticias</strong> y 18 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ Esta página reúne las últimas noticias de salud sobre «calvicie» y enumera 
 </ul>
 </div>
 
-## Noticias relacionadas (35)
+## Noticias relacionadas (34)
 
 ### [Un peine experimental desarrollado en China abre otra vía frente a la alopecia - Actualidad Castellón](https://news.google.com/rss/articles/CBMieEFVX3lxTE43NlJPQXVwM3BwUGtqVnlKQkJlWHdmdjJndUhJeFdsOHA2ck84b0VIMEVqaWlmTkRDbmVKR3gxaS1vd1lQSkZ1WUlwNHNjN3dsS09Tdy05VUlUSVY2SFB2ZGJCM1hDNEdUc1AxZ3JKMUlxNmd1aWliSA?oc=5)
 
@@ -317,14 +317,6 @@ Fuente: [Ecuador Chequea](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HL
 2026-12-02
 
 Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjI5NHZjbHZNZy1jeG03X3lSOTlCblJxLWxwX05La2VUZ0xValB5OXVWU0t1d0phczBTRmpsTEdCNXk1NTNBQ2czQzRvTldJVXdST2p5LXVNakhGUVBEUzhwaHFaR196OGZELXpQWC1kLVNEdG44aWJQVk1NSUtBQmtxcVdEU2cxR2lyV1ZWSWtOTEtxSnBWQUJ0amlld0NqN2kzUmh2cVNIQmRib2NicThtMEpfYUNsajctNTVQeVlEOXZqdlM1Z2Y3eEMxUWt6VVJRaDM4MHBuUHVUdlgwSXhVTW4?oc=5)
-
----
-
-### [Pablo Chiapella celebra sus 50 años con una foto sin camiseta y bromea en televisión sobre su calvicie: “Tengo un helipuerto incipiente” - Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
-
-2026-12-02
-
-Fuente: [Hoy Aragón](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVElYSHl0RXhVaHRWS0FuOEROa2l3ekE3Tlo2VU1KUm81WVhDem9hWnBfTEJSYjBjek40TFU1VXVodWl6N3BreTZEdV8zU0ZZWElxb0J6U2RaRlVmMmJ4UkdmdkZ6VmZZdHcyVll5UXpfejlkdlNnMFRBQnRQZXM1dTB0RzFURW5oanVnTlp5VjlMZnA5dE1mTWFlLW9qcU9CVnprbGlRaWNUbF9VZE1mTk1OOA?oc=5)
 
 ---
 

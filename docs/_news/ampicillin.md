@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Ampicillin. 9 indicaciones predichas."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Ampicillin?">
-<strong>Ampicillin</strong> tiene actualmente <strong>9 noticias</strong> y 9 indicaciones predichas.
+<strong>Ampicillin</strong> tiene actualmente <strong>8 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Ampicillin con las �
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (8)
 
 ### [HRA incorpora nueva técnica quirúrgica para la sinusitis crónica](https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUNoWXFmRnZSY0R6cl8wUU8wZGdfMF9GYjJRMlpOSzU0aGZjT1lzQkxNVW5ROU11Q2tzM2gya2syY3hBajNEMU5fbm5lcS0zLWpCVkdHSUR0UGhmZUp5VTNzSTBLLUpYb01velNOMVMxZ29WSHFTY2NrTWh5Z0hRRWZTdGVMUGttcnhWNWh6TXN5aHJBaFVmMzJMSnpvbkhPa0VN?oc=5)
 
@@ -120,16 +120,6 @@ Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZDNhVU
 <span class="news-basis">Relación: “rinosinusitis crónica” → indicación predicha «chronic rhinosinusitis» (L5)</span>
 
 Fuente: [Notimérica](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVUliZnpVeFNmVHRQd1A2RVJ5M2F0MS1WZEZTWWtpYUU5NG0xZE42cVdUWUVNbHJEbjNFQzA0S1QtTmEtallLc1dCb0U1eDZqMEc0dUp1UTNiMjZ6R2RaZWRMTjcyN1Rqc2VWZ0ZSSmN1UV9KZnpWOGREck5pUFZyaVdiSm9tbUdnV3A5TEVJOFEtcWJkeWZwTWlqaUdLNWVacnB3ZENSeWE1dVF6MHhtcDh5VElUekZwRk9pOWFPU21Ic2RnVTBYQmNlbmlCQ0ZoYmVSQVNvSElNRVRVdFllOGR4aWFMNl91QjZWbHRVRGd3akJkOFh6RjNn?oc=5)
-
----
-
-### [Se triplica el consumo de fármacos contra conjuntivitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0thelFwNE9obXpvOVBVcGpLSVl4Y2Y1ekRqSnFpYUtyTl9GdEFkZWRhd3FvLVhDVDF2aGdkdWRpUmVwb2czRzVBNGdnekdiU2dxMnc5Q1NFdkdENzVUbWhJLWhhZDA4YU9pRzVFeVBTSThXQ2FVbEJXVGJDMGlsZ3hNWTFwM1psNWlFcy04QU5JdlQ1dmdrTw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Conjuntivitis</span>
-
-<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «Conjuntivitis (conjunctivitis)» (L5)</span>
-
-Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0thelFwNE9obXpvOVBVcGpLSVl4Y2Y1ekRqSnFpYUtyTl9GdEFkZWRhd3FvLVhDVDF2aGdkdWRpUmVwb2czRzVBNGdnekdiU2dxMnc5Q1NFdkdENzVUbWhJLWhhZDA4YU9pRzVFeVBTSThXQ2FVbEJXVGJDMGlsZ3hNWTFwM1psNWlFcy04QU5JdlQ1dmdrTw?oc=5)
 
 ---
 

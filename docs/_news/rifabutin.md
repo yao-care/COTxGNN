@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rifabutin. 10 indicaciones predichas."
 permalink: /news/rifabutin/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre Rifabutin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Rifabutin?">
-<strong>Rifabutin</strong> tiene actualmente <strong>42 noticias</strong> y 10 indicaciones predichas.
+<strong>Rifabutin</strong> tiene actualmente <strong>41 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Rifabutin con las ú
 <p><a href="{{ '/drugs/rifabutin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (42)
+## Noticias relacionadas (41)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -451,16 +451,6 @@ Fuente: [Los Andes](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JBeDB
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMihgJBVV95cUxPM2kyTXNYVkJnR0JJNTJoVC1qWTFJZ1hiOElTbDU1dXh1X3diU1N6SlY5eGVZRXNBNnBHb2RUeHRoVlBOSUE1NGZlRkRnUnVyWWdwX2diTFBzN2tTWl9IeE5nNUpLMnc0cy02N2dDTHJHNFVaTXQtV2ZDMzdEd3JNM0RTdHVBMmcwbElFcHNEaHU3Tl9XWGhRUTNISGRuMkJIdEl1R0JZaFVWT0R0ckwzbHRXY25IV1dNalRfYlpMMUpZSk00MFQ1Z2o0aHl1LTE4VDM2WDRNTjUyN1ZhTEhFaDlDVVRCVk1lUkRVb2R2RnZ3OXF3NEpWNjM1VUo0X21TUnFuS1p3?oc=5)
-
----
-
-### [Se triplica el consumo de fármacos contra conjuntivitis](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0thelFwNE9obXpvOVBVcGpLSVl4Y2Y1ekRqSnFpYUtyTl9GdEFkZWRhd3FvLVhDVDF2aGdkdWRpUmVwb2czRzVBNGdnekdiU2dxMnc5Q1NFdkdENzVUbWhJLWhhZDA4YU9pRzVFeVBTSThXQ2FVbEJXVGJDMGlsZ3hNWTFwM1psNWlFcy04QU5JdlQ1dmdrTw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">Conjuntivitis</span>
-
-<span class="news-basis">Relación: “Conjuntivitis” → indicación predicha «Conjuntivitis (conjunctivitis)» (L5)</span>
-
-Fuente: [www.laprensa.hn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0thelFwNE9obXpvOVBVcGpLSVl4Y2Y1ekRqSnFpYUtyTl9GdEFkZWRhd3FvLVhDVDF2aGdkdWRpUmVwb2czRzVBNGdnekdiU2dxMnc5Q1NFdkdENzVUbWhJLWhhZDA4YU9pRzVFeVBTSThXQ2FVbEJXVGJDMGlsZ3hNWTFwM1psNWlFcy04QU5JdlQ1dmdrTw?oc=5)
 
 ---
 

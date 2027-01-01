@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 28 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 27 noticias, 2 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>28 noticias</strong> y 2 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>27 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (28)
+## Noticias relacionadas (27)
 
 ### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
 
@@ -246,14 +246,6 @@ Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0N
 2026-12-02
 
 Fuente: [新华网](https://news.google.com/rss/articles/CBMifEFVX3lxTE02ZEVlV0VkVmhZa1RoNTBwMmI4bjl4ZGV3VVpqc1Q0MXY5YmxwdVh6NkFSV3pjbGJ3TFdmeXRRMkg4czFtYTEtRG1NcWlEZnU2M1hWWDdiT1dnTXYxay1uMVpNSjlTckdUVDlMWHgtT0lFa1dUc1dpWS00aFE?oc=5)
-
----
-
-### [Registra Salud 46 nuevos casos de SIdA en un año - El Diario de Delicias](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWxxZ1cwQ1VZZ2t4ZWZ4MmJ0c2k4WjZXTk9qMWZNeVV6LVhPOC1wS0s3cjVZZ2lGNS03RzlBSEdBT2FGYXpvRXBRR1ctWmJzV1BKcF8xN3BSZlZtMUE0ZHdkaERSb3R0OEV5S0FYOVpEeENIcnA2b1RjYzlTTzdva09WOVRLeDBtMkdTZXR6VU9CWGM2VDVLbUVqTVBYN2JyeWVUWkZadENjdGoy0gGyAUFVX3lxTE9WVjZON0R3NmlvVmFlUGJTcVluQWc2cVFRLVpseHNXQmFzbTE4UklmZVZWd3JDVTdWQ19Dc1ZhOENnTm1MM1VHVklISFhwa1ZlQlVscUhWbjNhZXg2YThvSkVGYy1kdU9HejBHM3RPTDltWEtzTzh1dDNCRWJ5ZzJlcjFOa1hPREFOR3hBU1VYUHBkTnhib3hZaXNzdUxSby1UOS1IUlNWSnVwMjNqWlVIOHc?oc=5)
-
-2026-12-02
-
-Fuente: [El Diario de Delicias](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWxxZ1cwQ1VZZ2t4ZWZ4MmJ0c2k4WjZXTk9qMWZNeVV6LVhPOC1wS0s3cjVZZ2lGNS03RzlBSEdBT2FGYXpvRXBRR1ctWmJzV1BKcF8xN3BSZlZtMUE0ZHdkaERSb3R0OEV5S0FYOVpEeENIcnA2b1RjYzlTTzdva09WOVRLeDBtMkdTZXR6VU9CWGM2VDVLbUVqTVBYN2JyeWVUWkZadENjdGoy0gGyAUFVX3lxTE9WVjZON0R3NmlvVmFlUGJTcVluQWc2cVFRLVpseHNXQmFzbTE4UklmZVZWd3JDVTdWQ19Dc1ZhOENnTm1MM1VHVklISFhwa1ZlQlVscUhWbjNhZXg2YThvSkVGYy1kdU9HejBHM3RPTDltWEtzTzh1dDNCRWJ5ZzJlcjFOa1hPREFOR3hBU1VYUHBkTnhib3hZaXNzdUxSby1UOS1IUlNWSnVwMjNqWlVIOHc?oc=5)
 
 ---
 
