@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Nitroglicerina?">
-<strong>Nitroglicerina</strong> tiene actualmente <strong>7 noticias</strong> y 4 indicaciones predichas.
+<strong>Nitroglicerina</strong> tiene actualmente <strong>6 noticias</strong> y 4 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Esta página combina las indicaciones predichas por IA para Nitroglicerina con l
 <p><a href="{{ '/drugs/nitroglicerina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (7)
+## Noticias relacionadas (6)
 
 ### [Un estudio identificó 10 proteínas en sangre que podrían anticipar el riesgo de hipertensión pulmonar](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTJKWlRlTGxwN2d3cE10OVpuUW9mbUVSNGozUUhLQk5tX0k4VVl6eVFqYmVmNUFHaFp3dnJnSDNVbDRiZXcyZlhjd2VLbXQtdVpkX2NpZEY1NUhBdW9yRk9xbVIyQ21fd2Y4Y1BJMUo5REw1cXZBSmk0ejI0ZjZEYW5YbHN5cWJDdGxWOGV3SW9RdUN6ZHZEallKSW1nVnlpTHA1NkdLSDdJeWFuNFVKNjVxbk5Xa25jUW1QVHg2eFlFRlNNUEhiOERUOWl4ZzUwZGdMMFVHdXlYSjN3bzhXWUEwY08zd9IBgAJBVV95cUxPVUtGeXZ6NWRjS3gxbUQ5OHlmdG0xbkZyZ3RzZm5UTVZCa3ZORVFRNWYwaTNKcmZNSTl3Z2ZJQ29Dd05ldDFoS0IzaU1SVTJxTE9uM2s4XzZQWC13ZHpVRk5MYmVGcVNnRFJLNUl5V282N3lfdm80c2VfblZYWmRUODd3NlR3R21LaTMzMTBnVnVURDQ3Tjk5UUl5YzhPOFRYSlEyQ2VWdmpRa1ZFNEYtbE9NS2lrRlN5TUdyVm1qa0JWVTF1UUJhdlVTLUEtY0t4bjkwRU11cmp1YS1iNXRtWjZCdGdYSk5laHhpMWlrYXh5M2oxUlV2UGE3SlUxbDZa?oc=5)
 
@@ -95,16 +95,6 @@ Fuente: [Demócrata](https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNVbV
 <span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L3)</span>
 
 Fuente: [CIBERER](https://news.google.com/rss/articles/CBMizwFBVV95cUxNYTJBZFBlSXotWGZWRmZ1bWZEclRDZTREaEFMRlM2OEdZZHFjZ3l2eDNYWkF2alIxN1JTN1lHVE1tTXNjNEIxMGpvM2doN1hob19EMGJDLWZRaG5UcHVoTUNVTF9SVjR4M1dvRGJtZGU4NXFtWGY1Z19wQzdDTFo3c0FnbUlpVUs5ZnB3ckpvRGptNURGd1J5UThkVW5XNTBPWndSRjVQSHlrZ1lpTS0zTzhlZmNhclZmbXlKaU1WLVRKY2VYamJnaWZ2Si00NDg?oc=5)
-
----
-
-### [Cereno Scientific obtiene luz verde en Argentina para su ensayo de fase 2b contra la hipertensión pulmonar - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L3)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
 
 ---
 

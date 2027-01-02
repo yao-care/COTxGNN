@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre varices (varicose disease)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre varices (varicose disease). 4 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre varices (varicose disease). 8 noticias, 1 medicamentos relacionados."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre varices (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre varices (varicose disease)?">
-<strong>varices (varicose disease)</strong> tiene actualmente <strong>4 noticias</strong> y 1 medicamentos relacionados.
+<strong>varices (varicose disease)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ Esta página reúne las últimas noticias de salud sobre «varices» y enumera p
 </ul>
 </div>
 
-## Noticias relacionadas (4)
+## Noticias relacionadas (8)
+
+### [El Hospital Universitari Dexeus incorpora una técnica de ultrasonidos para tratar las varices sin cirugía](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmtmWUsxZDNWMFZmVm5QZXlnTzNYTGdTdTNFMUVFZXFZSW9ia0xuRWFKSk5qX3hyYmlpbzRlTHlUaTN6a09zV2NDQzh5LXA4eTdFeGJHZmhtUVNQNTIzMWN6Ml9hSTdXcTdCN1NSaGNxWjM5czlibldMWnhaQ2JqNFVBaWU4WGVJT2xhc0YyRGluT19fVURDU2VHYm9UdnhaWUE1OGNhNnIyYXYzRm1qTzBsQ004UQ?oc=5)
+
+2026-12-30
+
+Fuente: [iSanidad](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmtmWUsxZDNWMFZmVm5QZXlnTzNYTGdTdTNFMUVFZXFZSW9ia0xuRWFKSk5qX3hyYmlpbzRlTHlUaTN6a09zV2NDQzh5LXA4eTdFeGJHZmhtUVNQNTIzMWN6Ml9hSTdXcTdCN1NSaGNxWjM5czlibldMWnhaQ2JqNFVBaWU4WGVJT2xhc0YyRGluT19fVURDU2VHYm9UdnhaWUE1OGNhNnIyYXYzRm1qTzBsQ004UQ?oc=5)
+
+---
+
+### [Adiós al quirófano para las varices: la nueva técnica de ultrasonidos sin heridas ni puntos - La Razón](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVJNeGQ3NHlxc2lDRGJua1NqNFhld0pHNi1LelpaS0l3bUMwQlBzZ3E0Mno2Nmo0TnIyMWRPSHBnSUZYZGloQ2NIUUt4d3VnQ1E5NVpGR2IyZ3ltbWxQM2tqUUh1TDUtelJCSm5Tc3BUYVJJMy1XN0RqNFhnVXBYaEF3bTBqbVdqYUdqaDQxNWdMS0ZSOVN6VTZsLTFlLUhfeW5LaEZRcjYtWlNJQ05aa0U3SEstVU1Ed2RBdGhnWFN3Vmh3R1l2Sk1LWEJ1WU1X0gHkAUFVX3lxTE9BeDVxYXNVOEtCUkRpekRjLXlWREFHcUhfQ3E3X3QxQ19PWFlJdGk2SnhBX1dnSUFOWnJMVGhhb0wzZ2VXTEtFdnJPR253NWZ4ZWtJdEpIUDJRU2dldFRqaWNwMXFkVGRMVG02Q2lveTZMRkE2am9nWjB0MEh5U083VXJ1ZkpQQUItR3VRVXhKLXdua1h5bmFuVGlzbTlSeWxVLUI4Y2VyMG1CTXJTTzM3eG1qTEJRQlFGTUlDd1VhU2RoZmlndzBxOUM0WjhZY3kyUWpvaXNKZkRtcEtiYTdINWswYw?oc=5)
+
+2026-12-30
+
+Fuente: [La Razón](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcVJNeGQ3NHlxc2lDRGJua1NqNFhld0pHNi1LelpaS0l3bUMwQlBzZ3E0Mno2Nmo0TnIyMWRPSHBnSUZYZGloQ2NIUUt4d3VnQ1E5NVpGR2IyZ3ltbWxQM2tqUUh1TDUtelJCSm5Tc3BUYVJJMy1XN0RqNFhnVXBYaEF3bTBqbVdqYUdqaDQxNWdMS0ZSOVN6VTZsLTFlLUhfeW5LaEZRcjYtWlNJQ05aa0U3SEstVU1Ed2RBdGhnWFN3Vmh3R1l2Sk1LWEJ1WU1X0gHkAUFVX3lxTE9BeDVxYXNVOEtCUkRpekRjLXlWREFHcUhfQ3E3X3QxQ19PWFlJdGk2SnhBX1dnSUFOWnJMVGhhb0wzZ2VXTEtFdnJPR253NWZ4ZWtJdEpIUDJRU2dldFRqaWNwMXFkVGRMVG02Q2lveTZMRkE2am9nWjB0MEh5U083VXJ1ZkpQQUItR3VRVXhKLXdua1h5bmFuVGlzbTlSeWxVLUI4Y2VyMG1CTXJTTzM3eG1qTEJRQlFGTUlDd1VhU2RoZmlndzBxOUM0WjhZY3kyUWpvaXNKZkRtcEtiYTdINWswYw?oc=5)
+
+---
+
+### [Carmen Porres, 104 años: "Sólo me han operado una vez en la vida, de varices, y ahora sólo tomo 3 pastillas al día" - El Español](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZGVxaTRXc0dNQ1NtRWlfOUhNSjhFem9PeGRtTE1tUW1HQUFuT20wSVpDZmdFaUZUN0l5YVFVYXRZMVFvLXU2cDZkZ0lfX2tKZmZCTXF0M2tla0V2SjVXelB3Y0YwYUduWkV2UTR4WV95bElzRzlvQnhJbUdhNl9fMlRPU09pSDBDLUlWWDZXbzVpUHlQMUFWanh2VTJuNkNBbVF5N0lRQ0xKcHRlLWRMc3AzNW4xMFNPekV5dzJHZjRGZnVyZjY2clpXMjlYNEV1RGwtOHAxZGZkd9IB3wFBVV95cUxOaGFFOUxkZzVpZndsSjFRWnUzSWd6SVRjTHJUdXlKcEw1cmd0bHhtbTdHV1BycWlFQkY4WkcyNzFtSW5BS19ra3N6UGZXQXk5Z04zQzJiVFE4blJCalY1Um1POWpINmQwVTFlQXlBbU5JUm9pdXNSZEppZ2dSUXFwbjdwaXJfZ1R5VnFnN05qMkdBRnhqeS12Y3JGY2Z5dEtXN1dabENsUVdwVUVRemRlWmx1M1pWMktySkFEeWtsOTZfdk44bEJmbnhNaEtCNDJLVGRJYXRsVU9qemVEOF8w?oc=5)
+
+2026-12-29
+
+Fuente: [El Español](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZGVxaTRXc0dNQ1NtRWlfOUhNSjhFem9PeGRtTE1tUW1HQUFuT20wSVpDZmdFaUZUN0l5YVFVYXRZMVFvLXU2cDZkZ0lfX2tKZmZCTXF0M2tla0V2SjVXelB3Y0YwYUduWkV2UTR4WV95bElzRzlvQnhJbUdhNl9fMlRPU09pSDBDLUlWWDZXbzVpUHlQMUFWanh2VTJuNkNBbVF5N0lRQ0xKcHRlLWRMc3AzNW4xMFNPekV5dzJHZjRGZnVyZjY2clpXMjlYNEV1RGwtOHAxZGZkd9IB3wFBVV95cUxOaGFFOUxkZzVpZndsSjFRWnUzSWd6SVRjTHJUdXlKcEw1cmd0bHhtbTdHV1BycWlFQkY4WkcyNzFtSW5BS19ra3N6UGZXQXk5Z04zQzJiVFE4blJCalY1Um1POWpINmQwVTFlQXlBbU5JUm9pdXNSZEppZ2dSUXFwbjdwaXJfZ1R5VnFnN05qMkdBRnhqeS12Y3JGY2Z5dEtXN1dabENsUVdwVUVRemRlWmx1M1pWMktySkFEeWtsOTZfdk44bEJmbnhNaEtCNDJLVGRJYXRsVU9qemVEOF8w?oc=5)
+
+---
+
+### [Los tres motivos que confirman que el invierno es la mejor época para tratar las varices](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXZfbWR0UFprdWw0Z2V6cU53d0J6S2lUTWV4a1ljelV4LXVGdEllRG1RSmxjMWpSUkRCOEZCdEVNandVWEU5UVdwN2ViSFN3akZQcHB0UnJJbU4zYjl4cEQzMnA4dUpXbEdZRFUwUnFNM3BpR3pkbEh0QVpMdWJRSC1nWUtjVjBpR3NQQ01Fd2NwbzUwZ3o4a2Q2cW1DUWNsNDk3T9IBqgFBVV95cUxPSE44ZXlSTXp3bzc1TWdvYi1DbE5xbjJJWlFWRDJ1NVM1ekRhWW51V2M2bUNKNndFT2lMWDVjVXh1UWl6cVhBS0l2dFZUTnlPclpxU18ySjNCcUFlQ0l1eUFLS2w2Y1lCQzgyTVg4Ul9qWm5waC04QW4yVWtXd21SUzdZaHdCSlBJaV9NdFFPeVM0WXdqVTRNWk9pTlVCZXFaUDNjTUtwYXlXUQ?oc=5)
+
+2026-12-28
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdXZfbWR0UFprdWw0Z2V6cU53d0J6S2lUTWV4a1ljelV4LXVGdEllRG1RSmxjMWpSUkRCOEZCdEVNandVWEU5UVdwN2ViSFN3akZQcHB0UnJJbU4zYjl4cEQzMnA4dUpXbEdZRFUwUnFNM3BpR3pkbEh0QVpMdWJRSC1nWUtjVjBpR3NQQ01Fd2NwbzUwZ3o4a2Q2cW1DUWNsNDk3T9IBqgFBVV95cUxPSE44ZXlSTXp3bzc1TWdvYi1DbE5xbjJJWlFWRDJ1NVM1ekRhWW51V2M2bUNKNndFT2lMWDVjVXh1UWl6cVhBS0l2dFZUTnlPclpxU18ySjNCcUFlQ0l1eUFLS2w2Y1lCQzgyTVg4Ul9qWm5waC04QW4yVWtXd21SUzdZaHdCSlBJaV9NdFFPeVM0WXdqVTRNWk9pTlVCZXFaUDNjTUtwYXlXUQ?oc=5)
+
+---
 
 ### [Dr. Fernando Longo: "Las varices son ingratas". - Cadena del Mar](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYy1Ec3REa2V3SGJVMEJULS1mZ0F5dWlqVTlqNF94N1ZMLTFURGQ5dXdsa1NNbmluMXY2VFRfYWZrbE9RY29kZTFtVF9UQ1F6MzM5MW9zeklfVGMtQ1Atc1FqRFlLT1hlQktoY0NRVS1aT2VmM1hFWWIxQUVhZWNOTU1jczJfa04x?oc=5)
 

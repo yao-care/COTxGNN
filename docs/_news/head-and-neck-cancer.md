@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre tumores de cabeza y cuello (head and neck cancer)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre tumores de cabeza y cuello (head and neck cancer). 16 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre tumores de cabeza y cuello (head and neck cancer). 15 noticias, 2 medicamentos relacionados."
 permalink: /news/head-and-neck-cancer/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre tumores de cabeza y cuello (head and neck cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre tumores de cabeza y cuello (head and neck cancer)?">
-<strong>tumores de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>16 noticias</strong> y 2 medicamentos relacionados.
+<strong>tumores de cabeza y cuello (head and neck cancer)</strong> tiene actualmente <strong>15 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «tumores de cabeza y c
 </ul>
 </div>
 
-## Noticias relacionadas (16)
+## Noticias relacionadas (15)
 
 ### [Un robot permite extirpar tumores de cabeza y cuello a través de la boca sin necesidad de cirugía abierta - Antena 3 Noticias](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYnRKZWFNYXQtNVp1THR6bnJ2VnVqaG1MbWxxNTRFSEYtX2ZkQjUtNklKcVFFcWtnLVpfSGM3cWMtdGlPRzlrOGRtTkc3Q0ItQjhmQXgycDVnOWNTTEJia3ZkbHFlMEFnd1R2TVZCa2VYREt0MVRydVR0Vi0wNXRuVnVTd09WN1h3MDN5c3JrQ0l2SVBkQjJOQmRjaHRQbng0aVM3TEtudk10NG5aLWJyMDZoT1NDcDNBREtGRHM5dHpreEVFSTZuTHRRcERHbzV4bGMyTUtaNzNvTGtldkpkZ09yMXJPY1lwZ3hWVXUyc3DSAfABQVVfeXFMUGdBZ0R2aDYzSkJMR2tmTGlLN1dRd2E0Q2JmVm40QUwwME44aWRmd0pRTzh3a2RYTjFSNDZyRlFQWTBKd1dVck55djBES0JURTZFbHZnVnN6aHdaQWxoRk8zamZEazZfTWFYQWFqNUZYOEtOMUV4djRNOW84VXBJbi1fb2xFMm9QT2dmb0laTEZZLXhGVGVWclF2aUZyNGw0dDhIbFA5bTlkb1VrZkNwclRrbjR6NlBJZkpOUF9JbmpPMGpfWW4xRjBrcE1NTjd0YnM5c184ci12a0Y5Z2R1UjM5WUxseEpQWGU1MGFvVlAw?oc=5)
 
@@ -150,14 +150,6 @@ Fuente: [Universitat de València](https://news.google.com/rss/articles/CBMizgJB
 2026-12-03
 
 Fuente: [Edición Médica](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZTVhc3hFcjdWMVJJX2wycmh3NkcyU2JtMFNjcFQ2ZC1QRHpKaXliOTF6YmNIQ1hPMDZTbHFvMlUwcHFDb2kwT1hlZXhqb09YQzBVeWU5OFhBZnd1VXBkWDRrM21Ja1NGNWdncnBsV2F4OTBwLTJkSnhud1VrOUZ6dXA5WTBzcERzcU1nWXRseWtFd2VURGZPMlZoOTlMWFhzTmdockJtYS1WeDU2UThuOXk4VFlnaDBjUUpsclUxSmZ1WnlZaTNVV1QyX28xUzEzRTBHWkN4YWUzTnNsZUdTX0hjVlpoZHFmN21Ta2JCX1hMT2Q2ajY2U2dCOEUtWElaYnF4aksyczRESzdhOExET1lYd3ZBWU9yeHh1Ml9OaWlDS1lmdXNHNw?oc=5)
-
----
-
-### [Día Mundial del Cáncer de Cabeza y Cuello - Diario Norte](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NRSUFFU3pLMGE2TWdyR3JReEhNdkhXRVM4cVhOR2RSSzRpOEotcWVkOUlDbHgwNTcxSWlrLTNkNHNiQU9Vc2N2VnNxOG1Fd3k4UzF6UllPTmpROTBMVnJfMjhKemxkdUxfUFFtWjdSME5UdmtrX21jTy1XTHF0NGZjX2xpMEptQ195S2xIRQ?oc=5)
-
-2026-12-03
-
-Fuente: [Diario Norte](https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NRSUFFU3pLMGE2TWdyR3JReEhNdkhXRVM4cVhOR2RSSzRpOEotcWVkOUlDbHgwNTcxSWlrLTNkNHNiQU9Vc2N2VnNxOG1Fd3k4UzF6UllPTmpROTBMVnJfMjhKemxkdUxfUFFtWjdSME5UdmtrX21jTy1XTHF0NGZjX2xpMEptQ195S2xIRQ?oc=5)
 
 ---
 

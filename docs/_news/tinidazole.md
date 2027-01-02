@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Tinidazole?">
-<strong>Tinidazole</strong> tiene actualmente <strong>25 noticias</strong> y 10 indicaciones predichas.
+<strong>Tinidazole</strong> tiene actualmente <strong>24 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Tinidazole con las �
 <p><a href="{{ '/drugs/tinidazole/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (25)
+## Noticias relacionadas (24)
 
 ### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
 
@@ -281,16 +281,6 @@ Fuente: [Universidad Distrital Francisco José de Caldas](https://news.google.co
 <span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
 
 Fuente: [La Crónica de Hoy](https://news.google.com/rss/articles/CBMinAFBVV95cUxObVA5RGhtYTJ6NTg3VFRJclFxdUdQRy1uaGYxSGxScWpjTGNIbGlZeUFUazhfZmQ4TDJRdmVDczRGYTY5czhad1ZDOFF0V0IyajBINTNsRnBzZlliTzRHZV9TYXB6ZjBCbjNLUnBlZTNPUUhnbkdHNkZaek9TQng3MHlwbDl4M2wyUVBNZmhmajFiZkNWVnk0UXgwaFY?oc=5)
-
----
-
-### [Todavía podemos poner fin al sida en 2030 - El Peruano](https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhfQlBuTldrbzNPTl9MeGFTdHVTR25xQjRrRW1kYklCTTNxNFdNb3ViOHdjZDlBYkh5UjNSODc4LXFJRER6RlFneEVIblZLUG05MVJVdGNveDF3Ym84R19tSl9nN3dVcGVMVGhEZzlzVXpWeTZtSDQxMGQzbXBFdzNlZw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sida</span>
-
-<span class="news-basis">Relación: “sida” → indicación predicha «AIDS» (L5)</span>
-
-Fuente: [El Peruano](https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhfQlBuTldrbzNPTl9MeGFTdHVTR25xQjRrRW1kYklCTTNxNFdNb3ViOHdjZDlBYkh5UjNSODc4LXFJRER6RlFneEVIblZLUG05MVJVdGNveDF3Ym84R19tSl9nN3dVcGVMVGhEZzlzVXpWeTZtSDQxMGQzbXBFdzNlZw?oc=5)
 
 ---
 

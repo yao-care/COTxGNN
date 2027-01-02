@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Cilastatin. 9 indicaciones predichas."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Cilastatin
@@ -42,6 +42,16 @@ Esta página combina las indicaciones predichas por IA para Cilastatin con las �
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Un pitogüé rescatado en Alberdi necesita ayuda para superar una bronquitis y quemaduras - La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Bronquitis</span>
+
+<span class="news-basis">Relación: “Bronquitis” → indicación predicha «Bronquitis (bronchitis)» (L5)</span>
+
+Fuente: [La Nación](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSDZ5cTg0NEFrc0Y5Z0hpVHdZYno0SXR5R0JXTDBXR3o3RHZQZVE2V0R3OTZJVjJBNlp2QjI5Y2NSaXNmMm9tVGJDSnpKY3BNc1FkS3pNcG01YUFpclg5N3RpUVBPakhwZHlFVTd3M2tDblNyNlBMWWlxRzNMVEl4Y253ak1fYWNKTHhTc25ZLWVLS29zUFNEZ2h5aHFTaDRaeW1zTUJfeG1TLUN6ajZYS0dzeEg4SUlkdU90S0NmLVJGbWdVTWVlRVVlcXA?oc=5)
+
+---
 
 ### [La sinusitis aguda provoca protrusión ocular; un niño de 14 años necesita cirugía de urgencia.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHR6cWJ3Tzg3TzU2WDQ4aGlVRHZsVWhGeUpOVms3eE9Ib00zNWlLd29oYTVvek5Lb2FUTkJPal95S09kLXJyRS0zU1NaVHVMZjJPTHEzQjZpcS0yT2ZQbmZvQzZWaWdJZ1VmRlRuYTB2UUhnQnB3SWlXbUdidWlLcmZPSTd5ZFJRcHpjNElLYzlsZ2VtRUVB?oc=5)
 
@@ -530,16 +540,6 @@ Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiugFBVV95c
 <span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [www.adn40.mx](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmZydFE1WExGc29RSm1HUEhoUng3OEVuMnpwNDdUc3ZKT1MxWkhKWDRBaURKQktsQ1pkWW9rTUV6c2d2ZV9EQmE2U3RkT2JmR0htMi1fS2JFYUMtc0lkc29JMTNfTmdaOGRQS1luUUE2SEpMVDJXN3U1ZEZBbFpNVXJYMXlvX1ZVV0ZUdTk0cVJ6dWlyYmIteWhQVmVsOVZ1ZGRRQkJJbERhZS00R3M2RV9Eb0VyYWtmcTMtdFc1aDRlY2t5MUZ0eEtDU2g5QTQyellqMUNRX3pTNENoTF84VXhFMWlpMTgw?oc=5)
-
----
-
-### [Amplían a más productos y marcas la alerta por salmonela en huevos de gallina - Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [Crónica Balear](https://news.google.com/rss/articles/CBMixgFBVV95cUxOM0U2SktyRjRPNjBOekxfOTBjdE5pT3dCbWZxclFJeDhkcXhfRXpGbmFtaWktbXNkZlFQNG5iQXZEOFVBQV9jV2Y1SmlQYk9sa194RmViOGh4OEh3dGpHY1BMVXlMTjc0WS1JWTBKbDdTRG9ZVHh6VW9hSHlzTGtOSUt1am5KemhValdsclFPa0l2UEo1WUdSX1RGYkZsTUtrcjNjcGRpbERsMkJxbnBXTHoxYnFsNm4yTVpWUGVwY1NIVHpjNUE?oc=5)
 
 ---
 

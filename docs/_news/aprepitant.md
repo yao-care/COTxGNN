@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Aprepitant?">
-<strong>Aprepitant</strong> tiene actualmente <strong>39 noticias</strong> y 10 indicaciones predichas.
+<strong>Aprepitant</strong> tiene actualmente <strong>38 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Aprepitant con las �
 <p><a href="{{ '/drugs/aprepitant/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (39)
+## Noticias relacionadas (38)
 
 ### [Un estudio identificó 10 proteínas en sangre que podrían anticipar el riesgo de hipertensión pulmonar](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTJKWlRlTGxwN2d3cE10OVpuUW9mbUVSNGozUUhLQk5tX0k4VVl6eVFqYmVmNUFHaFp3dnJnSDNVbDRiZXcyZlhjd2VLbXQtdVpkX2NpZEY1NUhBdW9yRk9xbVIyQ21fd2Y4Y1BJMUo5REw1cXZBSmk0ejI0ZjZEYW5YbHN5cWJDdGxWOGV3SW9RdUN6ZHZEallKSW1nVnlpTHA1NkdLSDdJeWFuNFVKNjVxbk5Xa25jUW1QVHg2eFlFRlNNUEhiOERUOWl4ZzUwZGdMMFVHdXlYSjN3bzhXWUEwY08zd9IBgAJBVV95cUxPVUtGeXZ6NWRjS3gxbUQ5OHlmdG0xbkZyZ3RzZm5UTVZCa3ZORVFRNWYwaTNKcmZNSTl3Z2ZJQ29Dd05ldDFoS0IzaU1SVTJxTE9uM2s4XzZQWC13ZHpVRk5MYmVGcVNnRFJLNUl5V282N3lfdm80c2VfblZYWmRUODd3NlR3R21LaTMzMTBnVnVURDQ3Tjk5UUl5YzhPOFRYSlEyQ2VWdmpRa1ZFNEYtbE9NS2lrRlN5TUdyVm1qa0JWVTF1UUJhdlVTLUEtY0t4bjkwRU11cmp1YS1iNXRtWjZCdGdYSk5laHhpMWlrYXh5M2oxUlV2UGE3SlUxbDZa?oc=5)
 
@@ -421,16 +421,6 @@ Fuente: [Los Andes](https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ0JBeDB
 <span class="news-basis">Relación: “Lepra” → indicación predicha «Lepra (leprosy)» (L5)</span>
 
 Fuente: [MDZ Online](https://news.google.com/rss/articles/CBMihgJBVV95cUxPM2kyTXNYVkJnR0JJNTJoVC1qWTFJZ1hiOElTbDU1dXh1X3diU1N6SlY5eGVZRXNBNnBHb2RUeHRoVlBOSUE1NGZlRkRnUnVyWWdwX2diTFBzN2tTWl9IeE5nNUpLMnc0cy02N2dDTHJHNFVaTXQtV2ZDMzdEd3JNM0RTdHVBMmcwbElFcHNEaHU3Tl9XWGhRUTNISGRuMkJIdEl1R0JZaFVWT0R0ckwzbHRXY25IV1dNalRfYlpMMUpZSk00MFQ1Z2o0aHl1LTE4VDM2WDRNTjUyN1ZhTEhFaDlDVVRCVk1lUkRVb2R2RnZ3OXF3NEpWNjM1VUo0X21TUnFuS1p3?oc=5)
-
----
-
-### [Cereno Scientific obtiene luz verde en Argentina para su ensayo de fase 2b contra la hipertensión pulmonar - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “Hipertensión pulmonar” → indicación predicha «Hipertensión pulmonar (pulmonary hypertension)» (L5)</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
 
 ---
 

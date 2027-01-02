@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Phenol. 8 indicaciones predichas."
 permalink: /news/phenol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Phenol
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Phenol?">
-<strong>Phenol</strong> tiene actualmente <strong>19 noticias</strong> y 8 indicaciones predichas.
+<strong>Phenol</strong> tiene actualmente <strong>18 noticias</strong> y 8 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Esta página combina las indicaciones predichas por IA para Phenol con las últi
 <p><a href="{{ '/drugs/phenol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (18)
 
 ### [Ensayo de Oculis para el ojo seco no logra su objetivo principal - Investing.com España](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTDA5RXVNc0dpYXA4dEVFR204WVRTOHdUZzFRRkN5Nk53Mkp6Wi13aGZnVGY0SDJpLXEybUhKZXV6YU9ydG12TXRmNXotam9QYWdHUjdaNUtyUklMSWpmZGV6WXY3SWxlcTRUdDlpT2xUbFkwUmJacG9JeWh3LXZuZFFsMHdaek5CTVB0Z1F4R0ZTOE9xNDFOb0dGUzl2bzhPRHo2RGk5M1hwWng4ajN5WFVtNUxLemI2clBydg?oc=5)
 
@@ -219,16 +219,6 @@ Fuente: [SAVALnet](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JjZFRz
 <span class="news-basis">Relación: “ojo seco” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
 
 Fuente: [Billie Parker Noticias](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzVqOEpmQWhyaDI1SWRybHdCb0pETjNQMVJKaHJqSjgtSHNVeG1Qa0V4eUdPQlZ4WTRiYWdieVBlU0ZsVllnN0wzMFZLS0xDbHZNcUNWYmxSN3NBRG0weExvVlpnR0FfU3d1ejF3ejlsb3B6SnBvWFFrTlJPNEZRY0kzbkdsTlFZRXB2TDRTNjhJQnRkcW9OTkhMTEczR21INTd1RkkxYnJwRmVZWkE?oc=5)
-
----
-
-### [Manos frías, pero también sequedad ocular y lesiones en la superficie del ojo: oftalmólogos alertan de los efectos del frío y nieve](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">sequedad ocular</span>
-
-<span class="news-basis">Relación: “sequedad ocular” → indicación predicha «Síndrome de ojo seco (dry eye syndrome)» (L5)</span>
-
-Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYW01TTJJU1IxVmZSZWpkSzdSYzdLQWc1VFlscFpBRGtGZVotc2xfWW1VX3JzbzN6TlBJT0NzbHVia0E5bFhZUnJGeWhKSnFESkRLUGowaWhmdlZEMUZsNHBjMzBWaWxWT2E1QVdLUWJqQ0JZeWhIV2pwRmdqbThMSTBwREVHaVhxUHFuZ2VfYzRkd0xHS0h5NHFhTWMya0NuLWRyVzJEZmFjbDk0Zzl3Z3d4MncyZWxRLW9qM0VqNndDS3lDekpBVWZVcklXcG0tbG9tdjFmTm5xYjdKS08wUHEzelc1RmNjdWd1VW4zazdrVU16elBVV1dBUUE?oc=5)
 
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Noticias sobre esquizofrenia (schizophrenia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre esquizofrenia (schizophrenia). 9 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre esquizofrenia (schizophrenia). 8 noticias, 3 medicamentos relacionados."
 permalink: /news/schizophrenia/
 last_modified_at: 2027-01-02
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre esquizofrenia (schizophrenia)?">
-<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
+<strong>esquizofrenia (schizophrenia)</strong> tiene actualmente <strong>8 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página reúne las últimas noticias de salud sobre «esquizofrenia» y enu
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (8)
 
 ### [Danza mostró "foto" del Vilardebó: 50% de internos vivía en la calle, 38% fueron derivados por la Justicia y 35% estuvo preso; la mitad tiene esquizofrenia - El Observador](https://news.google.com/rss/articles/CBMilgJBVV95cUxONFRubFNoZDdHNjQybzEzWmhuVjJvemhmNDY1c25UZkY3SENQSjJpcGI2SjVObmo5b2hHMm5aTmNMY3RPbFdJajdKVmxPZVBXZXNud1E3MURRWVpJOHhrZ2Jxc3JqQXppWGtVS0duM05jNGFseGdmN1NfVHE0cC1uMXB6VV9XYThrNl9XUUV1N0d6RUh0Xy1NMi1wOGdhVTJTRk9kRU1KNVB1bzNuZ29JOVdtb2FJNXVhZzh5WDRvbGh3LW1lWlRaRk1DMG9oTURxQ3NNVVBLdElSMGFTN1cyQkpJOWU3Q3loamRJN09xYlJCR01weFh4cDhtTDlrU2JpTlowZ3JyTXZ5b2FuZDd5dGRrVzN3QdIBmwJBVV95cUxQNmpZRTh0NVFiV0RkcHpseUZRaWNWLUxUZzZLSHkySFNjMXM4Zko2c2tDMFRhT25vVkZpTDhINWlwbkpzUVI2TmZJeU82eF9TaTJzUzM4YkdFLXBkMjIyd1ozYXZZV0xBTVAzMzlWQWx3ZU5uU0JydHcwbDlFd0t2Ui1KbjR4WUYydS1vWWllT2xHZWszYVRhRmhJelM2eHZuYnBoNlFlcXMxQnpaT3F1d0l6TTN6a1NSbFZadlBXNDZSR0VJU1BZSVo3UkVFa3FQR2Y3YnB6eWtYS2pjblJmQXkwcVVycXlpVXNlTzJvT0xab0ZPbHBpemtvQjY2dEYwSnloTEpMaERIQktGeGV0cEQ0dlVwdk8yUVp3?oc=5)
 
@@ -95,14 +95,6 @@ Fuente: [El Correo](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNF8zNjd
 2026-12-04
 
 Fuente: [La Razón](https://news.google.com/rss/articles/CBMitAJBVV95cUxNbHF3SjNmS0Q0QTZYXy03cUM2Y1NPR21YdV8xSEJXQU1zcUtFNEowRS1vSWhBY1l2ZXBNNjhjejJ0djNhQ2phNnMxck9HS20tMFQtLXl0MTlTRV80a3htWE5ILWdMWGVVSWtUM3lGal9KdUJDMVg2ZFE2RUZGUHhJTU83SEYtRXdyQndiSXFYUnRzZHVjT1hDblRxa2ExQnNrRTJCYjF2eGp2WEtjQWtsaXpaa0dIODNCS003Y3BWOF9obm1zem9aUDNTQW05TTFsOHJDOG54MGVvd2xvMWo3SE9rSHdQUzlxU2ZnbVVwLUNncjNlWURKdWV4N01yS0dkNHlSbmd6WnpseUJlMms5YWJDSE9DZ3ZEQW5ZRVYwTzl4WVJsMzlUTUNIQ0FNS2w1dnYzSw?oc=5)
-
----
-
-### [Un trabajador al que el INSS y el juzgado negaron la incapacidad acaba logrando la gran incapacidad por esquizofrenia: "Necesitaba supervisión para asearse, cuidarse y tomar la medicación"](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5)
-
-2026-12-03
-
-Fuente: [Expansión](https://news.google.com/rss/articles/CBMirgJBVV95cUxQT3I2eDRQbU5kQ2xRZXhtVjZ2VzRaYWRpRkJyeFVsQ0RFRUx5SF9pWXNmNkhEUzh6SVZXN2lJdEhNaXZWeGVXQXRLX3d5Q1VJaUJFbzFNc2dCOXI2Nngyc3hSdU5FZTkwcXo4UzJmTHE3NG9tcFhfMWRGTVFLMVkwdDg1NFktdUl1WXREcTFsSlE5Y2lwTEpFdjlBQjB1OWFaVkNfV3dMYWpVMzJMclhJSnltVGEzUExqUkF6SEhzeXl6X2ZiVzVRTERrbzNuQVI2Tl9PcjZDYUtRSzRuWG5jdlg5c1JROGdjWUQ1T1podEZXcm5HRFNEN1R1M3pTUlR5T2hfQ3N0YUVXdEVHWGlBczc5V2ZGRDNUbWlPR2N1RGFXSDl5Qmh5LTZ5NFhZd9IBrgJBVV95cUxPbEFfbTR2TEY5VVVTWWVhUkpvejZTd0ZoNVROWFJXXzExcnpoUXlsZDZGV3p2NnRiYmN3MVRWbzA2M3pLZEFya29MY0F4SDJUSTNTSE5BZEVVeXlpM2dtQzR2cE96bzdsRDl0Ui1nTzdic1VFX3hMcnNtZ0dBd1hBal91VWtwRk11c1FlQUpmR2NNRWJrUUJUR3M2bmk1SlBaUnBQeVR2blpLLVRXOWYtNHc1RUV6Ykd3bkZyVzFXXzlxOFFkLUE2ZEFyc3NkYXZrUVUtd0xWQWtaNEIxell6Rlh3c1JUNkxNTV92R3RZZTFaUzZaTDZmaHRoSmNxSUJDSklua0lpNXIxNG1zN2dadUROa1E4T2JCTl9jaWdWUnZVU25SZEljdHRKYkRnQQ?oc=5)
 
 ---
 

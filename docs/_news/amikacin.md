@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Amikacin. 10 indicaciones predichas."
 permalink: /news/amikacin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Amikacin?">
-<strong>Amikacin</strong> tiene actualmente <strong>47 noticias</strong> y 10 indicaciones predichas.
+<strong>Amikacin</strong> tiene actualmente <strong>46 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ Esta página combina las indicaciones predichas por IA para Amikacin con las úl
 <li>Queratoconjuntivitis epitelial punteada (punctate epithelial keratoconjunctivitis)</li>
 <li class="indication-matched">typhoid fever<span class="indication-tag">📰 fiebre tifoidea</span></li>
 <li>Epiglotitis (epiglottitis)</li>
-<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonela</span></li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonelosis</span></li>
 <li>Analbuminemia congénita (congenital analbuminemia)</li>
 <li>Hiperamilasemia (hyperamylasemia)</li>
 <li>síndrome de hiperviscosidad policlonal (polyclonal hyperviscosity syndrome)</li>
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Amikacin con las úl
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (47)
+## Noticias relacionadas (46)
 
 ### [Detectan salmonela en carne molida de 27 capitales de México - Quinta Fuerza](https://news.google.com/rss/articles/CBMiekFVX3lxTE1WcmR4ekhpVlN3aE1KdmVhX3JWYk9fc1JoenU0UUVlREtYcXJ6ZElHa1ZjaHBuUjc0ejVkMWZVZ1NtMDdxc2YxQk00YXFfS0lzckI3MVQ1TV92RWZ4RF9ZbjFiUzdGX2JtX0ZjM1NxMEI5THYwbFRDYV93?oc=5)
 
@@ -501,16 +501,6 @@ Fuente: [Aries On Line](https://news.google.com/rss/articles/CBMirAFBVV95cUxOQlB
 <span class="news-basis">Relación: “salmonelosis” → indicación predicha «salmonellosis» (L5)</span>
 
 Fuente: [Gobierno de la Provincia de Salta, Argentina](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY3hXZllOZXFHa1V3ckVYYVJEQVcxbUJ0TXNFbXRKWV9RRTZPSDlzYV9ocURPcXZxaVZmSFN0Tm90YWRzUExxUXBqZXNCY1VwcFpPbWRuMG4zY21Dc01XaG9DYllwYmdlUU80MmhkZzM4WEFOTVNNaFJsWWRIbkxzNWhKWENFMzR0d0lUR2Q4QS1FQkRLR1YtREg3cUNoSjIzdWtvMzJJTk1TQUc1QXhDa01JRDlOeDlLSmJfNjE1ZEZzM2s?oc=5)
-
----
-
-### [¿Puede el agua transmitir salmonela? Un estudio investiga una variante emergente de la bacteria en Europa - El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">salmonela</span>
-
-<span class="news-basis">Relación: “salmonela” → indicación predicha «salmonellosis» (L5)</span>
-
-Fuente: [El Confidencial](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUhuMC1GNWZkZTN4OFJNLXN3cmFzT1FDYWRLUU0tbVhESFdVZmY5R1VfdzV2eXlkQTZXODZoOXAwRktMYjItbkctQnBJTkM5Ni1iTzBLaGQ1dFpGamdHOVNnLXdoUm81UWJ2TTM4WmkxN0lPLWJxTEo3WkV6TGcwV2NyNVFnMVlJa2xodTdwOV9mSHNpdlZaX2dlVXFQU3BLTWRkcnFpaw?oc=5)
 
 ---
 

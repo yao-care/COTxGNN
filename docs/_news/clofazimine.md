@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Clofazimine. 3 indicaciones predichas."
 permalink: /news/clofazimine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Clofazimine?">
-<strong>Clofazimine</strong> tiene actualmente <strong>24 noticias</strong> y 3 indicaciones predichas.
+<strong>Clofazimine</strong> tiene actualmente <strong>25 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Clofazimine con las 
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
 
 ### [Distrito descarta transmisión de malaria en Santa Marta - hoy diario del magdalena](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29pVmdQV2dGd0NQMjNTNjg0LUJwTUtfSlFuS2UtYnFxTjZmTGctZkd3NEJWdXZGX2loUzNIemFCcTdHVE5nVGQtVlFPMkZPX1k2OEZPemZxaXhWV2h1SGNNSGJMYmx4M2h5Zm9YNG9XTjhBUWdqam9FUWZZbGVIeTd2ZzdsQmlEYWtyY0szdTlkRDVBTWlBTU9aX2tFOGt5bDBLY2R6bXZFSEpHcTl3?oc=5)
 
@@ -54,6 +54,16 @@ Fuente: [hoy diario del magdalena](https://news.google.com/rss/articles/CBMirwFB
 <span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
 
 Fuente: [EL INFORMADOR - Santa Marta, Colombia](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTHVVejY0MktVcjR0M3ZnSnNxUVRnRUk5ZWZSWnVfNFFST25GNkN4c0ZRbmhqMjN6NjVsQkRfazVKUUx3bUtabXlOa1RvNkhSaE1BTHB2UGdJRFlYcGs0QVIxaWNKTm1XS3I4cEdnT2pic3plSE1wT0pQQUkxbHhjYU83LTRTTGxFVGxidmUxYTVjLUpVakl2M1VCd013MVFqVjBWWk9tb0liekZKNFd1X2ZZaWVDR0xsQ2NHMm0yanBUTldGSDI1MXhLODBlY2pfSXJVVm5MU0pqcjVmT3NobDZGUGJMMzZOdHlacg?oc=5)
+
+---
+
+### [SEDES REPORTA 1.200 CASOS DE MALARIA Y 700 DE CHIKUNGUNYA EN EL NORTE PACEÑO - El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
+
+2026-12-30 <span class="news-indication-tag">malaria</span>
+
+<span class="news-basis">Relación: “malaria” → indicación predicha «malaria» (L5)</span>
+
+Fuente: [El Alteño](https://news.google.com/rss/articles/CBMivgFBVV95cUxQaXNpb2lNVXk3cFJvUHpHWUlkaElYdzRYOVl0OWNPd2dWdDB5ZHREMDRVVkExck1PWXhhVW52S2xuVTJLdDk2ZVpCbzJoa2Q4VDQ1ZlE2T3FPajhhSFZKeXdNbmlvRE5yb1ItQ0N4N2pWbDR6UFdVczJwdWNEdWhyOEJVUTduODJHWldObHItb0JDSVVUaUhBMzZmNnlwZTgyQ2hqWU5sMXlNWUtWeGd5ZFRGaWY0ZW1PQWV5WWlB?oc=5)
 
 ---
 

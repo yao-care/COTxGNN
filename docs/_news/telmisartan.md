@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Telmisartan?">
-<strong>Telmisartan</strong> tiene actualmente <strong>45 noticias</strong> y 9 indicaciones predichas.
+<strong>Telmisartan</strong> tiene actualmente <strong>41 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Esta página combina las indicaciones predichas por IA para Telmisartan con las 
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (45)
+## Noticias relacionadas (41)
+
+### [Aviso urgente de Sanidad por problemas con un medicamento para la hipertensión: desabastecimiento durante 6...](https://news.google.com/rss/articles/CBMixAFBVV95cUxQenNUaU43Zk95RE1FYWJzN0ZpTFBZRlRab2ltM3hlZlhtbEFOSGV5dF9DWFJFYXl0SkxhM24xNjdqNjhkTTNoRlFQeTdjZHpHeURlN1Raa0hHbDhzTGdYbUZOaTN2bXI4TDg0ZmJYTlpXdEkxT3ZwaWVzN3RsbEQ2azFiMlFodUxId2wxNllXemxIZko1bDUwbmYzXzNBMV9SLThGWDhmNDdyOGFic1ltZXpWNk8zRy1STlNWRG1BaFNvUmhI0gHKAUFVX3lxTE5URE1zVEs3SmFqcXVnT01ZRFVfTjN1TC1DSEFScUY1QVFDZXNFd0h2NE1IZTZDVy0wWFRkVlVhOXdIemplVm5rNUczbDNydGFpamYyR1VuNHdkV08xY1ZLdnd6NnpnYUNUR29fWHQxN1hFNlNVSWUwNkMtejVnMFZ0cWtETTJlMjluR2hfRXZxNXd2X3RvNzBMallQMFFQWUt5dWdMX2xiUDM0ZHYxRk4tOXViOW4xZFlRQ0ZYa2xQMzZxNDE1a1NFYkE?oc=5)
+
+2027-01-02 <span class="news-indication-tag">hipertensión</span>
+
+<span class="news-basis">Relación: “hipertensión” → indicación original</span>
+
+Fuente: [OkDiario](https://news.google.com/rss/articles/CBMixAFBVV95cUxQenNUaU43Zk95RE1FYWJzN0ZpTFBZRlRab2ltM3hlZlhtbEFOSGV5dF9DWFJFYXl0SkxhM24xNjdqNjhkTTNoRlFQeTdjZHpHeURlN1Raa0hHbDhzTGdYbUZOaTN2bXI4TDg0ZmJYTlpXdEkxT3ZwaWVzN3RsbEQ2azFiMlFodUxId2wxNllXemxIZko1bDUwbmYzXzNBMV9SLThGWDhmNDdyOGFic1ltZXpWNk8zRy1STlNWRG1BaFNvUmhI0gHKAUFVX3lxTE5URE1zVEs3SmFqcXVnT01ZRFVfTjN1TC1DSEFScUY1QVFDZXNFd0h2NE1IZTZDVy0wWFRkVlVhOXdIemplVm5rNUczbDNydGFpamYyR1VuNHdkV08xY1ZLdnd6NnpnYUNUR29fWHQxN1hFNlNVSWUwNkMtejVnMFZ0cWtETTJlMjluR2hfRXZxNXd2X3RvNzBMallQMFFQWUt5dWdMX2xiUDM0ZHYxRk4tOXViOW4xZFlRQ0ZYa2xQMzZxNDE1a1NFYkE?oc=5)
+
+---
 
 ### [Hipertensión posparto: cuándo aparece, cómo vigilarla y qué fármacos usar según una revisión de 116 estudios](https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkZZM2c4Q0dtT2wxUUREeDNRSXVoaUV4Z1h6WTFSbUZETy0zZ0ZQNGJEVlR3N0xFWmNhcktGaFk0VGV4UXRXUkM2QjVmd00tcThBN2tLVzVWbHVpcGE2ZGxtMGNYWlhsVnFwUS1FbTZOcExQRE9hWDBkNUU1djNTV3J5Yng1NTNOSWxXTzB6QkRIYnBkejYya1gxb0F3WjZRc090a2daMA?oc=5)
 
@@ -440,56 +450,6 @@ Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTnNwTn
 <span class="news-basis">Relación: “hipertensión” → indicación original</span>
 
 Fuente: [Diario Extra](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTdJN0g0RXhRdUFyTnVqRm03TXpKa1d4bDU0ZWhFeXA0V2NEZ0k2ZlZpWWc2c0V3WkVBRXpkbUdSR1F3anNtNWpyOUNlYkFMRFRjVkVRcDR2emxMdHZTOC0zRkhnLVFKd003Mm5SX29USXdzQ3pVRFlwbndHOUs5MEdsVDA1a0NYSTlPNWVUNjdOeDh0YjV2dUJVc21BT21UX05pcHpxdmhLeVZMU3VsZkJkRnpiRlg4cFE0eHZzUzB3UdIBxwFBVV95cUxQeGJHODNPNW5pVlV2TmxacHRDMkdfWDdZTWhOOXNCM0JwaGFxVkZlcUZaVE5NLTYyV05aUHljZGpjMjRJQjBOTmxGX2t2RTljYU1EOHBkYTBsaFJzR0xsVW51eGIyOTdVanVxenlpSUVzS3d4ckIzVTk4MmZJZGNoMU9ybWlQR3pOYUZjQk5BMjBXU0FaNVRsTU14VVM2QzJXUTMyeHFkcS1mSHZxMGpDY3BqSjNqaDU3X1kwbjdDTEdHTkNLMy1R?oc=5)
-
----
-
-### [La brutal llave que ha provocado la muerte de un luchador de 33 años en las MMA por hemorragia cerebral](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Telecinco](https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTF4TVRRRS1KUkIwaHNKS01MTnJOTExJd0JnVzhjRkx0M1lDVjNoejh6dDlLSU5WZDBROHQ5VzJ4dFkza2FiUGZPSll3dU1mY0hJODRlSGlQMTIxWkpXQkZxaHE4T016dEpKSV9JLTU2Ym5ScmV5OFUwd3pqQVhrRW1VbmI0YWhOQVAtNjdzLXNsX3RIdlJjbXZ0UDRGUnFtR1QwTE0tQmlzZDMzdnQ0Um1HeEZEN2kwRGc?oc=5)
-
----
-
-### [José Juan Carrasco: de una hemorragia cerebral a Ingeniería en la UPCT - Cartagena Diario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Cartagena Diario](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXd2eTEzYjVVcE1OY2E0SXVaajJ2dF92Z1RHWGxjS3dsc29iSFpYYWJuaWlPYV9ocmZJMUotN18zbFNQdjFyUWF0UDhudktjYXB1cWkwZUhUTUtsMnluQkZuR3c1TmIzNlpqOGlzVnlOanFaOFo4dWhYcEdZdzRJTGYydmFNOFdfenRvcXEwdWtiZDRIYTVJeFVEZTl6Xy1FZkpjVGRXMUxISDQ?oc=5)
-
----
-
-### [De once días en coma por una hemorragia cerebral a estudiar Ingeniería Mecánica - Universidad Politécnica de Cartagena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Universidad Politécnica de Cartagena](https://news.google.com/rss/articles/CBMivAFBVV95cUxNT096R3IzYVBCamJ0eFd4dzZoVlA0S3ROQllGZzh6RGdpTGJqZlNwNXFveDZRTlRPUWp2RENGTFowbFQ4TEthYmJkcERBcC1oVHdHWl9kaVI2SGVBTlROdTRhMDJlLU9PTlVXQ1U2QnQ1enV2c0MtRWJQbjV4dTNpZkQtcC15U2lzRWpOOVdpQVo2cTB5Z0tKbVkzMGRLcEdNMVVpR2ZVcHdMRm5FVnFtUHhXRjAya3BFSnctMg?oc=5)
-
----
-
-### [Mario Alonso Puig: "No nos cuidamos porque pensamos que el infarto y la hemorragia cerebral siempre le dan al otro"](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU91dDZwdFRMNGdYQUZkUml3UkVsLXhEVUNrUDRFcmF1RFlPS2kxbEQzZGJ5NnJBd2VXem1zWFc2bXM0dXl5RkYxUG9fUkMwQnhRdXNzVkRKZ3ZDX2k4b3ZCSEd1a182RGs3YmJpOVdmRU1RQjdSQndCR3VUSzNGbkFwUWtZX0RaZjR2VnNnZjc5VjBYWGROQ2tTWWV4MW1wVWczNmpHTGp3ZVNYV0YtdXVpM0tWdUxTQUpvd05QUXR1LWFHUnpvUjR1aVNEcmpDbNIB2gFBVV95cUxQREpUWElPb1RyQVk1Q2E4a0hORTR6UmxfY2U3MmVHQ2tCZ2RCaFplV29RQV9BMEhEVEVRSTNWdlRuaVppZzhCbkI2a0Rrak5fNzdURlZ1bzlOdmM2dkxaakR6ejFJZ3g2RXJhSHRyMllqUGliU1RuUFdyOGJCTDA0eWJGaGxLR041WDF0X205VDhHVWwyVVZLYTdJam04ZTBtU3FQbXdFMFVlakxVMVRtRWFCU08tdTBYclZkZnMtQWJYejlfYWU1MVpYTDR5SmlHa3lqNG9EU2Nxdw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hemorragia cerebral</span>
-
-<span class="news-basis">Relación: “hemorragia cerebral” → indicación predicha «intracerebral hemorrhage» (L5)</span>
-
-Fuente: [Vitónica](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZDRmSU91dDZwdFRMNGdYQUZkUml3UkVsLXhEVUNrUDRFcmF1RFlPS2kxbEQzZGJ5NnJBd2VXem1zWFc2bXM0dXl5RkYxUG9fUkMwQnhRdXNzVkRKZ3ZDX2k4b3ZCSEd1a182RGs3YmJpOVdmRU1RQjdSQndCR3VUSzNGbkFwUWtZX0RaZjR2VnNnZjc5VjBYWGROQ2tTWWV4MW1wVWczNmpHTGp3ZVNYV0YtdXVpM0tWdUxTQUpvd05QUXR1LWFHUnpvUjR1aVNEcmpDbNIB2gFBVV95cUxQREpUWElPb1RyQVk1Q2E4a0hORTR6UmxfY2U3MmVHQ2tCZ2RCaFplV29RQV9BMEhEVEVRSTNWdlRuaVppZzhCbkI2a0Rrak5fNzdURlZ1bzlOdmM2dkxaakR6ejFJZ3g2RXJhSHRyMllqUGliU1RuUFdyOGJCTDA0eWJGaGxLR041WDF0X205VDhHVWwyVVZLYTdJam04ZTBtU3FQbXdFMFVlakxVMVRtRWFCU08tdTBYclZkZnMtQWJYejlfYWU1MVpYTDR5SmlHa3lqNG9EU2Nxdw?oc=5)
-
----
-
-### [Cereno Scientific obtiene luz verde en Argentina para su ensayo de fase 2b contra la hipertensión pulmonar - MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hipertensión</span> <span class="news-indication-tag">Hipertensión pulmonar</span>
-
-<span class="news-basis">Relación: “hipertensión” → indicación original</span>
-
-Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2hTVDZiRHpwRTltYjFfY3FBN296LVBxMG91Um1UeGF1bUluakV6ZDJab1U0T25VdUtTeEZJQjBUSlEwcWNYWlZXT2oyZ0ZHNG9XVC0xaGpFWVd0TGhCZzBMT3hhbEllemRacTg4N0FCUjNZVGFJOGdZY2lmbU96N1BJdzVtb1FKTUdfN1dWSjdOY0VLeGtEQWNhQlhfMG5RdzYtNmxsMTBCOW5fVnluQTUxZmdwdERvVFk4WGkwY0JrVG1oVFRRaHVURWZSM2NCNWtDM3dLREhlejV5TTMtQWJPaFJ2VmVCU2xLTg?oc=5)
 
 ---
 

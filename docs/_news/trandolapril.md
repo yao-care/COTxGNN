@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>24 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>25 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Tobillos hinchados y corazón: una cardióloga avisa de cuándo delatan una insuficiencia cardíaca](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmdBUXNZV2lfQ2ZnaXgtNzRHWjVfVk1UV2NSMTVUM3VJd2JuWmswdWpMdlFkZl82aVA3VGpSTHo5eWEwSDEzUnRXVjA0LUFMU2YyYlRaUmcyN0dfd1dpa0F2dmZCTkVpQkhJX05QaVJzRWpSUFBnNmFZcGlYTFF6T2ZHeE5hWnc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [Qué.es](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmdBUXNZV2lfQ2ZnaXgtNzRHWjVfVk1UV2NSMTVUM3VJd2JuWmswdWpMdlFkZl82aVA3VGpSTHo5eWEwSDEzUnRXVjA0LUFMU2YyYlRaUmcyN0dfd1dpa0F2dmZCTkVpQkhJX05QaVJzRWpSUFBnNmFZcGlYTFF6T2ZHeE5hWnc?oc=5)
+
+---
 
 ### [Marta Cobo, cardióloga: "Tener los tobillos hinchados puede ser una señal de alerta por insuficiencia cardíaca si se acompaña de falta de aire o dificultad para respirar al acostarse"](https://news.google.com/rss/articles/CBMilgJBVV95cUxQTnpsOUV3cEp0TEpIZjc3Y2t3NTIxMzR5VGx6LTF0RWZOTE5hcTNEeEFIMUMtZEVJQ0tkYjN5d3lzenVZNVdvVHFSSGJsMVVuRXktcFQ0dDFTYW9JTXQzQ1VVelR3ZEc5YnpDei1MaUF1cFpReVNnMHJEd3JEbm1HT3VPYU5mTk1ielJmbXJiVXBWWWg2WnJXbG5EYmo0cUdTRkYwVmQ2LWluOGhJN1ZVUU9zRWhvSGVDTDZydmRaU0dVekVGeXJfRjVJaHJpbll2XzRETTZ0bnNNN1owQjVpMzZ3OWRzQVJ2UTc5LVlzVXhvVklpX0F4OU92azh4LTI5Z3REdmk0MFRESXMzcHU3ZlZpcE53UdIBmwJBVV95cUxNMUpZOTZYeDQxM1BrOExiWUMtdURmRjkxMDNGTlhNMTJ4WVk0ZzB6SnhGTG9CR3VYOG9fZ044dC1IaDBhcUlLcUFqNFZFNFdTNS15Vnp4VkVzUjUwdERHOVltLUQtWE8xSXRIblp0TWl4MmtycFdFVXhhUzNJTmZrNWNZTGoxNDZuXzVlWHJJX3k5eE5FSkZPOUFpZEJfZHU5NjhIZDNoeUhobHlnSXFVZV9Wd1lYVnJjRlFzaFdQb0d0ckpnYXNza0RCN0M4aGxiaF93cUVKVTJ0dVljOEZiSjFKWl9JTGI3XzEyQXVLUHN3Znd0MVZXQkhWcU1aR2NZVUY0UnotaXJKSTNFWnR1dzRZV0o2VUFpZkZV?oc=5)
 

@@ -52,6 +52,16 @@ Fuente: [Minuto60](https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmRqVVhM
 
 ---
 
+### [VPH en hombres, el virus que puede causar cáncer de ano, boca y garganta - Sociedad Noticias](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3N4NkowMW13QTRLTkd3Ni1hTkpTVXVhOEVSdU0wdDZWX2ZlZWxicXgxeGk3cXZUTDVPcm9PaWZiSjVOZHA1ZjJhQ1Zsa19tMVhZM2J3RFMtV3kzMll1enJvZnNONVZoVGZtc19KOWdUdjhtVlpmSS1SXzlRSDVvVTJFV2czTHQ5ZjJxTzVQemJkQVZWLVdqQUJrQXFZVFRRcDE0UDFGVG1YaExwMEdQSnV3?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Sociedad Noticias](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3N4NkowMW13QTRLTkd3Ni1hTkpTVXVhOEVSdU0wdDZWX2ZlZWxicXgxeGk3cXZUTDVPcm9PaWZiSjVOZHA1ZjJhQ1Zsa19tMVhZM2J3RFMtV3kzMll1enJvZnNONVZoVGZtc19KOWdUdjhtVlpmSS1SXzlRSDVvVTJFV2czTHQ5ZjJxTzVQemJkQVZWLVdqQUJrQXFZVFRRcDE0UDFGVG1YaExwMEdQSnV3?oc=5)
+
+---
+
 ### [Tratamiento del cáncer de páncreas y hepatitis B y vacunas personalizadas contra el melanoma, hitos de salud de 2026 - El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
 
 2027-01-01 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
@@ -119,6 +129,16 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AF
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [Radio Nacional](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT2diblVmY0pWQWMtbEJfZjk2RUt6enkwbkpOcDhNTlloU0ZZdU92S2prbDlxZ25LQk9NVEh5ZFlRQVg1LVRWME5HajJyY0o4S2JfYkhROElzWGI0YzE2MFhwX25sdlM2N0lTeDV5N0JVbWZ2UUlFcTdHT1o3NjJhOWEyWlFNVkxISjVOTDBBTzBlNEZVeEdHN0QxTy1oQ3VnNEIyMnA2WU83eVBKX1pmZFd6d1lUTU45X0lFWFk2amRvRTBUT3ZwMEhPVHRVSmJjdTUxc0o2WnI4d2dUYUZGWg?oc=5)
+
+---
+
+### [Detectar una bacteria silenciosa: decisivo para prevenir el cáncer de estómago en hombres mexicanos](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHk3ZzhkSTBBV0U3NXZNTlllZnd2U0VPbjBPYUlLcUJnLUE5TEhDV0RnUWJONy1QTXhESTlBdGljaE1xSEhvMHBqdFNZM3lnWnZqLVR4Z09rRjdpWnFnQUd6by1HNm5CZmRlWHdra3RyeWZKNE4zU2g5NVN6dHFwTF9NRW8xbjlxYUlJQWw0X2lUNVFfeG9YSUo0RGlWZ3lyaC1Ra21ldUp5THBwMXBZN0Y0M0JrUjRacDh5LQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">cáncer</span>
+
+<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
+
+Fuente: [Almomento.mx](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHk3ZzhkSTBBV0U3NXZNTlllZnd2U0VPbjBPYUlLcUJnLUE5TEhDV0RnUWJONy1QTXhESTlBdGljaE1xSEhvMHBqdFNZM3lnWnZqLVR4Z09rRjdpWnFnQUd6by1HNm5CZmRlWHdra3RyeWZKNE4zU2g5NVN6dHFwTF9NRW8xbjlxYUlJQWw0X2lUNVFfeG9YSUo0RGlWZ3lyaC1Ra21ldUp5THBwMXBZN0Y0M0JrUjRacDh5LQ?oc=5)
 
 ---
 
@@ -519,26 +539,6 @@ Fuente: [TENDENCIA INTERNACIONAL](https://news.google.com/rss/articles/CBMi7gFBV
 <span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
 
 Fuente: [0264Noticias](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQLTM1WkJrZ2FQM0xObVBsSjBoVUdqMUZ6T2Y5VVNmeHZaSm1xWXhPck5xT0YzdUhrVDJhamtoZXJ3Y2pUanhpSVNEcFY5Q0o4OGFpV2VSaXRENl9OdmplUmJEbWlUbVo3UllOVG9UWk1aZGd6NXpBb1A2NUtERDEwNW94M0o5NFJINUhJaFQ0eldveFZOcWdOVmc5ejhJUUEzcng0Skk5NVRpMGQ0TGZ3N1NRZTd6Tm1YTmZ4YWtORjdZcVlVSDVkOG04MzBhdlZhRmdlVkJKSHdOVjduU2laOU5GcGpVbTFkWUpBM0F1SmZ1ZmRzSkhQME1Eb9IBgAJBVV95cUxPZHd1Z0x3STBLZ2NSWUtKb0ZTSXdGaExxMTBwRDhDbHJOU2d4Ry0yMm50ckVIQURoZFg5RDF2LW5VcWVnZWlfODZBbnA1V2JySXhRTHFucV9zTWhFTGtDNHFsaXBaQ3RBNy1YM3JnUXhCMDlRWnJKZ1EzTFFMRjZtWmo4QjNyMHBQZ1NreHpaZU50UTFGdUxXSWRmZFpGTVB6UDVsa3Q4VDFfVklJMmxzN2k1dnM5Y2llN21FaXZId3hLaXRmTGpjX3NRdFROZGN6SWlxTlhTaFE0UUg2UWZQYW45cm5DeWpvRmZyYndMMVJZMHZGQ2pMVDAtV3NDMFJP?oc=5)
-
----
-
-### [Mauchis contra el cáncer dona medicamentos por S/ 1 millón a pacientes con mieloma múltiple](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">mieloma múltiple</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Serperuano](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVg0R0JEUTNzcHVQWU9YMy1OTFRieDhCTjR4aDJWTnZDWTVRbTRDRklFOUo4ZlBvNVNKc0Nhb0tUNDQ0R0QtMGtoM3JRVHlXXzdETk43ZFVLQmpkOW13d04ySzhQNWdhSk5ZZWJacXNtTDBMR0Q0eE5qeTFBRjE2TDJYbFlvTHdmS0E2SGdVM1JyTXJaSHZkaUVYamp5THVlbVJaV1RTMzRzaVNxZWhVWkdlR2sybjNVbkc4N18zWQ?oc=5)
-
----
-
-### [La vitamina D podría reducir en un 13% las muertes por cáncer, pero solo en ciertos grupos de individuos - Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
-
-2026-12-28 <span class="news-indication-tag">cáncer</span>
-
-<span class="news-basis">Relación: “cáncer” → indicación predicha «Leucemia mieloide (myeloid leukemia)» (L1)</span>
-
-Fuente: [Uruguay Al Día](https://news.google.com/rss/articles/CBMiywFBVV95cUxNdGs0U2Z6RTdJakY3em5PVmQyYWFfTU9obEt4LWhvRDNrYlVrMlJxU0JDU1RCNkFQT091LW9IZGRoOF9BeTBnTE5sc3ZOaXBwT29xemdHOHc1NDFWbUZ4YTNjS21yU3AxTV83M2d5N3ItRmE1ME9hZ0ZaX2M0S0k0YWdRYkNMRWJEMzhXbDdlMVNwM01XMUYtNFp3QjlrdHlHekRUMVVic0FTTlpKTWd2UGtDVnRiUW9WS2pOT21uNTdEc0s4am90WFdZRQ?oc=5)
 
 ---
 

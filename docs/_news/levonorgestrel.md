@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Levonorgestrel. 5 indicaciones predichas."
 permalink: /news/levonorgestrel/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Levonorgestrel
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Levonorgestrel?">
-<strong>Levonorgestrel</strong> tiene actualmente <strong>19 noticias</strong> y 5 indicaciones predichas.
+<strong>Levonorgestrel</strong> tiene actualmente <strong>23 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <p><a href="{{ '/drugs/levonorgestrel/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (19)
+## Noticias relacionadas (23)
+
+### [Una dermatóloga aclara por qué sí debés desmaquillarte para dormir: “Si no, puede favorecer los puntos negros, acné, irritación y tono apagado”](https://news.google.com/rss/articles/CBMijgJBVV95cUxNODV2ZG1GZW56QWJ2RzBseDlxUFNfWldoOWRWdmE4akNZN2I5X29OMUF1TzhvUE9mbF83bWxIcXpoVjF5QzRfRE5SMnBYVWdUOUxUYWdZUF9wMzNDaV9GWVRSREVUM25hSEFXWGktamN0QWx4RlVkYnVYUm13ZGZCSlA3LXRUSWlpck5MOTNZdkJkcTRJUjBlalhONWFjUF9IcnJrZDh2VkJoQnJlcHZzN2R1aWlnUlJNVWhXcVJ3NGFJVjdmODVKU2xjbU1JZkg3SjVuTkpYb1NKeC1DX1ByNGgzenMzRmlSa2phTmFmazhST2RzQ3pLOFFmZ2NkTU04N0VtZlQ3eVV3Q1FPSGc?oc=5)
+
+2027-01-02 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Flipr.news](https://news.google.com/rss/articles/CBMijgJBVV95cUxNODV2ZG1GZW56QWJ2RzBseDlxUFNfWldoOWRWdmE4akNZN2I5X29OMUF1TzhvUE9mbF83bWxIcXpoVjF5QzRfRE5SMnBYVWdUOUxUYWdZUF9wMzNDaV9GWVRSREVUM25hSEFXWGktamN0QWx4RlVkYnVYUm13ZGZCSlA3LXRUSWlpck5MOTNZdkJkcTRJUjBlalhONWFjUF9IcnJrZDh2VkJoQnJlcHZzN2R1aWlnUlJNVWhXcVJ3NGFJVjdmODVKU2xjbU1JZkg3SjVuTkpYb1NKeC1DX1ByNGgzenMzRmlSa2phTmFmazhST2RzQ3pLOFFmZ2NkTU04N0VtZlQ3eVV3Q1FPSGc?oc=5) · [elDiarioAR.com](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeUtOTnk4RElFVUkzWjlRRjNvcDhfVXVlemtiYkRRUkxoV1Ffd21QV2VHR1VsNGpJZ211TDYxTnFhNlZSLVh2Z0x3b2xRQmhkMFE5Z0JDYW9kc1lGSkZvbHJwRGZobHV1VERzbzkxbmhVTDR1djBzOTMxcmUwbkwzM1RhdExUNmNNZF9DZXNLanB3dUc4emxaSEw5U2Q2LXRYb0FLWWlhWEtJWUFpZTJ0MVBseU1oSzNsVGpqZEJCbDhxVUFsRkpVeTNtVHlIY0xZNnAyRGhUa2NjLXRlUzUtTHRLNW0yN1hnZzhDV0VqYjZBYUhIT3fSAfsBQVVfeXFMTno2WEYtMkNlWlZ3ckhsV1drMUNTRHdxMmFRTDIyVE1wekVYZEN2dXhVYTc4dVpRa3ZxVXIyOTQxbVhzTnJTMmxkSnA1ZENSVmktQTh6LUJkTjlORkhCRVhOYnYxS2xTb2dvOHdxVVpQdnRZR0FFX0k3czNJQkt5d3dOWmhsVS1IZ3VjVXMzQmt2TGNDWmZJckVaNlB2dWJYdjhYV3J6QzNJb3N5ei1nc3dlNE1xS0NDTlltNHpfNmV6NE5EaE1fNEI3VDhqZDRRd3Q1OThpYklXcGdIX2sxX3VkMnZCWTdvUkVDaFA2RUhqMS16cDg3WU5lUk0?oc=5)
+
+---
+
+### [¿Dejar que el sudor se seque en la cara provoca acné?](https://news.google.com/rss/articles/CBMicEFVX3lxTFB4UHBjYmRqUU9aYV84T2t3NzkxZVBYbGRSOW8xdEhqeDBYYXRqOEFHSEFXRlpvRGNMRlJMcWhqMzJ6OEpLbzN4N2xZYnB3eXFHUnkzcUVlc3FqRmhCeEJXSWh3RVVnZlFMb2lCcHpjYlk?oc=5)
+
+2026-12-31 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMicEFVX3lxTFB4UHBjYmRqUU9aYV84T2t3NzkxZVBYbGRSOW8xdEhqeDBYYXRqOEFHSEFXRlpvRGNMRlJMcWhqMzJ6OEpLbzN4N2xZYnB3eXFHUnkzcUVlc3FqRmhCeEJXSWh3RVVnZlFMb2lCcHpjYlk?oc=5)
+
+---
+
+### [Si quieres evitar brotes de acné, no consumas estos cinco alimentos](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEktSXlHOE05aGV3MmNIZjB0NEhERW5xZXVfNXNyUGgzdkFVZ1pyYmJXQ1J6RVZtM2RGR1B5aWpIYnZrX05IMkFmZEdwNDEzTFBvLUdLd1I0WkE2bUhtQmZsTDhFeWZNN3EwYkdkZVZEamV4ZHdWTk5MTDQ3d2xCa2Q3eldpcmhSZ1Z2Mmk0RkoxTXR0dzR4ZkNjZ0NRODNuM0M4VGJSTE1Ya0tWQkHSAcgBQVVfeXFMUHI5bmlOQllvend3clRmc2prVklvX2V1TWowbHdELUt3WG5SVnRRMlBVQks2clVWcVlFdm9CcEp6Tzl2b1h2dFZIZDc3VDB6TUNJRFdKb3A3VEFuOUJoWDU1Z3NZSDJlYXJad3RrYkRPNUp4a0k0ZW10b1hwZ0o3RmE4R0NpdHNsTnRROXJYSjd3SW1JbDdha0NXcDN5dWZRVXphU25DNVk5bGFtazd1b21BYlBzbU05ZGtIU1RSaGxiX2V3RWszZWk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEktSXlHOE05aGV3MmNIZjB0NEhERW5xZXVfNXNyUGgzdkFVZ1pyYmJXQ1J6RVZtM2RGR1B5aWpIYnZrX05IMkFmZEdwNDEzTFBvLUdLd1I0WkE2bUhtQmZsTDhFeWZNN3EwYkdkZVZEamV4ZHdWTk5MTDQ3d2xCa2Q3eldpcmhSZ1Z2Mmk0RkoxTXR0dzR4ZkNjZ0NRODNuM0M4VGJSTE1Ya0tWQkHSAcgBQVVfeXFMUHI5bmlOQllvend3clRmc2prVklvX2V1TWowbHdELUt3WG5SVnRRMlBVQks2clVWcVlFdm9CcEp6Tzl2b1h2dFZIZDc3VDB6TUNJRFdKb3A3VEFuOUJoWDU1Z3NZSDJlYXJad3RrYkRPNUp4a0k0ZW10b1hwZ0o3RmE4R0NpdHNsTnRROXJYSjd3SW1JbDdha0NXcDN5dWZRVXphU25DNVk5bGFtazd1b21BYlBzbU05ZGtIU1RSaGxiX2V3RWszZWk?oc=5)
+
+---
 
 ### [Cipher Pharmaceuticals adquiere Azelex, tratamiento para el acné de Almirall](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1NFlzZlRvb3d1WkFmVWw0aXlmX2x4QWZpUXlxbGljOGd5ZUNsSE4tbm5jNlJOV1dlZUV2MlVES0pCcjRkTGJzUHo5VlZuRUo2bWY2bUhqdkRSdl9pZXpUX0N6M3hFbExBQ0NBdVFfaThwVFlCdS1tS1ZhWmJ3VElLQ25MaGhSbGF5R3l6X2toY1R5c3d4X2NEb2FpV3VtS216MllrVTNYRXFCb1dNZDhDa0FJelE?oc=5)
 
@@ -46,6 +76,16 @@ Esta página combina las indicaciones predichas por IA para Levonorgestrel con l
 <span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
 
 Fuente: [PMFarma](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd0w2a1k1NFlzZlRvb3d1WkFmVWw0aXlmX2x4QWZpUXlxbGljOGd5ZUNsSE4tbm5jNlJOV1dlZUV2MlVES0pCcjRkTGJzUHo5VlZuRUo2bWY2bUhqdkRSdl9pZXpUX0N6M3hFbExBQ0NBdVFfaThwVFlCdS1tS1ZhWmJ3VElLQ25MaGhSbGF5R3l6X2toY1R5c3d4X2NEb2FpV3VtS216MllrVTNYRXFCb1dNZDhDa0FJelE?oc=5)
+
+---
+
+### [Zendaya, actriz: “Las que tienen acné van a entender. ¡Este es EL producto!” - Radio Mitre](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3dUWTk4bk5ZZ2lZQXVVVEZLV3B4T0xtcmk0bU03NVNWbG1DSGhEdEdfN1dyWUw3aFY4cHg5T0ROREktR0IyMEU3anl3MklkbW16ald2aDV0RnVoZ1dWcmxxaEdLVXBTVTU3Rk5YQlF0bVFtVUZPWHRMQm01VmhOYlVaWUs2S3F1bUdYX0N2SUU5S2pjemhELUxBY0JZYlM0S0Z2STJPLTRWbGQtZkU1RGFKczBMSFU?oc=5)
+
+2026-12-29 <span class="news-indication-tag">Acné</span>
+
+<span class="news-basis">Relación: “Acné” → indicación predicha «Acné (acne (disease))» (L2)</span>
+
+Fuente: [Radio Mitre](https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3dUWTk4bk5ZZ2lZQXVVVEZLV3B4T0xtcmk0bU03NVNWbG1DSGhEdEdfN1dyWUw3aFY4cHg5T0ROREktR0IyMEU3anl3MklkbW16ald2aDV0RnVoZ1dWcmxxaEdLVXBTVTU3Rk5YQlF0bVFtVUZPWHRMQm01VmhOYlVaWUs2S3F1bUdYX0N2SUU5S2pjemhELUxBY0JZYlM0S0Z2STJPLTRWbGQtZkU1RGFKczBMSFU?oc=5)
 
 ---
 

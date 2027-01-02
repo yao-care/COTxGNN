@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Adrenalina. 3 indicaciones predichas."
 permalink: /news/adrenalina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Adrenalina
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Adrenalina?">
-<strong>Adrenalina</strong> tiene actualmente <strong>26 noticias</strong> y 3 indicaciones predichas.
+<strong>Adrenalina</strong> tiene actualmente <strong>25 noticias</strong> y 3 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Esta página combina las indicaciones predichas por IA para Adrenalina con las �
 <p><a href="{{ '/drugs/adrenalina/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (25)
 
 ### [La enfermedad pulmonar obstructiva crónica (EPOC) genera una carga económica de 2,6 billones de VND anuales.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNkgtdXVhd0xTU2NhTWZhZ3c3SEZRSGg3ekVCME1ySlFtWl9xSDlOU1oxNUFwOFgwbzhHLUUyMTNFZXBRRkp0MnhFRnRCbVE5U1d4Ul9Kd1dab19nOFBvcEFxMzNTaTk0cG5fTnBjeEV4Z1h3aVBPbE5WM1dtWXJQb095blJtbTFMNFJLTjZTWGJpTjQ4T2tqUV9SVV9XYmM?oc=5)
 
@@ -284,16 +284,6 @@ Fuente: [Ferrol 360](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbkgxd2
 <span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
 
 Fuente: [Revista Selecciones México](https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVpDbFJKS08yZDBvaUlWMVBpQVdPb3hqdU1SbkdrX2h4Y3hUSGZmRHBjeGNWaVZfWlBYc055RnZIOFBGbXlId3gxeVBrWVA3U3dVNlpQdVV6aTdONzVzX1NaUGxvbUtWbW9FT0Z5Rkx6cktwTVMyaHp4N0drQUNHbVpUU2cxQQ?oc=5)
-
----
-
-### [Siete de cada diez afectados no saben que tienen EPOC: el hospital de Ferrol, referente nacional en su detección precoz - La Voz de Galicia](https://news.google.com/rss/articles/CBMilwJBVV95cUxOczJ0V29hQVZKVElJXzJrbVVMS21hUnBSSkFHanlpSFBCZzVwajh1OGxSU1hkWE9wYnh1UFBIUHBEUFVRNmZvNUYtYmFSRGE2dXRndjc5Q1hPTDRhVlRxNVFwLUg2cVc0b1ZZbGdXSzZYY3V2b3BUWjdhUWZzWF9xcmZMd2NyZ3BuYU8zZ1FZRzRlMnlLMXczVHVZbTF3QlpzSC0yc1dMMFpzMm5SbzhGeTZxdHVObVF3MmJQd0RjQlhfRUpsNDFQdVdBZ3hSdHZGVmh1SDYyUi1QdmtZZUxtbE9wUjFrd1oza212dzFnMl9wU1dhWnFHZ1dYaF9aUUJ2LWlHbmhleDkzb1FIU1A4SU5FMnJiUmfSAZcCQVVfeXFMTnMydFdvYUFWSlRJSV8ya21VTEttYVJwUkpBR2p5aUhQQmc1cGo4dThsUlNYZFhPcGJ4dVBQSFBwRFBVUTZmbzVGLWJhUkRhNnV0Z3Y3OUNYT0w0YVZUcTVRcC1INnFXNG9WWWxnV0s2WGN1dm9wVFo3YVFmc1hfcXJmTHdjcmdwbmFPM2dRWUc0ZTJ5SzF3M1R1WW0xd0Jac0gtMnNXTDBaczJuUm84Rnk2cXR1Tm1RdzJiUHdEY0JYX0VKbDQxUHVXQWd4UnR2RlZodUg2MlItUHZrWWVMbWxPcFIxa3daM2ttdncxZzJfcFNXYVpxR2dXWGhfWlFCdi1pR25oZXg5M29RSFNQOElORTJyYlJn?oc=5)
-
-2026-12-03 <span class="news-indication-tag">EPOC</span>
-
-<span class="news-basis">Relación: “EPOC” → indicación predicha «Enfermedad pulmonar obstructiva (obstructive lung disease)» (L5)</span>
-
-Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMilwJBVV95cUxOczJ0V29hQVZKVElJXzJrbVVMS21hUnBSSkFHanlpSFBCZzVwajh1OGxSU1hkWE9wYnh1UFBIUHBEUFVRNmZvNUYtYmFSRGE2dXRndjc5Q1hPTDRhVlRxNVFwLUg2cVc0b1ZZbGdXSzZYY3V2b3BUWjdhUWZzWF9xcmZMd2NyZ3BuYU8zZ1FZRzRlMnlLMXczVHVZbTF3QlpzSC0yc1dMMFpzMm5SbzhGeTZxdHVObVF3MmJQd0RjQlhfRUpsNDFQdVdBZ3hSdHZGVmh1SDYyUi1QdmtZZUxtbE9wUjFrd1oza212dzFnMl9wU1dhWnFHZ1dYaF9aUUJ2LWlHbmhleDkzb1FIU1A4SU5FMnJiUmfSAZcCQVVfeXFMTnMydFdvYUFWSlRJSV8ya21VTEttYVJwUkpBR2p5aUhQQmc1cGo4dThsUlNYZFhPcGJ4dVBQSFBwRFBVUTZmbzVGLWJhUkRhNnV0Z3Y3OUNYT0w0YVZUcTVRcC1INnFXNG9WWWxnV0s2WGN1dm9wVFo3YVFmc1hfcXJmTHdjcmdwbmFPM2dRWUc0ZTJ5SzF3M1R1WW0xd0Jac0gtMnNXTDBaczJuUm84Rnk2cXR1Tm1RdzJiUHdEY0JYX0VKbDQxUHVXQWd4UnR2RlZodUg2MlItUHZrWWVMbWxPcFIxa3daM2ttdncxZzJfcFNXYVpxR2dXWGhfWlFCdi1pR25oZXg5M29RSFNQOElORTJyYlJn?oc=5)
 
 ---
 
