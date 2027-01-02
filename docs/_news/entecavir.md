@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Entecavir. 9 indicaciones predichas."
 permalink: /news/entecavir/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Entecavir
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Entecavir?">
-<strong>Entecavir</strong> tiene actualmente <strong>13 noticias</strong> y 9 indicaciones predichas.
+<strong>Entecavir</strong> tiene actualmente <strong>12 noticias</strong> y 9 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <p><a href="{{ '/drugs/entecavir/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (13)
+## Noticias relacionadas (12)
 
 ### [VIFelis: la UBA desarrolló un test para detectar el virus de la inmunodeficiencia felina - Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
 
@@ -50,6 +50,16 @@ Esta página combina las indicaciones predichas por IA para Entecavir con las ú
 <span class="news-basis">Relación: “inmunodeficiencia felina” → indicación predicha «síndrome de inmunodeficiencia adquirida felina (feline acquired immunodeficiency syndrome)» (L5)</span>
 
 Fuente: [Vet Market](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTy1JYS16R1RqTHQwWklNemhxSi1rVnVhX0g5OE9GYVA2OTh3YmZZZGZPYlBIZ200RUdzY3BIZkJnamZPZUg2S3lzd2hPTjgya3h3WVo5TmVUbndrQTVHUFFzV2k4RlpJMUk5RkZzc3lKeFF6YXQ0UkM3dW5xamNUT3V6NW5FOElFMnlfbWhRLTFQTThJZTRQcElhaTBVSWNoWVFCSHVLS0k5R2ppZ1VuTVBoX2ROMjJOQlhtZFlNN3V1NGRMV0RhUw?oc=5)
+
+---
+
+### [La Princesa obtiene el 'Certificado de Excelencia' por su compromiso con la eliminación de la hepatitis C](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1VKSWgxTlE4NWJOZG9WQ3c3dkw3cjF1Y3ptdHZvSEx6MkoxZ3BqUVl2WnFHTXZzcXBsNUFVTkJYZVlRT25HZ0xkZ3M1ZUtvVVA0WWRfa2Jua3YySnFfdXRpVTN2V2hyNUJNRkJuU205VFZiWGY2QzBUUjdMSzRjRzVzQXBwSXVfM0ZnRDlKQkM1Mm5aZUtjOGJwbVE4UEt6RzZfS1ZlZkE3Nnd2V3hCYXNPMVV4cFFZUW9aeV9UeWZabkhfVXNwa2tqTnRZeWlOaE1ubnZORzVpc25wMEFXSHBpV0I2bUk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hepatitis C</span>
+
+<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1VKSWgxTlE4NWJOZG9WQ3c3dkw3cjF1Y3ptdHZvSEx6MkoxZ3BqUVl2WnFHTXZzcXBsNUFVTkJYZVlRT25HZ0xkZ3M1ZUtvVVA0WWRfa2Jua3YySnFfdXRpVTN2V2hyNUJNRkJuU205VFZiWGY2QzBUUjdMSzRjRzVzQXBwSXVfM0ZnRDlKQkM1Mm5aZUtjOGJwbVE4UEt6RzZfS1ZlZkE3Nnd2V3hCYXNPMVV4cFFZUW9aeV9UeWZabkhfVXNwa2tqTnRZeWlOaE1ubnZORzVpc25wMEFXSHBpV0I2bUk?oc=5)
 
 ---
 
@@ -150,26 +160,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG14W
 <span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZkQ1SXFJUGlxZjRnVmJRMERjTFFqT2VIeDNrOWxzd3lkU0JHWHJNd2szd0VncVU0Wk1HMzN2cjFWRVpvOWUwT184RWlCMGhzWDc4RHNJWnYyamVCSEJpcFlWVngzMlNsUE5PVjNKdXl3d2VBT1JJMWhFaGtnUjZXNldMbEdFTmNJN2NNNEpkTVFQN1BOZFZyVnVqMEEwNnVoZTlXeG9qSUhuSFJ1WmIwOTJSaG5vRFNsVWdvcEtXWVJ0M28tR2NxXzJGYnZXWnNwbjU3a3BxUVFyY043OXo2YXJaVXrSAYACQVVfeXFMTnhwRmNhX3E2djR3ZEJoc3VGZGRaMVRXMUU2dlYyckN1cmd4NGtMR1FiUlB6Y0xWVDhrOGMwekpIVWgzYThBR09CV2R4R1FLRkZGYmlmSHNwa1NKZElLbE5PZ29ZTzEwWTJHeFp4ZXJSVnRvbW9FY2o0dmNQSEtadWYwYXZuUFhrN1QtSkt0ZjdDS05mWVRCMVpHc09zMHBlYmltUWJEV3otdFlzUE5EY3BPd25QcWJxWmxmNVg1YTFDQUtJRGF1UElxaThMV0VGXzVRZnc2OTRFd0dpa2NFUWp6UzBwa0NrUjgwdHctZkRNQ2JsRDlZNzdSRlY2NExEbQ?oc=5)
-
----
-
-### [Cuauhtémoc acerca pruebas gratuitas de VIH, sífilis y hepatitis C a la población - El Sol de México](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlY4RXhzVVN2VHpldGFRLWl1aWNHTThsWE5OZ3NTc25BNzd4NUZTekFDd1g0RDl1QU83WEJheFpkTnpPZlFwdXN6U0FvMGtOcGRwR0lPclFEcVc1VEJjcFlvQUhVLXc1ZTd0SHZYdGtuY0I5c0JTZmNmOUpIOGFRVHlYeWotczNhZjBiYjUwUzhFMy1RV1RkbW53WHhvWlp1elpTaWZZNkRQZTVGWkM1eVIwRXB2aHExd2FlX3ozZWRzWEItM3c?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlY4RXhzVVN2VHpldGFRLWl1aWNHTThsWE5OZ3NTc25BNzd4NUZTekFDd1g0RDl1QU83WEJheFpkTnpPZlFwdXN6U0FvMGtOcGRwR0lPclFEcVc1VEJjcFlvQUhVLXc1ZTd0SHZYdGtuY0I5c0JTZmNmOUpIOGFRVHlYeWotczNhZjBiYjUwUzhFMy1RV1RkbW53WHhvWlp1elpTaWZZNkRQZTVGWkM1eVIwRXB2aHExd2FlX3ozZWRzWEItM3c?oc=5)
-
----
-
-### [Cuauhtémoc aplica más de 3 mil 500 pruebas de VIH, sífilis y hepatitis C en 2026 - El Momento Nacional](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUM4TkhPQm9tUy1jMThvN09ObGdIN1k2VEtVUVd3YWhPUng2RWhIZzZXVkxjb1NIRnpqR1ZuclVRNG5xelBaZ2NZT3Z5RXlDal9pVUlZNTFGTGQxTTNQNmxiaDhuTXVJNU5HV2ZwN2hXOE15Q25xckpIMU90czZocm9YMzlzcnFJNzViMXJzMlZHZWFGM0hJYTVNMjVpRHlRSHhR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">hepatitis C</span>
-
-<span class="news-basis">Relación: “hepatitis C” → indicación predicha «hepatitis C virus infection» (L5)</span>
-
-Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUM4TkhPQm9tUy1jMThvN09ObGdIN1k2VEtVUVd3YWhPUng2RWhIZzZXVkxjb1NIRnpqR1ZuclVRNG5xelBaZ2NZT3Z5RXlDal9pVUlZNTFGTGQxTTNQNmxiaDhuTXVJNU5HV2ZwN2hXOE15Q25xckpIMU90czZocm9YMzlzcnFJNzViMXJzMlZHZWFGM0hJYTVNMjVpRHlRSHhR?oc=5)
 
 ---
 

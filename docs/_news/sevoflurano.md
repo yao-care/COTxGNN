@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Sevoflurano. 10 indicaciones predichas."
 permalink: /news/sevoflurano/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Sevoflurano
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Sevoflurano con las 
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Fibromialgia, padecimiento con estigmas médicos y sociales](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [comunicadores.mx](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+---
 
 ### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [MarketScreener España](https://news.google.com/rss/articles/CBMixAFBVV
 <span class="news-basis">Relación: “Tourette” → indicación predicha «Tourette syndrome» (L5)</span>
 
 Fuente: [Telecinco](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNmSzh0Z1RKNkwzR2FUQVVqbVBUQ2VkQkFEdThTRUt5clgwem1pQ0FNV2xkR24zdFhUTHNwZWtSczc1STdtZWRvZEtvb0JTZUw0VXJuNXlOMGZqc0JFTlVnVXBLWFVFTDlNZUpDSEJWNE5YSW1zVlQwZ1BRV1pxNHVXYXNHU2RqVk01bGNCRzFUekJWUkpjb19VdW9IWXpEUEN0Y1p1dzdDUzVxTEJN?oc=5)
-
----
-
-### [SE APROBÓ UNA LEY QUE GARANTIZA LA ATENCIÓN INTEGRAL A PACIENTES CON FIBROMIALGIA EN LA PROVINCIA DE BUENOS AIRES](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5)
-
-2026-12-07 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [DataTrenque](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTUhkYUVZWXFFS0Juamx1aFNQdjZ2azlMNlltQjFlaFV3cS14S3lBN3VQcHBtdnVvRTF4M1hGSUJLdU1rMHdMNlcwSzZySWxfUjN0Q2dpVzVtR3JhX2pDMnZhOU5oT0oxVExEYUt2RUdGQ19sZFJsTEd0c3BmN1FrNFNsb2lmcGxzNVRmQ2Y0YXUzUTRqeDlZS2swX1lDTFh4cTV6blFzM0JnWkxIWXEzQW1OVmpZaVRBc2hsNVNBZnFVYlpNY3lvYlByR0lOSDF6c1BEbDlaODM?oc=5)
 
 ---
 

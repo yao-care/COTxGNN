@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Trandolapril. 5 indicaciones predichas."
 permalink: /news/trandolapril/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Trandolapril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Trandolapril?">
-<strong>Trandolapril</strong> tiene actualmente <strong>23 noticias</strong> y 5 indicaciones predichas.
+<strong>Trandolapril</strong> tiene actualmente <strong>24 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ Esta página combina las indicaciones predichas por IA para Trandolapril con las
 <p><a href="{{ '/drugs/trandolapril/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (23)
+## Noticias relacionadas (24)
 
 ### [Marta Cobo, cardióloga: "Tener los tobillos hinchados puede ser una señal de alerta por insuficiencia cardíaca si se acompaña de falta de aire o dificultad para respirar al acostarse"](https://news.google.com/rss/articles/CBMilgJBVV95cUxQTnpsOUV3cEp0TEpIZjc3Y2t3NTIxMzR5VGx6LTF0RWZOTE5hcTNEeEFIMUMtZEVJQ0tkYjN5d3lzenVZNVdvVHFSSGJsMVVuRXktcFQ0dDFTYW9JTXQzQ1VVelR3ZEc5YnpDei1MaUF1cFpReVNnMHJEd3JEbm1HT3VPYU5mTk1ielJmbXJiVXBWWWg2WnJXbG5EYmo0cUdTRkYwVmQ2LWluOGhJN1ZVUU9zRWhvSGVDTDZydmRaU0dVekVGeXJfRjVJaHJpbll2XzRETTZ0bnNNN1owQjVpMzZ3OWRzQVJ2UTc5LVlzVXhvVklpX0F4OU92azh4LTI5Z3REdmk0MFRESXMzcHU3ZlZpcE53UdIBmwJBVV95cUxNMUpZOTZYeDQxM1BrOExiWUMtdURmRjkxMDNGTlhNMTJ4WVk0ZzB6SnhGTG9CR3VYOG9fZ044dC1IaDBhcUlLcUFqNFZFNFdTNS15Vnp4VkVzUjUwdERHOVltLUQtWE8xSXRIblp0TWl4MmtycFdFVXhhUzNJTmZrNWNZTGoxNDZuXzVlWHJJX3k5eE5FSkZPOUFpZEJfZHU5NjhIZDNoeUhobHlnSXFVZV9Wd1lYVnJjRlFzaFdQb0d0ckpnYXNza0RCN0M4aGxiaF93cUVKVTJ0dVljOEZiSjFKWl9JTGI3XzEyQXVLUHN3Znd0MVZXQkhWcU1aR2NZVUY0UnotaXJKSTNFWnR1dzRZV0o2VUFpZkZV?oc=5)
 
@@ -86,6 +86,16 @@ Fuente: [LaSexta](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUUpiRUVTU
 <span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
 
 Fuente: [Clarín](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOakt4SWhqT2ZBak5INjZRMVMwUHJsM2UtN2lJR1ZZV0k4WHk4VlRDRVpOSnRvdkVqM1o5NFlZNk9zZXFNdFFWUlYzVGJZREt6WER2YWV3amFnbkstR2JSMUcwdVdjYUR6UXdtM28waTRBUzU3MmU0eFF6SERJcHZhUnV4ZEhENkpIeXBRaUtSbHhOQkRvNmpxRXlmaVpITnhLdlNyWGNuUVVyX1lYY0VUdjJiMFBlQjVpcFJHU2lkSkstN0Nxb2pOV0dsZEV1bHo2TVFnX1NYMzFDVkxGZ2RpQ01IWTc3MS1uUk9nRUFTenB4U3M1dFFwS1BqVDk4VDFhM2VmbnZmelhfM2_SAZACQVVfeXFMUEF2alN4Zi1FaVNHaGpFRG5tbkV0cU1xbE5zSjNtVFA5YkJyS2x6WnRzOHRnQ21GbERJYjJONklzemh4UXdEVndlOExzaHFyQmZ6Vm9NdkRRRGUteTlMNFRtOU5RZXRNaEtOOUxuS2paeEJ1M2pvcnVtVE9yUXJWWDJ6SmNMcE5pQ3VPUk43X1U4TE9sR2gwVFFrRzRMSVl6TDZ6ZWR1SUlOUE5TMTUtcXdrQWtXRGdKMEd1cm94bVJqZnNVaHhjUklqSVI0SklORzlTd3oxYk9YTTV3UTh3UjdXblVuanBZdF9yMm00RE5RN3NGUDlVM0N0V2Fra2xXdGRNZzk4Z1NSUFpJenctZ0k?oc=5)
+
+---
+
+### [Atención. Internaron de urgencia a Guillermo Coppola por una insuficiencia cardíaca - La Voz del Interior](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGRMVnZKaUJtRDJYVUswNFp4UHVueVVxQzJuUk5CZ3kzb2hnZ0hHNDdVaTd6T1IzZ19nN0V2dlhzOFpFZzA3TlFQbWE2eDJyaWZ5RHB4TnNHbHdzTXZXVmFSSlU3MWtFSXgtT1JPakRCOXdFMmJlLTE5ZFJfbXc2QUprYWZ0dTk3UnF4UnhSZjVpdENHSmtHUGN6ZTZXblpxVzA0V2VwOVUwa2VwVDkwS0Fn?oc=5)
+
+2026-12-29 <span class="news-indication-tag">insuficiencia cardíaca</span>
+
+<span class="news-basis">Relación: “insuficiencia cardíaca” → indicación predicha «chronic pulmonary heart disease» (L4)</span>
+
+Fuente: [La Voz del Interior](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaGRMVnZKaUJtRDJYVUswNFp4UHVueVVxQzJuUk5CZ3kzb2hnZ0hHNDdVaTd6T1IzZ19nN0V2dlhzOFpFZzA3TlFQbWE2eDJyaWZ5RHB4TnNHbHdzTXZXVmFSSlU3MWtFSXgtT1JPakRCOXdFMmJlLTE5ZFJfbXc2QUprYWZ0dTk3UnF4UnhSZjVpdENHSmtHUGN6ZTZXblpxVzA0V2VwOVUwa2VwVDkwS0Fn?oc=5)
 
 ---
 

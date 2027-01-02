@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre Hipertensión pulmonar (pulmonary hypertension)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 6 noticias, 14 medicamentos relacionados."
+description: "Noticias de salud sobre Hipertensión pulmonar (pulmonary hypertension). 7 noticias, 14 medicamentos relacionados."
 permalink: /news/pulmonary-hypertension/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Hipertensión pulmonar (pulmonary hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Hipertensión pulmonar (pulmonary hypertension)?">
-<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>6 noticias</strong> y 14 medicamentos relacionados.
+<strong>Hipertensión pulmonar (pulmonary hypertension)</strong> tiene actualmente <strong>7 noticias</strong> y 14 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Esta página reúne las últimas noticias de salud sobre «Hipertensión pulmona
 </ul>
 </div>
 
-## Noticias relacionadas (6)
+## Noticias relacionadas (7)
+
+### [Un estudio identificó 10 proteínas en sangre que podrían anticipar el riesgo de hipertensión pulmonar](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTJKWlRlTGxwN2d3cE10OVpuUW9mbUVSNGozUUhLQk5tX0k4VVl6eVFqYmVmNUFHaFp3dnJnSDNVbDRiZXcyZlhjd2VLbXQtdVpkX2NpZEY1NUhBdW9yRk9xbVIyQ21fd2Y4Y1BJMUo5REw1cXZBSmk0ejI0ZjZEYW5YbHN5cWJDdGxWOGV3SW9RdUN6ZHZEallKSW1nVnlpTHA1NkdLSDdJeWFuNFVKNjVxbk5Xa25jUW1QVHg2eFlFRlNNUEhiOERUOWl4ZzUwZGdMMFVHdXlYSjN3bzhXWUEwY08zd9IBgAJBVV95cUxPVUtGeXZ6NWRjS3gxbUQ5OHlmdG0xbkZyZ3RzZm5UTVZCa3ZORVFRNWYwaTNKcmZNSTl3Z2ZJQ29Dd05ldDFoS0IzaU1SVTJxTE9uM2s4XzZQWC13ZHpVRk5MYmVGcVNnRFJLNUl5V282N3lfdm80c2VfblZYWmRUODd3NlR3R21LaTMzMTBnVnVURDQ3Tjk5UUl5YzhPOFRYSlEyQ2VWdmpRa1ZFNEYtbE9NS2lrRlN5TUdyVm1qa0JWVTF1UUJhdlVTLUEtY0t4bjkwRU11cmp1YS1iNXRtWjZCdGdYSk5laHhpMWlrYXh5M2oxUlV2UGE3SlUxbDZa?oc=5)
+
+2026-12-30
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSTJKWlRlTGxwN2d3cE10OVpuUW9mbUVSNGozUUhLQk5tX0k4VVl6eVFqYmVmNUFHaFp3dnJnSDNVbDRiZXcyZlhjd2VLbXQtdVpkX2NpZEY1NUhBdW9yRk9xbVIyQ21fd2Y4Y1BJMUo5REw1cXZBSmk0ejI0ZjZEYW5YbHN5cWJDdGxWOGV3SW9RdUN6ZHZEallKSW1nVnlpTHA1NkdLSDdJeWFuNFVKNjVxbk5Xa25jUW1QVHg2eFlFRlNNUEhiOERUOWl4ZzUwZGdMMFVHdXlYSjN3bzhXWUEwY08zd9IBgAJBVV95cUxPVUtGeXZ6NWRjS3gxbUQ5OHlmdG0xbkZyZ3RzZm5UTVZCa3ZORVFRNWYwaTNKcmZNSTl3Z2ZJQ29Dd05ldDFoS0IzaU1SVTJxTE9uM2s4XzZQWC13ZHpVRk5MYmVGcVNnRFJLNUl5V282N3lfdm80c2VfblZYWmRUODd3NlR3R21LaTMzMTBnVnVURDQ3Tjk5UUl5YzhPOFRYSlEyQ2VWdmpRa1ZFNEYtbE9NS2lrRlN5TUdyVm1qa0JWVTF1UUJhdlVTLUEtY0t4bjkwRU11cmp1YS1iNXRtWjZCdGdYSk5laHhpMWlrYXh5M2oxUlV2UGE3SlUxbDZa?oc=5)
+
+---
 
 ### [Un análisis de sangre detecta el riesgo de hipertensión pulmonar antes de la aparición de los síntomas](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWg2QW95YXVTMjh4WDBacVhiaC1ad1J5YUh0WUUwejNrZkM3WXVrODVHWWFOLUtrUEhzbk5RMEVuTHdPSEd6UERWdFE1LVA1YlptZHBaSmhaYTlNMDhkZGxYSXNkZnNVZThoekZvbDNyWHdUaDRmeXBYUG83SnNaT3dvLXVqNHRMdFRYeFZWYW9VRnlEdXBxbEZwSU5qS0ZORU9kRTVHdnl0UnV6LS03dmpKc001M1VmZVFpU0hUVVZVNjYzdVNMNFZqWE9icGREMG1kag?oc=5)
 

@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Dexketoprofen. 10 indicaciones predichas."
 permalink: /news/dexketoprofen/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Dexketoprofen
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Dexketoprofen con la
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Fibromialgia, padecimiento con estigmas médicos y sociales](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [comunicadores.mx](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+---
 
 ### [Monóxido de carbono: dolor de cabeza y mareos pueden alertar de intoxicación - Mi Punto de Vista](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYnZPbkZYaUsyb0d0NEdVMmI3bF9YNHA2a2xQUTlscnU1VkhIeDZfQkJUTk5JZ2l1bFB1MGFsYVIteWdDallCMzl1U0NHVlN2LTdsMW5ob0Z1clk2VktjZ183OW9DSVI1WTIyLU02ajFENHJjc0hrNXBMMmNhQzl3eFBYRXhmeWRHRmlicnpkUGQ2NlFLaDVmeGY0eHBIblJNczh2MnBmSzVlVEo1VGxj?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5gFBVV95cUx
 <span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
 
 Fuente: [Diario La Capital de Mar del Plata](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTE9haFItSHZTTlVBMEctRE5KM2RXVUNJWVY1Q1lCbU82Tmkwa2sxaExRWndFN005NVR2T0tDbkFFRUlMTzNUZVdGNHYwczk4dUR4TGRaZnU3cUxLTmt3RTVIRDRtX20tR0RWTllZajk4WlhMYlpsZFVLaEZjX2N4bEFRNk51bzJUUy1DcC14RVNGOXdrdVVuaFg1aFppMGROTFdndjA4ci1EZk5vbEF0elJ6VlFDd28xeXNZTFZWV25IRmVwMGxPSENJN0xyaWt4bkFYSUtMLWJwWXlVNzVnX0l0S0R6QXV0dlMwVWJRMG4?oc=5)
-
----
-
-### [La Sociedad Española de Neurología establece nuevas recomendaciones para la prevención de la migraña](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">migraña</span>
-
-<span class="news-basis">Relación: “migraña” → indicación predicha «migraña (migraine disorder)» (L5)</span>
-
-Fuente: [Univadis](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUdhdWdzNnJXMklWaFpzN3hvZHIxYUloZG81S3Rwa3ZLaTE0dVNaUVZHWWtBeHYzS3N3aVByVnp0clBkdUhoZjBLcDR5N25WM3VoajAtcGtHRWVaMG9oelNET3hWM25IT0ZTZV9FSzFGcFpxaXlvVnQxVzg1NmJpYngyb1BkUTBnYkctZmRzaGFCSFJGb0hIUWxZMUM0VXBYY2FDQTRUcw?oc=5)
 
 ---
 

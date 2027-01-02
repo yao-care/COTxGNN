@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre enfermedad meningocócica (meningococcal infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 8 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre enfermedad meningocócica (meningococcal infection). 7 noticias, 1 medicamentos relacionados."
 permalink: /news/meningococcal-infection/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre enfermedad meningocócica (meningococcal infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre enfermedad meningocócica (meningococcal infection)?">
-<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>8 noticias</strong> y 1 medicamentos relacionados.
+<strong>enfermedad meningocócica (meningococcal infection)</strong> tiene actualmente <strong>7 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Esta página reúne las últimas noticias de salud sobre «enfermedad meningocó
 </ul>
 </div>
 
-## Noticias relacionadas (8)
+## Noticias relacionadas (7)
 
 ### [Enfermedad meningocócica: Cuidado con las fuentes de infección asintomáticas.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzN3X1lTVWtuSTZ1WUlsTTBaZ3ZYMWFvWDN1WjkwbE5lWkhtajBJb09IQjVXWnJaakN1ajltQUxIRXl1UjhyZUlKTXpJX094V1BnakEtVGs1a2JYaF92SDJNVV9zMXY0RnIxc2ViV2RwUUxBTVBFcWpqMHVXMHZxNTRoeUMzZw?oc=5)
 
@@ -85,14 +85,6 @@ Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0NSVH
 2026-12-03
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHJfS1lzd09MTy1FTTd1Wl9aY2JHRFFoc0E0YUJIZWQtOUNrX2pwOVFQWWdaR0FaOHplekZpZWlzOFhyREpLMFB1WGRYVmJyd0dvWlN2V2RGUUc3NG85UGJWVjdxRkt6YWxEb2IyMjNPczJiMEsyUnVBRkhwMnRkTjRn?oc=5)
-
----
-
-### [VACUNACIÓN CONTRA EL MENINGOCOCO LLEGÓ A FRANJA DE 16 A 18 AÑOS. - Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
-
-2026-12-02
-
-Fuente: [Río Negro Ahora](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdElSTU1PRmh1dGswaDdYNE1iME9rY1Y0YVExQWlSUVNZZU5tUHNZWWR3eWlDZWhqdW5UN2RYSkVpMDNLc09MS1ZRWHFMcHV2ekJ5SkdTT0xOVVllUmRlN2pZT2pzU0pCNTFIMnFPcXcyMTVTTnlWNlNJSjJITVN2dVZiVFR5enNQZjZBTU1UUG5XV2FGQ04zRndxc01ralJUVXk4?oc=5)
 
 ---
 

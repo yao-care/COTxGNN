@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fibromialgia (fibromyalgia)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fibromialgia (fibromyalgia). 24 noticias, 4 medicamentos relacionados."
+description: "Noticias de salud sobre fibromialgia (fibromyalgia). 25 noticias, 4 medicamentos relacionados."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre fibromialgia (fibromyalgia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fibromialgia (fibromyalgia)?">
-<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>24 noticias</strong> y 4 medicamentos relacionados.
+<strong>fibromialgia (fibromyalgia)</strong> tiene actualmente <strong>25 noticias</strong> y 4 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ Esta página reúne las últimas noticias de salud sobre «fibromialgia» y enum
 </ul>
 </div>
 
-## Noticias relacionadas (24)
+## Noticias relacionadas (25)
+
+### [Fibromialgia, padecimiento con estigmas médicos y sociales](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+2027-01-02
+
+Fuente: [comunicadores.mx](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+---
 
 ### [Qué es la fibromialgia y por qué tiene una mayor incidencia entre las mujeres, según un especialista - La Nación](https://news.google.com/rss/articles/CBMi4wFBVV95cUxObElpU2xFdHJhaHJCWjdiODU3WUNqaGFYWW54LUh5djNhSGw3TG8tOEpyUVhfYUJ2YmVmNG1pT0JyLWE0S0hlRlpZWV85aFBxY09UVGU4NnlqWXhqNGVFcDZXLTZTMVpyR3FWU0tzNWJTRWZVWllHRlc2bHJFOWlGbG9qNXdqVkxVWVg1Zkd5eEQ2c29TejRqVktKLVB6VDg1NmVuX09MZkxOeDRid2ZXdENyclNVdkcxQ2Y4dW5WSUg1aURDLVptTk5ENGlHSVpiejNDaW5WQmdCTDFyMnlwdl9Pbw?oc=5)
 

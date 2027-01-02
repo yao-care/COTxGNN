@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Noticias sobre ictus (stroke)"
+title: "Noticias sobre accidente cerebrovascular (stroke)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre ictus (stroke). 50 noticias, 1 medicamentos relacionados."
+description: "Noticias de salud sobre accidente cerebrovascular (stroke). 50 noticias, 1 medicamentos relacionados."
 permalink: /news/stroke/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
-# Noticias sobre ictus (stroke)
+# Noticias sobre accidente cerebrovascular (stroke)
 
 [← Volver al resumen de noticias]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="¿Qué noticias hay sobre ictus (stroke)?">
-<strong>ictus (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 1 medicamentos relacionados.
+<p class="key-answer" data-question="¿Qué noticias hay sobre accidente cerebrovascular (stroke)?">
+<strong>accidente cerebrovascular (stroke)</strong> tiene actualmente <strong>50 noticias</strong> y 1 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
-Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
+Esta página reúne las últimas noticias de salud sobre «accidente cerebrovascular» y enumera por separado los medicamentos de la base de datos COTxGNN cuyas indicaciones predichas incluyen esta enfermedad y aquellos cuya indicación original la menciona.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,22 @@ Esta página reúne las últimas noticias de salud sobre «ictus» y enumera por
 </div>
 
 ## Noticias relacionadas (50)
+
+### [En los últimos dos años, el Hospital Nacional Infantil ha recibido cerca de 200 casos de accidente cerebrovascular en niños.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFZGQy1LUXJlbTJIZ1RVWEo3V1NfUDROT09qejFmZkJIOGFJekRnSXZKN3Z6OGxEd2laTmJ5RmVXT3VZOWNGWkFlLTR1RUc1RzJwaW03eTQxVTB5Q2hsRGlUU3JjOTNmVVU3anFqYzZoaWRKSE5VdnlRLWpFdEx2NVNJQW96SXBlemJlMDNhNEFGbmlkN1BWeGljREFpaDVhRWcwMXNqUQ?oc=5)
+
+2027-01-02
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWFZGQy1LUXJlbTJIZ1RVWEo3V1NfUDROT09qejFmZkJIOGFJekRnSXZKN3Z6OGxEd2laTmJ5RmVXT3VZOWNGWkFlLTR1RUc1RzJwaW03eTQxVTB5Q2hsRGlUU3JjOTNmVVU3anFqYzZoaWRKSE5VdnlRLWpFdEx2NVNJQW96SXBlemJlMDNhNEFGbmlkN1BWeGljREFpaDVhRWcwMXNqUQ?oc=5)
+
+---
+
+### [Un hombre de 27 años sufrió un derrame cerebral y su presión arterial se disparó a 200/120 mmHg.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXY3NEpLYlRRQUVJdEF1NDRHdW1xekJOckpkdDZaLUlIR2NmS2RDbGI3MWoyTko4UUVKb3ZJdmIxRDk0UmdWVnl0QzBiTVZJeGJGLW5fMi10LWVqUDREaHZEWDNOLUJhNHVzQjBwU1FEcWphS1Fma21tdjlaTWpSTG0zVHM?oc=5)
+
+2027-01-01
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXY3NEpLYlRRQUVJdEF1NDRHdW1xekJOckpkdDZaLUlIR2NmS2RDbGI3MWoyTko4UUVKb3ZJdmIxRDk0UmdWVnl0QzBiTVZJeGJGLW5fMi10LWVqUDREaHZEWDNOLUJhNHVzQjBwU1FEcWphS1Fma21tdjlaTWpSTG0zVHM?oc=5) · [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1N6aGpZekJxVTNQVTNTdW02R09lb2lNcmFBV0JlNWRKZDJXZHl5b2Y4QzdxMjRvRGFBcEp0ajVlNVhjT0VPdEZodGdhRWRwOUtEMTVvWmpZbE9vSDE2UldIenFZV0VFSGFac1EwYkJabV9ueHFsTXUxZ0M0Y2VtQ1NrNm9ENVkzRTUtemE5bUg1RnRzLW1FTQ?oc=5)
+
+---
 
 ### [El presidente de la Asociación de Ictus explica las muertes súbitas en personas jóvenes.](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZjE0ME1uSDRibFVESk5PNlRGU3FkRGIycDEySzFaOHRwV3RQQzlaM3J6V2hoZlpxaDZYem5ySXdURHZNTzNQbkpaemg3T21vakN2UnRONG5MNGlRTHNMVkVoaUh5bHhJZkl3QjkxdXNnRWdHeUZzZmJOeVE2OF9pLXpsSlVnXzVSVDdXcnNBejl0ajdI?oc=5)
 
@@ -413,22 +429,6 @@ Fuente: [El Nacional - El diario de los lectores influyentes](https://news.googl
 2026-12-22
 
 Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSURjYUxDX0ZHUUlHQ1R4VHgzTmlWaWIwTnhfVVhCSGdQY1RxSVhOa2pkY3B1M25Rc29xUjNEV1pmamtSbFhuRUxxa1Z5YW9RMklDY3dlbnp2X3BPR0Utbm1GRlRuN3R3dE91RndhbnFsM1I0VXpqUXJvRnhkdEQ4eTRJSGdyNWpCdXFJ?oc=5)
-
----
-
-### [Espasticidad después de un ictus: qué es, tratamiento y dolor de hombro](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5)
-
-2026-12-22
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxPd29lZVRpa3N3dlFld2VDVmxSRWNaQlVyeG5fcU8wOEdwVnJRN3dEUlJBdzdnSGRyQTVMVGJWVkpJbmlwbWVpYmROel8yeWx4VHd3Q0YtU09meFE1cE5tOXZGU0ZDYTYzVk5GZTl4c0xlSkRTclhraFAwTXk4Z0hCRUEtQVZSMGN6dHlpMEZWZVlmejRNMWc?oc=5)
-
----
-
-### [Depresión y cansancio después de un ictus: cómo reconocerlos y qué ayuda](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
-
-2026-12-22
-
-Fuente: [CardioTeca](https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2ZPbW50T0ltY0NVYWd2a0tvWHl1Q0FNeEUyeFBqdnVWc2FwR3ZhX2tUem1hNEwydWZMVGNtMFRxZUNlQWpKNDdxU1AtU3g4SkJ6amVnc1d5VXNKYkoxZ24wd3N5UVR6QmRXaWFrcGc2ZGpNU2JxWktYTFBETzhVQy1jY1VMVnZtbXBWN0RjMnV4ekRvanc?oc=5)
 
 ---
 

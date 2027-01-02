@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Procaine. 10 indicaciones predichas."
 permalink: /news/procaine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Procaine
@@ -43,6 +43,16 @@ Esta página combina las indicaciones predichas por IA para Procaine con las úl
 </div>
 
 ## Noticias relacionadas (50)
+
+### [Fibromialgia, padecimiento con estigmas médicos y sociales](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+2027-01-02 <span class="news-indication-tag">fibromialgia</span>
+
+<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
+
+Fuente: [comunicadores.mx](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlMyMlhHVDNJZlcyclhaQ2UzYUlncndQcXp5UGxUTkdCV3lfN1RSSDUwYU9VWDk1akh4M09nV0wwWEsxbzNUeDdJQk9XT3BJWDktOUI3M3hrN0hRYUdyMWVieU9Uc3JuUFU3aDJ2S3I2aEVJVHNsNFpRN3loTzZiY3JoMmh4UG54THFzSmk0Y1VYRndISW9GRVNn?oc=5)
+
+---
 
 ### [John Davidson, el escocés con síndrome de Tourette, llega al streaming con 'Es más fuerte que yo'](https://news.google.com/rss/articles/CBMixwFBVV95cUxOU09La3hyY3p0UkVjekZtTnFReHNibzhXbnUzdG1lUjg2V1ZIYk93cGl2S3VGZlN3SERpS0ZldmxkYjZCLWFCSXAtLUVuY0x2ZDhFQ0tsbkZHRDVOZjRXRDNIa3B3YXRTZ0EweWMtU0FoR0N5R1NVZXVTdnF6X1FwdVRoTHpjTFRUMGJ6Q05DZVRKNlMyRzJRaENFeTMwaWY4U2lBOUtkUVRhWlB0UFB2V2dOa0R3TE95WkJBbDRMS2dNdEJxUWVJ?oc=5)
 
@@ -531,16 +541,6 @@ Fuente: [El Periódico Mediterráneo](https://news.google.com/rss/articles/CBMit
 <span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
 
 Fuente: [NewsDigitales](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGYxcDBfbklNV2JPd0VzdTRjdkFTUjd6LXpWMDZQOWtQTnZXemE0LWxtVURPUm44dlU0Nkwtc3RUSzh2TmJ4YWtTMzRKYUxJN28wZFdBZUNpRElyOTE4OWZQX0p3dnBGc3FBcDhwUG5CS1AyN3ZvaDN3ZU5Fcm1pcElSdTdaaGh3RnBfTkU5SVh0TGFKQ0NJdk44ZjI0WkN4SzNYWHF5QUJ5MWxCb3lGeWE4Vk5JWTh4Vi1pTnpTeGdGakdUN1FYclpibnRpV2Iz?oc=5)
-
----
-
-### [El Senado aprobó la ley que garantiza la atención integral a pacientes con fibromialgia - Provincia Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkZ1bXlwdk53SlFHZGVwX3U5N3k5Q1FzUnVBZ1ZOajB4UFBhWU9ZMzJFdmVWNDZJUHZFZEN2c2dmdzU4VVl2YVd4NE9rRndKOTVvY3l0RmViN0VnVU5RMS1Gcm1vZU1FLUU1RWs2bUZOZXJfekVYc2g1Sm9TVXNGdUprMmozQVJUanc1c3NTdnE1eTV4M01Za1NieXc1LWNNTHlYUzBCR0hwQjZlWF9Va2NNSGNWZlV0VUh1c3BhX2pOb1ZFaEpsMTFqWnY?oc=5)
-
-2026-12-03 <span class="news-indication-tag">fibromialgia</span>
-
-<span class="news-basis">Relación: “fibromialgia” → indicación predicha «fibromyalgia» (L5)</span>
-
-Fuente: [Provincia Noticias](https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkZ1bXlwdk53SlFHZGVwX3U5N3k5Q1FzUnVBZ1ZOajB4UFBhWU9ZMzJFdmVWNDZJUHZFZEN2c2dmdzU4VVl2YVd4NE9rRndKOTVvY3l0RmViN0VnVU5RMS1Gcm1vZU1FLUU1RWs2bUZOZXJfekVYc2g1Sm9TVXNGdUprMmozQVJUanc1c3NTdnE1eTV4M01Za1NieXc1LWNNTHlYUzBCR0hwQjZlWF9Va2NNSGNWZlV0VUh1c3BhX2pOb1ZFaEpsMTFqWnY?oc=5) · [Senado BA](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWppQ1dyYzg0ZjBxRWhDc2ZLZWdJdkdRRE8xa2gwVV9UQjNzSXVVS0VrVHFXaUJKYmt5SUo5R2hZZlR6ZVFGVU00UUU3elUtcllDaWYtbzA1MndPY2d3N3dKZnotUUcwaXJBQWlIbG9UTjFpS09qMjRQSldHVUtBaA?oc=5)
 
 ---
 

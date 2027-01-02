@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Primaquine. 7 indicaciones predichas."
 permalink: /news/primaquine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Primaquine
@@ -68,6 +68,16 @@ Fuente: [Crónica Regional](https://news.google.com/rss/articles/CBMiqwFBVV95cUx
 <span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
 
 Fuente: [Códice Informativo](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdUNnbVZZSXo0d1AwclFpYnNIc3pTV0pxbUtGMVc0cVhjR2prN2dCbGpfXzFLNk1SRTNFdkt1Mktkdmp0bzdidDVIRTdrbVFka3dsaHJHbXRybk9ZejBnWkJsV1NHWUZrUXNyRHBXV2FUY0ZJeDRiQTJ4R0xZSkQ1OWtsYVhCSERNam5NelRKXzdVLUU4azBvQXJDNFlyclU3Zm8yOWt3czJqakFXaXA4SGJaWkRQY2djczBPZ0xDZjl1RWs?oc=5)
+
+---
+
+### [La gusanera - Los Noticieristas](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdzd3YXJSa2laUWxWVU5tT19OTy13MzRJRVZPV0VITGhRZ1A2Smt5OFplc2tRd2dsZ1gxcUdZZURLcndXb3VFUGNYbGdKQ1hoZlc2bjVjZWJEUDhDbDBtYUgxbG1BMUlMQ2Z1UjRmMFNua19KS19aT3BDd1pRbUVDSXduT2szeW8zWFRMZGtMYl95QWlI?oc=5)
+
+2026-12-29 <span class="news-indication-tag">gusanera</span>
+
+<span class="news-basis">Relación: “gusanera” → indicación predicha «wound myiasis» (L5)</span>
+
+Fuente: [Los Noticieristas](https://news.google.com/rss/articles/CBMilAFBVV95cUxPdzd3YXJSa2laUWxWVU5tT19OTy13MzRJRVZPV0VITGhRZ1A2Smt5OFplc2tRd2dsZ1gxcUdZZURLcndXb3VFUGNYbGdKQ1hoZlc2bjVjZWJEUDhDbDBtYUgxbG1BMUlMQ2Z1UjRmMFNua19KS19aT3BDd1pRbUVDSXduT2szeW8zWFRMZGtMYl95QWlI?oc=5)
 
 ---
 
@@ -218,16 +228,6 @@ Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEszZnJ
 <span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5); “miasis cutánea” → indicación predicha «wound myiasis» (L5)</span>
 
 Fuente: [El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0ZtSXgxMFNpaWdVSFpGREl0WXFuZ1JYU0Rkcy1OWTJ3Q19yNFFTRlhlSGlhV0tRdFhWTWdyYkRDalpLTHF1RXZFMXNVc254cExCRWM4OXoxQjMwVnRqaDg2UlZvS01RaG92RWVsUC1idnBJRE9lcWhlbkcwUlFGalBjeFZhcm92cnFFV2RZMFnSAZMBQVVfeXFMUExZVmtGbUl4MTBTaWlnVUhaRkRJdFlxbmdSWFNEZHMtTlkyd0NfcjRRU0ZYZUhpYVdLUXRYVk1ncmJEQ2paS0xxdUV2RTFzVXNueHBMQkVjODl6MUIzMFZ0amg4NlJWb0tNUWhvdkVlbFAtYnZwSURPZXFoZW5HMFJRRmpQY3hWYXJvdnJxRVdkWTBZ?oc=5)
-
----
-
-### [Suman 899 casos de miasis en humanos por gusano barrenador en México; dos estados, sin registros](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa29XSS1YYkhFeFlILThHaXZrXzVJWnVvdl85OVRDZFhQMW5NNkRnWEluSm5XTTUtTVgycy1YcC1FZVVXd0JEaFJBZXRnR0ZyckQzZndUbjQ1QWFPUkNnaDZfNUZMTThmaDVtelpKWTZCM1FNSlhlX1ZPRktTdHM5cDN2NVJEczN6Tk5nVTQ0Q2ZoQXdEckthcEFvUU9Ga0FFU182dWl1dE9qdE16T2xESkZtdXd6Q2RhM2lidnE1and3NlN0WlR4TFd3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Miasis</span>
-
-<span class="news-basis">Relación: “Miasis” → indicación predicha «Miasis (myiasis)» (L5)</span>
-
-Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa29XSS1YYkhFeFlILThHaXZrXzVJWnVvdl85OVRDZFhQMW5NNkRnWEluSm5XTTUtTVgycy1YcC1FZVVXd0JEaFJBZXRnR0ZyckQzZndUbjQ1QWFPUkNnaDZfNUZMTThmaDVtelpKWTZCM1FNSlhlX1ZPRktTdHM5cDN2NVJEczN6Tk5nVTQ0Q2ZoQXdEckthcEFvUU9Ga0FFU182dWl1dE9qdE16T2xESkZtdXd6Q2RhM2lidnE1and3NlN0WlR4TFd3?oc=5)
 
 ---
 

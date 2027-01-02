@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hemorragia cerebral (intracerebral hemorrhage)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 9 noticias, 3 medicamentos relacionados."
+description: "Noticias de salud sobre hemorragia cerebral (intracerebral hemorrhage). 13 noticias, 3 medicamentos relacionados."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre hemorragia cerebral (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hemorragia cerebral (intracerebral hemorrhage)?">
-<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>9 noticias</strong> y 3 medicamentos relacionados.
+<strong>hemorragia cerebral (intracerebral hemorrhage)</strong> tiene actualmente <strong>13 noticias</strong> y 3 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,39 @@ Esta página reúne las últimas noticias de salud sobre «hemorragia cerebral»
 </ul>
 </div>
 
-## Noticias relacionadas (9)
+## Noticias relacionadas (13)
+
+### [Un hombre de 27 años sufrió una hemorragia cerebral debido a una causa que los jóvenes suelen pasar por alto.](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHE1UVEyN1hJR1JpamFzeGR0Q29Sdm5CaTI0Zi1EYy1KcTdBdXo3QlM0RVJkU3pIWHViTndCZVB2di03N0hEUEJwQU85N3B1S3JWVkRwR0tQY1J5XzhNOUxEajJlRGIyclVxLXFDOGtyZW9VQ3hOdzBmOEFWaWxWZGNxN19PcWswR1N6ZEY3em9xRWdNRzZob2twSTJHZw?oc=5)
+
+2027-01-01
+
+Fuente: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxNeHE1UVEyN1hJR1JpamFzeGR0Q29Sdm5CaTI0Zi1EYy1KcTdBdXo3QlM0RVJkU3pIWHViTndCZVB2di03N0hEUEJwQU85N3B1S3JWVkRwR0tQY1J5XzhNOUxEajJlRGIyclVxLXFDOGtyZW9VQ3hOdzBmOEFWaWxWZGNxN19PcWswR1N6ZEY3em9xRWdNRzZob2twSTJHZw?oc=5)
+
+---
+
+### [Lars Bünning sufre una hemorragia cerebral fatal 9 días después de casarse, y siete meses después ya puede correr con su familia](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUkNXd0c2aXpJMU1SS19qeXRiVjlZM1dPbmlMWThrUTd5RTBIX2lpeGpNSG9INFdqU2hyZzd3NV9QYVVuSGpsWC1iQ3pjZk5JbmpOd1J6TXJuXzRIMkZwVFJ1ck0wcEtqRnFSYmpuM3dCTXNYMVdFVnFuS2ZHeFRuTjd1QnZkREk3cXpaamltbTFtOHp6eUN3Zg?oc=5)
+
+2026-12-31
+
+Fuente: [AllFootball](https://news.google.com/rss/articles/CBMimAFBVV95cUxOUkNXd0c2aXpJMU1SS19qeXRiVjlZM1dPbmlMWThrUTd5RTBIX2lpeGpNSG9INFdqU2hyZzd3NV9QYVVuSGpsWC1iQ3pjZk5JbmpOd1J6TXJuXzRIMkZwVFJ1ck0wcEtqRnFSYmpuM3dCTXNYMVdFVnFuS2ZHeFRuTjd1QnZkREk3cXpaamltbTFtOHp6eUN3Zg?oc=5)
+
+---
+
+### [Lars Bünning, tras sufrir una hemorragia cerebral: "Hoy tengo un nuevo sueño, volver a jugar" - Mundo Deportivo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3k1TUQ1cVVwRkpZMFJmSmt6UWQ2aXVBamRYc2dZWldibzBRNjAyQmEwV2hCeW1mUU5KcmlReVR0ajN4MFlsMzB0T1d0TGhJVDBrUHhKUDZleEFDSTNmOGt6R2puT2o2U3lsTlQ1cUJXUFpvaXNWUDc4bzd4WThvb2hPYV95LXlpdWY3aGMzMmhjdW9wUUVlc1NHQXJnOTZ6QW15bWRXWWlGOS1wZXUzcG9Ham1lSEhjWldVOV9nc3BxWG9Ec015d1F1THJpVDJTSnBWdEFHMWlBd095UEg00gHsAUFVX3lxTFBJYUo3RFppMHJYVTZZb0hrWWFqcGVaSG1BSjBBVy1BQmlBMUNvQzZ3NlVaZFdVMklnejNNeGp2VHViV05QcWp6M3BJOEM5ajJJRmZMQVZLWkVfS1FmaEJ5SU9vb1J1Z1JrdlJncm5LYml3dHhmeng0YmYwVlBwcTB4Y0JwRXZWeXI1eWVJX0hMZWFxREU2UC1RU0hEbktoeWFpQ19oZmZPQlFCTXo1bGFYTWJJajJlWWZSNGJTbDY1YXdSSG5NQUYxczhYdTNEMkR5TjRnTE0zcDJTZy1fdmZCN19oQlZZMjBWUUdN?oc=5)
+
+2026-12-31
+
+Fuente: [Mundo Deportivo](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3k1TUQ1cVVwRkpZMFJmSmt6UWQ2aXVBamRYc2dZWldibzBRNjAyQmEwV2hCeW1mUU5KcmlReVR0ajN4MFlsMzB0T1d0TGhJVDBrUHhKUDZleEFDSTNmOGt6R2puT2o2U3lsTlQ1cUJXUFpvaXNWUDc4bzd4WThvb2hPYV95LXlpdWY3aGMzMmhjdW9wUUVlc1NHQXJnOTZ6QW15bWRXWWlGOS1wZXUzcG9Ham1lSEhjWldVOV9nc3BxWG9Ec015d1F1THJpVDJTSnBWdEFHMWlBd095UEg00gHsAUFVX3lxTFBJYUo3RFppMHJYVTZZb0hrWWFqcGVaSG1BSjBBVy1BQmlBMUNvQzZ3NlVaZFdVMklnejNNeGp2VHViV05QcWp6M3BJOEM5ajJJRmZMQVZLWkVfS1FmaEJ5SU9vb1J1Z1JrdlJncm5LYml3dHhmeng0YmYwVlBwcTB4Y0JwRXZWeXI1eWVJX0hMZWFxREU2UC1RU0hEbktoeWFpQ19oZmZPQlFCTXo1bGFYTWJJajJlWWZSNGJTbDY1YXdSSG5NQUYxczhYdTNEMkR5TjRnTE0zcDJTZy1fdmZCN19oQlZZMjBWUUdN?oc=5)
+
+---
+
+### [Festejar Año Nuevo con exceso puede causar hemorragia cerebral - Quadratín Edomex](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZHVNSC1hZnRKdkxDYUhHSU1NbTVJbTl2MkJac3ZVRXhSN3Fad05haUR0Z3VITzBxTWp3U0hoYldFUVRHU3R6aXNWZFRHV1d0THVXRHo1SGtCTlJBa0NkV1l1UGpReEV6VEpsbnZZbmlwOGk3Y0QxRHFkTWRMZUJvWHJfUmo5YVZ5c1RzOUtMUE5HUW5OLXFUVGdocw?oc=5)
+
+2026-12-31
+
+Fuente: [Quadratín Edomex](https://news.google.com/rss/articles/CBMimwFBVV95cUxPZHVNSC1hZnRKdkxDYUhHSU1NbTVJbTl2MkJac3ZVRXhSN3Fad05haUR0Z3VITzBxTWp3U0hoYldFUVRHU3R6aXNWZFRHV1d0THVXRHo1SGtCTlJBa0NkV1l1UGpReEV6VEpsbnZZbmlwOGk3Y0QxRHFkTWRMZUJvWHJfUmo5YVZ5c1RzOUtMUE5HUW5OLXFUVGdocw?oc=5)
+
+---
 
 ### [Seminarista sufre una hemorragia cerebral días después de una audiencia con el papa León XIV](https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWZtWHdLSVZ6MnptRlFMMWlEZ2I0M1QzS19vRjR0ZHUtVkIwV1BYRnA0OVlWekdOcnNaZGE4SkRHNTVMZUFXZXROZVA5T2ZFYlMyaGYzeU5iSjZWMkF4amprRlg3ZWItT3dHZ0Y0WHo4OXphTHoxaml2NEF0aW44cXlDTkxMTk43UDBsVXpJT0tuYmlJTkx6OHlR?oc=5)
 

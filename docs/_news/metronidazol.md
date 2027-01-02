@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Metronidazol. 10 indicaciones predichas."
 permalink: /news/metronidazol/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Metronidazol
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Metronidazol?">
-<strong>Metronidazol</strong> tiene actualmente <strong>18 noticias</strong> y 10 indicaciones predichas.
+<strong>Metronidazol</strong> tiene actualmente <strong>17 noticias</strong> y 10 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Esta página combina las indicaciones predichas por IA para Metronidazol con las
 <p><a href="{{ '/drugs/metronidazol/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (18)
+## Noticias relacionadas (17)
 
 ### [Detectan un nuevo caso de miasis humana por gusano barrenador en el estado de Querétaro - El Universal Querétaro](https://news.google.com/rss/articles/CBMizgFBVV95cUxPS0lBRUlEUGJRUWhobXZGOVJKeWV0UUo4TVZsbXBhTHBpYVRGWXJDeE4zMEl5ck1zbzU3c3p3Y29iU0xLMWVXTktoaDdMUTZORVI1VWRiNkxMai1EV0RBRW9qTldVWU5nd1BSX1hCa2dsZm11QzdnVDVqOFVVSWNTUTZmdjlFUXprNUNQQmNXaVpkUG5STFJUMDZIUTZkQXJTd1ZsV0x2VlNUS3RiVDE0aFh6cGltUFBxbDlpTDNHY2Ywb05uTkZyWlBwUGRuZ9IB4gFBVV95cUxNUmFzV3FTS3BNeFdMR3NuaGZzTnkyTFlKdDN0WG1oYm1YM2U4clN2NDFjUU1nbUoxaWNIOUNYNGhIbUZJdW5TRFhlemNhM0kwaFN3VjZWUHlGcXhTU191SEJrNlNUdmdPaDI3S2xEWHoyT19vZGNvWGZNR1U5dTFBTzd3ZUZLalBNODZid0ZKSzBmbXJKanhoZzl5dDFJZy1mYVpVNU4tazRMX2hQLWhtYnk2QXlERU16MnRwTjg2eHV3akpnamRPbHpqcnNvN0ZESldKRERBbnVZYnNSUGVYdXh3?oc=5)
 
@@ -211,16 +211,6 @@ Fuente: [Por Esto!](https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEszZnJ
 <span class="news-basis">Relación: “Miasis” → indicación predicha «myiasis» (L5)</span>
 
 Fuente: [El Agrario](https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlWa0ZtSXgxMFNpaWdVSFpGREl0WXFuZ1JYU0Rkcy1OWTJ3Q19yNFFTRlhlSGlhV0tRdFhWTWdyYkRDalpLTHF1RXZFMXNVc254cExCRWM4OXoxQjMwVnRqaDg2UlZvS01RaG92RWVsUC1idnBJRE9lcWhlbkcwUlFGalBjeFZhcm92cnFFV2RZMFnSAZMBQVVfeXFMUExZVmtGbUl4MTBTaWlnVUhaRkRJdFlxbmdSWFNEZHMtTlkyd0NfcjRRU0ZYZUhpYVdLUXRYVk1ncmJEQ2paS0xxdUV2RTFzVXNueHBMQkVjODl6MUIzMFZ0amg4NlJWb0tNUWhvdkVlbFAtYnZwSURPZXFoZW5HMFJRRmpQY3hWYXJvdnJxRVdkWTBZ?oc=5)
-
----
-
-### [Suman 899 casos de miasis en humanos por gusano barrenador en México; dos estados, sin registros](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa29XSS1YYkhFeFlILThHaXZrXzVJWnVvdl85OVRDZFhQMW5NNkRnWEluSm5XTTUtTVgycy1YcC1FZVVXd0JEaFJBZXRnR0ZyckQzZndUbjQ1QWFPUkNnaDZfNUZMTThmaDVtelpKWTZCM1FNSlhlX1ZPRktTdHM5cDN2NVJEczN6Tk5nVTQ0Q2ZoQXdEckthcEFvUU9Ga0FFU182dWl1dE9qdE16T2xESkZtdXd6Q2RhM2lidnE1and3NlN0WlR4TFd3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">Miasis</span>
-
-<span class="news-basis">Relación: “Miasis” → indicación predicha «myiasis» (L5)</span>
-
-Fuente: [emsavalles.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxOa29XSS1YYkhFeFlILThHaXZrXzVJWnVvdl85OVRDZFhQMW5NNkRnWEluSm5XTTUtTVgycy1YcC1FZVVXd0JEaFJBZXRnR0ZyckQzZndUbjQ1QWFPUkNnaDZfNUZMTThmaDVtelpKWTZCM1FNSlhlX1ZPRktTdHM5cDN2NVJEczN6Tk5nVTQ0Q2ZoQXdEckthcEFvUU9Ga0FFU182dWl1dE9qdE16T2xESkZtdXd6Q2RhM2lidnE1and3NlN0WlR4TFd3?oc=5)
 
 ---
 

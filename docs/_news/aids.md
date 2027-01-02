@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre sida (aids)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre sida (aids). 26 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre sida (aids). 24 noticias, 2 medicamentos relacionados."
 permalink: /news/aids/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre sida (aids)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre sida (aids)?">
-<strong>sida (aids)</strong> tiene actualmente <strong>26 noticias</strong> y 2 medicamentos relacionados.
+<strong>sida (aids)</strong> tiene actualmente <strong>24 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Esta página reúne las últimas noticias de salud sobre «sida» y enumera por 
 </ul>
 </div>
 
-## Noticias relacionadas (26)
+## Noticias relacionadas (24)
 
 ### [VIH y SIDA: cómo actúa el virus en el organismo y por qué el tratamiento evita avanzar a la etapa crítica - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnFzejVZS21waUNXaXdkaUxwSk0tdFRjRkVOY25BOWhleDlQdkM2MVY4TmJhYmh1UHo5c0MyaEM1WXRXeDFpMjFsbk9OY09ncmhpT2NRVFkxeDJQS2drS0xucEhrMDdUSXFrZ1dSd2FiTFRGR0MzUnotZmtXMmtoN2tSWEY0OTdKRlpNQ1VBSkNmQUJDelBlWXAzTzBPcjNQMnZmekRVQjNmUmVQWXAyZ3lmZnpURF9nZi1xX0VTYVNZS0wwTzBSWVpobkh5dkhDZjkzRi0wREV6dmxVZllYLUFvM2xmbGZqSjl6T0VqS1dENThWckVBRzd30gH_AUFVX3lxTE9DMHhjVW5fSEZuQzhrVVBQT2hvRlpwVmExek5sd0U1S3BwUDZXMU1IeEFIN200dHpqMk5pQ1V4ZVp0TzVOV1VPR3RVUm1vZlh0UjNqaEE4c21VdkllSWFyb2tCQm9Yd1dDNzZtWV9CanJjYy1RVHFDdk9jcnYybXBUdnJXbFllMThfSHhKRmxFejlWamEwakZhaDRaRndHa0loXy1TMV9jblFrcDdVRjFaQ0lmWGUtY2xxOEQyZk1GWndNV1NNQ2k1Z3VYWFlRSmlrV1c0d2ZrbzU5bUlrMUU3c0tLVVFzbXdBdFY3dldnVmt4QWs2cG9XVzlvU2FSdw?oc=5)
 
@@ -222,22 +222,6 @@ Fuente: [La Crónica de Hoy](https://news.google.com/rss/articles/CBMinAFBVV95cU
 2026-12-03
 
 Fuente: [El Peruano](https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhfQlBuTldrbzNPTl9MeGFTdHVTR25xQjRrRW1kYklCTTNxNFdNb3ViOHdjZDlBYkh5UjNSODc4LXFJRER6RlFneEVIblZLUG05MVJVdGNveDF3Ym84R19tSl9nN3dVcGVMVGhEZzlzVXpWeTZtSDQxMGQzbXBFdzNlZw?oc=5)
-
----
-
-### [Ilumina Gobierno del Estado de rojo palacio de gobierno en el marco del Día Mundial del Sida - Gobierno del Estado de Morelos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTldIbnZRZ3I5aEtrYnhnUmVuaXpUeXFVWTNoQ0tmeGxCR0Q4OGJIMGZEUFZNYWg4UHBST3VwcXVkMWR5Y0tIcUF1cnRaZ3R2azVaR0t6OENwOFo0TkJPMllyY3JCWUVrdHg0dGQ3UTdyRWNicHRUNk1tV1lwU0k2LS13dHhhNEhZMlk0SjkzUzdUeEVqWW1hcmNGZ0E5a29tbE5hcHFObGt4NUt6bkswUy1FRnVreVNhcTZRUzhUZFRraHVKUDljV0pabWZhQlVlNVE?oc=5)
-
-2026-12-03
-
-Fuente: [Gobierno del Estado de Morelos](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTldIbnZRZ3I5aEtrYnhnUmVuaXpUeXFVWTNoQ0tmeGxCR0Q4OGJIMGZEUFZNYWg4UHBST3VwcXVkMWR5Y0tIcUF1cnRaZ3R2azVaR0t6OENwOFo0TkJPMllyY3JCWUVrdHg0dGQ3UTdyRWNicHRUNk1tV1lwU0k2LS13dHhhNEhZMlk0SjkzUzdUeEVqWW1hcmNGZ0E5a29tbE5hcHFObGt4NUt6bkswUy1FRnVreVNhcTZRUzhUZFRraHVKUDljV0pabWZhQlVlNVE?oc=5)
-
----
-
-### [➡️ En el marco del Día Mundial del SIDA, conmemorado cada 1° de diciembre, el equipo del centro de salud “San Agustín” llevó adelante una charla destinada a estudiantes de la EPES N° 56 del barrio San Miguel, con el propósito de promover la prevenció](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
-
-2026-12-02
-
-Fuente: [Instagram](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4UzYwN0NaT2J5bk5TTGQwNTNzd20xcUx2MTJxdGdDMWQ0WXZ1dWtnLUt4WHRNZ1JiQ3hYUWxoMXVDZTRlbHBjSzY5cmFiRVFVTHc?oc=5)
 
 ---
 

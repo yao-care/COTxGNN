@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Carfilzomib. 5 indicaciones predichas."
 permalink: /news/carfilzomib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre Carfilzomib?">
-<strong>Carfilzomib</strong> tiene actualmente <strong>12 noticias</strong> y 5 indicaciones predichas.
+<strong>Carfilzomib</strong> tiene actualmente <strong>15 noticias</strong> y 5 indicaciones predichas.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Esta página combina las indicaciones predichas por IA para Carfilzomib con las 
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Ver el informe completo del medicamento →</a></p>
 </div>
 
-## Noticias relacionadas (12)
+## Noticias relacionadas (15)
+
+### [Tratamiento del cáncer de páncreas y hepatitis B y vacunas personalizadas contra el melanoma, hitos de salud de 2026 - El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+2027-01-01 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [El Universo](https://news.google.com/rss/articles/CBMi9wFBVV95cUxQakZNalpZVVFiUVVvNU95U3poU0paNnN2MXhmQ3ZmZ2NaeUpBUUNLZXNzRUZjRXJFOFNDN3RtU2ZmakdVaC1icTlIdktDa3hreWpHWGtVT1NSTUx3cVU2RDEzVUFJYnlYVWdiOTB0aEx6NkhCc2JfRk94ckRuYVI3Q1NMOU9JOGxjQ21IVFp2ZW9LYnRCelZfN1VXZmt3YjBuRDZOZUlIVzBSQnNRVlFWS3U4eVRBX2ZXMUMzWVlMY2lUVVc2WTBYdGVXQ2ZaaVFvdWROT1lPNS1uOHZaT25COWZLVWJOQk9meW5CNzl0YnlWU0ttT1p30gGLAkFVX3lxTE4xSHFDYjgtSXFlVzJaLWJDX2dvR3JORGw1YjE5VkpSNEVYZ1NVNWowQkFnb09SVENKeFBia3o5VnNYZFVhOUU5NnM5eGY3WTBXalBwZzkzLU4zYUo0cDBvRkF5eHhiaVRZN3RMako4Tk9LOUg3eGtraDFtM2lVQUh2aUNZcnhMT1dwVzlwblNfclJleDJQVFBjQVI0Snp2Rk94VFA1QlRmeGlxc3Q1REhQeU1BUVhzNEFPQm5aRWtpYk10V3ZfNFJKT1VVZUJyUTFkVDZETmVyRjFyMGhCSW03MUFMY3ZhY0gxQW5lWnUtWm1EZGV3cUh4NnRFSXZreHZxYXBUanF2NklLRQ?oc=5)
+
+---
 
 ### [Cáncer de páncreas, vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026 - Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDlmZ2dEZG53X3dwby1MMVZLSnY4WEhrR2QxSWNVbWFLdlZUMTJtTVlQZW1FdFFRY0tYdnNpWFNPODJrVlVPNVNIYy1JLWtWdzdiZE1BS3NiblB1N1FXZHdJWXFnTURJNTR4cndXV1NhRk5IeGJFU0V4TE5QNHNERmdEWXg2Z2Z0bTFRZHpjSjFXTllsU1RobWxWM2RVbk1rYzgtbEdzWFh0Qlg0cjl2MXhyRVA2S1BRQTg3dkdjNWFxZkJxNURWREtOc2xqOGloOGktMzFXWWJ5STZsejgxNE95WEl2Z2RsMzJWa2Z5VG9qOEs5SUxCTtIB_gFBVV95cUxQU0xiOVJFekQ4VWx4QzVGTWRZNEc1bkJuc2ExTU9ZbUZzekcxY2lBU1hnQzRPZUt0WE4xME5lSC12cTVuN201T1FDdUhpelpEXzhCMkRRbWNwU0Z2anZYVElXZUdQLVNTZEE1YU9IcllncVBMSXY3ME51eTFfWkliV3ZyOGZmOE9BRF9ITGYwYmhhcEFBdG9FMW1kU2pWT2dpQUowaFpwRVMtZkFISHc0c3RHYTlpM1JUZDlmbjBwc0ZIdk5uMWNmbENTSW5YYTItQXV0OHFWb1RTTV9pMFZSc3YyUHVRTHBsaDJwWEZsNjMwOFUyOHlqU1dIRXlzQQ?oc=5)
 
@@ -56,6 +66,26 @@ Fuente: [Medicina y Salud Pública](https://news.google.com/rss/articles/CBMi-AF
 <span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
 
 Fuente: [Panorama Ecuador](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSVQ2LWRVVGNLbnhkM0lKYWJiTmdxaUthOUdRQWdrVHZVNGFDRWJxMW80UkJ4ekZBUHVDTE9ueDRlaXlTMWVSVnNCenZTaDNNazl2MGZYTWdFWHM2Ti1ONHB4ellETjJtNFNTLW9LYzBRUUZsR1B2ZzBveXU3VEx2V01mdUtUNzV0d254S1JGQ2taZ3dUTHhnNldXTld3REVwS2NDRFJCN2RqdzJQc184?oc=5)
+
+---
+
+### [Cáncer de páncreas, melanoma y hepatitis B marcan los avances sanitarios de 2026](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZG1YcXdIM1h2bS15Y3NpUHNHVmVPU3F2XzZ1V2FFZ0JzU2tiVDJYWGJmaWJzcnh1SUVTTnRST1dZdWNxaVhwNFRUZjAyR1FKLUlFU05CM09sck10NkNCaEhjMnpvckY1dzVRR0MwX016T2ZaRlEwdm9lMXNjSFl4Q082eUJtTFZ6REd2OHYzczY4ZkV3ZG9WMFZzWEdkdnpTWkQwNGlOUlBXWnlmZENITlNJRdIBuAFBVV95cUxOcXZkUTczLWkyU1h1QXR0SUNOREVTZzRWTk45QmVrSlN1c0RHU0kxQThSNjE2RUpHd1Roc3QxWWc5RTg5cXBnZ01tUFRuT1RtRzduQUtUQnM2anFpZWhBS19VajFkdzB6RGJxVTNiSzlmaDd2bUxEYmZ1NHRCTEp2NkJRNjdseGMxdlN5S0Nwc0Z1UnZKSm54ZTF4dlBEMjU1TnZPTl9SeXRpdTV5X29fdG94bzNNeUct?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [Demócrata](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZG1YcXdIM1h2bS15Y3NpUHNHVmVPU3F2XzZ1V2FFZ0JzU2tiVDJYWGJmaWJzcnh1SUVTTnRST1dZdWNxaVhwNFRUZjAyR1FKLUlFU05CM09sck10NkNCaEhjMnpvckY1dzVRR0MwX016T2ZaRlEwdm9lMXNjSFl4Q082eUJtTFZ6REd2OHYzczY4ZkV3ZG9WMFZzWEdkdnpTWkQwNGlOUlBXWnlmZENITlNJRdIBuAFBVV95cUxOcXZkUTczLWkyU1h1QXR0SUNOREVTZzRWTk45QmVrSlN1c0RHU0kxQThSNjE2RUpHd1Roc3QxWWc5RTg5cXBnZ01tUFRuT1RtRzduQUtUQnM2anFpZWhBS19VajFkdzB6RGJxVTNiSzlmaDd2bUxEYmZ1NHRCTEp2NkJRNjdseGMxdlN5S0Nwc0Z1UnZKSm54ZTF4dlBEMjU1TnZPTl9SeXRpdTV5X29fdG94bzNNeUct?oc=5)
+
+---
+
+### [El cáncer de páncreas, las vacunas personalizadas contra el melanoma y la hepatitis B, hitos sanitarios de 2026](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOXJjREdCYjYwQ005VVhubUl5VDltRm9ScjlWMWZBLXdqSWRocFhPZ2ItTXB5SXFTa1FJWmctbHRFRjJWQmM3NkMySVFWdzM2VmxPLTdFN2JkZXRZOTVyWVJjT0l2ajVmTS1MN3dXUzhBSW1PaFdxV3Y1dEpmQ3ExOEJlN0l5STl1d21STWtyMVNaS3NmS0dmMjFzUDIxckNibE83N1hkdGFMaFRJdjhEcm9yZmxNTjM2M3haZW45SkV2NTUzVWtLYXc2aUhVR2drV0NxbHcxa2RqTm9Wb01naHh1bk9iWUZMNkJfOVVYS2J1dw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">cáncer</span> <span class="news-indication-tag">melanoma</span> <span class="news-indication-tag">hepatitis B</span>
+
+<span class="news-basis">Relación: “melanoma” → indicación predicha «melanoma» (L5)</span>
+
+Fuente: [Infosalus](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOXJjREdCYjYwQ005VVhubUl5VDltRm9ScjlWMWZBLXdqSWRocFhPZ2ItTXB5SXFTa1FJWmctbHRFRjJWQmM3NkMySVFWdzM2VmxPLTdFN2JkZXRZOTVyWVJjT0l2ajVmTS1MN3dXUzhBSW1PaFdxV3Y1dEpmQ3ExOEJlN0l5STl1d21STWtyMVNaS3NmS0dmMjFzUDIxckNibE83N1hkdGFMaFRJdjhEcm9yZmxNTjM2M3haZW45SkV2NTUzVWtLYXc2aUhVR2drV0NxbHcxa2RqTm9Wb01naHh1bk9iWUZMNkJfOVVYS2J1dw?oc=5)
 
 ---
 

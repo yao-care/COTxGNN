@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre hepatitis C (hepatitis c virus infection)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre hepatitis C (hepatitis c virus infection). 11 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre hepatitis C (hepatitis c virus infection). 10 noticias, 2 medicamentos relacionados."
 permalink: /news/hepatitis-c-virus-infection/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre hepatitis C (hepatitis c virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre hepatitis C (hepatitis c virus infection)?">
-<strong>hepatitis C (hepatitis c virus infection)</strong> tiene actualmente <strong>11 noticias</strong> y 2 medicamentos relacionados.
+<strong>hepatitis C (hepatitis c virus infection)</strong> tiene actualmente <strong>10 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ Esta página reúne las últimas noticias de salud sobre «hepatitis C» y enume
 </ul>
 </div>
 
-## Noticias relacionadas (11)
+## Noticias relacionadas (10)
+
+### [La Princesa obtiene el 'Certificado de Excelencia' por su compromiso con la eliminación de la hepatitis C](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1VKSWgxTlE4NWJOZG9WQ3c3dkw3cjF1Y3ptdHZvSEx6MkoxZ3BqUVl2WnFHTXZzcXBsNUFVTkJYZVlRT25HZ0xkZ3M1ZUtvVVA0WWRfa2Jua3YySnFfdXRpVTN2V2hyNUJNRkJuU205VFZiWGY2QzBUUjdMSzRjRzVzQXBwSXVfM0ZnRDlKQkM1Mm5aZUtjOGJwbVE4UEt6RzZfS1ZlZkE3Nnd2V3hCYXNPMVV4cFFZUW9aeV9UeWZabkhfVXNwa2tqTnRZeWlOaE1ubnZORzVpc25wMEFXSHBpV0I2bUk?oc=5)
+
+2026-12-28
+
+Fuente: [ConSalud](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOR1VKSWgxTlE4NWJOZG9WQ3c3dkw3cjF1Y3ptdHZvSEx6MkoxZ3BqUVl2WnFHTXZzcXBsNUFVTkJYZVlRT25HZ0xkZ3M1ZUtvVVA0WWRfa2Jua3YySnFfdXRpVTN2V2hyNUJNRkJuU205VFZiWGY2QzBUUjdMSzRjRzVzQXBwSXVfM0ZnRDlKQkM1Mm5aZUtjOGJwbVE4UEt6RzZfS1ZlZkE3Nnd2V3hCYXNPMVV4cFFZUW9aeV9UeWZabkhfVXNwa2tqTnRZeWlOaE1ubnZORzVpc25wMEFXSHBpV0I2bUk?oc=5)
+
+---
 
 ### [Atiende CAPASITS a 200 pacientes con hepatitis C en la región Norte - Capital Coahuila](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHhuYm5SQThDVmRJVFVBRUpabVhWR3lyOVc1V3NMX3BBOFBnWUc2Y1V0N1lkY1dWd0cwYVJNSy1sLXduc3Y0OHF4ZVBZNXd0cGtOV2hWWHEwa1cwdkRkSnJjdHN5ZkdHcEZvYlBpQjFZOEdYb0k0Mkx0b01ONkNXZHJScEc4N3c?oc=5)
 
@@ -109,22 +117,6 @@ Fuente: [El Español](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG14W
 2026-12-18
 
 Fuente: [La Voz de Galicia](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZkQ1SXFJUGlxZjRnVmJRMERjTFFqT2VIeDNrOWxzd3lkU0JHWHJNd2szd0VncVU0Wk1HMzN2cjFWRVpvOWUwT184RWlCMGhzWDc4RHNJWnYyamVCSEJpcFlWVngzMlNsUE5PVjNKdXl3d2VBT1JJMWhFaGtnUjZXNldMbEdFTmNJN2NNNEpkTVFQN1BOZFZyVnVqMEEwNnVoZTlXeG9qSUhuSFJ1WmIwOTJSaG5vRFNsVWdvcEtXWVJ0M28tR2NxXzJGYnZXWnNwbjU3a3BxUVFyY043OXo2YXJaVXrSAYACQVVfeXFMTnhwRmNhX3E2djR3ZEJoc3VGZGRaMVRXMUU2dlYyckN1cmd4NGtMR1FiUlB6Y0xWVDhrOGMwekpIVWgzYThBR09CV2R4R1FLRkZGYmlmSHNwa1NKZElLbE5PZ29ZTzEwWTJHeFp4ZXJSVnRvbW9FY2o0dmNQSEtadWYwYXZuUFhrN1QtSkt0ZjdDS05mWVRCMVpHc09zMHBlYmltUWJEV3otdFlzUE5EY3BPd25QcWJxWmxmNVg1YTFDQUtJRGF1UElxaThMV0VGXzVRZnc2OTRFd0dpa2NFUWp6UzBwa0NrUjgwdHctZkRNQ2JsRDlZNzdSRlY2NExEbQ?oc=5)
-
----
-
-### [Cuauhtémoc acerca pruebas gratuitas de VIH, sífilis y hepatitis C a la población - El Sol de México](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlY4RXhzVVN2VHpldGFRLWl1aWNHTThsWE5OZ3NTc25BNzd4NUZTekFDd1g0RDl1QU83WEJheFpkTnpPZlFwdXN6U0FvMGtOcGRwR0lPclFEcVc1VEJjcFlvQUhVLXc1ZTd0SHZYdGtuY0I5c0JTZmNmOUpIOGFRVHlYeWotczNhZjBiYjUwUzhFMy1RV1RkbW53WHhvWlp1elpTaWZZNkRQZTVGWkM1eVIwRXB2aHExd2FlX3ozZWRzWEItM3c?oc=5)
-
-2026-12-03
-
-Fuente: [El Sol de México](https://news.google.com/rss/articles/CBMixgFBVV95cUxPUlY4RXhzVVN2VHpldGFRLWl1aWNHTThsWE5OZ3NTc25BNzd4NUZTekFDd1g0RDl1QU83WEJheFpkTnpPZlFwdXN6U0FvMGtOcGRwR0lPclFEcVc1VEJjcFlvQUhVLXc1ZTd0SHZYdGtuY0I5c0JTZmNmOUpIOGFRVHlYeWotczNhZjBiYjUwUzhFMy1RV1RkbW53WHhvWlp1elpTaWZZNkRQZTVGWkM1eVIwRXB2aHExd2FlX3ozZWRzWEItM3c?oc=5)
-
----
-
-### [Cuauhtémoc aplica más de 3 mil 500 pruebas de VIH, sífilis y hepatitis C en 2026 - El Momento Nacional](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUM4TkhPQm9tUy1jMThvN09ObGdIN1k2VEtVUVd3YWhPUng2RWhIZzZXVkxjb1NIRnpqR1ZuclVRNG5xelBaZ2NZT3Z5RXlDal9pVUlZNTFGTGQxTTNQNmxiaDhuTXVJNU5HV2ZwN2hXOE15Q25xckpIMU90czZocm9YMzlzcnFJNzViMXJzMlZHZWFGM0hJYTVNMjVpRHlRSHhR?oc=5)
-
-2026-12-03
-
-Fuente: [El Momento Nacional](https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUM4TkhPQm9tUy1jMThvN09ObGdIN1k2VEtVUVd3YWhPUng2RWhIZzZXVkxjb1NIRnpqR1ZuclVRNG5xelBaZ2NZT3Z5RXlDal9pVUlZNTFGTGQxTTNQNmxiaDhuTXVJNU5HV2ZwN2hXOE15Q25xckpIMU90czZocm9YMzlzcnFJNzViMXJzMlZHZWFGM0hJYTVNMjVpRHlRSHhR?oc=5)
 
 ---
 

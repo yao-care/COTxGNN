@@ -5,7 +5,7 @@ parent: Noticias de salud
 nav_exclude: true
 description: "Noticias de salud relacionadas con Rasagilina. 6 indicaciones predichas."
 permalink: /news/rasagilina/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre Rasagilina
@@ -97,6 +97,16 @@ Fuente: [City Tv](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ3JDUXh2V
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [Infobae](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHI4Y24wQVg1NVJRV2NuRm5YRkx1dUFuanFnSFgtS2RDZ0Z6N2RyQzV4NGRDQWhxYWdjTmtlVnpGcHdKZ29QUmdPT3IwUzJ1ZVBsa1lkakh3NUd6X0RMU21OVWVicExSdE80NGNEN3FHZHNZY21pdkxtWmwxV3Q2dk5NNWRwVnJnWE9YNTBjd2ZqbDFCaVZaSlM0VVBITkRTSl9lZlAtU050U2ctSGMzRTBDc1BEOE5sZ2hheG5Ia0pBUVBEUkJ0bjB4Y2ZLaGotcWFtNFNHTGnSAfMBQVVfeXFMTjIyOUVPVmk1cU5vUzZaT3FjSUVaeDZCVkJ2T3dodW5MNV8yRTBlNUlOOVRIdDY5X0RTdGhvUGdzdWNwUWFTb1ZzX1hFWDNWSjlKZ1JUZmNuZnFQV0lLQnBJclpsUXh5STZzLUdka0M4NXJSU2plR2VXbWJNZmlMTnpZeENxdEJXb002ZzNpMFBTUXdfVEdQT0hkbHlyRmFES2w5djRSbENidmV4WDlnSWEyTDB5aEJiSVBCSkdpSWt6V0lQRThVc1dvbWZyVGxVMHNNMFJSZDU5SzVBVGNpMjBzN3Z0bFFjNVUtcURWYUxSWktN?oc=5)
+
+---
+
+### [Procuraduría alerta por cinco millones de trámites represados en la Nueva EPS y exige un plan de choque verificable - IFM Noticias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzVTbnFwbXc1TUdVT2ZEUmctSUo5RnJvamtneEZpZ1VUN1dBbFZtdHJOQjVsMTdsOFgxNkRqX0hWZlBvbGxXNlNIQUlJYXpqak1xZmtJbHBLeFA2eGlnR25WSHQ3ekVCdS1WRk04LWx3QkRCd3ljQng3WkxfZDFJZENzYkQ3SDVrMWk4R2hta2drazl3MmZzSHkwT2ZMVjdQVXZXYTlrTXRFdHAxeXgtZU92TWw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
+
+Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzVTbnFwbXc1TUdVT2ZEUmctSUo5RnJvamtneEZpZ1VUN1dBbFZtdHJOQjVsMTdsOFgxNkRqX0hWZlBvbGxXNlNIQUlJYXpqak1xZmtJbHBLeFA2eGlnR25WSHQ3ekVCdS1WRk04LWx3QkRCd3ljQng3WkxfZDFJZENzYkQ3SDVrMWk4R2hta2drazl3MmZzSHkwT2ZMVjdQVXZXYTlrTXRFdHAxeXgtZU92TWw?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ Fuente: [Diario AS](https://news.google.com/rss/articles/CBMi-wFBVV95cUxNY3lBeHB
 <span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
 
 Fuente: [IFM Noticias](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVc2WlVDdGFMTDRhNkNreDJlNmVCLWlyN3h2R3dPTlJtMUViVzJNZDNTTDhIWVFobnRIX3F3cHNDdnV3a2MwNVZrMjV6czU1LUY1dGFuOXp3NUtSU3IxcVREWlRZUnZyVUF6aWlic0F6QTN2QWxFbDd6eXZBX0FkbzJiUWVJdDVyaWlzYVJrYVJYSFpkdVhvRjJ2UFFxUkJkbm5ucE9FTU8zNVN2b0N1OQ?oc=5)
-
----
-
-### [El viaje continúa: Plan de abonos 2027-1 - DIM Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QXy1JRHVHWnNwdzVFdzRFNl9PTnR3TGxwZ0E4TksxenVCLUxtMjNJZkNQTEZfeU1OYmU0RjlLOW12QVl5R09xYUs4R2xOZzBtS3hiX1hjY1JkVVJmRGZBZGpWUzV3cnlWblJjM3hnZmg?oc=5)
-
-2026-12-19 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Relación: “PLAN” → indicación predicha «PLA2G6-associated neurodegeneration» (L5)</span>
-
-Fuente: [DIM Oficial](https://news.google.com/rss/articles/CBMicEFVX3lxTE1QXy1JRHVHWnNwdzVFdzRFNl9PTnR3TGxwZ0E4TksxenVCLUxtMjNJZkNQTEZfeU1OYmU0RjlLOW12QVl5R09xYUs4R2xOZzBtS3hiX1hjY1JkVVJmRGZBZGpWUzV3cnlWblJjM3hnZmg?oc=5)
 
 ---
 

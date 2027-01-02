@@ -3,9 +3,9 @@ layout: default
 title: "Noticias sobre fobia (phobic disorder)"
 parent: Noticias de salud
 nav_exclude: true
-description: "Noticias de salud sobre fobia (phobic disorder). 3 noticias, 2 medicamentos relacionados."
+description: "Noticias de salud sobre fobia (phobic disorder). 8 noticias, 2 medicamentos relacionados."
 permalink: /news/phobic-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # Noticias sobre fobia (phobic disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="¿Qué noticias hay sobre fobia (phobic disorder)?">
-<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>3 noticias</strong> y 2 medicamentos relacionados.
+<strong>fobia (phobic disorder)</strong> tiene actualmente <strong>8 noticias</strong> y 2 medicamentos relacionados.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,47 @@ Esta página reúne las últimas noticias de salud sobre «fobia» y enumera por
 </ul>
 </div>
 
-## Noticias relacionadas (3)
+## Noticias relacionadas (8)
+
+### [Cande Molfese confesó su particular fobia en plena espera de su primer hijo](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFpnSGEzN21qMHVrUDlkNENUYUFESWpkdElnelZWNzQtcUQ3NktSa2tVTGZqQ1UtQm5iTDRta0NuUzg4S1dvRWVuc05jLXVQRS1lV1IzTHZ5aXBBSGpkdVdfZkFBdGV2U0I1NF81Mm9HLUlacUM5SU0tMnZGTEFzNW1oZU5tajhTWHl5ZVRzOGZXM181QVBMT3k2SW1QZ0R5Zldmdl8xeE1Ca2RaZ05EMnFQeTRuRkJFaW9SdDNPMnU?oc=5)
+
+2027-01-01
+
+Fuente: [NewsDigitales](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFpnSGEzN21qMHVrUDlkNENUYUFESWpkdElnelZWNzQtcUQ3NktSa2tVTGZqQ1UtQm5iTDRta0NuUzg4S1dvRWVuc05jLXVQRS1lV1IzTHZ5aXBBSGpkdVdfZkFBdGV2U0I1NF81Mm9HLUlacUM5SU0tMnZGTEFzNW1oZU5tajhTWHl5ZVRzOGZXM181QVBMT3k2SW1QZ0R5Zldmdl8xeE1Ca2RaZ05EMnFQeTRuRkJFaW9SdDNPMnU?oc=5)
+
+---
+
+### [En medio de su embarazo, Cande Molfese sorprendió al revelar una particular fobia: “No me gusta” - Diario Panorama](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYy01SmNyREpXV3k3MkthTU9yUXgyOUpwQV9fZlN0dGdKbWZRMFlURU41UWRlNklISXRBYXFfekVJM1pSZlpwTWlOU0YtUGM5V0JVUnNTeUZzVDM0VXppRE4wMkJ5OUUyVUtXNDExSkFaX2pXX0w5SHFBZnpUVkp1UHV6ODFBeFhibUVudFJGUEEzMk1JVS1HR0xmYnMtN1d3ZHVOMFB2Q2JIb1lWQU1pd0lXSjBuTGJXMWtWRGw1TFlkdkk?oc=5)
+
+2026-12-31
+
+Fuente: [Diario Panorama](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYy01SmNyREpXV3k3MkthTU9yUXgyOUpwQV9fZlN0dGdKbWZRMFlURU41UWRlNklISXRBYXFfekVJM1pSZlpwTWlOU0YtUGM5V0JVUnNTeUZzVDM0VXppRE4wMkJ5OUUyVUtXNDExSkFaX2pXX0w5SHFBZnpUVkp1UHV6ODFBeFhibUVudFJGUEEzMk1JVS1HR0xmYnMtN1d3ZHVOMFB2Q2JIb1lWQU1pd0lXSjBuTGJXMWtWRGw1TFlkdkk?oc=5)
+
+---
+
+### [Cande Molfese reveló la llamativa fobia que atraviesa en medio de su embarazo: “No me gusta”](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUZ0Q1d3YjJIQm5rNlBtLTdGNE1PMHpkdktXNjVfN3FoUEQxWktIWGtaRGZ3enJneHRpQXVKTUhlZ0xGSmVpWjl4Z1VRX0xfNm1INE15SUZFYmg5LWtqdzY3aU9ueVpUbUVSMzVpNzlnOFVmcEt6Wi1jbk92elhoWm1lQUMxVXNlZE43VHJiSDVpZ0N4MjhxMG9Od2lqYTFNblgyTzZfZEtlS1FJaUF4dTBaci0wY2VNTktHVTdEQ0x3TS0xcThiN2c4SEZwek3SAeoBQVVfeXFMTlRHU0JIdzRwWlBSMkI4OHBzaXh3Y0pIYXVwWXBpcVM0bFd2R1llUlA2Mnh2a21MUy1WVkV0dzk4azRWRVVNcnc4d2Q4YTByeVZXSWhxc0VVYnJNOTA2RC1oZzQxSWxPc1RnTkN4YjBDVTE1eElfcWI3MzI4cDFRVGJyOUdSVFJsczl5WE4xSC1TZFFoOERzYUo1TmkyMWpNQVZ0RmFEQ0RfOHc1SFNBemdEeHJpUnJKMXlGazc2T1FuTEhPWVBKdlo0cnhBZm04YlZIX0N6SkdzRDB1d2JMNGo2OU9TV0FkSVdR?oc=5)
+
+2026-12-31
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMizwFBVV95cUxOTUZ0Q1d3YjJIQm5rNlBtLTdGNE1PMHpkdktXNjVfN3FoUEQxWktIWGtaRGZ3enJneHRpQXVKTUhlZ0xGSmVpWjl4Z1VRX0xfNm1INE15SUZFYmg5LWtqdzY3aU9ueVpUbUVSMzVpNzlnOFVmcEt6Wi1jbk92elhoWm1lQUMxVXNlZE43VHJiSDVpZ0N4MjhxMG9Od2lqYTFNblgyTzZfZEtlS1FJaUF4dTBaci0wY2VNTktHVTdEQ0x3TS0xcThiN2c4SEZwek3SAeoBQVVfeXFMTlRHU0JIdzRwWlBSMkI4OHBzaXh3Y0pIYXVwWXBpcVM0bFd2R1llUlA2Mnh2a21MUy1WVkV0dzk4azRWRVVNcnc4d2Q4YTByeVZXSWhxc0VVYnJNOTA2RC1oZzQxSWxPc1RnTkN4YjBDVTE1eElfcWI3MzI4cDFRVGJyOUdSVFJsczl5WE4xSC1TZFFoOERzYUo1TmkyMWpNQVZ0RmFEQ0RfOHc1SFNBemdEeHJpUnJKMXlGazc2T1FuTEhPWVBKdlo0cnhBZm04YlZIX0N6SkdzRDB1d2JMNGo2OU9TV0FkSVdR?oc=5)
+
+---
+
+### [Cande Molfese confesó la fobia que tiene](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWZQSjk3WE8ydVNvSDBHQmY3SnFFNG1kWktaLWhEbGJPazZCTW15MHdCRUhSWGJfT1Bqa0xJRERQcnRDNkNRQWs4ZjNZbmVNdEF3RzBnaExRQXgwVlJxN1B5eHByQXN1bkhjZDFfMVM4S18xbHdFc3IzVTJkMFIxYXYyd05ONVlJbUFHbUhrWVNwNWs?oc=5)
+
+2026-12-31
+
+Fuente: [Infobae](https://news.google.com/rss/articles/CBMikwFBVV95cUxPNWZQSjk3WE8ydVNvSDBHQmY3SnFFNG1kWktaLWhEbGJPazZCTW15MHdCRUhSWGJfT1Bqa0xJRERQcnRDNkNRQWs4ZjNZbmVNdEF3RzBnaExRQXgwVlJxN1B5eHByQXN1bkhjZDFfMVM4S18xbHdFc3IzVTJkMFIxYXYyd05ONVlJbUFHbUhrWVNwNWs?oc=5)
+
+---
+
+### [El marrón de la Potota: Borrego lleva 14 días "atascada" por su fobia a ir al baño fuera casa (¡arf!) - El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxNcS1RMllGSEFsV0xUUXhna1Q0SDR2WDdUZF9SM2k5aFZucG9CcGJNaUM0dG9QUU9FbWJ1M3pobHc3QjY5OXJ1cGV3SjB2OENfbGxfOWtrd001M0JzbXBhOTQyMWRiWWc1YVFYNW9jSFdPb2Q5dE1jSUFpQ3NvZnNFTV9KSFBVUHByRGRTUzdwTXBpNmszU2M1NVBXRW5pY1dTcUxwMFB5dVZBNjJGNWltZUlXX1hlRHlzcm1nb2NlOGVCOUpCWEgtYmZNQTFjQ1RyZ2o0RDlGUlFMcE9XaWtudUFQenIwM0prNlNtN2ZDejBNWWRSYVIxc2hoeTlIcVhkQW13Ty1lN1RGUdIB9AFBVV95cUxQWVlycnIyWl8zV2FmaHo4VHFxemhUYnRGOFRKdDg3eGRxVVMzaFFvcVFhZkd4MUo0d1hJRmM1SlJkU09Ud01lTVhWV0ZVLWkwMllIYjAwNzQzNUdnbDNBNGFqNE1CVlY1QnRwUDdTS1NKTnZxZHFpVzRDLW1kcFFVLThWbkdTNHpibV9lbkdpVWlTaTNkUXFORFZYbnNUaFdIcDJ5dlRuV29WeERxVkVvVjFvT19YYVNkRUVacTFBTURmTFFrRHpzcFNGTjdDZnhkbUxJQ1pqZWZDUWh5QlpTN3NpWjR1R1paRHZ6Wk9XdVhna2ZJ?oc=5)
+
+2026-12-29
+
+Fuente: [El Economista](https://news.google.com/rss/articles/CBMiigJBVV95cUxNcS1RMllGSEFsV0xUUXhna1Q0SDR2WDdUZF9SM2k5aFZucG9CcGJNaUM0dG9QUU9FbWJ1M3pobHc3QjY5OXJ1cGV3SjB2OENfbGxfOWtrd001M0JzbXBhOTQyMWRiWWc1YVFYNW9jSFdPb2Q5dE1jSUFpQ3NvZnNFTV9KSFBVUHByRGRTUzdwTXBpNmszU2M1NVBXRW5pY1dTcUxwMFB5dVZBNjJGNWltZUlXX1hlRHlzcm1nb2NlOGVCOUpCWEgtYmZNQTFjQ1RyZ2o0RDlGUlFMcE9XaWtudUFQenIwM0prNlNtN2ZDejBNWWRSYVIxc2hoeTlIcVhkQW13Ty1lN1RGUdIB9AFBVV95cUxQWVlycnIyWl8zV2FmaHo4VHFxemhUYnRGOFRKdDg3eGRxVVMzaFFvcVFhZkd4MUo0d1hJRmM1SlJkU09Ud01lTVhWV0ZVLWkwMllIYjAwNzQzNUdnbDNBNGFqNE1CVlY1QnRwUDdTS1NKTnZxZHFpVzRDLW1kcFFVLThWbkdTNHpibV9lbkdpVWlTaTNkUXFORFZYbnNUaFdIcDJ5dlRuV29WeERxVkVvVjFvT19YYVNkRUVacTFBTURmTFFrRHpzcFNGTjdDZnhkbUxJQ1pqZWZDUWh5QlpTN3NpWjR1R1paRHZ6Wk9XdVhna2ZJ?oc=5)
+
+---
 
 ### [¿Por qué las cucarachas voladoras provocan tanto miedo? La psicología lo explica la fobia más compartida en el mundo](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNazBuMURYRVUwQXNqMlhCa3BwejF5Sm5OZmFfa1phejBGc2xzeVRfY3RVVjBvN2N3R29ldjg1YVFJc3ZUR054MjI4cVNjNGxyYXZRT05Fd1BkTVVtMHpZRlJBUTBjeTV1WFNzSWFhcEFqaVpBcWRIdGdVNGM0dWdiTUJNTXZmUm10TV9JQlYtLThpV2FYNVVZbDBPVHlRT3JYQmtkWTBSXzJ2QmRBUWpIQXIzcDgxVGRodUtZeS1xNDdKTVpRRHhSLVRqMUt2OWdpZWd5bWdpbmE0cThUZko5UHpwZVBBdGYxVzlqaGhSX3pGdG5jWXpGSQ?oc=5)
 
